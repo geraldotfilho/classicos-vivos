@@ -582,9 +582,9 @@
       "pagina": 5,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 16. Duas Flechas no Meio do Alvo. Um Empate de Cair o Queixo",
-      "fala": "Capítulo 16. Duas Flechas no Meio do Alvo. Um Empate de Cair o Queixo",
-      "hash": "758cdddb9f"
+      "texto": "Capítulo 16. A Flecha que Partiu a Flecha. Um Tiro de Cair o Queixo",
+      "fala": "Capítulo 16. A Flecha que Partiu a Flecha. Um Tiro de Cair o Queixo",
+      "hash": "7d15dd6542"
     },
     {
       "id": "p5-s1",
@@ -646,17 +646,17 @@
       "id": "p5-s8",
       "pagina": 5,
       "paragrafo": 1,
-      "texto": "Nessa hora, a barba de lã fez cócegas no nariz dele.",
-      "fala": "Nessa hora, a barba de lã fez cócegas no nariz dele.",
-      "hash": "a90848aefe"
+      "texto": "Nessa hora, a barba de lã fez cócegas no nariz dele!",
+      "fala": "Nessa hora, a barba de lã fez cócegas no nariz dele!",
+      "hash": "f2fadf1d66"
     },
     {
       "id": "p5-s9",
       "pagina": 5,
       "paragrafo": 1,
-      "texto": "Aaa… aaa… lá vinha um espirro!",
-      "fala": "Aaa… aaa… lá vinha um espirro!",
-      "hash": "26a3868bf8"
+      "texto": "— Aaa… aaa…",
+      "fala": "Aaa… aaa…",
+      "hash": "9dccbbe0ea"
     },
     {
       "id": "p5-s10",
@@ -710,12 +710,20 @@
       "id": "p5-s16",
       "pagina": 5,
       "paragrafo": 2,
-      "texto": "A flecha voou reta e, TOC, cravou no meio do alvo, coladinha na flecha do capitão!",
-      "fala": "A flecha voou reta e, TOC, cravou no meio do alvo, coladinha na flecha do capitão!",
-      "hash": "445edb3dc0"
+      "texto": "A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio!",
+      "fala": "A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio!",
+      "hash": "8a85e65c1f"
     },
     {
       "id": "p5-s17",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Depois, fincou no coração do alvo.",
+      "fala": "Depois, fincou no coração do alvo.",
+      "hash": "9dd6562892"
+    },
+    {
+      "id": "p5-s18",
       "pagina": 5,
       "paragrafo": 2,
       "texto": "Por um segundinho, a praça ficou muda.",
@@ -723,76 +731,52 @@
       "hash": "fa83d54d72"
     },
     {
-      "id": "p5-s18",
-      "pagina": 5,
-      "paragrafo": 2,
-      "texto": "Então explodiu em palmas e assobios!",
-      "fala": "Então explodiu em palmas e assobios!",
-      "hash": "5a7ea898d6"
-    },
-    {
       "id": "p5-s19",
       "pagina": 5,
       "paragrafo": 2,
-      "texto": "O juiz do campeonato correu até o alvo, olhou bem de perto e coçou a cabeça.",
-      "fala": "O juiz do campeonato correu até o alvo, olhou bem de perto e coçou a cabeça.",
-      "hash": "2cb5da8a36"
+      "texto": "Então explodiu em PALMAS, assobios e gritos de espanto!",
+      "fala": "Então explodiu em palmas, assobios e gritos de espanto!",
+      "hash": "9e6dc2df09"
     },
     {
       "id": "p5-s20",
       "pagina": 5,
-      "paragrafo": 2,
-      "texto": "As duas flechas estavam no centro, juntinhas feito irmãs gêmeas.",
-      "fala": "As duas flechas estavam no centro, juntinhas feito irmãs gêmeas.",
-      "hash": "8a45236d29"
+      "paragrafo": 3,
+      "texto": "O juiz do campeonato correu até o alvo e olhou bem de perto.",
+      "fala": "O juiz do campeonato correu até o alvo e olhou bem de perto.",
+      "hash": "f617c70289"
     },
     {
       "id": "p5-s21",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "O juiz rufou o tambor, tum, tum, tum, e anunciou: era um EMPATE!",
-      "fala": "O juiz rufou o tambor, tum, tum, tum, e anunciou: era um empate!",
-      "hash": "02f3e7fd46"
+      "texto": "Uma flecha dentro da outra, as duas bem no meio!",
+      "fala": "Uma flecha dentro da outra, as duas bem no meio!",
+      "hash": "27bf2d5da5"
     },
     {
       "id": "p5-s22",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "Ia ter desempate, e de mais longe ainda!",
-      "fala": "Ia ter desempate, e de mais longe ainda!",
-      "hash": "b89104c0aa"
+      "texto": "Ele rufou o tambor, tum, tum, tum, e anunciou: — Empate!",
+      "fala": "Ele rufou o tambor, tum, tum, tum, e anunciou: Empate!",
+      "hash": "932db9dee3"
     },
     {
       "id": "p5-s23",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "O Xerife esfregou as mãos, todo confiante.",
-      "fala": "O Xerife esfregou as mãos, todo confiante.",
-      "hash": "8d49aed640"
+      "texto": "Vai ter desempate, e de mais longe ainda!",
+      "fala": "Vai ter desempate, e de mais longe ainda!",
+      "hash": "c5e05e13e5"
     },
     {
       "id": "p5-s24",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "Os guardas pegaram o alvo de palha e foram carregando, carregando, até o fim da praça.",
-      "fala": "Os guardas pegaram o alvo de palha e foram carregando, carregando, até o fim da praça.",
-      "hash": "789d55ed5c"
-    },
-    {
-      "id": "p5-s25",
-      "pagina": 5,
-      "paragrafo": 3,
-      "texto": "Robin ajeitou o chapéu largo e coçou a barba de lã.",
-      "fala": "Robin ajeitou o chapéu largo e coçou a barba de lã.",
-      "hash": "f68317e2f6"
-    },
-    {
-      "id": "p5-s26",
-      "pagina": 5,
-      "paragrafo": 3,
-      "texto": "Agora, sim, ia ser difícil!",
-      "fala": "Agora, sim, ia ser difícil!",
-      "hash": "5ef7327864"
+      "texto": "E os guardas foram carregando o alvo de palha até o fim da praça.",
+      "fala": "E os guardas foram carregando o alvo de palha até o fim da praça.",
+      "hash": "8bb01363d5"
     },
     {
       "id": "p6-s0",
@@ -2174,11 +2158,11 @@
       "hash": "b020f0bafb"
     },
     {
-      "slug": "empate",
-      "palavra": "EMPATE",
-      "silabas": "EM • PA • TE",
-      "fala": "em... pa... te... empate!",
-      "hash": "6aaae38e62"
+      "slug": "palmas",
+      "palavra": "PALMAS",
+      "silabas": "PAL • MAS",
+      "fala": "pal... mas... palmas!",
+      "hash": "cc75175397"
     },
     {
       "slug": "distancia",
