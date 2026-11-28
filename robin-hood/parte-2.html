@@ -20,12 +20,10 @@
            fica em ::before/::after, sem mix-blend-mode (consistente em iPad/Android). */
         .camada[data-camada="c-sol-p1"],
         .camada[data-camada="c-sol-p15"],
-        .camada[data-camada="c-brilho-p0"],
-        .camada[data-camada="c-farinha-p8"] { overflow: hidden; }
+        .camada[data-camada="c-brilho-p0"] { overflow: hidden; }
         .camada[data-camada="c-sol-p1"] .camada-arte,
         .camada[data-camada="c-sol-p15"] .camada-arte,
-        .camada[data-camada="c-brilho-p0"] .camada-arte,
-        .camada[data-camada="c-farinha-p8"] .camada-arte { position: relative; }
+        .camada[data-camada="c-brilho-p0"] .camada-arte { position: relative; }
 
         /* Raios diagonais orgânicos entre as copas (SVG full-frame esfumado: bem visível no tablet e zero corte retangular) */
         .camada[data-camada="c-sol-p1"] .camada-arte::before,
@@ -75,15 +73,6 @@
         .camada[data-camada="c-flamula-p4-dir"] > .camada-arte {
             transform-origin: 50% 0%;
             animation: rh2Flamula 3.1s ease-in-out -1.2s infinite;
-        }
-
-        /* Cap. 19: nuvenzinhas leves de farinha derivando no ar da praça (SVG esfumado bem visível) */
-        .camada[data-camada="c-farinha-p8"] .camada-arte::before {
-            content: ''; position: absolute; inset: 0;
-            background-repeat: no-repeat; background-size: 100% 100%;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='f'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.78'/%3E%3Cstop offset='50%25' stop-color='%23FFF9EE' stop-opacity='0.36'/%3E%3Cstop offset='100%25' stop-color='%23FFF9EE' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cellipse cx='290' cy='280' rx='145' ry='88' fill='url(%23f)'/%3E%3Cellipse cx='440' cy='235' rx='120' ry='72' fill='url(%23f)'/%3E%3Cellipse cx='560' cy='310' rx='110' ry='66' fill='url(%23f)'/%3E%3Ccircle cx='240' cy='210' r='12' fill='url(%23f)'/%3E%3Ccircle cx='370' cy='190' r='10' fill='url(%23f)'/%3E%3Ccircle cx='495' cy='265' r='11' fill='url(%23f)'/%3E%3C/svg%3E");
-            will-change: opacity, transform;
-            animation: rh2Poeira 4.8s ease-in-out infinite;
         }
 
         /* Cap. 23: lenço vermelho-escarlate balançando na janela alta */
@@ -267,6 +256,67 @@
             100% { opacity: 0; }
         }
 
+        /* Cap. 19 (Pág. 8): a fuga no meio da festa — gravura dupla (p8-festa → p8-fuga), RH2P8 no script */
+        #drop-zone-8 .scene-img { opacity: 0; }
+        .rh2-p8-palco { position: absolute; inset: 0; overflow: hidden; z-index: 6; pointer-events: none; background: #f3dfa8; }
+        .rh2-p8-mundo { position: absolute; left: 0; top: 0; width: 1376px; height: 768px; transform-origin: 0 0; will-change: transform; }
+        .rh2-p8-img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+        .rh2-p8-festa { transition: opacity 0.35s ease; }
+        .rh2-p8-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        /* chapéus jogados para o alto */
+        .rh2-p8-chapeu-voo { opacity: 0; }
+        .rh2-p8-chapeus.joga .rh2-p8-chapeu-voo { animation: rh2P8Chapeu 1.9s cubic-bezier(0.25, 0.7, 0.45, 1) var(--d) 2 both; }
+        @keyframes rh2P8Chapeu {
+            0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
+            8% { opacity: 1; }
+            50% { transform: translate(14px, var(--alto)) rotate(calc(var(--giro) * 0.6)); }
+            92% { opacity: 1; }
+            100% { opacity: 0; transform: translate(4px, 10px) rotate(var(--giro)); }
+        }
+        /* confete caindo */
+        .rh2-p8-confete { opacity: 0; transform-box: fill-box; transform-origin: center; }
+        .rh2-p8-confetes.chove .rh2-p8-confete,
+        .rh2-p8-palco.fase-fuga .rh2-p8-confete { animation: rh2P8Confete var(--dur) linear var(--d) infinite; }
+        @keyframes rh2P8Confete {
+            0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
+            6% { opacity: 1; }
+            50% { transform: translate(var(--vai), 420px) rotate(400deg) scaleX(0.4); }
+            90% { opacity: 1; }
+            100% { opacity: 0; transform: translate(0, 820px) rotate(760deg); }
+        }
+        /* as fitas vermelhas: desenrolam (traço) e depois ficam ondulando no ar */
+        .rh2-p8-fita { fill: none; stroke: #D6262E; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round;
+            stroke-dasharray: 1000; stroke-dashoffset: 1000; opacity: 0; filter: drop-shadow(0 5px 4px rgba(90, 20, 10, 0.3)); }
+        .rh2-p8-fitas.sobem .rh2-p8-fita { animation: rh2P8Fita 1.6s cubic-bezier(0.3, 0.8, 0.4, 1) var(--d) forwards; }
+        .rh2-p8-palco.fitas-ja .rh2-p8-fita { opacity: 1; stroke-dashoffset: 0; animation: none; }
+        .rh2-p8-palco.fase-fuga .rh2-p8-fitas { opacity: 0; transition: opacity 0.4s; }
+        .rh2-p8-fita-ond { transform-box: fill-box; transform-origin: 50% 100%; animation: rh2P8Onda 2.4s ease-in-out var(--d) infinite; }
+        @keyframes rh2P8Fita { 0% { opacity: 1; stroke-dashoffset: 1000; } 100% { opacity: 1; stroke-dashoffset: 0; } }
+        @keyframes rh2P8Onda { 0%, 100% { transform: skewX(-4deg) translateY(0); } 50% { transform: skewX(5deg) translateY(-8px); } }
+        /* a nuvem de farinha (PUF) e o branco que cobre a cena na troca de gravura */
+        .rh2-p8-bolota { opacity: 0; transform-box: fill-box; transform-origin: center; }
+        .rh2-p8-farinha.puf .rh2-p8-bolota { animation: rh2P8Puf 1.8s cubic-bezier(0.2, 0.9, 0.3, 1) var(--d) forwards; }
+        @keyframes rh2P8Puf {
+            0% { opacity: 0; transform: scale(0.1); }
+            15% { opacity: 1; }
+            55% { opacity: 1; transform: scale(3.2); }
+            100% { opacity: 0; transform: scale(4.6); }
+        }
+        .rh2-p8-branco { position: absolute; inset: 0; background: radial-gradient(circle at 22% 52%, #FFFFFF 0, #FFFDF6 55%, rgba(255, 250, 238, 0.9) 100%);
+            opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
+        .rh2-p8-branco.cobre { opacity: 1; transition: opacity 0.45s ease-in; }
+        .rh2-p8-nevoa { opacity: 0; transition: opacity 0.8s; }
+        .rh2-p8-palco.fase-fuga .rh2-p8-nevoa { opacity: 0.85; }
+        .rh2-p8-nevoa ellipse { transform-box: fill-box; transform-origin: center; animation: rh2P8Nevoa 4.6s ease-in-out var(--d) infinite; }
+        @keyframes rh2P8Nevoa { 0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.45; } 50% { transform: translate(26px, -22px) scale(1.25); opacity: 0.95; } }
+        /* "Cadê Robin?": o holofote que procura e o anel que acha o chapéu de palha */
+        .rh2-p8-holofote { position: absolute; inset: 0; opacity: 0; transition: opacity 0.5s; pointer-events: none;
+            background: radial-gradient(circle var(--hr, 120px) at var(--hx, 50%) var(--hy, 50%), rgba(0, 0, 0, 0) 62%, rgba(40, 22, 8, 0.58) 100%); }
+        .rh2-p8-achou { opacity: 0; transform-box: fill-box; transform-origin: center; }
+        .rh2-p8-achou.ve { animation: rh2P8Achou 3.2s ease-out forwards; }
+        .rh2-p8-achou circle:first-child { transform-box: fill-box; transform-origin: center; animation: rh2Girar 9s linear infinite; }
+        @keyframes rh2P8Achou { 0% { opacity: 0; transform: scale(0.4); } 15% { opacity: 1; transform: scale(1.12); } 25% { transform: scale(1); } 80% { opacity: 1; } 100% { opacity: 0; } }
+
         @keyframes rh2SolRespira {
             0%, 100% { opacity: 0.28; transform: translate3d(0, 0, 0); }
             50% { opacity: 1; transform: translate3d(2.4%, 1.6%, 0); }
@@ -290,7 +340,6 @@
             .camada[data-camada="c-sol-p15"] .camada-arte::after,
             .camada[data-camada="c-brilho-p0"] .camada-arte::before,
             .camada[data-camada="c-brilho-p0"] .camada-arte::after,
-            .camada[data-camada="c-farinha-p8"] .camada-arte::before,
             .camada[data-camada^="c-flamula-p4"] > .camada-arte,
             .camada[data-camada="c-lenco-p12"] > .camada-arte,
             .rh2-p5-mundo,
@@ -305,13 +354,23 @@
             #rh2-p7-nuvem-sol.balanca,
             .rh2-p7-robin-ceu,
             .rh2-linha,
-            .rh2-p7-reflexo {
+            .rh2-p7-reflexo,
+            .rh2-p8-chapeu-voo,
+            .rh2-p8-confete,
+            .rh2-p8-fita,
+            .rh2-p8-fita-ond,
+            .rh2-p8-bolota,
+            .rh2-p8-nevoa ellipse,
+            .rh2-p8-achou,
+            .rh2-p8-achou circle {
                 animation: none !important;
                 transition: none !important;
             }
             /* sem viagem: o resultado aparece parado (sem o clarão por cima da flecha cravada) */
             .rh2-toc.pop { opacity: 1; }
             .rh2-p5-palco.disparou .rh2-flecha-robin { opacity: 1; transform: translate3d(0, 0, 0); }
+            .rh2-p8-achou.ve { opacity: 1; }
+            .rh2-p8-palco.fitas-ja .rh2-p8-fita { opacity: 1; stroke-dashoffset: 0; }
         }
     </style>
 </head>
@@ -1252,6 +1311,277 @@
         return { html, puxar, mirarCeu, soltarCeu, tucCeu, reiniciar, estado: st, camera: cam };
     })();
 
+    /* ---- Cap. 19 (Pág. 8): a fuga no meio da festa — gravura dupla ---------------------------------------------
+       Pedido do humano (2026-11-28): a fuga acontece, não é explicada; o povo foi à loucura com o arqueiro de Xervedo
+       e o bando some no meio da festa. Duas gravuras com a MESMA câmera (edições de p8-real): p8-festa (a praça em
+       delírio, as fitas subindo) e p8-fuga (o Xerife branco de farinha, a praça dançando, Robin de chapéu de palha).
+       A narração conduz (sem cartões): "loucura" → festaPovo (chapéus, confete, tremor), FITA → chuvaFitas (as fitas
+       vermelhas sobem e se desenrolam por cima do povo), PUF → farinhaPuf (a câmera vai ao Xerife, a nuvem de farinha
+       cobre a cena inteira e, quando baixa, a praça já é a da fuga), "cadê" → cadeRobin (a câmera procura Robin no
+       meio da dança, acha o chapéu de palha e segue o bando até as árvores). Mundo = a gravura (1376 × 768). */
+    const RH2P8 = (() => {
+        const W = 1376, H = 768;
+        const INICIO = { cx: W / 2, cy: H / 2, z: 1 };
+        // Medidas nas gravuras (pixels do mundo). Calibradas olhando p8-festa/p8-fuga.
+        const P = {
+            robinFesta: { x: 705, y: 470 },          // Robin abraçado pelo povo, com a Flecha de Ouro erguida
+            xerife: { x: 190, y: 420 },              // o Xerife no palanque (p8-festa)
+            bocaFarinha: { x: 215, y: 400 },         // onde a nuvem de farinha estoura
+            fitas: [ { x: 560, y: 380 }, { x: 900, y: 470 }, { x: 1010, y: 440 }, { x: 1170, y: 420 } ],   // mãos do bando
+            procura: [ { x: 470, y: 500 }, { x: 600, y: 520 }, { x: 380, y: 470 }, { x: 930, y: 470 } ],   // a câmera procura
+            robinFuga: { x: 815, y: 500 },           // Robin de chapéu de palha no meio da dança (p8-fuga)
+            saida: { x: 1150, y: 470 }               // o bando e Clara saindo pela direita, perto do carvalho
+        };
+        const cam = RH2Camera({ palco: 'rh2-p8-palco', mundo: 'rh2-p8-mundo', W, H, HREF: H, inicio: INICIO });
+        const st = { fase: 'festa', fitas: false, timers: [] };   // festa | fuga
+
+        function legenda(texto) {
+            const b = RH2.el('lens-badge-8');
+            if (b && texto) b.textContent = texto;
+        }
+        function depois(ms, fn) { const id = setTimeout(fn, ms); st.timers.push(id); return id; }
+        function limparTimers() { st.timers.forEach(clearTimeout); st.timers = []; }
+        function palco() { return RH2.el('rh2-p8-palco'); }
+        function marcar(cls, ligado) { const p = palco(); if (p) p.classList.toggle(cls, ligado); }
+        function reiniciarAnim(el, cls) { if (!el) return; el.classList.remove(cls); void el.getBoundingClientRect(); el.classList.add(cls); }
+
+        // ---- sons sintetizados (Web Audio do motor) ----
+        function ruido(dur, freq, vol, ataque) {
+            const ctx = RH2.audio();
+            if (!ctx) return;
+            try {
+                const t = ctx.currentTime;
+                const n = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate), d = n.getChannelData(0);
+                for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+                const s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
+                s.buffer = n; f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 0.7;
+                g.gain.setValueAtTime(0.0001, t);
+                g.gain.exponentialRampToValueAtTime(vol, t + (ataque || 0.25));
+                g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+                s.connect(f); f.connect(g); g.connect(ctx.destination);
+                s.start(t); s.stop(t + dur + 0.05);
+            } catch (e) { /* sem som, sem problema */ }
+        }
+        function tambor(batidas) {
+            const ctx = RH2.audio();
+            if (!ctx) return;
+            try {
+                const t0 = ctx.currentTime;
+                batidas.forEach((b, i) => {
+                    const t = t0 + b;
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.type = 'sine';
+                    o.frequency.setValueAtTime(i % 2 ? 150 : 110, t);
+                    o.frequency.exponentialRampToValueAtTime(55, t + 0.18);
+                    g.gain.setValueAtTime(0.22, t);
+                    g.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(t); o.stop(t + 0.25);
+                });
+            } catch (e) { /* sem som */ }
+        }
+        const vivas = () => { ruido(2.2, 900, 0.16, 0.35); ruido(1.6, 2200, 0.06, 0.2); };   // o "uêêê!" do povo
+        const puf = () => { ruido(0.9, 500, 0.3, 0.03); };
+
+        // ---- chapéus de papel jogados para o alto (sobem, giram e caem de volta) ----
+        const CHAPEUS = [
+            { x: 470, y: 470, c: '#8C5A2B', d: 0 }, { x: 560, y: 440, c: '#C0392B', d: 0.25 }, { x: 820, y: 430, c: '#2E6B8A', d: 0.1 },
+            { x: 900, y: 470, c: '#D9A441', d: 0.4 }, { x: 1010, y: 450, c: '#7B4F9D', d: 0.2 }, { x: 1120, y: 480, c: '#8C5A2B', d: 0.5 },
+            { x: 380, y: 500, c: '#2E8A57', d: 0.65 }, { x: 760, y: 460, c: '#B5532E', d: 0.55 }
+        ];
+        function svgChapeus() {
+            return CHAPEUS.map((h, i) => `<g class="rh2-p8-chapeu" style="--d:${h.d}s;--alto:${-(170 + (i % 3) * 45)}px;--giro:${i % 2 ? 340 : -320}deg" transform="translate(${h.x} ${h.y})">
+                <g class="rh2-p8-chapeu-voo"><ellipse cx="0" cy="8" rx="30" ry="8" fill="${h.c}" stroke="rgba(40,20,5,.35)" stroke-width="2"/>
+                <path d="M-17,8 Q-16,-18 0,-20 Q16,-18 17,8 Z" fill="${h.c}" stroke="rgba(40,20,5,.35)" stroke-width="2"/>
+                <rect x="-17" y="0" width="34" height="5" fill="rgba(255,240,210,.55)"/></g></g>`).join('');
+        }
+        // ---- confete de papel ----
+        function svgConfete() {
+            const cores = ['#E74C3C', '#F1C40F', '#3498DB', '#9B59B6', '#FFFFFF', '#E67E22', '#1ABC9C'];
+            let s = '';
+            for (let i = 0; i < 46; i++) {
+                const x = 40 + ((i * 197) % 1300), atraso = ((i * 37) % 30) / 10, dur = 3.6 + ((i * 13) % 20) / 10;
+                s += `<rect class="rh2-p8-confete" x="${x}" y="-30" width="${10 + (i % 3) * 3}" height="${6 + (i % 2) * 3}" rx="1.5" fill="${cores[i % cores.length]}" style="--d:${atraso}s;--dur:${dur}s;--vai:${(i % 2 ? 1 : -1) * (30 + (i * 11) % 60)}px"/>`;
+            }
+            return s;
+        }
+        // ---- as fitas vermelhas: sobem das mãos do bando, se desenrolam em laços por cima do povo e ficam ondulando ----
+        function caminhoFita(o, i) {
+            // sobe quase reto das mãos até o céu, faz um cacho lá em cima e solta a ponta para o lado
+            const l = i % 2 ? 1 : -1, x = o.x, y = o.y, topo = 120 + (i % 3) * 38;
+            return `M${x},${y} C${x + l * 26},${y - 150} ${x - l * 34},${topo + 90} ${x + l * 24},${topo}
+                C${x + l * 80},${topo - 58} ${x + l * 140},${topo + 14} ${x + l * 104},${topo + 56}
+                C${x + l * 78},${topo + 86} ${x + l * 52},${topo + 30} ${x + l * 116},${topo + 8}
+                S${x + l * 226},${topo + 46} ${x + l * 262},${topo + 14}`;
+        }
+        function svgFitas() {
+            return P.fitas.map((o, i) => `<g class="rh2-p8-fita-ond" style="--d:${(i * 0.37).toFixed(2)}s"><path class="rh2-p8-fita" pathLength="1000" style="--d:${(i * 0.18).toFixed(2)}s" d="${caminhoFita(o, i)}"/></g>`).join('');
+        }
+        // ---- a nuvem de farinha (bolotas que crescem do saquinho de Grilo até cobrir a cena) ----
+        function svgFarinha() {
+            const bolotas = [[0, 0, 90], [-70, -40, 70], [80, -50, 80], [-30, 60, 75], [60, 50, 65], [140, 10, 70], [-130, 20, 60], [20, -110, 70]];
+            return `<g id="rh2-p8-farinha" class="rh2-p8-farinha" transform="translate(${P.bocaFarinha.x} ${P.bocaFarinha.y})">${
+                bolotas.map(([x, y, r], i) => `<circle class="rh2-p8-bolota" cx="${x}" cy="${y}" r="${r}" fill="url(#rh2-p8-gfar)" style="--d:${(i * 0.04).toFixed(2)}s"/>`).join('')}</g>`;
+        }
+
+        function html() {
+            return `<div id="rh2-p8-palco" class="rh2-p8-palco" aria-hidden="true">
+                <div id="rh2-p8-mundo" class="rh2-p8-mundo">
+                    <img id="rh2-p8-img-fuga" class="rh2-p8-img" src="./imagens/parte-2/p8-fuga.webp" alt="" draggable="false" />
+                    <img id="rh2-p8-img-festa" class="rh2-p8-img rh2-p8-festa" src="./imagens/parte-2/p8-festa.webp" alt="" draggable="false" />
+                    <svg class="rh2-p8-svg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+                        <defs><radialGradient id="rh2-p8-gfar"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="60%" stop-color="#FBF7EE" stop-opacity="0.92"/><stop offset="100%" stop-color="#FBF7EE" stop-opacity="0"/></radialGradient></defs>
+                        <g id="rh2-p8-fitas" class="rh2-p8-fitas">${svgFitas()}</g>
+                        <g id="rh2-p8-chapeus" class="rh2-p8-chapeus">${svgChapeus()}</g>
+                        <g transform="translate(${P.robinFuga.x} ${P.robinFuga.y})"><g id="rh2-p8-achou" class="rh2-p8-achou">
+                            <circle r="104" fill="none" stroke="#FFF6C9" stroke-width="8" stroke-dasharray="14 12"/>
+                            <circle r="118" fill="none" stroke="rgba(255,214,90,.75)" stroke-width="5"/>
+                        </g></g>
+                        <g class="rh2-p8-nevoa">
+                            <ellipse cx="300" cy="330" rx="70" ry="44" fill="url(#rh2-p8-gfar)" style="--d:0s"/>
+                            <ellipse cx="350" cy="420" rx="56" ry="36" fill="url(#rh2-p8-gfar)" style="--d:-1.6s"/>
+                            <ellipse cx="230" cy="470" rx="60" ry="38" fill="url(#rh2-p8-gfar)" style="--d:-3.1s"/>
+                        </g>
+                        ${svgFarinha()}
+                        <g id="rh2-p8-confetes" class="rh2-p8-confetes">${svgConfete()}</g>
+                    </svg>
+                </div>
+                <div id="rh2-p8-holofote" class="rh2-p8-holofote"></div>
+                <div id="rh2-p8-branco" class="rh2-p8-branco"></div>
+            </div>`;
+        }
+
+        function holofote(x, y, raio, ligado) {
+            const h = RH2.el('rh2-p8-holofote'), v = cam.st.vista;
+            if (!h) return;
+            if (!ligado || !v) { h.style.opacity = '0'; return; }
+            h.style.setProperty('--hx', `${(v.tx + x * v.s).toFixed(1)}px`);
+            h.style.setProperty('--hy', `${(v.ty + y * v.s).toFixed(1)}px`);
+            h.style.setProperty('--hr', `${(raio * v.s).toFixed(1)}px`);
+            h.style.opacity = '1';
+        }
+        function mostrarFase(fase) {
+            st.fase = fase;
+            const festa = RH2.el('rh2-p8-img-festa');
+            if (festa) festa.style.opacity = fase === 'festa' ? '1' : '0';
+            marcar('fase-fuga', fase === 'fuga');
+        }
+
+        // "O povo foi à loucura": chapéus para o alto, confete, a câmera dá um pulinho para perto do campeão
+        function festaPovo(api) {
+            if (st.fase !== 'festa') { mostrarFase('festa'); }
+            legenda('🎉 A Praça Foi à Loucura: Viva o Arqueiro de Xervedo!');
+            vivas();
+            tambor([0, 0.22, 0.44, 0.75, 0.97]);
+            reiniciarAnim(RH2.el('rh2-p8-chapeus'), 'joga');
+            reiniciarAnim(RH2.el('rh2-p8-confetes'), 'chove');
+            if (RH2.reduzido()) return;
+            cam.deslizar({ cx: P.robinFesta.x, cy: P.robinFesta.y + 40, z: 1.22 }, 900, () => {
+                cam.tremer(700, 5);
+                if (api && api.faiscas) { const q = cam.naTela(P.robinFesta.x, P.robinFesta.y - 60); if (q) api.faiscas(q.x, q.y); }
+                depois(1600, () => { if (!cam.st.cena && st.fase === 'festa') cam.deslizar(INICIO, 1400); });
+            });
+        }
+        // FITA: as fitas sobem das mãos do bando e se desenrolam por cima das cabeças
+        function chuvaFitas(api) {
+            if (st.fase !== 'festa') mostrarFase('festa');
+            legenda('🎀 Fitas Vermelhas para o Alto: o Povo Acha que É Festa!');
+            st.fitas = true;
+            reiniciarAnim(RH2.el('rh2-p8-fitas'), 'sobem');
+            ruido(1.1, 3200, 0.07, 0.05);
+            if (api && api.som) api.som('magic');
+            if (!RH2.reduzido()) cam.deslizar({ cx: W / 2, cy: H / 2 - 30, z: 1.08 }, 1100);
+        }
+        // PUF: a câmera vai ao Xerife, a farinha cobre tudo e, quando baixa, a praça já é a da fuga
+        function farinhaPuf(api) {
+            legenda('💨 PUF! Uma Nuvem de Farinha no Xerife!');
+            st.fitas = true;
+            marcar('fitas-ja', true);
+            if (RH2.reduzido()) { puf(); mostrarFase('fuga'); legenda('⛄ O Xerife Virou Boneco de Neve!'); return; }
+            cam.deslizar({ cx: P.xerife.x + 120, cy: P.xerife.y, z: 1.55 }, 700, () => {
+                puf();
+                reiniciarAnim(RH2.el('rh2-p8-farinha'), 'puf');
+                const branco = RH2.el('rh2-p8-branco');
+                depois(650, () => { if (branco) branco.classList.add('cobre'); });
+                depois(1250, () => {
+                    mostrarFase('fuga');
+                    cam.st.cam = { cx: P.xerife.x + 60, cy: P.xerife.y, z: 1.35 };
+                    cam.aplicar();
+                });
+                depois(1500, () => {
+                    if (branco) branco.classList.remove('cobre');
+                    legenda('⛄ Cof, Cof! O Xerife Virou Boneco de Neve!');
+                    cam.tremer(500, 3);
+                });
+            });
+        }
+        // "cadê Robin?": a câmera procura no meio da dança, acha o chapéu de palha e segue o bando até as árvores
+        function cadeRobin(api) {
+            if (st.fase !== 'fuga') mostrarFase('fuga');
+            marcar('fitas-ja', true);
+            const p = RH2.el('rh2-p8-achou');
+            legenda('👀 Cadê Robin? Procure no Meio da Festa!');
+            tambor([0, 0.3, 0.6, 0.9, 1.2, 1.5, 1.8, 2.1]);
+            if (RH2.reduzido()) {
+                cam.deslizar(INICIO, 0);
+                if (p) p.classList.add('ve');
+                legenda('🎉 Achou! Robin Sumiu na Festa de Chapéu de Palha!');
+                return;
+            }
+            const pontos = [...P.procura, P.robinFuga];
+            const seg = 1150, total = seg * pontos.length;
+            const de = { ...cam.st.cam };
+            const caminho = [{ x: de.cx, y: de.cy }, ...pontos];
+            cam.tocar({ dur: total, passo: (t) => {
+                const k = RH2.limitar(t * pontos.length, 0, pontos.length - 1e-6);   // o 1º quadro pode vir com t < 0
+                const i = Math.floor(k), e = RH2.suave(k - i);
+                const a = caminho[i], b = caminho[i + 1];
+                const x = RH2.lerp(a.x, b.x, e), y = RH2.lerp(a.y, b.y, e);
+                cam.st.cam = { cx: x, cy: y, z: RH2.lerp(de.z, 1.45, RH2.limitar(t * 3, 0, 1)) };
+                holofote(x, y, 150, true);
+            }, fim: () => {
+                holofote(P.robinFuga.x, P.robinFuga.y, 150, true);
+                if (p) reiniciarAnim(p, 've');
+                if (api && api.som) api.som('fanfare');
+                legenda('🎉 Achou! Robin de Chapéu de Palha, no Meio da Dança!');
+                depois(1700, () => {
+                    holofote(0, 0, 0, false);
+                    legenda('💨 Uma Fuga de Festa até as Árvores de Xervedo!');
+                    cam.deslizar({ cx: P.saida.x, cy: P.saida.y, z: 1.25 }, 2600, () => {
+                        depois(1200, () => { if (!cam.st.cena) cam.deslizar(INICIO, 1800); });
+                    });
+                });
+            } });
+        }
+
+        function reiniciar() {
+            limparTimers();
+            cam.parar();
+            holofote(0, 0, 0, false);
+            ['rh2-p8-chapeus', 'rh2-p8-confetes', 'rh2-p8-fitas', 'rh2-p8-farinha', 'rh2-p8-achou'].forEach(id => {
+                const el = RH2.el(id);
+                if (el) el.classList.remove('joga', 'chove', 'sobem', 'puf', 've');
+            });
+            const branco = RH2.el('rh2-p8-branco');
+            if (branco) branco.classList.remove('cobre');
+            marcar('fitas-ja', false);
+            st.fitas = false;
+            mostrarFase('festa');
+            cam.st.cam = { ...INICIO };
+            cam.aplicar();
+        }
+        function iniciar() {
+            if (!palco()) return false;
+            mostrarFase(st.fase);
+            return cam.observar();
+        }
+        if (typeof document !== 'undefined') {
+            const tentar = () => { if (!iniciar()) setTimeout(tentar, 120); };
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tentar); else tentar();
+        }
+        return { html, festaPovo, chuvaFitas, farinhaPuf, cadeRobin, reiniciar, estado: st, camera: cam, P };
+    })();
+
     window.LIVRO = {
         obra: 'Robin Hood',
         autor: 'Howard Pyle e lendas tradicionais',
@@ -1337,7 +1667,7 @@
 
                     Clara abriu um baú de madeira, nhééé, e tirou três peças de viajante das estradas. Primeiro, um {{CHAPÉU|CHA • PÉU|🤠}} de aba larga, para fazer sombra no rosto. Depois, um {{MANTO|MAN • TO|🧥}} marrom comprido, que tampava a camisa todinha. Por fim, uma {{BARBA|BAR • BA|🧔}} de fios de lã, macia feito nuvem!
 
-                    Quando Robin vestiu tudo, Grilo caiu na gargalhada: — Nem parece o arqueiro de Xervedo! Mariana conferiu o arco de Robin e avisou que ela, Grilo e João Pequeno também iam à feira, misturados no meio do povo. Clara escondeu numa cesta uns rolos de fita vermelha e um saquinho de farinha. — É para fugir sem briga, se precisar! — cochichou.
+                    Quando Robin vestiu tudo, Grilo caiu na gargalhada: — Nem parece o arqueiro de Xervedo! Mariana conferiu o arco de Robin e avisou que ela, Grilo e João Pequeno também iam à feira, misturados no meio do povo. Clara escondeu numa cesta uns rolos de fita vermelha e um saquinho de farinha. — É para o caso de precisarmos sumir depressa! — cochichou.
 
                     Robin se olhou no espelho de mão e arregalou os olhos. Quem era aquele viajante de barba fofa? Ele ajeitou o chapéu largo e piscou para os amigos. E lá longe, a praça de Nortigão já chamava para o campeonato!`,
                 cena: {
@@ -1598,25 +1928,34 @@
             },
             {
                 capitulo: '🎀 Capítulo 19 • Chuva de Fitas Escarlates', corCapitulo: 'text-rose-700',
-                titulo: 'Uma Fuga Colorida e Sem Briga',
-                texto: `O guarda apontou para o rosto debaixo do chapéu e berrou: — É Robin Hood! Peguem esse homem! O Xerife arregalou os olhos, ficou roxo de raiva e correu para tomar de volta a Flecha de Ouro.
+                titulo: 'Sumiu no Meio da Festa!',
+                texto: `O guarda apontou para o rosto debaixo do chapéu e berrou: — É Robin Hood! Peguem esse homem! Foi como jogar lenha na fogueira! O nome correu a praça de boca em boca: o arqueiro de Xervedo! Só ele mandaria uma flecha até as nuvens! O povo foi à loucura. Pulava, assobiava, jogava chapéus para o alto e corria para abraçar o campeão. — Viva Robin Hood! Viva! Os guardas tentavam passar, mas era como nadar contra a correnteza.
 
-                    Na mesma hora, Clara abriu a cesta! Ela, Mariana, Grilo e João Pequeno jogaram para o alto os rolos de {{FITA|FI • TA|🎀}} vermelha. As fitas compridas voaram, rodopiaram e se enrolaram nos pés e nos braços dos guardas. Dois deles tropeçaram, plaft, e acabaram amarrados um no outro, feito pacote de presente. Só faltou o laço!
+                    Era a hora do plano! Clara abriu a cesta, e o bando jogou para o alto os rolos de {{FITA|FI • TA|🎀}} vermelha. As fitas compridas se desenrolaram por cima das cabeças, e o povo achou que era parte da festa: agarrou as pontas e saiu rodando e dançando. Num instante, os dois guardas estavam enrolados um no outro, feito pacote de presente. Só faltou o laço!
 
-                    Então Grilo abriu o saquinho de {{FARINHA|FA • RI • NHA|🌾}} e assoprou com toda a força: PUF! Uma nuvem branquinha cobriu o Xerife. — Cof, cof, cof! Ele ficou branco dos pés à cabeça, feito boneco de neve de chapéu roxo! A praça inteira caiu na gargalhada.
+                    O Xerife desceu do palanque aos berros: — A flecha do rei! Devolvam a flecha do rei! Grilo abriu o saquinho de {{FARINHA|FA • RI • NHA|🌾}} e assoprou com toda a força: PUF! Uma nuvem branquinha cobriu o Xerife. — Cof, cof, cof! Ele ficou branco dos pés à cabeça, feito boneco de neve de chapéu roxo!
 
-                    Ninguém se machucou: era só fita, farinha e risada. No meio da bagunça, Robin guardou a Flecha de Ouro debaixo do manto e correu com os amigos. Foi uma {{FUGA|FU • GA|💨}} rapidinha até as árvores de Xervedo! Enquanto isso, Clara voltou depressa pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.`,
+                    Quando esfregou os olhos, cadê Robin? A praça tinha virado uma roda enorme de gente dançando, com fitas girando e tambor batucando. Robin tinha guardado a Flecha de Ouro debaixo do manto e trocado de chapéu com um feirante, que piscou para ele. Saiu dançando no meio do povo, junto com Mariana, João Pequeno e Grilo, e foi uma {{FUGA|FU • GA|💨}} de festa até as árvores de Xervedo! Clara voltou de mansinho pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.`,
                 cena: {
-                    real: 'p8-real.webp', emoji: '🎀',
-                    alt: 'Na praça de Nortigão, fitas vermelho-escarlate enrolam dois guardas feito pacote de presente e uma nuvem de farinha deixa o Xerife branco feito boneco de neve enquanto o bando foge rindo',
-                    legendaReal: '🎀 Fitas, Farinha e Risada na Praça!',
-                    camadas: [
-                        { id: 'c-farinha-p8', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 6 }
+                    real: 'p8-festa.webp', emoji: '🎀',
+                    alt: 'Na praça de Nortigão, o povo em festa abraça Robin disfarçado de viajante, que ergue a Flecha de Ouro, enquanto chapéus voam, fitas vermelhas rodopiam no ar, os guardas apontam sem ninguém ligar e o Xerife de roxo grita no palanque; depois, a praça vira uma roda de dança, o Xerife fica branco de farinha, dois guardas acabam embrulhados nas fitas e Robin, de chapéu de palha, some dançando no meio do povo com o bando',
+                    legendaReal: '🎉 A Praça Inteira em Festa!',
+                    precarregar: ['p8-fuga.webp'],
+                    // Gravura dupla (RH2P8, no começo deste script): a festa vira fuga conforme a narração anda.
+                    // Sem cartões: "loucura" → festaPovo, FITA → chuvaFitas, PUF → farinhaPuf (troca de gravura), "cadê" → cadeRobin.
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'LOUCURA' }, acao: 'festaPovo' },
+                        { em: { paragrafo: 2, palavra: 'FITA' }, acao: 'chuvaFitas' },
+                        { em: { paragrafo: 3, palavra: 'PUF' }, acao: 'farinhaPuf' },
+                        { em: { paragrafo: 4, palavra: 'CADÊ' }, acao: 'cadeRobin' }
                     ],
+                    narracaoEtapas: false,
+                    aoReiniciar: () => RH2P8.reiniciar(),
+                    extra: RH2P8.html(),
                     hotspots: [
-                        { x: 32, y: 38, w: 28, h: 36, palavra: 'FITA', emoji: '🎀' },
-                        { x: 14, y: 42, w: 20, h: 38, palavra: 'FARINHA', emoji: '🌾' },
-                        { x: 66, y: 46, w: 26, h: 38, palavra: 'FUGA', emoji: '💨' }
+                        { x: 46, y: 6, w: 40, h: 34, palavra: 'FITA', emoji: '🎀' },
+                        { x: 4, y: 34, w: 22, h: 44, palavra: 'FARINHA', emoji: '🌾' },
+                        { x: 52, y: 52, w: 26, h: 40, palavra: 'FUGA', emoji: '💨' }
                     ]
                 }
             },
@@ -1841,6 +2180,11 @@
             mirarCeu: (api) => RH2P7.mirarCeu(api),                // Robin aponta para o céu (~3,2 s com a câmera)
             soltarCeu: (api, ctx) => RH2P7.soltarCeu(api, ctx),    // a viagem até o centro (~11 s)
             tucCeu: () => RH2P7.tucCeu(),                          // o "TUC!" da narração acerta o passo do impacto
+            // Cap. 19 (Pág. 8): a fuga no meio da festa (RH2P8)
+            festaPovo: (api) => RH2P8.festaPovo(api),              // o povo vai à loucura: chapéus, confete, tremor
+            chuvaFitas: (api) => RH2P8.chuvaFitas(api),            // as fitas vermelhas sobem por cima do povo
+            farinhaPuf: (api) => RH2P8.farinhaPuf(api),            // PUF! a farinha cobre tudo e a gravura vira a da fuga
+            cadeRobin: (api) => RH2P8.cadeRobin(api),              // a câmera procura Robin na dança e segue o bando
             atirarFlecha: (api, ctx) => {
                 const palco = document.getElementById('rh2-p5-palco');
                 const badge = document.getElementById('lens-badge-5');

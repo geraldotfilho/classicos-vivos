@@ -412,9 +412,9 @@
       "id": "p3-s10",
       "pagina": 3,
       "paragrafo": 2,
-      "texto": "— É para fugir sem briga, se precisar! — cochichou.",
-      "fala": "É para fugir sem briga, se precisar! cochichou.",
-      "hash": "e5b264cf77"
+      "texto": "— É para o caso de precisarmos sumir depressa! — cochichou.",
+      "fala": "É para o caso de precisarmos sumir depressa! cochichou.",
+      "hash": "c537b017df"
     },
     {
       "id": "p3-s11",
@@ -1249,9 +1249,9 @@
       "pagina": 8,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 19. Chuva de Fitas Escarlates. Uma Fuga Colorida e Sem Briga",
-      "fala": "Capítulo 19. Chuva de Fitas Escarlates. Uma Fuga Colorida e Sem Briga",
-      "hash": "8ff294f084"
+      "texto": "Capítulo 19. Chuva de Fitas Escarlates. Sumiu no Meio da Festa!",
+      "fala": "Capítulo 19. Chuva de Fitas Escarlates. Sumiu no Meio da Festa!",
+      "hash": "1484332e5d"
     },
     {
       "id": "p8-s1",
@@ -1273,44 +1273,100 @@
       "id": "p8-s3",
       "pagina": 8,
       "paragrafo": 0,
-      "texto": "O Xerife arregalou os olhos, ficou roxo de raiva e correu para tomar de volta a Flecha de Ouro.",
-      "fala": "O Xerife arregalou os olhos, ficou roxo de raiva e correu para tomar de volta a Flecha de Ouro.",
-      "hash": "338c1c4d18"
+      "texto": "Foi como jogar lenha na fogueira!",
+      "fala": "Foi como jogar lenha na fogueira!",
+      "hash": "d2a7deb6ff"
     },
     {
       "id": "p8-s4",
       "pagina": 8,
-      "paragrafo": 1,
-      "texto": "Na mesma hora, Clara abriu a cesta!",
-      "fala": "Na mesma hora, Clara abriu a cesta!",
-      "hash": "9824ec5300"
+      "paragrafo": 0,
+      "texto": "O nome correu a praça de boca em boca: o arqueiro de Xervedo!",
+      "fala": "O nome correu a praça de boca em boca: o arqueiro de Xervedo!",
+      "hash": "2f890f519a"
     },
     {
       "id": "p8-s5",
       "pagina": 8,
-      "paragrafo": 1,
-      "texto": "Ela, Mariana, Grilo e João Pequeno jogaram para o alto os rolos de FITA vermelha.",
-      "fala": "Ela, Mariana, Grilo e João Pequeno jogaram para o alto os rolos de fita vermelha.",
-      "hash": "09cc7c4630"
+      "paragrafo": 0,
+      "texto": "Só ele mandaria uma flecha até as nuvens!",
+      "fala": "Só ele mandaria uma flecha até as nuvens!",
+      "hash": "de85a73dcf"
     },
     {
       "id": "p8-s6",
       "pagina": 8,
-      "paragrafo": 1,
-      "texto": "As fitas compridas voaram, rodopiaram e se enrolaram nos pés e nos braços dos guardas.",
-      "fala": "As fitas compridas voaram, rodopiaram e se enrolaram nos pés e nos braços dos guardas.",
-      "hash": "3bbf6cab6e"
+      "paragrafo": 0,
+      "texto": "O povo foi à loucura.",
+      "fala": "O povo foi à loucura.",
+      "hash": "6f37effa03"
     },
     {
       "id": "p8-s7",
       "pagina": 8,
-      "paragrafo": 1,
-      "texto": "Dois deles tropeçaram, plaft, e acabaram amarrados um no outro, feito pacote de presente.",
-      "fala": "Dois deles tropeçaram, plaft, e acabaram amarrados um no outro, feito pacote de presente.",
-      "hash": "5d1d06ca88"
+      "paragrafo": 0,
+      "texto": "Pulava, assobiava, jogava chapéus para o alto e corria para abraçar o campeão.",
+      "fala": "Pulava, assobiava, jogava chapéus para o alto e corria para abraçar o campeão.",
+      "hash": "88a45711e9"
     },
     {
       "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "— Viva Robin Hood!",
+      "fala": "Viva Robin Hood!",
+      "hash": "98f7a5176c"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Viva!",
+      "fala": "Viva!",
+      "hash": "9b1307e02c"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Os guardas tentavam passar, mas era como nadar contra a correnteza.",
+      "fala": "Os guardas tentavam passar, mas era como nadar contra a correnteza.",
+      "hash": "3a3c26983e"
+    },
+    {
+      "id": "p8-s11",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Era a hora do plano!",
+      "fala": "Era a hora do plano!",
+      "hash": "b61ea69e2c"
+    },
+    {
+      "id": "p8-s12",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Clara abriu a cesta, e o bando jogou para o alto os rolos de FITA vermelha.",
+      "fala": "Clara abriu a cesta, e o bando jogou para o alto os rolos de fita vermelha.",
+      "hash": "1225cf71ee"
+    },
+    {
+      "id": "p8-s13",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "As fitas compridas se desenrolaram por cima das cabeças, e o povo achou que era parte da festa: agarrou as pontas e saiu rodando e dançando.",
+      "fala": "As fitas compridas se desenrolaram por cima das cabeças, e o povo achou que era parte da festa: agarrou as pontas e saiu rodando e dançando.",
+      "hash": "5087afde53"
+    },
+    {
+      "id": "p8-s14",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Num instante, os dois guardas estavam enrolados um no outro, feito pacote de presente.",
+      "fala": "Num instante, os dois guardas estavam enrolados um no outro, feito pacote de presente.",
+      "hash": "6f8f7b5ffc"
+    },
+    {
+      "id": "p8-s15",
       "pagina": 8,
       "paragrafo": 1,
       "texto": "Só faltou o laço!",
@@ -1318,15 +1374,31 @@
       "hash": "5267ca1fac"
     },
     {
-      "id": "p8-s9",
+      "id": "p8-s16",
       "pagina": 8,
       "paragrafo": 2,
-      "texto": "Então Grilo abriu o saquinho de FARINHA e assoprou com toda a força: PUF!",
-      "fala": "Então Grilo abriu o saquinho de farinha e assoprou com toda a força: PUF!",
-      "hash": "940674062a"
+      "texto": "O Xerife desceu do palanque aos berros: — A flecha do rei!",
+      "fala": "O Xerife desceu do palanque aos berros: A flecha do rei!",
+      "hash": "a1bde758f9"
     },
     {
-      "id": "p8-s10",
+      "id": "p8-s17",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Devolvam a flecha do rei!",
+      "fala": "Devolvam a flecha do rei!",
+      "hash": "c8b19b4e8f"
+    },
+    {
+      "id": "p8-s18",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Grilo abriu o saquinho de FARINHA e assoprou com toda a força: PUF!",
+      "fala": "Grilo abriu o saquinho de farinha e assoprou com toda a força: PUF!",
+      "hash": "fd8c851748"
+    },
+    {
+      "id": "p8-s19",
       "pagina": 8,
       "paragrafo": 2,
       "texto": "Uma nuvem branquinha cobriu o Xerife.",
@@ -1334,7 +1406,7 @@
       "hash": "87107b0bd8"
     },
     {
-      "id": "p8-s11",
+      "id": "p8-s20",
       "pagina": 8,
       "paragrafo": 2,
       "texto": "— Cof, cof, cof!",
@@ -1342,7 +1414,7 @@
       "hash": "738acfd4c5"
     },
     {
-      "id": "p8-s12",
+      "id": "p8-s21",
       "pagina": 8,
       "paragrafo": 2,
       "texto": "Ele ficou branco dos pés à cabeça, feito boneco de neve de chapéu roxo!",
@@ -1350,44 +1422,44 @@
       "hash": "55cb87264e"
     },
     {
-      "id": "p8-s13",
-      "pagina": 8,
-      "paragrafo": 2,
-      "texto": "A praça inteira caiu na gargalhada.",
-      "fala": "A praça inteira caiu na gargalhada.",
-      "hash": "bf7c9ca409"
-    },
-    {
-      "id": "p8-s14",
+      "id": "p8-s22",
       "pagina": 8,
       "paragrafo": 3,
-      "texto": "Ninguém se machucou: era só fita, farinha e risada.",
-      "fala": "Ninguém se machucou: era só fita, farinha e risada.",
-      "hash": "625d43ec40"
+      "texto": "Quando esfregou os olhos, cadê Robin?",
+      "fala": "Quando esfregou os olhos, cadê Robin?",
+      "hash": "ff5c189c8e"
     },
     {
-      "id": "p8-s15",
+      "id": "p8-s23",
       "pagina": 8,
       "paragrafo": 3,
-      "texto": "No meio da bagunça, Robin guardou a Flecha de Ouro debaixo do manto e correu com os amigos.",
-      "fala": "No meio da bagunça, Robin guardou a Flecha de Ouro debaixo do manto e correu com os amigos.",
-      "hash": "6440f59d44"
+      "texto": "A praça tinha virado uma roda enorme de gente dançando, com fitas girando e tambor batucando.",
+      "fala": "A praça tinha virado uma roda enorme de gente dançando, com fitas girando e tambor batucando.",
+      "hash": "792bb3f0ca"
     },
     {
-      "id": "p8-s16",
+      "id": "p8-s24",
       "pagina": 8,
       "paragrafo": 3,
-      "texto": "Foi uma FUGA rapidinha até as árvores de Xervedo!",
-      "fala": "Foi uma fuga rapidinha até as árvores de Xervedo!",
-      "hash": "8494109895"
+      "texto": "Robin tinha guardado a Flecha de Ouro debaixo do manto e trocado de chapéu com um feirante, que piscou para ele.",
+      "fala": "Robin tinha guardado a Flecha de Ouro debaixo do manto e trocado de chapéu com um feirante, que piscou para ele.",
+      "hash": "be22cc7f02"
     },
     {
-      "id": "p8-s17",
+      "id": "p8-s25",
       "pagina": 8,
       "paragrafo": 3,
-      "texto": "Enquanto isso, Clara voltou depressa pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.",
-      "fala": "Enquanto isso, Clara voltou depressa pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.",
-      "hash": "983903b83f"
+      "texto": "Saiu dançando no meio do povo, junto com Mariana, João Pequeno e Grilo, e foi uma FUGA de festa até as árvores de Xervedo!",
+      "fala": "Saiu dançando no meio do povo, junto com Mariana, João Pequeno e Grilo, e foi uma fuga de festa até as árvores de Xervedo!",
+      "hash": "75c897d23d"
+    },
+    {
+      "id": "p8-s26",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Clara voltou de mansinho pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.",
+      "fala": "Clara voltou de mansinho pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.",
+      "hash": "0355b3a5a9"
     },
     {
       "id": "p9-s0",
