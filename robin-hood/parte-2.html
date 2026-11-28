@@ -96,7 +96,7 @@
             animation: rh2Flamula 2.4s ease-in-out infinite;
         }
 
-        /* Cap. 16 (Pág. 5): câmera panorâmica interativa + flecha em voo que crava coladinha na do capitão (EMPATE) */
+        /* Cap. 16 (Pág. 5): câmera panorâmica interativa + flecha em voo + partição em V no alvo */
         #drop-zone-5 .scene-img { opacity: 0; }
         .rh2-p5-palco {
             position: absolute; inset: 0; overflow: hidden; z-index: 6; pointer-events: none;
@@ -120,11 +120,18 @@
         .rh2-p5-svg {
             position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
         }
-        /* Flecha do capitão já fincada no centro do alvo: no impacto, as duas tremem juntinhas (empate, Issue #80) */
-        .rh2-cap-cima, .rh2-cap-baixo { transform-origin: 1169px 446px; }
-        .rh2-p5-palco.impacto .rh2-cap-cima,
-        .rh2-p5-palco.impacto .rh2-cap-baixo { animation: rh2FlechaTreme 0.5s ease-out; }
-        /* Flecha de Robin voando do arco (495, 407) até o centro do alvo, 9 px acima da do capitão (1169, 437) */
+        /* Flecha do capitão já fincada no centro do alvo (parte-se em V no impacto!) */
+        .rh2-cap-cima, .rh2-cap-baixo {
+            transform-origin: 1169px 446px;
+            transition: transform 0.36s cubic-bezier(0.22, 1.45, 0.36, 1);
+        }
+        .rh2-p5-palco.impacto .rh2-cap-cima {
+            transform: rotate(-25deg) translate(-12px, -9px);
+        }
+        .rh2-p5-palco.impacto .rh2-cap-baixo {
+            transform: rotate(25deg) translate(-12px, 9px);
+        }
+        /* Flecha de Robin voando do arco (495, 407) até o centro do alvo (1169, 446) */
         .rh2-flecha-robin {
             opacity: 0;
             transform-origin: 1169px 446px;
@@ -142,10 +149,10 @@
         .rh2-p5-palco.disparou .rh2-rastro {
             animation: rh2RastroVoo 1.22s ease-out forwards;
         }
-        /* Brilho do TOC! + lascas de palha no centro do alvo */
+        /* Explosão CRAC! + lascas douradas no centro do alvo */
         .rh2-crac {
             opacity: 0;
-            transform-origin: 1169px 441px;
+            transform-origin: 1169px 446px;
             transform: scale(0.2);
         }
         .rh2-p5-palco.impacto .rh2-crac {
@@ -162,11 +169,6 @@
             45%  { opacity: 1; transform: translate3d(-330px, -68px, 0) rotate(0deg); }
             96%  { opacity: 1; transform: translate3d(-6px, -2px, 0) rotate(2deg); }
             100% { opacity: 1; transform: translate3d(0px, 0px, 0) rotate(0deg); }
-        }
-        @keyframes rh2FlechaTreme {
-            0%, 100% { transform: rotate(0deg); }
-            30% { transform: rotate(-2.5deg); }
-            65% { transform: rotate(1.5deg); }
         }
         @keyframes rh2RastroVoo {
             0%   { opacity: 0; stroke-dashoffset: 220; }
@@ -239,8 +241,6 @@
             .rh2-flecha-robin,
             .rh2-rastro,
             .rh2-crac,
-            .rh2-cap-cima,
-            .rh2-cap-baixo,
             .rh2-p6-estouro.pop {
                 animation: none !important;
                 transition: none !important;
@@ -681,27 +681,27 @@
                 }
             },
             {
-                capitulo: '🎯 Capítulo 16 • Duas Flechas no Meio do Alvo', corCapitulo: 'text-amber-700',
-                titulo: 'Um Empate de Cair o Queixo',
+                capitulo: '🎯 Capítulo 16 • A Flecha que Partiu a Flecha', corCapitulo: 'text-amber-700',
+                titulo: 'Um Tiro de Cair o Queixo',
                 comandoAtividade: 'Ajude Robin a fazer o tiro mais difícil do campeonato! Toque no cartão para soltar a flecha!',
                 texto: `A {{DISPUTA|DIS • PU • TA|🏆}} começou! Uma arqueira da vila soltou a flecha, fiuuu, e acertou pertinho do centro. Depois, o capitão dos guardas acertou no meio do alvo. Lá no palanque, o Xerife estufou o peito feito um pombo. Ninguém ia vencer o guarda dele!
 
-                    Chegou a vez do viajante de manto marrom. Robin puxou a {{CORDA|COR • DA|🪢}} do arco. Nessa hora, a barba de lã fez cócegas no nariz dele. Aaa… aaa… lá vinha um espirro! A barba fofa subia e descia. Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar. Ufa! O espirro voltou para dentro. Ele respirou fundo e mirou firme.
+                    Chegou a vez do viajante de manto marrom. Robin puxou a {{CORDA|COR • DA|🪢}} do arco. Nessa hora, a barba de lã fez cócegas no nariz dele! — Aaa… aaa… A barba fofa subia e descia. Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar. Ufa! O espirro voltou para dentro. Ele respirou fundo e mirou firme.
 
-                    ZUP! A flecha voou reta e, TOC, cravou no meio do alvo, coladinha na flecha do capitão! Por um segundinho, a praça ficou muda. Então explodiu em palmas e assobios! O juiz do campeonato correu até o alvo, olhou bem de perto e coçou a cabeça. As duas flechas estavam no centro, juntinhas feito irmãs gêmeas.
+                    ZUP! A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio! Depois, fincou no coração do alvo. Por um segundinho, a praça ficou muda. Então explodiu em {{PALMAS|PAL • MAS|👏}}, assobios e gritos de espanto!
 
-                    O juiz rufou o tambor, tum, tum, tum, e anunciou: era um {{EMPATE|EM • PA • TE|⚖️}}! Ia ter desempate, e de mais longe ainda! O Xerife esfregou as mãos, todo confiante. Os guardas pegaram o alvo de palha e foram carregando, carregando, até o fim da praça. Robin ajeitou o chapéu largo e coçou a barba de lã. Agora, sim, ia ser difícil!`,
+                    O juiz do campeonato correu até o alvo e olhou bem de perto. Uma flecha dentro da outra, as duas bem no meio! Ele rufou o tambor, tum, tum, tum, e anunciou: — Empate! Vai ter desempate, e de mais longe ainda! E os guardas foram carregando o alvo de palha até o fim da praça.`,
                 cena: {
                     real: 'p5-panoramico.webp', emoji: '🎯',
-                    alt: 'Na praça panorâmica de Nortigão, Robin disfarçado mira à esquerda enquanto a plateia diversa e o Xerife acompanham o voo da flecha até cravar no centro do alvo de palha, coladinha na flecha do capitão: empate',
+                    alt: 'Na praça panorâmica de Nortigão, Robin disfarçado mira à esquerda enquanto a plateia diversa e o Xerife acompanham o voo da flecha até partir a flecha do capitão no centro do alvo de palha à direita',
                     legendaReal: '🎯 Robin Mira no Alvo... Toque em ATIRAR!',
                     extra: `<div id="rh2-p5-palco" class="rh2-p5-palco" aria-hidden="true">
                         <div class="rh2-p5-mundo">
                             <img src="./imagens/parte-2/p5-panoramico.webp" alt="" draggable="false" />
                             <svg class="rh2-p5-svg" viewBox="0 0 1376 768" xmlns="http://www.w3.org/2000/svg">
                                 <!-- Rastro suave de vento da flecha em voo -->
-                                <path class="rh2-rastro" d="M495 407 Q830 366 1169 437" fill="none" stroke="#FFF7D6" stroke-width="5" stroke-linecap="round" />
-                                <!-- Flecha do capitão (já fincada no centro dourado 1169,446) -->
+                                <path class="rh2-rastro" d="M495 407 Q830 375 1169 446" fill="none" stroke="#FFF7D6" stroke-width="5" stroke-linecap="round" />
+                                <!-- Flecha do capitão (já fincada no centro dourado 1169,446; parte-se em V no impacto!) -->
                                 <g class="rh2-cap-cima">
                                     <polygon points="1044,441 1169,442 1169,446 1044,446" fill="#B89B72"/>
                                     <polygon points="1032,431 1068,442 1054,445 1026,437" fill="#64748B"/>
@@ -712,8 +712,8 @@
                                     <polygon points="1032,461 1068,450 1054,447 1026,455" fill="#475569"/>
                                     <polygon points="1050,460 1078,450 1068,448 1044,456" fill="#64748B"/>
                                 </g>
-                                <!-- Flecha de Robin (dispara do arco e crava coladinha logo acima da do capitão: empate!) -->
-                                <g transform="translate(0 -9)"><g class="rh2-flecha-robin">
+                                <!-- Flecha de Robin (dispara do arco até cravar bem no meio das duas metades!) -->
+                                <g class="rh2-flecha-robin">
                                     <rect x="1032" y="443" width="128" height="6" rx="2.5" fill="#9A5B2C"/>
                                     <rect x="1032" y="443" width="128" height="2.5" rx="1" fill="#C47D44"/>
                                     <polygon points="1156,439 1173,446 1156,453" fill="#D97706"/>
@@ -721,10 +721,10 @@
                                     <polygon points="1018,459 1052,449 1038,446 1012,453" fill="#B91C1C"/>
                                     <polygon points="1036,434 1062,443 1050,445 1030,438" fill="#F59E0B"/>
                                     <polygon points="1036,458 1062,449 1050,447 1030,454" fill="#D97706"/>
-                                </g></g>
-                                <!-- Efeito TOC! (brilho dourado + lascas de palha no ponto de impacto, entre as duas flechas) -->
-                                <g class="rh2-crac" transform="translate(0 -5)">
-                                    <polygon points="1169,412 1176,434 1199,428 1183,446 1199,464 1176,458 1169,480 1162,458 1139,464 1155,446 1139,428 1162,434" fill="#FDE047" opacity="0.92"/>
+                                </g>
+                                <!-- Efeito CRAC! (brilho dourado + lascas de madeira no ponto de impacto 1169,446) -->
+                                <g class="rh2-crac">
+                                    <polygon points="1169,398 1179,430 1212,422 1188,446 1212,470 1179,462 1169,494 1159,462 1126,470 1150,446 1126,422 1159,430" fill="#FDE047" opacity="0.92"/>
                                     <polygon points="1132,412 1146,420 1138,426" fill="#C47D44"/>
                                     <polygon points="1130,478 1145,470 1138,464" fill="#A16227"/>
                                     <polygon points="1195,416 1208,408 1202,422" fill="#F59E0B"/>
@@ -752,7 +752,7 @@
                     hotspots: [
                         { x: 14, y: 38, w: 22, h: 46, palavra: 'CORDA', emoji: '🪢' },
                         { x: 42, y: 36, w: 22, h: 42, palavra: 'DISPUTA', emoji: '🏆' },
-                        { x: 74, y: 42, w: 22, h: 44, palavra: 'EMPATE', emoji: '⚖️' }
+                        { x: 74, y: 42, w: 22, h: 44, palavra: 'PALMAS', emoji: '👏' }
                     ]
                 }
             },
@@ -1090,10 +1090,10 @@
                         palco.classList.add('impacto');
                         palco.dataset.voando = '0';
                         if (api.som) api.som('fanfare');
-                        if (badge) badge.textContent = 'TOC! Coladinha na Flecha do Capitão: Empate!';
+                        if (badge) badge.textContent = 'CRAC! A Flecha Partida Bem no Coração do Alvo!';
                         if (api.faiscas) {
                             const rect = palco.getBoundingClientRect();
-                            api.faiscas(rect.left + rect.width * 0.76, rect.top + rect.height * 0.49);
+                            api.faiscas(rect.left + rect.width * 0.76, rect.top + rect.height * 0.50);
                         }
                         if (ctx && ctx.card) {
                             ctx.card.classList.remove('card-used', 'opacity-40', 'pointer-events-none');

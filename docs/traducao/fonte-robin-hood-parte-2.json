@@ -84,10 +84,10 @@
     },
     {
       "indice": 5,
-      "hash": "642188b502",
-      "capitulo": "🎯 Capítulo 16 • Duas Flechas no Meio do Alvo",
-      "titulo": "Um Empate de Cair o Queixo",
-      "texto": "A {{DISPUTA|DIS • PU • TA|🏆}} começou! Uma arqueira da vila soltou a flecha, fiuuu, e acertou pertinho do centro. Depois, o capitão dos guardas acertou no meio do alvo. Lá no palanque, o Xerife estufou o peito feito um pombo. Ninguém ia vencer o guarda dele!\n\nChegou a vez do viajante de manto marrom. Robin puxou a {{CORDA|COR • DA|🪢}} do arco. Nessa hora, a barba de lã fez cócegas no nariz dele. Aaa… aaa… lá vinha um espirro! A barba fofa subia e descia. Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar. Ufa! O espirro voltou para dentro. Ele respirou fundo e mirou firme.\n\nZUP! A flecha voou reta e, TOC, cravou no meio do alvo, coladinha na flecha do capitão! Por um segundinho, a praça ficou muda. Então explodiu em palmas e assobios! O juiz do campeonato correu até o alvo, olhou bem de perto e coçou a cabeça. As duas flechas estavam no centro, juntinhas feito irmãs gêmeas.\n\nO juiz rufou o tambor, tum, tum, tum, e anunciou: era um {{EMPATE|EM • PA • TE|⚖️}}! Ia ter desempate, e de mais longe ainda! O Xerife esfregou as mãos, todo confiante. Os guardas pegaram o alvo de palha e foram carregando, carregando, até o fim da praça. Robin ajeitou o chapéu largo e coçou a barba de lã. Agora, sim, ia ser difícil!"
+      "hash": "9bb53e5952",
+      "capitulo": "🎯 Capítulo 16 • A Flecha que Partiu a Flecha",
+      "titulo": "Um Tiro de Cair o Queixo",
+      "texto": "A {{DISPUTA|DIS • PU • TA|🏆}} começou! Uma arqueira da vila soltou a flecha, fiuuu, e acertou pertinho do centro. Depois, o capitão dos guardas acertou no meio do alvo. Lá no palanque, o Xerife estufou o peito feito um pombo. Ninguém ia vencer o guarda dele!\n\nChegou a vez do viajante de manto marrom. Robin puxou a {{CORDA|COR • DA|🪢}} do arco. Nessa hora, a barba de lã fez cócegas no nariz dele! — Aaa… aaa… A barba fofa subia e descia. Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar. Ufa! O espirro voltou para dentro. Ele respirou fundo e mirou firme.\n\nZUP! A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio! Depois, fincou no coração do alvo. Por um segundinho, a praça ficou muda. Então explodiu em {{PALMAS|PAL • MAS|👏}}, assobios e gritos de espanto!\n\nO juiz do campeonato correu até o alvo e olhou bem de perto. Uma flecha dentro da outra, as duas bem no meio! Ele rufou o tambor, tum, tum, tum, e anunciou: — Empate! Vai ter desempate, e de mais longe ainda! E os guardas foram carregando o alvo de palha até o fim da praça."
     },
     {
       "indice": 6,
@@ -411,7 +411,7 @@
       ]
     },
     {
-      "texto": "Na praça panorâmica de Nortigão, Robin disfarçado mira à esquerda enquanto a plateia diversa e o Xerife acompanham o voo da flecha até cravar no centro do alvo de palha, coladinha na flecha do capitão: empate",
+      "texto": "Na praça panorâmica de Nortigão, Robin disfarçado mira à esquerda enquanto a plateia diversa e o Xerife acompanham o voo da flecha até partir a flecha do capitão no centro do alvo de palha à direita",
       "onde": [
         "página 5: descrição da ilustração (leitor de tela)"
       ]
@@ -442,7 +442,7 @@
       ]
     },
     {
-      "texto": "EMPATE",
+      "texto": "PALMAS",
       "onde": [
         "página 5: dica ao passar o dedo na cena"
       ]
