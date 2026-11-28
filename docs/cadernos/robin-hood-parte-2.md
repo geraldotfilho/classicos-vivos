@@ -15,6 +15,7 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 | 6 Narração (pt) — P1 e P2 | ✅ **14/14 págs. + 39/39 palavras + falas gravadas (0 rajadas, `vozes.js` ativo)** · escuta em `qa-robin-hood-parte-2.md` | 2026-11-27 | `main` | US$ 0,18 |
 | Revisões do autor #80 e #81 (empate + Cap. 17 novo, sincronia com a narração) | ✅ texto, arte (panorâmica 4:1), animação e motor (`narracaoAcoes`); 🛑 **a Parte 2 inteira precisa ser regravada** (§4.5) | 2026-11-28 | branch do subagente | US$ 0,2062 (arte) |
 | O triunfo de Robin (Cap. 17 reescrito: segredo do Xerife, trapaça e barreira; Cap. 18 novo: a flecha que foi às nuvens) | 🟡 texto final, atividade e mapa de ações/narração no §5; animação com o artista; integração com o coordenador | 2026-11-28 | branch do escritor | US$ 0,00 |
+| A fuga no meio da festa (Cap. 19 reescrito, gravura dupla p8-festa → p8-fuga com animação conduzida pela narração) | ✅ texto, arte (API autorizada pelo humano), animação; 🛑 regravar as págs. 3 e 8 junto com a P2 inteira | 2026-11-28 | `main` | US$ 0,1396 (arte) |
 
 ---
 
@@ -29,7 +30,7 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 | 4 | 15 | **A Praça das Bandeiras** | Feira e plateia plurais em Nortigão (mulheres arqueiras na fila, feirantes diversas); o Xerife exibe a Flecha de Ouro e vigia qualquer pano verde | Cuidado de diversidade na multidão |
 | 5 | 16 | **A Flecha que Partiu a Flecha** | Disputa no alvo: o capitão acerta o meio, a flecha de Robin parte a dele ao meio (**empate**: uma flecha dentro da outra); o juiz anuncia o desempate de mais longe | Clímax do torneio (1); flecha disparada pela narração no "ZUP!" |
 | 6 | 17 | **O Desempate de Mais Longe** *(novo, Issues #80 e #81)* | O alvo vai para o fim da praça; o capitão acerta pertinho; o Xerife: "Daquela distância, é impossível fazer melhor!"; Robin acerta o centro e recebe a Flecha de Ouro; a aba do chapéu sobe e um guarda arregala os olhos | **Atividade** (`ordem`: PUXA, MIRA, SOLTA) + panorâmica com câmera que acompanha a flecha |
-| 7 | 18 | **Chuva de Fitas Escarlates** | Um guarda reconhece o arco de Robin e grita; Clara, Mariana, João Pequeno e Grilo jogam rolos de fitas vermelho-escarlate e farinha para fugir sem violência | Fuga em equipe |
+| 8 | 19 | **Chuva de Fitas Escarlates** · *Sumiu no Meio da Festa!* | Um guarda reconhece Robin e grita o nome dele, e o povo, que já tinha ido à loucura com o tiro às nuvens, vai ao delírio com o arqueiro de Xervedo; o bando joga as fitas vermelhas, o povo acha que é festa e dança com elas, Grilo assopra a farinha no Xerife, e Robin troca de chapéu com um feirante e some dançando no meio do povo (§6) | Fuga em equipe; gravura dupla conduzida pela narração |
 | 8 | 19 | **A Cor que Entregou a Oficina** | Na praça, o Xerife pisa furioso nas fitas vermelho-escarlate — só existe uma tintureira em Nortigão que faz aquela cor! Ele manda prender Clara em segredo numa torre afastada | Causalidade lógica |
 | 9 | 20 | **A Oficina Vazia** | Mariana e Grilo voltam à oficina e a encontram revirada, com um tacho de tinta tombado e vizinhos assustados sem saber para onde os guardas levaram Clara | Início do mistério |
 | 10 | 21 | **Os Sinais no Caminho** | Mariana e Grilo usam o **olhar de perito** para investigar o que aconteceu e o paradeiro de Clara (pegadas com tinta vermelha, fios escarlates deixados de propósito por Clara até a Torre Velha) | **Atividade 2** (`ordem` + gravuras progressivas) |
@@ -189,3 +190,32 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 - **🔄 Recomeçar** (`aoReiniciar`): pág. 6 volta sem barreira e sem a flecha do capitão; pág. 7 volta com Robin mirando na horizontal, a câmera no começo e a festa apagada (também no meio do voo).
 - **Pontos para o autor olhar no tablet**: a barreira subindo como pop-up; a variante de Robin mirando para o céu (a troca de pose); a flecha sumindo na nuvem e voltando brilhando; o tempo do voo com a narração quando ela for gravada.
 - **Textos provisórios a trocar** (marcados `// TEXTO PROVISÓRIO` em `robin-hood/parte-2.html`): título e texto dos Caps. 17 e 18. O Cap. 17 precisa de "fiuuu" no 3º parágrafo e de BARREIRA no 4º; o Cap. 18, de PUXOU e CÉU no 1º e de ZUP e TUC no 2º (`narracaoAcoes`). As palavras-chave provisórias (BARREIRA no 17; CÉU, SOL, CENTRO no 18) e os hotspots acompanham o texto final.
+
+---
+
+## 6. A fuga no meio da festa (Cap. 19, pág. 8; pedido do humano em 2026-11-28)
+
+**Pedido**: o capítulo da fuga insistia em dizer que ninguém se machucou e que não houve violência; isso não deve ser dito, só acontecer. O foco é uma fuga divertida que feche o campeonato da Flecha de Ouro com chave de ouro, usando a **euforia da multidão** (o povo vai à loucura com o feito do arqueiro de Xervedo) para o bando se misturar ao povo e sumir, com o material que já levavam (fitas e farinha). Gravura **dupla**, que progride de uma para a outra conforme a fuga anda, com animações. API de imagens autorizada para essa gravura.
+
+### 6.1 Texto
+- Título: **"Sumiu no Meio da Festa!"** (era "Uma Fuga Colorida e Sem Briga"). Capítulo e palavras-chave mantidos: **FITA**, **FARINHA**, **FUGA** (já gravadas).
+- O grito do guarda ("É Robin Hood!") vira lenha na fogueira: o nome corre a praça, o povo vai à loucura com o arqueiro de Xervedo ("Viva Robin Hood!") e os guardas nadam contra a correnteza. As fitas sobem por cima das cabeças, o povo acha que é parte da festa e dança com elas, e os guardas acabam embrulhados. O Xerife desce gritando pela flecha do rei (costura com o segredo do Cap. 17) e leva o PUF de farinha. "Quando esfregou os olhos, cadê Robin?": a praça virou uma roda de dança, Robin trocou de chapéu com um feirante (que piscou: o povo está do lado dele) e saiu dançando com o bando, uma "fuga de festa" até as árvores. Clara volta de mansinho à oficina (o gancho do Cap. 20 continua igual).
+- Saíram "Ninguém se machucou: era só fita, farinha e risada" e o "Sem Briga" do título. No Cap. 14, a fala de Clara "É para fugir sem briga, se precisar!" virou "É para o caso de precisarmos sumir depressa!".
+- Roteiro de vozes: guarda em `p8-s1`/`p8-s2`; Xerife em `p8-s16`/`p8-s17` ("A flecha do rei! Devolvam a flecha do rei!"). "Viva Robin Hood! Viva!" e "Cof, cof, cof!" ficam com a narradora (`TODO-NARRACAO.md` §11).
+
+### 6.2 Arte (API, Batch, `tools/arte/robin-hood-parte-2-fuga.mjs`, US$ 0,1396)
+- Duas edições da antiga `p8-real` (mesma praça e câmera), 2 variantes cada. Escolhidas: `p8-festa.webp` (a "b": o povo abraça Robin, que ergue a Flecha de Ouro, os dois guardas apontam e ninguém liga, o Xerife grita de braços erguidos, fitas e chapéus no ar) e `p8-fuga.webp` (a "b": o Xerife branco de farinha, os guardas embrulhados nas fitas junto da casa da esquerda, a praça numa roda de dança com tambor e flauta, Robin de chapéu de palha dançando no meio, um feirante com o chapéu largo de pena vermelha, Clara saindo pela direita com a cesta). A `p8-real.webp` saiu (está no histórico do Git), e com ela a camada `c-farinha-p8`.
+
+### 6.3 Animação (`RH2P8`, mundo 1376 × 768 com a câmera `RH2Camera`; sem cartões, a narração conduz)
+| Gatilho (`narracaoAcoes`) | Ação | O que acontece |
+| :--- | :--- | :--- |
+| ¶1 "loucura" | `festaPovo` | chapéus de papel jogados para o alto (2 vezes), confete, "uêêê" do povo e tambor sintetizados, a câmera dá um pulinho para perto de Robin com tremor e faíscas e volta |
+| ¶2 FITA | `chuvaFitas` | quatro fitas vermelhas saem das mãos do bando, sobem até o céu, enrolam um cacho e ficam ondulando |
+| ¶3 PUF | `farinhaPuf` | a câmera vai ao Xerife, a nuvem de farinha estoura e cobre a cena inteira de branco; quando baixa, a gravura já é a da fuga (névoa de farinha ao redor do Xerife, confete caindo sem parar) |
+| ¶4 "cadê" | `cadeRobin` | um holofote procura no meio da dança (~5,8 s), acha Robin de chapéu de palha (anel dourado girando, fanfarra: "Achou!") e a câmera segue o bando até o carvalho e abre de novo |
+
+- 🔄 Recomeçar (`aoReiniciar`) volta à festa. `prefers-reduced-motion`: sem viagem nem chapéus; o PUF troca a gravura na hora e o "cadê" mostra o anel parado.
+- Testado no Chromium (paisagem e retrato, com e sem movimento reduzido), sem erros. Pontos para o autor olhar no tablet: a troca pela nuvem de farinha e o tempo do "cadê Robin?" com a narração (na voz do aparelho até a regravação).
+
+### 6.4 🛑 Pendências
+- As gravações das **págs. 3 e 8** saíram (o texto mudou); leem na voz do aparelho até a regravação da Parte 2 inteira (§4.5).

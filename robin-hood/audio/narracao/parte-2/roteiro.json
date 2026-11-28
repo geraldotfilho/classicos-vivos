@@ -35,7 +35,7 @@
     ["GRILO", "Nem parece o arqueiro de Xervedo!"]
   ],
   "p3-s10": [
-    ["CLARA", "É para fugir sem briga, se precisar!"],
+    ["CLARA", "É para o caso de precisarmos sumir depressa!"],
     ["NARRADORA", "cochichou."]
   ],
   "p6-s9": [
@@ -53,8 +53,12 @@
   "p8-s2": [
     ["GUARDA_PRACA", "Peguem esse homem!"]
   ],
-  "p8-s11": [
-    ["XERIFE", "Cof, cof, cof!"]
+  "p8-s16": [
+    ["NARRADORA", "O Xerife desceu do palanque aos berros:"],
+    ["XERIFE", "A flecha do rei!"]
+  ],
+  "p8-s17": [
+    ["XERIFE", "Devolvam a flecha do rei!"]
   ],
   "p9-s7": [
     ["XERIFE", "Aha!"]
