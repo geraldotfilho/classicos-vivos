@@ -14,6 +14,7 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 | Publicação (estante principal, PT) | ✅ **publicada na prateleira principal** (`index.html`, link P1→P2) | 2026-11-27 | `0f794fb` | — |
 | 6 Narração (pt) — P1 e P2 | ✅ **14/14 págs. + 39/39 palavras + falas gravadas (0 rajadas, `vozes.js` ativo)** · escuta em `qa-robin-hood-parte-2.md` | 2026-11-27 | `main` | US$ 0,18 |
 | Revisões do autor #80 e #81 (empate + Cap. 17 novo, sincronia com a narração) | ✅ texto, arte (panorâmica 4:1), animação e motor (`narracaoAcoes`); 🛑 **a Parte 2 inteira precisa ser regravada** (§4.5) | 2026-11-28 | branch do subagente | US$ 0,2062 (arte) |
+| O triunfo de Robin (Cap. 17 reescrito: segredo do Xerife, trapaça e barreira; Cap. 18 novo: a flecha que foi às nuvens) | 🟡 texto final, atividade e mapa de ações/narração no §5; animação com o artista; integração com o coordenador | 2026-11-28 | branch do escritor | US$ 0,00 |
 
 ---
 
@@ -93,3 +94,76 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 ### 4.5 🛑 Pendências
 - **Regravar a Parte 2 inteira** (com autorização da API): as págs. 5 e 6 estão na voz do aparelho; as 7 a 14 tocam a gravação certa, mas o título falado diz o capítulo **antigo** (a pág. 7 diz "Capítulo 17"…), e há fins de página cortados pelo gate antigo (`TODO-NARRACAO.md` §10). O `conferir-narracao` mostra 5/15 páginas em dia e 4 palavras novas (EMPATE, DISTÂNCIA, VENTO, CENTRO) sem gravação: é o esperado. Na regravação, passar "Cof, cof, cof!" (`p7-s11`) e "Atchinf!" (`p12-s4`) para a narradora (`TODO-NARRACAO.md` §11). Falas novas das atividades (comando da pág. 6, PUXA/MIRA/SOLTA) também saem na voz do aparelho.
 - O autor confere no tablet: o empate, a viagem da flecha, o tempo do disparo na narração e o juiz ao lado do alvo.
+
+---
+
+## 5. O triunfo de Robin: a barreira e a flecha que foi às nuvens (2026-11-28)
+
+**Pedido do humano** (combinado com o coordenador no mesmo dia, depois do §4): o triunfo de Robin na disputa pela Flecha de Ouro é um dos pontos altos da saga. É aqui que ele se consagra como arqueiro extraordinário, para o leitor e para a vila, e o texto e a animação têm de impressionar. O desempate passa a ocupar **duas páginas**:
+- **Cap. 17 (pág. 6), reescrito**: o alvo bem longe (como já estava); o **segredo do Xerife** (a Flecha de Ouro é **do rei**, emprestada sem avisar, e ele pode até deixar de ser xerife se ela se perder), que resolve **trapacear**; o tiro do capitão **no amarelo**, perto mas não no meio exato; na vez de Robin, uma **barreira bem alta** no meio da praça, com uma desculpa esfarrapada. Termina em suspense: Robin olha para o céu.
+- **Cap. 18 (pág. 7), novo**: Robin mira **para o céu**; a flecha sobe entre as nuvens, perto do sol, desce por cima da barreira e crava **no meio do alvo**; espanto geral; o Xerife entrega a Flecha de Ouro a contragosto; e o final que fechava o Cap. 17 (reverência, aba do chapéu, guarda que arregala os olhos), que emenda com "O guarda apontou para o rosto debaixo do chapéu e berrou…".
+- Os capítulos seguintes andam um número (Chuva de Fitas Escarlates vira o 19…), e as páginas 7–14 viram 8–15. A Parte 2 passa a ter **16 páginas** (capa + Caps. 12–26), e a Parte 3 começa no Cap. 27. A escaleta do §1, o cabeçalho deste caderno e a renumeração de imagens e narração ficam com a integração do coordenador.
+- Arco que nasce daqui: a **Flecha do Rei** e o valor da prova ([`PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) §3.1).
+
+### 5.1 Texto final
+
+**Pág. 6 · `🏹 Capítulo 17 • O Desempate de Mais Longe` · "Uma Trapaça no Meio da Praça"** (sem atividade)
+
+> Lá no fim da praça, os guardas fincaram o alvo no chão. Era tão longe que a bolinha amarela do meio parecia um botãozinho de camisa! Que {{DISTÂNCIA|DIS • TÂN • CI • A|📏}}! As crianças subiram nos ombros dos pais para enxergar, e as bandeirinhas dançavam lá no alto.
+>
+> No palanque, o Xerife roía as unhas. O campeonato era uma armadilha para pegar Robin Hood, e nada de aparecer roupa verde! E tinha mais: a Flecha de Ouro nem era dele. Era do Rei Ricardo! O Xerife tinha pegado a flecha emprestada no palácio, sem avisar ninguém. Se ela se perdesse, o rei ia ficar uma fera, e ele podia até deixar de ser xerife. Por isso, resolveu fazer uma {{TRAPAÇA|TRA • PA • ÇA|🤥}}, que é roubar no jogo. Aquele viajante de barba fofa não ia ganhar de jeito nenhum!
+>
+> O capitão atirou primeiro. Molhou a ponta do dedo e ergueu no ar, para sentir o vento. Puxou a corda e soltou: fiuuu! A flecha atravessou a praça inteira e cravou na beiradinha do amarelo, a um dedinho do meio. O Xerife bateu palmas lá de cima: — Daquela distância, é impossível fazer melhor!
+>
+> Chegou a vez do viajante. Mas o Xerife, só para garantir, ergueu a mão: — Esperem! O sol está forte demais. O coitadinho do alvo precisa de uma sombrinha! Os guardas vieram bufando com uma {{BARREIRA|BAR • REI • RA|🚧}} de tábuas, mais alta que João Pequeno. BUM! Fincaram a barreira no meio da praça, e o alvo sumiu atrás dela. O povo cochichou: que desculpa mais esfarrapada! Robin olhou para a barreira. Depois, bem devagarinho, olhou para o céu.
+
+**Pág. 7 · `☁️ Capítulo 18 • A Flecha que Foi às Nuvens` · "Mais Alto que a Barreira"** (`corCapitulo: 'text-amber-700'`)
+`comandoAtividade`: *Ajude Robin a fazer o tiro por cima da barreira! Toque nas palavras na mesma ordem em que Robin fez. Cuidado: tem um cartão querendo enganar você!*
+
+> Robin sorriu debaixo da barba de lã. Puxou a corda até a orelha, bem devagar. Mas, em vez de mirar no alvo, mirou no {{CÉU|CÉU|🌤️}}! O Xerife deu uma risadinha lá do palanque: — Esse viajante ficou maluco! Vai acertar uma nuvem? Robin nem ligou. Esperou o vento acalmar, prendeu o ar e soltou a corda.
+>
+> ZUP! A flecha subiu, subiu, subiu… Passou das bandeiras, passou dos telhados e entrou numa {{NUVEM|NU • VEM|☁️}} branquinha, pertinho do sol. Cadê a flecha? De repente, lá vinha ela, brilhando! Desceu, desceu, desceu, passou por cima da barreira e… TUC! Cravou bem no {{CENTRO|CEN • TRO|🎯}} do alvo, no meio do meio!
+>
+> Primeiro, foi um silêncio de boca aberta. Depois, uma gritaria de alegria! O povo pulava e jogava chapéus para o alto. O juiz espiou atrás da barreira e rufou o tambor: — Bem no meio! O viajante é o campeão! Já o Xerife suava frio. A flecha do rei! Mas, com a praça inteira olhando, não tinha jeito.
+>
+> Com cara de quem chupou limão, o Xerife desceu do palanque e estendeu a Flecha de Ouro ao viajante. E segurou firme na ponta, sem querer largar! Robin deu um puxãozinho, e plim: a flecha era dele. Então ele fez uma reverência exagerada, quase varrendo o chão com a barba. Só que, ao se abaixar, a aba do chapéu subiu um tiquinho. E um guarda, ali perto, arregalou os olhos!
+
+**O que ficou do texto anterior e o que mudou** (lição do §4.1: mudar só o que o pedido exige):
+- Ficaram, palavra por palavra: o 1º parágrafo do Cap. 17 (só "bolinha **dourada**" virou "**amarela**", porque o meio do alvo na arte é amarelo e o texto agora diz que o capitão acertou "no amarelo"); o capitão que molha o dedo para sentir o vento e o "fiuuu!"; a fala do Xerife "Daquela distância, é impossível fazer melhor!"; o "ZUP!", o "TUC!" e o CENTRO; e o final (cara de quem chupou limão, reverência, aba do chapéu, guarda), que passou para o fim do Cap. 18.
+- Saiu o cochicho de Grilo ("Puxa, mira, solta!"): a façanha agora é a ideia do próprio Robin de mirar no céu, e quem ajuda na ordem é a criança (§5.2).
+- Palavras-chave: Cap. 17 **DISTÂNCIA**, **TRAPAÇA**, **BARREIRA**; Cap. 18 **CÉU**, **NUVEM**, **CENTRO**. TRAPAÇA, BARREIRA, CÉU e NUVEM são novas em P1 e P2. **VENTO** deixou de ser palavra-chave (o vento continua no texto), sem perda: ainda não tinha gravação.
+- Humor e proteção da infância: a trapaça é cômica (a "sombrinha" para o alvo não ficar torrado; o "só para garantir" logo depois de dizer que era impossível fazer melhor) e é desmascarada pela própria façanha, diante da praça inteira. Ninguém se machuca: o Xerife sua frio e entrega o prêmio de má vontade, num cabo de guerra de um puxãozinho só. A ironia do "Vai acertar uma nuvem?" se paga na frase seguinte.
+- Voz da narração (`TODO-NARRACAO.md` §11): falas de personagem só em frases inteiras (Xerife: "Daquela distância…", "Esperem! O sol está forte demais. O coitadinho do alvo precisa de uma sombrinha!", "Esse viajante ficou maluco! Vai acertar uma nuvem?"; juiz: "Bem no meio! O viajante é o campeão!"). O cochicho do povo ("que desculpa mais esfarrapada!") e o pensamento do Xerife ("A flecha do rei! E agora?") ficam com a narradora, sem travessão.
+- Continuidade: o Cap. 16 termina com os guardas levando o alvo para o fim da praça (o Cap. 17 começa ali); o Cap. 19 começa com o guarda que reconhece Robin e o Xerife que "correu para tomar de volta a Flecha de Ouro", o que agora tem um motivo a mais (a flecha é do rei). O "arregalou os olhos" no fim da pág. 7 e no começo da pág. 8 já vinha assim do texto anterior.
+- Tamanho: 262 e 231 palavras (as outras páginas da P2 têm de 178 a 224). O Cap. 17 é o mais longo porque carrega o segredo e a trapaça; se o autor achar comprido, o corte mais barato é "As crianças subiram nos ombros dos pais…" (1º parágrafo).
+
+### 5.2 Atividade, ações da animação e narração
+
+- **Cap. 17: sem atividade.** É a página do suspense, e a única "ajuda" possível seria à trapaça do Xerife. A narração conduz a cena; depois, 🔄 Recomeçar devolve tudo.
+- **Cap. 18: `ordem` PUXA → MIRA NO CÉU → SOLTA**, todos os cartões com 🏹, mais a **pegadinha MIRA NO ALVO** (fora da `ordem`: só balança, com o som de dica). Nasce da história (a barreira tapa o alvo, e a criança ajuda Robin a fazer o tiro na ordem em que o texto conta) e **só acerta quem lê** (MIRA NO CÉU × MIRA NO ALVO). Reaproveita a mecânica que já era do Cap. 17, agora com sentido novo. Se a pegadinha parecer sobrar na tela depois do acerto, a atividade fica só com os três cartões.
+- `faixaVazia`: "O que Robin faz primeiro?"
+
+| Página | Gatilho | Ação do artista | Narração (`narracaoAcoes`) |
+| :--- | :--- | :--- | :--- |
+| 6 (Cap. 17) | narração | `tiroGuarda` (a flecha do capitão crava na beiradinha do amarelo) | `{ em: { paragrafo: 3, palavra: 'FIUUU' }, acao: 'tiroGuarda' }` |
+| 6 (Cap. 17) | narração | `ergueBarreira` (os guardas trazem e fincam a barreira; o "BUM!" vem logo depois) | `{ em: { paragrafo: 4, palavra: 'BARREIRA' }, acao: 'ergueBarreira' }` (a 1ª ocorrência no parágrafo é "uma BARREIRA de tábuas") |
+| 7 (Cap. 18) | cartão **PUXA** + narração | `puxar` (opcional) | `{ em: { paragrafo: 1, palavra: 'PUXOU' }, acao: 'puxar', item: 'puxa' }` |
+| 7 (Cap. 18) | cartão **MIRA NO CÉU** + narração | `mirarCeu` | `{ em: { paragrafo: 1, palavra: 'CÉU' }, acao: 'mirarCeu', item: 'miraCeu' }` |
+| 7 (Cap. 18) | cartão **SOLTA** + narração | `soltarCeu` (a viagem longa: sobe, nuvens e sol, desce por cima da barreira, TUC no meio) | `{ em: { paragrafo: 2, palavra: 'ZUP' }, acao: 'soltarCeu', item: 'solta' }` |
+| 7 (Cap. 18) | cartão **MIRA NO ALVO** | nenhuma (pegadinha) | — |
+
+- **Tempo da viagem**: entre o "ZUP!" e o "TUC!" há cerca de 37 palavras (≈ 11 a 13 s na voz da narradora). A viagem de 8 a 10 s do roteiro termina um pouco antes do "TUC!"; vale esticar para ~11 s ou calibrar ouvindo (receita §6.2).
+- Hotspots sugeridos (posições a calibrar na câmera da panorâmica): pág. 6, DISTÂNCIA (o chão entre a fila e o alvo), TRAPAÇA (o Xerife no palanque), BARREIRA (a barreira erguida); pág. 7, CÉU (o alto do céu), NUVEM (a nuvem onde a flecha entra), CENTRO (o meio do alvo).
+
+### 5.3 Descrições (alt) e legendas
+
+| Momento | `alt` | `legendaReal` |
+| :--- | :--- | :--- |
+| Pág. 6, cena inicial | Numa praça de Nortigão bem comprida, Robin disfarçado de viajante de chapéu largo, manto marrom e barba de lã espera na fila dos arqueiros ao lado do capitão dos guardas de armadura cinza, o Xerife de manto roxo rói as unhas no palanque segurando a Flecha de Ouro, e o povo olha para o alvo de palha lá longe, no fim da praça | 🏹 O Desempate de Mais Longe! |
+| Pág. 6, `tiroGuarda` | A flecha de penas cinzentas do capitão atravessa a praça inteira e crava na beiradinha do amarelo do alvo, pertinho do meio, enquanto o Xerife bate palmas no palanque | 🎯 Fiuuu! O Capitão Acertou no Amarelo! |
+| Pág. 6, `ergueBarreira` | Guardas fincam uma barreira alta de tábuas bem no meio da praça, tapando o alvo inteiro, enquanto o povo cochicha e Robin, de chapéu largo, olha para o céu | 🚧 Uma Sombrinha para o Alvo?! |
+| Pág. 7, cena inicial | Na praça de Nortigão, uma barreira alta de tábuas esconde o alvo de palha; Robin, disfarçado de viajante de chapéu largo e barba de lã, segura o arco na fila dos arqueiros, e o Xerife de manto roxo ri no palanque, debaixo de um céu azul com nuvens de papel e o sol | ☁️ Para Onde Robin Vai Mirar? |
+| Pág. 7, `puxar` | Robin puxa a corda do arco até a orelha, bem devagar | 🏹 Puxa… |
+| Pág. 7, `mirarCeu` | Robin aponta a flecha para o alto, para as nuvens e o sol, e o Xerife ri no palanque | 🌤️ …Mira no Céu… |
+| Pág. 7, `soltarCeu` (voo) | A flecha de penas vermelhas sobe entre as nuvens de papel, passa pertinho do sol, desce por cima da barreira e crava bem no meio do alvo | ☁️ …Solta! Lá Vai Ela, Até as Nuvens! |
+| Pág. 7, fim (acerto) | A flecha de Robin cravada bem no meio do alvo, atrás da barreira, e a praça em festa, com chapéus voando | 🎯 TUC! Bem no Meio do Meio! |
