@@ -481,3 +481,10 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 - **#80 item 3 — narração na voz de Robin**: defeito do TTS num bloco narradora + personagem com só uma interjeição curta do personagem. Regra nova em `docs/TODO-NARRACAO.md` §11 (interjeição curta fica com a narradora); o roteiro já está corrigido para a regravação.
 - As páginas 7–14 andaram um índice (capítulos 18–25); imagens, MP3 e `paginas.json` renomeados. **A Parte 2 precisa ser regravada inteira** (com autorização): páginas 5, 6 e 8 na voz do aparelho, títulos falados com o número antigo do capítulo e fins cortados (#83; `BACKLOG.md` A-13).
 
+## ✅ O triunfo de Robin: a trapaça do Xerife e a flecha que foi às nuvens (2026-11-28, noite)
+- Pedido do humano: fazer do desempate um dos pontos altos da saga. Equipe com coordenador, escritor e artista (subagentes em paralelo).
+- **Cap. 17, *Uma Trapaça no Meio da Praça***: o segredo do Xerife (a Flecha de Ouro é do Rei Ricardo, pega emprestada sem avisar; perdê-la pode custar o cargo), o tiro do capitão na beiradinha do amarelo e a **barreira** de tábuas erguida com a desculpa da "sombrinha" para o alvo (animação nova: guardas empurram, cordas esticam, a barreira sobe como pop-up, BUM, poeira e linha de tiro bloqueada). Sem atividade: a narração conduz.
+- **Cap. 18 novo, *A Flecha que Foi às Nuvens***: o cenário ganhou um céu alto (mundo 4128 × 2600, céu montado sem custo em PIL, nuvens em paralaxe e sol); Robin mira para o céu e a flecha sobe, some numa nuvem perto do sol, volta brilhando, desce por cima da barreira e crava no centro, com zoom, confete e chapéus no ar (~11 s, sincronizada com o "TUC!" da narração). Atividade PUXA → MIRA NO CÉU → SOLTA, com a pegadinha MIRA NO ALVO.
+- Os capítulos seguintes andaram um número (19–26) e a Parte 2 tem **16 páginas**. Arte nova pela API (barreira, guarda, Robin mirando para o alto): **US$ 0,2749** (autorização da Issue #81; total do desempate US$ 0,4811 de US$ 0,60).
+- **Arco da Flecha do Rei** registrado em `docs/PLANO-ROBIN-HOOD.md` §3.1 (o valor da prova, para as próximas partes).
+
