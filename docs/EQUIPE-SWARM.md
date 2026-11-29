@@ -1,31 +1,49 @@
-# 🐝 Equipe Swarm (Antigravity) — Escalação, Regras e Prompt de Abertura
+# 🐝 Equipe Swarm (Antigravity) — Escalação, Contexto Limpo e Prompt de Abertura
 
-Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Google Antigravity com o padrão de qualidade consolidado nas Partes 1 e 2 de *Robin Hood* — já atualizado com as lições das **revisões do autor (`#69–#83`)** e das **melhorias do motor e de áudio (2026-11-28/29)**.
+Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Google Antigravity com o padrão de qualidade consolidado nas Partes 1 e 2 de *Robin Hood* — já atualizado com as lições das **revisões do autor (`#69–#83`)**, das **melhorias do motor e de áudio (2026-11-28/29)** e da **calibragem econômica de modelos e contexto**.
 
-> **Não substitui** `docs/RETOMADA.md`, `AGENTS.md`, `docs/RECEITA-CLASSICO-VIVO.md` nem a receita/diretrizes da obra. Este arquivo define **quem faz o quê, com qual modelo e com quais cuidados práticos** dentro do Swarm.
+> **Não substitui** `docs/RETOMADA.md`, `AGENTS.md`, `docs/RECEITA-CLASSICO-VIVO.md` nem a receita/diretrizes da obra. Este arquivo define **quem faz o quê, com qual modelo, com qual contexto e com quais cuidados práticos** dentro do Swarm.
 
 ---
 
 ## 1. Escalação oficial (7 papéis + coordenador)
 
-> **Mudança de modelo (2026-11-28)**: o lapidador literário saiu de `claude-opus-5-5-high` para **`gemini-4-neon-xhigh`** por economia de cota de Claude no Antigravity.
+> **Princípio de economia (2026-11-28)**: zero `XHigh`. A qualidade da prosa vem do **modelo certo + contexto literário completo e limpo**, não de esforço extremo de raciocínio. Esforço alto só se justifica pontualmente em lógica pesada de `<canvas>` / câmera / sincronização.
 
 | Agente (`@nome`) | Modelo no Swarm | Missão principal | Pode editar |
 | :--- | :--- | :--- | :--- |
-| `@coordinator` | modelo da conversa | Fala com o humano, orquestra fases, aplica texto no `parte-N.html`, roda build/testes e entrega na `main` | `parte-N.html`, caderno, `RETOMADA.md` |
+| `@coordinator` | modelo da conversa (`gemini-4-neon-medium` recomendado) | Fala com o humano, orquestra fases, extrai texto limpo para os agentes, aplica texto no `parte-N.html`, roda build/testes e entrega na `main` | `parte-N.html`, caderno, `RETOMADA.md` |
 | `@escritor-hydrogen` | `gemini-4-hydrogen-medium` | Rascunho inicial capítulo a capítulo (4 parágrafos, palavras-chave, atividades, humor leve e ganchos de animação/narração) | Só posta no mural (não edita arquivos) |
-| `@revisor-literario` | `gemini-4-neon-xhigh` | Lapidação literária (ritmo em voz alta para 6 anos, imagens sensoriais, comédia leve, continuidade e crivo de narração) | Só posta no mural (não edita arquivos) |
-| `@diversidade-compliance` | `gemini-4-neon-medium` | Revisão de escaleta, elenco e blocos de capítulos: diversidade orgânica, coerência familiar/visual e fidelidade ao espírito da obra | Só posta no mural |
+| `@revisor-literario` | `gemini-4-neon-medium` | Lapidação literária (ritmo em voz alta para 6 anos, imagens sensoriais, comédia leve, continuidade com toda a obra e crivo de narração) | Só posta no mural (não edita arquivos) |
+| `@diversidade-compliance` | `gemini-4-neon-low` | Revisão de escaleta, elenco e blocos de capítulos: diversidade orgânica, coerência familiar/visual e fidelidade ao espírito da obra | Só posta no mural |
 | `@ilustrador-hydrogen` | `gemini-4-hydrogen-medium` | Prompts de ilustração (nativo gratuito ou lista `tools/arte/<obra>-parte-N.mjs` para Batch API) e conferência de continuidade visual | `tools/arte/*.mjs` |
-| `@diretor-animacao` | `gemini-4-neon-medium` | Animações locais (`<style>` / `<canvas>` / `RH2Camera`), sincronização com narração (`narracaoEtapas`, `narracaoAcoes`, `minutagem.json`) e teste visual em tablet | Blocos locais de animação em `parte-N.html` (quando autorizado pelo coordenador) |
-| `@diretor-vozes` | `gemini-4-neon-medium` | Escolha de elenco de vozes (audição HTML com 2–3 opções para novos principais; escolha autônoma com contraste vocal para temporários) e `roteiro.json` | `elenco.json`, `roteiro.json`, HTML de audição |
-| `@produtor-narracao` | `gemini-4-neon-medium` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
+| `@diretor-animacao` | `gemini-4-neon-medium` *(subir para `gemini-4-neon-high` só em cena panorâmica/canvas complexa)* | Animações locais (`<style>` / `<canvas>` / `RH2Camera`), sincronização com narração (`narracaoEtapas`, `narracaoAcoes`, `minutagem.json`) e teste visual em tablet | Blocos locais de animação em `parte-N.html` (quando autorizado pelo coordenador) |
+| `@diretor-vozes` | `gemini-4-hydrogen-medium` | Escolha de elenco de vozes (audição HTML com 2–3 opções para novos principais; escolha autônoma com contraste vocal para temporários) e `roteiro.json` | `elenco.json`, `roteiro.json`, HTML de audição |
+| `@produtor-narracao` | `gemini-3.8-flash-medium` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
 
 **Regra de time enxuto**: não crie os 7 agentes de uma vez no início da sessão. Traga cada papel **quando a fase dele começar** (Fase 0–2: escritor, revisor, diversidade; Fase 4: ilustrador, diretor de animação; Fase 6: diretor de vozes, produtor de narração).
 
 ---
 
-## 2. Regras de ouro por papel (lições das Issues `#69–#83` e melhorias recentes)
+## 2. Matriz de Contexto Limpo (tudo o que precisa, zero ruído)
+
+Todo agente deve receber **toda a informação necessária para não errar continuidade nem qualidade**, mas **sem carregar arquivos irrelevantes** que só inflam tokens e distraem o modelo.
+
+> **Regra prática para o `@coordinator`**: antes de acionar escritor ou revisor, extraia o **texto puro** de todos os capítulos publicados da obra (a partir de `docs/traducao/fonte-<obra>-parte-*.json` ou de `window.LIVRO.paginas`, mantendo apenas capítulo, título, texto, palavras-chave e atividade — **zero HTML, CSS, SVG ou JS de animação**). Para 26 capítulos, isso soma ~6.500 tokens: barato e elimina quebras de continuidade, repetições e mudanças de tom.
+
+| Papel | O que DEVE receber no briefing / leitura | O que NÃO deve ler (ruído) |
+| :--- | :--- | :--- |
+| `@escritor-hydrogen` | **Texto puro de todos os capítulos já publicados da obra** + **escaleta completa da parte atual** (e os capítulos já aprovados desta parte) + arco geral do `PLANO-*.md` + regras de escrita da obra | Código HTML/CSS/JS de animação (`<style>`, `<canvas>`, `RH2Camera`, `livro.js`), scripts de áudio, `sw.js`, logs de gastos |
+| `@revisor-literario` | **Texto puro de todos os capítulos já publicados da obra** + **escaleta completa da parte atual** + rascunho do capítulo atual + regras literárias e de narração (§3 abaixo) | Código HTML/CSS/JS de animação, `livro.js`, prompts de imagem, scripts de gravação/build |
+| `@diversidade-compliance` | `PLANO-*.md`, fichas de elenco, escaleta completa, **texto puro dos capítulos** (e, na Fase 4, os prompts/imagens da parte) | Código JS/CSS, animações, `livro.js`, arquivos de áudio/build |
+| `@ilustrador-hydrogen` | Fichas visuais de personagens e cenários (`DIRETRIZES_*.md`), **texto puro dos capítulos da parte** (com nota de figurino/cenário de cada personagem) e estilo da obra | Código de animação/JS/CSS, `livro.js`, scripts de TTS/áudio |
+| `@diretor-animacao` | `parte-N.html`, imagens da parte, `AGENTS.md` §2.2.1 (`<canvas>`, `narracaoEtapas`, `narracaoAcoes`, `aoReiniciar`) e `minutagem.json` (quando houver áudio) | Histórico de rascunhos, `PLANO-*.md` inteiro, scripts de gravação/TTS |
+| `@diretor-vozes` | `docs/narracao/frases-<obra>-parte-N.json` (ou texto puro da parte), `elenco.json` existente, catálogo de vozes da API e `TODO-NARRACAO.md` §11 | HTML/CSS/JS de animação, prompts de imagem, regras de frontend |
+| `@produtor-narracao` | `elenco.json`, `roteiro.json`, `frases-*.json`, comandos de `gravar-narracao.mjs` / `conferir-narracao.mjs --fim` / `minutagem.py` e `docs/narracao/gastos.csv` | Texto literário completo de outras partes, CSS, JS, animações ou prompts de imagem |
+
+---
+
+## 3. Regras de ouro por papel (lições das Issues `#69–#83` e melhorias recentes)
 
 ### `@escritor-hydrogen` e `@revisor-literario`
 1. **Leitor de 6 anos em voz alta**: máximo de 4 parágrafos curtos (~170–195 palavras), frases cantáveis e imagens concretas.
@@ -33,7 +51,7 @@ Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Go
 3. **Sem travessão para interjeição ou som curto** (Issue `#80`, `TODO-NARRACAO.md` §11): espirros, tosses e exclamações de 1–3 palavras (`"Aaa…"`, `"Cof, cof!"`, `"Atchinf!"`, `"Hum!"`) **ficam na narração, sem travessão**, para não confundir o TTS de duas vozes.
 4. **Explicar termos antigos no fluxo da história** (Issue `#70`): palavras menos comuns para 6 anos (ex.: *moleiro*) precisam de pista natural no texto.
 5. **Conflito e justiça com nuance** (Issues `#69`, `#82`): antes de uma prisão ou virada dura, mostrar argumentação e escalada real; não dizer "sem provas" quando houve pista — nomear o erro certo (ex.: negar direito de explicação/defesa).
-6. **Continuidade rígida** (Issues `#67`, `#71–#72`): nunca usar roupa/objeto que só será ganho depois, nem citar personagem ou fato ainda desconhecido da criança.
+6. **Continuidade rígida** (Issues `#67`, `#71–#72`): nunca usar roupa/objeto que só será ganho depois, nem citar personagem ou fato ainda desconhecido da criança (por isso ambos leem todos os capítulos anteriores e a escaleta completa).
 7. **Pensar junto com a cena**: quando o capítulo tiver ação marcante (tiro, tombo, revelação), plantar no texto palavras-gatilho claras (onomatopeias ou marcos de cena) para `narracaoEtapas` / `narracaoAcoes`.
 
 ### `@diversidade-compliance`
@@ -75,7 +93,7 @@ Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Go
 
 ---
 
-## 3. Convivência com outro agente em paralelo (Claude na nuvem)
+## 4. Convivência com outro agente em paralelo (Claude na nuvem)
 
 Quando houver outro agente trabalhando na `main`:
 1. Crie uma **branch própria** (`feat/<obra>-parte-N`) e trabalhe nos arquivos novos da parte.
@@ -84,7 +102,7 @@ Quando houver outro agente trabalhando na `main`:
 
 ---
 
-## 4. Prompt pronto para abrir uma nova conversa com `/swarm`
+## 5. Prompt pronto para abrir uma nova conversa com `/swarm`
 
 Copie e cole ao abrir a nova sessão (ajustando apenas a última linha se quiser autorizar API ou mudar o foco):
 
@@ -93,9 +111,9 @@ Copie e cole ao abrir a nova sessão (ajustando apenas a última linha se quiser
 
 Antes de criar qualquer agente, leia:
 1. docs/RETOMADA.md
-2. docs/EQUIPE-SWARM.md (siga exatamente a escalação, os modelos — com gemini-4-neon-xhigh no @revisor-literario — e as regras de ouro)
+2. docs/EQUIPE-SWARM.md (siga exatamente a escalação enxuta de modelos, a matriz de contexto limpo e as regras de ouro)
 3. docs/PLANO-ROBIN-HOOD.md e docs/receitas/ROBIN-HOOD.md
-4. O final de robin-hood/parte-2.html (agora com 16 páginas, Caps. 12–26, incluindo a Flecha do Rei e o Cap. 25)
+4. O texto puro (sem código de animação) das Partes 1 e 2 já publicadas (extraído de docs/traducao/fonte-robin-hood-parte-1.json e fonte-robin-hood-parte-2.json; a Parte 2 agora tem 16 páginas, Caps. 12–26, com a Flecha do Rei e o Cap. 25)
 
 Atenção: pode haver outro agente trabalhando na main na Parte 2; trabalhe em branch própria (feat/robin-hood-parte-3) e não mexa nos arquivos da Parte 2 nem em livro.js.
 
