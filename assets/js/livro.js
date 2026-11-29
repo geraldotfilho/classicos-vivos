@@ -107,7 +107,7 @@ const IDIOMAS = {
             amostraDe: (nome) => `Ouvir amostra de ${nome}`, amostra: 'Olá! Eu vou ler esta história com você.',
             atividadeRotulo: 'Atividade', ouvirInstrucao: 'Ouvir instrução da atividade', atividadeOpcional: 'Atividade opcional',
             lenteTrancada: '🔒 Termine a atividade para abrir a Imaginação!', pedidoRotulo: 'Pedido:',
-            ouvindoHistoria: '🎧 Ouvindo a história…',
+            ouvindoHistoria: '🎧 Ouvindo a história…', verCena: (p) => `Toque para ver a cena: ${p}`,
             // Modo Desafio (segunda camada, docs/DESAFIOS.md)
             nivelLigar: 'Ligar o modo Desafio (para quem já lê sozinho)', nivelDesligar: 'Desligar o modo Desafio',
             desafioLigado: '🧩 Modo Desafio ligado! Procure o quadro roxo no fim do texto.',
@@ -159,7 +159,7 @@ const IDIOMAS = {
             amostraDe: (nome) => `Hear a sample of ${nome}`, amostra: 'Hello! I am going to read this story with you.',
             atividadeRotulo: 'Activity', ouvirInstrucao: 'Listen to activity instructions', atividadeOpcional: 'Optional activity',
             lenteTrancada: '🔒 Finish the activity to open the Imagination!', pedidoRotulo: 'Wants:',
-            ouvindoHistoria: '🎧 Listening to the story…',
+            ouvindoHistoria: '🎧 Listening to the story…', verCena: (p) => `Tap to see it happen: ${p}`,
             nivelLigar: 'Turn on Challenge mode (for children who already read on their own)', nivelDesligar: 'Turn off Challenge mode',
             desafioLigado: '🧩 Challenge mode is on! Look for the purple box at the end of the text.',
             desafiosPreparando: '🧩 The challenges for this part are still being prepared.',
@@ -210,7 +210,7 @@ const IDIOMAS = {
             amostraDe: (nome) => `Écouter un extrait de ${nome}`, amostra: 'Bonjour ! Je vais lire cette histoire avec toi.',
             atividadeRotulo: 'Activité', ouvirInstrucao: "Écouter l'instruction de l'activité", atividadeOpcional: 'Activité facultative',
             lenteTrancada: '🔒 Termine l’activité pour ouvrir l’Imagination !', pedidoRotulo: 'Demande :',
-            ouvindoHistoria: '🎧 On écoute l’histoire…',
+            ouvindoHistoria: '🎧 On écoute l’histoire…', verCena: (p) => `Touche pour voir la scène : ${p}`,
             nivelLigar: 'Activer le mode Défi (pour ceux qui lisent déjà seuls)', nivelDesligar: 'Désactiver le mode Défi',
             desafioLigado: '🧩 Mode Défi activé ! Cherche le cadre violet à la fin du texte.',
             desafiosPreparando: '🧩 Les défis de cette partie sont encore en préparation.',
@@ -261,7 +261,7 @@ const IDIOMAS = {
             amostraDe: (nome) => `Oír una muestra de ${nome}`, amostra: '¡Hola! Voy a leer esta historia contigo.',
             atividadeRotulo: 'Actividad', ouvirInstrucao: 'Escuchar la instrucción de la actividad', atividadeOpcional: 'Actividad opcional',
             lenteTrancada: '🔒 ¡Termina la actividad para abrir la Imaginación!', pedidoRotulo: 'Pide:',
-            ouvindoHistoria: '🎧 Escuchando la historia…',
+            ouvindoHistoria: '🎧 Escuchando la historia…', verCena: (p) => `Toca para ver la escena: ${p}`,
             nivelLigar: 'Activar el modo Desafío (para quien ya lee solo)', nivelDesligar: 'Desactivar el modo Desafío',
             desafioLigado: '🧩 ¡Modo Desafío activado! Busca el recuadro morado al final del texto.',
             desafiosPreparando: '🧩 Los desafíos de esta parte todavía se están preparando.',
@@ -855,6 +855,23 @@ function paginasDaVoz(voz) {
             .then(r => (r.ok ? r.json() : {})).catch(() => ({}));
     }
     return paginasGravadas[voz.id];
+}
+
+/* Minutagem palavra a palavra da gravação (docs/TODO-NARRACAO.md §12, tools/minutagem.py), quando existe:
+   <voz>/parte-N/minutagem.json = { "p7": { arquivo, hash, frases: [{ id, ini, fim, palavras: [[palavra, ini, fim]] }] } }.
+   Serve para as ações e as gravuras conduzidas pela narração caírem na palavra exata (ancoraDaReferencia).
+   Busca preguiçosa (só quando uma página com ações ou gravuras sequenciais toca a gravação inteira), uma vez por
+   voz; sem o arquivo (traduções, partes antigas), fica {} e tudo segue pela posição proporcional na frase.
+   Só é buscada quando o vozes.js anuncia a parte em `minutagem` (sem pedido que dê 404 no console). */
+const minutagensGravadas = {};
+const temMinutagem = (voz) => !!voz && Array.isArray(voz.minutagem) && voz.minutagem.includes(LIVRO.parte);
+function minutagemDaVoz(voz) {
+    if (!temMinutagem(voz)) return Promise.resolve({});
+    if (!minutagensGravadas[voz.id]) {
+        minutagensGravadas[voz.id] = fetch(`${AUDIO_BASE}${voz.id}/${PASTA_AUDIO}/minutagem.json`)
+            .then(r => (r.ok ? r.json() : {})).catch(() => ({}));
+    }
+    return minutagensGravadas[voz.id];
 }
 
 /* Palavras-chave gravadas: palavras/ (português) ou palavras-<idioma>/ */
@@ -1547,6 +1564,7 @@ function lerPagina(inicio = 0) {
     setReadingPageUI(true);
     // Páginas com gravuras sequenciais: a narração conduz a cena e a atividade espera (narracaoEtapas)
     iniciarNarracaoDaCena(currentPage, sentences, inicio);
+    if (voz && narracaoCena && temMinutagem(voz)) minutagemDaVoz(voz);   // já vai buscando o mapa fino das palavras (lerPaginaInteira)
 
     const falhou = () => { if (session === readingSession) stopReadingPage(); };
     // Pequena pausa entre as frases para respeitar o ritmo da leitura
@@ -1579,7 +1597,7 @@ function lerPagina(inicio = 0) {
             return falarComAparelho(text, {
                 aoComecar: () => { fala.t0 = performance.now(); },
                 aoLimite: (c) => { fala.limite = c; }
-            }).then(proxima(i), falhou);
+            }).then(() => { medirRitmoDoAparelho(fala); return proxima(i)(); }, falhou);
         };
         if (voz) {
             falaEmCurso = { modo: 'gravacao', k: i };
@@ -1628,7 +1646,15 @@ function lerPaginaInteira(voz, gravada, sentences, session, inicio, reserva) {
     }
     const desde = marcaInicial ? marcaInicial.ini : 0;
     // A posição da narração vem das marcas de tempo de cada frase (gravuras conduzidas pela narração)
-    falaEmCurso = { modo: 'pagina', marcas: gravada.frases, indice: new Map(sentences.map((el, k) => [el.dataset.frase, k])), desde, inicio };
+    const fala = falaEmCurso = { modo: 'pagina', marcas: gravada.frases, indice: new Map(sentences.map((el, k) => [el.dataset.frase, k])), desde, inicio, minutagem: null };
+    // Com a minutagem da gravação, as ações e gravuras caem no tempo exato da palavra (só se for do mesmo MP3)
+    if (narracaoCena && narracaoCena.pagina === currentPage && temMinutagem(voz)) {
+        minutagemDaVoz(voz).then(m => {
+            const pm = m && m[`p${currentPage}`];
+            const confere = pm && Array.isArray(pm.frases) && pm.arquivo === gravada.arquivo && (!pm.hash || !gravada.hash || pm.hash === gravada.hash);
+            if (confere && falaEmCurso === fala) fala.minutagem = new Map(pm.frases.map(f => [f.id, f]));
+        });
+    }
     let atual = null;
     let quadro = 0;
     const acompanhar = () => {
@@ -1706,6 +1732,17 @@ function setReadingPageUI(reading) {
 let narracaoCena = null;   // { pagina, ancoras, sequencia, etapa, disparos, quadro } enquanto a narração conduz a página
 let falaEmCurso = null;    // onde a leitura está: { modo: 'pagina' | 'gravacao' | 'aparelho', k (frase), ... }
 const LETRAS_POR_SEGUNDO = 14;   // ritmo estimado da voz do aparelho (taxa 1), quando ela não informa as palavras ditas
+let letrasPorSegundoMedidas = 0; // o ritmo de verdade da voz do aparelho, medido nas frases já ditas (0: ainda não)
+
+/* Cada frase dita pela voz do aparelho ensina o ritmo dela (letras ÷ segundos, média móvel): as estimativas de
+   posição e de tempo até uma palavra (tempoAteNaNarracao) ficam mais certas conforme a leitura anda */
+function medirRitmoDoAparelho(fala) {
+    const s = (performance.now() - fala.t0) / 1000;
+    if (!fala || fala.total < 12 || s < 0.4) return;
+    const cps = Math.min(30, Math.max(6, fala.total / s)) / VELOCIDADES[velocidade].aparelho;
+    letrasPorSegundoMedidas = letrasPorSegundoMedidas ? letrasPorSegundoMedidas * 0.6 + cps * 0.4 : cps;
+}
+const letrasPorSegundoDoAparelho = () => (letrasPorSegundoMedidas || LETRAS_POR_SEGUNDO) * VELOCIDADES[velocidade].aparelho;
 
 /* Passos da atividade, na ordem da história: são as etapas da sequência de gravuras */
 function passosDaAtividade(i) {
@@ -1841,8 +1878,85 @@ function ancorasDaNarracao(i, frases) {
     return ancoras;
 }
 
-/* A leitura ({ k: frase, f: fração da frase já falada }) já chegou ao ponto `a`? */
-const chegouEm = (a, pos) => !!a && (pos.k > a.k || (pos.k === a.k && pos.f >= a.f));
+/* ---- Tempo exato das palavras na gravação (minutagem.json, docs/TODO-NARRACAO.md §12) ----
+   As palavras de cada frase são contadas como o tools/minutagem.py conta (mesmo padrão de palavra, comparadas sem
+   acento e sem pontuação), então a palavra achada por `acharPalavra` (letra `c` do texto falado) é a mesma da lista. */
+const PALAVRA_FALADA = /[\p{L}\p{N}_]+(?:[-'][\p{L}\p{N}_]+)*/gu;
+const normalizarPalavra = (w) => semAcento(w).replace(/[^a-z0-9]+/g, '');
+
+/* Segundos (dentro do MP3 da página) em que a voz chega à palavra que começa na letra `c` do texto falado da frase */
+function tempoDaPalavraGravada(fala, id, texto, c) {
+    const fm = fala.minutagem && fala.minutagem.get(id);
+    if (!fm || !Array.isArray(fm.palavras) || !fm.palavras.length) return null;
+    const tokens = [];
+    for (const m of texto.matchAll(PALAVRA_FALADA)) {
+        const n = normalizarPalavra(m[0]);
+        if (n) tokens.push({ c: m.index, fim: m.index + m[0].length, n });
+    }
+    const j = tokens.findIndex(tk => c >= tk.c && c < tk.fim);
+    if (j < 0) return null;
+    const pal = fm.palavras;
+    if (pal.length === tokens.length && normalizarPalavra(pal[j][0]) === tokens[j].n) return pal[j][1];
+    // contagens diferentes (texto mexido depois da gravação): a mesma palavra, pela ordem em que aparece na frase
+    const ordem = tokens.slice(0, j).filter(tk => tk.n === tokens[j].n).length;
+    const iguais = pal.filter(p => normalizarPalavra(p[0]) === tokens[j].n);
+    return iguais[ordem] ? iguais[ordem][1] : null;
+}
+
+/* Tempo do ponto `a` ({ k, f, c, achou }) dentro do MP3 da página gravada inteira: a palavra exata pela minutagem;
+   sem ela, a posição proporcional dentro da frase (ini + f × duração), como antes. null fora da página inteira. */
+function tempoDaAncora(a, fala = falaEmCurso, frases = narracaoCena && narracaoCena.frases) {
+    if (!a || !fala || fala.modo !== 'pagina' || !frases) return null;
+    const comMinutagem = !!fala.minutagem;
+    if (a._fala === fala && a._min === comMinutagem) return a._t;
+    const el = frases[a.k];
+    const id = el && el.dataset.frase;
+    const marca = id && fala.marcas.find(m => m.id === id);
+    let t = null;
+    if (a.achou && comMinutagem) t = tempoDaPalavraGravada(fala, id, speechTextOf(el), a.c);
+    if (t === null && marca) t = marca.ini + a.f * (marca.fim - marca.ini);
+    a._fala = fala; a._min = comMinutagem; a._t = t;
+    return t;
+}
+
+/* A leitura ({ k: frase, f: fração da frase já falada, t?: segundos no MP3 da página }) já chegou ao ponto `a`?
+   Na página gravada inteira, pelo tempo (exato com a minutagem); senão, pela frase e pela fração dela. */
+const chegouEm = (a, pos) => {
+    if (!a) return false;
+    if (pos.t != null) {
+        const ta = tempoDaAncora(a);
+        if (ta !== null) return pos.t >= ta;
+    }
+    return pos.k > a.k || (pos.k === a.k && pos.f >= a.f);
+};
+
+/* Quantos segundos faltam (no relógio de verdade) para a narração chegar ao ponto `ref` (as formas de `em`),
+   ou null sem narração em curso nesta página. Página gravada inteira: pelo tempo da palavra (exato com a
+   minutagem) e a velocidade do áudio. Frase a frase e voz do aparelho: uma estimativa pelas letras que faltam.
+   Negativo: o ponto já passou. É o que as ações recebem como `ctx.tempoAte` para medir a própria animação. */
+function tempoAteNaNarracao(i, ref) {
+    const nc = narracaoCena, fala = falaEmCurso;
+    if (!nc || nc.pagina !== i || !fala) return null;
+    const a = ancoraDaReferencia(i, nc.frases, ref, null);
+    if (!a) return null;
+    if (fala.modo === 'pagina') {
+        const ta = tempoDaAncora(a, fala, nc.frases);
+        return ta === null ? null : (ta - narrador.currentTime) / (narrador.playbackRate || 1);
+    }
+    const pos = posicaoDaNarracao();
+    if (!pos) return null;
+    const cps = fala.modo === 'aparelho' ? letrasPorSegundoDoAparelho() : LETRAS_POR_SEGUNDO * VELOCIDADES[velocidade].gravada;
+    const pausa = fala.modo === 'aparelho' ? 0.25 : 0.15;
+    const dur = (k) => {
+        if (k === pos.k && fala.modo === 'gravacao' && isFinite(narrador.duration) && narrador.duration > 0) return narrador.duration / (narrador.playbackRate || 1);
+        return Math.max(1, nc.frases[k] ? speechTextOf(nc.frases[k]).length : 1) / cps;
+    };
+    if (a.k < pos.k) return -1;
+    if (a.k === pos.k) return (a.f - pos.f) * dur(pos.k);
+    let s = (1 - pos.f) * dur(pos.k);
+    for (let k = pos.k + 1; k < a.k; k++) s += pausa + dur(k);
+    return s + pausa + a.f * dur(a.k);
+}
 
 /* Etapa da sequência num ponto da leitura */
 function etapaNaPosicao(ancoras, pos) {
@@ -1859,19 +1973,32 @@ function etapaNaPosicao(ancoras, pos) {
 function disparosDaNarracao(i, frases) {
     const lista = cenaDe(i).narracaoAcoes;
     if (!Array.isArray(lista) || !frases.length) return [];
-    return lista.map(d => ({ a: ancoraDaReferencia(i, frases, d.em, null), acao: d.acao, item: d.item || null, feito: false }))
+    return lista.map((d, n) => ({ n, a: ancoraDaReferencia(i, frases, d.em, null), acao: d.acao, item: d.item || null, feito: false }))
         .filter(d => d.a && LIVRO.acoes && typeof LIVRO.acoes[d.acao] === 'function');
 }
 
-/* A narração chegou ao ponto: chama a ação como se fosse o cartão, com `narracao: true` no contexto.
-   O progresso da criança não muda (o cartão continua livre para ela repetir depois da história). */
-function dispararAcaoDaNarracao(i, d) {
+/* Chama a ação n de `cena.narracaoAcoes` da página (no contexto, `ponto` é a própria entrada da lista, para a ação
+   ler campos dela, como `marca`). `extra` vai para o contexto: { narracao: true, tempoAte }
+   (disparada pela narração), { palavra: true } (palavra de ação tocada no texto), { instantaneo: true } (levar a
+   cena ao estado depois da ação, sem animar: a criança tocou numa ação mais adiante na história). */
+function chamarAcaoDaPagina(i, n, extra) {
+    const d = (cenaDe(i).narracaoAcoes || [])[n];
+    if (!d || !LIVRO.acoes || typeof LIVRO.acoes[d.acao] !== 'function') return;
     const card = d.item ? document.querySelector(`#page-${i} .draggable-card[data-id="${d.item}"]`) : null;
     try {
-        LIVRO.acoes[d.acao](apiDaPagina(i), { narracao: true, card, item: d.item ? itemDe(i, d.item) : null });
+        LIVRO.acoes[d.acao](apiDaPagina(i), { card, item: d.item ? itemDe(i, d.item) : null, ponto: d, ...extra });
     } catch (e) {
         console.error('narracaoAcoes:', e);
     }
+    if (passosDeAcao(i).includes(n)) marcarPassoVisto(i, n);
+}
+
+/* A narração chegou ao ponto: chama a ação como se fosse o cartão, com `narracao: true` no contexto e
+   `tempoAte(ref)` (segundos até outro ponto da fala, para a animação acertar o passo com a voz).
+   O progresso da criança não muda (o cartão continua livre para ela repetir depois da história). */
+function dispararAcaoDaNarracao(i, d) {
+    chamarAcaoDaPagina(i, d.n, { narracao: true, tempoAte: (ref) => tempoAteNaNarracao(i, ref) });
+    piscarPalavraDeAcao(i, d.n);
 }
 
 /* Onde a narração está agora: página gravada inteira (marcas de tempo), frase gravada ou voz do aparelho */
@@ -1880,20 +2007,20 @@ function posicaoDaNarracao() {
     if (!fala) return null;
     if (fala.modo === 'pagina') {
         const tempo = narrador.currentTime;
-        if (tempo < fala.desde - 0.05) return { k: fala.inicio, f: 0 };   // o salto para a frase ainda não aconteceu
+        if (tempo < fala.desde - 0.05) return null;   // o salto para a frase ainda não aconteceu: espera (senão a ação do começo da frase dispararia antes da voz)
         let marca = fala.marcas.find(m => tempo >= m.ini && tempo < m.fim);
         let f = 1;
         if (marca) f = (tempo - marca.ini) / Math.max(0.01, marca.fim - marca.ini);
         else marca = fala.marcas.filter(m => m.ini <= tempo).pop();   // na pausa entre duas frases
         const k = marca ? fala.indice.get(marca.id) : undefined;
-        return k === undefined ? null : { k, f };
+        return k === undefined ? null : { k, f, t: tempo };
     }
     if (fala.modo === 'gravacao') {
         const d = narrador.duration;
         return { k: fala.k, f: d && isFinite(d) ? Math.min(1, narrador.currentTime / d) : 0 };
     }
     if (fala.limite !== null) return { k: fala.k, f: fala.limite / Math.max(1, fala.total) };
-    const estimadaMs = (fala.total / (LETRAS_POR_SEGUNDO * VELOCIDADES[velocidade].aparelho)) * 1000;
+    const estimadaMs = (fala.total / letrasPorSegundoDoAparelho()) * 1000;
     return { k: fala.k, f: Math.min(0.98, (performance.now() - fala.t0) / Math.max(1, estimadaMs)) };
 }
 
@@ -1929,11 +2056,19 @@ function iniciarNarracaoDaCena(i, frases, inicio) {
     if (!sequencia && !disparos.length) return;
     // Ação cujo ponto ficou para trás (a leitura começou num parágrafo depois dele): não dispara
     disparos.forEach(d => { d.feito = d.a.k < inicio; });
+    // A história recomeça do ponto da leitura: os passos que ficaram para trás são aplicados sem animar e,
+    // se a cena já passou do primeiro que vai tocar (a criança tocou palavras de ação adiante), ela volta antes
+    const passos = passosDeAcao(i);
+    if (passos.length) {
+        const proximo = disparos.find(d => !d.feito && passos.includes(d.n));
+        prepararCenaParaPasso(i, proximo ? passos.indexOf(proximo.n) : passos.length);
+    }
     const page = document.getElementById(`page-${i}`);
     const area = document.getElementById(`cartoes-${i}`);
     if (area) area.dataset.avisoNarracao = ui('ouvindoHistoria');
     if (page) page.classList.add('page-narrando');   // cartões esperando a história (livro.css)
-    narracaoCena = { pagina: i, ancoras, sequencia, etapa: sequencia ? etapaNaPosicao(ancoras, { k: inicio, f: 0 }) : 0, disparos, quadro: 0 };
+    narracaoCena = { pagina: i, frases, ancoras, sequencia, etapa: sequencia ? etapaNaPosicao(ancoras, { k: inicio, f: 0 }) : 0, disparos, quadro: 0 };
+    sincronizarPalavrasDeAcao(i);
     if (sequencia) renderScene(i);
     narracaoCena.quadro = requestAnimationFrame(acompanharNarracaoDaCena);
 }
@@ -1951,7 +2086,166 @@ function encerrarNarracaoDaCena() {
         if (narracaoCena && narracaoCena.pagina === i) return;   // uma leitura nova já recomeçou nesta página
         const page = document.getElementById(`page-${i}`);
         if (page) page.classList.remove('page-narrando');
+        sincronizarPalavrasDeAcao(i);
     });
+}
+
+/* =====================================================================
+   PALAVRAS DE AÇÃO NO TEXTO (leitura tradicional, sem ouvir; AGENTS.md §2.2.1)
+   As palavras do texto que disparam as cenas (o "ZUP!", o "BUM!", o "PUF!", o "cadê Robin?") viram botões no
+   próprio texto: `cena.narracaoAcoes[n].tocavel` (true: a palavra da âncora `em`; 'BUM' ou { paragrafo, palavra }:
+   outra palavra, procurada no parágrafo da âncora). O texto não muda: o motor acha a ocorrência no parágrafo
+   (passando por t(), então vale nas traduções quando a palavra existe) e a embrulha num <span role="button">.
+   Tocar nela chama a mesma ação que a narração chamaria ali. As ações tocáveis de uma página são os PASSOS da
+   história, em ordem: tocar num passo adiante leva a cena ao estado dos anteriores sem animar (`ctx.instantaneo`)
+   e anima só o tocado; tocar num passo de antes, depois de ver os seguintes, recomeça a cena (`cena.aoReiniciar`).
+   Durante a narração elas ficam à vista mas sem toque (como os cartões) e piscam quando a voz chega nelas.
+   Palavras-chave de alfabetização ({{...}}) nunca viram palavra de ação (cada uma tem o seu toque).
+   ===================================================================== */
+const passosVistosPorPagina = {};
+function passosVistos(i) {
+    return passosVistosPorPagina[i] || (passosVistosPorPagina[i] = new Set());
+}
+function marcarPassoVisto(i, n) { passosVistos(i).add(n); }
+
+/* Índices (em narracaoAcoes) das ações tocáveis: os passos da história, na ordem da lista */
+function passosDeAcao(i) {
+    const lista = cenaDe(i).narracaoAcoes;
+    return Array.isArray(lista) ? lista.map((d, n) => (d && d.tocavel ? n : -1)).filter(n => n >= 0) : [];
+}
+
+/* Leva a cena ao ponto da história logo antes do passo `pos` (posição na lista de passos): se algum passo
+   depois dele já foi visto, a cena recomeça (aoReiniciar); os passos de antes que faltam entram sem animar */
+function prepararCenaParaPasso(i, pos) {
+    const passos = passosDeAcao(i), vistos = passosVistos(i);
+    if (passos.slice(pos + 1).some(n => vistos.has(n))) {
+        const cena = cenaDe(i);
+        if (typeof cena.aoReiniciar === 'function') {
+            try { cena.aoReiniciar(apiDaPagina(i)); } catch (e) { console.error('aoReiniciar:', e); }
+        }
+        vistos.clear();
+    }
+    passos.slice(0, pos).forEach(n => {
+        if (!vistos.has(n)) chamarAcaoDaPagina(i, n, { instantaneo: true });
+    });
+}
+
+/* Onde procurar a palavra tocável da ação `d`: { paragrafo?, frase?, palavra } ou null */
+function refDaPalavraTocavel(d) {
+    const tc = d && d.tocavel;
+    if (!tc) return null;
+    const em = d.em;
+    const base = typeof em === 'number' ? { paragrafo: em } : typeof em === 'string' ? { frase: em }
+        : em && typeof em === 'object' ? { paragrafo: em.paragrafo, frase: em.frase } : {};
+    if (tc === true) return em && typeof em === 'object' && em.palavra ? { ...base, palavra: em.palavra } : null;
+    if (typeof tc === 'string') return { ...base, palavra: tc };
+    if (typeof tc === 'object' && tc.palavra) {
+        return tc.paragrafo || tc.frase ? { paragrafo: tc.paragrafo, frase: tc.frase, palavra: tc.palavra } : { ...base, palavra: tc.palavra };
+    }
+    return null;
+}
+
+/* Embrulha a 1ª ocorrência de `palavra` (palavra inteira ou expressão, sem diferença de acento e de caixa)
+   dentro das frases `els`, fora das palavras-chave. Devolve o <span> criado ou null. */
+function embrulharPalavra(els, palavra, criar) {
+    const alvo = semAcento(palavra).trim();
+    if (!alvo) return null;
+    for (const el of els) {
+        const andar = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+            acceptNode: (no) => (no.parentElement.closest('.literacy-word, .palavra-acao, .btn-par-falar') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+        });
+        for (let no = andar.nextNode(); no; no = andar.nextNode()) {
+            const txt = no.nodeValue;
+            let norm = '';
+            const mapa = [];
+            for (let k = 0; k < txt.length; k++) {
+                const n = semAcento(txt[k]);
+                for (let q = 0; q < n.length; q++) { norm += n[q]; mapa.push(k); }
+            }
+            let c = 0;
+            while ((c = norm.indexOf(alvo, c)) >= 0) {
+                const fim = c + alvo.length;
+                if (!(c > 0 && LETRA_OU_DIGITO.test(norm[c - 1])) && !LETRA_OU_DIGITO.test(norm[fim] || '')) {
+                    const ini = mapa[c];
+                    let ate = mapa[fim - 1] + 1;
+                    while (ate < txt.length && '!?…'.includes(txt[ate])) ate++;   // "ZUP!" e "cadê Robin?" inteiros, com o ▶ depois
+                    const meio = no.splitText(ini);
+                    meio.splitText(ate - ini);
+                    const span = criar(meio.nodeValue);
+                    meio.parentNode.replaceChild(span, meio);
+                    span.appendChild(meio);
+                    return span;
+                }
+                c++;
+            }
+        }
+    }
+    return null;
+}
+
+/* Marca no texto da página as palavras de ação (na montagem e depois de cada troca de idioma) */
+function marcarPalavrasDeAcao(i) {
+    const lista = cenaDe(i) && cenaDe(i).narracaoAcoes;
+    const textEl = document.getElementById(`page-text-${i}`);
+    if (!Array.isArray(lista) || !textEl) return;
+    lista.forEach((d, n) => {
+        const ref = refDaPalavraTocavel(d);
+        if (!ref) return;
+        let ids = null;
+        if (ref.frase) {
+            const m = String(ref.frase).match(/^(?:p\d+-)?s(\d+)$/);
+            ids = m ? [`p${i}-s${m[1]}`] : null;
+        } else if (ref.paragrafo) {
+            ids = paragrafosDaPagina(i)[ref.paragrafo - 1] || null;
+        }
+        const els = ids ? ids.map(id => textEl.querySelector(`.sentence[data-frase="${id}"]`)).filter(Boolean)
+            : Array.from(textEl.querySelectorAll('.sentence'));
+        embrulharPalavra(els, t(ref.palavra), (visivel) => {
+            const span = document.createElement('span');
+            span.className = 'palavra-acao';
+            span.setAttribute('role', 'button');
+            span.tabIndex = 0;
+            span.dataset.acaoN = String(n);
+            const rotulo = ui('verCena', visivel.trim());
+            span.setAttribute('aria-label', rotulo);
+            span.title = rotulo;
+            return span;
+        });
+    });
+    sincronizarPalavrasDeAcao(i);
+}
+
+/* Durante a narração da página, as palavras de ação ficam à vista, mas sem toque */
+function sincronizarPalavrasDeAcao(i) {
+    const narrando = !!(narracaoCena && narracaoCena.pagina === i);
+    document.querySelectorAll(`#page-text-${i} .palavra-acao`).forEach(el => {
+        if (narrando) el.setAttribute('aria-disabled', 'true');
+        else el.removeAttribute('aria-disabled');
+        el.tabIndex = narrando ? -1 : 0;
+    });
+}
+
+/* A voz chegou na palavra de ação: ela acende um instante (a criança vê de onde veio a cena) */
+function piscarPalavraDeAcao(i, n) {
+    const el = document.querySelector(`#page-text-${i} .palavra-acao[data-acao-n="${n}"]`);
+    if (!el) return;
+    el.classList.remove('acao-agora');
+    void el.offsetWidth;
+    el.classList.add('acao-agora');
+    clearTimeout(el._piscar);
+    el._piscar = setTimeout(() => el.classList.remove('acao-agora'), 1400);
+}
+
+/* Toque (ou Enter/Espaço) numa palavra de ação */
+function tocarPalavraDeAcao(el) {
+    const i = pageIndexOf(el);
+    const n = Number(el.dataset.acaoN);
+    if ((narracaoCena && narracaoCena.pagina === i) || (isReadingPage && i === currentPage) || sceneBusy[i]) return;
+    const pos = passosDeAcao(i).indexOf(n);
+    if (pos < 0) return;
+    prepararCenaParaPasso(i, pos);
+    chamarAcaoDaPagina(i, n, { palavra: true });
+    piscarPalavraDeAcao(i, n);
 }
 
 /* =====================================================================
@@ -2001,7 +2295,10 @@ function setSceneImage(pageIdx, src) {
     stage.setAttribute('aria-busy', 'true');
     page.classList.add('page-busy');
 
-    const minDelay = new Promise(resolve => setTimeout(resolve, SCENE_MIN_BUSY_MS));
+    // Durante a narração as gravuras já estão pré-carregadas e trocam sem spinner: sem a espera mínima, a troca
+    // cai na palavra da história (gravuras conduzidas, AGENTS §2.2.1)
+    const narrando = narracaoCena && narracaoCena.pagina === pageIdx;
+    const minDelay = new Promise(resolve => setTimeout(resolve, narrando ? 0 : SCENE_MIN_BUSY_MS));
     return Promise.all([decodeImage(src), minDelay]).then(() => {
         if (pedidoDeCena[pageIdx] !== pedido) return;   // chegou um pedido mais novo: ele é que desenha
         stage.classList.remove('scene-missing');
@@ -3185,6 +3482,7 @@ function reiniciarPagina(i, opcoes = {}) {
     if (sceneBusy[i]) return;
     lensImaginationState[i] = lenteInicialImag(LIVRO.paginas[i]);
     pageState[i] = { usados: new Set(), ultimo: null };
+    passosVistos(i).clear();   // as palavras de ação recomeçam a história do começo
     const area = document.getElementById(`cartoes-${i}`);
     if (area) {
         area.innerHTML = montarCartoes(i);
@@ -3371,6 +3669,7 @@ function traduzirPagina(i) {
     const cena = cenaDe(i);
     montarFalas(i);
     page.querySelector('.page-text-inner').outerHTML = montarConteudoDoTexto(i);
+    marcarPalavrasDeAcao(i);
     sincronizarBotoesTitulo();
     page.setAttribute('aria-label', ui('secaoPagina', i + 1));
     document.getElementById(`scene-bg-${i}`).alt = t(cena.alt) || paginaNoIdioma(i).titulo || '';
@@ -3719,6 +4018,11 @@ function initEventos() {
             falar(btnComando.dataset.ouvirComando);
             return;
         }
+        const palavraAcao = e.target.closest('.palavra-acao');
+        if (palavraAcao) {
+            tocarPalavraDeAcao(palavraAcao);
+            return;
+        }
         const palavra = e.target.closest('.literacy-word');
         if (palavra) {
             speakWord(palavra, palavra.dataset.palavra, palavra.dataset.silabas, palavra.dataset.emoji);
@@ -3810,6 +4114,14 @@ function initEventos() {
         if (e.target.id === 'phonics-modal') closePhonicsCard();
     });
 
+    // Palavra de ação no texto (role="button"): Enter ou Espaço também tocam
+    document.addEventListener('keydown', (e) => {
+        const pa = (e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.palavra-acao');
+        if (!pa) return;
+        e.preventDefault();
+        tocarPalavraDeAcao(pa);
+    });
+
     window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
             closePhonicsCard();
@@ -3891,6 +4203,7 @@ function monitorarAtualizacoesSW(reg) {
 function iniciarLivro() {
     aplicarIdioma();
     montarLivro();
+    for (let i = 0; i < totalPages; i++) marcarPalavrasDeAcao(i);   // "ZUP!", "BUM!"... tocáveis no texto
     traduzirInterface();
     aplicarMaiusculas();
     initEventos();
