@@ -33,7 +33,11 @@
     "chapeu-a2dd12": "96da3d911a",
     "risada-1f70cd": "a3d156eb57",
     "verde-2030ab": "a8355cd893",
-    "capa-663869": "4cfb833099"
+    "capa-663869": "4cfb833099",
+    "ajude-robin-a-fazer-o-tiro-por-c-6a2bef": "a2b31ba524",
+    "mira-no-ceu-438d06": "49a90d216d",
+    "solta-afef13": "841151b01e",
+    "puxa-749dbe": "f2ca40f4dc"
   },
   "textos": {
     "chave": "chave-dca6ea",
@@ -69,7 +73,11 @@
     "chapéu": "chapeu-a2dd12",
     "risada": "risada-1f70cd",
     "verde": "verde-2030ab",
-    "capa": "capa-663869"
+    "capa": "capa-663869",
+    "Ajude Robin a fazer o tiro por cima da barreira! Toque nas palavras na mesma ordem em que Robin fez. Cuidado: tem um cartão querendo enganar você!": "ajude-robin-a-fazer-o-tiro-por-c-6a2bef",
+    "mira no céu": "mira-no-ceu-438d06",
+    "solta": "solta-afef13",
+    "puxa": "puxa-749dbe"
   },
   "modelo": "gemini-3.8-flash-tts",
   "voz": "pt-br-storyteller-9",

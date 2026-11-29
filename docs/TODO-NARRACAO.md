@@ -262,3 +262,12 @@ Lista das páginas afetadas na varredura de 2026-11-28: `docs/narracao/fim-corta
 4. Na escuta (fase 6), confira de ouvido **as páginas com falas curtas de personagem** (a lista sai do roteiro: trechos de personagem com menos de ~4 palavras). Hoje, em Robin Hood P2: `p7-s11` ("Cof, cof, cof!", Xerife) e `p12-s4` ("Atchinf!", guarda da torre). Na regravação da P2, passe as duas para a narradora.
 
 **Robin Hood P2 (2026-11-28)**: o texto da pág. 5 mudou (empate) e a pág. 6 é nova (o desempate); as duas saíram do `paginas.json` e leem na voz do aparelho até a regravação (com autorização). O roteiro novo já segue a regra (pág. 5 sem personagem; pág. 6 com o Xerife e o Grilo em frases inteiras). As págs. 7 a 14 (antigas 6 a 13) continuam gravadas, renomeadas, mas o título falado ainda diz o número **antigo** do capítulo ("Capítulo 17" na pág. 7, que agora é o 18); por isso, e pelos fins cortados do §10, **a Parte 2 inteira precisa ser regravada** quando o humano autorizar.
+
+---
+
+## 12. Minutagem palavra a palavra para as animações (2026-11-29, pedido do humano)
+**Pedido**: ao conferir a narração com o Whisper, registrar também a minutagem das falas, porque ela serve para sincronizar as animações.
+
+**Como**: depois de gravar (e de todos os filtros), rode `python3 tools/minutagem.py --livro <livro> --parte N` (`--paginas 5,6`, `--idioma en`). O script transcreve o **MP3 final** de cada página com o Whisper local (de graça), alinha as palavras ouvidas com as do texto (`fala` do `frases-*.json`) e grava `<livro>/audio/narracao<-idioma>/parte-N/minutagem.json`: por página, `duracao`, `ouvidas` (fração das palavras do texto reconhecidas), `fimOuvido` (as 3 últimas palavras foram ouvidas: a conferência do fim cortado, §10) e, por frase, `ini`/`fim` (as mesmas marcas do `paginas.json`) e `palavras: [[palavra, ini, fim], ...]`. Palavra não ouvida ganha tempo interpolado entre as vizinhas. Páginas com menos de 90% ouvidas ou com o fim não ouvido saem na lista "páginas para ouvir".
+
+**Uso nas animações**: o tempo de uma palavra dentro do `pN.mp3` diz exatamente quando a voz chega a ela (o "ZUP!" e o "TUC!" da flecha, o "PUF!" da farinha). O `paginas.json` continua sendo o que o livro toca; a minutagem é o mapa fino para calibrar as ações e as durações.

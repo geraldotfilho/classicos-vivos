@@ -23,3 +23,15 @@ Os avisos do Whisper na Parte 2 concentram-se em **nomes próprios** (*Xervedo* 
 | `p11` | `p11-s10` | "rrronc, pfff, rrronc!" omitido na transcrição do Whisper (5,68 s de áudio) | Ouvir o ronco do guarda |
 | `p12` | `p12-s1`, `p12-s4`, `p12-s14` | Ronco (`rrronc, pfff!`), espirro (`Atchinf!`, 10,11 s) e "shervinswood" (*Xervedo*) | Ouvir espirro do Guarda da Torre e *Xervedo* |
 | `p14` | `p14-s7` | "tchim tchim" (canecas brindando) | Sem defeito esperado |
+
+---
+
+## Regravação da Parte 2 inteira (2026-11-29, autorizada pelo humano)
+- **Por quê**: os Caps. 17 e 18 novos, o Cap. 19 reescrito (a fuga no meio da festa), os títulos com o número de capítulo antigo e os fins cortados pelo gate antigo (`TODO-NARRACAO.md` §10).
+- **Como**: modo lote (preço do Flex), `--max-letras 1200` para nenhum personagem de fala única dividir um bloco longo com a narradora (§11). Roteiro refeito nas págs. 6, 7 e 9 (estava desatualizado); "Atchinf!" e "Cof, cof, cof!" com a narradora; **juiz** novo no elenco (`pt-br-podcaster-9`). 16/16 páginas, 6 palavras-chave novas (DISTÂNCIA, TRAPAÇA, BARREIRA, CÉU, NUVEM, CENTRO) e 4 falas da atividade do Cap. 18. Gasto: ~US$ 0,24 (`gastos.csv`).
+- **Conferência no arquivo final** (`tools/minutagem.py`, Whisper local): 98–100% das palavras ouvidas em todas as páginas, fim de todas as páginas ouvido, sem rajadas. A minutagem palavra a palavra ficou em `robin-hood/audio/narracao/parte-2/minutagem.json` (§12).
+- **Para ouvir**:
+  - `p8-s20` "Cof, cof, cof!" (narradora): o Whisper não ouviu palavra nenhuma nas três tentativas; a voz deve ter feito uma tosse de verdade. Confira se soa bem.
+  - `p8-s25` e `p10-s1`: o Whisper escreveu "Sherwood" e "Nortingham" no lugar de Xervedo e Nortigão; provavelmente "correção" do Whisper, mas vale ouvir os nomes.
+  - `p12-s10` (o ronco "ronc… psss… ronc") e `p9-s17` (o "toc, toc, toc"): onomatopeias que o Whisper escreve de outro jeito.
+  - O juiz (pág. 7) e o tempo do "ZUP!" ao "TUC!" na pág. 7 (23,6 s na voz gravada).
