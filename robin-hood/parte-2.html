@@ -184,24 +184,17 @@
             position: absolute; inset: 0; overflow: hidden; z-index: 6; pointer-events: none;
             background: #cfe3ee;
         }
-        .rh2-p7-palco { background: #6fa6da; }
-        .rh2-p6-mundo, .rh2-p7-mundo {
+        /* Pág. 7: a cena inteira é UM canvas do tamanho da cena (RH2P7). contain + isolation: o que muda nele nunca
+           faz o navegador repintar o resto da página (o texto não pisca). */
+        .rh2-p7-palco { background: #6fa6da; contain: strict; isolation: isolate; }
+        .rh2-p7-tela { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+        .rh2-p6-mundo {
             position: absolute; left: 0; top: 0; width: 4128px; height: 1024px;
             transform-origin: 0 0;
             will-change: transform;
         }
-        .rh2-p7-mundo { height: 2600px; }
         .rh2-p6-mundo > img.rh2-p6-pano { display: block; width: 100%; height: 100%; }
-        .rh2-p7-ceu { position: absolute; left: 0; top: 0; width: 4128px; height: 1576px; display: block; }
-        .rh2-p7-pano { position: absolute; left: 0; width: 4128px; height: 1024px; display: block; }
-        /* Robin mirando para o céu: a variante só aparece sobre ele (máscara oval suave) */
-        .rh2-p7-robin-ceu {
-            position: absolute; left: 0; width: 840px; height: 1024px; display: block; opacity: 0;
-            transition: opacity 0.6s ease;
-            -webkit-mask-image: radial-gradient(ellipse 380px 600px at 440px 600px, #000 78%, transparent 100%);
-            mask-image: radial-gradient(ellipse 380px 600px at 440px 600px, #000 78%, transparent 100%);
-        }
-        .rh2-p6-svg, .rh2-p7-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .rh2-p6-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
         .rh2-p6-flecha { filter: drop-shadow(0 6px 5px rgba(30, 15, 5, 0.38)); }
         .rh2-p6-estouro { opacity: 0; }
         .rh2-p6-estouro.pop { animation: rh2P6Estouro 0.75s cubic-bezier(0.2, 1.35, 0.4, 1) forwards; }
@@ -230,25 +223,7 @@
             80% { opacity: 1; }
             100% { opacity: 0; }
         }
-        /* Cap. 18: o céu (sol que gira devagar, flâmulas nos mastros, a nuvem que balança com a flecha dentro) */
-        .rh2-sol-raios { animation: rh2Girar 60s linear infinite; }
-        .rh2-flamulinha { animation: rh2Flamula 2.2s ease-in-out infinite; }
-        #rh2-p7-nuvem-sol { transform-box: fill-box; transform-origin: center; }
-        #rh2-p7-nuvem-sol.balanca { animation: rh2NuvemBalanca 0.9s ease-in-out infinite; }
-        @keyframes rh2NuvemBalanca {
-            0%, 100% { transform: scale(1) translate(0, 0); }
-            50% { transform: scale(1.04, 0.97) translate(0, 6px); }
-        }
-        .rh2-p7-rastro { fill: none; stroke: #FFF7D6; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; }
-        .rh2-p7-rastro.dourado { stroke: #FFD95A; stroke-width: 15; opacity: 0.9; filter: drop-shadow(0 0 8px rgba(255, 220, 90, 0.9)); }
-        /* Reflexo do sol na "lente" (camada de tela, sobre o mundo): brilho no sol + manchas na diagonal oposta */
-        .rh2-p7-reflexo {
-            position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity 0.25s linear;
-            background:
-                radial-gradient(circle at var(--sx) var(--sy), rgba(255, 250, 220, 0.75) 0, rgba(255, 236, 160, 0.35) 9%, rgba(255, 236, 160, 0) 26%),
-                radial-gradient(circle at calc((var(--sx) + var(--fx)) / 2) calc((var(--sy) + var(--fy)) / 2), rgba(255, 245, 200, 0.28) 0, rgba(255, 245, 200, 0) 4%),
-                radial-gradient(circle at var(--fx) var(--fy), rgba(190, 230, 255, 0.25) 0, rgba(190, 230, 255, 0) 7%);
-        }
+        /* Cap. 18 (pág. 7): tudo é desenhado no canvas de RH2P7 (céu, sol, nuvens, flâmulas, flecha, reflexo) */
         @keyframes rh2Girar { to { transform: rotate(360deg); } }
         @keyframes rh2P6Estouro {
             0%   { opacity: 0; }
@@ -349,12 +324,7 @@
             .rh2-p6-estouro.pop,
             .rh2-poeira-grupo.pop .rh2-poeira,
             .rh2-toc.pop,
-            .rh2-sol-raios,
-            .rh2-flamulinha,
-            #rh2-p7-nuvem-sol.balanca,
-            .rh2-p7-robin-ceu,
             .rh2-linha,
-            .rh2-p7-reflexo,
             .rh2-p8-chapeu-voo,
             .rh2-p8-confete,
             .rh2-p8-fita,
@@ -470,11 +440,13 @@
     };
 
     function RH2Camera(o) {
-        // o: { palco, mundo, W, H (mundo), HREF (altura que enche a cena com z = 1), inicio, aoAplicar(vista) }
+        // o: { palco, mundo, W, H (mundo), HREF (altura que enche a cena com z = 1), inicio, aoAplicar(vista), desenhar(vista) }
+        // Com `desenhar` (pág. 7, cena num <canvas>), a câmera não mexe em transform nenhum: só entrega a vista
+        // ({ s, tx, ty, dx, dy (tremor), bw, bh, cx, cy }) para a página desenhar.
         const st = { cam: { ...o.inicio }, cena: null, t0: 0, quadro: 0, tremor: null, vista: null };
         function aplicar() {
-            const palco = RH2.el(o.palco), mundo = RH2.el(o.mundo);
-            if (!palco || !mundo) return;
+            const palco = RH2.el(o.palco), mundo = o.mundo ? RH2.el(o.mundo) : null;
+            if (!palco || (!mundo && !o.desenhar)) return;
             const bw = palco.clientWidth, bh = palco.clientHeight;
             if (!bw || !bh) return;
             const s = Math.max((bh / o.HREF) * st.cam.z, bw / o.W, bh / o.H);
@@ -483,9 +455,10 @@
             ty = Math.min(0, Math.max(bh - o.H * s, ty));
             const tr = st.tremor ? st.tremor() : null;
             const dx = tr ? tr.x : 0, dy = tr ? tr.y : 0;
-            mundo.style.transform = `translate3d(${(tx + dx).toFixed(2)}px, ${(ty + dy).toFixed(2)}px, 0) scale(${s.toFixed(5)})`;
-            st.vista = { s, tx, ty, bw, bh, cx: (bw / 2 - tx) / s, cy: (bh / 2 - ty) / s };
+            if (mundo) mundo.style.transform = `translate3d(${(tx + dx).toFixed(2)}px, ${(ty + dy).toFixed(2)}px, 0) scale(${s.toFixed(5)})`;
+            st.vista = { s, tx, ty, dx, dy, bw, bh, cx: (bw / 2 - tx) / s, cy: (bh / 2 - ty) / s };
             if (o.aoAplicar) o.aoAplicar(st.vista);
+            if (o.desenhar) o.desenhar(st.vista);
         }
         // Toca uma cena: { dur (ms), passo(t 0..1), fim() }. Uma cena nova substitui a que estiver tocando.
         function tocar(cena) {
@@ -562,6 +535,25 @@
                 <path id="${p}-corda-esq" class="rh2-corda" d="" /><path id="${p}-corda-dir" class="rh2-corda" d="" />
                 <g id="${p}-poeira" class="rh2-poeira-grupo" opacity="0">${nuvens}</g>`;
         }
+        // Onde fica cada peça num instante (pixels do mundo): a pág. 6 desenha com DOM/SVG e a pág. 7 com canvas
+        function geometria(OY, ang, dx, puxa) {
+            const andar = dx > 0.5 ? Math.abs(Math.sin(dx / 38)) * 9 : 0;   // passinhos enquanto anda
+            const cos = Math.cos(ang * Math.PI / 180);
+            const guardas = GUARDAS.map(gd => ({ lado: gd.lado, x: gd.x - GW / 2 + dx, y: OY + BASE + 6 - GH - andar, w: GW, h: GH, andar, incl: (gd.lado === 'esq' ? -1 : 1) * 9 * puxa }));
+            // corda: das mãos do guarda até o alto da barreira (que sobe com o ângulo)
+            const cordas = GUARDAS.map(gd => {
+                const sinal = gd.lado === 'esq' ? 1 : -1;
+                const mx = gd.x + dx + sinal * (GW * 0.47 - 14 * puxa), my = OY + BASE + 6 - GH * 0.67 + 6 * puxa;
+                const ax = BX + dx - sinal * BW * 0.4, ay = OY + BASE - BH * 0.8 * cos;
+                const folga = 60 * (1 - puxa) + 6;
+                return { lado: gd.lado, mx, my, qx: (mx + ax) / 2, qy: Math.max(my, ay) + folga, ax, ay };
+            });
+            const barreira = { x: BX - BW / 2 + dx, y: OY + BASE - BH, w: BW, h: BH };
+            const sombra = { x: BX - BW * 0.62 + dx, y: OY + BASE - 26, w: BW * 1.24, h: 52, alfa: 0.25 + 0.55 * cos };
+            const x0 = Math.min(barreira.x, sombra.x, ...guardas.map(g => g.x)), x1 = Math.max(barreira.x + BW, sombra.x + sombra.w, ...guardas.map(g => g.x + g.w));
+            const y0 = Math.min(barreira.y, ...guardas.map(g => g.y)), y1 = Math.max(sombra.y + sombra.h, ...guardas.map(g => g.y + g.h));
+            return { barreira, sombra, guardas, cordas, caixa: { x: x0, y: y0, w: x1 - x0, h: y1 - y0 } };
+        }
         // Desenha a barreira num instante: ang (graus, 0 = de pé), dx (deslocamento da entrada), puxa (0..1: guardas inclinados)
         function desenhar(p, OY, ang, dx, puxa, visivel) {
             const b = RH2.el(`${p}-barreira`), sombra = RH2.el(`${p}-barreira-sombra`);
@@ -572,23 +564,18 @@
                 sombra.style.opacity = visivel ? (0.25 + 0.55 * Math.cos(ang * Math.PI / 180)).toFixed(2) : '0';
                 sombra.style.transform = `translate3d(${dx.toFixed(1)}px, 0, 0)`;
             }
-            const andar = dx > 0.5 ? Math.abs(Math.sin(dx / 38)) * 9 : 0;   // passinhos enquanto anda
-            GUARDAS.forEach(gd => {
+            const geo = geometria(OY, ang, dx, puxa);
+            GUARDAS.forEach((gd, i) => {
                 const g = RH2.el(`${p}-guarda-${gd.lado}`);
                 if (!g) return;
                 g.style.opacity = visivel ? '1' : '0';
-                const incl = (gd.lado === 'esq' ? -1 : 1) * 9 * puxa;
-                g.style.transform = `translate3d(${dx.toFixed(1)}px, ${(-andar).toFixed(1)}px, 0) ${gd.lado === 'dir' ? 'scaleX(-1) ' : ''}rotate(${(gd.lado === 'dir' ? -incl : incl).toFixed(2)}deg)`;
-                // corda: das mãos do guarda até o alto da barreira (que sobe com o ângulo)
+                const incl = geo.guardas[i].incl;
+                g.style.transform = `translate3d(${dx.toFixed(1)}px, ${(-geo.guardas[i].andar).toFixed(1)}px, 0) ${gd.lado === 'dir' ? 'scaleX(-1) ' : ''}rotate(${(gd.lado === 'dir' ? -incl : incl).toFixed(2)}deg)`;
                 const c = RH2.el(`${p}-corda-${gd.lado}`);
                 if (!c) return;
                 if (!visivel) { c.setAttribute('d', ''); return; }
-                const sinal = gd.lado === 'esq' ? 1 : -1;
-                const mx = gd.x + dx + sinal * (GW * 0.47 - 14 * puxa), my = OY + BASE + 6 - GH * 0.67 + 6 * puxa;
-                const cos = Math.cos(ang * Math.PI / 180);
-                const ax = BX + dx - sinal * BW * 0.4, ay = OY + BASE - BH * 0.8 * cos;
-                const folga = 60 * (1 - puxa) + 6;
-                c.setAttribute('d', `M${mx.toFixed(1)},${my.toFixed(1)} Q${((mx + ax) / 2).toFixed(1)},${(Math.max(my, ay) + folga).toFixed(1)} ${ax.toFixed(1)},${ay.toFixed(1)}`);
+                const k = geo.cordas[i];
+                c.setAttribute('d', `M${k.mx.toFixed(1)},${k.my.toFixed(1)} Q${k.qx.toFixed(1)},${k.qy.toFixed(1)} ${k.ax.toFixed(1)},${k.ay.toFixed(1)}`);
             });
         }
         function poeira(p) {
@@ -615,7 +602,7 @@
             }
             return { ang, dx, puxa: t > 0.8 ? RH2.lerp(1, 0.35, (t - 0.8) / 0.2) : puxa };
         }
-        return { BX, BASE, BH, BW, html, svg, desenhar, poeira, quadroDaSubida, DEITADA, ENTRADA };
+        return { BX, BASE, BH, BW, html, svg, desenhar, geometria, poeira, quadroDaSubida, DEITADA, ENTRADA };
     })();
 
     /* ---- Cap. 17 (Pág. 6): o tiro do capitão (no amarelo) e a barreira ------------------------------------ */
@@ -807,71 +794,83 @@
         return { tiroDoGuarda, ergueBarreira, reiniciar, estado: st, camera: cam, ALVO, ACERTO_GUARDA, ARCO_ROBIN };
     })();
 
-    // As flechas e os brilhos do Cap. 18 (mesmo desenho das do Cap. 17: a ponta fica na origem e aponta para a direita)
-    const RH2P7_FLECHAS = `<path id="rh2-p7-rastro" class="rh2-p7-rastro" d="" />
-        <g id="rh2-p7-flecha-guarda" class="rh2-p6-flecha">
-            <rect x="-330" y="-6" width="318" height="12" rx="5" fill="#8C714D"/><rect x="-330" y="-6" width="318" height="5" rx="2" fill="#B89B72"/>
-            <polygon points="-18,-17 16,0 -18,17" fill="#94A3B8"/><polygon points="-344,-26 -284,-6 -306,0 -352,-14" fill="#64748B"/><polygon points="-344,26 -284,6 -306,0 -352,14" fill="#475569"/>
-        </g>
-        <g id="rh2-p7-flecha-robin" class="rh2-p6-flecha">
-            <rect x="-330" y="-6" width="318" height="12" rx="5" fill="#9A5B2C"/><rect x="-330" y="-6" width="318" height="5" rx="2" fill="#C47D44"/>
-            <polygon points="-18,-17 16,0 -18,17" fill="#D97706"/><polygon points="-344,-26 -284,-6 -306,0 -352,-14" fill="#DC2626"/>
-            <polygon points="-344,26 -284,6 -306,0 -352,14" fill="#B91C1C"/><polygon points="-322,-20 -280,-6 -294,-2 -328,-12" fill="#F59E0B"/>
-        </g>
-        <g id="rh2-p7-brilho-ponta" transform="scale(0.001)">
-            <circle r="70" fill="#FFF3B0" opacity="0.45"/>
-            <polygon points="0,-78 11,-14 70,0 11,14 0,78 -11,14 -70,0 -11,-14" fill="#FFF8D6"/>
-            <polygon points="0,-40 7,-7 40,0 7,7 0,40 -7,7 -40,0 -7,-7" fill="#FFD447" transform="rotate(45)"/>
-        </g>
-        <g id="rh2-p7-estouro" class="rh2-p6-estouro">
-            <polygon points="0,-120 22,-38 100,-58 46,0 100,58 22,38 0,120 -22,38 -100,58 -46,0 -100,-58 -22,-38" fill="#FDE047" opacity="0.92"/>
-            <polygon points="0,-60 12,-18 52,-30 24,0 52,30 12,18 0,60 -12,18 -52,30 -24,0 -52,-30 -12,-18" fill="#FFFFFF" opacity="0.85"/>
-            <polygon points="-90,-70 -60,-58 -78,-44" fill="#E7C46A"/><polygon points="-86,74 -58,58 -74,46" fill="#D9A441"/><polygon points="80,-76 110,-90 96,-58" fill="#F59E0B"/>
-        </g>`;
-
     /* ---- Cap. 18 (Pág. 7): o disparo para o céu ------------------------------------------------------------
-       Mundo 4128 × 2600: o céu (p7-ceu.webp, 4128 × 1576, degradê que casa coluna a coluna com o céu pintado)
+       Mundo lógico 4128 × 2600: o céu (p7-ceu.webp, 4128 × 1576, degradê que casa coluna a coluna com o céu pintado)
        em cima e a panorâmica embaixo (y = OY). Nuvens de papel em três planos com paralaxe, o sol com brilho, as
        pontas dos mastros e os cordões de bandeirinhas que a panorâmica cortava. A barreira e a flecha do capitão
        já estão lá (o estado vem do Cap. 17). Robin mira para o céu (a variante p7-robin-ceu.webp aparece só sobre
-       ele, com máscara suave) e a flecha viaja por um caminho (spline) que sobe, entra na nuvem perto do sol,
-       volta brilhando, desce por cima da barreira e crava no centro. A câmera segue a flecha. */
+       ele, com máscara suave) e a flecha faz um voo BALÍSTICO (parábola de verdade: sobe desacelerando, atravessa
+       a nuvem branquinha no ápice, perto do sol, volta brilhando e desce acelerando até o centro do alvo).
+
+       DESENHO NUM <canvas> SÓ (2026-11-29, o "pisca-pisca" do tablet do autor): antes, o mundo era um <div> de
+       4128 × 2600 px com will-change, duas SVGs do tamanho do mundo e camadas animadas por dentro (raios do sol,
+       flâmulas, barreira, reflexo). O navegador partia isso em ~52 camadas compostas (~34 Mpx de área) e a
+       paralaxe das nuvens (atributo transform em grupos do tamanho do céu) invalidava a SVG inteira a cada quadro:
+       ~20 s de rasterização em 13 s de voo. Num tablet a memória de GPU estoura e o navegador joga fora e refaz
+       os ladrilhos de TODAS as camadas, o texto também: piscava tudo. Agora a cena inteira é UMA camada (o
+       canvas, do tamanho da cena na tela, com no máximo 1,5× a densidade da tela e ~1,5 Mpx); as imagens viram bitmaps em pedaços de até
+       2064 px (o céu, um degradê, em meia resolução; cada nuvem é um bitmap pequeno, desenhado uma vez) e cada
+       quadro é só uma pilha de drawImage. O resto da página não é repintado (contain: strict no palco). */
     const RH2P7 = (() => {
         const W = 4128, H = 2600, OY = 1576, HI = 1024;
         const P6 = RH2P6;
         const ALVO = { x: P6.ALVO.x, y: OY + P6.ALVO.y };
         const ACERTO_GUARDA = { x: P6.ACERTO_GUARDA.x, y: OY + P6.ACERTO_GUARDA.y };
         const ARCO = { x: P6.ARCO_ROBIN.x, y: OY + P6.ARCO_ROBIN.y, ang: P6.ARCO_ROBIN.ang };   // mira na horizontal
-        const ARCO_CEU = { x: 620, y: OY + 220, ang: -45 };   // ponta da flecha no arco apontado para o céu (variante p7-robin-ceu)
+        // ponta da flecha no arco apontado para o céu (variante p7-robin-ceu); o ângulo é o da saída do voo
+        const ANG_SAIDA = -60;
+        const ARCO_CEU = { x: 620, y: OY + 220, ang: ANG_SAIDA };
         const RECUO = 34;                                       // quanto a flecha recua no PUXA
-        const SOL = { x: 1880, y: 250, r: 120 };
-        const NUVEM_SOL = { x: 1560, y: 360, w: 640 };          // a nuvem branquinha em que a flecha entra
-        const CRAVADA = [0.2, 0.5], ESCALA_LONGE = 0.5;
+        const CRAVADA = [0.2, 0.5], ESCALA_LONGE = 0.5, ESCALA_CEU = 1.4;
         const INICIO = { cx: 1300, cy: OY + 420, z: 0.85 };     // Robin, a barreira e um pedaço do céu
         const PERTO_ROBIN = { cx: 780, cy: OY + 380, z: 1.45 };
         const MIRA_CEU = { cx: 1000, cy: OY - 40, z: 0.8 };    // a câmera olha para onde ele mira
         const FESTA = { cx: 3200, cy: OY + 520, z: 1 };
+        const ZOOM_ALVO = 2.1;
+
+        // ---- o voo: uma parábola de verdade (x anda reto no tempo; y é quadrático: gravidade constante) ---------
+        // y(x) = y0 − tan(θ)·(x − x0) + a·(x − x0)², que sai do arco no ângulo da flecha e passa pelo CENTRO do alvo.
         const DUR = 11000;                                      // a viagem (~11 s, do ZUP ao TUC da narração)
+        const VOO = (() => {
+            const x0 = ARCO_CEU.x, y0 = ARCO_CEU.y, dx = ALVO.x - x0;
+            const tg = Math.tan(-ANG_SAIDA * Math.PI / 180);
+            const a = (ALVO.y - y0 + tg * dx) / (dx * dx);
+            const vx = dx / (DUR / 1000);                       // px do mundo por segundo (constante)
+            const apice = { x: x0 + tg / (2 * a), y: y0 - tg * tg / (4 * a) };
+            return { x0, y0, tg, a, vx, g: 2 * a * vx * vx, apice, tApice: (apice.x - x0) / vx };
+        })();
+        function naParabola(t) {   // t em segundos de voo → posição, velocidade e ângulo da tangente
+            const u = VOO.vx * t, x = VOO.x0 + u, y = VOO.y0 - VOO.tg * u + VOO.a * u * u;
+            const vy = VOO.vx * (2 * VOO.a * u - VOO.tg);
+            return { x, y, vx: VOO.vx, vy, ang: Math.atan2(vy, VOO.vx) * 180 / Math.PI };
+        }
+        // O sol e a nuvem branquinha ficam no ápice: a flecha entra na nuvem subindo devagar, atravessa (some de
+        // verdade atrás da nuvem, que é desenhada na frente) e sai do outro lado já descendo, sem parar no ar.
+        const SOL = { x: 2700, y: 270, r: 120 };
+        const NUVEM_SOL = { x: VOO.apice.x + 90, y: VOO.apice.y + 95, w: 900 };
+        const NUVEM_SOL_X = [NUVEM_SOL.x - NUVEM_SOL.w * 0.4, NUVEM_SOL.x + NUVEM_SOL.w * 0.42];   // onde a ponta entra e sai
+        const T_ENTRA = (NUVEM_SOL_X[0] - VOO.x0) / VOO.vx, T_SAI = (NUVEM_SOL_X[1] - VOO.x0) / VOO.vx;
+        const T_FINAL = DUR / 1000 - 1.3;                       // a última descida (onde o passo espera o TUC)
+
         const st = {
             robin: 'arco',          // arco | mirando | voando | cravada
             puxada: 0, mira: 0,     // 0..1
-            api: null, voo: null, tuc: false, efeitos: [], quadroEfeitos: 0
+            alfaRobin: 0,           // a variante mirando para o céu (aparece em 0,6 s)
+            api: null, voo: null, tuc: false, efeitos: [], estouro: null, vista: null, assentar: null
         };
-        const camadas = [];          // paralaxe: { g, f } (f < 1: mais longe; f > 1: na frente)
+        const tela = { el: null, ctx: null, w: 0, h: 0, k: 1, cssW: 0, cssH: 0 };
+        const bmp = {};             // bitmaps prontos (céu, panorâmica em pedaços, nuvens, sol, barreira, Robin)
+        const anim = { rodando: false, quadro: 0, ultimo: 0, ultimoDesenho: 0, sujo: true };
+
         const cam = RH2Camera({
-            palco: 'rh2-p7-palco', mundo: 'rh2-p7-mundo', W, H, HREF: HI, inicio: INICIO,
-            aoAplicar: (v) => {
-                // paralaxe: cada plano anda (1 - f) vezes o que a câmera andou desde o enquadramento de referência
-                for (const c of camadas) {
-                    const dx = (v.cx - 2064) * (1 - c.f), dy = (v.cy - 1300) * (1 - c.f) * 0.6;
-                    c.g.setAttribute('transform', `translate(${dx.toFixed(1)} ${dy.toFixed(1)})`);
-                }
-                reflexo(v);
-            }
+            palco: 'rh2-p7-palco', mundo: null, W, H, HREF: HI, inicio: INICIO,
+            desenhar: (v) => { st.vista = v; pedirQuadro(); }
         });
 
-        // ---- o céu: nuvens de papel (círculos sobrepostos em três cópias: sombra, espessura do papel e face) ---
-        function nuvem(x, y, w, sem) {
+        // ---- nuvens de papel (círculos sobrepostos em três cópias: sombra, espessura do papel e face) ------------
+        // Cada nuvem vira um bitmap pequeno uma vez só (SVG → imagem → canvas), em 0,6 da escala do mundo.
+        const ESC_NUVEM = 0.6;
+        function nuvemSvg(x, y, w, sem) {
             const r = (n) => { const s = Math.sin(sem * 91.7 + n * 12.9898) * 43758.5453; return s - Math.floor(s); };
             const bolas = [];
             const n = 5 + Math.floor(r(1) * 3);
@@ -883,160 +882,396 @@
             bolas.push([x, y + w * 0.02, w * 0.2], [x - w * 0.25, y + w * 0.04, w * 0.14], [x + w * 0.27, y + w * 0.04, w * 0.14]);
             const circ = (dx, dy, cor, op) => `<g fill="${cor}"${op ? ` opacity="${op}"` : ''}>${bolas.map(b => `<circle cx="${(b[0] + dx).toFixed(0)}" cy="${(b[1] + dy).toFixed(0)}" r="${b[2].toFixed(0)}"/>`).join('')}</g>`;
             const base = `<rect x="${(x - w * 0.36).toFixed(0)}" y="${(y + w * 0.02).toFixed(0)}" width="${(w * 0.72).toFixed(0)}" height="${(w * 0.11).toFixed(0)}" rx="${(w * 0.055).toFixed(0)}"`;
-            return `<g class="rh2-nuvem">${circ(10, 18, '#5C7EA6', 0.16)}${base.replace('<rect', '<rect fill="#5C7EA6" opacity="0.16" transform="translate(10 18)"')}/>`
+            const svg = `${circ(10, 18, '#5C7EA6', 0.16)}${base.replace('<rect', '<rect fill="#5C7EA6" opacity="0.16" transform="translate(10 18)"')}/>`
                 + `${circ(0, 8, '#E4D5BE')}${base.replace('<rect', '<rect fill="#E4D5BE" transform="translate(0 8)"')}/>`
                 + `${circ(0, 0, '#FFF9EE')}${base.replace('<rect', '<rect fill="#FFF9EE"')}/>`
-                + `<g fill="#FFFFFF" opacity="0.55">${bolas.slice(0, n).map(b => `<circle cx="${(b[0] - b[2] * 0.18).toFixed(0)}" cy="${(b[1] - b[2] * 0.22).toFixed(0)}" r="${(b[2] * 0.55).toFixed(0)}"/>`).join('')}</g></g>`;
+                + `<g fill="#FFFFFF" opacity="0.55">${bolas.slice(0, n).map(b => `<circle cx="${(b[0] - b[2] * 0.18).toFixed(0)}" cy="${(b[1] - b[2] * 0.22).toFixed(0)}" r="${(b[2] * 0.55).toFixed(0)}"/>`).join('')}</g>`;
+            let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+            for (const b of bolas) { x0 = Math.min(x0, b[0] - b[2]); y0 = Math.min(y0, b[1] - b[2]); x1 = Math.max(x1, b[0] + b[2] + 10); y1 = Math.max(y1, b[1] + b[2] + 18); }
+            y1 = Math.max(y1, y + w * 0.13 + 18);
+            return { svg, caixa: { x: Math.floor(x0 - 4), y: Math.floor(y0 - 4), w: Math.ceil(x1 - x0 + 8), h: Math.ceil(y1 - y0 + 8) } };
         }
-        const LONGE = [[260, 980, 300], [980, 1180, 260], [2700, 880, 340], [3400, 1120, 280], [3950, 760, 300], [1900, 1240, 240], [3100, 420, 260], [600, 360, 280]];
-        const MEIO = [[420, 1250, 420], [2350, 1050, 460], [3700, 1380, 400], [1150, 620, 360], [2850, 640, 380], [300, 140, 340], [3700, 230, 360]];
-        const FRENTE = [[1000, 1000, 520], [2650, 1300, 560], [3350, 820, 480]];
-        function svgCeu() {
-            const raios = Array.from({ length: 16 }, (_, i) => {
-                const a = i * Math.PI / 8, a1 = a - 0.07, a2 = a + 0.07, r1 = SOL.r * 1.25, r2 = SOL.r * (i % 2 ? 2.3 : 2.9);
-                return `<polygon points="${(SOL.x + Math.cos(a1) * r1).toFixed(0)},${(SOL.y + Math.sin(a1) * r1).toFixed(0)} ${(SOL.x + Math.cos(a) * r2).toFixed(0)},${(SOL.y + Math.sin(a) * r2).toFixed(0)} ${(SOL.x + Math.cos(a2) * r1).toFixed(0)},${(SOL.y + Math.sin(a2) * r1).toFixed(0)}"/>`;
-            }).join('');
+        const LONGE = [[260, 980, 300], [980, 1180, 260], [2700, 880, 340], [3400, 1120, 280], [3950, 760, 300], [1900, 1240, 240], [3500, 420, 260], [600, 360, 280]];
+        const MEIO = [[420, 1250, 420], [2350, 1050, 460], [3700, 1380, 400], [1150, 620, 360], [3150, 640, 380], [300, 140, 340], [3800, 230, 360]];
+        const FRENTE = [[1000, 1000, 520], [2650, 1300, 560], [3450, 860, 480]];
+        const PLANOS = [   // f: quanto o plano anda com a câmera (< 1 longe, > 1 na frente); a nuvem do sol anda junto (1)
+            { id: 'longe', f: 0.55, alfa: 0.82, lista: LONGE, sem: 1 },
+            { id: 'meio', f: 0.78, alfa: 1, lista: MEIO, sem: 20 },
+            { id: 'sol', f: 1, alfa: 1, lista: [[NUVEM_SOL.x, NUVEM_SOL.y, NUVEM_SOL.w]], sem: 77 },
+            { id: 'frente', f: 1.18, alfa: 1, lista: FRENTE, sem: 40 }
+        ];
+
+        // ---- o que a panorâmica cortava na emenda: telhado da esquerda, pontas dos mastros e cordões (um bitmap) --
+        const EMENDA = { x: 0, y: OY - 190, w: 2400, h: 200 };
+        function emendaSvg() {
             const mastro = (x) => `<rect x="${x - 15}" y="${OY - 150}" width="30" height="156" rx="4" fill="#A26B45"/><rect x="${x - 15}" y="${OY - 150}" width="9" height="156" fill="#C08A5E" opacity="0.7"/>
-                <rect x="${x - 15}" y="${OY - 70}" width="30" height="76" fill="#635350"/><circle cx="${x}" cy="${OY - 158}" r="19" fill="#E9B949"/><circle cx="${x - 6}" cy="${OY - 164}" r="7" fill="#FFF3C4" opacity="0.8"/>
-                <g class="rh2-flamulinha" style="transform-origin:${x}px ${OY - 140}px"><polygon points="${x + 14},${OY - 146} ${x + 96},${OY - 128} ${x + 14},${OY - 108}" fill="#C0392B"/><polygon points="${x + 14},${OY - 146} ${x + 96},${OY - 128} ${x + 14},${OY - 136}" fill="#E05A47"/></g>`;
+                <rect x="${x - 15}" y="${OY - 70}" width="30" height="76" fill="#635350"/><circle cx="${x}" cy="${OY - 158}" r="19" fill="#E9B949"/><circle cx="${x - 6}" cy="${OY - 164}" r="7" fill="#FFF3C4" opacity="0.8"/>`;
             const corda = (pts) => `<path d="${pts}" fill="none" stroke="#E8D9BC" stroke-width="5" stroke-linecap="round"/>`;
-            return `<defs>
-                    <radialGradient id="rh2-p7-halo"><stop offset="0%" stop-color="#FFF8D2" stop-opacity="0.95"/><stop offset="35%" stop-color="#FFE9A0" stop-opacity="0.55"/><stop offset="100%" stop-color="#FFE9A0" stop-opacity="0"/></radialGradient>
-                </defs>
-                <circle cx="${SOL.x}" cy="${SOL.y}" r="${SOL.r * 5}" fill="url(#rh2-p7-halo)"/>
-                <g class="rh2-sol-raios" fill="#FFE07A" opacity="0.7" style="transform-origin:${SOL.x}px ${SOL.y}px">${raios}</g>
-                <circle cx="${SOL.x + 6}" cy="${SOL.y + 10}" r="${SOL.r}" fill="#E9A23B"/>
-                <circle cx="${SOL.x}" cy="${SOL.y}" r="${SOL.r}" fill="#FFD447"/>
-                <circle cx="${SOL.x - 34}" cy="${SOL.y - 36}" r="${SOL.r * 0.42}" fill="#FFF1B0" opacity="0.75"/>
-                <g id="rh2-p7-nuvens-longe" opacity="0.82">${LONGE.map((n, i) => nuvem(n[0], n[1], n[2], i + 1)).join('')}</g>
-                <g id="rh2-p7-nuvens-meio">${MEIO.map((n, i) => nuvem(n[0], n[1], n[2], i + 20)).join('')}</g>
-                <!-- o que a panorâmica cortava na emenda: telhado da esquerda, pontas dos mastros e cordões -->
-                <polygon points="0,${OY + 2} 74,${OY + 2} 0,${OY - 160}" fill="#B98455"/><polygon points="0,${OY - 120} 18,${OY - 120} 0,${OY - 160}" fill="#8E5E39"/>
+            return `<polygon points="0,${OY + 2} 74,${OY + 2} 0,${OY - 160}" fill="#B98455"/><polygon points="0,${OY - 120} 18,${OY - 120} 0,${OY - 160}" fill="#8E5E39"/>
                 ${corda(`M688,${OY - 128} Q980,${OY - 40} 1280,${OY - 128}`)}${corda(`M1280,${OY - 128} Q1500,${OY - 30} 1780,${OY + 4}`)}${corda(`M1760,${OY + 4} Q1795,${OY - 14} 1830,${OY + 4}`)}${corda(`M2300,${OY + 4} Q2330,${OY - 10} 2360,${OY + 4}`)}
                 ${corda(`M688,${OY - 128} Q660,${OY - 60} 640,${OY + 4}`)}${corda(`M740,${OY + 4} Q720,${OY - 70} 688,${OY - 128}`)}${corda(`M1230,${OY + 4} Q1250,${OY - 70} 1280,${OY - 128}`)}${corda(`M1296,${OY + 4} Q1290,${OY - 70} 1280,${OY - 128}`)}
                 ${mastro(687)}${mastro(1280)}`;
         }
-        function svgFrente() {
-            return `<g id="rh2-p7-nuvem-sol">${nuvem(NUVEM_SOL.x, NUVEM_SOL.y, NUVEM_SOL.w, 77)}</g>
-                <g id="rh2-p7-nuvens-frente">${FRENTE.map((n, i) => nuvem(n[0], n[1], n[2], i + 40)).join('')}</g>`;
-        }
+        const MASTROS = [687, 1280];
 
-        // ---- o caminho da flecha: Catmull-Rom por pontos do mundo, percorrido pelo comprimento ----------------
-        // Pontos: o arco, a subida, a nuvem perto do sol (entra e sai), a descida por cima da barreira e o alvo.
-        const PONTOS = () => [
-            { x: ARCO_CEU.x, y: ARCO_CEU.y },
-            { x: 850, y: 1560 }, { x: 990, y: 960 }, { x: 1170, y: 560 },
-            { x: 1430, y: 340 },              // entra na nuvem
-            { x: 1700, y: 360 },              // sai dela, ao lado do sol
-            { x: 1860, y: 560 }, { x: 2000, y: 1000 },
-            { x: 2140, y: 1460 },             // por cima da barreira (topo em y ≈ OY + 285)
-            { x: 2650, y: 1880 }, { x: 3300, y: 2110 },
-            { x: ALVO.x, y: ALVO.y }
-        ];
-        // tempo (s) em que a flecha passa por cada ponto (o resto se interpola): rápida na saída, devagar no alto,
-        // escondida na nuvem ~1,6 s ("Cadê a flecha?"), rápida na descida
-        const TEMPOS = [0, 0.55, 1.2, 2.0, 2.95, 4.6, 5.5, 6.4, 7.3, 8.5, 9.7, 11.0];
-        let caminho = null;
-        function montarCaminho() {
-            const P = PONTOS();
-            const seg = [];
-            const cr = (p0, p1, p2, p3, t) => {
-                const t2 = t * t, t3 = t2 * t;
-                return {
-                    x: 0.5 * ((2 * p1.x) + (-p0.x + p2.x) * t + (2 * p0.x - 5 * p1.x + 4 * p2.x - p3.x) * t2 + (-p0.x + 3 * p1.x - 3 * p2.x + p3.x) * t3),
-                    y: 0.5 * ((2 * p1.y) + (-p0.y + p2.y) * t + (2 * p0.y - 5 * p1.y + 4 * p2.y - p3.y) * t2 + (-p0.y + 3 * p1.y - 3 * p2.y + p3.y) * t3)
-                };
-            };
-            const amostras = [];   // { x, y, s (comprimento acumulado), no (índice do ponto, fracionário) }
-            let s = 0, ant = null;
-            for (let i = 0; i < P.length - 1; i++) {
-                const p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(P.length - 1, i + 2)];
-                for (let k = 0; k < 40; k++) {
-                    const q = cr(p0, p1, p2, p3, k / 40);
-                    if (ant) s += Math.hypot(q.x - ant.x, q.y - ant.y);
-                    amostras.push({ x: q.x, y: q.y, s, no: i + k / 40 });
-                    ant = q;
+        // ---- formas (Path2D aceita o "d" das SVGs) ------------------------------------------------------------
+        const P = (d) => (typeof Path2D !== 'undefined' ? new Path2D(d) : null);
+        const pol = (pts) => 'M' + pts.trim().split(/\s+/).join(' L') + ' Z';
+        const ret = (x, y, w, h) => `M${x},${y} h${w} v${h} h${-w} Z`;
+        const FORMAS = typeof Path2D === 'undefined' ? null : {
+            haste: P(ret(-330, -6, 318, 12)), hasteLuz: P(ret(-330, -6, 318, 5)),
+            ponta: P(pol('-18,-17 16,0 -18,17')),
+            pena1: P(pol('-344,-26 -284,-6 -306,0 -352,-14')), pena2: P(pol('-344,26 -284,6 -306,0 -352,14')),
+            pena3: P(pol('-322,-20 -280,-6 -294,-2 -328,-12')),
+            silhueta: P(ret(-330, -7, 340, 14) + pol('-18,-17 16,0 -18,17') + pol('-344,-26 -284,-6 -306,0 -352,-14') + pol('-344,26 -284,6 -306,0 -352,14')),
+            estrelaG: P(pol('0,-120 22,-38 100,-58 46,0 100,58 22,38 0,120 -22,38 -100,58 -46,0 -100,-58 -22,-38')),
+            estrelaP: P(pol('0,-60 12,-18 52,-30 24,0 52,30 12,18 0,60 -12,18 -52,30 -24,0 -52,-30 -12,-18')),
+            lasca1: P(pol('-90,-70 -60,-58 -78,-44')), lasca2: P(pol('-86,74 -58,58 -74,46')), lasca3: P(pol('80,-76 110,-90 96,-58')),
+            brilho1: P(pol('0,-78 11,-14 70,0 11,14 0,78 -11,14 -70,0 -11,-14')), brilho2: P(pol('0,-40 7,-7 40,0 7,7 0,40 -7,7 -40,0 -7,-7')),
+            fita: P('M0,0 q10,-14 20,0 t20,0 t20,0'),
+            chapeu: P('M-26,8 Q-24,-34 0,-36 Q24,-34 26,8 Z'),
+            flamula: P(pol('14,-6 96,12 14,32')), flamulaLuz: P(pol('14,-6 96,12 14,4'))
+        };
+        const COR_ROBIN = { haste: '#9A5B2C', luz: '#C47D44', ponta: '#D97706', pena1: '#DC2626', pena2: '#B91C1C', pena3: '#F59E0B' };
+        const COR_GUARDA = { haste: '#8C714D', luz: '#B89B72', ponta: '#94A3B8', pena1: '#64748B', pena2: '#475569', pena3: null };
+
+        // ---- preparo dos bitmaps (uma vez) ------------------------------------------------------------------------
+        function canvasDe(w, h) { const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); return c; }
+        function carregar(src) {
+            return new Promise((ok) => {
+                const im = new Image();
+                im.decoding = 'async';
+                im.onload = () => ok(im);
+                im.onerror = () => ok(null);
+                im.src = src;
+            });
+        }
+        function svgImagem(conteudo, caixa, escala) {
+            const doc = `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(caixa.w * escala)}" height="${Math.round(caixa.h * escala)}" viewBox="${caixa.x} ${caixa.y} ${caixa.w} ${caixa.h}">${conteudo}</svg>`;
+            return carregar('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(doc)).then((im) => {
+                if (!im) return null;
+                const c = canvasDe(caixa.w * escala, caixa.h * escala);
+                c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+                return { c, x: caixa.x, y: caixa.y, w: caixa.w, h: caixa.h };
+            });
+        }
+        let preparando = null;
+        function preparar() {
+            if (preparando) return preparando;
+            const base = './imagens/parte-2/';
+            const pronto = (nome, v) => { if (v) { bmp[nome] = v; pedirQuadro(); } };
+            const tarefas = [];
+            // o céu (degradê com textura leve): meia resolução basta; o halo do sol (parado) já vai junto
+            tarefas.push(carregar(base + 'p7-ceu.webp').then((im) => {
+                if (!im) return;
+                const c = canvasDe(W / 2, OY / 2), g = c.getContext('2d');
+                g.drawImage(im, 0, 0, c.width, c.height);
+                const R = SOL.r * 5 / 2, x = SOL.x / 2, y = SOL.y / 2;
+                const gr = g.createRadialGradient(x, y, 0, x, y, R);
+                gr.addColorStop(0, 'rgba(255,248,210,0.95)'); gr.addColorStop(0.35, 'rgba(255,233,160,0.55)'); gr.addColorStop(1, 'rgba(255,233,160,0)');
+                g.fillStyle = gr; g.fillRect(x - R, y - R, 2 * R, 2 * R);
+                pronto('ceu', c);
+            }));
+            // a panorâmica em resolução cheia, em dois pedaços de 2064 px (limite de textura dos tablets: 4096)
+            tarefas.push(carregar(base + 'p6-panorama.webp').then((im) => {
+                if (!im) return;
+                const pedacos = [0, 1].map((i) => {
+                    const c = canvasDe(W / 2, HI);
+                    c.getContext('2d').drawImage(im, i * W / 2, 0, W / 2, HI, 0, 0, W / 2, HI);
+                    return { c, x: i * W / 2 };
+                });
+                pronto('pano', pedacos);
+            }));
+            // Robin mirando para o céu, já com a máscara oval suave
+            tarefas.push(carregar(base + 'p7-robin-ceu.webp').then((im) => {
+                if (!im) return;
+                const c = canvasDe(840, HI), g = c.getContext('2d');
+                g.drawImage(im, 0, 0, 840, HI);
+                g.globalCompositeOperation = 'destination-in';
+                g.save(); g.translate(440, 600); g.scale(380 / 600, 1);
+                const gr = g.createRadialGradient(0, 0, 0, 0, 0, 600);
+                gr.addColorStop(0, '#000'); gr.addColorStop(0.78, '#000'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+                g.fillStyle = gr; g.fillRect(-700, -700, 1400, 1400);
+                g.restore();
+                pronto('robin', c);
+            }));
+            // a barreira de pé com os dois guardas, as cordas e as sombras (um bitmap só: na pág. 7 ela não se mexe)
+            tarefas.push(Promise.all([carregar(base + 'camadas/p6-barreira.webp'), carregar(base + 'camadas/p6-guarda.webp')]).then(([b, gu]) => {
+                if (!b || !gu) return;
+                const geo = RH2Barreira.geometria(OY, 0, 0, 0.35);
+                const caixa = { x: geo.caixa.x - 40, y: geo.caixa.y - 40, w: geo.caixa.w + 80, h: geo.caixa.h + 80 };
+                const c = canvasDe(caixa.w, caixa.h), g = c.getContext('2d');
+                g.translate(-caixa.x, -caixa.y);
+                const s = geo.sombra;
+                g.save(); g.translate(s.x + s.w / 2, s.y + s.h / 2); g.scale(1, s.h / s.w);
+                const gr = g.createRadialGradient(0, 0, 0, 0, 0, s.w / 2);
+                gr.addColorStop(0, 'rgba(60,35,15,0.45)'); gr.addColorStop(1, 'rgba(60,35,15,0)');
+                g.globalAlpha = s.alfa; g.fillStyle = gr; g.beginPath(); g.arc(0, 0, s.w / 2, 0, Math.PI * 2); g.fill();
+                g.restore();
+                const sombra = (dx, dy, blur, a) => { g.shadowOffsetX = dx; g.shadowOffsetY = dy; g.shadowBlur = blur; g.shadowColor = `rgba(45,25,10,${a})`; };
+                sombra(10, 14, 10, 0.35);
+                g.drawImage(b, geo.barreira.x, geo.barreira.y, geo.barreira.w, geo.barreira.h);
+                sombra(6, 8, 6, 0.3);
+                for (const q of geo.guardas) {
+                    g.save();
+                    g.translate(q.x + q.w / 2, q.y + q.h);            // transform-origin: 50% 100%
+                    if (q.lado === 'dir') g.scale(-1, 1);
+                    g.rotate((q.lado === 'dir' ? -q.incl : q.incl) * Math.PI / 180);
+                    g.drawImage(gu, -q.w / 2, -q.h, q.w, q.h);
+                    g.restore();
                 }
+                g.shadowColor = 'rgba(0,0,0,0)';
+                g.strokeStyle = '#C9A66B'; g.lineWidth = 7; g.lineCap = 'round';
+                for (const k of geo.cordas) { g.beginPath(); g.moveTo(k.mx, k.my); g.quadraticCurveTo(k.qx, k.qy, k.ax, k.ay); g.stroke(); }
+                pronto('barreira', { c, x: caixa.x, y: caixa.y, w: caixa.w, h: caixa.h });
+            }));
+            // o sol: raios (giram) e o disco (o halo está no bitmap do céu)
+            tarefas.push(Promise.resolve().then(() => {
+                const R = SOL.r;
+                const L = Math.ceil(R * 2.9) + 2, raios = canvasDe(L * 2, L * 2), gr2 = raios.getContext('2d');
+                gr2.translate(L, L); gr2.fillStyle = 'rgba(255,224,122,0.7)';
+                for (let i = 0; i < 16; i++) {
+                    const a = i * Math.PI / 8, r1 = R * 1.25, r2 = R * (i % 2 ? 2.3 : 2.9);
+                    gr2.beginPath();
+                    gr2.moveTo(Math.cos(a - 0.07) * r1, Math.sin(a - 0.07) * r1); gr2.lineTo(Math.cos(a) * r2, Math.sin(a) * r2); gr2.lineTo(Math.cos(a + 0.07) * r1, Math.sin(a + 0.07) * r1);
+                    gr2.closePath(); gr2.fill();
+                }
+                const D = R * 2 + 24, disco = canvasDe(D, D), gd = disco.getContext('2d');
+                gd.translate(R + 4, R + 4);
+                gd.fillStyle = '#E9A23B'; gd.beginPath(); gd.arc(6, 10, R, 0, Math.PI * 2); gd.fill();
+                gd.fillStyle = '#FFD447'; gd.beginPath(); gd.arc(0, 0, R, 0, Math.PI * 2); gd.fill();
+                gd.fillStyle = 'rgba(255,241,176,0.75)'; gd.beginPath(); gd.arc(-34, -36, R * 0.42, 0, Math.PI * 2); gd.fill();
+                pronto('sol', { raios, L, disco });
+            }));
+            // as nuvens e a emenda (SVG → bitmap)
+            for (const pl of PLANOS) {
+                tarefas.push(Promise.all(pl.lista.map((n, i) => {
+                    const nv = nuvemSvg(n[0], n[1], n[2], pl.sem + i);
+                    return svgImagem(nv.svg, nv.caixa, ESC_NUVEM).then((b) => (b ? { ...b, cx: n[0], cy: n[1], nw: n[2] } : null));
+                })).then((lista) => pronto('nuvens-' + pl.id, lista.filter(Boolean))));
             }
-            const fim = P[P.length - 1];
-            s += Math.hypot(fim.x - ant.x, fim.y - ant.y);
-            amostras.push({ x: fim.x, y: fim.y, s, no: P.length - 1 });
-            caminho = { amostras, total: s, P };
-        }
-        // posição no caminho pelo índice fracionário de ponto (no), com o ângulo da tangente
-        function noCaminho(no) {
-            const a = caminho.amostras;
-            const i = RH2.limitar(Math.floor(no * 40), 0, a.length - 2);
-            const f = RH2.limitar(no * 40 - i, 0, 1);
-            const p = { x: RH2.lerp(a[i].x, a[i + 1].x, f), y: RH2.lerp(a[i].y, a[i + 1].y, f) };
-            const j = Math.min(a.length - 1, i + 2), h = Math.max(0, i - 1);
-            p.ang = Math.atan2(a[j].y - a[h].y, a[j].x - a[h].x) * 180 / Math.PI;
-            return p;
-        }
-        // tempo (s) → índice fracionário de ponto, por interpolação monotônica (Hermite) dos TEMPOS
-        function noDoTempo(t) {
-            const T = TEMPOS, n = T.length;
-            if (t <= 0) return 0;
-            if (t >= T[n - 1]) return n - 1;
-            let i = 0;
-            while (T[i + 1] < t) i++;
-            const u = (t - T[i]) / (T[i + 1] - T[i]);
-            // derivadas nos pontos (pontos por segundo), suavizadas
-            const d = (k) => {
-                const a = k > 0 ? 1 / (T[k] - T[k - 1]) : null, b = k < n - 1 ? 1 / (T[k + 1] - T[k]) : null;
-                return a === null ? b : b === null ? a : 2 * a * b / (a + b);
-            };
-            const h = T[i + 1] - T[i], m0 = d(i) * h, m1 = d(i + 1) * h;
-            const u2 = u * u, u3 = u2 * u;
-            return i + (2 * u3 - 3 * u2 + 1) * 0 + (u3 - 2 * u2 + u) * m0 + (-2 * u3 + 3 * u2) * 1 + (u3 - u2) * m1;
+            tarefas.push(svgImagem(emendaSvg(), EMENDA, 1).then((b) => pronto('emenda', b)));
+            preparando = Promise.all(tarefas);
+            return preparando;
         }
 
-        // ---- desenho -------------------------------------------------------------------------------------------
+        // ---- laço de desenho: um só requestAnimationFrame; parado quando a página não está à vista -----------
+        const AMBIENTE_MS = 66;   // sem nada acontecendo, o sol e as flâmulas andam a ~15 quadros/s
+        function visivel() { return tela.cssW > 0 && tela.cssH > 0 && document.visibilityState !== 'hidden'; }
+        function pedirQuadro() { anim.sujo = true; ligar(); }
+        function ligar() {
+            if (anim.rodando || !tela.ctx || !visivel()) return;
+            anim.rodando = true;
+            anim.ultimo = performance.now();
+            anim.quadro = requestAnimationFrame(laco);
+        }
+        function laco(agora) {
+            if (!visivel()) { anim.rodando = false; return; }
+            const dt = RH2.limitar((agora - anim.ultimo) / 1000, 0, 0.05);
+            anim.ultimo = agora;
+            let ativo = false;
+            if (st.voo) { passoDoVoo(dt, agora); ativo = true; }
+            else if (st.assentar) {
+                if (cam.st.cena || agora > st.assentar.ate) st.assentar = null;
+                else { molaDaCamera(st.assentar.mc, { cx: ALVO.x, cy: ALVO.y, z: ZOOM_ALVO }, 7, dt); ativo = true; }
+            }
+            if (st.efeitos.length) { ativo = passoDaFesta(dt, agora) || ativo; }
+            if (st.estouro && agora - st.estouro.t0 < 800) ativo = true;
+            const alvoRobin = st.mira > 0.5 ? 1 : 0;
+            if (st.alfaRobin !== alvoRobin) {
+                st.alfaRobin = RH2.reduzido() ? alvoRobin : RH2.limitar(st.alfaRobin + Math.sign(alvoRobin - st.alfaRobin) * dt / 0.6, 0, 1);
+                ativo = true;
+            }
+            if (cam.st.cena || cam.st.tremor) ativo = true;
+            const ambiente = !RH2.reduzido() && agora - anim.ultimoDesenho >= AMBIENTE_MS;
+            if (ativo || anim.sujo || ambiente) { desenhar(agora); anim.sujo = false; anim.ultimoDesenho = agora; }
+            if (ativo || anim.sujo || !RH2.reduzido()) anim.quadro = requestAnimationFrame(laco);
+            else anim.rodando = false;
+        }
+        // o canvas tem o tamanho da cena na tela, com densidade limitada (no máximo 1,5× e ~1,5 Mpx: a arte de papel não pede mais que isso, e é o que mais pesa num tablet modesto)
+        function medir(w, h) {
+            tela.cssW = w; tela.cssH = h;
+            if (!tela.el || !w || !h) return;
+            const dpr = window.devicePixelRatio || 1;
+            const k = Math.min(dpr, 1.5, Math.sqrt(1.5e6 / (w * h)));
+            const pw = Math.max(1, Math.round(w * k)), ph = Math.max(1, Math.round(h * k));
+            if (pw !== tela.w || ph !== tela.h) {
+                tela.el.width = pw; tela.el.height = ph; tela.w = pw; tela.h = ph;
+                tela.ctx = tela.el.getContext('2d', { alpha: false }) || tela.el.getContext('2d');
+            }
+            cam.aplicar();
+            ligar();
+        }
+
+        // ---- desenho de um quadro --------------------------------------------------------------------------------
         function posNoArco() {
             const m = st.mira, ang = RH2.lerp(ARCO.ang, ARCO_CEU.ang, m);
             const x = RH2.lerp(ARCO.x, ARCO_CEU.x, m), y = RH2.lerp(ARCO.y, ARCO_CEU.y, m);
             const rad = ang * Math.PI / 180;
             return { x: x - Math.cos(rad) * RECUO * st.puxada, y: y - Math.sin(rad) * RECUO * st.puxada, ang };
         }
-        function desenharParadas() {
-            if (st.robin === 'arco' || st.robin === 'mirando') RH2.porFlecha('rh2-p7-flecha-robin', posNoArco(), 1, true);
-            if (st.robin === 'cravada') RH2.porFlecha('rh2-p7-flecha-robin', { x: ALVO.x + 4, y: ALVO.y, ang: -4 }, CRAVADA, true);
-            RH2.porFlecha('rh2-p7-flecha-guarda', { x: ACERTO_GUARDA.x + 4, y: ACERTO_GUARDA.y, ang: 6 }, CRAVADA, true);
-            RH2Barreira.desenhar('rh2-p7', OY, 0, 0, 0.35, true);
-            const v = RH2.el('rh2-p7-robin-ceu');
-            if (v) v.style.opacity = st.mira > 0.5 ? '1' : '0';
+        function flecha(g, p, esc, cor, alfa) {
+            if (!FORMAS || alfa <= 0.01) return;
+            const ex = Array.isArray(esc) ? esc[0] : esc, ey = Array.isArray(esc) ? esc[1] : esc;
+            g.save();
+            g.globalAlpha = alfa;
+            // sombra simples (cópia escura deslocada: sem filtro, que é caro a cada quadro)
+            g.save(); g.translate(p.x, p.y + 6); g.rotate(p.ang * Math.PI / 180); g.scale(ex, ey);
+            g.fillStyle = 'rgba(30,15,5,0.22)'; g.fill(FORMAS.silhueta); g.restore();
+            g.translate(p.x, p.y); g.rotate(p.ang * Math.PI / 180); g.scale(ex, ey);
+            g.fillStyle = cor.haste; g.fill(FORMAS.haste);
+            g.fillStyle = cor.luz; g.fill(FORMAS.hasteLuz);
+            g.fillStyle = cor.ponta; g.fill(FORMAS.ponta);
+            g.fillStyle = cor.pena1; g.fill(FORMAS.pena1);
+            g.fillStyle = cor.pena2; g.fill(FORMAS.pena2);
+            if (cor.pena3) { g.fillStyle = cor.pena3; g.fill(FORMAS.pena3); }
+            g.restore();
         }
-        function rastro(pts) {
-            const r = RH2.el('rh2-p7-rastro');
-            if (r) r.setAttribute('d', pts && pts.length > 1 ? 'M' + pts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' L') : '');
+        function nuvens(g, id, v, agora, vis) {
+            const lista = bmp['nuvens-' + id];
+            if (!lista) return;
+            const pl = PLANOS.find((q) => q.id === id);
+            const ox = (v.cx - 2064) * (1 - pl.f), oy = (v.cy - 1300) * (1 - pl.f) * 0.6;
+            g.globalAlpha = pl.alfa;
+            for (const b of lista) {
+                const x = b.x + ox, y = b.y + oy;
+                if (x > vis.x1 || x + b.w < vis.x0 || y > vis.y1 || y + b.h < vis.y0) continue;
+                if (id === 'sol' && st.voo && st.voo.naNuvem) {   // a nuvem balança com a flecha dentro
+                    const f = Math.sin(agora / 900 * Math.PI * 2), sx = 1 + 0.02 * (1 - f), sy = 1 - 0.015 * (1 - f);
+                    g.save(); g.translate(b.cx, b.cy + 3 * (1 - f)); g.scale(sx, sy); g.translate(-b.cx, -b.cy);
+                    g.drawImage(b.c, x, y, b.w, b.h);
+                    g.restore();
+                } else g.drawImage(b.c, x, y, b.w, b.h);
+            }
+            g.globalAlpha = 1;
         }
+        function desenhar(agora) {
+            const g = tela.ctx, v = st.vista;
+            if (!g || !v) return;
+            const k = tela.w / v.bw, s = v.s, ox = v.tx + (v.dx || 0), oy = v.ty + (v.dy || 0);
+            g.setTransform(1, 0, 0, 1, 0, 0);
+            g.globalAlpha = 1;
+            if (!bmp.ceu || !bmp.pano) { g.fillStyle = '#6fa6da'; g.fillRect(0, 0, tela.w, tela.h); }   // céu + panorâmica cobrem o mundo
+            g.setTransform(k * s, 0, 0, k * s, k * ox, k * oy);
+            const vis = { x0: -ox / s, y0: -oy / s, x1: (v.bw - ox) / s, y1: (v.bh - oy) / s };
+            const ve = (x, y, w, h) => !(x > vis.x1 || x + w < vis.x0 || y > vis.y1 || y + h < vis.y0);
+            const reduz = RH2.reduzido();
+            // céu
+            if (bmp.ceu && vis.y0 < OY) g.drawImage(bmp.ceu, 0, 0, W, OY);
+            // sol
+            const R = SOL.r;
+            if (bmp.sol && ve(SOL.x - R * 2.9, SOL.y - R * 2.9, R * 5.8, R * 5.8)) {
+                g.save(); g.translate(SOL.x, SOL.y); g.rotate(reduz ? 0 : (agora / 60000) * Math.PI * 2);
+                g.drawImage(bmp.sol.raios, -bmp.sol.L, -bmp.sol.L); g.restore();
+                g.drawImage(bmp.sol.disco, SOL.x - R - 4, SOL.y - R - 4);
+            }
+            nuvens(g, 'longe', v, agora, vis);
+            nuvens(g, 'meio', v, agora, vis);
+            // a emenda (telhado, mastros, cordões) e as flâmulas que balançam
+            if (bmp.emenda && ve(EMENDA.x, EMENDA.y, EMENDA.w, EMENDA.h)) {
+                g.drawImage(bmp.emenda.c, EMENDA.x, EMENDA.y, EMENDA.w, EMENDA.h);
+                if (FORMAS) MASTROS.forEach((x, i) => {
+                    const f = reduz ? 0 : Math.sin((agora / 2200 + i * 0.37) * Math.PI * 2);
+                    g.save(); g.translate(x, OY - 140); g.rotate(f * 5.5 * Math.PI / 180); g.transform(1, 0, Math.tan(f * 2.2 * Math.PI / 180), 1, 0, 0);
+                    g.translate(0, -6);
+                    g.fillStyle = '#C0392B'; g.fill(FORMAS.flamula); g.fillStyle = '#E05A47'; g.fill(FORMAS.flamulaLuz);
+                    g.restore();
+                });
+            }
+            // panorâmica, Robin mirando para o céu, barreira
+            if (bmp.pano && vis.y1 > OY) for (const q of bmp.pano) if (ve(q.x, OY, W / 2, HI)) g.drawImage(q.c, q.x, OY, W / 2, HI);
+            if (bmp.robin && st.alfaRobin > 0.01 && ve(0, OY, 840, HI)) {
+                g.globalAlpha = RH2.suave(st.alfaRobin); g.drawImage(bmp.robin, 0, OY, 840, HI); g.globalAlpha = 1;
+            }
+            if (bmp.barreira && ve(bmp.barreira.x, bmp.barreira.y, bmp.barreira.w, bmp.barreira.h)) g.drawImage(bmp.barreira.c, bmp.barreira.x, bmp.barreira.y);
+            // rastro, flechas, brilho e estouro
+            const voo = st.voo;
+            if (voo) desenharRastro(g, voo);
+            flecha(g, { x: ACERTO_GUARDA.x + 4, y: ACERTO_GUARDA.y, ang: 6 }, CRAVADA, COR_GUARDA, 1);
+            if (st.robin === 'arco' || st.robin === 'mirando') flecha(g, posNoArco(), 1, COR_ROBIN, 1);
+            else if (st.robin === 'cravada') flecha(g, { x: ALVO.x + 4, y: ALVO.y, ang: -4 }, CRAVADA, COR_ROBIN, 1);
+            else if (voo && voo.p) flecha(g, voo.p, voo.esc, COR_ROBIN, 1);
+            if (voo && voo.brilho > 0.01 && FORMAS) {
+                const b = voo.brilho * (1 + 0.25 * Math.sin(agora / 90));
+                g.save(); g.translate(voo.p.x, voo.p.y); g.scale(b, b);
+                g.fillStyle = 'rgba(255,243,176,0.45)'; g.beginPath(); g.arc(0, 0, 70, 0, Math.PI * 2); g.fill();
+                g.fillStyle = '#FFF8D6'; g.fill(FORMAS.brilho1);
+                g.rotate(Math.PI / 4); g.fillStyle = '#FFD447'; g.fill(FORMAS.brilho2);
+                g.restore();
+            }
+            if (st.estouro && FORMAS) {
+                const u = (agora - st.estouro.t0) / 750;
+                if (u < 1) {
+                    const a = u < 0.3 ? u / 0.3 : 1 - (u - 0.3) / 0.7, e = 0.7 + 0.45 * (1 - Math.pow(1 - Math.min(1, u / 0.35), 3));
+                    g.save(); g.translate(ALVO.x, ALVO.y); g.scale(e, e); g.globalAlpha = a;
+                    g.fillStyle = 'rgba(253,224,71,0.92)'; g.fill(FORMAS.estrelaG);
+                    g.fillStyle = 'rgba(255,255,255,0.85)'; g.fill(FORMAS.estrelaP);
+                    g.fillStyle = '#E7C46A'; g.fill(FORMAS.lasca1); g.fillStyle = '#D9A441'; g.fill(FORMAS.lasca2); g.fillStyle = '#F59E0B'; g.fill(FORMAS.lasca3);
+                    g.restore();
+                } else st.estouro = null;
+            }
+            desenharFesta(g);
+            // a nuvem do sol e as nuvens da frente passam NA FRENTE da flecha (é assim que ela some)
+            nuvens(g, 'sol', v, agora, vis);
+            nuvens(g, 'frente', v, agora, vis);
+            // reflexo do sol na "lente" (na tela, por cima de tudo)
+            reflexo(g, v, k);
+        }
+        function desenharRastro(g, voo) {
+            // o rastro é a própria parábola (os últimos ~0,5 s de voo), afinando para trás
+            const t1 = voo.t, t0 = Math.max(0, t1 - 0.5), N = 14;
+            if (t1 - t0 < 0.02) return;
+            const pts = [];
+            for (let i = 0; i <= N; i++) pts.push(naParabola(t0 + (t1 - t0) * i / N));
+            g.save();
+            g.lineCap = 'round'; g.lineJoin = 'round';
+            const dourado = voo.brilho > 0.01;
+            for (let passada = dourado ? 0 : 1; passada < 2; passada++) {
+                for (let i = 1; i <= N; i++) {
+                    const f = i / N;
+                    g.strokeStyle = passada === 0 ? 'rgba(255,220,90,0.28)' : dourado ? '#FFD95A' : '#FFF7D6';
+                    g.globalAlpha = (passada === 0 ? 1 : (dourado ? 0.9 : 0.75)) * f;
+                    g.lineWidth = (passada === 0 ? 34 : dourado ? 15 : 11) * (0.35 + 0.65 * f);
+                    g.beginPath(); g.moveTo(pts[i - 1].x, pts[i - 1].y); g.lineTo(pts[i].x, pts[i].y); g.stroke();
+                }
+            }
+            g.restore();
+        }
+        function reflexo(g, v, k) {
+            const sx = v.tx + SOL.x * v.s, sy = v.ty + SOL.y * v.s;
+            const dentro = sx > -v.bw * 0.3 && sx < v.bw * 1.3 && sy > -v.bh * 0.3 && sy < v.bh * 1.3;
+            if (!dentro) return;
+            const perto = st.voo && st.voo.p ? RH2.limitar(1 - Math.hypot(st.voo.p.x - SOL.x, st.voo.p.y - SOL.y) / 700, 0, 1) : 0;
+            const forca = 0.35 + 0.65 * perto;
+            g.setTransform(k, 0, 0, k, 0, 0);
+            const raio = Math.hypot(Math.max(sx, v.bw - sx), Math.max(sy, v.bh - sy));
+            const mancha = (x, y, r, cores) => {
+                const gr = g.createRadialGradient(x, y, 0, x, y, r);
+                cores.forEach(([o, c]) => gr.addColorStop(o, c));
+                g.fillStyle = gr;
+                g.fillRect(Math.max(0, x - r), Math.max(0, y - r), Math.min(v.bw, x + r) - Math.max(0, x - r), Math.min(v.bh, y + r) - Math.max(0, y - r));
+            };
+            g.globalAlpha = forca;
+            mancha(sx, sy, raio * 0.26, [[0, 'rgba(255,250,220,0.75)'], [0.35, 'rgba(255,236,160,0.35)'], [1, 'rgba(255,236,160,0)']]);
+            const fx = v.bw - sx, fy = v.bh - sy;
+            mancha((sx + fx) / 2, (sy + fy) / 2, raio * 0.04, [[0, 'rgba(255,245,200,0.28)'], [1, 'rgba(255,245,200,0)']]);
+            mancha(fx, fy, raio * 0.07, [[0, 'rgba(190,230,255,0.25)'], [1, 'rgba(190,230,255,0)']]);
+            g.globalAlpha = 1;
+        }
+
         function legenda(texto) {
             const b = RH2.el('lens-badge-7');
             if (b && texto) b.textContent = texto;
         }
-        // reflexo do sol na lente (camada de tela): mais forte quando a câmera olha para o sol e quando a flecha
-        // passa por perto dele
-        function reflexo(v) {
-            const r = RH2.el('rh2-p7-reflexo');
-            if (!r || !v) return;
-            const sx = v.tx + SOL.x * v.s, sy = v.ty + SOL.y * v.s;
-            const dentro = sx > -v.bw * 0.3 && sx < v.bw * 1.3 && sy > -v.bh * 0.3 && sy < v.bh * 1.3;
-            const perto = st.voo ? RH2.limitar(1 - Math.hypot(st.voo.x - SOL.x, st.voo.y - SOL.y) / 700, 0, 1) : 0;
-            const forca = dentro ? 0.35 + 0.65 * perto : 0;
-            r.style.opacity = forca.toFixed(3);
-            r.style.setProperty('--sx', `${sx.toFixed(0)}px`);
-            r.style.setProperty('--sy', `${sy.toFixed(0)}px`);
-            r.style.setProperty('--fx', `${(v.bw - sx).toFixed(0)}px`);
-            r.style.setProperty('--fy', `${(v.bh - sy).toFixed(0)}px`);
-        }
 
         // ---- ações ---------------------------------------------------------------------------------------------
         function animar(dur, passo, fim) {
-            if (RH2.reduzido()) { passo(1); if (fim) fim(); return; }
+            if (RH2.reduzido()) { passo(1); pedirQuadro(); if (fim) fim(); return; }
             const t0 = performance.now();
             const laco = (agora) => {
                 const t = Math.min(1, (agora - t0) / dur);
                 passo(RH2.suave(t));
+                pedirQuadro();
                 if (t < 1) requestAnimationFrame(laco); else if (fim) fim();
             };
             requestAnimationFrame(laco);
@@ -1045,8 +1280,9 @@
             // depois de um disparo: a flecha volta para o arco (mirando para o céu) e a câmera volta para Robin
             pararVoo();
             limparEfeitos();
+            st.estouro = null; st.assentar = null;
             st.robin = 'mirando'; st.mira = 1; st.puxada = 0;
-            desenharParadas();
+            pedirQuadro();
             legenda('Robin mira para o céu de novo...');
             cam.deslizar(MIRA_CEU, 1000, depois);
         }
@@ -1055,32 +1291,33 @@
         function puxar(api) {
             st.api = api;
             if (st.robin === 'voando' || st.robin === 'cravada') { voltarAoArco(); }
-            if (api.som) api.som('crunch');
+            if (api && api.som) api.som('crunch');
             legenda('Puxa... a Corda Estica Até a Orelha!');
             const de = st.puxada;
             if (!cam.st.cena && st.mira < 0.5) cam.deslizar(PERTO_ROBIN, 800);
-            animar(600, (e) => { st.puxada = RH2.lerp(de, 1, e); desenharParadas(); });
+            animar(600, (e) => { st.puxada = RH2.lerp(de, 1, e); });
         }
 
-        // `mirarCeu` (~2,5 s): Robin aponta o arco para o céu (a variante aparece só sobre ele) e a câmera sobe junto
+        // `mirarCeu` (~3,2 s): Robin aponta o arco para o céu (a variante aparece só sobre ele) e a câmera sobe junto
         function mirarCeu(api) {
             st.api = api;
             if (st.robin === 'voando' || st.robin === 'cravada') { voltarAoArco(); return; }
             cam.parar();
             st.robin = 'mirando';
-            if (api.som) api.som('lensMagic');
+            if (api && api.som) api.som('lensMagic');
             legenda('Para Espanto de Todos, Robin Mira Para o Céu!');
             const de = st.mira;
             cam.deslizar(PERTO_ROBIN, 800, () => {
-                animar(700, (e) => { st.mira = RH2.lerp(de, 1, e); desenharParadas(); }, () => {
+                animar(700, (e) => { st.mira = RH2.lerp(de, 1, e); }, () => {
                     if (st.robin === 'mirando' && !st.voo) cam.deslizar(MIRA_CEU, 1700);
                 });
             });
         }
 
-        // `soltarCeu` (~11 s): a viagem até o centro do alvo. Disparada pela narração, a última descida espera o
-        // "TUC!" (ação `tucCeu`): se ele chega cedo, a flecha acelera; se demora, ela plana devagar até ele (no
-        // máximo ~4 s a mais). Pelo cartão, a viagem dura os 11 s.
+        // `soltarCeu` (~11 s): o voo balístico até o centro do alvo. Disparada pela narração, a última descida
+        // espera o "TUC!" (ação `tucCeu`): se ele chega cedo, o voo acelera; se demora, a descida final fica em
+        // câmera lenta até ele (no máximo ~4 s a mais). A geometria nunca muda (só o passo do tempo), então a
+        // flecha continua na mesma parábola. Pelo cartão, o voo dura os 11 s.
         function soltarCeu(api, ctx) {
             st.api = api;
             const pelaNarracao = !!(ctx && ctx.narracao);
@@ -1088,115 +1325,103 @@
             if (st.robin === 'cravada') { voltarAoArco(() => soltarCeu(api, ctx)); return; }
             cam.parar();
             st.tuc = false;
-            if (st.mira < 1) { st.robin = 'mirando'; st.mira = 1; desenharParadas(); }
+            if (st.mira < 1) { st.robin = 'mirando'; st.mira = 1; pedirQuadro(); }
             if (RH2.reduzido()) { cravar(api); cam.deslizar({ cx: ALVO.x, cy: ALVO.y, z: 2 }, 0); return; }
-            // o caminho sai de onde a flecha está no arco
-            montarCaminho();
             st.robin = 'voando';
             st.puxada = 0;
-            if (api.som) api.som('windGust');
+            if (api && api.som) api.som('windGust');
             legenda('ZUP! A Flecha Sobe, Sobe, Sobe...');
-            const assobio = RH2.assobio();
-            const voo = { t: 0, ultimo: performance.now(), espera: 0, assobio, pelaNarracao, pts: [], fase: '' };
-            st.voo = voo;
-            const ultimoNo = caminho.P.length - 1;
-            const camVoo = { ...cam.st.cam };
-            const quadro = (agora) => {
-                if (st.voo !== voo) return;
-                const dt = Math.min(0.05, (agora - voo.ultimo) / 1000);
-                voo.ultimo = agora;
-                // ritmo: espera o TUC da narração na última descida, ou corre até ele se chegou cedo
-                let ritmo = 1;
-                if (voo.pelaNarracao && !st.tuc && voo.t > 9.7 && voo.espera < 4) { ritmo = 0.22; voo.espera += dt; }
-                if (voo.pelaNarracao && st.tuc && voo.t < 9.7) ritmo = 2.4;
-                voo.t = Math.min(DUR / 1000, voo.t + dt * ritmo);
-                const no = noDoTempo(voo.t);
-                const p = noCaminho(no);
-                voo.x = p.x; voo.y = p.y;
-                const fim = voo.t >= DUR / 1000;
-                // tamanho: igual no céu; encolhe na descida final (o alvo está longe) e vira o "toquinho" cravado
-                const longe = RH2.suave(RH2.limitar((no - (ultimoNo - 2)) / 2, 0, 1));
-                const noCeu = RH2.suave(RH2.limitar(no / 1.2, 0, 1)) * (1 - RH2.suave(RH2.limitar((no - 7.4) / 1.6, 0, 1)));
-                const esc = RH2.lerp(1 + 0.45 * noCeu, ESCALA_LONGE, longe);
-                const vira = RH2.suave(RH2.limitar((no - (ultimoNo - 0.12)) / 0.12, 0, 1));
-                RH2.porFlecha('rh2-p7-flecha-robin', p, [esc * RH2.lerp(1, CRAVADA[0] / ESCALA_LONGE, vira), esc], true);
-                // dentro da nuvem: some (a nuvem está na frente; a cauda comprida não fica aparecendo) e o rastro
-                // apaga; depois volta BRILHANDO
-                const naNuvem = no > 4.1 && no < 4.95;
-                const fl = RH2.el('rh2-p7-flecha-robin');
-                if (fl) fl.style.opacity = (1 - RH2.suave(RH2.limitar((no - 3.95) / 0.25, 0, 1)) * (1 - RH2.suave(RH2.limitar((no - 4.8) / 0.15, 0, 1)))).toFixed(3);
-                const brilhando = no >= 4.95 && no < 8.6;
-                voo.pts.push({ x: p.x, y: p.y });
-                if (voo.pts.length > 16) voo.pts.shift();
-                rastro(naNuvem ? null : voo.pts);
-                const brilho = RH2.el('rh2-p7-brilho-ponta');
-                if (brilho) {
-                    brilho.setAttribute('transform', `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(${(brilhando ? 1 + 0.25 * Math.sin(agora / 90) : 0.001).toFixed(3)})`);
-                }
-                const rs = RH2.el('rh2-p7-rastro');
-                if (rs) rs.classList.toggle('dourado', brilhando);
-                const nuvemSol = RH2.el('rh2-p7-nuvem-sol');
-                if (nuvemSol) nuvemSol.classList.toggle('balanca', naNuvem);
-                // legendas pelo caminho
-                const fase = no < 4.1 ? 'sobe' : naNuvem ? 'nuvem' : no < 7.6 ? 'volta' : no < 9.6 ? 'desce' : 'fim';
-                if (fase !== voo.fase) {
-                    voo.fase = fase;
-                    if (fase === 'nuvem') legenda('A Flecha Entrou na Nuvem... Cadê a Flecha?');
-                    if (fase === 'volta') { legenda('Lá Vem Ela, Brilhando Feito o Sol!'); if (api.som) api.som('lensMagic'); }
-                    if (fase === 'desce') legenda('Desce, Desce, Por Cima da Barreira...');
-                }
-                // assobio: mais agudo no alto, mais grave embaixo; abafado na nuvem
-                if (voo.assobio) voo.assobio.tom(380 + 700 * RH2.limitar((OY + 600 - p.y) / (OY + 300), 0, 1), naNuvem ? 0.006 : 0.03);
-                // câmera: segue a flecha com uma folga na frente; mais aberta no alto; fecha no alvo no fim
-                const zDesejado = no < 1 ? RH2.lerp(1.15, 0.9, no) : no < 4 ? RH2.lerp(0.9, 0.8, (no - 1) / 3)
-                    : no < 5 ? 0.92 : no < 8 ? RH2.lerp(0.85, 0.72, (no - 5) / 3) : no < 10 ? RH2.lerp(0.72, 1.0, (no - 8) / 2)
-                    : RH2.lerp(1.0, 2.1, RH2.suave(no - 10));
-                let alvo;
-                if (naNuvem) alvo = { cx: NUVEM_SOL.x + 120, cy: NUVEM_SOL.y + 60, z: 0.92 };
-                else if (no >= 10) alvo = { cx: RH2.lerp(p.x, ALVO.x, RH2.suave(no - 10)), cy: RH2.lerp(p.y, ALVO.y, RH2.suave(no - 10)), z: zDesejado };
-                else if (no > 7.3 && no < 9) alvo = { cx: RH2.lerp(p.x, RH2Barreira.BX + 500, 0.35), cy: RH2.lerp(p.y, OY + RH2Barreira.BASE - 300, 0.45), z: zDesejado };   // a flecha e a barreira lá embaixo
-                else {
-                    const rad = p.ang * Math.PI / 180;
-                    alvo = { cx: p.x + Math.cos(rad) * 260, cy: p.y + Math.sin(rad) * 200, z: zDesejado };
-                }
-                const k = no < 0.15 ? 1 - Math.exp(-dt * 3) : no >= 10.4 ? 1 : 1 - Math.exp(-dt * 4.2);
-                camVoo.cx = RH2.lerp(camVoo.cx, alvo.cx, k); camVoo.cy = RH2.lerp(camVoo.cy, alvo.cy, k); camVoo.z = RH2.lerp(camVoo.z, alvo.z, k);
-                cam.st.cam = { ...camVoo };
-                cam.aplicar();
-                if (fim) { pararVoo(); rastro(null); cravar(api); return; }
-                voo.quadro = requestAnimationFrame(quadro);
+            const c = cam.st.cam;
+            st.voo = {
+                t: 0, ritmo: 1, espera: 0, assobio: RH2.assobio(), pelaNarracao, fase: '', api,
+                p: naParabola(0), esc: 1, brilho: 0, naNuvem: false,
+                camera: { x: c.cx, y: c.cy, z: c.z, vx: 0, vy: 0, vz: 0 }
             };
-            voo.quadro = requestAnimationFrame(quadro);
+            pedirQuadro();
+        }
+        // um passo do voo (chamado pelo laço de desenho)
+        function passoDoVoo(dt, agora) {
+            const voo = st.voo, api = voo.api, FIM = DUR / 1000;
+            // passo do tempo: espera o TUC na última descida, ou corre até ele se chegou cedo (sempre suave)
+            let ritmoAlvo = 1;
+            if (voo.pelaNarracao && !st.tuc && voo.t > T_FINAL - 0.15 && voo.espera < 4) { ritmoAlvo = 0.22; voo.espera += dt; }
+            else if (voo.pelaNarracao && st.tuc && voo.t < T_FINAL) ritmoAlvo = 2.4;
+            else if (voo.pelaNarracao && st.tuc) ritmoAlvo = RH2.limitar((FIM - voo.t) / 0.4, 1, 2.6);   // TUC na descida final: crava já
+            voo.ritmo += (ritmoAlvo - voo.ritmo) * (1 - Math.exp(-dt * 7));
+            voo.t = Math.min(FIM, voo.t + dt * voo.ritmo);
+            const t = voo.t, p = naParabola(t);
+            const fim = t >= FIM;
+            // no fim, a flecha "vira" (cravada, é vista quase de frente) e fica do tamanho de longe
+            const vira = RH2.suave(RH2.limitar((t - (FIM - 0.1)) / 0.1, 0, 1));
+            p.ang = RH2.lerp(p.ang, -4, vira);
+            voo.p = p;
+            const sobe = RH2.suave(RH2.limitar(t / 1.2, 0, 1));
+            const longe = RH2.suave(RH2.limitar((p.x - 2900) / (ALVO.x - 2900), 0, 1));
+            const esc = RH2.lerp(RH2.lerp(1, ESCALA_CEU, sobe), ESCALA_LONGE, longe);
+            voo.esc = [esc * RH2.lerp(1, CRAVADA[0] / ESCALA_LONGE, vira), esc];
+            // a nuvem do sol: a ponta entra, a flecha some atrás dela (a nuvem é desenhada na frente) e sai brilhando
+            voo.naNuvem = t > T_ENTRA && t < T_SAI;
+            voo.brilho = t >= T_SAI - 0.05 ? RH2.suave(RH2.limitar((t - (T_SAI - 0.05)) / 0.3, 0, 1)) * (1 - RH2.suave(RH2.limitar((t - (FIM - 0.7)) / 0.5, 0, 1))) : 0;
+            const fase = t < T_ENTRA ? 'sobe' : voo.naNuvem ? 'nuvem' : t < T_SAI + 1.3 ? 'volta' : t < FIM - 0.05 ? 'desce' : 'fim';
+            if (fase !== voo.fase) {
+                voo.fase = fase;
+                if (fase === 'nuvem') legenda('A Flecha Entrou na Nuvem... Cadê a Flecha?');
+                if (fase === 'volta') { legenda('Lá Vem Ela, Brilhando Feito o Sol!'); if (api && api.som) api.som('lensMagic'); }
+                if (fase === 'desce') legenda('Desce, Desce, Por Cima da Barreira...');
+            }
+            // assobio: mais agudo no alto, mais grave embaixo; abafado na nuvem
+            if (voo.assobio) voo.assobio.tom(380 + 700 * RH2.limitar((OY + 600 - p.y) / (OY + 300), 0, 1), voo.naNuvem ? 0.006 : 0.03);
+            // câmera: mola criticamente amortecida atrás de um alvo que anda sem saltos (folga na direção do voo;
+            // na nuvem, segura um pouco nela; na descida, abre para mostrar a barreira e o alvo; no fim, fecha no alvo)
+            const tA = VOO.tApice;
+            const lx = RH2.limitar(p.vx * 0.45, -420, 420), ly = RH2.limitar(p.vy * 0.45, -420, 420);
+            let cx = p.x + lx, cy = p.y + ly;
+            let z = RH2.lerp(0.95, 0.8, RH2.suave(RH2.limitar(t / (tA * 0.7), 0, 1)));
+            const naN = RH2.suave(RH2.limitar((t - T_ENTRA + 0.6) / 0.8, 0, 1)) * (1 - RH2.suave(RH2.limitar((t - T_SAI + 0.2) / 0.9, 0, 1)));
+            cx = RH2.lerp(cx, NUVEM_SOL.x + 60, 0.4 * naN); cy = RH2.lerp(cy, NUVEM_SOL.y + 40, 0.4 * naN);
+            const desce = RH2.suave(RH2.limitar((t - (T_SAI + 0.6)) / 2.4, 0, 1));
+            z = RH2.lerp(z, 0.72, desce);
+            cx = RH2.lerp(cx, (p.x + ALVO.x) / 2, 0.45 * desce); cy = RH2.lerp(cy, (p.y + ALVO.y) / 2, 0.45 * desce);
+            const fecha = RH2.suave(RH2.limitar((t - (FIM - 1.6)) / 1.6, 0, 1));
+            cx = RH2.lerp(cx, ALVO.x, fecha); cy = RH2.lerp(cy, ALVO.y, fecha);
+            z = RH2.lerp(z, ZOOM_ALVO, fecha * fecha);
+            // a mola endurece aos poucos no fim, para a câmera chegar junto com a flecha
+            molaDaCamera(voo.camera, { cx, cy, z }, RH2.lerp(3.4, 7, RH2.suave(RH2.limitar((t - (FIM - 1.4)) / 0.9, 0, 1))), dt);
+            if (fim) {
+                pararVoo();
+                st.assentar = { mc: voo.camera, ate: agora + 800 };   // depois do TUC, a câmera termina de chegar no alvo
+                cravar(api);
+            }
+        }
+        function molaDaCamera(mc, alvo, w, dt) {
+            for (let n = Math.max(1, Math.ceil(dt / 0.008)), i = 0; i < n; i++) {
+                const d = dt / n;
+                mc.vx += (w * w * (alvo.cx - mc.x) - 2 * w * mc.vx) * d; mc.x += mc.vx * d;
+                mc.vy += (w * w * (alvo.cy - mc.y) - 2 * w * mc.vy) * d; mc.y += mc.vy * d;
+                mc.vz += (w * w * (alvo.z - mc.z) - 2 * w * mc.vz) * d; mc.z += mc.vz * d;
+            }
+            cam.st.cam = { cx: mc.x, cy: mc.y, z: mc.z };
+            cam.aplicar();
         }
         function pararVoo() {
             const v = st.voo;
             if (!v) return;
-            cancelAnimationFrame(v.quadro);
             if (v.assobio) v.assobio.parar();
             st.voo = null;
-            const nuvemSol = RH2.el('rh2-p7-nuvem-sol');
-            if (nuvemSol) nuvemSol.classList.remove('balanca');
-            const rs = RH2.el('rh2-p7-rastro');
-            if (rs) rs.classList.remove('dourado');
-            const brilho = RH2.el('rh2-p7-brilho-ponta');
-            if (brilho) brilho.setAttribute('transform', 'scale(0.001)');
+            pedirQuadro();
         }
-        // `tucCeu`: o "TUC!" da narração (só marca; a viagem acerta o passo, veja soltarCeu)
+        // `tucCeu`: o "TUC!" da narração (só marca; o voo acerta o passo, veja soltarCeu)
         function tucCeu() { st.tuc = true; }
 
         // TUC! Bem no centro: tremor, estouro, faíscas, confete, chapéus para o alto e a fanfarra
         function cravar(api) {
             st.robin = 'cravada';
             st.puxada = 0;
-            desenharParadas();
+            pedirQuadro();
             legenda('TUC! Bem no Centro do Alvo! Robin Venceu!');
             if (api && api.som) { api.som('crunch'); setTimeout(() => api.som('fanfare'), 240); }
-            const g = RH2.el('rh2-p7-estouro');
-            if (g) {
-                g.setAttribute('transform', `translate(${ALVO.x} ${ALVO.y})`);
-                g.classList.remove('pop'); void g.getBoundingClientRect(); g.classList.add('pop');
-            }
             if (RH2.reduzido()) return;
+            st.estouro = { t0: performance.now() };
             cam.tremer(650, 9);
             setTimeout(() => {
                 const p = cam.naTela(ALVO.x, ALVO.y);
@@ -1212,103 +1437,100 @@
         const CORES = ['#E53935', '#FDD835', '#1E88E5', '#43A047', '#FB8C00', '#8E24AA', '#FFFFFF'];
         const CHAPEUS = [[2660, 488, '#7B4A2A'], [2790, 470, '#2E7D32'], [2940, 452, '#C62828'], [3060, 470, '#8D6E63'], [3190, 462, '#F9A825'], [3330, 482, '#5D4037']];
         function festa() {
-            limparEfeitos();
-            const camada = RH2.el('rh2-p7-festa');
-            if (!camada) return;
-            const NS = 'http://www.w3.org/2000/svg';
             const pecas = [];
             for (let i = 0; i < 70; i++) {
-                const fita = i % 5 === 0;
-                const e = document.createElementNS(NS, fita ? 'path' : 'rect');
-                if (fita) { e.setAttribute('d', 'M0,0 q10,-14 20,0 t20,0 t20,0'); e.setAttribute('fill', 'none'); e.setAttribute('stroke', CORES[i % CORES.length]); e.setAttribute('stroke-width', '7'); e.setAttribute('stroke-linecap', 'round'); }
-                else { e.setAttribute('width', 16 + (i % 3) * 5); e.setAttribute('height', 10); e.setAttribute('rx', 2); e.setAttribute('fill', CORES[i % CORES.length]); }
-                camada.appendChild(e);
                 const a = -Math.PI / 2 + (Math.random() - 0.5) * 2.4, v = 650 + Math.random() * 900;
-                pecas.push({ e, x: ALVO.x, y: ALVO.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: Math.random() * 360, vr: (Math.random() - 0.5) * 900, vida: 4 + Math.random() * 1.2 });
+                pecas.push({ fita: i % 5 === 0, cor: CORES[i % CORES.length], w: 16 + (i % 3) * 5, x: ALVO.x, y: ALVO.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: Math.random() * 360, vr: (Math.random() - 0.5) * 900, vida: 4 + Math.random() * 1.2, alfa: 1 });
             }
             CHAPEUS.forEach(([x, y, cor], i) => {
-                const e = document.createElementNS(NS, 'g');
-                e.innerHTML = `<ellipse cx="0" cy="8" rx="46" ry="11" fill="${cor}"/><path d="M-26,8 Q-24,-34 0,-36 Q24,-34 26,8 Z" fill="${cor}"/><rect x="-26" y="-6" width="52" height="9" fill="#2B1B10" opacity="0.35"/>`;
-                camada.appendChild(e);
-                pecas.push({ e, chapeu: true, x, y: OY + y, y0: OY + y, vx: (i % 2 ? 1 : -1) * (40 + i * 12), vy: -(1050 + (i % 3) * 160), r: 0, vr: (i % 2 ? 1 : -1) * 300, vida: 3, atraso: 1.7 + (i % 3) * 0.18 + i * 0.05 });
+                pecas.push({ chapeu: true, cor, x, y: OY + y, y0: OY + y, vx: (i % 2 ? 1 : -1) * (40 + i * 12), vy: -(1050 + (i % 3) * 160), r: 0, vr: (i % 2 ? 1 : -1) * 300, vida: 3, atraso: 1.7 + (i % 3) * 0.18 + i * 0.05, alfa: 0 });
             });
             st.efeitos = pecas;
-            let ultimo = performance.now();
-            const laco = (agora) => {
-                const dt = Math.min(0.05, (agora - ultimo) / 1000);
-                ultimo = agora;
-                let vivas = 0;
-                for (const q of st.efeitos) {
-                    if (q.atraso > 0) { q.atraso -= dt; q.e.style.opacity = '0'; vivas++; continue; }
-                    q.vida -= dt;
-                    if (q.vida <= 0) { q.e.style.opacity = '0'; continue; }
-                    vivas++;
-                    if (q.chapeu) {
-                        q.vy += 1500 * dt;
-                        if (q.y > q.y0 && q.vy > 0) { q.y = q.y0; q.vy = 0; q.vx = 0; q.vr = 0; q.vida = Math.min(q.vida, 0.25); }   // cai de volta na cabeça
-                    } else {
-                        q.vy += 900 * dt; q.vx *= (1 - 1.6 * dt); q.vy *= (1 - 1.2 * dt);   // confete flutua
-                        q.vx += Math.sin(agora / 200 + q.r) * 30 * dt;
-                    }
-                    q.x += q.vx * dt; q.y += q.vy * dt; q.r += q.vr * dt;
-                    q.e.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) rotate(${q.r.toFixed(1)})${q.chapeu ? '' : ` scale(1 ${Math.cos(q.r / 30).toFixed(2)})`}`);
-                    q.e.style.opacity = q.vida < 0.6 ? (q.vida / 0.6).toFixed(2) : '1';
+            pedirQuadro();
+        }
+        function passoDaFesta(dt, agora) {
+            let vivas = 0;
+            for (const q of st.efeitos) {
+                if (q.atraso > 0) { q.atraso -= dt; q.alfa = 0; vivas++; continue; }
+                q.vida -= dt;
+                if (q.vida <= 0) { q.alfa = 0; continue; }
+                vivas++;
+                if (q.chapeu) {
+                    q.vy += 1500 * dt;
+                    if (q.y > q.y0 && q.vy > 0) { q.y = q.y0; q.vy = 0; q.vx = 0; q.vr = 0; q.vida = Math.min(q.vida, 0.25); }   // cai de volta na cabeça
+                } else {
+                    q.vy += 900 * dt; q.vx *= (1 - 1.6 * dt); q.vy *= (1 - 1.2 * dt);   // confete flutua
+                    q.vx += Math.sin(agora / 200 + q.r) * 30 * dt;
                 }
-                if (vivas) st.quadroEfeitos = requestAnimationFrame(laco); else limparEfeitos();
-            };
-            st.quadroEfeitos = requestAnimationFrame(laco);
+                q.x += q.vx * dt; q.y += q.vy * dt; q.r += q.vr * dt;
+                q.alfa = q.vida < 0.6 ? q.vida / 0.6 : 1;
+            }
+            if (!vivas) st.efeitos = [];
+            return vivas > 0;
         }
-        function limparEfeitos() {
-            cancelAnimationFrame(st.quadroEfeitos);
-            st.efeitos = [];
-            const camada = RH2.el('rh2-p7-festa');
-            if (camada) camada.innerHTML = '';
+        function desenharFesta(g) {
+            if (!st.efeitos.length || !FORMAS) return;
+            for (const q of st.efeitos) {
+                if (q.alfa <= 0.01) continue;
+                g.save();
+                g.globalAlpha = q.alfa;
+                g.translate(q.x, q.y); g.rotate(q.r * Math.PI / 180);
+                if (q.chapeu) {
+                    g.fillStyle = q.cor;
+                    g.beginPath(); g.ellipse(0, 8, 46, 11, 0, 0, Math.PI * 2); g.fill();
+                    g.fill(FORMAS.chapeu);
+                    g.fillStyle = 'rgba(43,27,16,0.35)'; g.fillRect(-26, -6, 52, 9);
+                } else {
+                    g.scale(1, Math.cos(q.r / 30));
+                    if (q.fita) { g.strokeStyle = q.cor; g.lineWidth = 7; g.lineCap = 'round'; g.stroke(FORMAS.fita); }
+                    else { g.fillStyle = q.cor; g.fillRect(0, 0, q.w, 10); }
+                }
+                g.restore();
+            }
         }
+        function limparEfeitos() { st.efeitos = []; pedirQuadro(); }
 
         function reiniciar() {
             pararVoo();
             limparEfeitos();
             cam.parar();
-            st.robin = 'arco'; st.puxada = 0; st.mira = 0; st.tuc = false;
-            rastro(null);
-            const g = RH2.el('rh2-p7-estouro');
-            if (g) g.classList.remove('pop');
+            st.robin = 'arco'; st.puxada = 0; st.mira = 0; st.tuc = false; st.estouro = null; st.assentar = null;
+            st.alfaRobin = 0;
             cam.st.cam = { ...INICIO };
-            desenharParadas();
             cam.aplicar();
+            pedirQuadro();
         }
         function html() {
-            return `<div id="rh2-p7-palco" class="rh2-p7-palco" aria-hidden="true">
-                <div id="rh2-p7-mundo" class="rh2-p7-mundo">
-                    <img class="rh2-p7-ceu" src="./imagens/parte-2/p7-ceu.webp" alt="" draggable="false" />
-                    <svg class="rh2-p7-svg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">${svgCeu()}</svg>
-                    <img class="rh2-p7-pano" src="./imagens/parte-2/p6-panorama.webp" alt="" draggable="false" style="top:${OY}px" />
-                    <img id="rh2-p7-robin-ceu" class="rh2-p7-robin-ceu" src="./imagens/parte-2/p7-robin-ceu.webp" alt="" draggable="false" style="top:${OY}px" />
-                    ${RH2Barreira.html('rh2-p7', OY)}
-                    <svg class="rh2-p7-svg" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
-                        ${RH2Barreira.svg('rh2-p7', OY)}
-                        ${RH2P7_FLECHAS}
-                        <g id="rh2-p7-festa"></g>
-                        ${svgFrente()}
-                    </svg>
-                </div>
-                <div id="rh2-p7-reflexo" class="rh2-p7-reflexo"></div>
-            </div>`;
+            return `<div id="rh2-p7-palco" class="rh2-p7-palco" aria-hidden="true"><canvas id="rh2-p7-tela" class="rh2-p7-tela"></canvas></div>`;
         }
+        let iniciado = false;
         function iniciar() {
-            if (!RH2.el('rh2-p7-palco')) return false;
-            [['rh2-p7-nuvens-longe', 0.55], ['rh2-p7-nuvens-meio', 0.78], ['rh2-p7-nuvens-frente', 1.18]].forEach(([id, f]) => {
-                const g = RH2.el(id);
-                if (g) camadas.push({ g, f });
-            });
-            desenharParadas();
-            return cam.observar();
+            const palco = RH2.el('rh2-p7-palco'), el = RH2.el('rh2-p7-tela');
+            if (!palco || !el) return false;
+            if (iniciado) return true;
+            iniciado = true;
+            tela.el = el;
+            tela.ctx = el.getContext('2d', { alpha: false }) || el.getContext('2d');
+            preparar();
+            // o tamanho da cena vem do ResizeObserver (0 quando a página está escondida: o laço para)
+            const r = palco.getBoundingClientRect();
+            medir(Math.round(r.width), Math.round(r.height));
+            if (window.ResizeObserver) {
+                new ResizeObserver((ents) => {
+                    const c = ents[ents.length - 1].contentRect;
+                    medir(Math.round(c.width), Math.round(c.height));
+                }).observe(palco);
+            } else window.addEventListener('resize', () => { const q = palco.getBoundingClientRect(); medir(Math.round(q.width), Math.round(q.height)); });
+            document.addEventListener('visibilitychange', ligar);
+            return true;
         }
         if (typeof document !== 'undefined') {
             const tentar = () => { if (!iniciar()) setTimeout(tentar, 120); };
             if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tentar); else tentar();
         }
-        return { html, puxar, mirarCeu, soltarCeu, tucCeu, reiniciar, estado: st, camera: cam };
+        // linha do tempo do voo (segundos desde o ZUP, no passo normal): para sincronizar com a narração
+        const linhaDoTempo = () => ({ entraNaNuvem: +T_ENTRA.toFixed(2), apice: +VOO.tApice.toFixed(2), saiDaNuvem: +T_SAI.toFixed(2), descidaFinal: +T_FINAL.toFixed(2), crava: DUR / 1000 });
+        return { html, puxar, mirarCeu, soltarCeu, tucCeu, reiniciar, linhaDoTempo, naParabola, estado: st, camera: cam, VOO };
     })();
 
     /* ---- Cap. 19 (Pág. 8): a fuga no meio da festa — gravura dupla ---------------------------------------------
