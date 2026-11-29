@@ -67,7 +67,13 @@
     "capa": "55e5adc274",
     "festa": "8b3e1da233",
     "imposto": "c12f761556",
-    "verde": "84f5f9d1e6"
+    "verde": "84f5f9d1e6",
+    "distancia": "dc0d68afd1",
+    "trapaca": "ae975a06d6",
+    "barreira": "dc7338e840",
+    "ceu": "a0348137d4",
+    "nuvem": "32f69fd631",
+    "centro": "9c65a37100"
   },
   "modelo": "gemini-3.8-flash-tts",
   "voz": "pt-br-storyteller-9",
