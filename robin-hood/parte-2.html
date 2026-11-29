@@ -94,7 +94,7 @@
         .rh2-p5-mundo {
             position: absolute; left: 0; top: -43%; width: 158%; height: 158%;
             transform: translate3d(0%, 0, 0);
-            transition: transform 1.28s cubic-bezier(0.24, 0.08, 0.28, 1);
+            transition: transform var(--rh2-voo, 1.28s) cubic-bezier(0.24, 0.08, 0.28, 1);
             will-change: transform;
         }
         .rh2-p5-palco.disparou .rh2-p5-mundo {
@@ -128,7 +128,7 @@
             filter: drop-shadow(0 4px 4px rgba(30, 15, 5, 0.38));
         }
         .rh2-p5-palco.disparou .rh2-flecha-robin {
-            animation: rh2FlechaVoo 1.28s cubic-bezier(0.22, 0.06, 0.32, 1) forwards;
+            animation: rh2FlechaVoo var(--rh2-voo, 1.28s) cubic-bezier(0.22, 0.06, 0.32, 1) forwards;
         }
         .rh2-rastro {
             opacity: 0;
@@ -136,7 +136,7 @@
             stroke-dashoffset: 220;
         }
         .rh2-p5-palco.disparou .rh2-rastro {
-            animation: rh2RastroVoo 1.22s ease-out forwards;
+            animation: rh2RastroVoo calc(var(--rh2-voo, 1.28s) * 0.95) ease-out forwards;
         }
         /* Explosão CRAC! + lascas douradas no centro do alvo */
         .rh2-crac {
@@ -240,7 +240,7 @@
         .rh2-p8-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
         /* chapéus jogados para o alto */
         .rh2-p8-chapeu-voo { opacity: 0; }
-        .rh2-p8-chapeus.joga .rh2-p8-chapeu-voo { animation: rh2P8Chapeu 1.9s cubic-bezier(0.25, 0.7, 0.45, 1) var(--d) 2 both; }
+        .rh2-p8-chapeus.joga .rh2-p8-chapeu-voo { animation: rh2P8Chapeu 1.9s cubic-bezier(0.25, 0.7, 0.45, 1) calc(var(--d) + var(--atraso, 0s)) 2 both; }
         @keyframes rh2P8Chapeu {
             0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
             8% { opacity: 1; }
@@ -677,8 +677,18 @@
         }
 
         // ---- ação `tiroGuarda` (3,4 s de voo): o capitão acerta o AMARELO ------------------------------------
-        function tiroDoGuarda(api) {
+        // Pela narração, o voo dura do "fiuuu!" ao "cravou" falado (ctx.tempoAte; ~4,9 s na gravação).
+        // `ctx.instantaneo` (palavra de ação mais adiante tocada primeiro): a flecha já aparece cravada, sem som.
+        function tiroDoGuarda(api, ctx) {
             st.api = api;
+            if (ctx && ctx.instantaneo) {
+                if (st.guarda === 'voando') return;
+                st.guarda = 'cravada';
+                desenharParadas();
+                return;
+            }
+            const ate = ctx && ctx.tempoAte ? ctx.tempoAte({ paragrafo: 3, palavra: 'CRAVOU' }) : null;
+            const durVoo = ate !== null && ate !== undefined ? RH2.limitar(Math.round(ate * 1000) - 450, 2200, 5600) : 3400;
             cam.parar();
             st.guarda = 'voando';
             desenharParadas();
@@ -694,7 +704,7 @@
             if (api.som) api.som('windGust');
             legenda('Fiuuu! A Flecha do Capitão Atravessa a Praça...');
             cam.deslizar(INICIO, 450, () => voar({
-                id: 'rh2-p6-flecha-guarda', S: ARCO_GUARDA, E, h: 150, dur: 3400,
+                id: 'rh2-p6-flecha-guarda', S: ARCO_GUARDA, E, h: 150, dur: durVoo,
                 aoCravar: () => {
                     cravar();
                     cam.tremer(420);
@@ -735,8 +745,21 @@
         }
 
         // ---- ação `ergueBarreira` (~3,1 s + 2,2 s da câmera): os guardas trazem e erguem a barreira -------------
-        function ergueBarreira(api) {
+        // A barreira bate no chão em 0,65 s + 61,7% da subida (BUM_NA_SUBIDA). Pela narração, a subida é medida
+        // para esse BUM cair no "BUM!" falado (ctx.tempoAte; ~3,7 s depois da palavra BARREIRA na gravação).
+        const BUM_NA_SUBIDA = 0.6166;
+        function ergueBarreira(api, ctx) {
             st.api = api;
+            if (ctx && ctx.instantaneo) {
+                cam.parar();
+                linhaDaMira(false);
+                if (st.guarda === 'oculta') st.guarda = 'cravada';
+                st.barreira = 'de-pe';
+                desenharParadas();
+                return;
+            }
+            const ateBum = ctx && ctx.tempoAte ? ctx.tempoAte({ paragrafo: 4, palavra: 'BUM' }) : null;
+            const durSubida = ateBum !== null && ateBum !== undefined ? RH2.limitar(Math.round((ateBum * 1000 - 650) / BUM_NA_SUBIDA), 2200, 6500) : 3100;
             cam.parar();
             linhaDaMira(false);
             if (st.guarda === 'oculta') { st.guarda = 'cravada'; }   // a narração pode chegar aqui direto
@@ -751,7 +774,7 @@
             let bateu = false;
             cam.deslizar(VISTA_BARREIRA, 650, () => {
                 st.barreira = 'subindo';
-                cam.tocar({ dur: 3100, passo: (t) => {
+                cam.tocar({ dur: durSubida, passo: (t) => {
                     const q = RH2Barreira.quadroDaSubida(t);
                     RH2Barreira.desenhar('rh2-p6', 0, q.ang, q.dx, q.puxa, true);
                     if (!bateu && t > 0.52 && q.ang <= 0) {
@@ -856,7 +879,8 @@
             robin: 'arco',          // arco | mirando | voando | cravada
             puxada: 0, mira: 0,     // 0..1
             alfaRobin: 0,           // a variante mirando para o céu (aparece em 0,6 s)
-            api: null, voo: null, tuc: false, efeitos: [], estouro: null, vista: null, assentar: null
+            api: null, voo: null, tuc: false, efeitos: [], estouro: null, vista: null, assentar: null,
+            marcas: new Set(), festaFeita: null, festaReserva: 0
         };
         const tela = { el: null, ctx: null, w: 0, h: 0, k: 1, cssW: 0, cssH: 0 };
         const bmp = {};             // bitmaps prontos (céu, panorâmica em pedaços, nuvens, sol, barreira, Robin)
@@ -1288,8 +1312,12 @@
         }
 
         // `puxar` (0,6 s): a corda estica até a orelha (a flecha recua no arco)
-        function puxar(api) {
+        function puxar(api, ctx) {
             st.api = api;
+            if (ctx && ctx.instantaneo) {   // palavra de ação adiante: a corda já esticada, sem som nem câmera
+                if (st.robin === 'arco' || st.robin === 'mirando') { st.puxada = 1; pedirQuadro(); }
+                return;
+            }
             if (st.robin === 'voando' || st.robin === 'cravada') { voltarAoArco(); }
             if (api && api.som) api.som('crunch');
             legenda('Puxa... a Corda Estica Até a Orelha!');
@@ -1299,28 +1327,50 @@
         }
 
         // `mirarCeu` (~3,2 s): Robin aponta o arco para o céu (a variante aparece só sobre ele) e a câmera sobe junto
-        function mirarCeu(api) {
+        function mirarCeu(api, ctx) {
             st.api = api;
+            if (ctx && ctx.instantaneo) {   // palavra de ação adiante: Robin já mira no céu e a câmera já olha para lá
+                if (st.robin === 'voando' || st.robin === 'cravada') return;
+                cam.parar();
+                st.robin = 'mirando'; st.mira = 1;
+                cam.deslizar(MIRA_CEU, 0);
+                pedirQuadro();
+                return;
+            }
             if (st.robin === 'voando' || st.robin === 'cravada') { voltarAoArco(); return; }
             cam.parar();
             st.robin = 'mirando';
             if (api && api.som) api.som('lensMagic');
             legenda('Para Espanto de Todos, Robin Mira Para o Céu!');
             const de = st.mira;
-            cam.deslizar(PERTO_ROBIN, 800, () => {
+            // o PUXOU já trouxe a câmera para perto de Robin: o arco sobe logo, junto com o "mirou no céu" falado
+            const c0 = cam.st.cam, perto = Math.hypot(c0.cx - PERTO_ROBIN.cx, c0.cy - PERTO_ROBIN.cy) < 60 && Math.abs(c0.z - PERTO_ROBIN.z) < 0.08;
+            cam.deslizar(PERTO_ROBIN, perto ? 0 : 800, () => {
                 animar(700, (e) => { st.mira = RH2.lerp(de, 1, e); }, () => {
                     if (st.robin === 'mirando' && !st.voo) cam.deslizar(MIRA_CEU, 1700);
                 });
             });
         }
 
-        // `soltarCeu` (~11 s): o voo balístico até o centro do alvo. Disparada pela narração, a última descida
-        // espera o "TUC!" (ação `tucCeu`): se ele chega cedo, o voo acelera; se demora, a descida final fica em
-        // câmera lenta até ele (no máximo ~4 s a mais). A geometria nunca muda (só o passo do tempo), então a
-        // flecha continua na mesma parábola. Pelo cartão, o voo dura os 11 s.
+        // `soltarCeu` (~11 s no passo normal): o voo balístico até o centro do alvo. A geometria nunca muda (só o
+        // relógio do voo), então a flecha continua na mesma parábola. Pelo cartão ou pela palavra ZUP, o voo dura 11 s.
+        // Disparada pela narração, o relógio acerta o passo com a fala, de marco em marco (MARCOS_DA_FALA):
+        //  - com o tempo da fala (`ctx.tempoAte`, exato na gravação com minutagem; estimado na voz do aparelho), a
+        //    cada momento o passo é o que leva a flecha ao próximo marco do voo exatamente quando a voz chega à
+        //    palavra dele: entra na nuvem no "entrou numa nuvem", fica escondida no "Cadê a flecha?", sai brilhando no
+        //    "De repente, lá vinha ela", começa a descida no "Desceu" e crava no "TUC!" (na gravação, 23,6 s de voo);
+        //  - sem ele, cada marco espera a sua ação (`marcaCeu`, `tucCeu`): a flecha chega perto do marco e fica em
+        //    câmera lenta até a fala chegar (no máximo ~4 s), ou acelera se a fala chegou antes.
+        const MARCOS_DA_FALA = [
+            { id: 'nuvem', t: () => T_ENTRA, em: { paragrafo: 2, palavra: 'ENTROU' } },
+            { id: 'sai', t: () => T_SAI, em: { paragrafo: 2, palavra: 'REPENTE' } },
+            { id: 'desce', t: () => T_SAI + 1.3, em: { paragrafo: 2, palavra: 'DESCEU' } },
+            { id: 'tuc', t: () => DUR / 1000, em: { paragrafo: 2, palavra: 'TUC' } }
+        ];
         function soltarCeu(api, ctx) {
             st.api = api;
             const pelaNarracao = !!(ctx && ctx.narracao);
+            if (ctx && ctx.instantaneo) return;   // o último passo da página: nada a adiantar
             if (st.robin === 'voando') return;
             if (st.robin === 'cravada') { voltarAoArco(() => soltarCeu(api, ctx)); return; }
             cam.parar();
@@ -1332,22 +1382,49 @@
             if (api && api.som) api.som('windGust');
             legenda('ZUP! A Flecha Sobe, Sobe, Sobe...');
             const c = cam.st.cam;
+            st.marcas = new Set();
             st.voo = {
-                t: 0, ritmo: 1, espera: 0, assobio: RH2.assobio(), pelaNarracao, fase: '', api,
+                t: 0, ritmo: 1, espera: 0, assobio: RH2.assobio(), pelaNarracao, fase: '', api, real: 0,
+                tempoAte: pelaNarracao && ctx.tempoAte ? ctx.tempoAte : null, plano: null, planoEm: -1, esperas: {},
                 p: naParabola(0), esc: 1, brilho: 0, naNuvem: false,
                 camera: { x: c.cx, y: c.cy, z: c.z, vx: 0, vy: 0, vz: 0 }
             };
             pedirQuadro();
         }
         // um passo do voo (chamado pelo laço de desenho)
+        // o passo do relógio do voo neste quadro (1 = o passo normal de 11 s)
+        function ritmoDoVoo(voo, dt) {
+            const FIM = DUR / 1000;
+            if (!voo.pelaNarracao) return 1;
+            // o tempo da fala até cada marco, relido a cada 0,5 s (a estimativa da voz do aparelho melhora com a leitura)
+            if (voo.tempoAte && voo.real - voo.planoEm >= 0.5) {
+                const plano = {};
+                let algum = false;
+                for (const m of MARCOS_DA_FALA) {
+                    const s = voo.tempoAte(m.em);
+                    if (s !== null && s !== undefined && isFinite(s)) { plano[m.id] = voo.real + s; algum = true; }
+                }
+                if (algum) voo.plano = plano;   // sem narração (parou no meio do voo): fica o último plano
+                voo.planoEm = voo.real;
+            }
+            const proximo = MARCOS_DA_FALA.find(m => m.t() > voo.t + 0.02) || MARCOS_DA_FALA[MARCOS_DA_FALA.length - 1];
+            const chegou = st.marcas.has(proximo.id) || (proximo.id === 'tuc' && st.tuc);
+            if (voo.plano && voo.plano[proximo.id] !== undefined && !chegou) {
+                const falta = voo.plano[proximo.id] - voo.real, resta = proximo.t() - voo.t;
+                return falta > 0.08 ? RH2.limitar(resta / falta, 0.16, 3) : 3;
+            }
+            // sem o tempo da fala: espera a marca do marco (câmera lenta perto dele) ou corre se ela já veio
+            if (chegou) return proximo.id === 'tuc' && voo.t >= T_FINAL ? RH2.limitar((FIM - voo.t) / 0.4, 1, 2.6) : 2.4;
+            const espera = voo.esperas[proximo.id] || 0;
+            if (voo.t > proximo.t() - 0.15 && espera < 4) { voo.esperas[proximo.id] = espera + dt; return 0.22; }
+            return 1;
+        }
         function passoDoVoo(dt, agora) {
             const voo = st.voo, api = voo.api, FIM = DUR / 1000;
-            // passo do tempo: espera o TUC na última descida, ou corre até ele se chegou cedo (sempre suave)
-            let ritmoAlvo = 1;
-            if (voo.pelaNarracao && !st.tuc && voo.t > T_FINAL - 0.15 && voo.espera < 4) { ritmoAlvo = 0.22; voo.espera += dt; }
-            else if (voo.pelaNarracao && st.tuc && voo.t < T_FINAL) ritmoAlvo = 2.4;
-            else if (voo.pelaNarracao && st.tuc) ritmoAlvo = RH2.limitar((FIM - voo.t) / 0.4, 1, 2.6);   // TUC na descida final: crava já
-            voo.ritmo += (ritmoAlvo - voo.ritmo) * (1 - Math.exp(-dt * 7));
+            voo.real += dt;
+            // o passo começa rápido (o ZUP!) e vai ao da fala devagar no primeiro segundo; depois segue sem trancos
+            const ritmoAlvo = ritmoDoVoo(voo, dt);
+            voo.ritmo += (ritmoAlvo - voo.ritmo) * (1 - Math.exp(-dt * (voo.real < 1.2 ? 1.6 : 5)));
             voo.t = Math.min(FIM, voo.t + dt * voo.ritmo);
             const t = voo.t, p = naParabola(t);
             const fim = t >= FIM;
@@ -1390,7 +1467,7 @@
             if (fim) {
                 pararVoo();
                 st.assentar = { mc: voo.camera, ate: agora + 800 };   // depois do TUC, a câmera termina de chegar no alvo
-                cravar(api);
+                cravar(api, voo.pelaNarracao, voo.tempoAte);
             }
         }
         function molaDaCamera(mc, alvo, w, dt) {
@@ -1412,14 +1489,25 @@
         }
         // `tucCeu`: o "TUC!" da narração (só marca; o voo acerta o passo, veja soltarCeu)
         function tucCeu() { st.tuc = true; }
+        // `marcaCeu`: os outros marcos da fala no voo (nuvem, cadê, sai, desce); o "Cadê a flecha?" muda a legenda
+        function marca(id) {
+            if (!id) return;
+            st.marcas.add(id);
+            if (id === 'cade' && st.voo && st.voo.naNuvem) legenda('Cadê a Flecha? Sumiu Dentro da Nuvem!');
+        }
 
         // TUC! Bem no centro: tremor, estouro, faíscas, confete, chapéus para o alto e a fanfarra
-        function cravar(api) {
+        // Pela narração, a festa espera a fala: "Primeiro, foi um silêncio de boca aberta" (só o TUC, o tremor e o
+        // estouro), "Depois, uma gritaria de alegria!" (`festaCeu`: fanfarra, confete e fitas) e "jogava chapéus para
+        // o alto" (`chapeusCeu`). Se a narração parar antes (pausa, troca de página), a festa vem sozinha logo depois.
+        function cravar(api, festaPelaFala, tempoAte) {
             st.robin = 'cravada';
             st.puxada = 0;
             pedirQuadro();
             legenda('TUC! Bem no Centro do Alvo! Robin Venceu!');
-            if (api && api.som) { api.som('crunch'); setTimeout(() => api.som('fanfare'), 240); }
+            st.festaFeita = { confete: false, chapeus: false };
+            clearInterval(st.festaReserva);
+            if (api && api.som) { api.som('crunch'); if (!festaPelaFala) setTimeout(() => api.som('fanfare'), 240); }
             if (RH2.reduzido()) return;
             st.estouro = { t0: performance.now() };
             cam.tremer(650, 9);
@@ -1427,8 +1515,31 @@
                 const p = cam.naTela(ALVO.x, ALVO.y);
                 if (p && api && api.faiscas) { api.faiscas(p.x, p.y, '✨'); setTimeout(() => api.faiscas(p.x, p.y, '⭐'), 180); }
             }, 30);
-            festa();
+            if (festaPelaFala) {
+                // vigia a fala: sem narração (tempoAte → null) ou passados 20 s, a festa não espera mais
+                const t0 = performance.now();
+                st.festaReserva = setInterval(() => {
+                    const s = tempoAte ? tempoAte({ paragrafo: 3, palavra: 'GRITARIA' }) : null;
+                    if (s === null || s === undefined || performance.now() - t0 > 20000) { clearInterval(st.festaReserva); festaCeu(api); chapeusCeu(); }
+                }, 500);
+            }
+            else { st.festaFeita = { confete: true, chapeus: true }; festa(); }
             setTimeout(() => { if (st.robin === 'cravada' && !cam.st.cena && !st.voo) cam.deslizar(FESTA, 1800); }, 900);
+        }
+        // `festaCeu` ("uma gritaria de alegria!") e `chapeusCeu` ("jogava chapéus para o alto"), pela narração
+        function festaCeu(api) {
+            if (st.robin !== 'cravada' || !st.festaFeita || st.festaFeita.confete) return;
+            st.festaFeita.confete = true;
+            api = api || st.api;
+            if (api && api.som) api.som('fanfare');
+            legenda('Uma Gritaria de Alegria: Robin Venceu!');
+            if (!RH2.reduzido()) festa({ chapeus: false });
+        }
+        function chapeusCeu() {
+            if (st.robin !== 'cravada' || !st.festaFeita || st.festaFeita.chapeus) return;
+            st.festaFeita.chapeus = true;
+            clearInterval(st.festaReserva);
+            if (!RH2.reduzido()) festa({ confete: false, atrasoChapeus: 0 });
         }
 
         // ---- a festa: confete e fitas saindo do alvo; chapéus jogados para o alto pela plateia ------------------
@@ -1436,14 +1547,16 @@
         //  a reação dela vem nos chapéus de papel que voam e no confete)
         const CORES = ['#E53935', '#FDD835', '#1E88E5', '#43A047', '#FB8C00', '#8E24AA', '#FFFFFF'];
         const CHAPEUS = [[2660, 488, '#7B4A2A'], [2790, 470, '#2E7D32'], [2940, 452, '#C62828'], [3060, 470, '#8D6E63'], [3190, 462, '#F9A825'], [3330, 482, '#5D4037']];
-        function festa() {
-            const pecas = [];
-            for (let i = 0; i < 70; i++) {
+        function festa(o = {}) {
+            // o = { confete: false } mantém o confete que já voa e só joga os chapéus; { chapeus: false }: só o confete
+            const pecas = o.confete === false ? st.efeitos.filter(q => !q.chapeu) : [];
+            if (o.confete !== false) for (let i = 0; i < 70; i++) {
                 const a = -Math.PI / 2 + (Math.random() - 0.5) * 2.4, v = 650 + Math.random() * 900;
                 pecas.push({ fita: i % 5 === 0, cor: CORES[i % CORES.length], w: 16 + (i % 3) * 5, x: ALVO.x, y: ALVO.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, r: Math.random() * 360, vr: (Math.random() - 0.5) * 900, vida: 4 + Math.random() * 1.2, alfa: 1 });
             }
-            CHAPEUS.forEach(([x, y, cor], i) => {
-                pecas.push({ chapeu: true, cor, x, y: OY + y, y0: OY + y, vx: (i % 2 ? 1 : -1) * (40 + i * 12), vy: -(1050 + (i % 3) * 160), r: 0, vr: (i % 2 ? 1 : -1) * 300, vida: 3, atraso: 1.7 + (i % 3) * 0.18 + i * 0.05, alfa: 0 });
+            const atraso0 = o.atrasoChapeus !== undefined ? o.atrasoChapeus : 1.7;
+            if (o.chapeus !== false) CHAPEUS.forEach(([x, y, cor], i) => {
+                pecas.push({ chapeu: true, cor, x, y: OY + y, y0: OY + y, vx: (i % 2 ? 1 : -1) * (40 + i * 12), vy: -(1050 + (i % 3) * 160), r: 0, vr: (i % 2 ? 1 : -1) * 300, vida: 3, atraso: atraso0 + (i % 3) * 0.18 + i * 0.05, alfa: 0 });
             });
             st.efeitos = pecas;
             pedirQuadro();
@@ -1494,7 +1607,9 @@
             pararVoo();
             limparEfeitos();
             cam.parar();
+            clearInterval(st.festaReserva);
             st.robin = 'arco'; st.puxada = 0; st.mira = 0; st.tuc = false; st.estouro = null; st.assentar = null;
+            st.marcas = new Set(); st.festaFeita = null;
             st.alfaRobin = 0;
             cam.st.cam = { ...INICIO };
             cam.aplicar();
@@ -1530,7 +1645,7 @@
         }
         // linha do tempo do voo (segundos desde o ZUP, no passo normal): para sincronizar com a narração
         const linhaDoTempo = () => ({ entraNaNuvem: +T_ENTRA.toFixed(2), apice: +VOO.tApice.toFixed(2), saiDaNuvem: +T_SAI.toFixed(2), descidaFinal: +T_FINAL.toFixed(2), crava: DUR / 1000 });
-        return { html, puxar, mirarCeu, soltarCeu, tucCeu, reiniciar, linhaDoTempo, naParabola, estado: st, camera: cam, VOO };
+        return { html, puxar, mirarCeu, soltarCeu, tucCeu, marca, festaCeu, chapeusCeu, reiniciar, linhaDoTempo, naParabola, estado: st, camera: cam, VOO };
     })();
 
     /* ---- Cap. 19 (Pág. 8): a fuga no meio da festa — gravura dupla ---------------------------------------------
@@ -1689,13 +1804,23 @@
             marcar('fase-fuga', fase === 'fuga');
         }
 
-        // "O povo foi à loucura": chapéus para o alto, confete, a câmera dá um pulinho para perto do campeão
-        function festaPovo(api) {
+        // segundos até um ponto da fala (ctx.tempoAte da narração), ou null pelo toque / sem narração
+        const ate = (ctx, ref) => {
+            const s = ctx && ctx.tempoAte ? ctx.tempoAte(ref) : null;
+            return s !== null && s !== undefined && isFinite(s) ? s : null;
+        };
+        // "O povo foi à loucura": chapéus para o alto, confete, a câmera dá um pulinho para perto do campeão.
+        // Os chapéus voam duas vezes (1,9 s cada): pela narração, a 2ª vez começa no "jogava chapéus" falado.
+        function festaPovo(api, ctx) {
             if (st.fase !== 'festa') { mostrarFase('festa'); }
+            if (ctx && ctx.instantaneo) return;   // nada fica na cena depois da festa (os chapéus voltam às cabeças)
             legenda('🎉 A Praça Foi à Loucura: Viva o Arqueiro de Xervedo!');
             vivas();
             tambor([0, 0.22, 0.44, 0.75, 0.97]);
-            reiniciarAnim(RH2.el('rh2-p8-chapeus'), 'joga');
+            const jogava = ate(ctx, { paragrafo: 1, palavra: 'JOGAVA' });
+            const chapeus = RH2.el('rh2-p8-chapeus');
+            if (chapeus) chapeus.style.setProperty('--atraso', `${jogava === null ? 0 : RH2.limitar(jogava - 1.9, 0, 2.5).toFixed(2)}s`);
+            reiniciarAnim(chapeus, 'joga');
             reiniciarAnim(RH2.el('rh2-p8-confetes'), 'chove');
             if (RH2.reduzido()) return;
             cam.deslizar({ cx: P.robinFesta.x, cy: P.robinFesta.y + 40, z: 1.22 }, 900, () => {
@@ -1705,8 +1830,9 @@
             });
         }
         // FITA: as fitas sobem das mãos do bando e se desenrolam por cima das cabeças
-        function chuvaFitas(api) {
+        function chuvaFitas(api, ctx) {
             if (st.fase !== 'festa') mostrarFase('festa');
+            if (ctx && ctx.instantaneo) { st.fitas = true; marcar('fitas-ja', true); return; }   // as fitas já lá no alto
             legenda('🎀 Fitas Vermelhas para o Alto: o Povo Acha que É Festa!');
             st.fitas = true;
             reiniciarAnim(RH2.el('rh2-p8-fitas'), 'sobem');
@@ -1714,32 +1840,48 @@
             if (api && api.som) api.som('magic');
             if (!RH2.reduzido()) cam.deslizar({ cx: W / 2, cy: H / 2 - 30, z: 1.08 }, 1100);
         }
-        // PUF: a câmera vai ao Xerife, a farinha cobre tudo e, quando baixa, a praça já é a da fuga
-        function farinhaPuf(api) {
-            legenda('💨 PUF! Uma Nuvem de Farinha no Xerife!');
+        // PUF: a câmera vai ao Xerife, a farinha cobre tudo e, quando baixa, a praça já é a da fuga.
+        // Pela narração (disparada no "assoprou"), a câmera chega ao Xerife e a farinha estoura no "PUF!" falado; o
+        // branco baixa no "cobriu o Xerife" e a legenda tosse no "Cof, cof, cof!" (ctx.tempoAte).
+        function farinhaPuf(api, ctx) {
             st.fitas = true;
             marcar('fitas-ja', true);
+            if (ctx && ctx.instantaneo) { limparTimers(); cam.parar(); mostrarFase('fuga'); cam.st.cam = { ...INICIO }; cam.aplicar(); return; }
+            const tPuf = ate(ctx, { paragrafo: 3, palavra: 'PUF' });
+            const tCobriu = ate(ctx, { paragrafo: 3, palavra: 'COBRIU' });
+            const tCof = ate(ctx, { paragrafo: 3, palavra: 'COF' });
+            legenda(tPuf !== null && tPuf > 1 ? '💨 Grilo Assopra a Farinha com Toda a Força...' : '💨 PUF! Uma Nuvem de Farinha no Xerife!');
             if (RH2.reduzido()) { puf(); mostrarFase('fuga'); legenda('⛄ O Xerife Virou Boneco de Neve!'); return; }
-            cam.deslizar({ cx: P.xerife.x + 120, cy: P.xerife.y, z: 1.55 }, 700, () => {
+            const ida = tPuf === null ? 700 : RH2.limitar(Math.round(tPuf * 1000), 350, 2600);
+            const baixa = tPuf !== null && tCobriu !== null ? RH2.limitar(Math.round((tCobriu - tPuf) * 1000), 1500, 3200) : 1500;
+            const tosse = tPuf !== null && tCof !== null ? RH2.limitar(Math.round((tCof - tPuf) * 1000), baixa, 5000) : baixa;
+            cam.deslizar({ cx: P.xerife.x + 120, cy: P.xerife.y, z: 1.55 }, ida, () => {
                 puf();
+                legenda('💨 PUF! Uma Nuvem de Farinha no Xerife!');
                 reiniciarAnim(RH2.el('rh2-p8-farinha'), 'puf');
                 const branco = RH2.el('rh2-p8-branco');
                 depois(650, () => { if (branco) branco.classList.add('cobre'); });
-                depois(1250, () => {
+                depois(Math.min(1250, baixa - 200), () => {
                     mostrarFase('fuga');
                     cam.st.cam = { cx: P.xerife.x + 60, cy: P.xerife.y, z: 1.35 };
                     cam.aplicar();
                 });
-                depois(1500, () => {
+                depois(baixa, () => {
                     if (branco) branco.classList.remove('cobre');
-                    legenda('⛄ Cof, Cof! O Xerife Virou Boneco de Neve!');
+                    legenda('⛄ Uma Nuvem Branquinha Cobriu o Xerife!');
                     cam.tremer(500, 3);
                 });
+                depois(tosse, () => { if (st.fase === 'fuga') legenda('⛄ Cof, Cof! O Xerife Virou Boneco de Neve!'); });
             });
         }
-        // "cadê Robin?": a câmera procura no meio da dança, acha o chapéu de palha e segue o bando até as árvores
-        function cadeRobin(api) {
+        // "cadê Robin?": a câmera procura no meio da dança, acha o chapéu de palha e segue o bando até as árvores.
+        // Pela narração: o holofote acha Robin quando a narradora volta a falar dele ("Robin tinha guardado..."), fica
+        // nele até o "Saiu dançando" e a câmera chega às árvores no "árvores de Xervedo" (ctx.tempoAte).
+        function cadeRobin(api, ctx) {
             if (st.fase !== 'fuga') mostrarFase('fuga');
+            const tAchou = ate(ctx, { frase: 'p8-s24', palavra: 'ROBIN' });
+            const tSaiu = ate(ctx, { paragrafo: 4, palavra: 'SAIU' });
+            const tArvores = ate(ctx, { paragrafo: 4, palavra: 'ÁRVORES' });
             marcar('fitas-ja', true);
             const p = RH2.el('rh2-p8-achou');
             legenda('👀 Cadê Robin? Procure no Meio da Festa!');
@@ -1751,7 +1893,9 @@
                 return;
             }
             const pontos = [...P.procura, P.robinFuga];
-            const seg = 1150, total = seg * pontos.length;
+            const seg = tAchou === null ? 1150 : RH2.limitar(Math.round(tAchou * 1000 / pontos.length), 800, 1900), total = seg * pontos.length;
+            const fica = tAchou !== null && tSaiu !== null ? RH2.limitar(Math.round((tSaiu - tAchou) * 1000), 1200, 9000) : 1700;
+            const segue = tSaiu !== null && tArvores !== null ? RH2.limitar(Math.round((tArvores - tSaiu) * 1000), 1800, 8000) : 2600;
             const de = { ...cam.st.cam };
             const caminho = [{ x: de.cx, y: de.cy }, ...pontos];
             cam.tocar({ dur: total, passo: (t) => {
@@ -1766,10 +1910,12 @@
                 if (p) reiniciarAnim(p, 've');
                 if (api && api.som) api.som('fanfare');
                 legenda('🎉 Achou! Robin de Chapéu de Palha, no Meio da Dança!');
-                depois(1700, () => {
+                // espera longa (a narração conta do chapéu trocado): o anel volta a brilhar no meio da espera
+                if (fica > 4200) depois(Math.round(fica / 2), () => { if (p) reiniciarAnim(p, 've'); });
+                depois(fica, () => {
                     holofote(0, 0, 0, false);
                     legenda('💨 Uma Fuga de Festa até as Árvores de Xervedo!');
-                    cam.deslizar({ cx: P.saida.x, cy: P.saida.y, z: 1.25 }, 2600, () => {
+                    cam.deslizar({ cx: P.saida.x, cy: P.saida.y, z: 1.25 }, segue, () => {
                         depois(1200, () => { if (!cam.st.cena) cam.deslizar(INICIO, 1800); });
                     });
                 });
@@ -1899,7 +2045,8 @@
                     precarregar: ['p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'],
                     // Gravuras conduzidas pela narração (Issue #78, AGENTS §2.2.1): onde cada etapa começa na leitura
                     // o chapéu, o manto, a barba de lã
-                    narracaoEtapas: ['p3-s4', 'p3-s5', 'p3-s6'],
+                    // (na palavra exata da gravação, pela minutagem)
+                    narracaoEtapas: [{ frase: 'p3-s4', palavra: 'CHAPÉU' }, { frase: 'p3-s5', palavra: 'MANTO' }, { frase: 'p3-s6', palavra: 'BARBA' }],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
@@ -2010,14 +2157,16 @@
                             </svg>
                         </div>
                     </div>`,
-                    // A flecha voa sozinha quando a narração chega ao "ZUP!" (Issue #80, AGENTS §2.2.1 `narracaoAcoes`)
-                    narracaoAcoes: [{ em: { paragrafo: 3, palavra: 'ZUP' }, acao: 'atirarFlecha', item: 'atirar' }],
+                    // A flecha voa sozinha quando a narração chega ao "ZUP!" (Issue #80, AGENTS §2.2.1 `narracaoAcoes`) e
+                    // crava no "CRAC" falado (ctx.tempoAte, minutagem); "ZUP!" também é palavra de ação no texto (`tocavel`)
+                    narracaoAcoes: [{ em: { paragrafo: 3, palavra: 'ZUP' }, acao: 'atirarFlecha', item: 'atirar', tocavel: true }],
                     aoReiniciar: () => {
                         const palco = document.getElementById('rh2-p5-palco');
                         if (!palco) return;
                         clearTimeout(palco._tImpacto);
                         clearTimeout(palco._tReset);
                         palco.dataset.voando = '0';
+                        palco.style.setProperty('--rh2-voo', '0.7s');
                         palco.classList.remove('disparou', 'impacto');
                     },
                     cartoes: {
@@ -2050,9 +2199,11 @@
                     precarregar: ['camadas/p6-barreira.webp', 'camadas/p6-guarda.webp'],
                     // A câmera anda pela panorâmica (RH2P6, no começo deste script). Sem cartões: a narração conduz
                     // (decisão do coordenador): o tiro do capitão no "fiuuu!" e a barreira na palavra BARREIRA.
+                    // Com a minutagem, a flecha crava no "cravou" falado e a barreira bate no chão no "BUM!" (ctx.tempoAte).
+                    // Palavras de ação no texto: "fiuuu" e "BUM" (BARREIRA é palavra-chave, tem o seu toque).
                     narracaoAcoes: [
-                        { em: { paragrafo: 3, palavra: 'FIUUU' }, acao: 'tiroGuarda' },
-                        { em: { paragrafo: 4, palavra: 'BARREIRA' }, acao: 'ergueBarreira' }
+                        { em: { paragrafo: 3, palavra: 'FIUUU' }, acao: 'tiroGuarda', tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'BARREIRA' }, acao: 'ergueBarreira', tocavel: 'BUM' }
                     ],
                     narracaoEtapas: false,
                     aoReiniciar: () => RH2P6.reiniciar(),
@@ -2120,12 +2271,21 @@
                     legendaReal: '☁️ Para Onde Robin Vai Mirar?',
                     precarregar: ['p7-ceu.webp', 'p7-robin-ceu.webp', 'camadas/p6-barreira.webp', 'camadas/p6-guarda.webp'],
                     // O mesmo cenário com o céu alto por cima e a viagem da flecha (RH2P7, no começo deste script).
-                    // A narração dispara cada gesto no ponto da história; o TUC acerta o passo do impacto final.
+                    // A narração dispara cada gesto no ponto da história. O voo (23,6 s do ZUP ao TUC na gravação) acerta o
+                    // relógio pelas palavras da fala (ctx.tempoAte: ENTROU na nuvem, de REPENTE sai brilhando, DESCEU, TUC);
+                    // as ações sem `tocavel` são só marcas da fala (o voo também as usa na voz do aparelho).
+                    // A festa espera a gritaria e os chapéus do 3º parágrafo. Palavras de ação: "Puxou", "mirou", "ZUP!".
                     narracaoAcoes: [
-                        { em: { paragrafo: 1, palavra: 'PUXOU' }, acao: 'puxar', item: 'puxa' },
-                        { em: { paragrafo: 1, palavra: 'CÉU' }, acao: 'mirarCeu', item: 'mira-ceu' },
-                        { em: { paragrafo: 2, palavra: 'ZUP' }, acao: 'soltarCeu', item: 'solta' },
-                        { em: { paragrafo: 2, palavra: 'TUC' }, acao: 'tucCeu' }
+                        { em: { paragrafo: 1, palavra: 'PUXOU' }, acao: 'puxar', item: 'puxa', tocavel: true },
+                        { em: { paragrafo: 1, palavra: 'MIROU' }, acao: 'mirarCeu', item: 'mira-ceu', tocavel: true },
+                        { em: { paragrafo: 2, palavra: 'ZUP' }, acao: 'soltarCeu', item: 'solta', tocavel: true },
+                        { em: { paragrafo: 2, palavra: 'ENTROU' }, acao: 'marcaCeu', marca: 'nuvem' },
+                        { em: { paragrafo: 2, palavra: 'CADÊ' }, acao: 'marcaCeu', marca: 'cade' },
+                        { em: { paragrafo: 2, palavra: 'REPENTE' }, acao: 'marcaCeu', marca: 'sai' },
+                        { em: { paragrafo: 2, palavra: 'DESCEU' }, acao: 'marcaCeu', marca: 'desce' },
+                        { em: { paragrafo: 2, palavra: 'TUC' }, acao: 'tucCeu' },
+                        { em: { paragrafo: 3, palavra: 'GRITARIA' }, acao: 'festaCeu' },
+                        { em: { paragrafo: 3, palavra: 'CHAPÉUS' }, acao: 'chapeusCeu' }
                     ],
                     narracaoEtapas: false,
                     aoReiniciar: () => RH2P7.reiniciar(),
@@ -2165,11 +2325,14 @@
                     precarregar: ['p8-fuga.webp'],
                     // Gravura dupla (RH2P8, no começo deste script): a festa vira fuga conforme a narração anda.
                     // Sem cartões: "loucura" → festaPovo, FITA → chuvaFitas, PUF → farinhaPuf (troca de gravura), "cadê" → cadeRobin.
+                    // Com a minutagem: os chapéus voam no "pulava" e no "jogava chapéus", a câmera vai ao Xerife no
+                    // "assoprou" e a farinha estoura no "PUF!" falado, e o holofote acha Robin quando a narradora fala dele.
+                    // Palavras de ação no texto: "foi à loucura", "jogou para o alto", "PUF!", "cadê Robin?".
                     narracaoAcoes: [
-                        { em: { paragrafo: 1, palavra: 'LOUCURA' }, acao: 'festaPovo' },
-                        { em: { paragrafo: 2, palavra: 'FITA' }, acao: 'chuvaFitas' },
-                        { em: { paragrafo: 3, palavra: 'PUF' }, acao: 'farinhaPuf' },
-                        { em: { paragrafo: 4, palavra: 'CADÊ' }, acao: 'cadeRobin' }
+                        { em: { paragrafo: 1, palavra: 'LOUCURA' }, acao: 'festaPovo', tocavel: 'FOI À LOUCURA' },
+                        { em: { paragrafo: 2, palavra: 'FITA' }, acao: 'chuvaFitas', tocavel: 'JOGOU PARA O ALTO' },
+                        { em: { paragrafo: 3, palavra: 'ASSOPROU' }, acao: 'farinhaPuf', tocavel: 'PUF' },
+                        { em: { paragrafo: 4, palavra: 'CADÊ' }, acao: 'cadeRobin', tocavel: 'CADÊ ROBIN' }
                     ],
                     narracaoEtapas: false,
                     aoReiniciar: () => RH2P8.reiniciar(),
@@ -2242,7 +2405,8 @@
                     precarregar: ['p11-stage-1.webp', 'p11-stage-2.webp', 'p11-stage-3.webp'],
                     // Gravuras conduzidas pela narração (Issue #78, AGENTS §2.2.1): onde cada etapa começa na leitura
                     // a pegada vermelha, a cerca com o fio, a Torre Velha no morro
-                    narracaoEtapas: ['p11-s2', 'p11-s6', 'p11-s14'],
+                    // (na palavra: a pegada, a cerca para onde Grilo aponta, a torre que "apareceu")
+                    narracaoEtapas: [{ frase: 'p11-s2', palavra: 'PEGADA' }, { frase: 'p11-s6', palavra: 'CERCA' }, { frase: 'p11-s14', palavra: 'APARECEU' }],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
@@ -2314,7 +2478,8 @@
                     precarregar: ['p13-stage-1.webp', 'p13-stage-2.webp', 'p13-stage-3.webp'],
                     // Gravuras conduzidas pela narração (Issue #78, AGENTS §2.2.1): onde cada etapa começa na leitura
                     // a corda na janela, a capa verde em Clara, os cinco sumindo na floresta
-                    narracaoEtapas: ['p13-s7', 'p13-s10', 'p13-s13'],
+                    // (na palavra: a corda jogada, a capa verde, os cinco que "saíram" na ponta dos pés)
+                    narracaoEtapas: [{ frase: 'p13-s7', palavra: 'CORDA' }, { frase: 'p13-s10', palavra: 'CAPA' }, { frase: 'p13-s13', palavra: 'SAÍRAM' }],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
@@ -2395,33 +2560,42 @@
         ],
         acoes: {
             // Cap. 17 (Pág. 6): o desempate (RH2P6, no começo deste script)
-            tiroGuarda: (api) => RH2P6.tiroDoGuarda(api),          // o capitão acerta o AMARELO (~3,9 s)
-            ergueBarreira: (api) => RH2P6.ergueBarreira(api),      // os guardas erguem a barreira (~3,8 s + câmera)
+            tiroGuarda: (api, ctx) => RH2P6.tiroDoGuarda(api, ctx),          // o capitão acerta o AMARELO (~3,9 s)
+            ergueBarreira: (api, ctx) => RH2P6.ergueBarreira(api, ctx),      // os guardas erguem a barreira (~3,8 s + câmera)
             // Cap. 18 (Pág. 7): o disparo para o céu (RH2P7)
-            puxar: (api) => RH2P7.puxar(api),                      // a corda estica (0,6 s)
-            mirarCeu: (api) => RH2P7.mirarCeu(api),                // Robin aponta para o céu (~3,2 s com a câmera)
+            puxar: (api, ctx) => RH2P7.puxar(api, ctx),                      // a corda estica (0,6 s)
+            mirarCeu: (api, ctx) => RH2P7.mirarCeu(api, ctx),                // Robin aponta para o céu (~3,2 s com a câmera)
             soltarCeu: (api, ctx) => RH2P7.soltarCeu(api, ctx),    // a viagem até o centro (~11 s)
             tucCeu: () => RH2P7.tucCeu(),                          // o "TUC!" da narração acerta o passo do impacto
+            marcaCeu: (api, ctx) => RH2P7.marca(ctx && ctx.ponto && ctx.ponto.marca),   // marcas da fala no voo (nuvem, cadê, sai, desce)
+            festaCeu: (api) => RH2P7.festaCeu(api),                // "uma gritaria de alegria": confete, fitas e fanfarra
+            chapeusCeu: () => RH2P7.chapeusCeu(),                  // "jogava chapéus para o alto": os chapéus da plateia
             // Cap. 19 (Pág. 8): a fuga no meio da festa (RH2P8)
-            festaPovo: (api) => RH2P8.festaPovo(api),              // o povo vai à loucura: chapéus, confete, tremor
-            chuvaFitas: (api) => RH2P8.chuvaFitas(api),            // as fitas vermelhas sobem por cima do povo
-            farinhaPuf: (api) => RH2P8.farinhaPuf(api),            // PUF! a farinha cobre tudo e a gravura vira a da fuga
-            cadeRobin: (api) => RH2P8.cadeRobin(api),              // a câmera procura Robin na dança e segue o bando
+            festaPovo: (api, ctx) => RH2P8.festaPovo(api, ctx),              // o povo vai à loucura: chapéus, confete, tremor
+            chuvaFitas: (api, ctx) => RH2P8.chuvaFitas(api, ctx),            // as fitas vermelhas sobem por cima do povo
+            farinhaPuf: (api, ctx) => RH2P8.farinhaPuf(api, ctx),            // PUF! a farinha cobre tudo e a gravura vira a da fuga
+            cadeRobin: (api, ctx) => RH2P8.cadeRobin(api, ctx),              // a câmera procura Robin na dança e segue o bando
             atirarFlecha: (api, ctx) => {
                 const palco = document.getElementById('rh2-p5-palco');
                 const badge = document.getElementById('lens-badge-5');
                 if (!palco || palco.dataset.voando === '1') return;
+                const reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                // Palavra de ação adiante (ctx.instantaneo): é o único passo da página; nada a adiantar
+                if (ctx && ctx.instantaneo) return;
+                // Pela narração, o voo dura do "ZUP!" ao "CRAC" falado (minutagem: ~3,2 s); pelo cartão, 1,26 s
+                const ateCrac = ctx && ctx.tempoAte ? ctx.tempoAte({ paragrafo: 3, palavra: 'CRAC' }) : null;
+                const voo = ateCrac !== null && ateCrac !== undefined ? Math.min(3.6, Math.max(1.0, ateCrac)) : 1.26;
 
                 const disparar = () => {
                     palco.dataset.voando = '1';
                     palco.classList.remove('disparou', 'impacto');
+                    palco.style.setProperty('--rh2-voo', `${voo.toFixed(2)}s`);
                     void palco.offsetWidth;
                     if (api.som) api.som('magic');
                     if (badge) badge.textContent = 'ZUP! A flecha voa pela praça...';
                     palco.classList.add('disparou');
 
-                    const reduzido = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                    const tempoVoo = reduzido ? 80 : 1260;
+                    const tempoVoo = reduzido ? 80 : Math.round(voo * 1000 - 20);
                     clearTimeout(palco._tImpacto);
                     palco._tImpacto = setTimeout(() => {
                         palco.classList.add('impacto');
@@ -2441,6 +2615,7 @@
                 // Se já atirou antes, volta suavemente a câmera para Robin e atira de novo!
                 if (palco.classList.contains('impacto')) {
                     palco.dataset.voando = '1';
+                    palco.style.setProperty('--rh2-voo', '0.7s');
                     palco.classList.remove('disparou', 'impacto');
                     if (badge) badge.textContent = 'Robin mira de novo...';
                     clearTimeout(palco._tReset);

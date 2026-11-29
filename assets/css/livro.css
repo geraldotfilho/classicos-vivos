@@ -624,6 +624,56 @@ h1, h2, h3, h4, .font-display {
     .page-narrando .cartoes-area[data-aviso-narracao]::after { animation: none; }
 }
 
+/* Palavras de ação no texto (AGENTS §2.2.1, `narracaoAcoes[n].tocavel`): "ZUP!", "BUM!", "PUF!", "cadê Robin?"
+   viram botões discretos no meio da frase: sublinhado pontilhado vermelho-cereja e um ▶ pequenino. Não competem
+   com as palavras-chave (pílula amarela): nada de fundo nem de borda, a letra é a do texto. */
+.palavra-acao {
+    color: #9F1239;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: #E11D48;
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+.palavra-acao::after {
+    content: '▶';
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    margin-left: 0.18em;
+    border-radius: 9999px;
+    background: #E11D48;
+    color: #FFF1F2;
+    font-size: 0.5em;
+    line-height: 1.5em;
+    text-align: center;
+    text-indent: 0.12em;
+    vertical-align: 0.55em;
+    box-shadow: 0 1px 0 #9F1239;
+    transition: opacity 0.2s ease, filter 0.2s ease;
+}
+.palavra-acao:hover { background-color: rgba(225, 29, 72, 0.08); }
+.palavra-acao:active { background-color: rgba(225, 29, 72, 0.16); }
+.palavra-acao:focus-visible { outline: 3px solid #FB7185; outline-offset: 2px; }
+/* Durante a narração: à vista, sem toque (como os cartões); o ▶ fica apagado */
+.page-narrando .palavra-acao { pointer-events: none; cursor: default; text-decoration-color: rgba(225, 29, 72, 0.4); }
+.page-narrando .palavra-acao::after { opacity: 0.35; filter: grayscale(1); }
+/* A voz (ou o toque) chegou na palavra: ela acende um instante */
+.palavra-acao.acao-agora { animation: palavraAcaoAcende 1.3s ease-out; }
+.palavra-acao.acao-agora::after { opacity: 1; filter: none; }
+@keyframes palavraAcaoAcende {
+    0% { background-color: rgba(253, 224, 71, 0.95); color: #881337; }
+    100% { background-color: rgba(253, 224, 71, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .palavra-acao, .palavra-acao::after { transition: none; }
+    .palavra-acao.acao-agora { animation: none; background-color: rgba(253, 224, 71, 0.6); }
+}
+
 /* Próximo item sugerido nas cenas progressivas (vestir o cavaleiro, cuidar do Rocinante) */
 @keyframes nextGlow {
     0%, 100% { box-shadow: 0 4px 0 #D97706, 0 0 0 0 rgba(250, 204, 21, 0.0); }
