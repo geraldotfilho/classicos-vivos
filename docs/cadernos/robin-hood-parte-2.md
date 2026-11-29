@@ -225,3 +225,55 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../recei
 
 ### 6.4 🛑 Pendências
 - As gravações das **págs. 3 e 8** saíram (o texto mudou); leem na voz do aparelho até a regravação da Parte 2 inteira (§4.5).
+
+---
+
+## 7. Animações sincronizadas com a minutagem e palavras de ação no texto (2026-11-29)
+
+**Pedido do autor**: "revisar as animações das páginas recém-narradas como um todo, sincronizando-as com as minutagens". **Decisão do coordenador**: na leitura sem ouvir, as palavras do texto que disparam as cenas viram palavras de ação tocáveis. Texto e áudio não mudaram.
+
+### 7.1 Motor
+- `minutagem.json` da parte (`TODO-NARRACAO.md` §12) carregada como o `paginas.json`, só para as partes em `minutagem: [2]` no `robin-hood/audio/vozes.js`; ações e gravuras disparam no tempo exato da palavra. Ações recebem `ctx.tempoAte(ref)` (segundos até outra palavra da fala) para a animação **terminar** na palavra certa. Voz do aparelho: estimativa pelas letras, corrigida pelo ritmo medido nas frases já ditas. Detalhes: `AGENTS.md` §2.2.1.
+- Palavras de ação (`narracaoAcoes[n].tocavel`): sublinhado pontilhado vermelho-cereja + ▶ pequenino; sem toque durante a narração (acendem quando a voz chega nelas); ordem da história com `ctx.instantaneo`.
+
+### 7.2 Âncoras, durações e o que cada momento espera (tempos da gravação, s dentro do `pN.mp3`)
+| Pág. | Disparo (`em`) | Momento visual | Palavra falada | Medido no Chromium |
+| :--- | :--- | :--- | :--- | :--- |
+| 3 | etapas na palavra: CHAPÉU / MANTO / BARBA | gravuras 1, 2, 3 | 30,20 / 34,56 / 39,88 | 30,25 / 34,59 / 39,91 |
+| 5 | ZUP → `atirarFlecha` | voo medido até o CRAC (≈3,2 s; era 1,26 s) | ZUP 52,62 · CRAC 55,80 | 52,66 · impacto 55,79 |
+| 6 | fiuuu → `tiroGuarda` | voo até o "cravou" (≈4,5 s; era 3,4 s) | fiuuu 66,34 · cravou 71,26 | 66,39 · crava 71,33 |
+| 6 | BARREIRA → `ergueBarreira` | subida medida para o BUM (era 1,1 s antes da fala) | BARREIRA 98,04 · BUM 101,70 | 98,06 · BUM 101,79 |
+| 7 | PUXOU → `puxar` | corda estica | 8,64 | 8,64 |
+| 7 | MIROU → `mirarCeu` (era CÉU) | arco sobe já (sem a câmera repetir o caminho) | 14,20 | 14,23 |
+| 7 | ZUP → `soltarCeu` | o voo começa | 30,94 | 30,95 |
+| 7 | marco ENTROU | a flecha entra na nuvem | 39,32 | 39,32 |
+| 7 | marco CADÊ | escondida; legenda "Cadê a Flecha?" | 44,20 | 44,21 |
+| 7 | marco REPENTE | sai da nuvem brilhando | 46,00 | 45,98 |
+| 7 | marco DESCEU | começa a descida | 49,12 | 49,06 |
+| 7 | TUC → `tucCeu` | crava no centro | 54,59 | 54,56 |
+| 7 | GRITARIA → `festaCeu` (novo) | fanfarra e confete (antes vinham no TUC, no "silêncio de boca aberta") | 64,36 | 64,41 |
+| 7 | CHAPÉUS → `chapeusCeu` (novo) | os chapéus da plateia voam | 67,80 | 67,85 |
+| 8 | LOUCURA → `festaPovo` | 2º voo dos chapéus no "jogava chapéus" | 25,12 · jogava 28,00 | 25,13 |
+| 8 | FITA → `chuvaFitas` | fitas sobem e se desenrolam | 43,70 | 43,73 |
+| 8 | ASSOPROU → `farinhaPuf` (era PUF) | câmera vai ao Xerife; estouro no PUF; branco baixa no "cobriu"; legenda tosse no "Cof" | 72,06 · PUF 74,18 · cobriu 76,80 · Cof 78,14 | 72,11 · 74,20 · 76,82 · 78,15 |
+| 8 | CADÊ → `cadeRobin` | procura; acha Robin quando ela volta a falar dele; segue o bando no "Saiu" até as árvores | 89,30 · Robin 97,38 · Saiu 104,36 · árvores 111,68 | 89,32 · 97,41 · 104,39 |
+| 11 | etapas: PEGADA / CERCA / APARECEU | gravuras 1, 2, 3 | 17,08 / 43,02 / 83,96 | 17,12 / 43,07 / 84,00 |
+| 13 | etapas: CORDA / CAPA / SAÍRAM | gravuras 1, 2, 3 | 40,74 / 56,50 / 67,40 | 40,80 / 56,53 / 67,48 |
+
+- **O voo da pág. 7** (23,6 s do ZUP ao TUC; 11 s no passo normal): só o relógio muda, de marco em marco (`MARCOS_DA_FALA`). Passo medido: ~0,47 na subida (sai rápido no ZUP e desacelera no primeiro segundo), ~0,35 escondida na nuvem (a câmera fica com a nuvem e o sol durante "pertinho do sol. Cadê a flecha?"), ~0,4 na volta brilhando, ~0,55 na descida. A parábola é a mesma de §5.4.1. A barreira fica antes do ápice (§5.4.1), então "passou por cima da barreira" na fala acontece com a câmera aberta mostrando barreira e alvo, não literalmente sobre ela.
+- **Voz do aparelho** (testada com uma voz falsa a 15,5 letras/s, com e sem `onboundary`): todos os momentos ficaram a menos de ~0,4 s da palavra (cravou, BUM, PUF, TUC, entra/sai da nuvem).
+
+### 7.3 Palavras de ação tocáveis
+| Pág. | Palavras (passos, em ordem) | Observação |
+| :--- | :--- | :--- |
+| 5 | "ZUP!" | passo único |
+| 6 | "fiuuu!", "BUM!" | BARREIRA é palavra-chave; a ação da barreira usa o "BUM!" |
+| 7 | "Puxou", "mirou", "ZUP!" | CÉU é palavra-chave; as marcas do voo não são passos. Os cartões continuam |
+| 8 | "foi à loucura", "jogou para o alto", "PUF!", "cadê Robin?" | FITA é palavra-chave |
+
+Págs. 3, 11 e 13 (gravuras sequenciais): o controle sem som são os cartões; sem palavras de ação.
+
+### 7.4 Para o autor conferir no tablet
+- Se cada momento cai na palavra (sobretudo o voo da pág. 7, que agora é bem mais lento: é câmera lenta de propósito, para encher os 23,6 s; se parecer lento demais, dá para baixar o passo escondido na nuvem e subir o da subida).
+- A festa da pág. 7 agora espera a "gritaria de alegria" (o TUC fica só com o estouro e o tremor, no "silêncio de boca aberta").
+- As palavras de ação: se o sublinhado vermelho e o ▶ ficam discretos e se a criança entende que dá para tocar; tocar "cadê Robin?" sem ouvir a página monta a praça depois da farinha e só anima a procura.

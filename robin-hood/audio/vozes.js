@@ -5,12 +5,15 @@
    `previa`: partes com só algumas frases gravadas, liberadas para o humano ouvir no
    livro (as demais frases usam a voz do aparelho). Não vira voz padrão.
    `amostra`: arquivo do botão ▶ do painel, relativo à pasta da voz (padrão: amostra.mp3).
-   `idioma`: idioma da narração (en, fr, es); sem ele, português. O painel só mostra as do idioma do livro. */
+   `idioma`: idioma da narração (en, fr, es); sem ele, português. O painel só mostra as do idioma do livro.
+   `minutagem`: partes com minutagem.json (tempo de cada palavra, tools/minutagem.py): as ações e gravuras
+   conduzidas pela narração caem na palavra exata (AGENTS.md §2.2.1). */
 window.VOZES_GRAVADAS = [
     {
         id: 'narracao',
         nome: 'Contadora de histórias',
         descricao: 'Narração gravada, com voz calorosa',
-        partes: [1, 2]
+        partes: [1, 2],
+        minutagem: [2]
     }
 ];
