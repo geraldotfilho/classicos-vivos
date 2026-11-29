@@ -49,3 +49,10 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-11-28T19:41,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-2-triunfo.mjs",6,6,3248,6720,2350,0.2059
 2026-11-28T19:47,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-2-triunfo.mjs --ids p7-robin-ceu-c,p7-robin-ceu-d",2,2,1342,2240,1000,0.0690
 2026-11-28T22:27,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-2-fuga.mjs",4,4,5368,4480,2548,0.1396
+2026-11-29T03:36,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p1-real,p2-real,p3-real,p4-real,p5-real,p6-real,p7-real,p8-real",8,8,7081,8960,4113,0.2767
+2026-11-29T03:41,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p2-real,p8-real,p4-stage-1,p4-stage-2,p4-stage-3,p9-real,p10-real,p11-real,p13-real",9,9,6221,10080,3908,0.3098
+2026-11-29T03:51,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p4-stage-2,p8-real,p0-real,p9-stage-1,p9-stage-2,p9-stage-3,p12-real,p14-real,p15-real,p16-real",10,10,8547,11200,4796,0.3453
+2026-11-29T04:01,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p14-stage-1,p14-stage-2,p14-stage-3,p16-real",4,4,2825,4480,1599,0.1375
+2026-11-29T04:10,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p14-stage-3,p16-real",2,2,1549,2240,1039,0.0691
+2026-11-29T04:21,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p16-real",1,1,924,1120,512,0.0346
+2026-11-29T04:29,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p16-real",1,1,842,1120,472,0.0345

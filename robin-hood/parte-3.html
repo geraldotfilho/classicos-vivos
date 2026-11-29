@@ -14,6 +14,163 @@
     <link rel="stylesheet" href="../assets/css/livro.css">
     <link rel="manifest" href="../manifest.webmanifest">
     <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* Animações orgânicas integradas ao diorama — Robin Hood Parte 3 (SVG em ::before/::after, composição nativa leve) */
+        .camada[data-camada="c-luz-p1"],
+        .camada[data-camada="c-sol-p2"],
+        .camada[data-camada="c-vapor-p7"],
+        .camada[data-camada="c-farinha-p11"],
+        .camada[data-camada="c-luz-p13"],
+        .camada[data-camada="c-sol-p15"],
+        .camada[data-camada="c-provas-p16"] {
+            overflow: hidden;
+        }
+        .camada[data-camada="c-luz-p1"] .camada-arte,
+        .camada[data-camada="c-sol-p2"] .camada-arte,
+        .camada[data-camada="c-vapor-p7"] .camada-arte,
+        .camada[data-camada="c-farinha-p11"] .camada-arte,
+        .camada[data-camada="c-luz-p13"] .camada-arte,
+        .camada[data-camada="c-sol-p15"] .camada-arte,
+        .camada[data-camada="c-provas-p16"] .camada-arte {
+            position: relative;
+        }
+
+        /* Cap. 27 (Pág. 1): feixe diagonal quente entrando pela janela gótica à direita do palácio + poeira dourada */
+        .camada[data-camada="c-luz-p1"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='w1' x1='0.88' y1='0.22' x2='0.58' y2='0.82'%3E%3Cstop offset='0%25' stop-color='%23FFF5BC' stop-opacity='0.68'/%3E%3Cstop offset='55%25' stop-color='%23FFE182' stop-opacity='0.28'/%3E%3Cstop offset='100%25' stop-color='%23FFE182' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b1' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b1)'%3E%3Cpolygon points='1135,155 1280,235 960,655 760,575' fill='url(%23w1)'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3SolRespira 5.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-luz-p1"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d1'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.95'/%3E%3Cstop offset='45%25' stop-color='%23FFE58A' stop-opacity='0.72'/%3E%3Cstop offset='100%25' stop-color='%23FFE58A' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='1175' cy='250' r='10' fill='url(%23d1)'/%3E%3Ccircle cx='1095' cy='340' r='12' fill='url(%23d1)'/%3E%3Ccircle cx='1015' cy='430' r='9' fill='url(%23d1)'/%3E%3Ccircle cx='940' cy='505' r='11' fill='url(%23d1)'/%3E%3Ccircle cx='1130' cy='395' r='8' fill='url(%23d1)'/%3E%3Ccircle cx='1045' cy='305' r='9' fill='url(%23d1)'/%3E%3C/svg%3E");
+            animation: rh3Poeira 5.8s ease-in-out infinite;
+        }
+
+        /* Caps. 28 e 41 (Págs. 2 e 15): feixes diagonais de sol + poeira dourada no Grande Carvalho */
+        .camada[data-camada="c-sol-p2"] .camada-arte::before,
+        .camada[data-camada="c-sol-p15"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='g2' x1='0.14' y1='0.05' x2='0.48' y2='0.64'%3E%3Cstop offset='0%25' stop-color='%23FFF7B8' stop-opacity='0.74'/%3E%3Cstop offset='54%25' stop-color='%23FFE07A' stop-opacity='0.34'/%3E%3Cstop offset='100%25' stop-color='%23FFE07A' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b2' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='9'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b2)'%3E%3Cpolygon points='165,45 270,35 510,440 368,468' fill='url(%23g2)'/%3E%3Cpolygon points='285,30 380,25 615,425 495,445' fill='url(%23g2)' opacity='0.82'/%3E%3Cpolygon points='100,85 170,65 355,445 262,468' fill='url(%23g2)' opacity='0.70'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3SolRespira 4.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-sol-p2"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d2'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.96'/%3E%3Cstop offset='45%25' stop-color='%23FFE169' stop-opacity='0.72'/%3E%3Cstop offset='100%25' stop-color='%23FFE169' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='210' cy='160' r='11' fill='url(%23d2)'/%3E%3Ccircle cx='285' cy='220' r='9' fill='url(%23d2)'/%3E%3Ccircle cx='350' cy='140' r='12' fill='url(%23d2)'/%3E%3Ccircle cx='395' cy='265' r='10' fill='url(%23d2)'/%3E%3Ccircle cx='250' cy='310' r='9' fill='url(%23d2)'/%3E%3Ccircle cx='450' cy='200' r='13' fill='url(%23d2)'/%3E%3Ccircle cx='490' cy='320' r='9' fill='url(%23d2)'/%3E%3Ccircle cx='325' cy='365' r='10' fill='url(%23d2)'/%3E%3C/svg%3E");
+            animation: rh3Poeira 5.4s ease-in-out infinite;
+        }
+        .camada[data-camada="c-sol-p15"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d15'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.98'/%3E%3Cstop offset='45%25' stop-color='%23FFE169' stop-opacity='0.76'/%3E%3Cstop offset='100%25' stop-color='%23FFE169' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='215' cy='155' r='11' fill='url(%23d15)'/%3E%3Ccircle cx='290' cy='218' r='9' fill='url(%23d15)'/%3E%3Ccircle cx='358' cy='142' r='12' fill='url(%23d15)'/%3E%3Ccircle cx='412' cy='262' r='10' fill='url(%23d15)'/%3E%3Ccircle cx='475' cy='205' r='12' fill='url(%23d15)'/%3E%3Ccircle cx='545' cy='285' r='10' fill='url(%23d15)'/%3E%3Ccircle cx='635' cy='310' r='11' fill='url(%23d15)'/%3E%3Ccircle cx='715' cy='268' r='9' fill='url(%23d15)'/%3E%3C/svg%3E");
+            animation: rh3Poeira 5.2s ease-in-out infinite;
+        }
+
+        /* Cap. 33 (Pág. 7): fios suaves de vapor quente subindo das tigelas de sopa do banquete (2 fases defasadas) */
+        .camada[data-camada="c-vapor-p7"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='bv1' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv1)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.78'%3E%3Cpath d='M531,495 Q518,455 535,418 T526,358'/%3E%3Cpath d='M842,495 Q856,456 838,418 T848,360'/%3E%3Cpath d='M915,502 Q902,466 918,430 T910,378'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3Vapor 4.4s ease-in-out infinite;
+        }
+        .camada[data-camada="c-vapor-p7"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='bv2' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv2)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.75'%3E%3Cpath d='M685,488 Q698,448 680,410 T690,348'/%3E%3Cpath d='M623,625 Q610,585 628,545 T618,488'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3Vapor 5.0s ease-in-out -2.2s infinite;
+        }
+
+        /* Cap. 37 (Pág. 11): névoa leve e flocos finos de farinha branca no duelo da cozinha (fogão apagado) */
+        .camada[data-camada="c-farinha-p11"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='f1'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.62'/%3E%3Cstop offset='55%25' stop-color='%23F7F3EA' stop-opacity='0.26'/%3E%3Cstop offset='100%25' stop-color='%23F7F3EA' stop-opacity='0'/%3E%3C/radialGradient%3E%3Cfilter id='bf1' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bf1)'%3E%3Cellipse cx='290' cy='500' rx='125' ry='85' fill='url(%23f1)'/%3E%3Cellipse cx='725' cy='545' rx='135' ry='78' fill='url(%23f1)'/%3E%3Cellipse cx='1065' cy='450' rx='120' ry='92' fill='url(%23f1)'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3FarinhaNevoa 4.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-farinha-p11"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='f2'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.95'/%3E%3Cstop offset='55%25' stop-color='%23F5F0E6' stop-opacity='0.60'/%3E%3Cstop offset='100%25' stop-color='%23F5F0E6' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='265' cy='445' r='8' fill='url(%23f2)'/%3E%3Ccircle cx='350' cy='520' r='6' fill='url(%23f2)'/%3E%3Ccircle cx='595' cy='495' r='7' fill='url(%23f2)'/%3E%3Ccircle cx='665' cy='435' r='9' fill='url(%23f2)'/%3E%3Ccircle cx='745' cy='505' r='7' fill='url(%23f2)'/%3E%3Ccircle cx='805' cy='460' r='8' fill='url(%23f2)'/%3E%3Ccircle cx='715' cy='375' r='6' fill='url(%23f2)'/%3E%3Ccircle cx='985' cy='395' r='8' fill='url(%23f2)'/%3E%3Ccircle cx='1060' cy='475' r='7' fill='url(%23f2)'/%3E%3Ccircle cx='1110' cy='360' r='6' fill='url(%23f2)'/%3E%3C/svg%3E");
+            animation: rh3FarinhaFlocos 5.6s ease-in-out infinite;
+        }
+
+        /* Cap. 39 (Pág. 13): feixe oblíquo da janela esquerda sobre a escrivaninha + brilho discreto nos selos roxos */
+        .camada[data-camada="c-luz-p13"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='w13' x1='0.14' y1='0.18' x2='0.46' y2='0.82'%3E%3Cstop offset='0%25' stop-color='%23FFF5BC' stop-opacity='0.64'/%3E%3Cstop offset='54%25' stop-color='%23FFE182' stop-opacity='0.26'/%3E%3Cstop offset='100%25' stop-color='%23FFE182' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b13' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b13)'%3E%3Cpolygon points='165,115 415,175 680,625 395,645' fill='url(%23w13)'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh3SolRespira 5.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-luz-p13"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='s13'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='42%25' stop-color='%23D8B4FE' stop-opacity='0.52'/%3E%3Cstop offset='100%25' stop-color='%23A855F7' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='p13'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='48%25' stop-color='%23FFE58A' stop-opacity='0.62'/%3E%3Cstop offset='100%25' stop-color='%23FFE58A' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='806' cy='379' r='44' fill='url(%23s13)'/%3E%3Ccircle cx='1121' cy='434' r='44' fill='url(%23s13)'/%3E%3Ccircle cx='720' cy='500' r='26' fill='url(%23s13)'/%3E%3Ccircle cx='285' cy='280' r='9' fill='url(%23p13)'/%3E%3Ccircle cx='365' cy='355' r='11' fill='url(%23p13)'/%3E%3Ccircle cx='445' cy='430' r='9' fill='url(%23p13)'/%3E%3C/svg%3E");
+            animation: rh3SeloBrilha 3.8s ease-in-out infinite;
+        }
+
+        /* Cap. 42 (Pág. 16): halo sereno sobre os 3 documentos de prova na mesa + motas luminosas do Carvalho */
+        .camada[data-camada="c-provas-p16"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='sp16'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.82'/%3E%3Cstop offset='42%25' stop-color='%23D8B4FE' stop-opacity='0.44'/%3E%3Cstop offset='100%25' stop-color='%23A855F7' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='sg16'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.88'/%3E%3Cstop offset='45%25' stop-color='%23FDE047' stop-opacity='0.48'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='585' cy='534' r='44' fill='url(%23sp16)'/%3E%3Ccircle cx='699' cy='530' r='44' fill='url(%23sp16)'/%3E%3Ccircle cx='795' cy='538' r='46' fill='url(%23sg16)'/%3E%3C/svg%3E");
+            animation: rh3SeloBrilha 4.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-provas-p16"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d16'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.96'/%3E%3Cstop offset='45%25' stop-color='%23FFE169' stop-opacity='0.72'/%3E%3Cstop offset='100%25' stop-color='%23FFE169' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='215' cy='155' r='11' fill='url(%23d16)'/%3E%3Ccircle cx='290' cy='220' r='9' fill='url(%23d16)'/%3E%3Ccircle cx='355' cy='145' r='12' fill='url(%23d16)'/%3E%3Ccircle cx='405' cy='265' r='10' fill='url(%23d16)'/%3E%3Ccircle cx='255' cy='315' r='9' fill='url(%23d16)'/%3E%3Ccircle cx='460' cy='205' r='11' fill='url(%23d16)'/%3E%3C/svg%3E");
+            animation: rh3Poeira 5.4s ease-in-out infinite;
+        }
+
+        @keyframes rh3SolRespira {
+            0%, 100% { opacity: 0.56; transform: scale(1); }
+            50%      { opacity: 0.94; transform: scale(1.018); }
+        }
+        @keyframes rh3Poeira {
+            0%, 100% { opacity: 0.36; transform: translate3d(0, 6px, 0); }
+            50%      { opacity: 0.92; transform: translate3d(8px, -10px, 0); }
+        }
+        @keyframes rh3Vapor {
+            0%   { opacity: 0.14; transform: translate3d(-4px, 14px, 0) scaleY(0.94); }
+            45%  { opacity: 0.72; transform: translate3d(4px, -4px, 0) scaleY(1.03); }
+            100% { opacity: 0.10; transform: translate3d(-2px, -22px, 0) scaleY(1.08); }
+        }
+        @keyframes rh3FarinhaNevoa {
+            0%, 100% { opacity: 0.42; transform: translate3d(-4px, 4px, 0) scale(0.98); }
+            50%      { opacity: 0.84; transform: translate3d(5px, -6px, 0) scale(1.03); }
+        }
+        @keyframes rh3FarinhaFlocos {
+            0%, 100% { opacity: 0.32; transform: translate3d(-5px, -8px, 0); }
+            50%      { opacity: 0.88; transform: translate3d(6px, 10px, 0); }
+        }
+        @keyframes rh3SeloBrilha {
+            0%, 100% { opacity: 0.32; transform: scale(0.97); }
+            50%      { opacity: 0.86; transform: scale(1.03); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .camada[data-camada="c-luz-p1"] .camada-arte::before,
+            .camada[data-camada="c-luz-p1"] .camada-arte::after,
+            .camada[data-camada="c-sol-p2"] .camada-arte::before,
+            .camada[data-camada="c-sol-p2"] .camada-arte::after,
+            .camada[data-camada="c-vapor-p7"] .camada-arte::before,
+            .camada[data-camada="c-vapor-p7"] .camada-arte::after,
+            .camada[data-camada="c-farinha-p11"] .camada-arte::before,
+            .camada[data-camada="c-farinha-p11"] .camada-arte::after,
+            .camada[data-camada="c-luz-p13"] .camada-arte::before,
+            .camada[data-camada="c-luz-p13"] .camada-arte::after,
+            .camada[data-camada="c-sol-p15"] .camada-arte::before,
+            .camada[data-camada="c-sol-p15"] .camada-arte::after,
+            .camada[data-camada="c-provas-p16"] .camada-arte::before,
+            .camada[data-camada="c-provas-p16"] .camada-arte::after {
+                animation: none !important;
+            }
+        }
+    </style>
 </head>
 <body class="p-1 sm:p-2.5 select-none">
     <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
@@ -22,7 +179,6 @@
     /* =========================================================================
        ROBIN HOOD — PARTE 3: O AÇOUGUEIRO E A COZINHA DO CASTELO (RASCUNHO)
        Adaptação livre de Howard Pyle (1883, caps. 5–7) e lendas tradicionais.
-       Fase 1/3: apenas texto e atividades para revisão do autor antes das gravuras.
        ========================================================================= */
     window.LIVRO = {
         obra: 'Robin Hood',
@@ -32,53 +188,74 @@
         rascunho: true,
         imagens: './imagens/parte-3/',
         fim: {
-            mensagem: '🏹 O Bando Verde agora tem sete amigos, uma lista carimbada e um recibo valioso nas mãos! Na próxima parte, um frade alegre perto do rio e um músico de feira vão ajudar a espalhar a verdade pelo reino inteiro.'
+            mensagem: '🏹 O Bando Verde agora tem sete amigos, a carta carimbada do Xerife e o recibo da Flecha de Ouro nas mãos! Na próxima parte, um frade alegre perto do rio e um músico de feira vão ajudar a espalhar a verdade pelo reino inteiro.'
         },
         paginas: [
             {
                 capa: true,
                 titulo: 'Parte 3: O Açougueiro e a Cozinha do Castelo',
-                texto: `Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro. Para se safar, inventa uma mentira no palácio e manda cobrar caro demais na {{FEIRA|FEI • RA|🧺}}! Com os preços lá nas alturas, as famílias voltam para casa de cesta leve.
+                texto: `Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro. Para se safar, inventa uma mentira no palácio e cria um novo imposto na {{FEIRA|FEI • RA|🧺}}! Os preços sobem lá nas alturas, e as famílias voltam para casa de cesta quase vazia.
 
                     É hora de duas ideias bem malucas! Primeiro, Robin Hood veste um avental branco para deixar o Xerife zonzo no meio da praça. Depois, João Pequeno entra disfarçado num jogo de equilíbrio e vai parar pertinho da {{COZINHA|CO • ZI • NHA|🍳}} do castelo!
 
                     Entre muitas risadas, farinha voando pelo ar e uma nova companheira cheia de coragem, o Bando Verde descobre um segredo gigante. E percebe que cada {{PROVA|PRO • VA|🔎}} vai fazer diferença para mostrar a verdade ao rei!`,
                 cena: {
                     real: 'p0-real.webp', emoji: '🧺',
-                    alt: 'Na feira colorida de Nortigão e diante da silhueta do castelo, Robin Hood de avental branco, João Pequeno e Mestra Marta sorriem com cestas de pães, queijos e frutas',
-                    legendaReal: '🧺 O Açougueiro e a Cozinha do Castelo'
+                    alt: 'Na feira colorida de Nortigão diante do castelo, Robin Hood de avental branco, João Pequeno de peruca laranja e chapeuzinho minúsculo e Mestra Marta de colher de pau sorriem com cestas e provas',
+                    legendaReal: '🧺 O Açougueiro e a Cozinha do Castelo',
+                    hotspots: [
+                        { x: 22, y: 78, w: 20, h: 20, palavra: 'FEIRA', emoji: '🧺' },
+                        { x: 80, y: 68, w: 18, h: 34, palavra: 'COZINHA', emoji: '🍳' },
+                        { x: 41, y: 62, w: 16, h: 24, palavra: 'PROVA', emoji: '🔎' }
+                    ]
                 }
             },
             {
                 capitulo: '👑 Capítulo 27 • A Mentira no Palácio', corCapitulo: 'text-amber-700',
                 titulo: 'Um Carimbo sem Olhar pela Janela',
-                texto: `No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela. O Xerife de manto roxo entrou suando frio e amassando o chapéu. Morria de medo de o rei descobrir que tinha pegado a Flecha de Ouro sem avisar e perdido no campeonato!
+                texto: `No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela. O Xerife de manto roxo entrou suando frio e amassando o chapéu. Morria de medo de o rei descobrir que tinha pego a Flecha de Ouro sem pedir e perdido no torneio!
 
-                    Para se safar, fez cara de coitado e inventou uma {{MENTIRA|MEN • TI • RA|🤥}} do tamanho do castelo: — Majestade, o bando de Robin Hood invadiu a praça e roubou sua Flecha de Ouro! — choramingou. Escondeu direitinho a armadilha, a barreira de tábuas e a flechada às nuvens.
+                    Para se safar, fez cara de coitado e inventou uma {{MENTIRA|MEN • TI • RA|🤥}} enorme: — Majestade, o bando de Robin Hood invadiu o castelo e roubou sua Flecha de Ouro! — choramingou. Escondeu direitinho o torneio que ele mesmo tinha inventado.
 
-                    O rei nem saiu das almofadas nem pediu prova nenhuma. Acreditou na hora e bateu o carimbo em dois papéis: plac, plac! Mandou pregar um {{CARTAZ|CAR • TAZ|📜}} de Procura-se em cada esquina. E criou uma {{TAXA|TA • XA|🪙}} pesada, uma cobrança a mais nas barracas da feira, para repor o tesouro real.
+                    O rei nem saiu das almofadas nem pediu prova nenhuma. Acreditou na hora e bateu o carimbo em dois papéis: plac, plac! Mandou pregar um {{CARTAZ|CAR • TAZ|📜}} de Procura-se em cada esquina. E aprovou um novo {{IMPOSTO|IM • POS • TO|🪙}} nas barracas da feira, para compensar o tesouro real pela flecha perdida.
 
-                    Com os papéis na mão, o Xerife trocou a cara de coitado por um sorriso azedo e desceu a colina marchando: tum, tum, tum! Na feira, o preço do pão e do queijo disparou, e o cartaz novo foi parar bem no muro da praça.`,
+                    Com os papéis na mão, o Xerife abriu um sorriso azedo e desceu marchando: tum, tum, tum! Na feira, para conseguir pagar o novo imposto, os feirantes tiveram que subir o preço de tudo, e o cartaz foi parar no muro da praça.`,
                 cena: {
                     real: 'p1-real.webp', emoji: '👑',
                     alt: 'No salão luxuoso do palácio de Nortigão, o Rei Ricardo afundado em almofadas carimba dois papéis enquanto o Xerife de manto roxo faz cara de coitado',
-                    legendaReal: '👑 Um Carimbo Real e Uma Grande Mentira'
+                    legendaReal: '👑 Um Carimbo Real e Uma Grande Mentira',
+                    camadas: [
+                        { id: 'c-luz-p1', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 74, y: 62, w: 22, h: 48, palavra: 'MENTIRA', emoji: '🤥' },
+                        { x: 35, y: 63, w: 14, h: 16, palavra: 'CARTAZ', emoji: '📜' },
+                        { x: 29, y: 77, w: 16, h: 14, palavra: 'IMPOSTO', emoji: '🪙' }
+                    ]
                 }
             },
             {
                 capitulo: '🌳 Capítulo 28 • O Cartaz e a Feira Cara', corCapitulo: 'text-emerald-700',
                 titulo: 'Uma Ideia de Avental Branco',
-                texto: `Debaixo do Grande Carvalho, os seis amigos rodeavam a mesa de tronco: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho. Ali estava o cartaz que Mariana tinha tirado do muro de Nortigão, juntinho da notícia que Grilo trouxe da {{FEIRA|FEI • RA|🧺}}.
+                texto: `Debaixo do Grande Carvalho, os seis amigos cercavam a mesa: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho. Ali estava o cartaz tirado do muro por Mariana e a notícia que Grilo trouxe da {{FEIRA|FEI • RA|🧺}}.
 
-                    O papel acusava Robin de roubar a Flecha do Rei! Ele arregalou os olhos: — Mas eu ganhei o prêmio diante da praça inteira! Ninguém ali sabia que o Xerife tinha pegado a flecha escondido. Grilo suspirou: com a taxa nova, o {{PREÇO|PRE • ÇO|🏷️}} do pão e do queijo subiu tanto que muitas famílias voltaram de cesta vazia.
+                    O papel acusava Robin de invadir o castelo e roubar a Flecha do Rei! Ele arregalou os olhos: — Invadir o castelo? Mas eu ganhei essa flecha no campeonato diante da praça inteira! Ninguém sabia que o Xerife tinha pego a flecha escondido. Grilo suspirou: com o novo imposto, o {{PREÇO|PRE • ÇO|🏷️}} subiu tanto que ele viu famílias voltando de cesta quase vazia, sem conseguir pagar.
 
-                    Robin coçou o queixo, de olho brilhando: — Vou à feira vestido de açougueiro, de {{AVENTAL|A • VEN • TAL|🥼}} branco e tudo! Vendo comida boa pelo valor justo e deixo o Xerife zonzo! João Pequeno soltou uma gargalhada e combinou que o bando ia ficar prontinho na borda da mata.
+                    Robin coçou o queixo, de olho brilhando: — Vou à feira vestido de açougueiro, de {{AVENTAL|A • VEN • TAL|🥼}} branco e tudo! Vendo carne boa pelo valor justo e deixo o Xerife zonzo! João Pequeno riu alto e combinou de esperar prontinho na borda da mata.
 
-                    Clara puxou da bolsa de costureira uma camisa simples e um chapéu comum, sem um fiozinho verde à vista. Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!`,
+                    Clara puxou da bolsa uma camisa simples e um chapéu comum, sem um fiozinho verde. Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!`,
                 cena: {
                     real: 'p2-real.webp', emoji: '🌳',
                     alt: 'Debaixo do Grande Carvalho, Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate cercam a mesa com o cartaz de Procura-se enquanto Clara separa uma camisa simples',
-                    legendaReal: '🌳 O Cartaz Novo e o Plano do Avental Branco'
+                    legendaReal: '🌳 O Cartaz Novo e o Plano do Avental Branco',
+                    camadas: [
+                        { id: 'c-sol-p2', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 46, y: 69, w: 16, h: 16, palavra: 'FEIRA', emoji: '🧺' },
+                        { x: 59, y: 76, w: 14, h: 20, palavra: 'PREÇO', emoji: '🏷️' },
+                        { x: 80, y: 66, w: 14, h: 26, palavra: 'AVENTAL', emoji: '🥼' }
+                    ]
                 }
             },
             {
@@ -86,54 +263,70 @@
                 titulo: 'Um Fã de Carroça Cheia',
                 texto: `Na manhã seguinte, de camisa simples e chapéu comum, sem nada de verde, Robin caminhava pela estrada de Nortigão. Logo ouviu os cascos na terra: poc, poc, poc! Vinha uma {{CARROÇA|CAR • RO • ÇA|🛒}} puxada por uma égua mansa. Quem guiava era Mestre Bento, um açougueiro risonho de avental branco bem limpinho.
 
-                    Sobre panos branquinhos, cestas cheirosas guardavam {{PRESUNTO|PRE • SUN • TO|🍖}}, linguiças, empadões dourados, queijos e pães, junto de uma {{BALANÇA|BA • LAN • ÇA|⚖️}} de dois pratos para pesar as compras. Robin explicou que queria ajudar as famílias contra a taxa do Xerife. Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado.
+                    Sobre panos branquinhos, cestas e embrulhos cheirosos guardavam {{PRESUNTO|PRE • SUN • TO|🍖}}, linguiças temperadas, costelinhas e assados dourados, junto de uma {{BALANÇA|BA • LAN • ÇA|⚖️}} de dois pratos para pesar as compras. Robin explicou que queria ajudar as famílias contra o imposto do Xerife. Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado.
 
                     Mestre Bento olhou bem para Robin e abriu um sorriso largo. Era fã do Bando Verde desde a Vila do Moinho e a flecha nas nuvens! Recusou o dobro na hora: — Quero ajudar também! Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!
 
                     Robin pagou cada moeda certinha, apertou a mão do novo amigo e amarrou o avental branco. Mestre Bento voltou para casa assobiando feliz, enquanto Robin pegou as rédeas da égua mansa e seguiu animado rumo à feira de Nortigão!`,
                 cena: {
                     real: 'p3-real.webp', emoji: '🐴',
-                    alt: 'Na estrada ensolarada de Nortigão, Robin de camisa simples aperta a mão do açougueiro Mestre Bento ao lado de uma carroça cheia de cestas de presunto, linguiças, queijos, pães e balança de pratos',
-                    legendaReal: '🐴 Um Aperto de Mão e Uma Carroça Cheia'
+                    alt: 'Na estrada ensolarada de Nortigão, Robin de camisa simples aperta a mão do açougueiro Mestre Bento ao lado de uma carroça cheia de presuntos, linguiças, costelinhas, assados e balança de pratos',
+                    legendaReal: '🐴 Um Aperto de Mão e Uma Carroça Cheia',
+                    hotspots: [
+                        { x: 23, y: 68, w: 30, h: 34, palavra: 'CARROÇA', emoji: '🛒' },
+                        { x: 23, y: 48, w: 22, h: 16, palavra: 'PRESUNTO', emoji: '🍖' },
+                        { x: 31, y: 40, w: 12, h: 16, palavra: 'BALANÇA', emoji: '⚖️' }
+                    ]
                 }
             },
             {
                 capitulo: '🧺 Capítulo 30 • A Barraca Mais Animada da Feira', corCapitulo: 'text-emerald-700',
                 titulo: 'Três Vezes Mais Barato!',
                 comandoAtividade: 'Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!',
-                voceSabia: 'Nas feiras antigas, não existia supermercado nem sacola de plástico! As famílias levavam cestas de vime, feitas de galhos trançados, para comprar pães, queijos e frutas direto de quem produzia na região.',
-                texto: `Na praça de Nortigão, as barracas estavam quietas e tristes por causa da taxa do Xerife. As famílias olhavam os preços, balançavam a cabeça e voltavam de cesta leve. Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.
+                voceSabia: 'Nas feiras antigas, não existia balança digital! Os feirantes usavam balanças de dois pratos: de um lado colocavam o peso de ferro e, do outro, o embrulho da compra. Quando os dois pratos ficavam na mesma altura, o peso estava certinho!',
+                texto: `Na praça de Nortigão, as barracas estavam quietas e tristes por causa do novo imposto do Xerife. As famílias olhavam os preços altos, balançavam a cabeça e iam embora sem comprar nada. Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.
 
-                    Robin bateu palmas e gritou bem alegre: — Comida boa pelo preço justo, três vezes mais barato! Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali. Todo mundo queria {{QUEIJO|QUEI • JO|🧀}} fresquinho, {{TORTA|TOR • TA|🥧}} dourada e {{LINGUIÇA|LIN • GUI • ÇA|🌭}} cheirosa!
+                    Robin bateu palmas e gritou bem alegre: — Carne boa pelo preço justo, três vezes mais barato! Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali. Todo mundo queria presunto, {{COSTELA|COS • TE • LA|🥩}} macia, {{ASSADO|AS • SA • DO|🍗}} dourado e {{LINGUIÇA|LIN • GUI • ÇA|🌭}} cheirosa!
 
-                    A balança subia e descia: tlim, tlim! Robin ainda botava um pedacinho a mais em cada cesta, sem perder o sorriso. Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?
+                    A balança subia e descia: tlim, tlim! Robin ainda botava um pedacinho a mais em cada embrulho, sem perder o sorriso. Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?
 
                     Lá no fundo da praça, de manto roxo, o Xerife espiava tudo de olhos arregalados. Nem desconfiava de que debaixo daquele avental branco estava Robin Hood! Pelo contrário, esfregou as mãos com um sorriso ganancioso: achava que tinha encontrado o bobo perfeito para passar a perna!`,
                 cena: {
                     real: 'p4-real.webp', emoji: '🧺',
-                    alt: 'Na feira de Nortigão, Robin de avental branco atende uma fila animada de famílias diversas com queijos, tortas e linguiças enquanto o Xerife observa ao fundo',
-                    legendaReal: '🧺 Comida Boa pelo Preço Justo na Feira!',
+                    alt: 'Na feira de Nortigão, Robin de avental branco atende uma fila animada de famílias diversas com presuntos, costelas, assados e linguiças na carroça de açougueiro enquanto o Xerife espia ao fundo',
+                    legendaReal: '🧺 Carne Boa pelo Preço Justo na Feira!',
+                    precarregar: ['p4-stage-1.webp', 'p4-stage-2.webp', 'p4-stage-3.webp'],
+                    narracaoEtapas: [
+                        { frase: 'p4-s6', palavra: 'COSTELA' },
+                        { frase: 'p4-s7', palavra: 'balança' },
+                        { frase: 'p4-s8', palavra: 'embrulho' }
+                    ],
+                    hotspots: [
+                        { x: 47, y: 58, w: 14, h: 16, palavra: 'COSTELA', emoji: '🥩' },
+                        { x: 39, y: 47, w: 16, h: 26, palavra: 'ASSADO', emoji: '🍗' },
+                        { x: 75, y: 66, w: 28, h: 36, palavra: 'LINGUIÇA', emoji: '🌭' }
+                    ],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
                         const etapas = [null, 'p4-stage-1.webp', 'p4-stage-2.webp', 'p4-stage-3.webp'];
                         const legendas = [
                             null,
-                            '🧀 Queijo Fresquinho Pesado na Balança!',
-                            '🥧 Torta Dourada Saindo para as Cestas!',
+                            '🥩 Costela Macia Pesada na Balança!',
+                            '🍗 Assado Dourado Saindo para as Famílias!',
                             '🌭 Linguiça Cheirosa e Fila Inteira Sorrindo!'
                         ];
                         return { src: etapas[n], legenda: legendas[n] };
                     },
                     cartoes: {
                         tipo: 'pedido',
-                        rotulo: '🧺 Para a cesta das famílias:',
-                        pedidos: ['queijo', 'torta', 'linguica'],
+                        rotulo: '🧺 Para o embrulho das famílias:',
+                        pedidos: ['costela', 'assado', 'linguica'],
                         itens: [
-                            { id: 'beijo', palavra: 'BEIJO', emoji: '💋', pegadinha: 'Beijo? Beijo é gostoso na bochecha, mas não vai para a cesta da feira! Vamos escolher de novo!' },
-                            { id: 'queijo', palavra: 'QUEIJO', emoji: '🧀' },
-                            { id: 'porta', palavra: 'PORTA', emoji: '🚪', pegadinha: 'Porta? Porta fica na casa e não dá para comer no almoço! Vamos tentar de novo!' },
-                            { id: 'torta', palavra: 'TORTA', emoji: '🥧' },
+                            { id: 'janela', palavra: 'JANELA', emoji: '🪟', pegadinha: 'Janela? Janela serve para olhar a rua e não vai para o almoço de ninguém! Vamos escolher de novo!' },
+                            { id: 'costela', palavra: 'COSTELA', emoji: '🥩' },
+                            { id: 'calcado', palavra: 'CALÇADO', emoji: '👟', pegadinha: 'Calçado? Calçado é para o pé, ninguém vai morder um sapato no jantar! Vamos tentar de novo!' },
+                            { id: 'assado', palavra: 'ASSADO', emoji: '🍗' },
                             { id: 'preguica', palavra: 'PREGUIÇA', emoji: '🦥', pegadinha: 'Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!' },
                             { id: 'linguica', palavra: 'LINGUIÇA', emoji: '🌭' }
                         ]
@@ -143,17 +336,22 @@
             {
                 capitulo: '💰 Capítulo 31 • O Negócio do Século', corCapitulo: 'text-purple-700',
                 titulo: 'Os Olhos Brilhando de Ganância',
-                texto: `Assim que a última cesta esvaziou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo. Achava que o açougueiro não entendia nada de vendas! Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?
+                texto: `Assim que o último embrulho acabou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo. Achava que o açougueiro não entendia nada de vendas! Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?
 
                     Robin coçou a cabeça, fingindo cara de bobo, e falou de um {{REBANHO|RE • BA • NHO|🦌}} enorme de animais altos e fortes, solto bem perto da mata de Xervedo. — Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.
 
-                    Os olhos do Xerife brilharam de {{GANÂNCIA|GA • NÂN • CIA|🤑}}, aquela vontade exagerada de querer tudo só para si! Um rebanho inteiro por quase nada? Correu até a mesa da cobrança e agarrou o saco pesado, cheio das {{MOEDAS|MO • E • DAS|🪙}} da taxa injusta tirada dos feirantes naquele dia.
+                    Os olhos do Xerife brilharam de {{GANÂNCIA|GA • NÂN • CIA|🤑}}, aquela vontade exagerada de querer tudo só para si! Um rebanho inteiro por quase nada? Correu até a mesa da cobrança e agarrou o saco pesado, cheio das {{MOEDAS|MO • E • DAS|🪙}} do imposto injusto tirado dos feirantes naquele dia.
 
-                    Para não dividir o negócio do século com ninguém, mandou os guardas ficarem para trás na praça. Abraçado ao saco barulhento, tlim, tlam, o Xerife subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!`,
+                    O Xerife queria ficar com todo o lucro só para si, sem dividir nada com ninguém! Por isso mandou os guardas ficarem na praça. Abraçado ao saco barulhento, tlim, tlam, subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!`,
                 cena: {
                     real: 'p5-real.webp', emoji: '💰',
                     alt: 'Na praça da feira, o Xerife de manto roxo abraça um saco pesado de moedas e sobe na carroça ao lado de Robin vestido de açougueiro, deixando os guardas para trás',
-                    legendaReal: '💰 O Xerife Cai na Própria Ganância'
+                    legendaReal: '💰 O Xerife Cai na Própria Ganância',
+                    hotspots: [
+                        { x: 42, y: 54, w: 16, h: 34, palavra: 'REBANHO', emoji: '🦌' },
+                        { x: 60, y: 42, w: 16, h: 22, palavra: 'GANÂNCIA', emoji: '🤑' },
+                        { x: 61, y: 57, w: 10, h: 16, palavra: 'MOEDAS', emoji: '🪙' }
+                    ]
                 }
             },
             {
@@ -170,39 +368,57 @@
                 cena: {
                     real: 'p6-real.webp', emoji: '🦌',
                     alt: 'Numa clareira aberta na borda de Xervedo com cervos saltitando ao fundo, Robin tira o avental e sopra a corneta enquanto o Bando Verde surge sorrindo diante do Xerife espantado',
-                    legendaReal: '🦌 Os Cervos Livres e os Três Sopros da Corneta'
+                    legendaReal: '🦌 Os Cervos Livres e os Três Sopros da Corneta',
+                    hotspots: [
+                        { x: 34, y: 74, w: 18, h: 16, palavra: 'CLAREIRA', emoji: '🌿' },
+                        { x: 33, y: 46, w: 14, h: 24, palavra: 'CERVO', emoji: '🦌' },
+                        { x: 44, y: 39, w: 12, h: 14, palavra: 'CORNETA', emoji: '📯' }
+                    ]
                 }
             },
             {
                 capitulo: '🍲 Capítulo 33 • A Conta do Banquete', corCapitulo: 'text-amber-700',
                 titulo: 'O Almoço Mais Caro de Nortigão',
-                texto: `Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal. Mas ninguém encostou um dedinho nele! Robin fez uma reverência caprichada e o convidou para um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e {{SOPA|SO • PA|🍲}} cheirosa.
+                texto: `Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal. Mas ninguém encostou um dedinho nele! Robin fez uma reverência caprichada e ofereceu um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e {{SOPA|SO • PA|🍲}} cheirosa.
 
                     Sentado num toco de madeira, de cara amarrada, o Xerife tomou a sopa bem devagarinho enquanto o bando ria e conversava. Estava tão gostosa que ele quase raspou o fundo da tigela! Só que as orelhas dele queimavam de vergonha por ter caído na própria ganância.
 
-                    Quando o Xerife levantou para ir embora, Robin estendeu a mão com um sorriso educado: — Convidado de banquete paga a {{CONTA|CON • TA|🧾}} do almoço! E o preço é certinho esse saco de moedas da taxa injusta que o senhor tirou dos feirantes!
+                    Quando o Xerife levantou para ir embora, Robin estendeu a mão, rindo: — Alto lá, Xerife! Acha mesmo que pode comer num restaurante chique desses no meio da mata e sair sem pagar a {{CONTA|CON • TA|🧾}}? O preço é certinho esse saco de moedas do imposto injusto dos feirantes!
 
                     Sem saída e sem guardas, o Xerife largou o saco bufando e voltou a pé para Nortigão, batendo o chapéu na perna: paf, paf, paf! Antes do anoitecer, Mestre Bento recebeu a carroça de volta rindo à toa, e o bando devolveu cada moeda aos feirantes, num final {{JUSTO|JUS • TO|⚖️}} que fez a cidade inteira cair na risada!`,
                 cena: {
                     real: 'p7-real.webp', emoji: '🍲',
                     alt: 'Na clareira aberta da floresta, o Xerife de cara amarrada segura uma tigela de sopa diante do banquete simples enquanto Robin e o Bando Verde sorriem ao redor',
-                    legendaReal: '🍲 A Conta do Banquete Volta para os Feirantes'
+                    legendaReal: '🍲 A Conta do Banquete Volta para os Feirantes',
+                    camadas: [
+                        { id: 'c-vapor-p7', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 49, y: 66, w: 16, h: 14, palavra: 'SOPA', emoji: '🍲' },
+                        { x: 69, y: 58, w: 18, h: 42, palavra: 'CONTA', emoji: '🧾' },
+                        { x: 27, y: 56, w: 18, h: 44, palavra: 'JUSTO', emoji: '⚖️' }
+                    ]
                 }
             },
             {
                 capitulo: '🪵 Capítulo 34 • O Cartaz dos Jogos de Força', corCapitulo: 'text-emerald-700',
                 titulo: 'Um Gigante com Nome Novo',
-                texto: `Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e resolveu contratar a pessoa mais forte da região para vigiar tudo. Espalhou cartazes anunciando uma Feira de Jogos de {{FORÇA|FOR • ÇA|💪}} e Equilíbrio: quem vencesse ganhava emprego lá dentro!
+                texto: `Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!
 
-                    No dia seguinte, debaixo do Grande Carvalho, os seis amigos liam o cartaz. Lady Mariana observou que o Xerife andava nervoso demais com a história da Flecha do Rei. João Pequeno deu um pulo, todo animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!
+                    No dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!
 
-                    Mas como esconder um gigante que quase batia a cabeça nos galhos? Clara Escarlate sorriu, puxou uma túnica marrom bem larga, sem um fiozinho verde, e ajudou João a prender a barba de outro jeito, debaixo de um chapéu de palha de aba comprida.
+                    Mas como esconder um gigante tão alto? Clara Escarlate sorriu e abriu sua bolsa de tintureira: vestiu João com uma túnica vermelha, sem nada de verde, uma {{PERUCA|PE • RU • CA|🧡}} gigante de cachinhos laranja-cenoura, um bigode postiço enorme de pontas enroladas e um chapeuzinho minúsculo equilibrado bem no alto!
 
-                    Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo para ninguém desconfiar! Grilo deu uma risadinha esperta: — Que tal Reinaldo da Folha? João caiu na gargalhada, batendo a mão no joelho: o Xerife era tão distraído que nem ia reparar no nome! Tudo pronto para a feira de jogos!`,
+                    Quando João deu uma voltinha, Grilo rolou na grama de tanto rir! Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo. — Que tal Reinaldo da Folha? — sugeriu Grilo. João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!`,
                 cena: {
                     real: 'p8-real.webp', emoji: '🪵',
-                    alt: 'Debaixo do Grande Carvalho, Clara Escarlate ajuda João Pequeno a experimentar uma túnica marrom e um chapéu de palha enquanto o bando ri do apelido Reinaldo da Folha',
-                    legendaReal: '🪵 O Disfarce de Reinaldo da Folha'
+                    alt: 'Debaixo do Grande Carvalho, Clara Escarlate ajuda João Pequeno a vestir uma túnica vermelha, peruca gigante de cachinhos laranja-cenoura, bigode postiço enrolado e chapeuzinho minúsculo enquanto Grilo rola na grama de rir',
+                    legendaReal: '🪵 O Disfarce Hilário de Reinaldo da Folha',
+                    hotspots: [
+                        { x: 63, y: 62, w: 14, h: 32, palavra: 'CASTELO', emoji: '🏰' },
+                        { x: 49, y: 31, w: 18, h: 28, palavra: 'PERUCA', emoji: '🧡' },
+                        { x: 43, y: 80, w: 22, h: 24, palavra: 'APELIDO', emoji: '😄' }
+                    ]
                 }
             },
             {
@@ -210,17 +426,28 @@
                 titulo: 'Equilíbrio de Bastão na Praça',
                 comandoAtividade: 'Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.',
                 voceSabia: 'Nas festas antigas das vilas inglesas, o jogo de equilíbrio com bastões compridos de madeira era um esporte muito popular! Vencia quem tivesse mais jeito e firmeza nos pés.',
-                texto: `Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum! Homens e mulheres subiam num palco de madeira para o jogo de {{EQUILÍBRIO|E • QUI • LÍ • BRI • O|⚖️}} com {{BASTÃO|BAS • TÃO|🦯}}. Quem brilhava primeiro era uma ferreira forte e habilidosa, que vencia um adversário atrás do outro, sob muitas palmas!
+                texto: `Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum! Homens e mulheres subiam num palco de madeira para o jogo de {{EQUILÍBRIO|E • QUI • LÍ • BRI • O|⚖️}} com {{BASTÃO|BAS • TÃO|🦯}}. Quem brilhava primeiro era uma ferreira forte e habilidosa, vencendo um adversário atrás do outro, sob muitas palmas!
 
-                    Na final, subiu o gigante de túnica marrom e chapéu de palha. Quando o juiz perguntou seu nome, João estufou o peito: — Pode me chamar de Reinaldo da Folha! No palanque, o Xerife era tão distraído que nem reparou no nome da Folha: só ficou encantado com a força dele!
+                    Na final, subiu o gigante de túnica vermelha, peruca de cachinhos laranja e chapeuzinho minúsculo. Ele estufou o peito: — Pode me chamar de Reinaldo da Folha! No palanque, o Xerife era tão distraído que nem reparou no nome: só ficou encantado com a força dele!
 
-                    Toc, tac, toc! Os bastões se cruzavam num jogo limpo e animado. Quando quase escorregou, João firmou os pés na tábua, girou o corpo num {{GIRO|GI • RO|🌀}} rápido de artista e saltou leve para o outro lado! A ferreira pisou na grama rindo e apertou a mão dele: — Que belo giro! Você venceu direitinho!
+                    Toc, tac, toc! Os bastões se cruzavam num jogo limpo. Quando quase escorregou, João firmou os pés na tábua, deu um {{GIRO|GI • RO|🌀}} rápido de artista, pegou o chapeuzinho no ar com uma mão só e saltou leve para o outro lado! A ferreira pisou na grama rindo: — Que belo giro! Você venceu direitinho!
 
-                    A praça explodiu em palmas! O Xerife desceu todo bobo: — Contratado na hora, Reinaldo da Folha! Com você na minha porta, Robin Hood nunca chega perto do castelo! João escondeu um sorrisinho debaixo da barba e seguiu o Xerife portão adentro.`,
+                    A praça caiu na risada e explodiu em palmas! O Xerife desceu todo bobo: — Contratado na hora, Reinaldo da Folha! Com você aqui, Robin Hood nunca chega perto do castelo! João escondeu um sorrisinho no bigode postiço e seguiu portão adentro.`,
                 cena: {
                     real: 'p9-real.webp', emoji: '🏆',
-                    alt: 'Na praça festiva de Nortigão, João Pequeno disfarçado de túnica marrom e uma ferreira habilidosa disputam o jogo de equilíbrio com bastões diante de uma plateia plural e do Xerife',
+                    alt: 'Na praça festiva de Nortigão, João Pequeno de túnica vermelha, peruca laranja e chapeuzinho minúsculo disputa o equilíbrio com bastões contra uma ferreira habilidosa diante de uma plateia plural e do Xerife',
                     legendaReal: '🏆 Jogo de Equilíbrio na Praça de Nortigão!',
+                    precarregar: ['p9-stage-1.webp', 'p9-stage-2.webp', 'p9-stage-3.webp'],
+                    narracaoEtapas: [
+                        { frase: 'p9-s8', palavra: 'bastões' },
+                        { frase: 'p9-s9', palavra: 'GIRO' },
+                        { frase: 'p9-s10', palavra: 'rindo' }
+                    ],
+                    hotspots: [
+                        { x: 51, y: 78, w: 32, h: 16, palavra: 'EQUILÍBRIO', emoji: '⚖️' },
+                        { x: 54, y: 49, w: 18, h: 24, palavra: 'BASTÃO', emoji: '🦯' },
+                        { x: 43, y: 48, w: 16, h: 40, palavra: 'GIRO', emoji: '🌀' }
+                    ],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
@@ -228,7 +455,7 @@
                         const legendas = [
                             null,
                             '🪵 Pés Bem Firmes na Tábua de Madeira!',
-                            '🌀 Um Giro Rápido de Artista de Circo!',
+                            '🌀 Giro de Artista Pegando o Chapeuzinho no Ar!',
                             '🏆 Salto Leve, Palmas na Praça e Vitória!'
                         ];
                         return { src: etapas[n], legenda: legendas[n] };
@@ -248,124 +475,193 @@
             {
                 capitulo: '👂 Capítulo 36 • O Segredo no Salão', corCapitulo: 'text-purple-700',
                 titulo: 'O Ponto Frágil do Xerife',
-                texto: `Nos primeiros dias no castelo, João Pequeno levou um susto. Enquanto as famílias contavam moedas na feira, a {{DESPENSA|DES • PEN • SA|🧺}}, o quartinho onde se guarda a comida, vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!
+                texto: `Nos primeiros dias de trabalho, João Pequeno levou um susto. Enquanto as famílias contavam moedas na feira, a {{DESPENSA|DES • PEN • SA|🧺}} do castelo vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!
 
-                    Certa manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas. Ele desabafava nervoso com o {{MORDOMO|MOR • DO • MO|🎩}}, o chefe dos empregados, de nariz empinado, em quem ele confiava de olhos fechados.
+                    Certa manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas. Ele desabafava nervoso com o {{MORDOMO|MOR • DO • MO|🎩}}, o chefe dos empregados, de nariz empinado, em quem confiava de olhos fechados.
 
-                    João ficou parado feito estátua e apurou bem os ouvidos. — Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido e perdi mesmo com a barreira, perco meu cargo na hora! — sussurrou o Xerife, apavorado. — Ainda bem que o rei acreditou que o bando roubou!
+                    João ficou parado feito estátua e apurou bem os ouvidos. — Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido, inventei um torneio e perdi mesmo com a barreira, perco meu emprego na hora! — sussurrou o Xerife, apavorado. — Ainda bem que ele acreditou que o bando invadiu o castelo!
 
-                    Atrás da porta, os olhos de João brilharam como lanternas! Ele tinha acabado de descobrir o maior {{SEGREDO|SE • GRE • DO|🤫}} do castelo: o ponto frágil do Xerife! Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar! Precisava contar tudo a Robin o quanto antes!`,
+                    Atrás da porta, os olhos de João brilharam como lanternas! Ele tinha descoberto o maior {{SEGREDO|SE • GRE • DO|🤫}} do castelo: o ponto frágil do Xerife! Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar! Precisava contar tudo a Robin o quanto antes!`,
                 cena: {
                     real: 'p10-real.webp', emoji: '👂',
-                    alt: 'Perto da porta entreaberta do salão do castelo, João Pequeno com cestos ouve o Xerife nervoso desabafar sobre a Flecha de Ouro com o mordomo de nariz empinado',
-                    legendaReal: '👂 O Ponto Frágil do Xerife Revelado!'
+                    alt: 'Perto da porta entreaberta do salão do castelo, João Pequeno de túnica vermelha e peruca laranja segura cestos e ouve o Xerife nervoso desabafar com o mordomo de nariz empinado',
+                    legendaReal: '👂 O Ponto Frágil do Xerife Revelado!',
+                    hotspots: [
+                        { x: 37, y: 58, w: 14, h: 20, palavra: 'DESPENSA', emoji: '🧺' },
+                        { x: 78, y: 58, w: 12, h: 46, palavra: 'MORDOMO', emoji: '🎩' },
+                        { x: 68, y: 60, w: 14, h: 42, palavra: 'SEGREDO', emoji: '🤫' }
+                    ]
                 }
             },
             {
-                capitulo: '🍳 Capítulo 37 • Panelas, Farinha e Colher de Pau', corCapitulo: 'text-rose-700',
-                titulo: 'Uma Música na Cozinha do Castelo',
-                texto: `Mais tarde, o Xerife saiu para vigiar a estrada e o mordomo pão-duro trancou a despensa, negando até pão dormido a quem trabalhava ali. João Pequeno desceu para a enorme {{COZINHA|CO • ZI • NHA|🍳}} do castelo e encontrou Mestra Marta, a cozinheira-chefe, de braços fortes de quem amassa pão todo dia.
+                capitulo: '🍳 Capítulo 37 • O Duelo na Cozinha', corCapitulo: 'text-rose-700',
+                titulo: 'Colher de Pau Contra Bastão!',
+                texto: `Mais tarde, o Xerife saiu para a estrada, e o mordomo pão-duro trancou a despensa, negando comida até aos trabalhadores. João deu um empurrãozinho na porta para abrir. Assustado, o mordomo correu chamando Mestra Marta, a cozinheira-chefe de braços fortes de quem amassa pão todo dia!
 
-                    Mestra Marta não levava desaforo para casa! Vendo o guarda grandalhão entrar sem bater, pensou que ele vinha mandar no serviço dela. Segurou uma {{COLHER|CO • LHER|🥄}} de pau comprida feito remo e avisou bem firme: — Aqui dentro, quem manda nas receitas sou eu!
+                    Achando que o guarda novo de peruca laranja vinha invadir sua {{COZINHA|CO • ZI • NHA|🍳}}, Mestra Marta ergueu uma {{COLHER|CO • LHER|🥄}} de pau gigante como espada e uma tampa de panela como {{ESCUDO|ES • CU • DO|🛡️}}! João levantou o bastão e pegou outra tampa para se defender.
 
-                    João Pequeno achou graça daquela coragem e entrou na brincadeira num duelo de música, bem longe do fogão apagado! Plim, clac, pum! Mestra Marta batia a colher numa tampa de {{PANELA|PA • NE • LA|🥘}}, João respondia de leve com o bastão e os dois rodopiavam pela sala, até esbarrarem num saco aberto de farinha: puf!
+                    Clac, tlim, tlam! Longe do fogão apagado e sem machucar ninguém, travaram um duelo esperto de habilidade e equilíbrio pelo corredor largo. Defendiam cada avanço nas tampas e rodopiavam com destreza, até esbarrarem num saco aberto de farinha: puf!
 
-                    Uma nuvem branquinha cobriu os dois da cabeça aos pés! Quando se olharam, de barba virada em neve e avental todo enfarinhado, caíram sentados no chão numa gargalhada tão gostosa que fez até as panelas penduradas balançarem!`,
+                    Uma nuvem branquinha cobriu os dois! Ofegantes, eles se olharam cheios de admiração. — Nunca vi ninguém manejar uma colher assim! — riu João. — E eu nunca vi um gigante tão rápido! — respondeu Mestra Marta. E caíram na gargalhada ao ver que nem tinham motivo para brigar!`,
                 cena: {
                     real: 'p11-real.webp', emoji: '🍳',
-                    alt: 'Na grande cozinha do castelo, bem longe do fogão apagado, Mestra Marta com uma colher de pau gigante e João Pequeno com seu bastão riem cobertos de farinha entre tampas de panela',
-                    legendaReal: '🍳 Plim, Clac, Puf! Farinha e Gargalhada na Cozinha'
+                    alt: 'No corredor largo da cozinha do castelo, longe do fogão apagado, Mestra Marta empunha uma colher de pau gigante e tampa-escudo em duelo alegre contra João Pequeno de bastão e tampa-escudo sob uma nuvem de farinha',
+                    legendaReal: '🍳 Clac, Tlim, Tlam! Duelo de Tampas e Farinha na Cozinha',
+                    camadas: [
+                        { id: 'c-farinha-p11', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 51, y: 82, w: 14, h: 20, palavra: 'COZINHA', emoji: '🍳' },
+                        { x: 57, y: 51, w: 14, h: 12, palavra: 'COLHER', emoji: '🥄' },
+                        { x: 60, y: 63, w: 10, h: 14, palavra: 'ESCUDO', emoji: '🛡️' }
+                    ]
                 }
             },
             {
                 capitulo: '🤝 Capítulo 38 • Cúmplices de Avental', corCapitulo: 'text-emerald-700',
                 titulo: 'Um Aperto de Mão Enfarinhado',
-                texto: `Sacudindo a farinha da roupa entre risadas, João Pequeno sentiu uma grande {{CONFIANÇA|CON • FI • AN • ÇA|🤝}} em Mestra Marta. Baixou a voz, espiou a porta e contou quem era de verdade: não era Reinaldo da Folha, e sim João Pequeno, do Bando Verde de Robin Hood!
+                texto: `Sacudindo a farinha da roupa entre risadas, João Pequeno sentiu uma grande {{CONFIANÇA|CON • FI • AN • ÇA|🤝}} em Mestra Marta. Tirou a peruca laranja e contou quem era de verdade: João Pequeno, do Bando Verde de Robin Hood!
 
-                    Mestra Marta arregalou os olhos de espanto e abriu um sorrisão! João contou da feira cara e do segredo da Flecha do Rei. Ela bateu a colher na mesa: — Eu também não aguento ver tanta comida de impostos injustos estragando aqui enquanto as famílias passam aperto!
+                    Mestra Marta arregalou os olhos e abriu um sorrisão! João contou do imposto injusto da feira e do segredo da Flecha do Rei. Ela bateu a colher na mesa: — Eu também não aguento ver tanta comida de impostos estragando aqui enquanto as famílias passam aperto! Vou embora deste castelo hoje mesmo!
 
-                    Os dois fecharam o plano num aperto de mão enfarinhado: paf! Enquanto o Xerife vigiava a estrada e o mordomo pão-duro cochilava numa poltrona da sala, Mestra Marta puxou do bolso do avental uma {{CHAVE|CHA • VE|🗝️}} reserva da despensa, brilhando na luz da cozinha!
+                    Como tirar tanta comida de um castelo cheio de guardas? Com um sorriso esperto, Mestra Marta puxou do bolso a {{CHAVE|CHA • VE|🗝️}} reserva da despensa e apontou pela janela para a carroça de entregas da cozinha, parada no pátio.
 
-                    Só faltava avisar o bando lá fora! João rabiscou um {{RECADO|RE • CA • DO|✉️}} curtinho num pedaço de papel e escorregou por baixo da portinha da horta dos fundos, onde Lady Mariana e Grilo vigiavam nos arbustos. Antes do pôr do sol, aquela comida toda ia mudar de endereço!`,
+                    Ela contou seu {{PLANO|PLA • NO|🗺️}}: — Os guardas do portão grande me conhecem há anos e nunca revistam meus cestos! Você põe a peruca de novo, finge que está me escoltando a mando do Xerife, e saímos pela porta da frente direto para a estrada da floresta! Os dois fecharam o combinado num aperto de mão enfarinhado: paf!`,
                 cena: {
                     real: 'p12-real.webp', emoji: '🤝',
-                    alt: 'Na cozinha enfarinhada do castelo, Mestra Marta mostra a chave reserva da despensa e aperta a mão de João Pequeno enquanto escrevem um recado para o bando',
-                    legendaReal: '🤝 A Chave Reserva e o Recado pela Portinha da Horta'
+                    alt: 'Na cozinha enfarinhada do castelo, João Pequeno sem a peruca aperta a mão de Mestra Marta, que segura a chave reserva e aponta pela janela para a carroça de entregas no pátio',
+                    legendaReal: '🤝 A Chave Reserva e o Plano da Carroça de Entregas',
+                    hotspots: [
+                        { x: 49, y: 58, w: 12, h: 16, palavra: 'CONFIANÇA', emoji: '🤝' },
+                        { x: 74, y: 48, w: 10, h: 16, palavra: 'CHAVE', emoji: '🗝️' },
+                        { x: 78, y: 68, w: 16, h: 24, palavra: 'PLANO', emoji: '🗺️' }
+                    ]
                 }
             },
             {
-                capitulo: '🧺 Capítulo 39 • O Banquete que Mudou de Endereço', corCapitulo: 'text-amber-700',
-                titulo: 'Cestos por Cima do Muro',
-                comandoAtividade: 'Ajude João Pequeno e Mestra Marta a passar os itens certos pelo muro da horta! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!',
-                texto: `Na ponta dos pés, Mestra Marta destrancou a despensa: clac! Ela e João Pequeno encheram cestos fundos com a comida de impostos injustos que sobrava ali: pães fresquinhos, queijos, frutas doces, um {{BOLO|BO • LO|🍰}} dourado e potes de {{MEL|MEL|🍯}} brilhante!
+                capitulo: '✉️ Capítulo 39 • A Prova na Mesa do Xerife', corCapitulo: 'text-purple-700',
+                titulo: 'A Letra e o Carimbo da Mentira',
+                texto: `Enquanto Mestra Marta destrancava a despensa e o mordomo roncava na poltrona da sala, rrronc, pfff, João Pequeno entrou na ponta dos pés no escritório do Xerife, que seguia fora na estrada. Queria achar uma prova de verdade para desmascarar a mentira da Flecha do Rei!
 
-                    Do outro lado do muro baixinho da horta, Robin, Lady Mariana, Clara Escarlate e Grilo já esperavam sorrindo, avisados pelo recado! Os cestos passavam de mão em mão sem fazer barulho, enquanto lá dentro o mordomo roncava fundo na poltrona: rrronc, pfff!
+                    Sobre a mesa de madeira, escondido debaixo de livros de contas, ele achou um tesouro de papel: um rascunho de cartaz feito à mão, com a própria {{LETRA|LE • TRA|✍️}} e o {{CARIMBO|CA • RIM • BO|🔏}} roxo do Xerife, planejando o campeonato da Flecha de Ouro como armadilha para pegar Robin Hood!
 
-                    Antes de sair, João Pequeno enxergou na mesa uma {{LISTA|LIS • TA|📋}} comprida, carimbada pelo Xerife, com todas as cobranças abusivas tiradas das famílias. Dobrou o papel com cuidado e guardou bem no bolso: era uma prova de verdade para mostrar ao rei um dia!
+                    Bem embaixo daquele rascunho, João encontrou uma {{CARTA|CAR • TA|✉️}} assinada pelo próprio Xerife. Nela, ele mandava os guardas montarem em segredo a barreira alta de tábuas no meio da praça, só para ninguém vencer o capitão!
 
-                    Mestra Marta pendurou o chapéu de serviço do castelo no gancho, ajeitou seu avental querido de cozinheira e deu adeus àquela cozinha injusta: — Aqui não fico nem mais um minuto! Com a ajuda de João, pulou o muro da horta e seguiu de vez com o bando para levar os cestos às famílias!`,
+                    Com o coração batendo forte de alegria, João dobrou os dois papéis com cuidado e guardou bem fundo na túnica vermelha. Aquela letra e aquele carimbo derrubavam de vez a mentira de que o bando tinha invadido o castelo!`,
                 cena: {
-                    real: 'p13-real.webp', emoji: '🧺',
-                    alt: 'No muro baixo da horta do castelo ao entardecer, João Pequeno e Mestra Marta passam cestos de pães, bolo, potes de mel e a lista carimbada para Robin, Mariana, Clara e Grilo',
-                    legendaReal: '🧺 Cestos Cheios e Uma Prova Valiosa pelo Muro!',
+                    real: 'p13-real.webp', emoji: '✉️',
+                    alt: 'No escritório do Xerife iluminado pela janela, João Pequeno de túnica vermelha segura maravilhado o rascunho carimbado de roxo do torneio e a carta da barreira sobre a escrivaninha de madeira',
+                    legendaReal: '✉️ Um Tesouro de Papel na Mesa do Xerife!',
+                    camadas: [
+                        { id: 'c-luz-p13', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 55, y: 42, w: 14, h: 26, palavra: 'LETRA', emoji: '✍️' },
+                        { x: 52, y: 64, w: 14, h: 14, palavra: 'CARIMBO', emoji: '🔏' },
+                        { x: 80, y: 48, w: 14, h: 26, palavra: 'CARTA', emoji: '✉️' }
+                    ]
+                }
+            },
+            {
+                capitulo: '🐴 Capítulo 40 • A Saída pelo Portão Grande', corCapitulo: 'text-amber-700',
+                titulo: 'Em Plena Luz do Dia!',
+                comandoAtividade: 'Ajude João Pequeno e Mestra Marta a conferir o que vai na carroça antes de passar pelo portão! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!',
+                texto: `No pátio do castelo, João Pequeno pôs de volta a peruca laranja, o bigode postiço e o chapeuzinho minúsculo. Ele e Mestra Marta encheram a carroça da cozinha com cestos cobertos de panos brancos: pães, queijos, frutas, um {{BOLO|BO • LO|🍰}} dourado e potes de {{MEL|MEL|🍯}} que sobravam dos impostos injustos, além da {{CARTA|CAR • TA|✉️}} do Xerife bem guardada no bolso!
+
+                    No portão grande do castelo, dois guardas de armadura cinza deram um passo à frente e cruzaram as lanças: — Alto lá! O que levam nessa carroça?
+
+                    Mestra Marta respondeu sem piscar, toda segura: — Ordens do Xerife! É a comida para o acampamento dele na estrada, e o guarda novo vai me escoltando! João fez cara séria, ajeitou o chapeuzinho minúsculo e bateu continência!
+
+                    Os guardas reconheceram a cozinheira-chefe de tantos anos, seguraram o riso ao ver o chapeuzinho do gigante e abriram o portão pesado: nhééé! Ainda deram tchau! A carroça saiu pela porta da frente em plena luz do dia, rumo à borda da Floresta de Xervedo!`,
+                cena: {
+                    real: 'p14-real.webp', emoji: '🐴',
+                    alt: 'No portão grande de pedra do castelo, Mestra Marta guia a carroça cheia de cestos cobertos enquanto João Pequeno de peruca laranja e chapeuzinho minúsculo bate continência para dois guardas sorridentes',
+                    legendaReal: '🐴 Saindo pela Porta da Frente em Plena Luz do Dia!',
+                    precarregar: ['p14-stage-1.webp', 'p14-stage-2.webp', 'p14-stage-3.webp'],
+                    narracaoEtapas: [
+                        { frase: 'p14-s2', palavra: 'BOLO' },
+                        { frase: 'p14-s5', palavra: 'Ordens' },
+                        { frase: 'p14-s8', palavra: 'portão' }
+                    ],
+                    hotspots: [
+                        { x: 37, y: 53, w: 20, h: 24, palavra: 'BOLO', emoji: '🍰' },
+                        { x: 50, y: 48, w: 16, h: 36, palavra: 'MEL', emoji: '🍯' },
+                        { x: 72, y: 52, w: 24, h: 52, palavra: 'CARTA', emoji: '✉️' }
+                    ],
                     realCena: (st) => {
                         const n = st.usados.size;
                         if (n === 0) return null;
-                        const etapas = [null, 'p13-stage-1.webp', 'p13-stage-2.webp', 'p13-stage-3.webp'];
+                        const etapas = [null, 'p14-stage-1.webp', 'p14-stage-2.webp', 'p14-stage-3.webp'];
                         const legendas = [
                             null,
-                            '🍰 Bolo Dourado Passando Sem Fazer Barulho!',
-                            '🍯 Potes de Mel Brilhante nos Braços do Bando!',
-                            '📋 Lista Carimbada Guardada como Prova!'
+                            '🍰 Bolo Dourado Ajeitado Debaixo dos Panos!',
+                            '🍯 Potes de Mel Brilhante Bem Guardados na Carroça!',
+                            '✉️ Carta Carimbada no Bolso e Portão Grande Aberto!'
                         ];
                         return { src: etapas[n], legenda: legendas[n] };
                     },
                     cartoes: {
                         tipo: 'pedido',
-                        rotulo: '🧺 Para passar pelo muro da horta:',
-                        pedidos: ['bolo', 'mel', 'lista'],
+                        rotulo: '🐴 Para levar na carroça da cozinha:',
+                        pedidos: ['bolo', 'mel', 'carta'],
                         itens: [
                             { id: 'rolo', palavra: 'ROLO', emoji: '🧻', pegadinha: 'Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!' },
                             { id: 'bolo', palavra: 'BOLO', emoji: '🍰' },
                             { id: 'anel', palavra: 'ANEL', emoji: '💍', pegadinha: 'Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!' },
                             { id: 'mel', palavra: 'MEL', emoji: '🍯' },
-                            { id: 'fita', palavra: 'FITA', emoji: '🎀', pegadinha: 'Fita? Fita é da oficina da Clara, e aqui precisamos do papel das cobranças do Xerife! Vamos escolher a palavra certa!' },
-                            { id: 'lista', palavra: 'LISTA', emoji: '📋' }
+                            { id: 'lata', palavra: 'LATA', emoji: '🥫', pegadinha: 'Lata? Uma lata vazia só faz barulho na carroça e chama os guardas! Precisamos da carta escrita pelo Xerife!' },
+                            { id: 'carta', palavra: 'CARTA', emoji: '✉️' }
                         ]
                     }
                 }
             },
             {
-                capitulo: '🍃 Capítulo 40 • Verde com Avental de Cozinheira', corCapitulo: 'text-emerald-700',
+                capitulo: '🍃 Capítulo 41 • Verde com Avental de Cozinheira', corCapitulo: 'text-emerald-700',
                 titulo: 'Agora o Bando Tem Sete Amigos!',
-                texto: `Na manhã seguinte, famílias de Nortigão e da Vila do Moinho acordaram surpresas com uma {{CESTA|CES • TA|🧺}} farta na porta de casa, cheia de pães, queijos, frutas e mel! Mães, pais, avós e crianças sorriam nas janelas, enquanto o cheirinho bom do café da manhã subia pelo ar.
+                texto: `Na borda da Floresta de Xervedo, João deu um assobio comprido: fiuuu! De trás das árvores, o bando surgiu comemorando! Juntos, eles levaram cada {{CESTA|CES • TA|🧺}} farta de porta em porta às famílias de Nortigão e da Vila do Moinho, espalhando cheirinho bom e sorrisos nas janelas.
 
-                    Debaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta. Ela vestiu a camisa e amarrou por cima o seu avental branco de cozinheira. Assim como Clara guardou o lenço vermelho curtinho, daquele avental ela não abria mão por nada!
+                    Debaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta. Ela amarrou por cima o seu avental branco querido, assim como Clara guardou o lenço vermelho curtinho. Mestre Tomé chegou com pão quentinho, já trocando segredos de receita com a nova amiga!
 
-                    Mestre Tomé chegou do forno de barro com pão quentinho, já trocando segredos de receita com a nova amiga, rindo à toa! Os sete amigos bateram as canecas de madeira: tim, tim! Era festa de {{AMIZADE|A • MI • ZA • DE|🤝}}: agora Mestra Marta fazia parte do {{BANDO|BAN • DO|🏹}} Verde!
+                    Os sete amigos bateram as canecas de madeira: tim, tim! Era uma linda festa de {{AMIZADE|A • MI • ZA • DE|🤝}} debaixo das folhas: agora Mestra Marta fazia parte do {{BANDO|BAN • DO|🏹}} Verde!
 
-                    Quando a cantoria acalmou, João Pequeno ficou bem sério, puxou do bolso a lista carimbada do Xerife e pousou o papel na mesa de tronco: — Amigos, tenho uma descoberta enorme para contar! Eu ouvi o ponto frágil do Xerife lá dentro do castelo!`,
+                    Quando a cantoria acalmou, João tirou a peruca laranja rindo, pousou o rascunho e a carta carimbada do Xerife na mesa de tronco e ficou bem sério: — Amigos, descobri o ponto frágil do Xerife no castelo, e ainda trouxe provas escritas pela mão dele!`,
                 cena: {
-                    real: 'p14-real.webp', emoji: '🍃',
-                    alt: 'Debaixo do Grande Carvalho ensolarado, Mestra Marta veste a camisa verde com seu avental branco de cozinheira e brinda canecas de madeira com Robin, Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate',
-                    legendaReal: '🍃 Mestra Marta Entra para o Bando Verde!'
+                    real: 'p15-real.webp', emoji: '🍃',
+                    alt: 'Debaixo do Grande Carvalho banhado de sol, Mestra Marta veste a camisa verde com seu avental branco de cozinheira e brinda canecas com Robin, Mariana, João Pequeno segurando a peruca laranja, Mestre Tomé, Grilo e Clara Escarlate',
+                    legendaReal: '🍃 Mestra Marta Entra para o Bando Verde!',
+                    camadas: [
+                        { id: 'c-sol-p15', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 49, y: 69, w: 22, h: 14, palavra: 'CESTA', emoji: '🧺' },
+                        { x: 63, y: 68, w: 16, h: 42, palavra: 'AMIZADE', emoji: '🤝' },
+                        { x: 39, y: 53, w: 24, h: 32, palavra: 'BANDO', emoji: '🏹' }
+                    ]
                 }
             },
             {
-                capitulo: '🔎 Capítulo 41 • O Ponto Frágil e o Caminho das Provas', corCapitulo: 'text-amber-700',
+                capitulo: '🔎 Capítulo 42 • O Ponto Frágil e o Caminho das Provas', corCapitulo: 'text-amber-700',
                 titulo: 'Quando a Verdade Precisa Ser Mostrada',
-                voceSabia: 'Um recibo é um papel assinado que confirma uma compra ou uma troca. Junto com as testemunhas, que viram tudo de perto, os recibos ajudam a provar o que realmente aconteceu!',
-                texto: `Ao redor da mesa de tronco, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo! O Xerife tinha pegado escondido e morria de medo de perder o cargo se o rei descobrisse. Todos arregalaram os olhos: por isso ele inventou a mentira nos cartazes!
+                voceSabia: 'Cartas assinadas, carimbos, recibos e testemunhas trabalham juntos como provas! Quando várias pessoas e documentos confirmam a mesma história, fica fácil mostrar o que realmente aconteceu.',
+                texto: `Ao redor da mesa, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo, o Xerife tinha pego sem pedir e morria de medo de perder o emprego! O rascunho e a carta da barreira provavam que o bando nunca invadiu o castelo: foi o Xerife quem armou o torneio e a trapaça!
 
                     Clara Escarlate bateu palmas, com os olhos brilhando: quando trocaram a Flecha de Ouro por moedas para os cobertores, Mestra Helena, a ourives que trabalha com ouro, entregou um {{RECIBO|RE • CI • BO|🧾}} assinado e guardou a flecha rara no cofre dela!
 
-                    Lady Mariana colocou a lista de João ao lado do papel de Clara: — O rei não vai acreditar só na nossa palavra! Precisamos juntar provas e ouvir cada {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, para mostrar a {{VERDADE|VER • DA • DE|✨}} ao rei!
+                    Lady Mariana juntou todos os papéis: — Com essas provas e com cada {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, o rei vai enxergar a {{VERDADE|VER • DA • DE|✨}}!
 
                     Grilo deu um pulo, todo animado: ouviu falar de um frade bem alegre perto do rio e de um músico que canta histórias nas feiras! Robin sorriu para os amigos, cheio de esperança: logo o Bando Verde ia espalhar a notícia verdadeira pelo reino inteiro!`,
                 cena: {
-                    real: 'p15-real.webp', emoji: '🔎',
-                    alt: 'Ao redor da mesa de tronco do Grande Carvalho, os sete amigos do Bando Verde olham a lista carimbada e o recibo assinado enquanto planejam juntar provas e testemunhas para o Rei Ricardo',
-                    legendaReal: '🔎 Uma Lista, Um Recibo e o Caminho das Provas!'
+                    real: 'p16-real.webp', emoji: '🔎',
+                    alt: 'Ao redor da mesa de tronco do Grande Carvalho, os sete amigos do Bando Verde observam a carta carimbada do Xerife, o rascunho do cartaz e o recibo assinado enquanto planejam juntar provas e testemunhas',
+                    legendaReal: '🔎 Cartas, Recibo e o Caminho das Provas!',
+                    camadas: [
+                        { id: 'c-provas-p16', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                    ],
+                    hotspots: [
+                        { x: 58, y: 70, w: 10, h: 12, palavra: 'RECIBO', emoji: '🧾' },
+                        { x: 70, y: 64, w: 22, h: 36, palavra: 'TESTEMUNHA', emoji: '🗣️' },
+                        { x: 46, y: 70, w: 16, h: 12, palavra: 'VERDADE', emoji: '✨' }
+                    ]
                 }
             }
         ]
