@@ -84,10 +84,10 @@
     },
     {
       "indice": 5,
-      "hash": "d79aa0a311",
+      "hash": "a21eda3133",
       "capitulo": "💰 Capítulo 31 • O Negócio do Século",
       "titulo": "Os Olhos Brilhando de Ganância",
-      "texto": "Assim que o último embrulho acabou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo. Achava que o açougueiro não entendia nada de vendas! Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?\n\nRobin coçou a cabeça, fingindo cara de bobo, e falou de um {{REBANHO|RE • BA • NHO|🦌}} enorme de animais altos e fortes, solto bem perto da mata de Xervedo. — Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.\n\nOs olhos do Xerife brilharam de {{GANÂNCIA|GA • NÂN • CIA|🤑}}, aquela vontade exagerada de querer tudo só para si! Um rebanho inteiro por quase nada? Correu até a mesa da cobrança e agarrou o saco pesado, cheio das {{MOEDAS|MO • E • DAS|🪙}} do imposto injusto tirado dos feirantes naquele dia.\n\nO Xerife queria ficar com todo o lucro só para si, sem dividir nada com ninguém! Por isso mandou os guardas ficarem na praça. Abraçado ao saco barulhento, tlim, tlam, subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!"
+      "texto": "Assim que o último embrulho acabou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo. Achava que o açougueiro não entendia nada de vendas! Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?\n\nRobin coçou a cabeça, fingindo cara de bobo, e falou de um {{REBANHO|RE • BA • NHO|🦌}} enorme de animais altos e fortes, que vivia bem perto da mata de Xervedo. — Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.\n\nOs olhos do Xerife brilharam de {{GANÂNCIA|GA • NÂN • CIA|🤑}}, aquela vontade exagerada de querer tudo só para si! Um rebanho inteiro por quase nada? Correu até a mesa da cobrança e agarrou o saco pesado, cheio das {{MOEDAS|MO • E • DAS|🪙}} do imposto injusto tirado dos feirantes naquele dia.\n\nO Xerife queria ficar com todo o lucro só para si, sem dividir nada com ninguém! Por isso mandou os guardas ficarem na praça. Abraçado ao saco barulhento, tlim, tlam, subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!"
     },
     {
       "indice": 6,
@@ -108,7 +108,86 @@
       "hash": "060efc4505",
       "capitulo": "🪵 Capítulo 34 • O Cartaz dos Jogos de Força",
       "titulo": "Um Gigante com Nome Novo",
-      "texto": "Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!\n\nNo dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!\n\nMas como esconder um gigante tão alto? Clara Escarlate sorriu e abriu sua bolsa de tintureira: vestiu João com uma túnica vermelha, sem nada de verde, uma {{PERUCA|PE • RU • CA|🧡}} gigante de cachinhos laranja-cenoura, um bigode postiço enorme de pontas enroladas e um chapeuzinho minúsculo equilibrado bem no alto!\n\nQuando João deu uma voltinha, Grilo rolou na grama de tanto rir! Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo. — Que tal Reinaldo da Folha? — sugeriu Grilo. João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!"
+      "texto": "Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!\n\nNo dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!\n\nMas como esconder um gigante tão alto? Clara Escarlate sorriu e abriu sua bolsa de tintureira: vestiu João com uma túnica vermelha, sem nada de verde, uma {{PERUCA|PE • RU • CA|🧡}} gigante de cachinhos laranja-cenoura, um bigode postiço enorme de pontas enroladas e um chapeuzinho minúsculo equilibrado bem no alto!\n\nQuando João deu uma voltinha, Grilo rolou na grama de tanto rir! Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo. — Que tal Reinaldo da Folha? — sugeriu Grilo. João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!",
+      "cartoes": {
+        "tipo": "completar",
+        "ordem": [
+          "tunica",
+          "peruca",
+          "bigode",
+          "chapeu"
+        ],
+        "itens": [
+          {
+            "id": "tunica",
+            "palavra": "TÚNICA",
+            "silabas": "TÚ • NI • CA",
+            "falta": "N",
+            "posicao": 2,
+            "emoji": "👕",
+            "opcoes": [
+              "N",
+              "M",
+              "L"
+            ],
+            "dicas": {
+              "M": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+              "L": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!"
+            }
+          },
+          {
+            "id": "peruca",
+            "palavra": "PERUCA",
+            "silabas": "PE • RU • CA",
+            "falta": "R",
+            "posicao": 2,
+            "emoji": "🧡",
+            "opcoes": [
+              "R",
+              "L",
+              "D"
+            ],
+            "dicas": {
+              "L": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+              "D": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!"
+            }
+          },
+          {
+            "id": "bigode",
+            "palavra": "BIGODE",
+            "silabas": "BI • GO • DE",
+            "falta": "G",
+            "posicao": 2,
+            "emoji": "🥸",
+            "opcoes": [
+              "G",
+              "C",
+              "D"
+            ],
+            "dicas": {
+              "C": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+              "D": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!"
+            }
+          },
+          {
+            "id": "chapeu",
+            "palavra": "CHAPÉU",
+            "silabas": "CHA • PÉU",
+            "falta": "P",
+            "posicao": 3,
+            "emoji": "🎩",
+            "opcoes": [
+              "P",
+              "B",
+              "T"
+            ],
+            "dicas": {
+              "B": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+              "T": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!"
+            }
+          }
+        ]
+      }
     },
     {
       "indice": 9,
@@ -425,13 +504,13 @@
       ]
     },
     {
-      "texto": "Numa clareira aberta na borda de Xervedo com cervos saltitando ao fundo, Robin tira o avental e sopra a corneta enquanto o Bando Verde surge sorrindo diante do Xerife espantado",
+      "texto": "Numa clareira aberta na borda de Xervedo, Robin de avental aponta para cervos livres que saltam ao fundo enquanto o Xerife, abraçado ao saco de moedas, fica de queixo caído até o joelho; depois Robin sopra a corneta e o Bando Verde surge sorrindo",
       "onde": [
         "página 6: descrição da ilustração (leitor de tela)"
       ]
     },
     {
-      "texto": "🦌 Os Cervos Livres e os Três Sopros da Corneta",
+      "texto": "🦌 Olhe Ali o Seu Rebanho!",
       "onde": [
         "página 6: selo da Lente da Realidade"
       ]
@@ -485,15 +564,27 @@
       ]
     },
     {
-      "texto": "Debaixo do Grande Carvalho, Clara Escarlate ajuda João Pequeno a vestir uma túnica vermelha, peruca gigante de cachinhos laranja-cenoura, bigode postiço enrolado e chapeuzinho minúsculo enquanto Grilo rola na grama de rir",
+      "texto": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
+      "onde": [
+        "página 8: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Debaixo do Grande Carvalho, Clara Escarlate chega com uma túnica vermelha nas mãos para João Pequeno, um gigante bem mais alto que todos, ainda todo vestido de verde, enquanto os amigos olham o cartaz dos jogos",
       "onde": [
         "página 8: descrição da ilustração (leitor de tela)"
       ]
     },
     {
-      "texto": "🪵 O Disfarce Hilário de Reinaldo da Folha",
+      "texto": "🪵 Clara Chega com a Túnica Vermelha para o Gigante",
       "onde": [
         "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎭 Complete a palavra e vista o disfarce:",
+      "onde": [
+        "página 8: rótulo da faixa do pedido"
       ]
     },
     {

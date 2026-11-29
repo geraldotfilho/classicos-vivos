@@ -41,7 +41,7 @@ function traducoesDe(pasta, livro) {
 // Código das minúsculas dos cartões (o mesmo de IDIOMAS[idioma].lang no motor)
 const LANG = { en: 'en-GB', fr: 'fr-FR', es: 'es-ES' };
 
-/* Falas das atividades (AGENTS.md §2.6): comandos 🎮, cartões falados, pegadinhas e falas da contagem, com o texto
+/* Falas das atividades (AGENTS.md §2.6): comandos 🎮, cartões falados, pegadinhas, falas da contagem e dicas do 'completar', com o texto
    exatamente como o motor passa para falar() (Texto.falasDaAtividade, a mesma lista que o motor pré-carrega).
    `id`: nome do arquivo (falas<-idioma>/<id>.mp3), estável enquanto o texto não muda; `fala`: o que a voz grava
    (letra isolada: o nome da letra); `hash`: muda quando a fala muda (pede regravação). */
@@ -82,6 +82,16 @@ function exportar(livro, pasta, idioma, traducao) {
                 }
             });
         }));
+        // Completar a letra (tipo 'completar'): a palavra completa é lida como a palavra-chave (sílabas + palavra)
+        const cartoes = (pagina.cena && pagina.cena.cartoes) || null;
+        const troca = traducao && traducao.cartoes[i];
+        const t = traducao ? traducao.t : (x) => x;
+        Texto.palavrasDoCompletar(pagina, cartoes && troca ? { ...cartoes, ...troca } : cartoes, t).forEach(p => {
+            if (!palavras.has(p.slug)) {
+                const fala = Texto.falaSilabica(p.palavra, p.silabas);
+                palavras.set(p.slug, { slug: p.slug, palavra: p.palavra, silabas: p.silabas, fala, hash: hash(fala), completar: true });
+            }
+        });
     });
 
     // Português: frases-<livro>-parte-N.json, na pasta `narracao`. Outros idiomas: ...-parte-N-<idioma>.json, `narracao-<idioma>`

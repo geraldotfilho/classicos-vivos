@@ -534,9 +534,9 @@
       "id": "p5-s4",
       "pagina": 5,
       "paragrafo": 1,
-      "texto": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um REBANHO enorme de animais altos e fortes, solto bem perto da mata de Xervedo.",
-      "fala": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um rebanho enorme de animais altos e fortes, solto bem perto da mata de Xervedo.",
-      "hash": "df1fae3345"
+      "texto": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um REBANHO enorme de animais altos e fortes, que vivia bem perto da mata de Xervedo.",
+      "fala": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um rebanho enorme de animais altos e fortes, que vivia bem perto da mata de Xervedo.",
+      "hash": "8df55d2902"
     },
     {
       "id": "p5-s5",
@@ -1814,6 +1814,30 @@
       "hash": "9903faf429"
     },
     {
+      "slug": "tunica",
+      "palavra": "TÚNICA",
+      "silabas": "TÚ • NI • CA",
+      "fala": "tú... ni... ca... túnica!",
+      "hash": "71d044d409",
+      "completar": true
+    },
+    {
+      "slug": "bigode",
+      "palavra": "BIGODE",
+      "silabas": "BI • GO • DE",
+      "fala": "bi... go... de... bigode!",
+      "hash": "0d725b1c55",
+      "completar": true
+    },
+    {
+      "slug": "chapeu",
+      "palavra": "CHAPÉU",
+      "silabas": "CHA • PÉU",
+      "fala": "cha... péu... chapéu!",
+      "hash": "bd63a0c417",
+      "completar": true
+    },
+    {
       "slug": "equilibrio",
       "palavra": "EQUILÍBRIO",
       "silabas": "E • QUI • LÍ • BRI • O",
@@ -2045,6 +2069,105 @@
       "hash": "d7f99471f4",
       "paginas": [
         4
+      ]
+    },
+    {
+      "id": "ajude-clara-a-vestir-o-disfarce-135b42",
+      "tipo": "comando",
+      "chave": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
+      "texto": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
+      "fala": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
+      "hash": "ee9cd22980",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-m-fica-tumica-parece-ate-um-f650e4",
+      "tipo": "dica",
+      "chave": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+      "texto": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+      "fala": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+      "hash": "2d491ece67",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-l-fica-tulica-tulica-e-palav-c83139",
+      "tipo": "dica",
+      "chave": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!",
+      "texto": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!",
+      "fala": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!",
+      "hash": "ca0842bf85",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-l-fica-peluca-parece-nome-de-17a9ff",
+      "tipo": "dica",
+      "chave": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+      "texto": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+      "fala": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+      "hash": "63af41257f",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-d-fica-peduca-peduca-nao-exi-86be38",
+      "tipo": "dica",
+      "chave": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!",
+      "texto": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!",
+      "fala": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!",
+      "hash": "6a2c616050",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-c-fica-bicode-bico-e-de-pass-e277dd",
+      "tipo": "dica",
+      "chave": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+      "texto": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+      "fala": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+      "hash": "ac6bd81595",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-d-fica-bidode-bidode-bidode-2bcb4a",
+      "tipo": "dica",
+      "chave": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!",
+      "texto": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!",
+      "fala": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!",
+      "hash": "dcc1b8c238",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-b-fica-chabeu-parece-latido-c7a26e",
+      "tipo": "dica",
+      "chave": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+      "texto": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+      "fala": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+      "hash": "84d2718cf6",
+      "paginas": [
+        8
+      ]
+    },
+    {
+      "id": "com-t-fica-chateu-que-palavra-ma-8c36a8",
+      "tipo": "dica",
+      "chave": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!",
+      "texto": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!",
+      "fala": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!",
+      "hash": "6b1b5fc5a6",
+      "paginas": [
+        8
       ]
     },
     {

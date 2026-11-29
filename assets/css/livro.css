@@ -1133,6 +1133,160 @@ h1, h2, h3, h4, .font-display {
     50% { box-shadow: 0 0 0 6px rgba(250, 204, 21, 0.25); }
 }
 
+/* Completar a letra que falta (tipo 'completar'): a palavra da vez com a lacuna e, embaixo, as letras grandes */
+.faixa-completar {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px 6px;
+    border-radius: 12px;
+    border: 2px dashed #D97706;
+    background: #FFF7E6;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    color: #78350F;
+}
+.completar-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 10px;
+    font-size: 0.85rem;
+}
+.completar-passos { display: inline-flex; gap: 6px; }
+.completar-passo.pedido-figura { width: 28px; height: 28px; font-size: 1rem; }
+.completar-passo.pedido-figura img { width: 24px; height: 24px; }
+.completar-passo.pedido-agora { transform: scale(1.15); }
+.completar-passo.pedido-servido::after { width: 14px; height: 14px; font-size: 0.6rem; right: -5px; bottom: -5px; }
+.completar-palavra {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.completar-figura { font-size: 2rem; line-height: 1; display: inline-flex; }
+.completar-figura img { width: 40px; height: 40px; object-fit: contain; pointer-events: none; }
+.completar-letras { display: inline-flex; gap: 4px; }
+.letra-caixa {
+    min-width: 1.35em;
+    height: 1.5em;
+    padding: 0 2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    line-height: 1;
+    color: #78350F;
+    border-bottom: 3px solid #F59E0B;
+}
+.letra-lacuna {
+    position: relative;
+    min-width: calc(var(--n, 1) * 1.35em);
+    border: 3px dashed #F59E0B;
+    border-radius: 10px;
+    background: #FFFFFF;
+    animation: lacunaChama 1.6s ease-in-out infinite;
+}
+/* Depois de 2 erros, a letra certa aparece bem de leve na lacuna, piscando devagar */
+.letra-lacuna.lacuna-dica:empty::after {
+    content: attr(data-dica);
+    color: #B45309;
+    animation: lacunaDica 1.8s ease-in-out infinite;
+}
+.letra-lacuna.lacuna-errada {
+    color: #BE123C;
+    border-color: #FB7185;
+    background: #FFF1F2;
+    animation: cardNudge 0.3s ease-in-out 2;
+}
+.letra-lacuna.lacuna-cheia {
+    color: #047857;
+    border-style: solid;
+    border-color: #10B981;
+    background: #D1FAE5;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.completar-palavra.palavra-completa .letra-caixa { border-bottom-color: #10B981; }
+@keyframes lacunaChama {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0); }
+    50% { box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.45); }
+}
+@keyframes lacunaDica {
+    0%, 100% { opacity: 0.12; }
+    50% { opacity: 0.38; }
+}
+.letras-completar {
+    flex: none;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    padding-bottom: 2px;
+}
+.letras-completar:empty { display: none; }
+.draggable-card.carta-letra {
+    min-width: 64px;
+    min-height: 56px;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    border: 3px solid #F59E0B;
+    background: #FFFFFF;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 1;
+    color: #78350F;
+}
+.letra-voando {
+    position: fixed;
+    z-index: 9999;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    border: 3px solid #10B981;
+    background: #D1FAE5;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #047857;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+.faixa-completar.completar-fim { gap: 6px; }
+.completar-prontas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 10px;
+}
+.completar-pronta {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    background: #D1FAE5;
+    border: 2px solid #10B981;
+    color: #065F46;
+    font-size: 1.15rem;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.completar-pronta-fig { display: inline-flex; font-size: 1.2rem; }
+.completar-pronta-fig img { width: 22px; height: 22px; object-fit: contain; }
+@media (orientation: portrait) {
+    .letra-caixa { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .letra-lacuna, .letra-lacuna.lacuna-cheia, .letra-lacuna.lacuna-errada, .completar-pronta { animation: none; }
+    .letra-lacuna.lacuna-dica:empty::after { animation: none; opacity: 0.25; }
+}
+
 /* Fim da parte: convite para a próxima */
 .fim-parte {
     background: rgba(253, 230, 138, 0.9);

@@ -4,6 +4,9 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-11-29 — Robin Hood Parte 3: revisões #84–#89 e publicação
+- Revisões do autor tratadas (texto, gravura tripla com animação do queixo, otimização das camadas animadas, tipo de atividade `completar`, João gigante, mula na carroça) e a parte saiu do rascunho para a estante. Arte: US$ 0,9665 (Batch). Caderno da P3 §3.
+
 ## ✅ Sprint 1 (inspeção e offline, 2026-10)
 
 - **Offline de verdade**: Tailwind compilado (`assets/css/tailwind.css`), fontes Fredoka e Nunito locais e ícones Phosphor como máscaras SVG (só os 12 usados). Nenhuma requisição externa.

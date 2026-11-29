@@ -145,7 +145,7 @@
        tools/exportar-frases.mjs lista o que gravar. `texto` é EXATAMENTE o que o motor fala;
        `chave` é como o motor procura a gravação (letra isolada: "letra:h", para não se confundir com a
        palavra "a"/"o"). Tipos: comando (🔊 do quadro 🎮), cartao, silaba, letra (ordem/pedido),
-       pegadinha, contagem. `t` traduz (a do motor); `lang` é o código das minúsculas (pt-BR, en-GB...). */
+       pegadinha, contagem, dica (letra errada do 'completar'). `t` traduz (a do motor); `lang` é o código das minúsculas (pt-BR, en-GB...). */
     // Assinatura soletrada: todos os cartões da atividade 'ordem' são uma letra só
     function cartoesSaoLetras(cartoes, t) {
         return !!cartoes && cartoes.tipo === 'ordem' && (cartoes.itens || []).every(x => Array.from(t(x.palavra) || '').length === 1);
@@ -173,8 +173,88 @@
             (c.itens || []).filter(x => x.pegadinha).forEach(x => add('pegadinha', t(x.pegadinha)));
         } else if (c.tipo === 'contagem') {
             (c.falas || []).forEach(f => add('contagem', t(f)));
+        } else if (c.tipo === 'completar') {
+            // A palavra completa com sílabas vai para palavras/<slug>.mp3 (palavrasDoCompletar, como as palavras-chave);
+            // sem sílabas, é um cartão falado. Cada letra errada tem a sua dica.
+            ordemDoCompletar(c).forEach(id => {
+                const x = item(id);
+                if (!x.palavra) return;
+                if (!silabasDoCompletar(x, t, pagina.texto)) add('cartao', palavra(x));
+                opcoesDoCompletar(x).filter(o => !letraCerta(x, o, t)).forEach(o => add('dica', dicaDoCompletar(x, o, t, lang, pagina.texto)));
+            });
         }
         return falas;
+    }
+
+    /* ---- Completar a letra que falta (tipo 'completar', AGENTS.md §2.5) ----
+       Item: { id, palavra: 'TÚNICA', falta: 'N', posicao?: 2, silabas?: 'TÚ • NI • CA', opcoes: ['N', 'M', 'L'], dicas?: { M: '...' } }.
+       `falta` pode ser uma letra ou uma sílaba ('RU'); `posicao` é o índice (em letras) onde ela começa na palavra
+       (sem ele, ou se não bater, a primeira ocorrência). Sem `silabas`, valem as da palavra-chave igual no texto da página. */
+    const letrasDe = (s) => Array.from(String(s ?? '').normalize('NFC'));
+    const ordemDoCompletar = (c) => c.ordem || (c.itens || []).map(x => x.id);
+
+    function lacunaDoCompletar(item, t) {
+        const letras = letrasDe(t(item.palavra));
+        const falta = letrasDe(t(item.falta));
+        const confere = (k) => k >= 0 && falta.length > 0 && k + falta.length <= letras.length && falta.every((l, j) => letras[k + j].toLocaleUpperCase() === l.toLocaleUpperCase());
+        let ini = Number.isInteger(item.posicao) ? item.posicao : -1;
+        if (!confere(ini)) ini = letras.findIndex((_, k) => confere(k));
+        if (ini < 0) ini = 0;   // configuração errada: a lacuna fica no começo (e a conferência das traduções avisa)
+        return { letras, ini, fim: ini + Math.max(1, falta.length), falta: falta.join('') };
+    }
+
+    /* Opções oferecidas (a certa sempre entra), sem repetir */
+    function opcoesDoCompletar(item) {
+        const ops = [...(item.opcoes || [])];
+        if (!ops.some(o => String(o).normalize('NFC') === String(item.falta).normalize('NFC'))) ops.push(item.falta);
+        return [...new Set(ops.map(o => String(o).normalize('NFC')))];
+    }
+
+    function letraCerta(item, opcao, t) {
+        return String(opcao).normalize('NFC').toLocaleUpperCase() === String(t(item.falta)).normalize('NFC').toLocaleUpperCase();
+    }
+
+    function silabasDoCompletar(item, t, textoDaPagina) {
+        if (item.silabas) return t(item.silabas);
+        const alvo = String(t(item.palavra)).normalize('NFC');
+        for (const m of String(textoDaPagina || '').matchAll(PALAVRA)) if (m[1].normalize('NFC') === alvo) return m[2];
+        return null;
+    }
+
+    /* O que a voz fala no acerto: sílabas pausadas e a palavra inteira (como a palavra-chave) ou, sem sílabas, a palavra */
+    function falaDaPalavraCompleta(item, t, lang, textoDaPagina) {
+        const palavra = String(t(item.palavra));
+        const silabas = silabasDoCompletar(item, t, textoDaPagina);
+        return silabas ? falaSilabica(palavra, silabas) : palavra.toLocaleLowerCase(lang);
+    }
+
+    /* Palavras completas com sílabas: gravadas em palavras<-idioma>/<slug>.mp3, junto das palavras-chave */
+    function palavrasDoCompletar(pagina, cartoes, t) {
+        if (!cartoes || cartoes.tipo !== 'completar') return [];
+        return ordemDoCompletar(cartoes).map(id => (cartoes.itens || []).find(x => x.id === id)).filter(x => x && x.palavra).map(x => {
+            const palavra = String(t(x.palavra));
+            const silabas = silabasDoCompletar(x, t, pagina.texto);
+            return silabas ? { palavra, silabas, slug: slug(palavra) } : null;
+        }).filter(Boolean);
+    }
+
+    /* Dica falada da letra errada: a do item (`dicas[opcao]`) ou uma padrão, que monta a palavra com a letra errada
+       ("Com L, fica túlica! Escute de novo: tú... ni... ca... túnica!"). As palavras vão em minúsculas (a voz não soletra
+       como sigla); a letra isolada fica maiúscula, e a voz diz o nome dela. */
+    const DICA_PADRAO = {
+        pt: (l, errada, certa) => `Com ${l}, fica ${errada}! Escute de novo: ${certa}`,
+        en: (l, errada, certa) => `With ${l}, it says ${errada}! Listen again: ${certa}`,
+        fr: (l, errada, certa) => `Avec ${l}, ça fait ${errada} ! Écoute encore : ${certa}`,
+        es: (l, errada, certa) => `¡Con ${l}, queda ${errada}! Escucha otra vez: ${certa}`
+    };
+    function dicaDoCompletar(item, opcao, t, lang, textoDaPagina) {
+        const propria = item.dicas && (item.dicas[opcao] || item.dicas[String(opcao).normalize('NFC')]);
+        if (propria) return t(propria);
+        const { letras, ini, fim } = lacunaDoCompletar(item, t);
+        const errada = [...letras.slice(0, ini), ...letrasDe(opcao), ...letras.slice(fim)].join('').toLocaleLowerCase(lang);
+        const l = letrasDe(opcao).length === 1 ? String(opcao).toLocaleUpperCase(lang) : String(opcao).toLocaleLowerCase(lang);
+        const molde = DICA_PADRAO[String(lang || 'pt').slice(0, 2)] || DICA_PADRAO.pt;
+        return molde(l, errada, falaDaPalavraCompleta(item, t, lang, textoDaPagina));
     }
 
     /* Nome da letra isolada (a voz do aparelho lê "h" sozinho de qualquer jeito, e o "a" do inglês como artigo) */
@@ -192,7 +272,8 @@
         return nomes && base.length === 1 && n >= 0 && n < 26 ? nomes.split(' ')[n].replace(/-/g, ' ') : letra;
     }
 
-    const api = { segmentarTexto, frasesDaPagina, paginaParaHtml, falasDaPagina, tituloDaPagina, falaDaFrase, textoDaFrase, falaSilabica, prepararFala, slug, escapeHtml, falasDaAtividade, cartoesSaoLetras, nomeDaLetra };
+    const api = { segmentarTexto, frasesDaPagina, paginaParaHtml, falasDaPagina, tituloDaPagina, falaDaFrase, textoDaFrase, falaSilabica, prepararFala, slug, escapeHtml, falasDaAtividade, cartoesSaoLetras, nomeDaLetra,
+        ordemDoCompletar, lacunaDoCompletar, opcoesDoCompletar, letraCerta, silabasDoCompletar, falaDaPalavraCompleta, palavrasDoCompletar, dicaDoCompletar };
     if (typeof module === 'object' && module.exports) module.exports = api;
     else raiz.Texto = api;
 })(typeof window !== 'undefined' ? window : globalThis);

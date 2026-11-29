@@ -52,3 +52,22 @@ Atualizada com os **13 ajustes do autor** (2026-11-29): `imposto` em vez de taxa
 - **Gasto total da Batch API autorizada** (`gemini-3.1-flash-image`, registrado em [`docs/arte/gastos.csv`](../arte/gastos.csv), linhas 52–58): **US$ 1,2075 (~US$ 1,21)** em 7 lotes Batch (35 imagens geradas, 26 aceitas):
   - Lote 1 (8 imgs): US$ 0,2767 · Lote 2 (9 imgs): US$ 0,3098 · Lote 3 (10 imgs): US$ 0,3453 · Lote 4 (4 imgs): US$ 0,1375 · Correções cirúrgicas (`p14-stage-3`, `p16-real`): US$ 0,0691 + US$ 0,0346 + US$ 0,0345.
 - **Narração (Fase 6)**: propositalmente não iniciada nesta sessão — fica para depois da leitura em família (Fase 5).
+
+---
+
+## 3. Revisões do autor #84–#89 e publicação na estante (2026-11-29)
+
+Arte pela API autorizada na sessão (teto US$ 1,50 para as issues e as atividades novas). Gasto desta rodada: **US$ 0,9665** (20 imagens em `tools/arte/robin-hood-parte-3-revisoes.mjs` + 8 em cadeia em `tools/arte/robin-hood-parte-3-disfarce.mjs`; `docs/arte/gastos.csv`).
+
+| Issue | Pág. | Pedido | O que foi feito |
+| :---: | :---: | :--- | :--- |
+| #84 | 5 (Cap. 31) | não dizer que o rebanho é solto (é a pegadinha) | "solto bem perto da mata" → "que vivia bem perto da mata" |
+| #85 | 6 (Cap. 32) | primeiro só Robin e o Xerife, o queixo caindo bem engraçado, depois o chamado, depois o bando | gravura tripla `p6-antes` → `p6-queixo` → `p6-bando` (edições da antiga `p6-real`, sem a moldura), módulo `RH3P6` conduzido pela narração (`narracaoAcoes`): no "QUEIXO" a câmera vai ao Xerife e um recorte do queixo estica como borracha (apito descendo, BOING, plop na volta); no "tuuu" três sopros sintetizados com anéis dourados; no "SURGIRAM" a gravura do bando. Palavras de ação tocáveis para a leitura sem som. `p6-real.webp` saiu (histórico do Git) |
+| #86 | 7 (Cap. 33) | a animação fazia a tela do tablet piscar | o vapor cobria a cena inteira com SVG desfocado e animava escala (refaz o desfoque a cada quadro): agora a camada cobre só as tigelas, com `contain: strict`, e as animações de todas as camadas da parte mexem só em opacidade e deslocamento |
+| #87 | 8 (Cap. 34) | atividade para vestir a fantasia aos poucos, com letras faltando | tipo novo de atividade no motor, **`completar`** (`AGENTS.md` §2.5): TÚ_ICA (N/M/L), PE_UCA (R/L/D), BI_ODE (G/C/D), CHA_ÉU (P/B/T), com dicas que fazem ouvir a troca ("Com L fica peluca!…") e 4 gravuras cumulativas `p8-stage-1..4` |
+| #88 | 8 | João Pequeno pequeno demais | `p8-real` e as 4 etapas refeitas com João gigante; as etapas em cadeia (cada uma edita a anterior) para o tamanho não mudar |
+| #89 | 14 (Cap. 40) | as rédeas saíam da cintura de João | entrou uma mula atrelada à carroça; Mestra Marta segura as rédeas dela (`p14-real` e `p14-stage-1..3`) |
+
+**Publicação**: `rascunho` tirado, entrada saiu do `acervo.js`, capa na prateleira de Robin Hood (`index.html`, Partes 1 a 3), descrição no Acervo do `sobre.html` e textos em `i18n-site.js` (4 idiomas), P2 aponta para a P3 no fim. Testado no Chrome (Playwright) em 1280×800 e 800×1280, sem erros de JS.
+
+🛑 Para o autor conferir no tablet: a piada do queixo (o recorte esticando), se a pág. 7 ainda pisca, a atividade de letras na pág. 8.

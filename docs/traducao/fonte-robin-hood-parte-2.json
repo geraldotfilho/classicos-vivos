@@ -789,6 +789,12 @@
       "onde": [
         "mensagem do fim da parte"
       ]
+    },
+    {
+      "texto": "Ler Parte 3: O Açougueiro",
+      "onde": [
+        "botão para a próxima parte"
+      ]
     }
   ]
 }

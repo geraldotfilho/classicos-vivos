@@ -18,18 +18,6 @@
    ===================================================================== */
 window.ACERVO_PRODUCAO = [
     {
-        id: 'robin-hood-parte-3',
-        obra: 'Robin Hood',
-        parte: 3,
-        titulo: 'Parte 3: O Açougueiro e a Cozinha do Castelo',
-        nota: 'Rascunho ilustrado e animado (Capa + Caps. 27–42) pronto para revisão em família antes da narração.',
-        situacao: 'rascunho',
-        estante: null,
-        emoji: '🏹',
-        cor: 'from-emerald-300 to-teal-500',
-        href: './robin-hood/parte-3.html'
-    },
-    {
         id: 'viagem-ao-centro-da-terra',
         obra: 'Viagem ao Centro da Terra',
         parte: 1,
