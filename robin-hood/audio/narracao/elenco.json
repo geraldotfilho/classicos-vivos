@@ -1,7 +1,7 @@
 {
   "codigoVoz": "pt-BR",
   "amostra": "Olá! Eu vou ler esta história com você. Vire a página quando quiser!",
-  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Xervedo, Nortigão, Vila do Moinho, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde",
+  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Xervedo, Nortigão, Vila do Moinho, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde, Mestre Bento, Mestra Marta, Mestra Helena, Reinaldo da Folha",
   "elenco": {
     "NARRADORA": {
       "voz": "pt-br-storyteller-9",
@@ -73,6 +73,18 @@
     },
     "PALAVRAS": {
       "estilo": "literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
+    },
+    "BENTO": {
+      "voz": "pt-br-csagent-10",
+      "estilo": "cheerful, warm-hearted neighborhood butcher with a big laugh, generous and friendly, speaking with simple country warmth"
+    },
+    "MARTA": {
+      "voz": "pt-br-training-3",
+      "estilo": "strong, determined and warm head cook in her fifties, calm and confident, firm but kind, with a quiet sense of humor"
+    },
+    "FERREIRA": {
+      "voz": "pt-br-advisor-3",
+      "estilo": "strong, good-natured woman blacksmith laughing after a fair match, sporting and generous, clear and hearty"
     }
   }
 }

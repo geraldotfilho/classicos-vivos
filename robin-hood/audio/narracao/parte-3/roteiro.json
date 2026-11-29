@@ -1,0 +1,341 @@
+{
+  "_sobre": "Quem fala cada trecho das frases com fala de personagem (texto no formato do campo `fala`, sem mudar palavras). Frases fora daqui são da NARRADORA. Elenco em robin-hood/audio/narracao/elenco.json.",
+  "p1-s4": [
+    [
+      "NARRADORA",
+      "Para se safar, fez cara de coitado e inventou uma mentira enorme:"
+    ],
+    [
+      "XERIFE",
+      "Majestade, o bando de Robin Hood invadiu o castelo e roubou sua Flecha de Ouro!"
+    ],
+    [
+      "NARRADORA",
+      "choramingou."
+    ]
+  ],
+  "p2-s4": [
+    [
+      "NARRADORA",
+      "Ele arregalou os olhos:"
+    ],
+    [
+      "ROBIN",
+      "Invadir o castelo?"
+    ]
+  ],
+  "p2-s5": [
+    [
+      "ROBIN",
+      "Mas eu ganhei essa flecha no campeonato diante da praça inteira!"
+    ]
+  ],
+  "p2-s8": [
+    [
+      "NARRADORA",
+      "Robin coçou o queixo, de olho brilhando:"
+    ],
+    [
+      "ROBIN",
+      "Vou à feira vestido de açougueiro, de avental branco e tudo!"
+    ]
+  ],
+  "p2-s9": [
+    [
+      "ROBIN",
+      "Vendo carne boa pelo valor justo e deixo o Xerife zonzo!"
+    ]
+  ],
+  "p3-s10": [
+    [
+      "NARRADORA",
+      "Recusou o dobro na hora:"
+    ],
+    [
+      "BENTO",
+      "Quero ajudar também!"
+    ]
+  ],
+  "p3-s11": [
+    [
+      "BENTO",
+      "Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!"
+    ]
+  ],
+  "p4-s4": [
+    [
+      "NARRADORA",
+      "Robin bateu palmas e gritou bem alegre:"
+    ],
+    [
+      "ROBIN",
+      "Carne boa pelo preço justo, três vezes mais barato!"
+    ]
+  ],
+  "p5-s3": [
+    [
+      "NARRADORA",
+      "Deu dois tapinhas no ombro de Robin e cochichou:"
+    ],
+    [
+      "XERIFE",
+      "Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?"
+    ]
+  ],
+  "p5-s5": [
+    [
+      "ROBIN",
+      "Vendo tudinho por um saco só de moedas!"
+    ],
+    [
+      "NARRADORA",
+      "disse ele, bem sério, segurando o riso por dentro."
+    ]
+  ],
+  "p6-s2": [
+    [
+      "NARRADORA",
+      "O Xerife pulou do banco bufando de pressa, abraçado ao saco de moedas:"
+    ],
+    [
+      "XERIFE",
+      "Onde está o meu rebanho?"
+    ]
+  ],
+  "p6-s3": [
+    [
+      "XERIFE",
+      "Mostre logo!"
+    ]
+  ],
+  "p6-s7": [
+    [
+      "ROBIN",
+      "Olhe ali o seu rebanho!"
+    ],
+    [
+      "NARRADORA",
+      "brincou Robin."
+    ]
+  ],
+  "p6-s9": [
+    [
+      "NARRADORA",
+      "Ficou vermelho feito pimentão e berrou:"
+    ],
+    [
+      "XERIFE",
+      "Mas isso são cervos selvagens da floresta!"
+    ]
+  ],
+  "p6-s10": [
+    [
+      "XERIFE",
+      "Ninguém pode comprar nem vender animais livres!"
+    ]
+  ],
+  "p7-s7": [
+    [
+      "NARRADORA",
+      "Quando o Xerife levantou para ir embora, Robin estendeu a mão, rindo:"
+    ],
+    [
+      "ROBIN",
+      "Alto lá, Xerife!"
+    ]
+  ],
+  "p7-s8": [
+    [
+      "ROBIN",
+      "Acha mesmo que pode comer num restaurante chique desses no meio da mata e sair sem pagar a conta?"
+    ]
+  ],
+  "p7-s9": [
+    [
+      "ROBIN",
+      "O preço é certinho esse saco de moedas do imposto injusto dos feirantes!"
+    ]
+  ],
+  "p8-s5": [
+    [
+      "NARRADORA",
+      "João Pequeno deu um pulo, animado:"
+    ],
+    [
+      "JOAO_PEQUENO",
+      "Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!"
+    ]
+  ],
+  "p8-s10": [
+    [
+      "GRILO",
+      "Que tal Reinaldo da Folha?"
+    ],
+    [
+      "NARRADORA",
+      "sugeriu Grilo."
+    ]
+  ],
+  "p9-s5": [
+    [
+      "NARRADORA",
+      "Ele estufou o peito:"
+    ],
+    [
+      "JOAO_PEQUENO",
+      "Pode me chamar de Reinaldo da Folha!"
+    ]
+  ],
+  "p9-s10": [
+    [
+      "NARRADORA",
+      "A ferreira pisou na grama rindo:"
+    ],
+    [
+      "FERREIRA",
+      "Que belo giro!"
+    ]
+  ],
+  "p9-s11": [
+    [
+      "FERREIRA",
+      "Você venceu direitinho!"
+    ]
+  ],
+  "p9-s13": [
+    [
+      "NARRADORA",
+      "O Xerife desceu todo bobo:"
+    ],
+    [
+      "XERIFE",
+      "Contratado na hora, Reinaldo da Folha!"
+    ]
+  ],
+  "p9-s14": [
+    [
+      "XERIFE",
+      "Com você aqui, Robin Hood nunca chega perto do castelo!"
+    ]
+  ],
+  "p10-s6": [
+    [
+      "XERIFE",
+      "Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido, inventei um torneio e perdi mesmo com a barreira, perco meu emprego na hora!"
+    ],
+    [
+      "NARRADORA",
+      "sussurrou o Xerife, apavorado."
+    ]
+  ],
+  "p10-s7": [
+    [
+      "XERIFE",
+      "Ainda bem que ele acreditou que o bando invadiu o castelo!"
+    ]
+  ],
+  "p11-s11": [
+    [
+      "JOAO_PEQUENO",
+      "Nunca vi ninguém manejar uma colher assim!"
+    ],
+    [
+      "NARRADORA",
+      "riu João."
+    ]
+  ],
+  "p11-s12": [
+    [
+      "MARTA",
+      "E eu nunca vi um gigante tão rápido!"
+    ],
+    [
+      "NARRADORA",
+      "respondeu Mestra Marta."
+    ]
+  ],
+  "p12-s5": [
+    [
+      "NARRADORA",
+      "Ela bateu a colher na mesa:"
+    ],
+    [
+      "MARTA",
+      "Eu também não aguento ver tanta comida de impostos estragando aqui enquanto as famílias passam aperto!"
+    ]
+  ],
+  "p12-s6": [
+    [
+      "MARTA",
+      "Vou embora deste castelo hoje mesmo!"
+    ]
+  ],
+  "p12-s9": [
+    [
+      "NARRADORA",
+      "Ela contou seu plano:"
+    ],
+    [
+      "MARTA",
+      "Os guardas do portão grande me conhecem há anos e nunca revistam meus cestos!"
+    ]
+  ],
+  "p12-s10": [
+    [
+      "MARTA",
+      "Você põe a peruca de novo, finge que está me escoltando a mando do Xerife, e saímos pela porta da frente direto para a estrada da floresta!"
+    ]
+  ],
+  "p14-s3": [
+    [
+      "NARRADORA",
+      "No portão grande do castelo, dois guardas de armadura cinza deram um passo à frente e cruzaram as lanças:"
+    ],
+    [
+      "GUARDA_PRACA",
+      "Alto lá!"
+    ]
+  ],
+  "p14-s4": [
+    [
+      "GUARDA_PRACA",
+      "O que levam nessa carroça?"
+    ]
+  ],
+  "p14-s5": [
+    [
+      "NARRADORA",
+      "Mestra Marta respondeu sem piscar, toda segura:"
+    ],
+    [
+      "MARTA",
+      "Ordens do Xerife!"
+    ]
+  ],
+  "p14-s6": [
+    [
+      "MARTA",
+      "É a comida para o acampamento dele na estrada, e o guarda novo vai me escoltando!"
+    ]
+  ],
+  "p15-s9": [
+    [
+      "NARRADORA",
+      "Quando a cantoria acalmou, João tirou a peruca laranja rindo, pousou o rascunho e a carta carimbada do Xerife na mesa de tronco e ficou bem sério:"
+    ],
+    [
+      "JOAO_PEQUENO",
+      "Amigos, descobri o ponto frágil do Xerife no castelo, e ainda trouxe provas escritas pela mão dele!"
+    ]
+  ],
+  "p16-s4": [
+    [
+      "NARRADORA",
+      "Lady Mariana juntou todos os papéis:"
+    ],
+    [
+      "MARIANA",
+      "Com essas provas e com cada testemunha, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, o rei vai enxergar a verdade!"
+    ]
+  ]
+}
