@@ -2770,6 +2770,16 @@ function inertClone(el) {
     clone.classList.remove('page-hidden');
     clone.setAttribute('aria-hidden', 'true');
     clone.setAttribute('inert', '');
+    // cloneNode não copia o desenho de um <canvas> (cena da pág. 7 de Robin Hood P2): copia o quadro atual
+    const telas = el.querySelectorAll('canvas');
+    if (telas.length) {
+        const copias = clone.querySelectorAll('canvas');
+        telas.forEach((c, k) => {
+            const d = copias[k];
+            if (!d || !c.width || !c.height) return;
+            try { d.width = c.width; d.height = c.height; d.getContext('2d').drawImage(c, 0, 0); } catch (e) { /* fica o fundo */ }
+        });
+    }
     return clone;
 }
 
