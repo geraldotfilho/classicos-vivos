@@ -1,0 +1,2053 @@
+{
+  "obra": "Robin Hood",
+  "parte": 3,
+  "audio": "robin-hood/audio/<voz>/parte-3/<id>.mp3",
+  "audioPalavras": "robin-hood/audio/palavras/<slug>.mp3",
+  "frases": [
+    {
+      "id": "p0-s0",
+      "pagina": 0,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Robin Hood. Parte 3: O Açougueiro e a Cozinha do Castelo",
+      "fala": "Robin Hood. Parte 3: O Açougueiro e a Cozinha do Castelo",
+      "hash": "f5c95a641d"
+    },
+    {
+      "id": "p0-s1",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro.",
+      "fala": "Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro.",
+      "hash": "fc9ad0070c"
+    },
+    {
+      "id": "p0-s2",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Para se safar, inventa uma mentira no palácio e manda cobrar caro demais na FEIRA!",
+      "fala": "Para se safar, inventa uma mentira no palácio e manda cobrar caro demais na feira!",
+      "hash": "076924969c"
+    },
+    {
+      "id": "p0-s3",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Com os preços lá nas alturas, as famílias voltam para casa de cesta leve.",
+      "fala": "Com os preços lá nas alturas, as famílias voltam para casa de cesta leve.",
+      "hash": "53c5f70b41"
+    },
+    {
+      "id": "p0-s4",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "É hora de duas ideias bem malucas!",
+      "fala": "É hora de duas ideias bem malucas!",
+      "hash": "77eb0949e7"
+    },
+    {
+      "id": "p0-s5",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Primeiro, Robin Hood veste um avental branco para deixar o Xerife zonzo no meio da praça.",
+      "fala": "Primeiro, Robin Hood veste um avental branco para deixar o Xerife zonzo no meio da praça.",
+      "hash": "e26fe15173"
+    },
+    {
+      "id": "p0-s6",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Depois, João Pequeno entra disfarçado num jogo de equilíbrio e vai parar pertinho da COZINHA do castelo!",
+      "fala": "Depois, João Pequeno entra disfarçado num jogo de equilíbrio e vai parar pertinho da cozinha do castelo!",
+      "hash": "0cad25ae0a"
+    },
+    {
+      "id": "p0-s7",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "Entre muitas risadas, farinha voando pelo ar e uma nova companheira cheia de coragem, o Bando Verde descobre um segredo gigante.",
+      "fala": "Entre muitas risadas, farinha voando pelo ar e uma nova companheira cheia de coragem, o Bando Verde descobre um segredo gigante.",
+      "hash": "f43123a8ec"
+    },
+    {
+      "id": "p0-s8",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "E percebe que cada PROVA vai fazer diferença para mostrar a verdade ao rei!",
+      "fala": "E percebe que cada prova vai fazer diferença para mostrar a verdade ao rei!",
+      "hash": "a793c2f11c"
+    },
+    {
+      "id": "p1-s0",
+      "pagina": 1,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 27. A Mentira no Palácio. Um Carimbo sem Olhar pela Janela",
+      "fala": "Capítulo 27. A Mentira no Palácio. Um Carimbo sem Olhar pela Janela",
+      "hash": "1ac251e87e"
+    },
+    {
+      "id": "p1-s1",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela.",
+      "fala": "No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela.",
+      "hash": "11ee05c9de"
+    },
+    {
+      "id": "p1-s2",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "O Xerife de manto roxo entrou suando frio e amassando o chapéu.",
+      "fala": "O Xerife de manto roxo entrou suando frio e amassando o chapéu.",
+      "hash": "e248b338b8"
+    },
+    {
+      "id": "p1-s3",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Morria de medo de o rei descobrir que tinha pegado a Flecha de Ouro sem avisar e perdido no campeonato!",
+      "fala": "Morria de medo de o rei descobrir que tinha pegado a Flecha de Ouro sem avisar e perdido no campeonato!",
+      "hash": "55bf8cd691"
+    },
+    {
+      "id": "p1-s4",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Para se safar, fez cara de coitado e inventou uma MENTIRA do tamanho do castelo: — Majestade, o bando de Robin Hood invadiu a praça e roubou sua Flecha de Ouro! — choramingou.",
+      "fala": "Para se safar, fez cara de coitado e inventou uma mentira do tamanho do castelo: Majestade, o bando de Robin Hood invadiu a praça e roubou sua Flecha de Ouro! choramingou.",
+      "hash": "26a7bf1033"
+    },
+    {
+      "id": "p1-s5",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Escondeu direitinho a armadilha, a barreira de tábuas e a flechada às nuvens.",
+      "fala": "Escondeu direitinho a armadilha, a barreira de tábuas e a flechada às nuvens.",
+      "hash": "7f369f14ce"
+    },
+    {
+      "id": "p1-s6",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "O rei nem saiu das almofadas nem pediu prova nenhuma.",
+      "fala": "O rei nem saiu das almofadas nem pediu prova nenhuma.",
+      "hash": "3d738196fe"
+    },
+    {
+      "id": "p1-s7",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Acreditou na hora e bateu o carimbo em dois papéis: plac, plac!",
+      "fala": "Acreditou na hora e bateu o carimbo em dois papéis: plac, plac!",
+      "hash": "001125e63f"
+    },
+    {
+      "id": "p1-s8",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Mandou pregar um CARTAZ de Procura-se em cada esquina.",
+      "fala": "Mandou pregar um cartaz de Procura-se em cada esquina.",
+      "hash": "6ab47217f7"
+    },
+    {
+      "id": "p1-s9",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "E criou uma TAXA pesada, uma cobrança a mais nas barracas da feira, para repor o tesouro real.",
+      "fala": "E criou uma taxa pesada, uma cobrança a mais nas barracas da feira, para repor o tesouro real.",
+      "hash": "02de8ac289"
+    },
+    {
+      "id": "p1-s10",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Com os papéis na mão, o Xerife trocou a cara de coitado por um sorriso azedo e desceu a colina marchando: tum, tum, tum!",
+      "fala": "Com os papéis na mão, o Xerife trocou a cara de coitado por um sorriso azedo e desceu a colina marchando: tum, tum, tum!",
+      "hash": "27dc807eb0"
+    },
+    {
+      "id": "p1-s11",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Na feira, o preço do pão e do queijo disparou, e o cartaz novo foi parar bem no muro da praça.",
+      "fala": "Na feira, o preço do pão e do queijo disparou, e o cartaz novo foi parar bem no muro da praça.",
+      "hash": "5c1221fe41"
+    },
+    {
+      "id": "p2-s0",
+      "pagina": 2,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 28. O Cartaz e a Feira Cara. Uma Ideia de Avental Branco",
+      "fala": "Capítulo 28. O Cartaz e a Feira Cara. Uma Ideia de Avental Branco",
+      "hash": "fcd2a4a03b"
+    },
+    {
+      "id": "p2-s1",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Debaixo do Grande Carvalho, os seis amigos rodeavam a mesa de tronco: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho.",
+      "fala": "Debaixo do Grande Carvalho, os seis amigos rodeavam a mesa de tronco: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho.",
+      "hash": "7b1a359707"
+    },
+    {
+      "id": "p2-s2",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Ali estava o cartaz que Mariana tinha tirado do muro de Nortigão, juntinho da notícia que Grilo trouxe da FEIRA.",
+      "fala": "Ali estava o cartaz que Mariana tinha tirado do muro de Nortigão, juntinho da notícia que Grilo trouxe da feira.",
+      "hash": "064c030569"
+    },
+    {
+      "id": "p2-s3",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "O papel acusava Robin de roubar a Flecha do Rei!",
+      "fala": "O papel acusava Robin de roubar a Flecha do Rei!",
+      "hash": "5e04b2db8b"
+    },
+    {
+      "id": "p2-s4",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Ele arregalou os olhos: — Mas eu ganhei o prêmio diante da praça inteira!",
+      "fala": "Ele arregalou os olhos: Mas eu ganhei o prêmio diante da praça inteira!",
+      "hash": "95f699dfc1"
+    },
+    {
+      "id": "p2-s5",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Ninguém ali sabia que o Xerife tinha pegado a flecha escondido.",
+      "fala": "Ninguém ali sabia que o Xerife tinha pegado a flecha escondido.",
+      "hash": "793072a6c6"
+    },
+    {
+      "id": "p2-s6",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Grilo suspirou: com a taxa nova, o PREÇO do pão e do queijo subiu tanto que muitas famílias voltaram de cesta vazia.",
+      "fala": "Grilo suspirou: com a taxa nova, o preço do pão e do queijo subiu tanto que muitas famílias voltaram de cesta vazia.",
+      "hash": "a8d870e1d2"
+    },
+    {
+      "id": "p2-s7",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Robin coçou o queixo, de olho brilhando: — Vou à feira vestido de açougueiro, de AVENTAL branco e tudo!",
+      "fala": "Robin coçou o queixo, de olho brilhando: Vou à feira vestido de açougueiro, de avental branco e tudo!",
+      "hash": "68aa477688"
+    },
+    {
+      "id": "p2-s8",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Vendo comida boa pelo valor justo e deixo o Xerife zonzo!",
+      "fala": "Vendo comida boa pelo valor justo e deixo o Xerife zonzo!",
+      "hash": "80175df948"
+    },
+    {
+      "id": "p2-s9",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "João Pequeno soltou uma gargalhada e combinou que o bando ia ficar prontinho na borda da mata.",
+      "fala": "João Pequeno soltou uma gargalhada e combinou que o bando ia ficar prontinho na borda da mata.",
+      "hash": "26c79d4c54"
+    },
+    {
+      "id": "p2-s10",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Clara puxou da bolsa de costureira uma camisa simples e um chapéu comum, sem um fiozinho verde à vista.",
+      "fala": "Clara puxou da bolsa de costureira uma camisa simples e um chapéu comum, sem um fiozinho verde à vista.",
+      "hash": "948bd543e2"
+    },
+    {
+      "id": "p2-s11",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!",
+      "fala": "Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!",
+      "hash": "d41c76a5a0"
+    },
+    {
+      "id": "p3-s0",
+      "pagina": 3,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 29. O Açougueiro da Estrada. Um Fã de Carroça Cheia",
+      "fala": "Capítulo 29. O Açougueiro da Estrada. Um Fã de Carroça Cheia",
+      "hash": "f0b7cc238a"
+    },
+    {
+      "id": "p3-s1",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Na manhã seguinte, de camisa simples e chapéu comum, sem nada de verde, Robin caminhava pela estrada de Nortigão.",
+      "fala": "Na manhã seguinte, de camisa simples e chapéu comum, sem nada de verde, Robin caminhava pela estrada de Nortigão.",
+      "hash": "910f15fa1e"
+    },
+    {
+      "id": "p3-s2",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Logo ouviu os cascos na terra: poc, poc, poc!",
+      "fala": "Logo ouviu os cascos na terra: poc, poc, poc!",
+      "hash": "05a49b05d5"
+    },
+    {
+      "id": "p3-s3",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Vinha uma CARROÇA puxada por uma égua mansa.",
+      "fala": "Vinha uma carroça puxada por uma égua mansa.",
+      "hash": "024b8a04e8"
+    },
+    {
+      "id": "p3-s4",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Quem guiava era Mestre Bento, um açougueiro risonho de avental branco bem limpinho.",
+      "fala": "Quem guiava era Mestre Bento, um açougueiro risonho de avental branco bem limpinho.",
+      "hash": "a2d4b7c40d"
+    },
+    {
+      "id": "p3-s5",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Sobre panos branquinhos, cestas cheirosas guardavam PRESUNTO, linguiças, empadões dourados, queijos e pães, junto de uma BALANÇA de dois pratos para pesar as compras.",
+      "fala": "Sobre panos branquinhos, cestas cheirosas guardavam presunto, linguiças, empadões dourados, queijos e pães, junto de uma balança de dois pratos para pesar as compras.",
+      "hash": "2cda9a6596"
+    },
+    {
+      "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Robin explicou que queria ajudar as famílias contra a taxa do Xerife.",
+      "fala": "Robin explicou que queria ajudar as famílias contra a taxa do Xerife.",
+      "hash": "e29b923c68"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado.",
+      "fala": "Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado.",
+      "hash": "bb3f9d25a8"
+    },
+    {
+      "id": "p3-s8",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Mestre Bento olhou bem para Robin e abriu um sorriso largo.",
+      "fala": "Mestre Bento olhou bem para Robin e abriu um sorriso largo.",
+      "hash": "f41886976e"
+    },
+    {
+      "id": "p3-s9",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Era fã do Bando Verde desde a Vila do Moinho e a flecha nas nuvens!",
+      "fala": "Era fã do Bando Verde desde a Vila do Moinho e a flecha nas nuvens!",
+      "hash": "19f77e3ac9"
+    },
+    {
+      "id": "p3-s10",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Recusou o dobro na hora: — Quero ajudar também!",
+      "fala": "Recusou o dobro na hora: Quero ajudar também!",
+      "hash": "d45fcf24a4"
+    },
+    {
+      "id": "p3-s11",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!",
+      "fala": "Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!",
+      "hash": "567a15b720"
+    },
+    {
+      "id": "p3-s12",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Robin pagou cada moeda certinha, apertou a mão do novo amigo e amarrou o avental branco.",
+      "fala": "Robin pagou cada moeda certinha, apertou a mão do novo amigo e amarrou o avental branco.",
+      "hash": "382f9a3c06"
+    },
+    {
+      "id": "p3-s13",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Mestre Bento voltou para casa assobiando feliz, enquanto Robin pegou as rédeas da égua mansa e seguiu animado rumo à feira de Nortigão!",
+      "fala": "Mestre Bento voltou para casa assobiando feliz, enquanto Robin pegou as rédeas da égua mansa e seguiu animado rumo à feira de Nortigão!",
+      "hash": "6cdb886aeb"
+    },
+    {
+      "id": "p4-s0",
+      "pagina": 4,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 30. A Barraca Mais Animada da Feira. Três Vezes Mais Barato!",
+      "fala": "Capítulo 30. A Barraca Mais Animada da Feira. Três Vezes Mais Barato!",
+      "hash": "978ab9a2e5"
+    },
+    {
+      "id": "p4-s1",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Na praça de Nortigão, as barracas estavam quietas e tristes por causa da taxa do Xerife.",
+      "fala": "Na praça de Nortigão, as barracas estavam quietas e tristes por causa da taxa do Xerife.",
+      "hash": "bf07b6f63f"
+    },
+    {
+      "id": "p4-s2",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "As famílias olhavam os preços, balançavam a cabeça e voltavam de cesta leve.",
+      "fala": "As famílias olhavam os preços, balançavam a cabeça e voltavam de cesta leve.",
+      "hash": "bf32a2ecff"
+    },
+    {
+      "id": "p4-s3",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.",
+      "fala": "Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.",
+      "hash": "57f4ac3ec2"
+    },
+    {
+      "id": "p4-s4",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Robin bateu palmas e gritou bem alegre: — Comida boa pelo preço justo, três vezes mais barato!",
+      "fala": "Robin bateu palmas e gritou bem alegre: Comida boa pelo preço justo, três vezes mais barato!",
+      "hash": "a7bb84abf8"
+    },
+    {
+      "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali.",
+      "fala": "Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali.",
+      "hash": "e0ef2e7792"
+    },
+    {
+      "id": "p4-s6",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Todo mundo queria QUEIJO fresquinho, TORTA dourada e LINGUIÇA cheirosa!",
+      "fala": "Todo mundo queria queijo fresquinho, torta dourada e linguiça cheirosa!",
+      "hash": "4ffd0eedb6"
+    },
+    {
+      "id": "p4-s7",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "A balança subia e descia: tlim, tlim!",
+      "fala": "A balança subia e descia: tlim, tlim!",
+      "hash": "3a0011d5be"
+    },
+    {
+      "id": "p4-s8",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Robin ainda botava um pedacinho a mais em cada cesta, sem perder o sorriso.",
+      "fala": "Robin ainda botava um pedacinho a mais em cada cesta, sem perder o sorriso.",
+      "hash": "a67570c4c8"
+    },
+    {
+      "id": "p4-s9",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?",
+      "fala": "Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?",
+      "hash": "d295da7179"
+    },
+    {
+      "id": "p4-s10",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Lá no fundo da praça, de manto roxo, o Xerife espiava tudo de olhos arregalados.",
+      "fala": "Lá no fundo da praça, de manto roxo, o Xerife espiava tudo de olhos arregalados.",
+      "hash": "5aecfa1b20"
+    },
+    {
+      "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Nem desconfiava de que debaixo daquele avental branco estava Robin Hood!",
+      "fala": "Nem desconfiava de que debaixo daquele avental branco estava Robin Hood!",
+      "hash": "ab5bfbbad9"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Pelo contrário, esfregou as mãos com um sorriso ganancioso: achava que tinha encontrado o bobo perfeito para passar a perna!",
+      "fala": "Pelo contrário, esfregou as mãos com um sorriso ganancioso: achava que tinha encontrado o bobo perfeito para passar a perna!",
+      "hash": "8063bdbfec"
+    },
+    {
+      "id": "p5-s0",
+      "pagina": 5,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 31. O Negócio do Século. Os Olhos Brilhando de Ganância",
+      "fala": "Capítulo 31. O Negócio do Século. Os Olhos Brilhando de Ganância",
+      "hash": "b01d06f61f"
+    },
+    {
+      "id": "p5-s1",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Assim que a última cesta esvaziou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo.",
+      "fala": "Assim que a última cesta esvaziou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo.",
+      "hash": "1876b66e54"
+    },
+    {
+      "id": "p5-s2",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Achava que o açougueiro não entendia nada de vendas!",
+      "fala": "Achava que o açougueiro não entendia nada de vendas!",
+      "hash": "5adf908e02"
+    },
+    {
+      "id": "p5-s3",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?",
+      "fala": "Deu dois tapinhas no ombro de Robin e cochichou: Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?",
+      "hash": "38e86f8518"
+    },
+    {
+      "id": "p5-s4",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um REBANHO enorme de animais altos e fortes, solto bem perto da mata de Xervedo.",
+      "fala": "Robin coçou a cabeça, fingindo cara de bobo, e falou de um rebanho enorme de animais altos e fortes, solto bem perto da mata de Xervedo.",
+      "hash": "df1fae3345"
+    },
+    {
+      "id": "p5-s5",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.",
+      "fala": "Vendo tudinho por um saco só de moedas! disse ele, bem sério, segurando o riso por dentro.",
+      "hash": "326900e72b"
+    },
+    {
+      "id": "p5-s6",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Os olhos do Xerife brilharam de GANÂNCIA, aquela vontade exagerada de querer tudo só para si!",
+      "fala": "Os olhos do Xerife brilharam de ganância, aquela vontade exagerada de querer tudo só para si!",
+      "hash": "c8a669186b"
+    },
+    {
+      "id": "p5-s7",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Um rebanho inteiro por quase nada?",
+      "fala": "Um rebanho inteiro por quase nada?",
+      "hash": "d1742da1be"
+    },
+    {
+      "id": "p5-s8",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Correu até a mesa da cobrança e agarrou o saco pesado, cheio das MOEDAS da taxa injusta tirada dos feirantes naquele dia.",
+      "fala": "Correu até a mesa da cobrança e agarrou o saco pesado, cheio das moedas da taxa injusta tirada dos feirantes naquele dia.",
+      "hash": "ba1f8065f6"
+    },
+    {
+      "id": "p5-s9",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Para não dividir o negócio do século com ninguém, mandou os guardas ficarem para trás na praça.",
+      "fala": "Para não dividir o negócio do século com ninguém, mandou os guardas ficarem para trás na praça.",
+      "hash": "0be380353c"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Abraçado ao saco barulhento, tlim, tlam, o Xerife subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!",
+      "fala": "Abraçado ao saco barulhento, tlim, tlam, o Xerife subiu todo apressado na carroça ao lado do açougueiro, rumo à borda da Floresta de Xervedo!",
+      "hash": "ec55619f9f"
+    },
+    {
+      "id": "p6-s0",
+      "pagina": 6,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 32. O Rebanho que Ninguém Compra. Três Sopros na Borda da Mata",
+      "fala": "Capítulo 32. O Rebanho que Ninguém Compra. Três Sopros na Borda da Mata",
+      "hash": "4831e79faf"
+    },
+    {
+      "id": "p6-s1",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "A carroça parou na borda da Floresta de Xervedo, bem longe do esconderijo secreto do bando.",
+      "fala": "A carroça parou na borda da Floresta de Xervedo, bem longe do esconderijo secreto do bando.",
+      "hash": "7905aabc73"
+    },
+    {
+      "id": "p6-s2",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "O Xerife pulou do banco bufando de pressa, abraçado ao saco de moedas: — Onde está o meu rebanho?",
+      "fala": "O Xerife pulou do banco bufando de pressa, abraçado ao saco de moedas: Onde está o meu rebanho?",
+      "hash": "6df0d2cbe4"
+    },
+    {
+      "id": "p6-s3",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Mostre logo!",
+      "fala": "Mostre logo!",
+      "hash": "f1bd2f75b5"
+    },
+    {
+      "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Robin apontou sorrindo para uma CLAREIRA, um espaço aberto e ensolarado no meio das árvores.",
+      "fala": "Robin apontou sorrindo para uma clareira, um espaço aberto e ensolarado no meio das árvores.",
+      "hash": "4bafd6c318"
+    },
+    {
+      "id": "p6-s5",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Ali pastavam animais altos, de galhadas bonitas.",
+      "fala": "Ali pastavam animais altos, de galhadas bonitas.",
+      "hash": "fcda443a24"
+    },
+    {
+      "id": "p6-s6",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Cada CERVO ergueu as orelhas, espiou curioso e saiu saltitando livre pela grama!",
+      "fala": "Cada cervo ergueu as orelhas, espiou curioso e saiu saltitando livre pela grama!",
+      "hash": "46591b83f5"
+    },
+    {
+      "id": "p6-s7",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— Olhe ali o seu rebanho! — brincou Robin.",
+      "fala": "Olhe ali o seu rebanho! brincou Robin.",
+      "hash": "f3623b497a"
+    },
+    {
+      "id": "p6-s8",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "O queixo do Xerife caiu até o joelho!",
+      "fala": "O queixo do Xerife caiu até o joelho!",
+      "hash": "1054b187e2"
+    },
+    {
+      "id": "p6-s9",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Ficou vermelho feito pimentão e berrou: — Mas isso são cervos selvagens da floresta!",
+      "fala": "Ficou vermelho feito pimentão e berrou: Mas isso são cervos selvagens da floresta!",
+      "hash": "aa16915e0c"
+    },
+    {
+      "id": "p6-s10",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Ninguém pode comprar nem vender animais livres!",
+      "fala": "Ninguém pode comprar nem vender animais livres!",
+      "hash": "be2ff56b73"
+    },
+    {
+      "id": "p6-s11",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Nessa hora, Robin desamarrou o avental branco, puxou a CORNETA dourada debaixo da camisa e soprou três vezes: tuuu, tuuu, tuuu!",
+      "fala": "Nessa hora, Robin desamarrou o avental branco, puxou a corneta dourada debaixo da camisa e soprou três vezes: tuuu, tuuu, tuuu!",
+      "hash": "313993adb2"
+    },
+    {
+      "id": "p6-s12",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "De trás dos troncos e arbustos surgiram Lady Mariana, João Pequeno, Clara Escarlate de lenço vermelho curtinho, Grilo e Mestre Tomé, todos de verde e sorrindo!",
+      "fala": "De trás dos troncos e arbustos surgiram Lady Mariana, João Pequeno, Clara Escarlate de lenço vermelho curtinho, Grilo e Mestre Tomé, todos de verde e sorrindo!",
+      "hash": "637419db4e"
+    },
+    {
+      "id": "p6-s13",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "O Xerife engoliu seco e agarrou o saco de moedas: estava sozinho, sem nenhum guarda por perto, bem no meio do Bando Verde!",
+      "fala": "O Xerife engoliu seco e agarrou o saco de moedas: estava sozinho, sem nenhum guarda por perto, bem no meio do Bando Verde!",
+      "hash": "50b78cf135"
+    },
+    {
+      "id": "p7-s0",
+      "pagina": 7,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 33. A Conta do Banquete. O Almoço Mais Caro de Nortigão",
+      "fala": "Capítulo 33. A Conta do Banquete. O Almoço Mais Caro de Nortigão",
+      "hash": "7335adf1d9"
+    },
+    {
+      "id": "p7-s1",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal.",
+      "fala": "Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal.",
+      "hash": "63d445a9e3"
+    },
+    {
+      "id": "p7-s2",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Mas ninguém encostou um dedinho nele!",
+      "fala": "Mas ninguém encostou um dedinho nele!",
+      "hash": "b5b90dcc4f"
+    },
+    {
+      "id": "p7-s3",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Robin fez uma reverência caprichada e o convidou para um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e SOPA cheirosa.",
+      "fala": "Robin fez uma reverência caprichada e o convidou para um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e sopa cheirosa.",
+      "hash": "5df0d19c03"
+    },
+    {
+      "id": "p7-s4",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Sentado num toco de madeira, de cara amarrada, o Xerife tomou a sopa bem devagarinho enquanto o bando ria e conversava.",
+      "fala": "Sentado num toco de madeira, de cara amarrada, o Xerife tomou a sopa bem devagarinho enquanto o bando ria e conversava.",
+      "hash": "da61a15744"
+    },
+    {
+      "id": "p7-s5",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Estava tão gostosa que ele quase raspou o fundo da tigela!",
+      "fala": "Estava tão gostosa que ele quase raspou o fundo da tigela!",
+      "hash": "3a4f118e26"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Só que as orelhas dele queimavam de vergonha por ter caído na própria ganância.",
+      "fala": "Só que as orelhas dele queimavam de vergonha por ter caído na própria ganância.",
+      "hash": "a331576299"
+    },
+    {
+      "id": "p7-s7",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Quando o Xerife levantou para ir embora, Robin estendeu a mão com um sorriso educado: — Convidado de banquete paga a CONTA do almoço!",
+      "fala": "Quando o Xerife levantou para ir embora, Robin estendeu a mão com um sorriso educado: Convidado de banquete paga a conta do almoço!",
+      "hash": "0625911346"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "E o preço é certinho esse saco de moedas da taxa injusta que o senhor tirou dos feirantes!",
+      "fala": "E o preço é certinho esse saco de moedas da taxa injusta que o senhor tirou dos feirantes!",
+      "hash": "628cefe83b"
+    },
+    {
+      "id": "p7-s9",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Sem saída e sem guardas, o Xerife largou o saco bufando e voltou a pé para Nortigão, batendo o chapéu na perna: paf, paf, paf!",
+      "fala": "Sem saída e sem guardas, o Xerife largou o saco bufando e voltou a pé para Nortigão, batendo o chapéu na perna: paf, paf, paf!",
+      "hash": "03f6601925"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Antes do anoitecer, Mestre Bento recebeu a carroça de volta rindo à toa, e o bando devolveu cada moeda aos feirantes, num final JUSTO que fez a cidade inteira cair na risada!",
+      "fala": "Antes do anoitecer, Mestre Bento recebeu a carroça de volta rindo à toa, e o bando devolveu cada moeda aos feirantes, num final justo que fez a cidade inteira cair na risada!",
+      "hash": "728559c0ca"
+    },
+    {
+      "id": "p8-s0",
+      "pagina": 8,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 34. O Cartaz dos Jogos de Força. Um Gigante com Nome Novo",
+      "fala": "Capítulo 34. O Cartaz dos Jogos de Força. Um Gigante com Nome Novo",
+      "hash": "d1c6e2ad39"
+    },
+    {
+      "id": "p8-s1",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife!",
+      "fala": "Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife!",
+      "hash": "93e27e6301"
+    },
+    {
+      "id": "p8-s2",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Vermelho de raiva, ele trancou os portões do CASTELO de Nortigão e resolveu contratar a pessoa mais forte da região para vigiar tudo.",
+      "fala": "Vermelho de raiva, ele trancou os portões do castelo de Nortigão e resolveu contratar a pessoa mais forte da região para vigiar tudo.",
+      "hash": "efa664c5ae"
+    },
+    {
+      "id": "p8-s3",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Espalhou cartazes anunciando uma Feira de Jogos de FORÇA e Equilíbrio: quem vencesse ganhava emprego lá dentro!",
+      "fala": "Espalhou cartazes anunciando uma Feira de Jogos de força e Equilíbrio: quem vencesse ganhava emprego lá dentro!",
+      "hash": "b6ba815370"
+    },
+    {
+      "id": "p8-s4",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "No dia seguinte, debaixo do Grande Carvalho, os seis amigos liam o cartaz.",
+      "fala": "No dia seguinte, debaixo do Grande Carvalho, os seis amigos liam o cartaz.",
+      "hash": "f9795c957c"
+    },
+    {
+      "id": "p8-s5",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Lady Mariana observou que o Xerife andava nervoso demais com a história da Flecha do Rei.",
+      "fala": "Lady Mariana observou que o Xerife andava nervoso demais com a história da Flecha do Rei.",
+      "hash": "a525f4a7ac"
+    },
+    {
+      "id": "p8-s6",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "João Pequeno deu um pulo, todo animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!",
+      "fala": "João Pequeno deu um pulo, todo animado: Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!",
+      "hash": "53c6ef1145"
+    },
+    {
+      "id": "p8-s7",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Mas como esconder um gigante que quase batia a cabeça nos galhos?",
+      "fala": "Mas como esconder um gigante que quase batia a cabeça nos galhos?",
+      "hash": "79dcd584ed"
+    },
+    {
+      "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Clara Escarlate sorriu, puxou uma túnica marrom bem larga, sem um fiozinho verde, e ajudou João a prender a barba de outro jeito, debaixo de um chapéu de palha de aba comprida.",
+      "fala": "Clara Escarlate sorriu, puxou uma túnica marrom bem larga, sem um fiozinho verde, e ajudou João a prender a barba de outro jeito, debaixo de um chapéu de palha de aba comprida.",
+      "hash": "51610504f4"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Só faltava um APELIDO novo para ninguém desconfiar!",
+      "fala": "Só faltava um apelido novo para ninguém desconfiar!",
+      "hash": "efa4fce467"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Grilo deu uma risadinha esperta: — Que tal Reinaldo da Folha?",
+      "fala": "Grilo deu uma risadinha esperta: Que tal Reinaldo da Folha?",
+      "hash": "5794dfe82b"
+    },
+    {
+      "id": "p8-s11",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "João caiu na gargalhada, batendo a mão no joelho: o Xerife era tão distraído que nem ia reparar no nome!",
+      "fala": "João caiu na gargalhada, batendo a mão no joelho: o Xerife era tão distraído que nem ia reparar no nome!",
+      "hash": "47c98a633b"
+    },
+    {
+      "id": "p8-s12",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Tudo pronto para a feira de jogos!",
+      "fala": "Tudo pronto para a feira de jogos!",
+      "hash": "5ad69bd76e"
+    },
+    {
+      "id": "p9-s0",
+      "pagina": 9,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 35. O Gigante na Feira de Jogos. Equilíbrio de Bastão na Praça",
+      "fala": "Capítulo 35. O Gigante na Feira de Jogos. Equilíbrio de Bastão na Praça",
+      "hash": "51b76b1eac"
+    },
+    {
+      "id": "p9-s1",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum!",
+      "fala": "Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum!",
+      "hash": "559d68d255"
+    },
+    {
+      "id": "p9-s2",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Homens e mulheres subiam num palco de madeira para o jogo de EQUILÍBRIO com BASTÃO.",
+      "fala": "Homens e mulheres subiam num palco de madeira para o jogo de equilíbrio com bastão.",
+      "hash": "adbc250122"
+    },
+    {
+      "id": "p9-s3",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Quem brilhava primeiro era uma ferreira forte e habilidosa, que vencia um adversário atrás do outro, sob muitas palmas!",
+      "fala": "Quem brilhava primeiro era uma ferreira forte e habilidosa, que vencia um adversário atrás do outro, sob muitas palmas!",
+      "hash": "4d6a2f2a26"
+    },
+    {
+      "id": "p9-s4",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Na final, subiu o gigante de túnica marrom e chapéu de palha.",
+      "fala": "Na final, subiu o gigante de túnica marrom e chapéu de palha.",
+      "hash": "94d1d07d41"
+    },
+    {
+      "id": "p9-s5",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Quando o juiz perguntou seu nome, João estufou o peito: — Pode me chamar de Reinaldo da Folha!",
+      "fala": "Quando o juiz perguntou seu nome, João estufou o peito: Pode me chamar de Reinaldo da Folha!",
+      "hash": "0ae1ce8ce2"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "No palanque, o Xerife era tão distraído que nem reparou no nome da Folha: só ficou encantado com a força dele!",
+      "fala": "No palanque, o Xerife era tão distraído que nem reparou no nome da Folha: só ficou encantado com a força dele!",
+      "hash": "bd8c45f431"
+    },
+    {
+      "id": "p9-s7",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Toc, tac, toc!",
+      "fala": "Toc, tac, toc!",
+      "hash": "30ed4999ae"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Os bastões se cruzavam num jogo limpo e animado.",
+      "fala": "Os bastões se cruzavam num jogo limpo e animado.",
+      "hash": "5cee39d659"
+    },
+    {
+      "id": "p9-s9",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Quando quase escorregou, João firmou os pés na tábua, girou o corpo num GIRO rápido de artista e saltou leve para o outro lado!",
+      "fala": "Quando quase escorregou, João firmou os pés na tábua, girou o corpo num giro rápido de artista e saltou leve para o outro lado!",
+      "hash": "303bb726b4"
+    },
+    {
+      "id": "p9-s10",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "A ferreira pisou na grama rindo e apertou a mão dele: — Que belo giro!",
+      "fala": "A ferreira pisou na grama rindo e apertou a mão dele: Que belo giro!",
+      "hash": "aadcc56c68"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Você venceu direitinho!",
+      "fala": "Você venceu direitinho!",
+      "hash": "20e9b46c27"
+    },
+    {
+      "id": "p9-s12",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "A praça explodiu em palmas!",
+      "fala": "A praça explodiu em palmas!",
+      "hash": "095d757cef"
+    },
+    {
+      "id": "p9-s13",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "O Xerife desceu todo bobo: — Contratado na hora, Reinaldo da Folha!",
+      "fala": "O Xerife desceu todo bobo: Contratado na hora, Reinaldo da Folha!",
+      "hash": "9f88889c15"
+    },
+    {
+      "id": "p9-s14",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Com você na minha porta, Robin Hood nunca chega perto do castelo!",
+      "fala": "Com você na minha porta, Robin Hood nunca chega perto do castelo!",
+      "hash": "644d1441c3"
+    },
+    {
+      "id": "p9-s15",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "João escondeu um sorrisinho debaixo da barba e seguiu o Xerife portão adentro.",
+      "fala": "João escondeu um sorrisinho debaixo da barba e seguiu o Xerife portão adentro.",
+      "hash": "4112567fbe"
+    },
+    {
+      "id": "p10-s0",
+      "pagina": 10,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 36. O Segredo no Salão. O Ponto Frágil do Xerife",
+      "fala": "Capítulo 36. O Segredo no Salão. O Ponto Frágil do Xerife",
+      "hash": "6b78ed0593"
+    },
+    {
+      "id": "p10-s1",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Nos primeiros dias no castelo, João Pequeno levou um susto.",
+      "fala": "Nos primeiros dias no castelo, João Pequeno levou um susto.",
+      "hash": "784db6701e"
+    },
+    {
+      "id": "p10-s2",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Enquanto as famílias contavam moedas na feira, a DESPENSA, o quartinho onde se guarda a comida, vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!",
+      "fala": "Enquanto as famílias contavam moedas na feira, a despensa, o quartinho onde se guarda a comida, vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!",
+      "hash": "a3c86279cf"
+    },
+    {
+      "id": "p10-s3",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Certa manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas.",
+      "fala": "Certa manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas.",
+      "hash": "23ffb72ccf"
+    },
+    {
+      "id": "p10-s4",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Ele desabafava nervoso com o MORDOMO, o chefe dos empregados, de nariz empinado, em quem ele confiava de olhos fechados.",
+      "fala": "Ele desabafava nervoso com o mordomo, o chefe dos empregados, de nariz empinado, em quem ele confiava de olhos fechados.",
+      "hash": "0857a2e5e1"
+    },
+    {
+      "id": "p10-s5",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "João ficou parado feito estátua e apurou bem os ouvidos.",
+      "fala": "João ficou parado feito estátua e apurou bem os ouvidos.",
+      "hash": "8617b6c5e8"
+    },
+    {
+      "id": "p10-s6",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido e perdi mesmo com a barreira, perco meu cargo na hora! — sussurrou o Xerife, apavorado.",
+      "fala": "Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido e perdi mesmo com a barreira, perco meu cargo na hora! sussurrou o Xerife, apavorado.",
+      "hash": "088d98c4ee"
+    },
+    {
+      "id": "p10-s7",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Ainda bem que o rei acreditou que o bando roubou!",
+      "fala": "Ainda bem que o rei acreditou que o bando roubou!",
+      "hash": "c8e8431ac5"
+    },
+    {
+      "id": "p10-s8",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Atrás da porta, os olhos de João brilharam como lanternas!",
+      "fala": "Atrás da porta, os olhos de João brilharam como lanternas!",
+      "hash": "d14be603cf"
+    },
+    {
+      "id": "p10-s9",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Ele tinha acabado de descobrir o maior SEGREDO do castelo: o ponto frágil do Xerife!",
+      "fala": "Ele tinha acabado de descobrir o maior segredo do castelo: o ponto frágil do Xerife!",
+      "hash": "bb29a4473b"
+    },
+    {
+      "id": "p10-s10",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar!",
+      "fala": "Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar!",
+      "hash": "c9ec7d6cf6"
+    },
+    {
+      "id": "p10-s11",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Precisava contar tudo a Robin o quanto antes!",
+      "fala": "Precisava contar tudo a Robin o quanto antes!",
+      "hash": "153144c7d1"
+    },
+    {
+      "id": "p11-s0",
+      "pagina": 11,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 37. Panelas, Farinha e Colher de Pau. Uma Música na Cozinha do Castelo",
+      "fala": "Capítulo 37. Panelas, Farinha e Colher de Pau. Uma Música na Cozinha do Castelo",
+      "hash": "65899bfe4f"
+    },
+    {
+      "id": "p11-s1",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Mais tarde, o Xerife saiu para vigiar a estrada e o mordomo pão-duro trancou a despensa, negando até pão dormido a quem trabalhava ali.",
+      "fala": "Mais tarde, o Xerife saiu para vigiar a estrada e o mordomo pão-duro trancou a despensa, negando até pão dormido a quem trabalhava ali.",
+      "hash": "09b1d02bbb"
+    },
+    {
+      "id": "p11-s2",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "João Pequeno desceu para a enorme COZINHA do castelo e encontrou Mestra Marta, a cozinheira-chefe, de braços fortes de quem amassa pão todo dia.",
+      "fala": "João Pequeno desceu para a enorme cozinha do castelo e encontrou Mestra Marta, a cozinheira-chefe, de braços fortes de quem amassa pão todo dia.",
+      "hash": "d8d5ecfef9"
+    },
+    {
+      "id": "p11-s3",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Mestra Marta não levava desaforo para casa!",
+      "fala": "Mestra Marta não levava desaforo para casa!",
+      "hash": "13a12059cf"
+    },
+    {
+      "id": "p11-s4",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Vendo o guarda grandalhão entrar sem bater, pensou que ele vinha mandar no serviço dela.",
+      "fala": "Vendo o guarda grandalhão entrar sem bater, pensou que ele vinha mandar no serviço dela.",
+      "hash": "2ea9af4867"
+    },
+    {
+      "id": "p11-s5",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Segurou uma COLHER de pau comprida feito remo e avisou bem firme: — Aqui dentro, quem manda nas receitas sou eu!",
+      "fala": "Segurou uma colher de pau comprida feito remo e avisou bem firme: Aqui dentro, quem manda nas receitas sou eu!",
+      "hash": "f4c90bc4ad"
+    },
+    {
+      "id": "p11-s6",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "João Pequeno achou graça daquela coragem e entrou na brincadeira num duelo de música, bem longe do fogão apagado!",
+      "fala": "João Pequeno achou graça daquela coragem e entrou na brincadeira num duelo de música, bem longe do fogão apagado!",
+      "hash": "6bd4e81ef6"
+    },
+    {
+      "id": "p11-s7",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Plim, clac, pum!",
+      "fala": "Plim, clac, pum!",
+      "hash": "6ae447240b"
+    },
+    {
+      "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Mestra Marta batia a colher numa tampa de PANELA, João respondia de leve com o bastão e os dois rodopiavam pela sala, até esbarrarem num saco aberto de farinha: puf!",
+      "fala": "Mestra Marta batia a colher numa tampa de panela, João respondia de leve com o bastão e os dois rodopiavam pela sala, até esbarrarem num saco aberto de farinha: puf!",
+      "hash": "b2e3a78b00"
+    },
+    {
+      "id": "p11-s9",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Uma nuvem branquinha cobriu os dois da cabeça aos pés!",
+      "fala": "Uma nuvem branquinha cobriu os dois da cabeça aos pés!",
+      "hash": "6d9e7272f1"
+    },
+    {
+      "id": "p11-s10",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Quando se olharam, de barba virada em neve e avental todo enfarinhado, caíram sentados no chão numa gargalhada tão gostosa que fez até as panelas penduradas balançarem!",
+      "fala": "Quando se olharam, de barba virada em neve e avental todo enfarinhado, caíram sentados no chão numa gargalhada tão gostosa que fez até as panelas penduradas balançarem!",
+      "hash": "f0065be37b"
+    },
+    {
+      "id": "p12-s0",
+      "pagina": 12,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 38. Cúmplices de Avental. Um Aperto de Mão Enfarinhado",
+      "fala": "Capítulo 38. Cúmplices de Avental. Um Aperto de Mão Enfarinhado",
+      "hash": "a7c4cb8bf2"
+    },
+    {
+      "id": "p12-s1",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Sacudindo a farinha da roupa entre risadas, João Pequeno sentiu uma grande CONFIANÇA em Mestra Marta.",
+      "fala": "Sacudindo a farinha da roupa entre risadas, João Pequeno sentiu uma grande confiança em Mestra Marta.",
+      "hash": "829a3313d2"
+    },
+    {
+      "id": "p12-s2",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Baixou a voz, espiou a porta e contou quem era de verdade: não era Reinaldo da Folha, e sim João Pequeno, do Bando Verde de Robin Hood!",
+      "fala": "Baixou a voz, espiou a porta e contou quem era de verdade: não era Reinaldo da Folha, e sim João Pequeno, do Bando Verde de Robin Hood!",
+      "hash": "0a659eee2a"
+    },
+    {
+      "id": "p12-s3",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Mestra Marta arregalou os olhos de espanto e abriu um sorrisão!",
+      "fala": "Mestra Marta arregalou os olhos de espanto e abriu um sorrisão!",
+      "hash": "d553c48513"
+    },
+    {
+      "id": "p12-s4",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "João contou da feira cara e do segredo da Flecha do Rei.",
+      "fala": "João contou da feira cara e do segredo da Flecha do Rei.",
+      "hash": "9bd6c42b7b"
+    },
+    {
+      "id": "p12-s5",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Ela bateu a colher na mesa: — Eu também não aguento ver tanta comida de impostos injustos estragando aqui enquanto as famílias passam aperto!",
+      "fala": "Ela bateu a colher na mesa: Eu também não aguento ver tanta comida de impostos injustos estragando aqui enquanto as famílias passam aperto!",
+      "hash": "9257920abe"
+    },
+    {
+      "id": "p12-s6",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Os dois fecharam o plano num aperto de mão enfarinhado: paf!",
+      "fala": "Os dois fecharam o plano num aperto de mão enfarinhado: paf!",
+      "hash": "fa6aef161e"
+    },
+    {
+      "id": "p12-s7",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Enquanto o Xerife vigiava a estrada e o mordomo pão-duro cochilava numa poltrona da sala, Mestra Marta puxou do bolso do avental uma CHAVE reserva da despensa, brilhando na luz da cozinha!",
+      "fala": "Enquanto o Xerife vigiava a estrada e o mordomo pão-duro cochilava numa poltrona da sala, Mestra Marta puxou do bolso do avental uma chave reserva da despensa, brilhando na luz da cozinha!",
+      "hash": "f12008cfeb"
+    },
+    {
+      "id": "p12-s8",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Só faltava avisar o bando lá fora!",
+      "fala": "Só faltava avisar o bando lá fora!",
+      "hash": "2499bb7121"
+    },
+    {
+      "id": "p12-s9",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "João rabiscou um RECADO curtinho num pedaço de papel e escorregou por baixo da portinha da horta dos fundos, onde Lady Mariana e Grilo vigiavam nos arbustos.",
+      "fala": "João rabiscou um recado curtinho num pedaço de papel e escorregou por baixo da portinha da horta dos fundos, onde Lady Mariana e Grilo vigiavam nos arbustos.",
+      "hash": "3a6ec9b713"
+    },
+    {
+      "id": "p12-s10",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Antes do pôr do sol, aquela comida toda ia mudar de endereço!",
+      "fala": "Antes do pôr do sol, aquela comida toda ia mudar de endereço!",
+      "hash": "8455afd5a0"
+    },
+    {
+      "id": "p13-s0",
+      "pagina": 13,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 39. O Banquete que Mudou de Endereço. Cestos por Cima do Muro",
+      "fala": "Capítulo 39. O Banquete que Mudou de Endereço. Cestos por Cima do Muro",
+      "hash": "a0c7b341d0"
+    },
+    {
+      "id": "p13-s1",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Na ponta dos pés, Mestra Marta destrancou a despensa: clac!",
+      "fala": "Na ponta dos pés, Mestra Marta destrancou a despensa: clac!",
+      "hash": "e86ff8b559"
+    },
+    {
+      "id": "p13-s2",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Ela e João Pequeno encheram cestos fundos com a comida de impostos injustos que sobrava ali: pães fresquinhos, queijos, frutas doces, um BOLO dourado e potes de MEL brilhante!",
+      "fala": "Ela e João Pequeno encheram cestos fundos com a comida de impostos injustos que sobrava ali: pães fresquinhos, queijos, frutas doces, um bolo dourado e potes de mel brilhante!",
+      "hash": "0f5b28013c"
+    },
+    {
+      "id": "p13-s3",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Do outro lado do muro baixinho da horta, Robin, Lady Mariana, Clara Escarlate e Grilo já esperavam sorrindo, avisados pelo recado!",
+      "fala": "Do outro lado do muro baixinho da horta, Robin, Lady Mariana, Clara Escarlate e Grilo já esperavam sorrindo, avisados pelo recado!",
+      "hash": "534bdd9d57"
+    },
+    {
+      "id": "p13-s4",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Os cestos passavam de mão em mão sem fazer barulho, enquanto lá dentro o mordomo roncava fundo na poltrona: rrronc, pfff!",
+      "fala": "Os cestos passavam de mão em mão sem fazer barulho, enquanto lá dentro o mordomo roncava fundo na poltrona: rrronc, pfff!",
+      "hash": "c024794826"
+    },
+    {
+      "id": "p13-s5",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Antes de sair, João Pequeno enxergou na mesa uma LISTA comprida, carimbada pelo Xerife, com todas as cobranças abusivas tiradas das famílias.",
+      "fala": "Antes de sair, João Pequeno enxergou na mesa uma lista comprida, carimbada pelo Xerife, com todas as cobranças abusivas tiradas das famílias.",
+      "hash": "580309d23e"
+    },
+    {
+      "id": "p13-s6",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Dobrou o papel com cuidado e guardou bem no bolso: era uma prova de verdade para mostrar ao rei um dia!",
+      "fala": "Dobrou o papel com cuidado e guardou bem no bolso: era uma prova de verdade para mostrar ao rei um dia!",
+      "hash": "3d9b701e14"
+    },
+    {
+      "id": "p13-s7",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "Mestra Marta pendurou o chapéu de serviço do castelo no gancho, ajeitou seu avental querido de cozinheira e deu adeus àquela cozinha injusta: — Aqui não fico nem mais um minuto!",
+      "fala": "Mestra Marta pendurou o chapéu de serviço do castelo no gancho, ajeitou seu avental querido de cozinheira e deu adeus àquela cozinha injusta: Aqui não fico nem mais um minuto!",
+      "hash": "5783a852be"
+    },
+    {
+      "id": "p13-s8",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "Com a ajuda de João, pulou o muro da horta e seguiu de vez com o bando para levar os cestos às famílias!",
+      "fala": "Com a ajuda de João, pulou o muro da horta e seguiu de vez com o bando para levar os cestos às famílias!",
+      "hash": "945962cd74"
+    },
+    {
+      "id": "p14-s0",
+      "pagina": 14,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 40. Verde com Avental de Cozinheira. Agora o Bando Tem Sete Amigos!",
+      "fala": "Capítulo 40. Verde com Avental de Cozinheira. Agora o Bando Tem Sete Amigos!",
+      "hash": "06738d54e7"
+    },
+    {
+      "id": "p14-s1",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Na manhã seguinte, famílias de Nortigão e da Vila do Moinho acordaram surpresas com uma CESTA farta na porta de casa, cheia de pães, queijos, frutas e mel!",
+      "fala": "Na manhã seguinte, famílias de Nortigão e da Vila do Moinho acordaram surpresas com uma cesta farta na porta de casa, cheia de pães, queijos, frutas e mel!",
+      "hash": "65694758de"
+    },
+    {
+      "id": "p14-s2",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Mães, pais, avós e crianças sorriam nas janelas, enquanto o cheirinho bom do café da manhã subia pelo ar.",
+      "fala": "Mães, pais, avós e crianças sorriam nas janelas, enquanto o cheirinho bom do café da manhã subia pelo ar.",
+      "hash": "4900e3af7d"
+    },
+    {
+      "id": "p14-s3",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Debaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta.",
+      "fala": "Debaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta.",
+      "hash": "3c1e497328"
+    },
+    {
+      "id": "p14-s4",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Ela vestiu a camisa e amarrou por cima o seu avental branco de cozinheira.",
+      "fala": "Ela vestiu a camisa e amarrou por cima o seu avental branco de cozinheira.",
+      "hash": "9d5963e700"
+    },
+    {
+      "id": "p14-s5",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Assim como Clara guardou o lenço vermelho curtinho, daquele avental ela não abria mão por nada!",
+      "fala": "Assim como Clara guardou o lenço vermelho curtinho, daquele avental ela não abria mão por nada!",
+      "hash": "8c335930dd"
+    },
+    {
+      "id": "p14-s6",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Mestre Tomé chegou do forno de barro com pão quentinho, já trocando segredos de receita com a nova amiga, rindo à toa!",
+      "fala": "Mestre Tomé chegou do forno de barro com pão quentinho, já trocando segredos de receita com a nova amiga, rindo à toa!",
+      "hash": "1a16e8c124"
+    },
+    {
+      "id": "p14-s7",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Os sete amigos bateram as canecas de madeira: tim, tim!",
+      "fala": "Os sete amigos bateram as canecas de madeira: tim, tim!",
+      "hash": "09924d0ed7"
+    },
+    {
+      "id": "p14-s8",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Era festa de AMIZADE: agora Mestra Marta fazia parte do BANDO Verde!",
+      "fala": "Era festa de amizade: agora Mestra Marta fazia parte do bando Verde!",
+      "hash": "5bdbaea11e"
+    },
+    {
+      "id": "p14-s9",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Quando a cantoria acalmou, João Pequeno ficou bem sério, puxou do bolso a lista carimbada do Xerife e pousou o papel na mesa de tronco: — Amigos, tenho uma descoberta enorme para contar!",
+      "fala": "Quando a cantoria acalmou, João Pequeno ficou bem sério, puxou do bolso a lista carimbada do Xerife e pousou o papel na mesa de tronco: Amigos, tenho uma descoberta enorme para contar!",
+      "hash": "372792c8cb"
+    },
+    {
+      "id": "p14-s10",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Eu ouvi o ponto frágil do Xerife lá dentro do castelo!",
+      "fala": "Eu ouvi o ponto frágil do Xerife lá dentro do castelo!",
+      "hash": "ac30f20fba"
+    },
+    {
+      "id": "p15-s0",
+      "pagina": 15,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 41. O Ponto Frágil e o Caminho das Provas. Quando a Verdade Precisa Ser Mostrada",
+      "fala": "Capítulo 41. O Ponto Frágil e o Caminho das Provas. Quando a Verdade Precisa Ser Mostrada",
+      "hash": "1ee21598e7"
+    },
+    {
+      "id": "p15-s1",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Ao redor da mesa de tronco, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo!",
+      "fala": "Ao redor da mesa de tronco, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo!",
+      "hash": "a50116b428"
+    },
+    {
+      "id": "p15-s2",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "O Xerife tinha pegado escondido e morria de medo de perder o cargo se o rei descobrisse.",
+      "fala": "O Xerife tinha pegado escondido e morria de medo de perder o cargo se o rei descobrisse.",
+      "hash": "05a41de2a1"
+    },
+    {
+      "id": "p15-s3",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Todos arregalaram os olhos: por isso ele inventou a mentira nos cartazes!",
+      "fala": "Todos arregalaram os olhos: por isso ele inventou a mentira nos cartazes!",
+      "hash": "d5e53f28f1"
+    },
+    {
+      "id": "p15-s4",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Clara Escarlate bateu palmas, com os olhos brilhando: quando trocaram a Flecha de Ouro por moedas para os cobertores, Mestra Helena, a ourives que trabalha com ouro, entregou um RECIBO assinado e guardou a flecha rara no cofre dela!",
+      "fala": "Clara Escarlate bateu palmas, com os olhos brilhando: quando trocaram a Flecha de Ouro por moedas para os cobertores, Mestra Helena, a ourives que trabalha com ouro, entregou um recibo assinado e guardou a flecha rara no cofre dela!",
+      "hash": "3b3ac6aae4"
+    },
+    {
+      "id": "p15-s5",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Lady Mariana colocou a lista de João ao lado do papel de Clara: — O rei não vai acreditar só na nossa palavra!",
+      "fala": "Lady Mariana colocou a lista de João ao lado do papel de Clara: O rei não vai acreditar só na nossa palavra!",
+      "hash": "2142a0fd88"
+    },
+    {
+      "id": "p15-s6",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Precisamos juntar provas e ouvir cada TESTEMUNHA, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, para mostrar a VERDADE ao rei!",
+      "fala": "Precisamos juntar provas e ouvir cada testemunha, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, para mostrar a verdade ao rei!",
+      "hash": "47182cc4fb"
+    },
+    {
+      "id": "p15-s7",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Grilo deu um pulo, todo animado: ouviu falar de um frade bem alegre perto do rio e de um músico que canta histórias nas feiras!",
+      "fala": "Grilo deu um pulo, todo animado: ouviu falar de um frade bem alegre perto do rio e de um músico que canta histórias nas feiras!",
+      "hash": "73aa31fc6d"
+    },
+    {
+      "id": "p15-s8",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Robin sorriu para os amigos, cheio de esperança: logo o Bando Verde ia espalhar a notícia verdadeira pelo reino inteiro!",
+      "fala": "Robin sorriu para os amigos, cheio de esperança: logo o Bando Verde ia espalhar a notícia verdadeira pelo reino inteiro!",
+      "hash": "47e9569959"
+    }
+  ],
+  "palavras": [
+    {
+      "slug": "feira",
+      "palavra": "FEIRA",
+      "silabas": "FEI • RA",
+      "fala": "fei... ra... feira!",
+      "hash": "1b17ad3010"
+    },
+    {
+      "slug": "cozinha",
+      "palavra": "COZINHA",
+      "silabas": "CO • ZI • NHA",
+      "fala": "co... zi... nha... cozinha!",
+      "hash": "625d9e9991"
+    },
+    {
+      "slug": "prova",
+      "palavra": "PROVA",
+      "silabas": "PRO • VA",
+      "fala": "pro... va... prova!",
+      "hash": "817e5fe5f5"
+    },
+    {
+      "slug": "mentira",
+      "palavra": "MENTIRA",
+      "silabas": "MEN • TI • RA",
+      "fala": "men... ti... ra... mentira!",
+      "hash": "182a9500d2"
+    },
+    {
+      "slug": "cartaz",
+      "palavra": "CARTAZ",
+      "silabas": "CAR • TAZ",
+      "fala": "car... taz... cartaz!",
+      "hash": "aecfdaffef"
+    },
+    {
+      "slug": "taxa",
+      "palavra": "TAXA",
+      "silabas": "TA • XA",
+      "fala": "ta... xa... taxa!",
+      "hash": "39a5ca91f2"
+    },
+    {
+      "slug": "preco",
+      "palavra": "PREÇO",
+      "silabas": "PRE • ÇO",
+      "fala": "pre... ço... preço!",
+      "hash": "d1d7325453"
+    },
+    {
+      "slug": "avental",
+      "palavra": "AVENTAL",
+      "silabas": "A • VEN • TAL",
+      "fala": "a... ven... tal... avental!",
+      "hash": "98dc80cc3f"
+    },
+    {
+      "slug": "carroca",
+      "palavra": "CARROÇA",
+      "silabas": "CAR • RO • ÇA",
+      "fala": "car... ro... ça... carroça!",
+      "hash": "b4b1df4102"
+    },
+    {
+      "slug": "presunto",
+      "palavra": "PRESUNTO",
+      "silabas": "PRE • SUN • TO",
+      "fala": "pre... sun... to... presunto!",
+      "hash": "e61c038982"
+    },
+    {
+      "slug": "balanca",
+      "palavra": "BALANÇA",
+      "silabas": "BA • LAN • ÇA",
+      "fala": "ba... lan... ça... balança!",
+      "hash": "59e8e08955"
+    },
+    {
+      "slug": "queijo",
+      "palavra": "QUEIJO",
+      "silabas": "QUEI • JO",
+      "fala": "quei... jo... queijo!",
+      "hash": "dfed1955c7"
+    },
+    {
+      "slug": "torta",
+      "palavra": "TORTA",
+      "silabas": "TOR • TA",
+      "fala": "tor... ta... torta!",
+      "hash": "7e4e998876"
+    },
+    {
+      "slug": "linguica",
+      "palavra": "LINGUIÇA",
+      "silabas": "LIN • GUI • ÇA",
+      "fala": "lin... gui... ça... linguiça!",
+      "hash": "8f7168d9c9"
+    },
+    {
+      "slug": "rebanho",
+      "palavra": "REBANHO",
+      "silabas": "RE • BA • NHO",
+      "fala": "re... ba... nho... rebanho!",
+      "hash": "e0fea972c0"
+    },
+    {
+      "slug": "ganancia",
+      "palavra": "GANÂNCIA",
+      "silabas": "GA • NÂN • CIA",
+      "fala": "ga... nân... cia... ganância!",
+      "hash": "a4567b1bdf"
+    },
+    {
+      "slug": "moedas",
+      "palavra": "MOEDAS",
+      "silabas": "MO • E • DAS",
+      "fala": "mo... e... das... moedas!",
+      "hash": "76566b9d47"
+    },
+    {
+      "slug": "clareira",
+      "palavra": "CLAREIRA",
+      "silabas": "CLA • REI • RA",
+      "fala": "cla... rei... ra... clareira!",
+      "hash": "a10b566960"
+    },
+    {
+      "slug": "cervo",
+      "palavra": "CERVO",
+      "silabas": "CER • VO",
+      "fala": "cer... vo... cervo!",
+      "hash": "137b49ce93"
+    },
+    {
+      "slug": "corneta",
+      "palavra": "CORNETA",
+      "silabas": "COR • NE • TA",
+      "fala": "cor... ne... ta... corneta!",
+      "hash": "13f6243527"
+    },
+    {
+      "slug": "sopa",
+      "palavra": "SOPA",
+      "silabas": "SO • PA",
+      "fala": "so... pa... sopa!",
+      "hash": "90b26e061f"
+    },
+    {
+      "slug": "conta",
+      "palavra": "CONTA",
+      "silabas": "CON • TA",
+      "fala": "con... ta... conta!",
+      "hash": "9196293e8d"
+    },
+    {
+      "slug": "justo",
+      "palavra": "JUSTO",
+      "silabas": "JUS • TO",
+      "fala": "jus... to... justo!",
+      "hash": "68f30cfc7e"
+    },
+    {
+      "slug": "castelo",
+      "palavra": "CASTELO",
+      "silabas": "CAS • TE • LO",
+      "fala": "cas... te... lo... castelo!",
+      "hash": "b18cb4e3e8"
+    },
+    {
+      "slug": "forca",
+      "palavra": "FORÇA",
+      "silabas": "FOR • ÇA",
+      "fala": "for... ça... força!",
+      "hash": "329cb7540a"
+    },
+    {
+      "slug": "apelido",
+      "palavra": "APELIDO",
+      "silabas": "A • PE • LI • DO",
+      "fala": "a... pe... li... do... apelido!",
+      "hash": "9903faf429"
+    },
+    {
+      "slug": "equilibrio",
+      "palavra": "EQUILÍBRIO",
+      "silabas": "E • QUI • LÍ • BRI • O",
+      "fala": "e... qui... lí... bri... o... equilíbrio!",
+      "hash": "902b8781a8"
+    },
+    {
+      "slug": "bastao",
+      "palavra": "BASTÃO",
+      "silabas": "BAS • TÃO",
+      "fala": "bas... tão... bastão!",
+      "hash": "54f067fb9f"
+    },
+    {
+      "slug": "giro",
+      "palavra": "GIRO",
+      "silabas": "GI • RO",
+      "fala": "gi... ro... giro!",
+      "hash": "123a72ab0b"
+    },
+    {
+      "slug": "despensa",
+      "palavra": "DESPENSA",
+      "silabas": "DES • PEN • SA",
+      "fala": "des... pen... sa... despensa!",
+      "hash": "1705c0faf0"
+    },
+    {
+      "slug": "mordomo",
+      "palavra": "MORDOMO",
+      "silabas": "MOR • DO • MO",
+      "fala": "mor... do... mo... mordomo!",
+      "hash": "50abe4cd35"
+    },
+    {
+      "slug": "segredo",
+      "palavra": "SEGREDO",
+      "silabas": "SE • GRE • DO",
+      "fala": "se... gre... do... segredo!",
+      "hash": "ce191bd159"
+    },
+    {
+      "slug": "colher",
+      "palavra": "COLHER",
+      "silabas": "CO • LHER",
+      "fala": "co... lher... colher!",
+      "hash": "2c48e1e03f"
+    },
+    {
+      "slug": "panela",
+      "palavra": "PANELA",
+      "silabas": "PA • NE • LA",
+      "fala": "pa... ne... la... panela!",
+      "hash": "b329f6c68a"
+    },
+    {
+      "slug": "confianca",
+      "palavra": "CONFIANÇA",
+      "silabas": "CON • FI • AN • ÇA",
+      "fala": "con... fi... an... ça... confiança!",
+      "hash": "e8078c8001"
+    },
+    {
+      "slug": "chave",
+      "palavra": "CHAVE",
+      "silabas": "CHA • VE",
+      "fala": "cha... ve... chave!",
+      "hash": "8aa296e4c1"
+    },
+    {
+      "slug": "recado",
+      "palavra": "RECADO",
+      "silabas": "RE • CA • DO",
+      "fala": "re... ca... do... recado!",
+      "hash": "f71177b794"
+    },
+    {
+      "slug": "bolo",
+      "palavra": "BOLO",
+      "silabas": "BO • LO",
+      "fala": "bo... lo... bolo!",
+      "hash": "3967b93551"
+    },
+    {
+      "slug": "mel",
+      "palavra": "MEL",
+      "silabas": "MEL",
+      "fala": "mel... mel!",
+      "hash": "92d35bb2c4"
+    },
+    {
+      "slug": "lista",
+      "palavra": "LISTA",
+      "silabas": "LIS • TA",
+      "fala": "lis... ta... lista!",
+      "hash": "668def667c"
+    },
+    {
+      "slug": "cesta",
+      "palavra": "CESTA",
+      "silabas": "CES • TA",
+      "fala": "ces... ta... cesta!",
+      "hash": "27691533b3"
+    },
+    {
+      "slug": "amizade",
+      "palavra": "AMIZADE",
+      "silabas": "A • MI • ZA • DE",
+      "fala": "a... mi... za... de... amizade!",
+      "hash": "ee9bc2b52d"
+    },
+    {
+      "slug": "bando",
+      "palavra": "BANDO",
+      "silabas": "BAN • DO",
+      "fala": "ban... do... bando!",
+      "hash": "e1e5fad10d"
+    },
+    {
+      "slug": "recibo",
+      "palavra": "RECIBO",
+      "silabas": "RE • CI • BO",
+      "fala": "re... ci... bo... recibo!",
+      "hash": "416b64f9a3"
+    },
+    {
+      "slug": "testemunha",
+      "palavra": "TESTEMUNHA",
+      "silabas": "TES • TE • MU • NHA",
+      "fala": "tes... te... mu... nha... testemunha!",
+      "hash": "83ac8dcfa5"
+    },
+    {
+      "slug": "verdade",
+      "palavra": "VERDADE",
+      "silabas": "VER • DA • DE",
+      "fala": "ver... da... de... verdade!",
+      "hash": "e383b7e1c2"
+    }
+  ],
+  "audioFalas": "robin-hood/audio/falas/<id>.mp3",
+  "falas": [
+    {
+      "id": "ajude-o-acougueiro-robin-a-atend-bb4a9e",
+      "tipo": "comando",
+      "chave": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "texto": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "fala": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "hash": "122a30c80d",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "queijo-fc4282",
+      "tipo": "cartao",
+      "chave": "queijo",
+      "texto": "queijo",
+      "fala": "queijo",
+      "hash": "1fe62678f9",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "torta-85f750",
+      "tipo": "cartao",
+      "chave": "torta",
+      "texto": "torta",
+      "fala": "torta",
+      "hash": "538b3de39f",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "linguica-0efeb6",
+      "tipo": "cartao",
+      "chave": "linguiça",
+      "texto": "linguiça",
+      "fala": "linguiça",
+      "hash": "49c15872cd",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "beijo-beijo-e-gostoso-na-bochech-246f2a",
+      "tipo": "pegadinha",
+      "chave": "Beijo? Beijo é gostoso na bochecha, mas não vai para a cesta da feira! Vamos escolher de novo!",
+      "texto": "Beijo? Beijo é gostoso na bochecha, mas não vai para a cesta da feira! Vamos escolher de novo!",
+      "fala": "Beijo? Beijo é gostoso na bochecha, mas não vai para a cesta da feira! Vamos escolher de novo!",
+      "hash": "4d3d2af538",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "porta-porta-fica-na-casa-e-nao-d-b6d2a2",
+      "tipo": "pegadinha",
+      "chave": "Porta? Porta fica na casa e não dá para comer no almoço! Vamos tentar de novo!",
+      "texto": "Porta? Porta fica na casa e não dá para comer no almoço! Vamos tentar de novo!",
+      "fala": "Porta? Porta fica na casa e não dá para comer no almoço! Vamos tentar de novo!",
+      "hash": "84e6d3e9d0",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "preguica-preguica-so-da-vontade-098005",
+      "tipo": "pegadinha",
+      "chave": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
+      "texto": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
+      "fala": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
+      "hash": "d7f99471f4",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "ajude-joao-pequeno-a-vencer-o-jo-49711c",
+      "tipo": "comando",
+      "chave": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
+      "texto": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
+      "fala": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
+      "hash": "576681f11c",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "firma-9841bf",
+      "tipo": "cartao",
+      "chave": "firma",
+      "texto": "firma",
+      "fala": "firma",
+      "hash": "f8dc429950",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "gira-0a6e47",
+      "tipo": "cartao",
+      "chave": "gira",
+      "texto": "gira",
+      "fala": "gira",
+      "hash": "19e7dfb028",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "salta-6653fb",
+      "tipo": "cartao",
+      "chave": "salta",
+      "texto": "salta",
+      "fala": "salta",
+      "hash": "f5ba1e531e",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "ajude-joao-pequeno-e-mestra-mart-1a2554",
+      "tipo": "comando",
+      "chave": "Ajude João Pequeno e Mestra Marta a passar os itens certos pelo muro da horta! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "texto": "Ajude João Pequeno e Mestra Marta a passar os itens certos pelo muro da horta! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "fala": "Ajude João Pequeno e Mestra Marta a passar os itens certos pelo muro da horta! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "hash": "c897f50614",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "bolo-214189",
+      "tipo": "cartao",
+      "chave": "bolo",
+      "texto": "bolo",
+      "fala": "bolo",
+      "hash": "951d85cdd4",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "mel-2f629c",
+      "tipo": "cartao",
+      "chave": "mel",
+      "texto": "mel",
+      "fala": "mel",
+      "hash": "f24b120f8d",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "lista-22d01c",
+      "tipo": "cartao",
+      "chave": "lista",
+      "texto": "lista",
+      "fala": "lista",
+      "hash": "84c757c48e",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "rolo-rolo-de-massa-nao-e-comida-0f1dd9",
+      "tipo": "pegadinha",
+      "chave": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
+      "texto": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
+      "fala": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
+      "hash": "26af1bc11c",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "anel-anel-vai-no-dedo-e-nao-adoc-13e46b",
+      "tipo": "pegadinha",
+      "chave": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
+      "texto": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
+      "fala": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
+      "hash": "8936b4fa86",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "fita-fita-e-da-oficina-da-clara-bababd",
+      "tipo": "pegadinha",
+      "chave": "Fita? Fita é da oficina da Clara, e aqui precisamos do papel das cobranças do Xerife! Vamos escolher a palavra certa!",
+      "texto": "Fita? Fita é da oficina da Clara, e aqui precisamos do papel das cobranças do Xerife! Vamos escolher a palavra certa!",
+      "fala": "Fita? Fita é da oficina da Clara, e aqui precisamos do papel das cobranças do Xerife! Vamos escolher a palavra certa!",
+      "hash": "e2f8fe0118",
+      "paginas": [
+        13
+      ]
+    }
+  ]
+}
