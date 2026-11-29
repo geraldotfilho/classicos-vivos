@@ -19,7 +19,7 @@ Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Go
 | `@ilustrador-hydrogen` | `gemini-4-hydrogen-medium` | Prompts de ilustração (nativo gratuito ou lista `tools/arte/<obra>-parte-N.mjs` para Batch API) e conferência de continuidade visual | `tools/arte/*.mjs` |
 | `@diretor-animacao` | `gemini-4-neon-medium` *(subir para `gemini-4-neon-high` só em cena panorâmica/canvas complexa)* | Animações locais (`<style>` / `<canvas>` / `RH2Camera`), sincronização com narração (`narracaoEtapas`, `narracaoAcoes`, `minutagem.json`) e teste visual em tablet | Blocos locais de animação em `parte-N.html` (quando autorizado pelo coordenador) |
 | `@diretor-vozes` | `gemini-4-hydrogen-medium` | Escolha de elenco de vozes (audição HTML com 2–3 opções para novos principais; escolha autônoma com contraste vocal para temporários) e `roteiro.json` | `elenco.json`, `roteiro.json`, HTML de audição |
-| `@produtor-narracao` | `gemini-4-hydrogen-low` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
+| `@produtor-narracao` | `gemini-4-hydrogen-medium` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
 
 **Regra de time enxuto**: não crie os 7 agentes de uma vez no início da sessão. Traga cada papel **quando a fase dele começar** (Fase 0–2: escritor, revisor, diversidade; Fase 4: ilustrador, diretor de animação; Fase 6: diretor de vozes, produtor de narração).
 
