@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-0f937b565bb1';
+const CACHE = 'classicos-vivos-49f2916cb2c5';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -29,7 +29,7 @@ const FILES = [
     ],
     [
         "./assets/css/livro.css",
-        "4694ee0e"
+        "98f8ccf5"
     ],
     [
         "./assets/css/tailwind.css",
@@ -89,7 +89,7 @@ const FILES = [
     ],
     [
         "./assets/js/acervo.js",
-        "cddee5b0"
+        "4e305d04"
     ],
     [
         "./assets/js/colaboracao.js",
@@ -105,19 +105,19 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "348991a0"
+        "82808387"
     ],
     [
         "./assets/js/livro.js",
-        "a144460e"
+        "1d42a0e3"
     ],
     [
         "./assets/js/offline-manager.js",
-        "12614c94"
+        "4a9ce921"
     ],
     [
         "./assets/js/texto.js",
-        "22c51c30"
+        "100d562c"
     ],
     [
         "./dom-quixote/desafios/parte-1.js",
@@ -1109,7 +1109,7 @@ const FILES = [
     ],
     [
         "./index.html",
-        "c27c760f"
+        "b4973b9e"
     ],
     [
         "./manifest.webmanifest",
@@ -1389,19 +1389,19 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-3/p14-real.webp",
-        "2cf481c7"
+        "66e1f309"
     ],
     [
         "./robin-hood/imagens/parte-3/p14-stage-1.webp",
-        "8ce1572f"
+        "552d129c"
     ],
     [
         "./robin-hood/imagens/parte-3/p14-stage-2.webp",
-        "79066d7e"
+        "1c3a1bf9"
     ],
     [
         "./robin-hood/imagens/parte-3/p14-stage-3.webp",
-        "4c507a28"
+        "9c133646"
     ],
     [
         "./robin-hood/imagens/parte-3/p15-real.webp",
@@ -1440,8 +1440,16 @@ const FILES = [
         "bf94c9cb"
     ],
     [
-        "./robin-hood/imagens/parte-3/p6-real.webp",
-        "845ef40a"
+        "./robin-hood/imagens/parte-3/p6-antes.webp",
+        "449a776b"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p6-bando.webp",
+        "7c6d8fa7"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p6-queixo.webp",
+        "4dde99b5"
     ],
     [
         "./robin-hood/imagens/parte-3/p7-real.webp",
@@ -1449,7 +1457,23 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-3/p8-real.webp",
-        "a40e2d7c"
+        "5f7a00db"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p8-stage-1.webp",
+        "0d65fcbf"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p8-stage-2.webp",
+        "79c8a371"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p8-stage-3.webp",
+        "c7004adf"
+    ],
+    [
+        "./robin-hood/imagens/parte-3/p8-stage-4.webp",
+        "a5b3b656"
     ],
     [
         "./robin-hood/imagens/parte-3/p9-real.webp",
@@ -1473,15 +1497,15 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-2.html",
-        "9823575a"
+        "f5eaca30"
     ],
     [
         "./robin-hood/parte-3.html",
-        "a2dc5e9f"
+        "22457957"
     ],
     [
         "./sobre.html",
-        "275a85b5"
+        "75649c29"
     ]
 ];
 

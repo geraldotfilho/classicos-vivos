@@ -15,7 +15,7 @@
 //   npm run gravar:narracao -- --voz narracao --parte 1 --ids p2-s5     # regravar frases específicas
 //   npm run gravar:narracao -- --voz narracao --amostra                 # amostra.mp3 do painel "Voz"
 //   npm run gravar:narracao -- --voz palavras --parte 1                  # palavras-chave (sílabas)
-//   npm run gravar:narracao -- --voz falas --parte 1,2,3                 # falas das atividades (comandos 🎮, cartões, pegadinhas, contagens)
+//   npm run gravar:narracao -- --voz falas --parte 1,2,3                 # falas das atividades (comandos 🎮, cartões, pegadinhas, contagens, dicas do 'completar')
 //       # em falas<-idioma>/<id>.mp3 + indice.json { frases: {id: hash}, textos: {texto: id} }; grupos de até --agrupar itens
 //   ... --seco                                                            # mostra o que faria, sem chamar a API
 //   ... --forcar                                                          # regrava mesmo com o hash igual
@@ -76,7 +76,7 @@ const ESTILO_FALAS = {
     silaba: 'literacy teacher saying each syllable once, clearly, as one short spoken sound; never spell it letter by letter',
     letra: 'literacy teacher saying the NAME of each letter of the alphabet once, clearly and warmly'
 };
-const GRUPO_FALA = { comando: 'comando', pegadinha: 'brincadeira', contagem: 'brincadeira', cartao: 'cartao', silaba: 'silaba', letra: 'letra' };
+const GRUPO_FALA = { comando: 'comando', pegadinha: 'brincadeira', contagem: 'brincadeira', dica: 'brincadeira', cartao: 'cartao', silaba: 'silaba', letra: 'letra' };
 
 // Elenco: quem fala nas frases com diálogo (roteiro em <livro>/audio/narracao/parte-N/roteiro.json).
 // Vozes da biblioteca pt-BR (docs/narracao/VOZES-PT-BR.md), escolhidas pelo Claude a pedido do humano (2026-10-24).

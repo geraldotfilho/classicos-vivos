@@ -106,7 +106,7 @@ const IDIOMAS = {
             previa: '(prévia: só algumas páginas)', emProducao: '(em produção para esta parte)',
             amostraDe: (nome) => `Ouvir amostra de ${nome}`, amostra: 'Olá! Eu vou ler esta história com você.',
             atividadeRotulo: 'Atividade', ouvirInstrucao: 'Ouvir instrução da atividade', atividadeOpcional: 'Atividade opcional',
-            lenteTrancada: '🔒 Termine a atividade para abrir a Imaginação!', pedidoRotulo: 'Pedido:',
+            lenteTrancada: '🔒 Termine a atividade para abrir a Imaginação!', pedidoRotulo: 'Pedido:', letraRotulo: (l) => `Letra ${l}`,
             ouvindoHistoria: '🎧 Ouvindo a história…', verCena: (p) => `Toque para ver a cena: ${p}`,
             // Modo Desafio (segunda camada, docs/DESAFIOS.md)
             nivelLigar: 'Ligar o modo Desafio (para quem já lê sozinho)', nivelDesligar: 'Desligar o modo Desafio',
@@ -158,7 +158,7 @@ const IDIOMAS = {
             previa: '(preview: only some pages)', emProducao: '(in production for this part)',
             amostraDe: (nome) => `Hear a sample of ${nome}`, amostra: 'Hello! I am going to read this story with you.',
             atividadeRotulo: 'Activity', ouvirInstrucao: 'Listen to activity instructions', atividadeOpcional: 'Optional activity',
-            lenteTrancada: '🔒 Finish the activity to open the Imagination!', pedidoRotulo: 'Wants:',
+            lenteTrancada: '🔒 Finish the activity to open the Imagination!', pedidoRotulo: 'Wants:', letraRotulo: (l) => `Letter ${l}`,
             ouvindoHistoria: '🎧 Listening to the story…', verCena: (p) => `Tap to see it happen: ${p}`,
             nivelLigar: 'Turn on Challenge mode (for children who already read on their own)', nivelDesligar: 'Turn off Challenge mode',
             desafioLigado: '🧩 Challenge mode is on! Look for the purple box at the end of the text.',
@@ -209,7 +209,7 @@ const IDIOMAS = {
             previa: '(aperçu : quelques pages)', emProducao: '(en préparation pour cette partie)',
             amostraDe: (nome) => `Écouter un extrait de ${nome}`, amostra: 'Bonjour ! Je vais lire cette histoire avec toi.',
             atividadeRotulo: 'Activité', ouvirInstrucao: "Écouter l'instruction de l'activité", atividadeOpcional: 'Activité facultative',
-            lenteTrancada: '🔒 Termine l’activité pour ouvrir l’Imagination !', pedidoRotulo: 'Demande :',
+            lenteTrancada: '🔒 Termine l’activité pour ouvrir l’Imagination !', pedidoRotulo: 'Demande :', letraRotulo: (l) => `Lettre ${l}`,
             ouvindoHistoria: '🎧 On écoute l’histoire…', verCena: (p) => `Touche pour voir la scène : ${p}`,
             nivelLigar: 'Activer le mode Défi (pour ceux qui lisent déjà seuls)', nivelDesligar: 'Désactiver le mode Défi',
             desafioLigado: '🧩 Mode Défi activé ! Cherche le cadre violet à la fin du texte.',
@@ -260,7 +260,7 @@ const IDIOMAS = {
             previa: '(avance: solo algunas páginas)', emProducao: '(en producción para esta parte)',
             amostraDe: (nome) => `Oír una muestra de ${nome}`, amostra: '¡Hola! Voy a leer esta historia contigo.',
             atividadeRotulo: 'Actividad', ouvirInstrucao: 'Escuchar la instrucción de la actividad', atividadeOpcional: 'Actividad opcional',
-            lenteTrancada: '🔒 ¡Termina la actividad para abrir la Imaginación!', pedidoRotulo: 'Pide:',
+            lenteTrancada: '🔒 ¡Termina la actividad para abrir la Imaginación!', pedidoRotulo: 'Pide:', letraRotulo: (l) => `Letra ${l}`,
             ouvindoHistoria: '🎧 Escuchando la historia…', verCena: (p) => `Toca para ver la escena: ${p}`,
             nivelLigar: 'Activar el modo Desafío (para quien ya lee solo)', nivelDesligar: 'Desactivar el modo Desafío',
             desafioLigado: '🧩 ¡Modo Desafío activado! Busca el recuadro morado al final del texto.',
@@ -411,6 +411,10 @@ function montarCamadas(i, cena) {
 function montarCartoes(i) {
     const c = cartoesDe(i);
     if (!c || !c.itens || !c.itens.length) return '';
+    // Completar a letra que falta: a faixa com a palavra da vez e a bandeja das letras são montadas por mostrarCompletar
+    if (c.tipo === 'completar') {
+        return `<div id="completar-${i}" class="faixa-completar" aria-live="polite"></div><div id="letras-${i}" class="letras-completar z-20"></div>`;
+    }
     // Uma fileira só sempre que couber (até 5 cartões); mais que isso, duas fileiras
     const n = c.itens.length;
     const cols = GRID_COLS[c.colunas || (n <= 5 ? n : Math.min(Math.ceil(n / 2), 6))];
@@ -908,9 +912,14 @@ const falasAquecidas = new Set();
 function aquecerFalas(i) {
     if (!LIVRO.paginas[i] || !vozesGravadas().some(gravadaDisponivel)) return;
     indiceFalas().pronto.then(() => {
-        Texto.falasDaAtividade(LIVRO.paginas[i], cartoesDe(i), t, IDIOMAS[idioma].lang).forEach(f => {
+        Texto.falasDaAtividade(paginaNoIdioma(i), cartoesDe(i), t, IDIOMAS[idioma].lang).forEach(f => {
             const src = urlFala(f.chave);
             if (src && !falasAquecidas.has(src)) { falasAquecidas.add(src); fetch(src).catch(() => falasAquecidas.delete(src)); }
+        });
+        // Completar a letra: as palavras completas ficam em palavras/<slug>.mp3, como as palavras-chave
+        Texto.palavrasDoCompletar(paginaNoIdioma(i), cartoesDe(i), t).forEach(p => {
+            const src = urlPalavra(p.slug);
+            if (!falasAquecidas.has(src)) { falasAquecidas.add(src); fetch(src).catch(() => falasAquecidas.delete(src)); }
         });
     });
 }
@@ -1751,6 +1760,7 @@ function passosDaAtividade(i) {
     if (c.tipo === 'pedido') return c.pedidos || null;
     if (c.tipo === 'contagem') return c.sequencia || null;
     if (c.tipo === 'ordem' || c.tipo === 'progressivo') return c.ordem || null;
+    if (c.tipo === 'completar') return Texto.ordemDoCompletar(c);
     return null;
 }
 
@@ -1773,6 +1783,8 @@ function temSequenciaNarrada(i) {
     const passos = passosDaAtividade(i);
     if (cena.narracaoEtapas === false || !passos || !passos.length) return false;
     if (Array.isArray(cena.narracaoEtapas)) return true;
+    // Completar a letra: a graça é a criança completar; a narração só conduz as gravuras se a página pedir (lista)
+    if (cartoesDe(i).tipo === 'completar') return false;
     const srcs = new Set();
     for (let n = 0; n <= passos.length; n++) srcs.add(realSceneFor(i, estadoSimulado(i, n)).src);
     return srcs.size >= 3;
@@ -2438,6 +2450,7 @@ function atividadeConcluida(i) {
         case 'ordem': return st.usados.size >= c.ordem.length;
         case 'contagem': return st.usados.size >= c.sequencia.length;
         case 'pedido': return st.usados.size >= c.pedidos.length;
+        case 'completar': return st.usados.size >= Texto.ordemDoCompletar(c).length;
         default: return todosUsados(i);
     }
 }
@@ -2647,6 +2660,9 @@ function triggerCardInteraction(card, coords) {
             break;
         case 'pedido':
             handlePedido(i, card, coords);
+            break;
+        case 'completar':
+            handleCompletar(i, card, coords);
             break;
         case 'variante': {
             // Itens independentes, em qualquer ordem: a cena mostra a variante do último item
@@ -2926,6 +2942,187 @@ function mostrarPedido(pageIdx) {
         return `<span class="pedido-figura ${estado}">${arte}</span>`;
     }).join('');
     faixa.innerHTML = `<span class="pedido-rotulo">${escapeHtml(t(c.rotulo) || ui('pedidoRotulo'))}</span>${figuras}`;
+}
+
+/* ---- Completar a letra que falta (tipo 'completar', Issue #87): ex.: vestir o disfarce de João Pequeno ----
+   A faixa mostra a palavra da vez com uma lacuna (T Ú _ I C A) e a bandeja, as letras de `opcoes`. Acerto: a letra voa
+   para a lacuna, a voz lê a palavra (sílabas e palavra inteira) e a gravura avança (realCena com st.usados.size);
+   depois de uma pausa, vem a próxima palavra. Erro: dica falada que monta a palavra com a letra errada, sem castigo;
+   depois de 2 erros na mesma palavra, a lacuna mostra a letra certa bem de leve. As regras do texto
+   (lacuna, opções, sílabas, dicas) ficam em assets/js/texto.js, as mesmas da exportação das falas. */
+const PAUSA_COMPLETAR = 2600;   // ms entre o acerto e a próxima palavra (a voz termina de ler a palavra)
+
+/* Embaralhamento estável (o mesmo a cada abertura): pela "impressão" do id da palavra + letra */
+function impressao(s) {
+    let h = 2166136261;
+    for (const ch of s) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+}
+function opcoesNaBandeja(item) {
+    return Texto.opcoesDoCompletar(item).map(o => ({ o, h: impressao(`${item.id}|${o}`) })).sort((a, b) => a.h - b.h).map(x => x.o);
+}
+
+function figuraDoItem(item) {
+    return item.figura
+        ? `<img src="${escapeHtml(img(item.figura))}" alt="" draggable="false">`
+        : `<span aria-hidden="true">${item.emoji || '❓'}</span>`;
+}
+
+function mostrarCompletar(pageIdx) {
+    const c = cartoesDe(pageIdx);
+    const faixa = document.getElementById(`completar-${pageIdx}`);
+    const bandeja = document.getElementById(`letras-${pageIdx}`);
+    if (!c || !faixa || !bandeja) return;
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDoCompletar(c);
+    const daVez = ordem[st.usados.size];
+    const rotulo = c.rotulo ? `<span class="pedido-rotulo">${escapeHtml(t(c.rotulo))}</span>` : '';
+
+    if (!daVez) {
+        // Fantasia completa: as palavras inteiras, uma ao lado da outra
+        faixa.innerHTML = `${rotulo ? `<div class="completar-topo">${rotulo}</div>` : ''}<div class="completar-prontas">${ordem.map(id => {
+            const item = itemDe(pageIdx, id) || {};
+            return `<span class="completar-pronta"><span class="completar-pronta-fig">${figuraDoItem(item)}</span>${escapeHtml(t(item.palavra))}</span>`;
+        }).join('')}</div>`;
+        faixa.classList.add('completar-fim');
+        bandeja.replaceChildren();
+        return;
+    }
+    faixa.classList.remove('completar-fim');
+
+    const passos = ordem.map(id => {
+        const estado = st.usados.has(id) ? 'pedido-servido' : id === daVez ? 'pedido-agora' : 'pedido-depois';
+        return `<span class="pedido-figura completar-passo ${estado}">${figuraDoItem(itemDe(pageIdx, id) || {})}</span>`;
+    }).join('');
+    const item = itemDe(pageIdx, daVez);
+    const { letras, ini, fim, falta } = Texto.lacunaDoCompletar(item, t);
+    const dica = ((st.erros || {})[daVez] || 0) >= 2 ? ' lacuna-dica' : '';
+    const caixa = (l) => `<span class="letra-caixa">${escapeHtml(l)}</span>`;
+    const caixas = letras.slice(0, ini).map(caixa).join('')
+        + `<span class="letra-caixa letra-lacuna${dica}" data-dica="${escapeHtml(falta)}" style="--n:${fim - ini}"></span>`
+        + letras.slice(fim).map(caixa).join('');
+    const legivel = [...letras.slice(0, ini), '_', ...letras.slice(fim)].join(' ');
+    faixa.innerHTML = `<div class="completar-topo">${rotulo}<span class="completar-passos" aria-hidden="true">${passos}</span></div>
+        <div class="completar-palavra" role="img" aria-label="${escapeHtml(legivel)}">
+            <span class="completar-figura" aria-hidden="true">${figuraDoItem(item)}</span>
+            <span class="completar-letras" aria-hidden="true">${caixas}</span>
+        </div>`;
+
+    bandeja.innerHTML = opcoesNaBandeja(item).map(o => `
+        <div class="draggable-card carta-letra" data-drop-target="drop-zone-${pageIdx}" data-id="${escapeHtml(item.id)}"
+             data-letra="${escapeHtml(o)}" data-word="${escapeHtml(o)}" data-emoji="${escapeHtml(item.emoji || '✨')}"
+             role="button" aria-label="${escapeHtml(ui('letraRotulo', o))}">${escapeHtml(o)}</div>`).join('');
+    initDraggableCards(bandeja);
+}
+
+/* A letra certa voa do cartão até a lacuna (sem voo com prefers-reduced-motion) */
+function voarLetra(card, alvo) {
+    if (!card || !alvo || semAnimacao() || !document.body.animate) return Promise.resolve();
+    const de = card.getBoundingClientRect();
+    const para = alvo.getBoundingClientRect();
+    const voo = document.createElement('div');
+    voo.className = 'letra-voando';
+    voo.textContent = card.dataset.letra;
+    Object.assign(voo.style, { left: `${de.left}px`, top: `${de.top}px`, width: `${de.width}px`, height: `${de.height}px` });
+    document.body.appendChild(voo);
+    const dx = para.left + para.width / 2 - (de.left + de.width / 2);
+    const dy = para.top + para.height / 2 - (de.top + de.height / 2);
+    const escala = Math.max(0.5, Math.min(1.2, para.height / Math.max(1, de.height)));
+    const anim = voo.animate([
+        { transform: 'translate(0, 0) scale(1) rotate(0deg)' },
+        { transform: `translate(${dx * 0.5}px, ${dy * 0.5 - 40}px) scale(1.15) rotate(-8deg)`, offset: 0.55 },
+        { transform: `translate(${dx}px, ${dy}px) scale(${escala}) rotate(0deg)` }
+    ], { duration: 520, easing: 'cubic-bezier(0.45, 0, 0.25, 1)', fill: 'forwards' });
+    return new Promise(resolve => {
+        const fim = () => { voo.remove(); resolve(); };
+        anim.onfinish = fim;
+        anim.oncancel = fim;
+        setTimeout(fim, 900);   // garantia (aba em segundo plano)
+    });
+}
+
+/* No acerto: a palavra completa, com sílabas pausadas e a palavra inteira. Tenta a gravação de palavras/<slug>.mp3
+   (as palavras do 'completar' são exportadas junto das palavras-chave) e, sem ela, falar() (voz do aparelho) */
+function falarPalavraCompleta(pageIdx, item) {
+    const texto = Texto.falaDaPalavraCompleta(item, t, IDIOMAS[idioma].lang, paginaNoIdioma(pageIdx).texto);
+    const silabas = Texto.silabasDoCompletar(item, t, paginaNoIdioma(pageIdx).texto);
+    if (!silabas || !vozesGravadas().some(gravadaDisponivel)) {
+        falar(texto);
+        return;
+    }
+    if (isReadingPage) stopReadingPage();
+    else calarTudo();
+    tocarGravacao(urlPalavra(Texto.slug(String(t(item.palavra))))).catch(() => falar(texto));
+}
+
+function handleCompletar(pageIdx, card, coords) {
+    const c = cartoesDe(pageIdx);
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDoCompletar(c);
+    const id = ordem[st.usados.size];
+    // Entre um acerto e a próxima palavra, os toques esperam; cartão de outra palavra (já trocada) não vale
+    if (!id || st.encaixando || card.dataset.id !== id) return;
+    const item = itemDe(pageIdx, id);
+    const letra = card.dataset.letra;
+    const lacuna = document.querySelector(`#completar-${pageIdx} .letra-lacuna`);
+    const lang = IDIOMAS[idioma].lang;
+    st.erros = st.erros || {};
+    clearTimeout(st.tempoErro);
+
+    if (!Texto.letraCerta(item, letra, t)) {
+        // Sem castigo: a letra balança e volta, a palavra aparece com ela um instante e a voz ajuda a ouvir a diferença
+        st.erros[id] = (st.erros[id] || 0) + 1;
+        playSound('hint');
+        nudge(card);
+        if (lacuna) {
+            lacuna.textContent = letra;
+            lacuna.classList.remove('lacuna-errada');
+            void lacuna.offsetWidth;
+            lacuna.classList.add('lacuna-errada');
+            st.tempoErro = setTimeout(() => {
+                if (lacuna.classList.contains('lacuna-cheia')) return;
+                lacuna.textContent = '';
+                lacuna.classList.remove('lacuna-errada');
+                if (st.erros[id] >= 2) lacuna.classList.add('lacuna-dica');   // não deixa a criança presa
+            }, 1300);
+        }
+        falar(Texto.dicaDoCompletar(item, letra, t, lang, paginaNoIdioma(pageIdx).texto));
+        return;
+    }
+
+    st.encaixando = true;
+    st.usados.add(id);
+    st.ultimo = id;
+    completeCard(card, coords);
+    document.querySelectorAll(`#letras-${pageIdx} .carta-letra`).forEach(outra => { if (outra !== card) outra.classList.add('card-waiting'); });
+    voarLetra(card, lacuna).then(() => {
+        if (!lacuna || pageState[pageIdx] !== st) return;
+        lacuna.textContent = Texto.lacunaDoCompletar(item, t).falta;
+        lacuna.classList.remove('lacuna-errada', 'lacuna-dica');
+        lacuna.classList.add('lacuna-cheia');
+        const palavra = lacuna.closest('.completar-palavra');
+        if (palavra) {
+            palavra.classList.add('palavra-completa');
+            palavra.setAttribute('aria-label', String(t(item.palavra)));
+        }
+    });
+    falarPalavraCompleta(pageIdx, item);
+    lensImaginationState[pageIdx] = false;
+    const terminou = st.usados.size === ordem.length;
+    if (terminou) {
+        st.completo = true;
+        setTimeout(() => playSound('fanfare'), 600);
+        renderScene(pageIdx).then(() => inviteImagination(pageIdx));
+    } else {
+        playSound('wordPop');
+        renderScene(pageIdx);
+    }
+    // A próxima palavra (ou, no fim, as palavras completas) depois de a criança ver e ouvir esta
+    setTimeout(() => {
+        if (pageState[pageIdx] !== st) return;   // a página recomeçou no meio da pausa
+        st.encaixando = false;
+        mostrarCompletar(pageIdx);
+    }, terminou ? 1800 : PAUSA_COMPLETAR);
 }
 
 /* =====================================================================
@@ -3492,6 +3689,7 @@ function reiniciarPagina(i, opcoes = {}) {
     if (c && c.tipo === 'progressivo') updateProgressHints(i);
     if (c && c.tipo === 'ordem') escreverNaFaixa(i);
     if (c && c.tipo === 'pedido') mostrarPedido(i);
+    if (c && c.tipo === 'completar') mostrarCompletar(i);
     const cenaR = cenaDe(i);
     if (cenaR && typeof cenaR.aoReiniciar === 'function') cenaR.aoReiniciar(apiDaPagina(i));   // ex.: a flecha volta para o arco
     renderScene(i);
@@ -3642,6 +3840,8 @@ function traduzirCartoes(i) {
     const c = cartoesDe(i);
     const area = document.getElementById(`cartoes-${i}`);
     if (!c || !area) return;
+    // Completar: a faixa e as letras são refeitas no idioma atual (uma tradução pode trazer as suas palavras e letras)
+    if (c.tipo === 'completar') { mostrarCompletar(i); return; }
     const ids = Array.from(area.querySelectorAll('.draggable-card')).map(card => card.dataset.id).sort().join('|');
     if (ids !== c.itens.map(item => item.id).sort().join('|')) {
         pageState[i] = { usados: new Set(), ultimo: null };
@@ -4217,6 +4417,7 @@ function iniciarLivro() {
         const c = cartoesDe(i);
         if (c && c.tipo === 'progressivo') updateProgressHints(i);
         if (c && c.tipo === 'pedido') mostrarPedido(i);
+        if (c && c.tipo === 'completar') mostrarCompletar(i);
         renderCamadas(i);
         atualizarTrava(i);
         if (lensImaginationState[i]) updateLensUI(i, sceneFor(i).badge);   // página que abre na Imaginação

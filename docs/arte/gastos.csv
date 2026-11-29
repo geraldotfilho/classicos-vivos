@@ -56,3 +56,8 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-11-29T04:10,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p14-stage-3,p16-real",2,2,1549,2240,1039,0.0691
 2026-11-29T04:21,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p16-real",1,1,924,1120,512,0.0346
 2026-11-29T04:29,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3.mjs --ids p16-real",1,1,842,1120,472,0.0345
+2026-11-29T13:01,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-revisoes.mjs",20,20,18210,22400,10045,0.6916
+2026-11-29T13:05,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1056,2240,851,0.0687
+2026-11-29T13:09,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1040,2240,738,0.0686
+2026-11-29T13:11,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1054,2240,873,0.0688
+2026-11-29T13:14,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1056,2240,870,0.0688

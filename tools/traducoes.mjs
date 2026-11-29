@@ -53,7 +53,7 @@ function textosDoLivro(livro, fonte) {
         (c.falas || []).forEach(f => add(f, onde('fala da voz a cada toque no cartão')));
         add(c.faixaVazia, onde('faixa onde as palavras são escritas'));
         add(c.rotulo, onde('rótulo da faixa do pedido'));
-        if (c.tipo !== 'ordem' && c.tipo !== 'pedido') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
+        if (c.tipo !== 'ordem' && c.tipo !== 'pedido' && c.tipo !== 'completar') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
         (cena.hotspots || []).forEach(h => add(h.titulo || h.palavra, onde('dica ao passar o dedo na cena')));
     });
     // Legendas escritas dentro de funções (realCena): `legenda: '...'`
@@ -85,6 +85,8 @@ function exportar() {
             if (c.tipo === 'ordem') p.cartoes = { tipo: 'ordem', ordem: c.ordem, itens: c.itens.map(({ id, palavra, emoji }) => ({ id, palavra, emoji })) };
             // Pedido: as pegadinhas são palavras parecidas com as certas (PÃO/PIÃO); cada idioma escolhe as suas
             if (c.tipo === 'pedido') p.cartoes = { tipo: 'pedido', pedidos: c.pedidos, itens: c.itens.map(({ id, palavra, emoji, figura, pegadinha }) => ({ id, palavra, emoji, figura, pegadinha })) };
+            // Completar a letra: cada idioma tem as suas palavras, a letra que falta, as distratoras e as dicas
+            if (c.tipo === 'completar') p.cartoes = { tipo: 'completar', ordem: c.ordem, itens: c.itens.map(({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas }) => ({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas })) };
             return p;
         });
         const destino = `docs/traducao/fonte-${pasta}-parte-${livro.parte}.json`;
@@ -161,6 +163,20 @@ function conferir() {
                     const ids = new Set((tc.itens || []).map(item => item.id));
                     if (!tc.itens || !tc.pedidos) erro(`${onde}: cartões de pedido precisam de \`cartoes: { pedidos, itens }\` no idioma (com as pegadinhas do idioma)`);
                     else if (!tc.pedidos.every(id => ids.has(id))) erro(`${onde}: \`cartoes.pedidos\` cita um id que não está em \`cartoes.itens\``);
+                }
+                if (c.tipo === 'completar') {
+                    const tc = p.cartoes || {};
+                    const ids = new Set((tc.itens || []).map(item => item.id));
+                    if (!tc.itens) erro(`${onde}: completar a letra precisa de \`cartoes: { ordem, itens }\` no idioma (palavra, falta, posicao, opcoes, dicas)`);
+                    else {
+                        if (tc.ordem && !tc.ordem.every(id => ids.has(id))) erro(`${onde}: \`cartoes.ordem\` cita um id que não está em \`cartoes.itens\``);
+                        tc.itens.forEach(item => {
+                            const { letras, ini, fim } = Texto.lacunaDoCompletar(item, (x) => x);
+                            if (letras.slice(ini, fim).join('').toLocaleUpperCase() !== String(item.falta || '').normalize('NFC').toLocaleUpperCase()) erro(`${onde}: "${item.falta}" não está em "${item.palavra}"`);
+                            else if (Number.isInteger(item.posicao) && item.posicao !== ini) aviso(`${onde}: \`posicao\` ${item.posicao} de "${item.palavra}" não bate; vale a primeira ocorrência (${ini})`);
+                            if ((item.opcoes || []).length < 2) aviso(`${onde}: "${item.palavra}" tem menos de duas letras para escolher`);
+                        });
+                    }
                 }
             });
             const dic = t.textos || {};

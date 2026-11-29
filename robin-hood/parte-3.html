@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#065F46">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
-    <title>Robin Hood - Parte 3 (Rascunho) | Clássicos Vivos</title>
+    <title>Robin Hood - Parte 3 | Clássicos Vivos</title>
     <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
     <link rel="stylesheet" href="../assets/css/tailwind.css">
     <link rel="stylesheet" href="../assets/css/fonts.css">
@@ -70,17 +70,21 @@
             animation: rh3Poeira 5.2s ease-in-out infinite;
         }
 
-        /* Cap. 33 (Pág. 7): fios suaves de vapor quente subindo das tigelas de sopa do banquete (2 fases defasadas) */
+        /* Cap. 33 (Pág. 7): fios suaves de vapor quente subindo das tigelas de sopa do banquete (2 fases defasadas).
+           Issue #86 (a tela do tablet piscava): a camada cobre só o retângulo das tigelas (não a cena inteira), o desenho
+           desfocado é rasterizado uma vez e a animação mexe só em opacidade e deslocamento (sem escala, que obrigava a
+           refazer o desfoque a cada quadro); `contain: strict` isola a camada. */
+        .camada[data-camada="c-vapor-p7"] { contain: strict; }
         .camada[data-camada="c-vapor-p7"] .camada-arte::before {
             content: ''; position: absolute; inset: 0;
             background-repeat: no-repeat; background-size: 100% 100%;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='bv1' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv1)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.78'%3E%3Cpath d='M531,495 Q518,455 535,418 T526,358'/%3E%3Cpath d='M842,495 Q856,456 838,418 T848,360'/%3E%3Cpath d='M915,502 Q902,466 918,430 T910,378'/%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='490 320 460 330' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='bv1' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv1)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.78'%3E%3Cpath d='M531,495 Q518,455 535,418 T526,358'/%3E%3Cpath d='M842,495 Q856,456 838,418 T848,360'/%3E%3Cpath d='M915,502 Q902,466 918,430 T910,378'/%3E%3C/g%3E%3C/svg%3E");
             animation: rh3Vapor 4.4s ease-in-out infinite;
         }
         .camada[data-camada="c-vapor-p7"] .camada-arte::after {
             content: ''; position: absolute; inset: 0;
             background-repeat: no-repeat; background-size: 100% 100%;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='bv2' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv2)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.75'%3E%3Cpath d='M685,488 Q698,448 680,410 T690,348'/%3E%3Cpath d='M623,625 Q610,585 628,545 T618,488'/%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='490 320 460 330' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='bv2' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='6'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23bv2)' fill='none' stroke='%23FFFDF5' stroke-width='11' stroke-linecap='round' opacity='0.75'%3E%3Cpath d='M685,488 Q698,448 680,410 T690,348'/%3E%3Cpath d='M623,625 Q610,585 628,545 T618,488'/%3E%3C/g%3E%3C/svg%3E");
             animation: rh3Vapor 5.0s ease-in-out -2.2s infinite;
         }
 
@@ -127,29 +131,29 @@
         }
 
         @keyframes rh3SolRespira {
-            0%, 100% { opacity: 0.56; transform: scale(1); }
-            50%      { opacity: 0.94; transform: scale(1.018); }
+            0%, 100% { opacity: 0.56; }
+            50%      { opacity: 0.94; }
         }
         @keyframes rh3Poeira {
             0%, 100% { opacity: 0.36; transform: translate3d(0, 6px, 0); }
             50%      { opacity: 0.92; transform: translate3d(8px, -10px, 0); }
         }
         @keyframes rh3Vapor {
-            0%   { opacity: 0.14; transform: translate3d(-4px, 14px, 0) scaleY(0.94); }
-            45%  { opacity: 0.72; transform: translate3d(4px, -4px, 0) scaleY(1.03); }
-            100% { opacity: 0.10; transform: translate3d(-2px, -22px, 0) scaleY(1.08); }
+            0%   { opacity: 0.14; transform: translate3d(-4px, 14px, 0); }
+            45%  { opacity: 0.72; transform: translate3d(4px, -4px, 0); }
+            100% { opacity: 0.10; transform: translate3d(-2px, -22px, 0); }
         }
         @keyframes rh3FarinhaNevoa {
-            0%, 100% { opacity: 0.42; transform: translate3d(-4px, 4px, 0) scale(0.98); }
-            50%      { opacity: 0.84; transform: translate3d(5px, -6px, 0) scale(1.03); }
+            0%, 100% { opacity: 0.42; transform: translate3d(-4px, 4px, 0); }
+            50%      { opacity: 0.84; transform: translate3d(5px, -6px, 0); }
         }
         @keyframes rh3FarinhaFlocos {
             0%, 100% { opacity: 0.32; transform: translate3d(-5px, -8px, 0); }
             50%      { opacity: 0.88; transform: translate3d(6px, 10px, 0); }
         }
         @keyframes rh3SeloBrilha {
-            0%, 100% { opacity: 0.32; transform: scale(0.97); }
-            50%      { opacity: 0.86; transform: scale(1.03); }
+            0%, 100% { opacity: 0.32; }
+            50%      { opacity: 0.86; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -170,6 +174,45 @@
                 animation: none !important;
             }
         }
+        /* Cap. 32 (Pág. 6), Issue #85: gravura tripla conduzida pela narração (RH3P6 no script).
+           p6-antes (só Robin e o Xerife) → p6-queixo (o queixo cai, esticando como borracha) → p6-bando.
+           Leve de propósito (lição do pisca-pisca da P2): três <img> do tamanho da cena, uma faixa pequena para o queixo
+           e transformações só durante a piada; nada animado em laço. */
+        #drop-zone-6 .scene-img { opacity: 0; }
+        .rh3-p6-palco { position: absolute; inset: 0; overflow: hidden; z-index: 6; pointer-events: none; background: #e9dcae; contain: strict; isolation: isolate; }
+        .rh3-p6-mundo { position: absolute; inset: 0; transform-origin: 81.4% 46.9%; transition: transform 0.45s cubic-bezier(0.3, 0.7, 0.4, 1); }
+        .rh3-p6-mundo.perto { transform: scale(1.75); }
+        .rh3-p6-mundo.longe { transition-duration: 0.9s; }
+        .rh3-p6-mundo.pulo { animation: rh3P6Pulo 0.55s cubic-bezier(0.3, 1.6, 0.5, 1); }
+        @keyframes rh3P6Pulo { 0% { transform: scale(1); } 40% { transform: scale(1.045); } 100% { transform: scale(1); } }
+        .rh3-p6-img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; transition: opacity 0.3s ease; }
+        .rh3-p6-palco[data-fase="antes"] .rh3-p6-queixo-img, .rh3-p6-palco[data-fase="antes"] .rh3-p6-queixo { opacity: 0; }
+        .rh3-p6-palco[data-fase="queixo"] .rh3-p6-antes-img { opacity: 0; }
+        .rh3-p6-palco[data-fase="bando"] .rh3-p6-antes-img,
+        .rh3-p6-palco[data-fase="bando"] .rh3-p6-queixo-img,
+        .rh3-p6-palco[data-fase="bando"] .rh3-p6-queixo { opacity: 0; }
+        /* o queixo: um recorte da própria gravura (x 1098–1146, y 366–432 do mundo 1376 × 768), esticado para baixo */
+        .rh3-p6-queixo { position: absolute; left: 79.797%; top: 47.656%; width: 3.488%; height: 8.594%; overflow: hidden;
+            transform-origin: 50% 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+        .rh3-p6-queixo img { position: absolute; width: 2866.67%; height: 1163.64%; left: -2287.5%; top: -554.55%; max-width: none; display: block; }
+        .rh3-p6-queixo.cai { animation: rh3P6Queixo 1.7s cubic-bezier(0.55, 0, 0.6, 1) forwards; }
+        .rh3-p6-queixo.volta { animation: rh3P6QueixoVolta 0.32s cubic-bezier(0.3, 1.5, 0.5, 1) forwards; }
+        @keyframes rh3P6Queixo {
+            0% { transform: scaleY(1); } 38% { transform: scaleY(2.7); } 48% { transform: scaleY(2.05); }
+            58% { transform: scaleY(2.5); } 68% { transform: scaleY(2.2); } 80% { transform: scaleY(2.38); } 100% { transform: scaleY(2.3); }
+        }
+        @keyframes rh3P6QueixoVolta { 0% { transform: scaleY(2.3); } 100% { transform: scaleY(1); } }
+        /* os três sopros da corneta: anéis dourados saindo de Robin */
+        .rh3-p6-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+        .rh3-p6-anel { opacity: 0; transform-box: fill-box; transform-origin: center; }
+        .rh3-p6-aneis.toca .rh3-p6-anel { animation: rh3P6Anel 0.75s ease-out var(--d) both; }
+        @keyframes rh3P6Anel { 0% { opacity: 0.95; transform: scale(0.3); } 100% { opacity: 0; transform: scale(2.4); } }
+        @media (prefers-reduced-motion: reduce) {
+            .rh3-p6-mundo, .rh3-p6-img { transition: none !important; }
+            .rh3-p6-mundo.perto { transform: none; }
+            .rh3-p6-mundo.pulo, .rh3-p6-queixo.cai, .rh3-p6-queixo.volta, .rh3-p6-aneis.toca .rh3-p6-anel { animation: none !important; }
+        }
     </style>
 </head>
 <body class="p-1 sm:p-2.5 select-none">
@@ -180,12 +223,130 @@
        ROBIN HOOD — PARTE 3: O AÇOUGUEIRO E A COZINHA DO CASTELO (RASCUNHO)
        Adaptação livre de Howard Pyle (1883, caps. 5–7) e lendas tradicionais.
        ========================================================================= */
+    /* ---- Cap. 32 (Pág. 6), Issue #85: o rebanho que ninguém compra — gravura tripla conduzida pela narração --------
+       Pedido do autor (e do filho dele): primeiro só Robin e o Xerife; o queixo do Xerife cai bem engraçado; depois o
+       chamado da corneta; depois o bando. "QUEIXO" → queixoCai (a câmera vai ao Xerife, a gravura vira a do susto e o
+       queixo estica como borracha, com apito descendo e BOING), "tuuu" → corneta (três sopros, anéis dourados saindo
+       de Robin), "surgiram" → bandoSurge (a gravura com o Bando Verde). Sem cartões. */
+    const RH3P6 = (() => {
+        const st = { fase: 'antes', timers: [] };
+        const el = (id) => document.getElementById(id);
+        const reduzido = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        const depois = (ms, fn) => { const id = setTimeout(fn, ms); st.timers.push(id); return id; };
+        const limpar = () => { st.timers.forEach(clearTimeout); st.timers = []; };
+        function audio() {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return null;
+                return typeof getAudioContext === 'function' ? getAudioContext() : null;
+            } catch (e) { return null; }
+        }
+        function tom(tipo, f0, f1, dur, vol, atraso, vibrato) {
+            const ctx = audio();
+            if (!ctx) return;
+            try {
+                const t = ctx.currentTime + (atraso || 0);
+                const o = ctx.createOscillator(), g = ctx.createGain();
+                o.type = tipo;
+                o.frequency.setValueAtTime(f0, t);
+                o.frequency.exponentialRampToValueAtTime(f1, t + dur);
+                if (vibrato) {
+                    const l = ctx.createOscillator(), lg = ctx.createGain();
+                    l.frequency.value = vibrato; lg.gain.value = f0 * 0.04;
+                    l.connect(lg); lg.connect(o.frequency); l.start(t); l.stop(t + dur);
+                }
+                g.gain.setValueAtTime(0.0001, t);
+                g.gain.exponentialRampToValueAtTime(vol, t + 0.03);
+                g.gain.setValueAtTime(vol, t + dur * 0.8);
+                g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+                let saida = g;
+                if (tipo === 'sawtooth') {
+                    const f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 1500;
+                    g.connect(f); saida = f;
+                }
+                o.connect(g); saida.connect(ctx.destination);
+                o.start(t); o.stop(t + dur + 0.05);
+            } catch (e) { /* sem som, sem problema */ }
+        }
+        const apito = () => tom('sine', 1500, 260, 0.62, 0.16, 0, 7);             // fiiiiuuu (o queixo descendo)
+        const boing = () => { tom('triangle', 110, 260, 0.12, 0.22, 0); tom('triangle', 260, 90, 0.5, 0.18, 0.11, 18); };
+        const pop = () => tom('sine', 300, 900, 0.12, 0.14, 0);                    // o queixo volta: plop!
+        const sopro = (atraso) => { tom('sawtooth', 392, 392, 0.36, 0.11, atraso, 5); tom('sawtooth', 588, 588, 0.36, 0.05, atraso, 5); };
+
+        function fase(f) { st.fase = f; const p = el('rh3-p6-palco'); if (p) p.dataset.fase = f; }
+        function legenda(t) { const b = el('lens-badge-6'); if (b && t) b.textContent = t; }
+        function reiniciarAnim(e, cls) { if (!e) return; e.classList.remove(cls); void e.getBoundingClientRect(); e.classList.add(cls); }
+
+        function html() {
+            const img = (nome) => `<img id="rh3-${nome}" class="rh3-p6-img rh3-${nome}-img" src="./imagens/parte-3/${nome}.webp" alt="" draggable="false" />`;
+            const aneis = [0, 0.5, 1.0].map(d => `<circle class="rh3-p6-anel" cx="640" cy="290" r="38" fill="none" stroke="#FFD75E" stroke-width="7" style="--d:${d}s"/>
+                            <circle class="rh3-p6-anel" cx="640" cy="290" r="24" fill="none" stroke="#FFF4C2" stroke-width="5" style="--d:${d + 0.12}s"/>`).join('');
+            return `<div id="rh3-p6-palco" class="rh3-p6-palco" data-fase="antes" aria-hidden="true">
+                <div id="rh3-p6-mundo" class="rh3-p6-mundo">
+                    ${img('p6-bando')}
+                    ${img('p6-queixo')}
+                    ${img('p6-antes')}
+                    <div id="rh3-p6-queixo-faixa" class="rh3-p6-queixo"><img src="./imagens/parte-3/p6-queixo.webp" alt="" draggable="false" /></div>
+                    <svg class="rh3-p6-svg" viewBox="0 0 1376 768" xmlns="http://www.w3.org/2000/svg">
+                        <g id="rh3-p6-aneis" class="rh3-p6-aneis">${aneis}</g>
+                    </svg>
+                </div>
+            </div>`;
+        }
+
+        // "O queixo do Xerife caiu até o joelho!"
+        function queixoCai(api, ctx) {
+            limpar();
+            const faixa = el('rh3-p6-queixo-faixa'), mundo = el('rh3-p6-mundo');
+            if (faixa) faixa.classList.remove('cai', 'volta');
+            legenda('😮 O Queixo do Xerife Caiu até o Joelho!');
+            if ((ctx && ctx.instantaneo) || reduzido()) {
+                fase('queixo');
+                if (!(ctx && ctx.instantaneo)) boing();
+                return;
+            }
+            if (mundo) { mundo.classList.remove('longe', 'pulo'); mundo.classList.add('perto'); }
+            depois(260, () => fase('queixo'));
+            depois(470, () => { apito(); reiniciarAnim(faixa, 'cai'); });
+            depois(470 + 650, () => boing());
+            depois(3300, () => { if (faixa) { faixa.classList.remove('cai'); reiniciarAnim(faixa, 'volta'); } pop(); });
+            depois(3700, () => { if (mundo) { mundo.classList.add('longe'); mundo.classList.remove('perto'); } });
+        }
+        // "...soprou três vezes: tuuu, tuuu, tuuu!"
+        function corneta(api, ctx) {
+            if (ctx && ctx.instantaneo) return;
+            legenda('📯 Tuuu, Tuuu, Tuuu! Três Sopros da Corneta!');
+            [0, 0.5, 1.0].forEach(sopro);
+            if (!reduzido()) reiniciarAnim(el('rh3-p6-aneis'), 'toca');
+        }
+        // "De trás dos troncos e arbustos surgiram..."
+        function bandoSurge(api, ctx) {
+            limpar();
+            const faixa = el('rh3-p6-queixo-faixa'), mundo = el('rh3-p6-mundo');
+            if (faixa) faixa.classList.remove('cai', 'volta');
+            if (mundo) mundo.classList.remove('perto', 'longe');
+            fase('bando');
+            legenda('🌳 O Bando Verde Surge de Trás das Árvores!');
+            if ((ctx && ctx.instantaneo) || reduzido()) return;
+            reiniciarAnim(mundo, 'pulo');
+            if (api && api.som) api.som('magic');
+        }
+        function reiniciar() {
+            limpar();
+            const faixa = el('rh3-p6-queixo-faixa'), mundo = el('rh3-p6-mundo');
+            if (faixa) faixa.classList.remove('cai', 'volta');
+            if (mundo) mundo.classList.remove('perto', 'longe', 'pulo');
+            const a = el('rh3-p6-aneis'); if (a) a.classList.remove('toca');
+            fase('antes');
+            legenda('🦌 Olhe Ali o Seu Rebanho!');
+        }
+        return { html, queixoCai, corneta, bandoSurge, reiniciar, estado: st };
+    })();
+
     window.LIVRO = {
         obra: 'Robin Hood',
         autor: 'Howard Pyle e lendas tradicionais',
         parte: 3,
         totalPartes: 6,
-        rascunho: true,
         imagens: './imagens/parte-3/',
         fim: {
             mensagem: '🏹 O Bando Verde agora tem sete amigos, a carta carimbada do Xerife e o recibo da Flecha de Ouro nas mãos! Na próxima parte, um frade alegre perto do rio e um músico de feira vão ajudar a espalhar a verdade pelo reino inteiro.'
@@ -338,7 +499,7 @@
                 titulo: 'Os Olhos Brilhando de Ganância',
                 texto: `Assim que o último embrulho acabou, o Xerife chegou de mansinho, com o sorriso mais meloso do mundo. Achava que o açougueiro não entendia nada de vendas! Deu dois tapinhas no ombro de Robin e cochichou: — Meu rapaz, você tem mais mercadoria baratinha assim, só para mim?
 
-                    Robin coçou a cabeça, fingindo cara de bobo, e falou de um {{REBANHO|RE • BA • NHO|🦌}} enorme de animais altos e fortes, solto bem perto da mata de Xervedo. — Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.
+                    Robin coçou a cabeça, fingindo cara de bobo, e falou de um {{REBANHO|RE • BA • NHO|🦌}} enorme de animais altos e fortes, que vivia bem perto da mata de Xervedo. — Vendo tudinho por um saco só de moedas! — disse ele, bem sério, segurando o riso por dentro.
 
                     Os olhos do Xerife brilharam de {{GANÂNCIA|GA • NÂN • CIA|🤑}}, aquela vontade exagerada de querer tudo só para si! Um rebanho inteiro por quase nada? Correu até a mesa da cobrança e agarrou o saco pesado, cheio das {{MOEDAS|MO • E • DAS|🪙}} do imposto injusto tirado dos feirantes naquele dia.
 
@@ -366,9 +527,19 @@
 
                     Nessa hora, Robin desamarrou o avental branco, puxou a {{CORNETA|COR • NE • TA|📯}} dourada debaixo da camisa e soprou três vezes: tuuu, tuuu, tuuu! De trás dos troncos e arbustos surgiram Lady Mariana, João Pequeno, Clara Escarlate de lenço vermelho curtinho, Grilo e Mestre Tomé, todos de verde e sorrindo! O Xerife engoliu seco e agarrou o saco de moedas: estava sozinho, sem nenhum guarda por perto, bem no meio do Bando Verde!`,
                 cena: {
-                    real: 'p6-real.webp', emoji: '🦌',
-                    alt: 'Numa clareira aberta na borda de Xervedo com cervos saltitando ao fundo, Robin tira o avental e sopra a corneta enquanto o Bando Verde surge sorrindo diante do Xerife espantado',
-                    legendaReal: '🦌 Os Cervos Livres e os Três Sopros da Corneta',
+                    real: 'p6-antes.webp', emoji: '🦌',
+                    alt: 'Numa clareira aberta na borda de Xervedo, Robin de avental aponta para cervos livres que saltam ao fundo enquanto o Xerife, abraçado ao saco de moedas, fica de queixo caído até o joelho; depois Robin sopra a corneta e o Bando Verde surge sorrindo',
+                    legendaReal: '🦌 Olhe Ali o Seu Rebanho!',
+                    precarregar: ['p6-queixo.webp', 'p6-bando.webp'],
+                    // Gravura tripla (RH3P6, Issue #85): só Robin e o Xerife → o queixo cai → a corneta → o bando.
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'QUEIXO' }, acao: 'queixoCai', tocavel: 'O QUEIXO DO XERIFE CAIU' },
+                        { em: { paragrafo: 4, palavra: 'TUUU' }, acao: 'corneta', tocavel: 'TUUU, TUUU, TUUU' },
+                        { em: { paragrafo: 4, palavra: 'SURGIRAM' }, acao: 'bandoSurge', tocavel: 'SURGIRAM' }
+                    ],
+                    narracaoEtapas: false,
+                    aoReiniciar: () => RH3P6.reiniciar(),
+                    extra: RH3P6.html(),
                     hotspots: [
                         { x: 34, y: 74, w: 18, h: 16, palavra: 'CLAREIRA', emoji: '🌿' },
                         { x: 33, y: 46, w: 14, h: 24, palavra: 'CERVO', emoji: '🦌' },
@@ -391,7 +562,7 @@
                     alt: 'Na clareira aberta da floresta, o Xerife de cara amarrada segura uma tigela de sopa diante do banquete simples enquanto Robin e o Bando Verde sorriem ao redor',
                     legendaReal: '🍲 A Conta do Banquete Volta para os Feirantes',
                     camadas: [
-                        { id: 'c-vapor-p7', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
+                        { id: 'c-vapor-p7', fundo: 'transparent', x: 52.33, y: 84.64, w: 33.43, h: 42.97, z: 3 }
                     ],
                     hotspots: [
                         { x: 49, y: 66, w: 16, h: 14, palavra: 'SOPA', emoji: '🍲' },
@@ -403,6 +574,7 @@
             {
                 capitulo: '🪵 Capítulo 34 • O Cartaz dos Jogos de Força', corCapitulo: 'text-emerald-700',
                 titulo: 'Um Gigante com Nome Novo',
+                comandoAtividade: 'Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.',
                 texto: `Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!
 
                     No dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!
@@ -412,13 +584,57 @@
                     Quando João deu uma voltinha, Grilo rolou na grama de tanto rir! Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo. — Que tal Reinaldo da Folha? — sugeriu Grilo. João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!`,
                 cena: {
                     real: 'p8-real.webp', emoji: '🪵',
-                    alt: 'Debaixo do Grande Carvalho, Clara Escarlate ajuda João Pequeno a vestir uma túnica vermelha, peruca gigante de cachinhos laranja-cenoura, bigode postiço enrolado e chapeuzinho minúsculo enquanto Grilo rola na grama de rir',
-                    legendaReal: '🪵 O Disfarce Hilário de Reinaldo da Folha',
+                    alt: 'Debaixo do Grande Carvalho, Clara Escarlate chega com uma túnica vermelha nas mãos para João Pequeno, um gigante bem mais alto que todos, ainda todo vestido de verde, enquanto os amigos olham o cartaz dos jogos',
+                    legendaReal: '🪵 Clara Chega com a Túnica Vermelha para o Gigante',
+                    precarregar: ['p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp', 'p8-stage-4.webp'],
+                    // A criança veste o João completando as letras: a narração não conduz as gravuras (roubaria a atividade)
+                    narracaoEtapas: false,
                     hotspots: [
                         { x: 63, y: 62, w: 14, h: 32, palavra: 'CASTELO', emoji: '🏰' },
-                        { x: 49, y: 31, w: 18, h: 28, palavra: 'PERUCA', emoji: '🧡' },
+                        { x: 51, y: 30, w: 14, h: 24, palavra: 'PERUCA', emoji: '🧡' },
                         { x: 43, y: 80, w: 22, h: 24, palavra: 'APELIDO', emoji: '😄' }
-                    ]
+                    ],
+                    realCena: (st) => {
+                        const n = st.usados.size;
+                        if (n === 0) return null;
+                        const etapas = [null, 'p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp', 'p8-stage-4.webp'];
+                        const legendas = [
+                            null,
+                            '👕 A Túnica Vermelha Vestida!',
+                            '🧡 Uma Peruca de Cachinhos Laranja!',
+                            '🥸 Um Bigodão de Pontas Enroladas!',
+                            '🎩 E o Chapeuzinho Minúsculo lá no Alto!'
+                        ];
+                        return { src: etapas[n], legenda: legendas[n] };
+                    },
+                    // Completar a letra que falta (Issue #87): trocas que confundem quem está aprendendo (N/M/L, R/L/D, G/C/D, P/B/T)
+                    cartoes: {
+                        tipo: 'completar',
+                        rotulo: '🎭 Complete a palavra e vista o disfarce:',
+                        ordem: ['tunica', 'peruca', 'bigode', 'chapeu'],
+                        itens: [
+                            { id: 'tunica', palavra: 'TÚNICA', silabas: 'TÚ • NI • CA', falta: 'N', posicao: 2, emoji: '👕', opcoes: ['N', 'M', 'L'],
+                              dicas: {
+                                  M: 'Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!',
+                                  L: 'Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!'
+                              } },
+                            { id: 'peruca', palavra: 'PERUCA', silabas: 'PE • RU • CA', falta: 'R', posicao: 2, emoji: '🧡', opcoes: ['R', 'L', 'D'],
+                              dicas: {
+                                  L: 'Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!',
+                                  D: 'Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!'
+                              } },
+                            { id: 'bigode', palavra: 'BIGODE', silabas: 'BI • GO • DE', falta: 'G', posicao: 2, emoji: '🥸', opcoes: ['G', 'C', 'D'],
+                              dicas: {
+                                  C: 'Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!',
+                                  D: 'Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!'
+                              } },
+                            { id: 'chapeu', palavra: 'CHAPÉU', silabas: 'CHA • PÉU', falta: 'P', posicao: 3, emoji: '🎩', opcoes: ['P', 'B', 'T'],
+                              dicas: {
+                                  B: 'Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!',
+                                  T: 'Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!'
+                              } }
+                        ]
+                    }
                 }
             },
             {
@@ -664,7 +880,13 @@
                     ]
                 }
             }
-        ]
+        ],
+        acoes: {
+            // Cap. 32 (Pág. 6): o queixo do Xerife, a corneta e o bando (RH3P6)
+            queixoCai: (api, ctx) => RH3P6.queixoCai(api, ctx),
+            corneta: (api, ctx) => RH3P6.corneta(api, ctx),
+            bandoSurge: (api, ctx) => RH3P6.bandoSurge(api, ctx)
+        }
     };
     </script>
     <script src="../assets/js/texto.js"></script>
