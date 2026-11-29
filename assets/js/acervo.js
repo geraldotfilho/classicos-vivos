@@ -22,7 +22,7 @@ window.ACERVO_PRODUCAO = [
         obra: 'Robin Hood',
         parte: 3,
         titulo: 'Parte 3: O Açougueiro e a Cozinha do Castelo',
-        nota: 'Rascunho do texto (Capa + Caps. 27–41) pronto para revisão do autor antes das gravuras.',
+        nota: 'Rascunho ilustrado e animado (Capa + Caps. 27–42) pronto para revisão em família antes da narração.',
         situacao: 'rascunho',
         estante: null,
         emoji: '🏹',
