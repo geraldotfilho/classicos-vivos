@@ -15,11 +15,11 @@ Guia oficial para montar a equipe `/swarm` do projeto **Clássicos Vivos** no Go
 | `@coordinator` | modelo da conversa (`gemini-4-neon-medium` recomendado) | Fala com o humano, orquestra fases, extrai texto limpo para os agentes, aplica texto no `parte-N.html`, roda build/testes e entrega na `main` | `parte-N.html`, caderno, `RETOMADA.md` |
 | `@escritor-hydrogen` | `gemini-4-hydrogen-medium` | Rascunho inicial capítulo a capítulo (4 parágrafos, palavras-chave, atividades, humor leve e ganchos de animação/narração) | Só posta no mural (não edita arquivos) |
 | `@revisor-literario` | `gemini-4-neon-medium` | Lapidação literária (ritmo em voz alta para 6 anos, imagens sensoriais, comédia leve, continuidade com toda a obra e crivo de narração) | Só posta no mural (não edita arquivos) |
-| `@diversidade-compliance` | `gemini-4-neon-low` | Revisão de escaleta, elenco e blocos de capítulos: diversidade orgânica, coerência familiar/visual e fidelidade ao espírito da obra | Só posta no mural |
+| `@diversidade-compliance` | `gemini-4-neon-medium` | Revisão de escaleta, elenco, blocos de capítulos e **ilustrações geradas**: nuances culturais (com pesquisa na web em temas novos), diversidade orgânica, coerência familiar/visual e fidelidade ao espírito da obra | Só posta no mural |
 | `@ilustrador-hydrogen` | `gemini-4-hydrogen-medium` | Prompts de ilustração (nativo gratuito ou lista `tools/arte/<obra>-parte-N.mjs` para Batch API) e conferência de continuidade visual | `tools/arte/*.mjs` |
 | `@diretor-animacao` | `gemini-4-neon-medium` *(subir para `gemini-4-neon-high` só em cena panorâmica/canvas complexa)* | Animações locais (`<style>` / `<canvas>` / `RH2Camera`), sincronização com narração (`narracaoEtapas`, `narracaoAcoes`, `minutagem.json`) e teste visual em tablet | Blocos locais de animação em `parte-N.html` (quando autorizado pelo coordenador) |
 | `@diretor-vozes` | `gemini-4-hydrogen-medium` | Escolha de elenco de vozes (audição HTML com 2–3 opções para novos principais; escolha autônoma com contraste vocal para temporários) e `roteiro.json` | `elenco.json`, `roteiro.json`, HTML de audição |
-| `@produtor-narracao` | `gemini-3.8-flash-medium` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
+| `@produtor-narracao` | `gemini-4-hydrogen-low` | Gravação pela API paga (só com autorização expressa), alternância de chaves, `audio_gate`, conferência `--fim`, `minutagem.py` e QA de escuta | `audio/`, `vozes.js`, `docs/narracao/qa-*.md`, `gastos.csv` |
 
 **Regra de time enxuto**: não crie os 7 agentes de uma vez no início da sessão. Traga cada papel **quando a fase dele começar** (Fase 0–2: escritor, revisor, diversidade; Fase 4: ilustrador, diretor de animação; Fase 6: diretor de vozes, produtor de narração).
 
@@ -35,7 +35,7 @@ Todo agente deve receber **toda a informação necessária para não errar conti
 | :--- | :--- | :--- |
 | `@escritor-hydrogen` | **Texto puro de todos os capítulos já publicados da obra** + **escaleta completa da parte atual** (e os capítulos já aprovados desta parte) + arco geral do `PLANO-*.md` + regras de escrita da obra | Código HTML/CSS/JS de animação (`<style>`, `<canvas>`, `RH2Camera`, `livro.js`), scripts de áudio, `sw.js`, logs de gastos |
 | `@revisor-literario` | **Texto puro de todos os capítulos já publicados da obra** + **escaleta completa da parte atual** + rascunho do capítulo atual + regras literárias e de narração (§3 abaixo) | Código HTML/CSS/JS de animação, `livro.js`, prompts de imagem, scripts de gravação/build |
-| `@diversidade-compliance` | `PLANO-*.md`, fichas de elenco, escaleta completa, **texto puro dos capítulos** (e, na Fase 4, os prompts/imagens da parte) | Código JS/CSS, animações, `livro.js`, arquivos de áudio/build |
+| `@diversidade-compliance` | `PLANO-*.md`, fichas de elenco, escaleta completa, **texto puro dos capítulos**, **pesquisa na web** quando surgir assunto inédito no projeto e, na Fase 4, **tanto os prompts quanto as imagens geradas (`.webp`)** para inspecionar visualmente personagens e multidões | Código JS/CSS, animações, `livro.js`, arquivos de áudio/build |
 | `@ilustrador-hydrogen` | Fichas visuais de personagens e cenários (`DIRETRIZES_*.md`), **texto puro dos capítulos da parte** (com nota de figurino/cenário de cada personagem) e estilo da obra | Código de animação/JS/CSS, `livro.js`, scripts de TTS/áudio |
 | `@diretor-animacao` | `parte-N.html`, imagens da parte, `AGENTS.md` §2.2.1 (`<canvas>`, `narracaoEtapas`, `narracaoAcoes`, `aoReiniciar`) e `minutagem.json` (quando houver áudio) | Histórico de rascunhos, `PLANO-*.md` inteiro, scripts de gravação/TTS |
 | `@diretor-vozes` | `docs/narracao/frases-<obra>-parte-N.json` (ou texto puro da parte), `elenco.json` existente, catálogo de vozes da API e `TODO-NARRACAO.md` §11 | HTML/CSS/JS de animação, prompts de imagem, regras de frontend |
@@ -55,9 +55,10 @@ Todo agente deve receber **toda a informação necessária para não errar conti
 7. **Pensar junto com a cena**: quando o capítulo tiver ação marcante (tiro, tombo, revelação), plantar no texto palavras-gatilho claras (onomatopeias ou marcos de cena) para `narracaoEtapas` / `narracaoAcoes`.
 
 ### `@diversidade-compliance`
-1. **Nada de "falsa diversidade"**: multidões, plateias, feiras e competidores devem ser plurais — nunca um protagonista diverso cercado de figurantes homogêneos.
-2. **Coerência familiar e visual** (Issue `#69`): traços coerentes entre pais, filhos e parentes desde a escaleta e o prompt de arte.
-3. **Representação orgânica, sem estereótipo** (ex.: na Parte 4, Alan/Cauã do Vale com sabedoria observacional + presença urbana/feira, sem caricatura).
+1. **Pesquisar na internet em temas novos**: sempre que surgir um grupo, cultura ou questão de representação ainda não tratada no projeto, fazer pesquisa na web antes de emitir parecer — evita tanto estereótipos quanto "correções exageradas" que apagam vínculos legítimos (como tentar afastar um personagem indígena da mata sem necessidade).
+2. **Inspeção visual obrigatória das imagens (Fase 4)**: abrir e olhar os `.webp` gerados (não só o texto/prompts) para conferir traços de personagens, coerência familiar (Issue `#69`), vestimenta e pluralidade real em cenas de grupo.
+3. **Nada de "falsa diversidade"**: multidões, plateias, feiras e competidores devem ser plurais — nunca um protagonista diverso cercado de figurantes homogêneos.
+4. **Representação orgânica, sem estereótipo** (ex.: na Parte 4, Alan/Cauã do Vale com sabedoria observacional + presença urbana/feira, sem caricatura).
 
 ### `@ilustrador-hydrogen`
 1. **Coerência geográfica e de figurino**: nunca reutilizar esconderijo secreto em cena onde guardas passam por ali; nunca vestir o bando com a cor secreta (ex.: verde) quando estão disfarçados em público.
