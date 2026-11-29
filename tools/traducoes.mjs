@@ -53,7 +53,7 @@ function textosDoLivro(livro, fonte) {
         (c.falas || []).forEach(f => add(f, onde('fala da voz a cada toque no cartão')));
         add(c.faixaVazia, onde('faixa onde as palavras são escritas'));
         add(c.rotulo, onde('rótulo da faixa do pedido'));
-        if (c.tipo !== 'ordem' && c.tipo !== 'pedido' && c.tipo !== 'completar') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
+        if (c.tipo !== 'ordem' && c.tipo !== 'pedido' && c.tipo !== 'completar' && c.tipo !== 'escolha') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
         (cena.hotspots || []).forEach(h => add(h.titulo || h.palavra, onde('dica ao passar o dedo na cena')));
     });
     // Legendas escritas dentro de funções (realCena): `legenda: '...'`
@@ -82,11 +82,13 @@ function exportar() {
             p.titulo = pagina.titulo;
             if (pagina.etiqueta) p.etiqueta = pagina.etiqueta;
             p.texto = pagina.texto.trim().split(/\n\s*\n/).map(par => par.trim().replace(/\s*\n\s*/g, ' ')).join('\n\n');
-            if (c.tipo === 'ordem') p.cartoes = { tipo: 'ordem', ordem: c.ordem, itens: c.itens.map(({ id, palavra, emoji }) => ({ id, palavra, emoji })) };
+            if (c.tipo === 'ordem') p.cartoes = { tipo: 'ordem', ordem: c.ordem, itens: c.itens.map(({ id, palavra, emoji, dica }) => ({ id, palavra, emoji, dica })) };
             // Pedido: as pegadinhas são palavras parecidas com as certas (PÃO/PIÃO); cada idioma escolhe as suas
             if (c.tipo === 'pedido') p.cartoes = { tipo: 'pedido', pedidos: c.pedidos, itens: c.itens.map(({ id, palavra, emoji, figura, pegadinha }) => ({ id, palavra, emoji, figura, pegadinha })) };
             // Completar a letra: cada idioma tem as suas palavras, a letra que falta, as distratoras e as dicas
             if (c.tipo === 'completar') p.cartoes = { tipo: 'completar', ordem: c.ordem, itens: c.itens.map(({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas }) => ({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas })) };
+            // Escolha guiada: a frase/pergunta, as opções (palavras ou frases que diferem por pouco) e as dicas mudam com o idioma
+            if (c.tipo === 'escolha') p.cartoes = { tipo: 'escolha', ordem: c.ordem, itens: c.itens.map(({ id, frase, opcoes, rima, pista, fala, emoji }) => ({ id, frase, opcoes, rima, pista, fala, emoji })) };
             return p;
         });
         const destino = `docs/traducao/fonte-${pasta}-parte-${livro.parte}.json`;
@@ -156,7 +158,17 @@ function conferir() {
                     const tc = p.cartoes || {};
                     const ids = new Set((tc.itens || []).map(item => item.id));
                     if (!tc.itens || !tc.ordem) erro(`${onde}: cartões em ordem precisam de \`cartoes: { ordem, itens }\` no idioma`);
-                    else if (tc.ordem.length !== ids.size || !tc.ordem.every(id => ids.has(id))) erro(`${onde}: \`cartoes.ordem\` e \`cartoes.itens\` não batem (ids únicos, um por palavra)`);
+                    // Itens fora de `ordem` são distratoras (ex.: CAI, que João não fez): valem, desde que cada id da ordem exista e não se repita
+                    else if (new Set(tc.ordem).size !== tc.ordem.length || !tc.ordem.every(id => ids.has(id))) erro(`${onde}: \`cartoes.ordem\` e \`cartoes.itens\` não batem (ids únicos, um por palavra)`);
+                }
+                if (c.tipo === 'escolha') {
+                    const tc = p.cartoes || {};
+                    if (!tc.itens) erro(`${onde}: a escolha guiada precisa de \`cartoes: { itens }\` no idioma (frase, opcoes com uma certa, dicas)`);
+                    else tc.itens.forEach(item => {
+                        const certas = Texto.opcoesDaEscolha(item).filter(o => o.certa).length;
+                        if (certas !== 1) erro(`${onde}: a rodada "${item.id}" precisa de exatamente uma opção \`certa\` (tem ${certas})`);
+                        if (item.rima && !Texto.opcoesDaEscolha(item).some(o => o.certa && o.texto.toLocaleUpperCase().endsWith(String(item.rima).toLocaleUpperCase()))) aviso(`${onde}: a opção certa de "${item.id}" não termina com a rima "${item.rima}"`);
+                    });
                 }
                 if (c.tipo === 'pedido') {
                     const tc = p.cartoes || {};

@@ -415,6 +415,10 @@ function montarCartoes(i) {
     if (c.tipo === 'completar') {
         return `<div id="completar-${i}" class="faixa-completar" aria-live="polite"></div><div id="letras-${i}" class="letras-completar z-20"></div>`;
     }
+    // Escolha guiada: a faixa com a frase/pergunta da rodada e a bandeja das opções são montadas por mostrarEscolha
+    if (c.tipo === 'escolha') {
+        return `<div id="escolha-${i}" class="faixa-escolha" aria-live="polite"></div><div id="opcoes-${i}" class="opcoes-escolha z-20"></div>`;
+    }
     // Uma fileira só sempre que couber (até 5 cartões); mais que isso, duas fileiras
     const n = c.itens.length;
     const cols = GRID_COLS[c.colunas || (n <= 5 ? n : Math.min(Math.ceil(n / 2), 6))];
@@ -1381,8 +1385,8 @@ function falar(texto, { letra = false } = {}) {
     else calarTudo();
     const aparelho = () => falarComAparelho(letra ? Texto.nomeDaLetra(texto, idioma) : texto).catch(() => {});
     const src = urlFala(letra ? `letra:${texto}` : texto);
-    if (src) tocarGravacao(src).catch(aparelho);
-    else aparelho();
+    // Resolve quando a fala termina (ou é interrompida): a escolha guiada espera o acerto ser lido para trocar a rodada
+    return src ? tocarGravacao(src).catch(aparelho) : aparelho();
 }
 
 function openPhonicsCard(wordText, syllablesText, emoji, slugPalavra) {
@@ -1761,6 +1765,7 @@ function passosDaAtividade(i) {
     if (c.tipo === 'contagem') return c.sequencia || null;
     if (c.tipo === 'ordem' || c.tipo === 'progressivo') return c.ordem || null;
     if (c.tipo === 'completar') return Texto.ordemDoCompletar(c);
+    if (c.tipo === 'escolha') return Texto.ordemDaEscolha(c);
     return null;
 }
 
@@ -2451,6 +2456,7 @@ function atividadeConcluida(i) {
         case 'contagem': return st.usados.size >= c.sequencia.length;
         case 'pedido': return st.usados.size >= c.pedidos.length;
         case 'completar': return st.usados.size >= Texto.ordemDoCompletar(c).length;
+        case 'escolha': return st.usados.size >= Texto.ordemDaEscolha(c).length;
         default: return todosUsados(i);
     }
 }
@@ -2664,6 +2670,9 @@ function triggerCardInteraction(card, coords) {
         case 'completar':
             handleCompletar(i, card, coords);
             break;
+        case 'escolha':
+            handleEscolha(i, card, coords);
+            break;
         case 'variante': {
             // Itens independentes, em qualquer ordem: a cena mostra a variante do último item
             completeCard(card, coords);
@@ -2810,6 +2819,9 @@ function handleOrdemPalavra(pageIdx, card, coords) {
     if (id !== expected && palavraDe(id) !== palavraDe(expected)) {
         playSound('hint');
         nudge(card);
+        // Cartão com `dica`: a voz explica (ex.: a distratora CAI, "João quase escorregou, mas não caiu!")
+        const dica = (itemDe(pageIdx, id) || {}).dica;
+        if (dica) falar(t(dica));
         return;
     }
 
@@ -3123,6 +3135,171 @@ function handleCompletar(pageIdx, card, coords) {
         st.encaixando = false;
         mostrarCompletar(pageIdx);
     }, terminou ? 1800 : PAUSA_COMPLETAR);
+}
+
+/* ---- Escolha guiada (tipo 'escolha'): ex.: os versinhos que rimam na barraca de Robin, conferir a carroça ----
+   Cada item é uma rodada. A faixa mostra a pista ESCRITA (um versinho com lacuna ou uma pergunta), com um 🔊 que a lê;
+   a bandeja mostra as opções (palavras ou frases curtas), sem emoji: a criança LÊ para escolher. Acerto: a resposta
+   entra na faixa (com o finalzinho da rima destacado, se houver `rima`), a voz lê o resultado, a gravura avança
+   (realCena com st.usados.size) e, quando a fala acaba, vem a próxima rodada, com a pista lida. Erro: a dica da opção
+   (o porquê, sem castigo e sem recomeçar); depois de 2 erros na rodada, a opção certa brilha de leve. As regras do texto
+   (pista, acerto, dicas) ficam em assets/js/texto.js, as mesmas da exportação das falas. */
+const PAUSA_ESCOLHA = 700;        // ms depois de a voz terminar o acerto, antes da próxima rodada
+const ESPERA_MAX_ESCOLHA = 7000;  // se a voz não avisar o fim (aparelho sem voz), a rodada troca assim mesmo
+
+/* Destaca o finalzinho comum (a rima) de uma palavra: COST<b>ELA</b> */
+function marcarRima(palavra, rima) {
+    const p = String(palavra);
+    const r = String(rima || '');
+    if (!r || !p.toLocaleUpperCase().endsWith(r.toLocaleUpperCase())) return escapeHtml(p);
+    return `${escapeHtml(p.slice(0, p.length - r.length))}<span class="rima-destaque">${escapeHtml(p.slice(p.length - r.length))}</span>`;
+}
+
+/* A frase da faixa em HTML: palavras em MAIÚSCULAS em destaque (a palavra-alvo) e a lacuna (vazia ou já preenchida) */
+function fraseDaEscolhaHtml(item, resposta) {
+    const frase = String(t(item.frase) || '');
+    const rima = resposta ? t(item.rima) : '';
+    const palavras = (s) => s.split(/((?<!\p{L})\p{Lu}{2,}(?!\p{L}))/u).map((parte, k) => (k % 2
+        ? `<b class="escolha-alvo">${rima ? marcarRima(parte, rima) : escapeHtml(parte)}</b>`
+        : escapeHtml(parte))).join('');
+    const k = frase.indexOf('___');
+    if (k < 0) return palavras(frase);
+    const lacuna = resposta
+        ? `<span class="escolha-lacuna lacuna-cheia">${rima ? marcarRima(resposta, rima) : escapeHtml(resposta)}</span>`
+        : '<span class="escolha-lacuna" aria-label="___"></span>';
+    return `${palavras(frase.slice(0, k))}${lacuna}${palavras(frase.slice(k + 3))}`;
+}
+
+function mostrarEscolha(pageIdx) {
+    const c = cartoesDe(pageIdx);
+    const faixa = document.getElementById(`escolha-${pageIdx}`);
+    const bandeja = document.getElementById(`opcoes-${pageIdx}`);
+    if (!c || !faixa || !bandeja) return;
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDaEscolha(c);
+    const daVez = ordem[st.usados.size];
+    const lang = IDIOMAS[idioma].lang;
+    const rotulo = c.rotulo ? `<span class="pedido-rotulo">${escapeHtml(t(c.rotulo))}</span>` : '';
+
+    if (!daVez) {
+        // Tudo certo: as respostas, uma embaixo da outra (rimas lado a lado: COSTELA · BELA)
+        faixa.innerHTML = `${rotulo ? `<div class="escolha-topo">${rotulo}</div>` : ''}<div class="escolha-prontas">${ordem.map(id => {
+            const item = itemDe(pageIdx, id) || {};
+            const certa = Texto.opcaoCerta(item);
+            const resposta = certa ? String(t(certa.texto)) : '';
+            const alvo = (String(t(item.frase) || '').match(/(?<!\p{L})\p{Lu}{2,}(?!\p{L})/u) || [])[0];
+            const conteudo = item.rima && alvo
+                ? `${marcarRima(alvo, t(item.rima))} <span aria-hidden="true">·</span> ${marcarRima(resposta, t(item.rima))}`
+                : escapeHtml(resposta);
+            return `<span class="escolha-pronta">${conteudo}</span>`;
+        }).join('')}</div>`;
+        faixa.classList.add('escolha-fim');
+        bandeja.replaceChildren();
+        return;
+    }
+    faixa.classList.remove('escolha-fim');
+
+    const item = itemDe(pageIdx, daVez);
+    const passos = ordem.map((id, k) => {
+        const estado = st.usados.has(id) ? 'pedido-servido' : id === daVez ? 'pedido-agora' : 'pedido-depois';
+        return `<span class="escolha-passo ${estado}">${k + 1}</span>`;
+    }).join('');
+    const pista = Texto.pistaDaEscolha(item, t, lang);
+    faixa.innerHTML = `<div class="escolha-topo">${rotulo}<span class="escolha-passos" aria-hidden="true">${passos}</span></div>
+        <div class="escolha-linha">
+            <button type="button" class="btn-ouvir-pista" data-ouvir-comando="${escapeHtml(pista)}" aria-label="${escapeHtml(ui('ouvirInstrucao'))}" title="${escapeHtml(ui('ouvirInstrucao'))}">
+                <i class="ph-fill ph-speaker-high pointer-events-none" aria-hidden="true"></i>
+            </button>
+            <span class="escolha-frase">${fraseDaEscolhaHtml(item)}</span>
+        </div>`;
+
+    const opcoes = Texto.opcoesDaEscolha(item);
+    const frases = opcoes.some(o => /\s/.test(String(t(o.texto)).trim()));
+    const dica = ((st.erros || {})[daVez] || 0) >= 2;
+    bandeja.classList.toggle('opcoes-frases', frases);
+    bandeja.innerHTML = opcoes.map((o, k) => `
+        <div class="draggable-card carta-opcao${dica && o.certa ? ' opcao-dica' : ''}" data-drop-target="drop-zone-${pageIdx}" data-id="${escapeHtml(item.id)}"
+             data-opcao="${k}" data-word="${escapeHtml(t(o.texto))}" data-emoji="${escapeHtml(item.emoji || '✨')}"
+             role="button">${escapeHtml(t(o.texto))}</div>`).join('');
+    initDraggableCards(bandeja);
+}
+
+function handleEscolha(pageIdx, card, coords) {
+    const c = cartoesDe(pageIdx);
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDaEscolha(c);
+    const id = ordem[st.usados.size];
+    // Entre um acerto e a próxima rodada, os toques esperam; cartão de outra rodada (já trocada) não vale
+    if (!id || st.encaixando || card.dataset.id !== id) return;
+    const item = itemDe(pageIdx, id);
+    const opcao = Texto.opcoesDaEscolha(item)[Number(card.dataset.opcao)];
+    if (!opcao) return;
+    const lang = IDIOMAS[idioma].lang;
+    st.erros = st.erros || {};
+
+    if (!opcao.certa) {
+        // Sem castigo e sem recomeçar: o cartão balança, fica vermelhinho um instante e a voz explica o porquê
+        st.erros[id] = (st.erros[id] || 0) + 1;
+        playSound('hint');
+        nudge(card);
+        card.classList.remove('opcao-errada');
+        void card.offsetWidth;
+        card.classList.add('opcao-errada');
+        setTimeout(() => card.classList.remove('opcao-errada'), 1200);
+        if (st.erros[id] >= 2) {
+            const certa = Array.from(document.querySelectorAll(`#opcoes-${pageIdx} .carta-opcao`))
+                .find(el => (Texto.opcoesDaEscolha(item)[Number(el.dataset.opcao)] || {}).certa);
+            if (certa) certa.classList.add('opcao-dica');   // não deixa a criança presa
+        }
+        falar(Texto.dicaDaEscolha(item, opcao, t, lang));
+        return;
+    }
+
+    st.encaixando = true;
+    st.usados.add(id);
+    st.ultimo = id;
+    completeCard(card, coords);
+    document.querySelectorAll(`#opcoes-${pageIdx} .carta-opcao`).forEach(outra => { if (outra !== card) outra.classList.add('card-waiting'); });
+    // A resposta entra na faixa: na lacuna do versinho (com a rima destacada) ou embaixo da pergunta
+    const frase = document.querySelector(`#escolha-${pageIdx} .escolha-frase`);
+    if (frase) {
+        const temLacuna = String(t(item.frase) || '').includes('___');
+        frase.innerHTML = temLacuna
+            ? fraseDaEscolhaHtml(item, String(t(opcao.texto)))
+            : `${fraseDaEscolhaHtml(item)}<span class="escolha-resposta">✔ ${escapeHtml(t(opcao.texto))}</span>`;
+        frase.classList.add('frase-completa');
+    }
+    const fala = falar(Texto.acertoDaEscolha(item, t, lang));
+    lensImaginationState[pageIdx] = false;
+    const terminou = st.usados.size === ordem.length;
+    if (terminou) {
+        st.completo = true;
+        setTimeout(() => playSound('fanfare'), 600);
+        renderScene(pageIdx).then(() => inviteImagination(pageIdx));
+    } else {
+        playSound('wordPop');
+        renderScene(pageIdx);
+    }
+    // A próxima rodada vem quando a voz termina de ler o acerto (com um mínimo, para a criança ver a resposta)
+    const inicio = performance.now();
+    let seguiu = false;
+    const seguir = () => {
+        if (seguiu) return;
+        seguiu = true;
+        const espera = Math.max(0, 1600 - (performance.now() - inicio)) + PAUSA_ESCOLHA;
+        setTimeout(() => {
+            if (pageState[pageIdx] !== st) return;   // a página recomeçou no meio da pausa
+            st.encaixando = false;
+            mostrarEscolha(pageIdx);
+            // A pista da rodada nova é lida, se a criança ainda está nesta página e nada mais está falando
+            const nova = ordem[st.usados.size];
+            if (!terminou && nova && currentPage === pageIdx && !isReadingPage && !(narracaoCena && narracaoCena.pagina === pageIdx)) {
+                falar(Texto.pistaDaEscolha(itemDe(pageIdx, nova), t, lang));
+            }
+        }, espera);
+    };
+    Promise.resolve(fala).then(seguir, seguir);
+    setTimeout(seguir, ESPERA_MAX_ESCOLHA);
 }
 
 /* =====================================================================
@@ -3690,6 +3867,7 @@ function reiniciarPagina(i, opcoes = {}) {
     if (c && c.tipo === 'ordem') escreverNaFaixa(i);
     if (c && c.tipo === 'pedido') mostrarPedido(i);
     if (c && c.tipo === 'completar') mostrarCompletar(i);
+    if (c && c.tipo === 'escolha') mostrarEscolha(i);
     const cenaR = cenaDe(i);
     if (cenaR && typeof cenaR.aoReiniciar === 'function') cenaR.aoReiniciar(apiDaPagina(i));   // ex.: a flecha volta para o arco
     renderScene(i);
@@ -3842,6 +4020,7 @@ function traduzirCartoes(i) {
     if (!c || !area) return;
     // Completar: a faixa e as letras são refeitas no idioma atual (uma tradução pode trazer as suas palavras e letras)
     if (c.tipo === 'completar') { mostrarCompletar(i); return; }
+    if (c.tipo === 'escolha') { mostrarEscolha(i); return; }
     const ids = Array.from(area.querySelectorAll('.draggable-card')).map(card => card.dataset.id).sort().join('|');
     if (ids !== c.itens.map(item => item.id).sort().join('|')) {
         pageState[i] = { usados: new Set(), ultimo: null };
@@ -4418,6 +4597,7 @@ function iniciarLivro() {
         if (c && c.tipo === 'progressivo') updateProgressHints(i);
         if (c && c.tipo === 'pedido') mostrarPedido(i);
         if (c && c.tipo === 'completar') mostrarCompletar(i);
+        if (c && c.tipo === 'escolha') mostrarEscolha(i);
         renderCamadas(i);
         atualizarTrava(i);
         if (lensImaginationState[i]) updateLensUI(i, sceneFor(i).badge);   // página que abre na Imaginação

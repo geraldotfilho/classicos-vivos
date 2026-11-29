@@ -145,7 +145,8 @@
        tools/exportar-frases.mjs lista o que gravar. `texto` é EXATAMENTE o que o motor fala;
        `chave` é como o motor procura a gravação (letra isolada: "letra:h", para não se confundir com a
        palavra "a"/"o"). Tipos: comando (🔊 do quadro 🎮), cartao, silaba, letra (ordem/pedido),
-       pegadinha, contagem, dica (letra errada do 'completar'). `t` traduz (a do motor); `lang` é o código das minúsculas (pt-BR, en-GB...). */
+       pegadinha, contagem, dica (letra errada do 'completar', opção errada da 'escolha', cartão fora da hora no 'ordem'),
+       pista (pergunta/versinho da 'escolha') e acerto (fala do acerto da 'escolha'). `t` traduz (a do motor); `lang` é o código das minúsculas (pt-BR, en-GB...). */
     // Assinatura soletrada: todos os cartões da atividade 'ordem' são uma letra só
     function cartoesSaoLetras(cartoes, t) {
         return !!cartoes && cartoes.tipo === 'ordem' && (cartoes.itens || []).every(x => Array.from(t(x.palavra) || '').length === 1);
@@ -168,6 +169,17 @@
             const letras = cartoesSaoLetras(c, t);
             const silabas = !letras && /s[íi]lab|syllab|pedacinho|pieces|morceaux|trocito/i.test(String(t(comando) || ''));
             (c.ordem || []).forEach(id => add(letras ? 'letra' : silabas ? 'silaba' : 'cartao', palavra(item(id))));
+            // Dica falada do cartão tocado fora da hora (ou da distratora, que não está na história)
+            (c.itens || []).filter(x => x.dica).forEach(x => add('dica', t(x.dica)));
+        } else if (c.tipo === 'escolha') {
+            // Escolha guiada: a pergunta/versinho da rodada (🔊 da faixa), a fala do acerto e a dica de cada opção errada
+            ordemDaEscolha(c).forEach(id => {
+                const x = item(id);
+                if (!x.frase) return;
+                add('pista', pistaDaEscolha(x, t, lang));
+                add('acerto', acertoDaEscolha(x, t, lang));
+                opcoesDaEscolha(x).filter(o => !o.certa).forEach(o => add('dica', dicaDaEscolha(x, o, t, lang)));
+            });
         } else if (c.tipo === 'pedido') {
             (c.pedidos || []).forEach(id => add('cartao', palavra(item(id))));
             (c.itens || []).filter(x => x.pegadinha).forEach(x => add('pegadinha', t(x.pegadinha)));
@@ -257,6 +269,57 @@
         return molde(l, errada, falaDaPalavraCompleta(item, t, lang, textoDaPagina));
     }
 
+    /* ---- Escolha guiada (tipo 'escolha', AGENTS.md §2.5) ----
+       Cada item é uma rodada: { id, frase: 'Olha a COSTELA, macia e ___!', opcoes: [{ texto: 'BELA', certa: true },
+       { texto: 'BOA', dica: '...' }], rima?: 'ELA', pista?: '...', fala?: '...' }. A pista (a frase ou pergunta da faixa) é
+       escrita e falada pelo 🔊; as opções (palavras ou frases curtas) a criança LÊ: a voz só as diz depois do acerto.
+       `___` marca a lacuna da frase. `rima`: o finalzinho que a palavra-alvo e a certa têm em comum (destacado no acerto). */
+    const ordemDaEscolha = (c) => c.ordem || (c.itens || []).map(x => x.id);
+
+    function opcoesDaEscolha(item) {
+        return (item.opcoes || []).map(o => (typeof o === 'string' ? { texto: o } : { ...o }))
+            .map(o => ({ ...o, texto: String(o.texto ?? '').normalize('NFC'), certa: !!o.certa }));
+    }
+
+    // Palavras em MAIÚSCULAS viram minúsculas na fala (a voz não lê "COSTELA" como sigla); a frase ganha a 1ª maiúscula
+    function falaNatural(texto, lang) {
+        const s = prepararFala(String(texto ?? '')
+            .replace(/[\p{Extended_Pictographic}️‍]/gu, '')
+            .replace(/(?<!\p{L})\p{Lu}{2,}(?!\p{L})/gu, (p) => p.toLocaleLowerCase(lang || 'pt-BR')));
+        return s ? s[0].toLocaleUpperCase(lang || 'pt-BR') + s.slice(1) : s;
+    }
+
+    /* O que o 🔊 da faixa fala: a pergunta, ou a frase com a lacuna em suspense ("Olha a costela, macia e…") */
+    function pistaDaEscolha(item, t, lang) {
+        if (item.pista) return t(item.pista);
+        const frase = String(t(item.frase) || '');
+        const k = frase.indexOf('___');
+        return falaNatural(k >= 0 ? `${frase.slice(0, k).trimEnd()}…` : frase, lang);
+    }
+
+    function opcaoCerta(item) {
+        return opcoesDaEscolha(item).find(o => o.certa) || null;
+    }
+
+    /* Frase da faixa já com a resposta no lugar da lacuna (ou a pergunta, se não houver lacuna) */
+    function fraseCompleta(item, t) {
+        const certa = opcaoCerta(item);
+        return String(t(item.frase) || '').replace('___', certa ? t(certa.texto) : '___');
+    }
+
+    /* A fala do acerto: a do item, ou a frase completa (com lacuna) ou a opção certa lida (frase escolhida) */
+    function acertoDaEscolha(item, t, lang) {
+        if (item.fala) return t(item.fala);
+        const certa = opcaoCerta(item);
+        if (String(t(item.frase) || '').includes('___')) return falaNatural(fraseCompleta(item, t), lang);
+        return falaNatural(certa ? t(certa.texto) : '', lang);
+    }
+
+    const DICA_ESCOLHA = { pt: 'Ainda não! Leia de novo, devagarinho.', en: 'Not yet! Read it again, slowly.', fr: 'Pas encore ! Relis doucement.', es: '¡Todavía no! Lee otra vez, despacito.' };
+    function dicaDaEscolha(item, opcao, t, lang) {
+        return opcao.dica ? t(opcao.dica) : DICA_ESCOLHA[String(lang || 'pt').slice(0, 2)] || DICA_ESCOLHA.pt;
+    }
+
     /* Nome da letra isolada (a voz do aparelho lê "h" sozinho de qualquer jeito, e o "a" do inglês como artigo) */
     const NOMES_LETRAS = {
         pt: 'á bê cê dê é efe gê agá i jota cá ele eme ene ó pê quê erre esse tê u vê dáblio xis ípsilon zê',
@@ -273,7 +336,8 @@
     }
 
     const api = { segmentarTexto, frasesDaPagina, paginaParaHtml, falasDaPagina, tituloDaPagina, falaDaFrase, textoDaFrase, falaSilabica, prepararFala, slug, escapeHtml, falasDaAtividade, cartoesSaoLetras, nomeDaLetra,
-        ordemDoCompletar, lacunaDoCompletar, opcoesDoCompletar, letraCerta, silabasDoCompletar, falaDaPalavraCompleta, palavrasDoCompletar, dicaDoCompletar };
+        ordemDoCompletar, lacunaDoCompletar, opcoesDoCompletar, letraCerta, silabasDoCompletar, falaDaPalavraCompleta, palavrasDoCompletar, dicaDoCompletar,
+        ordemDaEscolha, opcoesDaEscolha, opcaoCerta, fraseCompleta, pistaDaEscolha, acertoDaEscolha, dicaDaEscolha };
     if (typeof module === 'object' && module.exports) module.exports = api;
     else raiz.Texto = api;
 })(typeof window !== 'undefined' ? window : globalThis);

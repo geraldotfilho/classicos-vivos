@@ -1995,89 +1995,155 @@
   "audioFalas": "robin-hood/audio/falas/<id>.mp3",
   "falas": [
     {
-      "id": "ajude-o-acougueiro-robin-a-atend-bb4a9e",
+      "id": "na-feira-quem-vende-chama-a-freg-beab50",
       "tipo": "comando",
-      "chave": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "texto": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "fala": "Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "hash": "122a30c80d",
+      "chave": "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.",
+      "texto": "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.",
+      "fala": "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.",
+      "hash": "c6bb6976c8",
       "paginas": [
         4
       ]
     },
     {
-      "id": "costela-5c3c06",
-      "tipo": "cartao",
-      "chave": "costela",
-      "texto": "costela",
-      "fala": "costela",
-      "hash": "81dbc08307",
+      "id": "olha-a-costela-macia-e-ba4def",
+      "tipo": "pista",
+      "chave": "Olha a costela, macia e…",
+      "texto": "Olha a costela, macia e…",
+      "fala": "Olha a costela, macia e…",
+      "hash": "e4d34ce86f",
       "paginas": [
         4
       ]
     },
     {
-      "id": "assado-624670",
-      "tipo": "cartao",
-      "chave": "assado",
-      "texto": "assado",
-      "fala": "assado",
-      "hash": "b0f007da62",
+      "id": "olha-a-costela-macia-e-bela-cost-a7df66",
+      "tipo": "acerto",
+      "chave": "Olha a costela, macia e bela! Costela, bela: rimou!",
+      "texto": "Olha a costela, macia e bela! Costela, bela: rimou!",
+      "fala": "Olha a costela, macia e bela! Costela, bela: rimou!",
+      "hash": "6b408e3d50",
       "paginas": [
         4
       ]
     },
     {
-      "id": "linguica-0efeb6",
-      "tipo": "cartao",
-      "chave": "linguiça",
-      "texto": "linguiça",
-      "fala": "linguiça",
-      "hash": "49c15872cd",
+      "id": "macia-e-boa-e-gostoso-mas-nao-ri-cc27c6",
+      "tipo": "dica",
+      "chave": "Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "texto": "Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "fala": "Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "hash": "d8fd1df99a",
       "paginas": [
         4
       ]
     },
     {
-      "id": "janela-janela-serve-para-olhar-a-5e7dc7",
-      "tipo": "pegadinha",
-      "chave": "Janela? Janela serve para olhar a rua e não vai para o almoço de ninguém! Vamos escolher de novo!",
-      "texto": "Janela? Janela serve para olhar a rua e não vai para o almoço de ninguém! Vamos escolher de novo!",
-      "fala": "Janela? Janela serve para olhar a rua e não vai para o almoço de ninguém! Vamos escolher de novo!",
-      "hash": "179ba019c9",
+      "id": "macia-e-mole-ate-combina-mas-nao-1326ca",
+      "tipo": "dica",
+      "chave": "Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "texto": "Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "fala": "Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!",
+      "hash": "d3c302d40c",
       "paginas": [
         4
       ]
     },
     {
-      "id": "calcado-calcado-e-para-o-pe-ning-2bb53b",
-      "tipo": "pegadinha",
-      "chave": "Calçado? Calçado é para o pé, ninguém vai morder um sapato no jantar! Vamos tentar de novo!",
-      "texto": "Calçado? Calçado é para o pé, ninguém vai morder um sapato no jantar! Vamos tentar de novo!",
-      "fala": "Calçado? Calçado é para o pé, ninguém vai morder um sapato no jantar! Vamos tentar de novo!",
-      "hash": "e813ce3583",
+      "id": "olha-o-assado-quentinho-e-586700",
+      "tipo": "pista",
+      "chave": "Olha o assado, quentinho e…",
+      "texto": "Olha o assado, quentinho e…",
+      "fala": "Olha o assado, quentinho e…",
+      "hash": "8179053b8e",
       "paginas": [
         4
       ]
     },
     {
-      "id": "preguica-preguica-so-da-vontade-098005",
-      "tipo": "pegadinha",
-      "chave": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
-      "texto": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
-      "fala": "Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!",
-      "hash": "d7f99471f4",
+      "id": "olha-o-assado-quentinho-e-dourad-d219c8",
+      "tipo": "acerto",
+      "chave": "Olha o assado, quentinho e dourado! Assado, dourado: rimou!",
+      "texto": "Olha o assado, quentinho e dourado! Assado, dourado: rimou!",
+      "fala": "Olha o assado, quentinho e dourado! Assado, dourado: rimou!",
+      "hash": "cb83aa5770",
       "paginas": [
         4
       ]
     },
     {
-      "id": "ajude-clara-a-vestir-o-disfarce-135b42",
+      "id": "quentinho-e-cheiroso-que-delicia-7fc9ee",
+      "tipo": "dica",
+      "chave": "Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "texto": "Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "fala": "Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "hash": "d754abcfdc",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "quentinho-e-macio-hummm-mas-nao-b4a8c4",
+      "tipo": "dica",
+      "chave": "Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "texto": "Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "fala": "Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!",
+      "hash": "9a12b9edda",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "olha-a-linguica-que-espanta-a-f72540",
+      "tipo": "pista",
+      "chave": "Olha a linguiça, que espanta a…",
+      "texto": "Olha a linguiça, que espanta a…",
+      "fala": "Olha a linguiça, que espanta a…",
+      "hash": "615bdd64cb",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "olha-a-linguica-que-espanta-a-pr-5afad6",
+      "tipo": "acerto",
+      "chave": "Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!",
+      "texto": "Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!",
+      "fala": "Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!",
+      "hash": "096d05fb1d",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "espanta-a-fome-espanta-mesmo-mas-c5c89c",
+      "tipo": "dica",
+      "chave": "Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "texto": "Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "fala": "Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "hash": "db694221ba",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "espanta-a-sede-linguica-da-e-mai-3412e9",
+      "tipo": "dica",
+      "chave": "Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "texto": "Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "fala": "Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!",
+      "hash": "60209f7683",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "ajude-clara-a-vestir-o-disfarce-7f0cdc",
       "tipo": "comando",
-      "chave": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
-      "texto": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
-      "fala": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.",
-      "hash": "ee9cd22980",
+      "chave": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.",
+      "texto": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.",
+      "fala": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.",
+      "hash": "48130ff228",
       "paginas": [
         8
       ]
@@ -2171,12 +2237,12 @@
       ]
     },
     {
-      "id": "ajude-joao-pequeno-a-vencer-o-jo-49711c",
+      "id": "ajude-joao-pequeno-a-vencer-o-jo-3ff0f5",
       "tipo": "comando",
-      "chave": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
-      "texto": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
-      "fala": "Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.",
-      "hash": "576681f11c",
+      "chave": "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!",
+      "texto": "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!",
+      "fala": "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!",
+      "hash": "920bb2bbdd",
       "paginas": [
         9
       ]
@@ -2215,78 +2281,144 @@
       ]
     },
     {
-      "id": "ajude-joao-pequeno-e-mestra-mart-e08261",
+      "id": "o-salto-foi-no-finalzinho-antes-2bea78",
+      "tipo": "dica",
+      "chave": "O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!",
+      "texto": "O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!",
+      "fala": "O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!",
+      "hash": "568bb9d5f8",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "cai-nada-disso-joao-quase-escorr-a2e343",
+      "tipo": "dica",
+      "chave": "Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!",
+      "texto": "Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!",
+      "fala": "Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!",
+      "hash": "58e01e5adc",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "calma-antes-do-giro-joao-preciso-9b374d",
+      "tipo": "dica",
+      "chave": "Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua.",
+      "texto": "Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua.",
+      "fala": "Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua.",
+      "hash": "279a2d6bf4",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "ajude-mestra-marta-e-joao-a-conf-799dc6",
       "tipo": "comando",
-      "chave": "Ajude João Pequeno e Mestra Marta a conferir o que vai na carroça antes de passar pelo portão! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "texto": "Ajude João Pequeno e Mestra Marta a conferir o que vai na carroça antes de passar pelo portão! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "fala": "Ajude João Pequeno e Mestra Marta a conferir o que vai na carroça antes de passar pelo portão! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
-      "hash": "934bedcf9a",
+      "chave": "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.",
+      "texto": "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.",
+      "fala": "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.",
+      "hash": "d34a7f58ae",
       "paginas": [
         14
       ]
     },
     {
-      "id": "bolo-214189",
-      "tipo": "cartao",
-      "chave": "bolo",
-      "texto": "bolo",
-      "fala": "bolo",
-      "hash": "951d85cdd4",
+      "id": "o-que-tem-no-cesto-018d90",
+      "tipo": "pista",
+      "chave": "O que tem no cesto?",
+      "texto": "O que tem no cesto?",
+      "fala": "O que tem no cesto?",
+      "hash": "acd8cf4ca4",
       "paginas": [
         14
       ]
     },
     {
-      "id": "mel-2f629c",
-      "tipo": "cartao",
-      "chave": "mel",
-      "texto": "mel",
-      "fala": "mel",
-      "hash": "f24b120f8d",
+      "id": "isso-tem-bolo-no-cesto-d4f192",
+      "tipo": "acerto",
+      "chave": "Isso! Tem bolo no cesto.",
+      "texto": "Isso! Tem bolo no cesto.",
+      "fala": "Isso! Tem bolo no cesto.",
+      "hash": "13ae61b1fe",
       "paginas": [
         14
       ]
     },
     {
-      "id": "carta-b0f8e7",
-      "tipo": "cartao",
-      "chave": "carta",
-      "texto": "carta",
-      "fala": "carta",
-      "hash": "fac44fc1e0",
+      "id": "bola-no-cesto-bola-e-para-chutar-770541",
+      "tipo": "dica",
+      "chave": "Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!",
+      "texto": "Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!",
+      "fala": "Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!",
+      "hash": "52c0c7bd44",
       "paginas": [
         14
       ]
     },
     {
-      "id": "rolo-rolo-de-massa-nao-e-comida-0f1dd9",
-      "tipo": "pegadinha",
-      "chave": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
-      "texto": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
-      "fala": "Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!",
-      "hash": "26af1bc11c",
+      "id": "e-dentro-do-pote-927668",
+      "tipo": "pista",
+      "chave": "E dentro do pote?",
+      "texto": "E dentro do pote?",
+      "fala": "E dentro do pote?",
+      "hash": "aa9b251574",
       "paginas": [
         14
       ]
     },
     {
-      "id": "anel-anel-vai-no-dedo-e-nao-adoc-13e46b",
-      "tipo": "pegadinha",
-      "chave": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
-      "texto": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
-      "fala": "Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!",
-      "hash": "8936b4fa86",
+      "id": "isso-tem-mel-no-pote-d9bb80",
+      "tipo": "acerto",
+      "chave": "Isso! Tem mel no pote.",
+      "texto": "Isso! Tem mel no pote.",
+      "fala": "Isso! Tem mel no pote.",
+      "hash": "3748518083",
       "paginas": [
         14
       ]
     },
     {
-      "id": "lata-uma-lata-vazia-so-faz-barul-d59767",
-      "tipo": "pegadinha",
-      "chave": "Lata? Uma lata vazia só faz barulho na carroça e chama os guardas! Precisamos da carta escrita pelo Xerife!",
-      "texto": "Lata? Uma lata vazia só faz barulho na carroça e chama os guardas! Precisamos da carta escrita pelo Xerife!",
-      "fala": "Lata? Uma lata vazia só faz barulho na carroça e chama os guardas! Precisamos da carta escrita pelo Xerife!",
-      "hash": "dd6f44c854",
+      "id": "mar-no-pote-o-mar-e-enorme-cheio-82fdc1",
+      "tipo": "dica",
+      "chave": "Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!",
+      "texto": "Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!",
+      "fala": "Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!",
+      "hash": "ff98a3e5f2",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "e-a-carta-do-xerife-639df2",
+      "tipo": "pista",
+      "chave": "E a carta do Xerife?",
+      "texto": "E a carta do Xerife?",
+      "fala": "E a carta do Xerife?",
+      "hash": "4b58794ac7",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "isso-a-carta-esta-no-bolso-tudo-1801f5",
+      "tipo": "acerto",
+      "chave": "Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!",
+      "texto": "Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!",
+      "fala": "Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!",
+      "hash": "4430a95792",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "no-bolo-a-carta-ia-ficar-toda-me-dc582e",
+      "tipo": "dica",
+      "chave": "No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!",
+      "texto": "No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!",
+      "fala": "No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!",
+      "hash": "64f6b92c05",
       "paginas": [
         14
       ]

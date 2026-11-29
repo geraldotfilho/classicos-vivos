@@ -1287,6 +1287,178 @@ h1, h2, h3, h4, .font-display {
     .letra-lacuna.lacuna-dica:empty::after { animation: none; opacity: 0.25; }
 }
 
+/* Escolha guiada (tipo 'escolha'): a pista escrita na faixa (versinho com lacuna ou pergunta) e, embaixo, as opções para ler */
+.faixa-escolha {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 10px 6px;
+    border-radius: 12px;
+    border: 2px dashed #D97706;
+    background: #FFF7E6;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    color: #78350F;
+}
+.escolha-topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 4px 10px;
+    font-size: 0.85rem;
+}
+.escolha-passos { display: inline-flex; gap: 6px; }
+.escolha-passo {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    background: #FFFFFF;
+    border: 2px solid #FCD34D;
+    color: #92400E;
+}
+.escolha-passo.pedido-agora { border-color: #F59E0B; box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.55); transform: scale(1.1); }
+.escolha-passo.pedido-depois { opacity: 0.45; }
+.escolha-passo.pedido-servido { background: #16A34A; border-color: #16A34A; color: #FFFFFF; }
+.escolha-linha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    max-width: 100%;
+}
+.btn-ouvir-pista {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #FBBF24;
+    border: 2px solid #D97706;
+    color: #451A03;
+    font-size: 1.05rem;
+}
+.btn-ouvir-pista:active { transform: scale(0.94); }
+.escolha-frase {
+    font-size: clamp(1.05rem, 1.9vw, 1.4rem);
+    line-height: 1.35;
+    text-align: center;
+    color: #451A03;
+}
+.escolha-alvo { color: #9A3412; }
+.escolha-lacuna {
+    display: inline-block;
+    min-width: 3.2em;
+    height: 1.2em;
+    margin: 0 2px;
+    vertical-align: -0.2em;
+    border: 3px dashed #F59E0B;
+    border-radius: 10px;
+    background: #FFFFFF;
+    animation: lacunaChama 1.6s ease-in-out infinite;
+}
+.escolha-lacuna.lacuna-cheia {
+    height: auto;
+    min-width: 0;
+    padding: 0 6px;
+    vertical-align: baseline;
+    border-style: solid;
+    border-color: #10B981;
+    background: #D1FAE5;
+    color: #047857;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+/* O finalzinho que rima, igual nas duas palavras: COST[ELA] · B[ELA] */
+.rima-destaque {
+    color: #BE185D;
+    background: #FCE7F3;
+    border-radius: 6px;
+    padding: 0 1px;
+}
+.escolha-resposta {
+    display: block;
+    margin-top: 2px;
+    padding: 1px 10px;
+    border-radius: 9999px;
+    background: #D1FAE5;
+    border: 2px solid #10B981;
+    color: #065F46;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.opcoes-escolha {
+    flex: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+    padding-bottom: 2px;
+}
+.opcoes-escolha:empty { display: none; }
+.draggable-card.carta-opcao {
+    min-width: 96px;
+    min-height: 52px;
+    padding: 4px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 14px;
+    border: 3px solid #F59E0B;
+    background: #FFFFFF;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    line-height: 1.15;
+    color: #78350F;
+}
+/* Opções que são frases: uma por linha, largas, letra um pouco menor */
+.opcoes-escolha.opcoes-frases { flex-direction: column; align-items: stretch; gap: 8px; }
+.opcoes-escolha.opcoes-frases .carta-opcao { font-size: clamp(1rem, 1.8vw, 1.3rem); min-height: 48px; }
+.draggable-card.carta-opcao.opcao-errada {
+    border-color: #FB7185;
+    background: #FFF1F2;
+    color: #BE123C;
+}
+/* Depois de 2 erros na rodada, a opção certa brilha de leve (não deixa a criança presa) */
+.draggable-card.carta-opcao.opcao-dica { animation: opcaoDica 1.8s ease-in-out infinite; }
+@keyframes opcaoDica {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    50% { box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.45); }
+}
+.faixa-escolha.escolha-fim { gap: 6px; }
+.escolha-prontas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 10px;
+}
+.escolha-pronta {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    background: #D1FAE5;
+    border: 2px solid #10B981;
+    color: #065F46;
+    font-size: 1.05rem;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (orientation: portrait) {
+    .escolha-frase { font-size: clamp(1.05rem, 3.4vw, 1.4rem); }
+    .draggable-card.carta-opcao { font-size: clamp(1.1rem, 3.4vw, 1.5rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .escolha-lacuna, .escolha-lacuna.lacuna-cheia, .escolha-resposta, .escolha-pronta, .draggable-card.carta-opcao.opcao-dica { animation: none; }
+}
+
 /* Fim da parte: convite para a próxima */
 .fim-parte {
     background: rgba(253, 230, 138, 0.9);

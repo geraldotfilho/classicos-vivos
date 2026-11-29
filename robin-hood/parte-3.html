@@ -443,7 +443,7 @@
             {
                 capitulo: '🧺 Capítulo 30 • A Barraca Mais Animada da Feira', corCapitulo: 'text-emerald-700',
                 titulo: 'Três Vezes Mais Barato!',
-                comandoAtividade: 'Ajude o açougueiro Robin a atender as famílias na feira! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!',
+                comandoAtividade: 'Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.',
                 voceSabia: 'Nas feiras antigas, não existia balança digital! Os feirantes usavam balanças de dois pratos: de um lado colocavam o peso de ferro e, do outro, o embrulho da compra. Quando os dois pratos ficavam na mesma altura, o peso estava certinho!',
                 texto: `Na praça de Nortigão, as barracas estavam quietas e tristes por causa do novo imposto do Xerife. As famílias olhavam os preços altos, balançavam a cabeça e iam embora sem comprar nada. Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.
 
@@ -473,23 +473,40 @@
                         const etapas = [null, 'p4-stage-1.webp', 'p4-stage-2.webp', 'p4-stage-3.webp'];
                         const legendas = [
                             null,
-                            '🥩 Costela Macia Pesada na Balança!',
-                            '🍗 Assado Dourado Saindo para as Famílias!',
+                            '🥩 Costela Macia Embrulhada para a Família!',
+                            '🍗 Frango Assado Dourado no Balcão!',
                             '🌭 Linguiça Cheirosa e Fila Inteira Sorrindo!'
                         ];
                         return { src: etapas[n], legenda: legendas[n] };
                     },
+                    // Escolha guiada (rima): os versinhos de feirante (pregões). A palavra-alvo vem escrita e falada no
+                    // versinho, nada de emoji; uma distratora combina no sentido mas não rima (a criança presta atenção
+                    // no SOM), a outra é fácil de ler e descartar. No acerto, o finalzinho comum fica colorido nas duas.
                     cartoes: {
-                        tipo: 'pedido',
-                        rotulo: '🧺 Para o embrulho das famílias:',
-                        pedidos: ['costela', 'assado', 'linguica'],
+                        tipo: 'escolha',
+                        rotulo: '📣 Versinho do açougueiro:',
                         itens: [
-                            { id: 'janela', palavra: 'JANELA', emoji: '🪟', pegadinha: 'Janela? Janela serve para olhar a rua e não vai para o almoço de ninguém! Vamos escolher de novo!' },
-                            { id: 'costela', palavra: 'COSTELA', emoji: '🥩' },
-                            { id: 'calcado', palavra: 'CALÇADO', emoji: '👟', pegadinha: 'Calçado? Calçado é para o pé, ninguém vai morder um sapato no jantar! Vamos tentar de novo!' },
-                            { id: 'assado', palavra: 'ASSADO', emoji: '🍗' },
-                            { id: 'preguica', palavra: 'PREGUIÇA', emoji: '🦥', pegadinha: 'Preguiça? Preguiça só dá vontade de cochilar na rede e não enche a barriga! Vamos escolher a palavra certa!' },
-                            { id: 'linguica', palavra: 'LINGUIÇA', emoji: '🌭' }
+                            { id: 'costela', emoji: '🥩', frase: 'Olha a COSTELA, macia e ___!', rima: 'ELA',
+                              fala: 'Olha a costela, macia e bela! Costela, bela: rimou!',
+                              opcoes: [
+                                  { texto: 'BOA', dica: 'Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!' },
+                                  { texto: 'BELA', certa: true },
+                                  { texto: 'MOLE', dica: 'Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!' }
+                              ] },
+                            { id: 'assado', emoji: '🍗', frase: 'Olha o ASSADO, quentinho e ___!', rima: 'ADO',
+                              fala: 'Olha o assado, quentinho e dourado! Assado, dourado: rimou!',
+                              opcoes: [
+                                  { texto: 'CHEIROSO', dica: 'Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!' },
+                                  { texto: 'MACIO', dica: 'Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!' },
+                                  { texto: 'DOURADO', certa: true }
+                              ] },
+                            { id: 'linguica', emoji: '🌭', frase: 'Olha a LINGUIÇA, que espanta a ___!', rima: 'IÇA',
+                              fala: 'Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!',
+                              opcoes: [
+                                  { texto: 'PREGUIÇA', certa: true },
+                                  { texto: 'FOME', dica: 'Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!' },
+                                  { texto: 'SEDE', dica: 'Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!' }
+                              ] }
                         ]
                     }
                 }
@@ -574,7 +591,7 @@
             {
                 capitulo: '🪵 Capítulo 34 • O Cartaz dos Jogos de Força', corCapitulo: 'text-emerald-700',
                 titulo: 'Um Gigante com Nome Novo',
-                comandoAtividade: 'Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra: toque na letra certa.',
+                comandoAtividade: 'Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.',
                 texto: `Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!
 
                     No dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!
@@ -618,7 +635,7 @@
                                   M: 'Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!',
                                   L: 'Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!'
                               } },
-                            { id: 'peruca', palavra: 'PERUCA', silabas: 'PE • RU • CA', falta: 'R', posicao: 2, emoji: '🧡', opcoes: ['R', 'L', 'D'],
+                            { id: 'peruca', palavra: 'PERUCA', silabas: 'PE • RU • CA', falta: 'R', posicao: 2, emoji: '👨‍🦰', opcoes: ['R', 'L', 'D'],
                               dicas: {
                                   L: 'Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!',
                                   D: 'Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!'
@@ -640,7 +657,7 @@
             {
                 capitulo: '🏆 Capítulo 35 • O Gigante na Feira de Jogos', corCapitulo: 'text-amber-700',
                 titulo: 'Equilíbrio de Bastão na Praça',
-                comandoAtividade: 'Ajude João Pequeno a vencer o jogo de equilíbrio na praça! Toque nos cartões na mesma ordem dos movimentos dele no texto.',
+                comandoAtividade: 'Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!',
                 voceSabia: 'Nas festas antigas das vilas inglesas, o jogo de equilíbrio com bastões compridos de madeira era um esporte muito popular! Vencia quem tivesse mais jeito e firmeza nos pés.',
                 texto: `Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum! Homens e mulheres subiam num palco de madeira para o jogo de {{EQUILÍBRIO|E • QUI • LÍ • BRI • O|⚖️}} com {{BASTÃO|BAS • TÃO|🦯}}. Quem brilhava primeiro era uma ferreira forte e habilidosa, vencendo um adversário atrás do outro, sob muitas palmas!
 
@@ -680,10 +697,13 @@
                         tipo: 'ordem',
                         faixaVazia: 'O que João faz primeiro?',
                         ordem: ['firma', 'gira', 'salta'],
+                        // CAI é a distratora (compreensão: ele QUASE escorregou); cada cartão fora da hora ganha uma dica que
+                        // devolve a criança para a história, em vez de só balançar
                         itens: [
-                            { id: 'salta', palavra: 'SALTA', emoji: '🪵' },
+                            { id: 'salta', palavra: 'SALTA', emoji: '🪵', dica: 'O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!' },
+                            { id: 'cai', palavra: 'CAI', emoji: '🪵', dica: 'Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!' },
                             { id: 'firma', palavra: 'FIRMA', emoji: '🪵' },
-                            { id: 'gira', palavra: 'GIRA', emoji: '🪵' }
+                            { id: 'gira', palavra: 'GIRA', emoji: '🪵', dica: 'Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua.' }
                         ]
                     }
                 }
@@ -781,7 +801,7 @@
             {
                 capitulo: '🐴 Capítulo 40 • A Saída pelo Portão Grande', corCapitulo: 'text-amber-700',
                 titulo: 'Em Plena Luz do Dia!',
-                comandoAtividade: 'Ajude João Pequeno e Mestra Marta a conferir o que vai na carroça antes de passar pelo portão! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!',
+                comandoAtividade: 'Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.',
                 texto: `No pátio do castelo, João Pequeno pôs de volta a peruca laranja, o bigode postiço e o chapeuzinho minúsculo. Ele e Mestra Marta encheram a carroça da cozinha com cestos cobertos de panos brancos: pães, queijos, frutas, um {{BOLO|BO • LO|🍰}} dourado e potes de {{MEL|MEL|🍯}} que sobravam dos impostos injustos, além da {{CARTA|CAR • TA|✉️}} do Xerife bem guardada no bolso!
 
                     No portão grande do castelo, dois guardas de armadura cinza deram um passo à frente e cruzaram as lanças: — Alto lá! O que levam nessa carroça?
@@ -816,17 +836,31 @@
                         ];
                         return { src: etapas[n], legenda: legendas[n] };
                     },
+                    // Escolha guiada (leitura de frase + compreensão): duas frases curtas que diferem numa palavra só, quase
+                    // igual (BOLO × BOLA, MEL × MAR, BOLSO × BOLO). Só lendo a frase inteira, e lembrando da história, a criança
+                    // acerta; a frase errada é engraçada e a dica aponta a letra que muda.
                     cartoes: {
-                        tipo: 'pedido',
-                        rotulo: '🐴 Para levar na carroça da cozinha:',
-                        pedidos: ['bolo', 'mel', 'carta'],
+                        tipo: 'escolha',
+                        rotulo: '🧺 Conferindo a carroça:',
                         itens: [
-                            { id: 'rolo', palavra: 'ROLO', emoji: '🧻', pegadinha: 'Rolo? Rolo de massa não é comida pronta para a cesta das famílias! Vamos escolher de novo!' },
-                            { id: 'bolo', palavra: 'BOLO', emoji: '🍰' },
-                            { id: 'anel', palavra: 'ANEL', emoji: '💍', pegadinha: 'Anel? Anel vai no dedo e não adoça o pão de ninguém! Vamos tentar de novo!' },
-                            { id: 'mel', palavra: 'MEL', emoji: '🍯' },
-                            { id: 'lata', palavra: 'LATA', emoji: '🥫', pegadinha: 'Lata? Uma lata vazia só faz barulho na carroça e chama os guardas! Precisamos da carta escrita pelo Xerife!' },
-                            { id: 'carta', palavra: 'CARTA', emoji: '✉️' }
+                            { id: 'bolo', emoji: '🍰', frase: 'O que tem no cesto?',
+                              fala: 'Isso! Tem bolo no cesto.',
+                              opcoes: [
+                                  { texto: 'TEM BOLO NO CESTO.', certa: true },
+                                  { texto: 'TEM BOLA NO CESTO.', dica: 'Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!' }
+                              ] },
+                            { id: 'mel', emoji: '🍯', frase: 'E dentro do pote?',
+                              fala: 'Isso! Tem mel no pote.',
+                              opcoes: [
+                                  { texto: 'TEM MAR NO POTE.', dica: 'Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!' },
+                                  { texto: 'TEM MEL NO POTE.', certa: true }
+                              ] },
+                            { id: 'carta', emoji: '✉️', frase: 'E a carta do Xerife?',
+                              fala: 'Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!',
+                              opcoes: [
+                                  { texto: 'A CARTA ESTÁ NO BOLO.', dica: 'No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!' },
+                                  { texto: 'A CARTA ESTÁ NO BOLSO.', certa: true }
+                              ] }
                         ]
                     }
                 }

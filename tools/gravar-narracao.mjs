@@ -76,7 +76,8 @@ const ESTILO_FALAS = {
     silaba: 'literacy teacher saying each syllable once, clearly, as one short spoken sound; never spell it letter by letter',
     letra: 'literacy teacher saying the NAME of each letter of the alphabet once, clearly and warmly'
 };
-const GRUPO_FALA = { comando: 'comando', pegadinha: 'brincadeira', contagem: 'brincadeira', dica: 'brincadeira', cartao: 'cartao', silaba: 'silaba', letra: 'letra' };
+// 'pista' (pergunta/versinho da escolha) soa como convite; 'acerto' (o versinho completo, a frase certa lida) como festa
+const GRUPO_FALA = { comando: 'comando', pista: 'comando', pegadinha: 'brincadeira', contagem: 'brincadeira', dica: 'brincadeira', acerto: 'brincadeira', cartao: 'cartao', silaba: 'silaba', letra: 'letra' };
 
 // Elenco: quem fala nas frases com diálogo (roteiro em <livro>/audio/narracao/parte-N/roteiro.json).
 // Vozes da biblioteca pt-BR (docs/narracao/VOZES-PT-BR.md), escolhidas pelo Claude a pedido do humano (2026-10-24).
