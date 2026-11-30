@@ -4,6 +4,9 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-11-30 — Estudo do Lyria para as canções de Robin Hood
+- Pesquisa na documentação do Google sobre como musicar os poemas do enredo pelo app e pela API, controlar estilo e instrumentos e aproximar a voz cantada do Alan do Vale da falada: `docs/estudos/LYRIA-CANCOES.md`. Sem gasto.
+
 ## 2026-11-29 — Robin Hood Parte 3: revisões #84–#89 e publicação
 - Revisões do autor tratadas (texto, gravura tripla com animação do queixo, otimização das camadas animadas, tipo de atividade `completar`, João gigante, mula na carroça) e a parte saiu do rascunho para a estante. Arte: US$ 0,9665 (Batch). Caderno da P3 §3.
 
