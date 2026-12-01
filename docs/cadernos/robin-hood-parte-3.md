@@ -36,7 +36,7 @@ Atualizada com os **13 ajustes do autor** (2026-11-29): `imposto` em vez de taxa
 | 13 | 39 | **A Prova na Mesa do Xerife** | No escritório do Xerife (enquanto o mordomo ronca), João encontra o **rascunho do cartaz do torneio** com a letra e o carimbo roxo do Xerife + a **carta assinada mandando montar a barreira**! | Prova documental · `c-luz-p13` |
 | 14 | 40 | **A Saída pelo Portão Grande** | De peruca e chapeuzinho de volta, João escolta a carroça cheia de cestos guiada por Mestra Marta; os guardas reconhecem a cozinheira, riem do chapeuzinho e abrem o portão em plena luz do dia! | **Atividade 3** (`escolha`, leitura de frase: TEM BOLO × TEM BOLA NO CESTO, TEM MEL × TEM MAR NO POTE, A CARTA ESTÁ NO BOLSO × NO BOLO; §4) |
 | 15 | 41 | **Verde com Avental de Cozinheira** | Na borda de Xervedo, o bando recebe a carroça e entrega os cestos às famílias; no Grande Carvalho, **Mestra Marta** veste o verde sob seu avental branco (7ª integrante do Bando Verde!), e João pousa as provas na mesa | 7 amigos · `c-sol-p15` |
-| 16 | 42 | **O Ponto Frágil e o Caminho das Provas** | João revela o ponto frágil do Xerife; juntam a carta/rascunho carimbado + o **recibo assinado** de **Mestra Helena** (ourives negra que guardou a flecha no cofre) e planejam reunir as testemunhas; Grilo cita o frade do rio e o músico das feiras (**gancho P4**) | *Você sabia?* + gancho P4 · `c-provas-p16` |
+| 16 | 42 | **O Ponto Frágil e o Caminho das Provas** | João revela o ponto frágil do Xerife; juntam a carta/rascunho carimbado + o **recibo assinado** de **Mestra Helena** (ourives negra que guardou a flecha no cofre) e planejam reunir as testemunhas; Grilo ouviu falar de um músico que canta as histórias do bando nas feiras (**gancho P4**; até 2026-12-01 citava também um frade, §5) | *Você sabia?* + gancho P4 · `c-provas-p16` |
 
 
 ---
@@ -90,3 +90,15 @@ A parte agora sobe do som para a frase, uma habilidade por atividade:
 - **Motor**: tipo novo `escolha` (`AGENTS.md` §2.5); `ordem` aceita distratoras e `dica` por cartão; as falas novas (tipos `pista`, `acerto`, `dica`) saem na exportação.
 - **Gravuras**: as mesmas (`p4-stage-1..3`, `p14-stage-1..3`); a legenda da etapa 2 da pág. 4 passou a dizer "Frango Assado", que é o que a gravura mostra.
 - **Narração**: as falas novas das págs. 4, 9 e 14 entram na gravação da fase 6 (`docs/narracao/frases-robin-hood-parte-3.json`).
+
+---
+
+## 5. O frade saiu do gancho (2026-12-01)
+
+Na trilha das Partes 4 a 6 aprovada com o humano ([plano §2 e §5](../PLANO-ROBIN-HOOD.md)), **Frei Tuco saiu da obra** e o cantor se chama **Cauã**. A pág. 16 (Cap. 42) e a mensagem final prometiam "um frade alegre perto do rio"; agora:
+
+- Pág. 16: "Grilo deu um pulo, todo animado: ouviu falar de **um músico que anda de feira em feira cantando as histórias do Bando Verde**!"
+- `fim.mensagem`: "Na próxima parte, **um cantor de feira vai levar a história do Bando Verde pelo reino inteiro**."
+
+🛑 **A narração gravada da pág. 16 (`p16.mp3`) ainda diz a frase antiga.** Regravar só essa página (e a fala da mensagem final, se houver) precisa de autorização da API (centavos de dólar): `docs/BACKLOG.md` A-16.
+

@@ -38,6 +38,7 @@ Legenda: ✅ confirmado · ✍️ licença ou escolha editorial declarada da ada
   - **Lady Mariana** — variando entre *Lady Mariana*, *Lady Mariana* e *Mariana* conforme o contexto (*Lady Marian* em inglês)
   - **João Pequeno** (*Little John* em inglês)
   - **Grilo**, o filho do moleiro (*Much* em inglês)
-  - **Frei Tuco** (*Friar Tuck*), **Gui Escarlate** (*Will Scarlet*), **Alan do Vale** (*Allan a Dale*) — ajustes mínimos para leitura fluida em português
-  - **Xerife de Nottingham**, **Dom Ricardo do Vale** (*Sir Richard of the Lea*), **Rainha Leonor**, **Rei Ricardo**
-- **Referência contemporânea na Parte 5 (Polícia Científica)**: o corpo independente de "investigadores das provas" (peritos autônomos que averiguam vestígios antes de qualquer condenação) é ✍️ licença educativa discreta ligada ao debate atual sobre a autonomia constitucional da Polícia Científica no Brasil (com explicação nos *"Você sabia?"*).
+  - **Clara Escarlate** (variação de *Will Scarlet*) e **Cauã** (o menestrel, no lugar de *Allan a Dale*; decisão do humano, 2026-12-01)
+  - **Frei Tuco** (*Friar Tuck*) ficou de fora da adaptação (2026-12-01; motivo no plano, §2.4)
+  - **Xerife de Nortigão**, **Rainha Leonor**, **Rei Ricardo** e o cavaleiro endividado (*Sir Richard at the Lee*; nome em português a definir)
+- **Referência contemporânea na Parte 6 (Polícia Científica)**: o corpo independente de "investigadores das provas" (peritos autônomos que averiguam vestígios antes de qualquer condenação) é ✍️ licença educativa discreta ligada ao debate atual sobre a autonomia constitucional da Polícia Científica no Brasil (com explicação nos *"Você sabia?"*).

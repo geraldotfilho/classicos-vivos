@@ -24,15 +24,15 @@ O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-
 
 ## 2. Condensação: divisão em 6 partes
 
-1. **Proporção**: **6 partes** (decisão de 2026-11-26), cada uma com **capa + ~10 a 11 capítulos nossos**, numeração contínua de capítulos entre as partes (P1: caps. 1–11; P2: caps. 12–22…).
+1. **Proporção**: **6 partes** (decisão de 2026-11-26, confirmada em 2026-12-01), numeração contínua de capítulos entre as partes (P1: caps. 1–11; P2: 12–26; P3: 27–42). As partes cresceram ao serem escritas: **referência de ~16 capítulos** para as Partes 4 a 6. Trilha aprovada: [`PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) §2.
 2. **Cada parte tem arco, conflito prévio e gancho**:
    - Nenhum plano do Xerife nasce do nada: primeiro ocorre o conflito e a identificação visual do bando (as roupas verdes de Xervedo), depois o Xerife elabora armadilhas.
    - **P1 (✅ publicada)**: *O Segredo da Floresta de Xervedo* (Rei distante e imposto desigual, Moinho de Mestre Tomé, prisão sem provas, Lady Mariana e roupas verdes, João Pequeno na ponte, Grande Carvalho, resgate silencioso, "devolver não é roubar" e gancho do cartaz da Flecha de Ouro).
-   - **P2 (🟡 próxima)**: **Torneio da Flecha de Ouro + Resgate na Torre** (armadilha em Nortigão, pistas concretas, resgate sem violência e 1ª nova adição diversa ao bando).
-   - **P3**: *O Açougueiro e a Cozinha do Castelo* (Robin na feira e João Pequeno na cozinha).
-   - **P4**: *O Frade do Rio e a Canção da Floresta* (novas adições diversas ao bando, episódio do riacho e canção nas feiras).
-   - **P5**: *O Cavaleiro Triste e a Flecha da Rainha* (Dom Ricardo do Vale × Abade e torneio diante da Rainha Leonor).
-   - **P6**: *O Hóspede Encapuzado e as Novas Leis* (armação desmascarada por provas, mobilização popular, Rei Ricardo, imposto justo e criação dos peritos das provas).
+   - **P2 (✅ publicada)**: *A Flecha de Ouro e o Resgate na Torre* (torneio e trapaça do Xerife, Clara Escarlate, pistas concretas e resgate sem violência).
+   - **P3 (✅ publicada)**: *O Açougueiro e a Cozinha do Castelo* (Robin na feira, João Pequeno no castelo, Mestra Marta e as primeiras provas).
+   - **P4**: *A Canção de Cauã* (provisório: o cantor Cauã espalha a fama do bando, o cavaleiro endividado × o Abade, a Rainha como contraponto, a caçada e **o bando preso**; Mariana escapa com as provas).
+   - **P5**: *A Força da Canção* (provisório: prisão curta e leve, Mariana junta testemunhas, a canção cresce em instrumentos e coro, o povo marcha).
+   - **P6**: *O Hóspede Encapuzado e as Novas Leis* (o povo cerca o palácio, a Rainha convence o rei a ouvir, o rei encapuzado vê a verdade, julgamento das provas, imposto justo e corpo de peritos).
 
 ---
 
@@ -66,4 +66,5 @@ O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-
   - **Mestre Tomé**, o moleiro (pai de Grilo, homem negro) e **Grilo**, o filho do moleiro (*Much* em inglês, menino pardo).
   - **João Pequeno** (*Little John* em inglês).
   - **Rei Ricardo**, **Rainha Leonor**, **Xerife de Nortigão**.
-  - **Frei Tuco**, **Gui Escarlate**, **Alan do Vale**, **Dom Ricardo do Vale** (quando entrarem nas partes seguintes).
+  - **Clara Escarlate** (variação de *Will Scarlet*, P2), **Mestra Marta** (P3), **Cauã** (o menestrel, no lugar de *Allan a Dale*, P4) e o **cavaleiro endividado** (*Sir Richard at the Lee*, P4; nome a definir: *Dom Ricardo do Vale* confunde com o Rei Ricardo).
+  - **Frei Tuco** saiu da obra (decisão do humano, 2026-12-01).

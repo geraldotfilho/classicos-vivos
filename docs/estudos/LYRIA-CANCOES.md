@@ -2,13 +2,13 @@
 
 > Pesquisa feita pelo Claude em 2026-11-30, a pedido do humano, **só na documentação pública do Google**: a API não foi chamada, porque é paga e precisa de autorização (`AGENTS.md` §2.7). **Nada foi testado ainda.** Os pontos marcados com ⚠️ precisam ser conferidos num teste antes de virar decisão. Fontes no fim.
 >
-> Por que existe: o plano da obra decidiu que, a partir da estreia do menestrel **Alan do Vale** (Parte 4), a obra terá **poesias e cantigas rimadas musicadas no Gemini Lyria** e tocadas offline na página ([`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) §4).
+> Por que existe: o plano da obra decidiu que, a partir da estreia do menestrel **Cauã** (Parte 4; até 2026-12-01 chamado *Alan do Vale*), a obra terá **poesias e cantigas rimadas musicadas no Gemini Lyria** e tocadas offline na página ([`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) §4).
 
 ## 0. Resumo
 
 1. **Dá para musicar os poemas do enredo com a letra exata**, pelo app (gemini.google.com) ou pela API, a **US$ 0,08 por canção** na API.
 2. **O Lyria não permite escolher nem fixar a voz do cantor**: não há lista de vozes, clonagem nem voz de referência. Só se descreve a voz em palavras, e ela muda de uma geração para outra.
-3. Por isso **não dá para garantir que o Alan cante com a mesma voz com que fala** na narração (que é uma voz fixa da API de voz do Gemini). Há três saídas (§4); a recomendada é **aproximar e fixar a descrição**.
+3. Por isso **não dá para garantir que Cauã cante com a mesma voz com que fala** na narração (que é uma voz fixa da API de voz do Gemini). Há três saídas (§4); a recomendada é **aproximar e fixar a descrição**.
 4. **Estilo, instrumentos, andamento, tom e estrutura se controlam bem pelo prompt.** Não há prompt negativo, edição de uma faixa já gerada nem semente para repetir um resultado.
 5. Próximo passo sugerido: **uma canção de teste** (4 a 6 tomadas, ~US$ 0,50, com autorização) para ouvir o sotaque, a fidelidade à letra e a voz.
 
@@ -45,6 +45,8 @@ Endpoint `POST https://generativelanguage.googleapis.com/v1beta/interactions` (n
 5. **Canções curtas** (45–60 s) com refrão repetido: cabem na atenção de 5–8 anos e treinam a consciência fonológica.
 6. **Gerar 3 a 4 tomadas por canção e escolher**. Custo pela API: 4 canções × 4 tomadas ≈ **US$ 1,30**. Pelo app, o humano gera e entrega os MP3, sem gasto além da assinatura.
 7. **Na página**: MP3 em `robin-hood/audio/cancoes/` (a criar), letra no texto com as rimas em destaque. ⚠️ Se der, minutagem palavra a palavra (`tools/minutagem.py`) para acender a letra junto com o canto; em canto isso precisa ser testado.
+8. **A canção progressiva (decisão do humano, 2026-12-01; [plano §4.1](../PLANO-ROBIN-HOOD.md))**: **uma só faixa** que começa em **voz e alaúde** e depois **repete a canção com coro e muitos instrumentos**, entrando aos poucos. Os trechos da mesma gravação são **recortados e reaproveitados**: o solo na Parte 4 (Cauã nas feiras) e o crescendo na Parte 5 (aldeia por aldeia, com a animação dos vilarejos presa aos tempos da faixa). Como o Lyria não edita faixa pronta nem repete a melodia entre gerações, é o jeito de a criança reconhecer **a mesma canção** nas duas partes. Pede a duração **completa** (~2–3 min, modelo Pro) e a estrutura com tempos no prompt, por exemplo `[0:00 - 0:45] Verse + Chorus: solo male voice and lute only` · `[0:45 - 1:30] same melody, recorder and frame drum join, a few village voices` · `[1:30 - 2:30] same melody, full village choir, fiddles, drums, bells`. ⚠️ Testar se a melodia se mantém igual na repetição e se cada instrumento entra onde foi pedido.
+9. **Mais de uma canção na obra** (decisão do humano, 2026-12-01): as outras podem ser curtas (item 5).
 
 ## 3. Controle de estilo e instrumentos
 
@@ -62,27 +64,27 @@ Endpoint `POST https://generativelanguage.googleapis.com/v1beta/interactions` (n
 - Sem semente: o mesmo prompt dá resultados diferentes.
 - Pedir para imitar artistas reais é tratado como "inspiração ampla" ou bloqueado.
 
-**Proposta: um prompt-base sonoro fixo do Alan**, reaproveitado palavra por palavra em todas as canções. Muda só a letra e, quando a cena pedir, o clima. Rascunho (em inglês, que é como o guia descreve os termos):
+**Proposta: um prompt-base sonoro fixo de Cauã**, reaproveitado palavra por palavra em todas as canções. Muda só a letra e, quando a cena pedir, o clima. Rascunho (em inglês, que é como o guia descreve os termos):
 
 > Acoustic medieval folk song for children, sung in Brazilian Portuguese. Male tenor, warm and gentle, young adult, clear diction, storyteller feel. Nylon-string guitar and lute, wooden recorder, frame drum. Relaxed, whimsical, bright. Around 90 BPM, in G major. About 50 seconds. Sing the lyrics exactly as written, do not add, repeat or change words.
 
-⚠️ Instrumentos ligados à identidade indígena do Alan (flauta de bambu, maracá…) passam pelo `@diversidade-compliance` antes, pela regra de zero estereótipo do plano.
+⚠️ Instrumentos ligados à identidade indígena de Cauã (flauta de bambu, maracá…) passam pelo `@diversidade-compliance` antes, pela regra de zero estereótipo do plano.
 
-## 4. A voz do Alan cantando e falando
+## 4. A voz de Cauã cantando e falando
 
 - **Cantando (Lyria)**: só descrição em palavras; a voz varia entre gerações; filtro contra imitação de vozes reais.
 - **Falando (narração)**: voz fixa do catálogo da API de voz do Gemini (`gemini-3.8-flash-tts`, ver [`../narracao/VOZES-PT-BR.md`](../narracao/VOZES-PT-BR.md)), igual em todas as falas. ⚠️ Nada na documentação indica que ela saiba cantar.
 
 Três saídas:
-- **a) Aproximar (recomendada).** Escolher primeiro a voz falada do Alan no catálogo. Depois, descrever esse timbre no prompt-base (§3), gerar tomadas e ficar com a cantada mais parecida. A descrição vencedora vira fixa. Em desenho animado o personagem costuma cantar com outra voz, e a criança aceita bem.
-- **b) Voz idêntica.** O Alan **declama** o poema, no ritmo, com a voz da narração, sobre uma **base instrumental** do Lyria ("Instrumental only, no vocals"), juntadas com `ffmpeg`. Voz garantida, menos musical.
-- **c) Misto.** Refrão cantado pelo Lyria e estrofes faladas pelo Alan sobre a mesma base. Exige acertar os tempos da mixagem.
+- **a) Aproximar (recomendada).** Escolher primeiro a voz falada de Cauã no catálogo. Depois, descrever esse timbre no prompt-base (§3), gerar tomadas e ficar com a cantada mais parecida. A descrição vencedora vira fixa. Em desenho animado o personagem costuma cantar com outra voz, e a criança aceita bem.
+- **b) Voz idêntica.** Cauã **declama** o poema, no ritmo, com a voz da narração, sobre uma **base instrumental** do Lyria ("Instrumental only, no vocals"), juntadas com `ffmpeg`. Voz garantida, menos musical.
+- **c) Misto.** Refrão cantado pelo Lyria e estrofes faladas por Cauã sobre a mesma base. Exige acertar os tempos da mixagem.
 
 ## 5. Para decidir com o humano
 
 1. Fazer pelo **app** (o humano gera e manda os MP3) ou pela **API** (o agente gera, com autorização e o gasto em `docs/narracao/gastos.csv`)?
 2. Qual das saídas da voz (§4)?
-3. Autorizar **uma canção de teste** (4 a 6 tomadas, ~US$ 0,50) antes de a Parte 4 ser escrita, para ouvir sotaque, fidelidade à letra e voz?
+3. Autorizar **uma canção de teste** (4 a 6 tomadas, ~US$ 0,50) antes de a Parte 4 ser escrita, para ouvir sotaque, fidelidade à letra e voz? Agora com prioridade para **testar a canção progressiva** (§2, item 8).
 
 ## Fontes
 - Google AI for Developers: [geração de música](https://ai.google.dev/gemini-api/docs/interactions/music-generation) · [guia de prompts do Lyria](https://ai.google.dev/gemini-api/docs/lyria-prompt-guide) · [Lyria RealTime](https://ai.google.dev/gemini-api/docs/realtime-music-generation) · [preços](https://ai.google.dev/gemini-api/docs/pricing) · [voz da narração (TTS)](https://ai.google.dev/gemini-api/docs/speech-generation)
