@@ -30,7 +30,7 @@ O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-
    - **P1 (✅ publicada)**: *O Segredo da Floresta de Xervedo* (Rei distante e imposto desigual, Moinho de Mestre Tomé, prisão sem provas, Lady Mariana e roupas verdes, João Pequeno na ponte, Grande Carvalho, resgate silencioso, "devolver não é roubar" e gancho do cartaz da Flecha de Ouro).
    - **P2 (✅ publicada)**: *A Flecha de Ouro e o Resgate na Torre* (torneio e trapaça do Xerife, Clara Escarlate, pistas concretas e resgate sem violência).
    - **P3 (✅ publicada)**: *O Açougueiro e a Cozinha do Castelo* (Robin na feira, João Pequeno no castelo, Mestra Marta e as primeiras provas).
-   - **P4**: *A Canção de Cauã* (provisório: o cantor Cauã espalha a fama do bando, o cavaleiro endividado × o Abade, a Rainha como contraponto, a caçada e **o bando preso**; Mariana escapa com as provas).
+   - **P4**: *A Canção de Cauã* (provisório: o cantor Cauã espalha a fama do bando, o Barão que empresta ao rei em suaves prestações e quer as terras do cavaleiro endividado, a Rainha como contraponto, a caçada e **o bando preso**; Mariana escapa com as provas).
    - **P5**: *A Força da Canção* (provisório: prisão curta e leve, Mariana junta testemunhas, a canção cresce em instrumentos e coro, o povo marcha).
    - **P6**: *O Hóspede Encapuzado e as Novas Leis* (o povo cerca o palácio, a Rainha convence o rei a ouvir, o rei encapuzado vê a verdade, julgamento das provas, imposto justo e corpo de peritos).
 
@@ -66,5 +66,5 @@ O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-
   - **Mestre Tomé**, o moleiro (pai de Grilo, homem negro) e **Grilo**, o filho do moleiro (*Much* em inglês, menino pardo).
   - **João Pequeno** (*Little John* em inglês).
   - **Rei Ricardo**, **Rainha Leonor**, **Xerife de Nortigão**.
-  - **Clara Escarlate** (variação de *Will Scarlet*, P2), **Mestra Marta** (P3), **Cauã** (o menestrel, no lugar de *Allan a Dale*, P4) e o **cavaleiro endividado** (*Sir Richard at the Lee*, P4; nome a definir: *Dom Ricardo do Vale* confunde com o Rei Ricardo).
+  - **Clara Escarlate** (variação de *Will Scarlet*, P2), **Mestra Marta** (P3), **Cauã** (o menestrel, no lugar de *Allan a Dale*, P4) e o **cavaleiro endividado** (*Sir Richard at the Lee*, P4; homem, como no original; nome a definir, sem *Ricardo*). O credor dele é o **Barão** da P1, no lugar do Abade (*Gest*) e do Prior (Pyle): "abade" não diz nada à criança de hoje (decisão do humano, 2026-12-01).
   - **Frei Tuco** saiu da obra (decisão do humano, 2026-12-01).

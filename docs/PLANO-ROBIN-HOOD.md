@@ -16,7 +16,7 @@ As partes cresceram ao serem escritas (P1: 11 capítulos; P2: 15; P3: 16). **Ref
 | **1** | **O Segredo da Floresta de Xervedo** | Pyle 1 + folclore (Grande Carvalho, Lady Mariana) | 1–11 | **A origem do Bando Verde**: imposto desigual, prisão de Mestre Tomé sem prova, roupas verdes, João Pequeno na ponte, resgate silencioso, "devolver não é roubar", cartaz do Torneio | ✅ publicada |
 | **2** | **A Flecha de Ouro e o Resgate na Torre** | Pyle 3–4 | 12–26 | **Torneio, trapaça e resgate**: Clara Escarlate, empate e desempate, a flecha que foi às nuvens (nasce o **arco da Flecha do Rei**, §3.1), fitas escarlates, Clara presa sem prova, pistas e resgate na Torre Velha | ✅ publicada |
 | **3** | **O Açougueiro e a Cozinha do Castelo** | Pyle 5–7 | 27–42 | **Esperteza e primeiras provas**: a mentira do Xerife ao rei, o açougueiro da feira, João Pequeno no castelo, Mestra Marta, a carta da barreira e o recibo de Mestra Helena | ✅ publicada |
-| **4** | **A Canção de Cauã** *(provisório)* | Pyle 11, 14–15, 19–20 · *Gest* (fyttes 1–4) | 43–~58 | **A fama e a caçada**: o cantor Cauã espalha os feitos do bando, o cavaleiro endividado contra o Abade, a Rainha como contraponto ao Xerife, o reino inteiro caça o bando, o Grande Carvalho descoberto, **o bando preso** e Mariana escapa com as provas | ⬜ escaleta por fazer |
+| **4** | **A Canção de Cauã** *(provisório)* | Pyle 11, 14–15, 19–20 · *Gest* (fyttes 1–4) | 43–~58 | **A fama e a caçada**: o cantor Cauã espalha os feitos do bando, o Barão que empresta ao rei e quer as terras do cavaleiro endividado, a Rainha como contraponto ao Xerife, o reino inteiro caça o bando, o Grande Carvalho descoberto, **o bando preso** e Mariana escapa com as provas | ⬜ escaleta por fazer |
 | **5** | **A Força da Canção** *(provisório)* | Adaptação (pilar 3) · *Gest* (o cavaleiro retribui) | ~59–~74 | **O povo cresce**: prisão curta, leve e ativa; **Mariana protagonista** junta testemunhas pelas aldeias; a canção ganha instrumentos e coro de aldeia em aldeia; o povo marcha para o palácio | ⬜ aguardando |
 | **6** | **O Hóspede Encapuzado e as Novas Leis** | Pyle 21 · *Gest* (fyttes 7–8) · final institucional | ~75–~90 | **O rei escuta**: o povo cerca o palácio, a Rainha convence o rei a ouvir, o rei sai encapuzado e vê a verdade, julgamento das provas, o Xerife perde o cargo, imposto justo e corpo independente de peritos, festa no Grande Carvalho | ⬜ aguardando |
 
@@ -31,8 +31,8 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 | # | Marco | Fonte | Decisão |
 | :---: | :--- | :--- | :--- |
 | 1 | **Abertura com o cantor**: Cauã canta os feitos do Bando Verde em várias feiras; a fama sai da Vila do Moinho e corre o reino. A cultura popular espalhando a notícia (a canção como memória do povo) | Pyle 11 (*Allan a Dale*) | 🔀 Cauã é o menestrel; canção 1 só de voz e alaúde (§4.1) |
-| 2 | **O cavaleiro endividado e o Abade**: o bando empresta a um cavaleiro arruinado; o Abade rico, que não paga imposto, queria tomar as terras dele; o cavaleiro paga e desmascara o Abade. É **o feito que faz as canções explodirem** | Pyle 14–15 · *Gest* fyttes 1–4 | ✅ pilar 1 (o rico isento); nome do cavaleiro a definir (§5.2) |
-| 3 | **A Rainha Leonor como contraponto ao Xerife**: no palácio, ela ouve a canção, pergunta, duvida da versão do Xerife; o rei ainda prefere as almofadas | Adaptação (Pyle 18 sem o torneio) | 🔀 planta o desfecho da P6 |
+| 2 | **O Barão, o empréstimo ao rei e o cavaleiro endividado**: o rei tenta cobrar mais do **Barão** (o da P1), o Barão ameaça ir embora e o acordo vira um empréstimo ao rei "em suaves prestações", pagas com o imposto das vilas; pela **pergunta da verdade** (*Gest*), o bando tira do Barão mentiroso um saco de moedas e o empresta ao cavaleiro, que deve exatamente isso ao Barão e perderia as terras do rio, que valem muito mais. A mesma soma volta ao Barão, que só perde as terras que queria tomar. É **o feito que faz as canções explodirem** | Pyle 14–15 · *Gest* fyttes 1–4 | 🔀 pilar 1 (o rico que recebe em vez de pagar); escaleta no [caderno da P4](cadernos/robin-hood-parte-4.md) |
+| 3 | **A Rainha Leonor como contraponto ao Xerife**: estreia na cena do empréstimo ("E os saquinhos das prestações, de onde vão sair?"); depois ouve a canção, pergunta, duvida da versão do Xerife; o rei ainda prefere as almofadas | Adaptação (Pyle 18 sem o torneio) | 🔀 planta o desfecho da P6 |
 | 4 | **A fúria**: as canções zombam do rei e do Xerife e exaltam o bando; o Xerife convence o rei a mobilizar a guarda do reino inteiro | Pyle 19 (*The Chase*) | 🔀 |
 | 5 | **Cauã vira alvo** e se refugia com o bando no Grande Carvalho; um **rastreador do Xerife** segue as pegadas dele (o olhar de perito usado ao contrário) | Pyle 20 (*Guy of Gisborne*, sem morte) | 🔀 |
 | 6 | **O esconderijo descoberto**: a guarda cerca o Grande Carvalho e **todo o bando é preso, inclusive Cauã**; **Lady Mariana escapa com as provas** (carta da barreira, rascunho do cartaz, recibo): o grande feito heroico dela | Adaptação | ✅ pior momento da obra |
@@ -57,7 +57,7 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 | 3 | **O bando é libertado** e chega a hora de mostrar as provas | Adaptação | ✅ |
 | 4 | **O julgamento das provas**: carta, rascunho, recibo, a Flecha de Ouro no cofre de Mestra Helena e as testemunhas mostram a disputa justa e o verdadeiro culpado | Arco da Flecha do Rei (§3.1) | ✅ |
 | 5 | **O Xerife perde o cargo** (o ponto frágil plantado na P3, Cap. 36), sem violência | Adaptação | ✅ |
-| 6 | **As novas leis**: imposto justo (quem tem muito contribui mais, o Abade também) e um **corpo independente de peritos das provas** que não obedece ao Xerife | Final institucional | ✅ |
+| 6 | **As novas leis**: imposto justo (quem tem muito contribui mais, o Barão também) e um **corpo independente de peritos das provas** que não obedece ao Xerife | Final institucional | ✅ |
 | 7 | **Festa sob o Grande Carvalho**: Grilo, o investigador desde a P2, e Mestre Tomé, preso sem prova na P1, fecham os seus arcos | Pyle 22 substituído | ✅ final sereno e alegre |
 
 ### 2.4 O que ficou de fora (e por quê)
@@ -85,7 +85,7 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 | Fio | Planta | Colhe |
 | :--- | :--- | :--- |
 | **As roupas verde-floresta** | P1 (Mariana entrega o verde) | P2–P6 (símbolo de esperança do povo; quem entra no bando veste o verde) |
-| **O imposto desigual** | P1 cap. 1 (barão × moleiro) · P3 (imposto da feira para pagar a flecha) | P4 (Abade isento) → **P6** (imposto justo) |
+| **O imposto desigual** | P1 cap. 1 (barão × moleiro) · P3 (imposto da feira para pagar a flecha) | P4 (o Barão empresta ao rei e recebe as prestações pagas pelo imposto das vilas) → **P6** (imposto justo) |
 | **Prisões sem prova × olhar de perito** | P1 (Mestre Tomé) · P2 (Clara; Mariana e Grilo seguem pistas) | P4 (o rastreador usa pistas contra o bando) · P5 (presos sem prova viram testemunhas) → **P6** (corpo independente de peritos) |
 | **A corneta de Robin** (3 toques) | P1 | P3 (Cap. 32) · P4–P6 (avisos; reúne todos na festa) |
 | **O Grande Carvalho** | P1 | P4 (descoberto pela guarda) → P6 (festa final, de volta) |
@@ -133,19 +133,21 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 3. **Depois que algo se espalha na cultura popular, não há como parar**: a P5 mostra a canção crescendo em instrumentos e vozes, de vilarejo em vilarejo, mobilizando o povo, até a P6, em que o povo cerca o palácio e o rei finalmente escuta e vê as provas.
 4. **Frei Tuco sai da obra**; quem escapa da captura e salva as provas é **Lady Mariana**, com protagonismo maior e o seu grande feito heroico.
 5. **O cantor se chama Cauã.**
-6. **O cavaleiro endividado entra** (P4, com retribuição na P5).
+6. **O cavaleiro endividado entra** (P4, com retribuição na P5). É homem, como no original (decisão de 2026-12-01).
 7. **A Rainha Leonor** é contraponto ao Xerife na P4 e, no desfecho, convence o rei a ouvir o povo; o rei sai encapuzado para ver de perto a verdade e deixa de ser o político encastelado.
 8. **A canção progressiva** numa faixa só, recortada em trechos (§4.1), e mais de uma canção na obra.
 9. **Tirar a menção ao frade da P3** (§5.3).
 10. **Na P3, mexer só na última página** (pág. 16, Cap. 42): Mariana guarda as provas na bolsinha de couro (planta a fuga da P4) e a fala final de Robin deixa de dizer que o bando vai espalhar a notícia (quem espalha é Cauã). A pág. 13 fica como está (§5.3).
 11. **A escaleta das Partes 4 a 6 trata só do enredo.** As atividades são propostas depois, numa segunda etapa, por um **agente especialista em alfabetização**, sobre a escaleta de enredo já aprovada ([receita geral](RECEITA-CLASSICO-VIVO.md) §5, fases 1a e 2).
+12. **Escaleta da P4 (Caps. 43–52), decisões do humano em 2026-12-01**: o **Barão da P1** entra no lugar do Abade ("abade" não diz nada à criança de hoje); o rei tenta cobrar mais do Barão, ele ameaça ir embora e tudo termina num empréstimo ao rei em suaves prestações (o rico passa a receber renda do reino); o dinheiro do cavaleiro sai de uma **façanha do bando** (a pergunta da verdade da *Gest*), não do povo; o Barão aparece **antes** do cavaleiro; o bando pega exatamente a soma da dívida, que volta ao Barão no pagamento; as terras do cavaleiro, perto do rio, valem muito mais que a dívida; **Cauã** só encontra o bando quando é procurado pelo Xerife. Detalhes: [caderno da P4](cadernos/robin-hood-parte-4.md) §3.
 
 ### 5.2 Pendente
 
-- **Nome do cavaleiro endividado**: *Dom Ricardo do Vale* (o nome antigo) confunde com o **Rei Ricardo**. Sugestão do agente: outro nome, ou uma *Dama* cavaleira, o que também ajuda na diversidade. Decidir na escaleta da P4.
+- **Nome do cavaleiro endividado** (homem): não usar *Ricardo*, que confunde com o Rei Ricardo. Provisório: *Dom Ramiro do Prado*.
+- **Motivo da viagem do Barão** na pergunta da verdade (P4, Cap. 48): **pode melhorar** (nota do humano); provisório no caderno da P4 §2.
 - **Tamanho de cada parte**: ~16 capítulos como referência; confirmar em cada escaleta.
 - **Teste da canção progressiva no Lyria** (API paga, centavos de dólar): precisa de autorização do humano.
-- **Escaleta da Parte 4** (próximo passo): só enredo; uma primeira versão foi mostrada ao humano em 2026-12-01 e aguarda as decisões dele. As atividades vêm depois, com o especialista em alfabetização.
+- **Escaleta da Parte 4** (próximo passo): só enredo; Caps. 43–52 combinados em 2026-12-01 ([caderno da P4](cadernos/robin-hood-parte-4.md)); a segunda metade aguarda os comentários do humano. As atividades vêm depois, com o especialista em alfabetização.
 
 ### 5.3 A menção ao frade na Parte 3
 
