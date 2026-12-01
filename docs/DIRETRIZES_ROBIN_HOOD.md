@@ -7,7 +7,7 @@ Resumo operacional para agentes e subagentes (atualizado em 2026-11-21 após apr
 - **Isolamento paralelo com Dom Quixote**: não mexer em `dom-quixote/`, `assets/js/livro.js`, `assets/css/livro.css` nem em `tools/`. Trabalhar sempre em branch própria e, na entrega, trazer a `main` do remoto antes de rodar `npm run build` (`AGENTS.md` §6).
 - **Fatos conferidos**: nenhum fato histórico/folclórico entra no texto sem estar como ✅ em [`pesquisa/ROBIN-HOOD.md`](pesquisa/ROBIN-HOOD.md).
 - **Trabalho em fila**, uma parte por vez (são **6 partes**; trilha das Partes 4 a 6 aprovada em 2026-12-01 no [`PLANO-ROBIN-HOOD.md`](PLANO-ROBIN-HOOD.md) §2), commit a cada entrega. Subagentes só quando compensam: o orquestrador escreve e decide; um **crítico de contexto limpo** audita o rascunho; tarefas mecânicas vão para o modelo mais barato.
-- **Ciclo de uma parte**: (em partes 2+) ler o fim da parte anterior (`fase 1.0`) → escaleta no caderno (✋) → texto em `robin-hood/parte-N.html` (`rascunho: true`) → atividades e visual no caderno → crítica adversarial → polimento → `npm run build` + teste nos dois tamanhos de tablet → commit → entrega na `main` → 🛑 parar para o humano.
+- **Ciclo de uma parte**: (em partes 2+) ler o fim da parte anterior (`fase 1.0`) → escaleta **só de enredo** no caderno (✋) → texto em `robin-hood/parte-N.html` (`rascunho: true`) → atividades (por um **agente especialista em alfabetização**, numa segunda etapa, sobre a escaleta aprovada) e visual no caderno → crítica adversarial → polimento → `npm run build` + teste nos dois tamanhos de tablet → commit → entrega na `main` → 🛑 parar para o humano.
 
 ## 2. Leitor, voz e pilares da história
 - Uma criança de **6 anos** ouvindo um adulto ler. Narrador caloroso, ritmo ágil e alegre, falas com travessão.
@@ -39,6 +39,7 @@ Resumo operacional para agentes e subagentes (atualizado em 2026-11-21 após apr
 - **Duelos de bastão** são disputas cômicas de equilíbrio que terminam em banho no riacho e amizade. **Arco e flecha** são para alvos e torneios de pontaria, nunca apontados para ferir alguém.
 
 ## 5. Atividades (3 por parte, com transformação real da gravura)
+- **Quem desenha**: um agente especialista em alfabetização, numa etapa separada e depois da escaleta de enredo aprovada (decisão do humano, 2026-12-01; receita geral §5). A escaleta não traz atividades.
 - Crivo, tudo "sim": nasce da página · a criança **ajuda um personagem** · **a gravura muda de verdade** (**proibido usar apenas emojis soltos como resultado da atividade!** Use `progressivo` com 4 gravuras reais ou `camadas` ilustradas em estilo papel recortado) · treina leitura/sílabas/letras/ordem · até 5 toques, erro = dica gentil · **só acerta quem lê** (cartões de leitura com o **mesmo emoji**, para ele não entregar a resposta).
 - O convite vai em `comandoAtividade` (quadro separado, nunca no texto) e **não dá a resposta**.
 

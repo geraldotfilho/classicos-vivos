@@ -137,14 +137,16 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 7. **A Rainha Leonor** é contraponto ao Xerife na P4 e, no desfecho, convence o rei a ouvir o povo; o rei sai encapuzado para ver de perto a verdade e deixa de ser o político encastelado.
 8. **A canção progressiva** numa faixa só, recortada em trechos (§4.1), e mais de uma canção na obra.
 9. **Tirar a menção ao frade da P3** (§5.3).
+10. **Na P3, mexer só na última página** (pág. 16, Cap. 42): Mariana guarda as provas na bolsinha de couro (planta a fuga da P4) e a fala final de Robin deixa de dizer que o bando vai espalhar a notícia (quem espalha é Cauã). A pág. 13 fica como está (§5.3).
+11. **A escaleta das Partes 4 a 6 trata só do enredo.** As atividades são propostas depois, numa segunda etapa, por um **agente especialista em alfabetização**, sobre a escaleta de enredo já aprovada ([receita geral](RECEITA-CLASSICO-VIVO.md) §5, fases 1a e 2).
 
 ### 5.2 Pendente
 
 - **Nome do cavaleiro endividado**: *Dom Ricardo do Vale* (o nome antigo) confunde com o **Rei Ricardo**. Sugestão do agente: outro nome, ou uma *Dama* cavaleira, o que também ajuda na diversidade. Decidir na escaleta da P4.
 - **Tamanho de cada parte**: ~16 capítulos como referência; confirmar em cada escaleta.
 - **Teste da canção progressiva no Lyria** (API paga, centavos de dólar): precisa de autorização do humano.
-- **Escaleta da Parte 4** (próximo passo).
+- **Escaleta da Parte 4** (próximo passo): só enredo; uma primeira versão foi mostrada ao humano em 2026-12-01 e aguarda as decisões dele. As atividades vêm depois, com o especialista em alfabetização.
 
 ### 5.3 A menção ao frade na Parte 3
 
-O Cap. 42 (pág. 16) e a mensagem final da P3 prometiam "um frade alegre perto do rio". Trocado em 2026-12-01 por um **músico que anda de feira em feira cantando as histórias do Bando Verde**, que é Cauã ([caderno da P3 §5](cadernos/robin-hood-parte-3.md)). **A narração gravada da pág. 16 ainda diz a frase antiga**: regravar essa página precisa de autorização da API (centavos de dólar).
+O Cap. 42 (pág. 16) e a mensagem final da P3 prometiam "um frade alegre perto do rio". Trocado em 2026-12-01 por um **músico que anda de feira em feira cantando as histórias do Bando Verde**, que é Cauã ([caderno da P3 §5](cadernos/robin-hood-parte-3.md)). Na mesma página, Mariana passa a guardar as provas na bolsinha de couro e a última fala de Robin passa a ser "se até as canções já falavam deles, a verdade ia achar um caminho até o rei". **A narração gravada da pág. 16 ainda diz as frases antigas**: regravar essa página precisa de autorização da API (centavos de dólar).

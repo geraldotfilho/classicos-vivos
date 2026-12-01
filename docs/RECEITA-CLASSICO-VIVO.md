@@ -89,7 +89,7 @@ Cada parte tem um **caderno** (`docs/cadernos/<livro>-parte-N.md`, modelo no §7
 - **palavras-chave já ensinadas**: quais repetir de propósito e quais seriam repetição sem motivo.
 Registre no caderno, em poucas linhas, onde a parte anterior termina e as notas de estilo e continuidade que a parte nova precisa seguir. Na fase 3, o humano confere essa ponte.
 
-**1a. Escaleta** (uma linha por página): página → episódio → trecho do original → o que acontece → que fio planta ou colhe. Mais a lista do que fica de fora (ou do que foi acrescentado) e por quê.
+**1a. Escaleta** (uma linha por página): página → episódio → trecho do original → o que acontece → que fio planta ou colhe. Mais a lista do que fica de fora (ou do que foi acrescentado) e por quê. **A escaleta é só de enredo: não proponha atividades nela** (regra do humano, 2026-12-01). As atividades são desenhadas numa segunda etapa por um agente especialista em alfabetização (fase 2).
 ✋ **Mostre a escaleta ao humano na própria sessão antes de escrever o texto.** Mudar a escaleta custa um minuto; mudar um texto pronto custa uma reescrita e, se já houver, tradução e narração de novo.
 
 **1b. Texto**, direto no arquivo do livro, em rascunho (§4), e a entrada no `acervo.js` passa a `situacao: 'rascunho'`. O motor funciona sem arte ("Ilustração a caminho" e emojis nas camadas), então o humano já pode ler no tablet.
@@ -103,7 +103,7 @@ Registre no caderno, em poucas linhas, onde a parte anterior termina e as notas 
 - `npm run build` e conferência no Chromium (retrato e paisagem): texto inteiro visível, frases e palavras-chave funcionando.
 
 ### Fase 2: Interações e visual
-**Atividades** (crivo no §6.2): 3 ou 4 por parte, alternadas com páginas calmas (evite três páginas de atividade seguidas). Para cada uma: o que a criança faz, por que nasce da história, o que treina, o tipo no motor e como a cena muda. Um tipo de cartão novo é descrito aqui e programado na fase 4.
+**Atividades** (crivo no §6.2): **desenhadas por um agente especialista em alfabetização** (subagente de contexto limpo, com o olhar de alfabetizadora de [`ALFABETIZACAO-RECOMENDACOES.md`](ALFABETIZACAO-RECOMENDACOES.md)), numa etapa separada, **depois** da escaleta de enredo aprovada e sobre ela (regra do humano, 2026-12-01). O orquestrador não as propõe na escaleta. 3 ou 4 por parte, alternadas com páginas calmas (evite três páginas de atividade seguidas). Para cada uma: o que a criança faz, por que nasce da história, o que treina, o tipo no motor e como a cena muda. Um tipo de cartão novo é descrito aqui e programado na fase 4.
 
 **Visual de cada página**: o que a ilustração mostra, os toques na cena (hotspots) e o que é **camada** × **ilustração inteira** (`AGENTS.md` §4.2). Se a obra tem um recurso visual próprio, planeje-o aqui seguindo a receita específica (em *Dom Quixote*, a tabela Realidade × Imaginação).
 
@@ -311,6 +311,7 @@ As lições que só valem para *Dom Quixote* ou para a condensação de obras lo
 
 | Data | Lição | Origem | Virou regra em |
 | :--- | :--- | :--- | :--- |
+| 2026-12-01 | **Escaleta é só enredo; atividades são de um especialista em alfabetização, numa segunda etapa**: a primeira escaleta da P4 de Robin Hood veio com atividades propostas pelo orquestrador, e o humano pediu para separar: primeiro o enredo aprovado, depois o especialista desenha as atividades sobre ele | humano (Robin Hood, P4) | §5 (fases 1a e 2) |
 | 2026-11-28 | **A animação anunciada no texto dispara com a narração, e interjeição curta de personagem fica com a narradora**: a flecha da pág. 5 de Robin Hood P2 só voava no toque do cartão, enquanto a narração dizia "ZUP!" sem nada acontecer; e o "Aaa… aaa…" dado a Robin no roteiro fez o TTS ler a página quase toda na voz dele. | Issue #80 (autor) | §6 (item acima); `AGENTS.md` §2.2.1 e §2.6; `TODO-NARRACAO.md` §11 |
 | 2026-11-28 | **A narração conduz as gravuras sequenciais**: numa página com várias gravuras em sequência ligadas a uma atividade, a criança que só ouvia a história via a primeira gravura o tempo todo (as outras só apareciam tocando nos cartões). Agora cada gravura entra no trecho narrado que ela mostra, a atividade espera a narração e, no fim, a cena volta à primeira gravura antes de soltar os cartões. Toda página nova desse tipo declara `cena.narracaoEtapas` lendo o texto com as gravuras na mão | autor (Issue #78, Robin Hood P1 cap. 6) | §6.2, `AGENTS.md` §2.2.1 |
 | 2026-11-22 | **Proibição absoluta de recorte pulsante do background e velocidade natural de `.anim-girar` (12s)**: nunca recortar um pedaço da própria imagem de fundo (`pN-real.webp`) para animá-lo com `anim-pulsar` (cria distorção artificial de vinheta sobre o fundo); toda camada animada deve ser um sprite independente gerado em fundo magenta `#FF00FF`, sobreposto ao cenário sem duplicação por baixo e com movimento físico real (`girar`, `balanco`, `flutuar`). Rodas d'água giram em `12s` (e não `3s`) | humano (Robin Hood, Parte 1 v2) | `assets/css/livro.css`, `DIRETRIZES_ROBIN_HOOD.md` §11 |

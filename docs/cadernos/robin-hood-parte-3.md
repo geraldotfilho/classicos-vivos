@@ -100,5 +100,11 @@ Na trilha das Partes 4 a 6 aprovada com o humano ([plano §2 e §5](../PLANO-ROB
 - Pág. 16: "Grilo deu um pulo, todo animado: ouviu falar de **um músico que anda de feira em feira cantando as histórias do Bando Verde**!"
 - `fim.mensagem`: "Na próxima parte, **um cantor de feira vai levar a história do Bando Verde pelo reino inteiro**."
 
-🛑 **A narração gravada da pág. 16 (`p16.mp3`) ainda diz a frase antiga.** Regravar só essa página (e a fala da mensagem final, se houver) precisa de autorização da API (centavos de dólar): `docs/BACKLOG.md` A-16.
+**Ajuste da pág. 16 para a trilha (decisão do humano, 2026-12-01)**: na revisão da P3 diante da trilha aprovada, ficou decidido mexer **só na última página**:
+
+- "Lady Mariana juntou todos os papéis" → "Lady Mariana juntou todos os papéis **e guardou na bolsinha de couro que nunca saía da cintura dela**" (planta a fuga de Mariana com as provas na P4).
+- "Robin sorriu para os amigos, cheio de esperança: logo o Bando Verde ia espalhar a notícia verdadeira pelo reino inteiro!" → "Robin sorriu, cheio de esperança: **se até as canções já falavam deles, a verdade ia achar um caminho até o rei.**" (quem espalha a fama é Cauã, não o bando; e o que se canta ainda não é prova).
+- **Fica como está** (decidido): a diferença entre "bem fundo na túnica vermelha" (Cap. 39, pág. 13) e "a carta bem guardada no bolso" (Cap. 40, pág. 14). Não se mexe na pág. 13.
+
+🛑 **A narração gravada da pág. 16 (`p16.mp3`) ainda diz as frases antigas** (o frade e as duas acima). Regravar só essa página (e a fala da mensagem final, se houver) precisa de autorização da API (centavos de dólar): `docs/BACKLOG.md` A-16.
 
