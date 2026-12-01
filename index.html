@@ -1013,7 +1013,12 @@
         }
 
         function renderTodosControlesOffline() {
-            [1, 2, 3, 4, 5, 6, 7, 8, 'rh-1'].forEach(p => renderControlesOffline(p));
+            // Lê as barras presentes na página (Quixote 1–8, Robin Hood rh-1, rh-2…),
+            // para que cada parte nova ganhe os botões sem precisar mexer nesta lista.
+            document.querySelectorAll('[id^="offline-ctrl-"]').forEach(el => {
+                const chave = el.id.slice('offline-ctrl-'.length);
+                renderControlesOffline(/^\d+$/.test(chave) ? Number(chave) : chave);
+            });
         }
 
         async function acaoOffline(parte, tipo) {
@@ -1092,7 +1097,7 @@
                 exp.classList.remove('hidden');
                 exp.classList.add('flex');
                 if (btn) btn.setAttribute('aria-expanded', 'true');
-                renderControlesOffline('rh-1');
+                renderTodosControlesOffline();
                 document.getElementById('link-rh-parte-1')?.focus();
             } else {
                 if (emitirSom) playPortalSound('collapse');

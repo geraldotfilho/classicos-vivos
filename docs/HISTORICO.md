@@ -4,6 +4,9 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-12-01 — Estante: botões offline nas Partes 2 e 3 de Robin Hood
+- Só a Parte 1 mostrava "Atualizar" e a lixeira: a lista de volumes em `renderTodosControlesOffline()` (`index.html`) tinha só `'rh-1'`. Agora a lista é lida das barras `offline-ctrl-*` presentes na página, e cada parte nova ganha os botões sozinha.
+
 ## 2026-11-30 — Estudo do Lyria para as canções de Robin Hood
 - Pesquisa na documentação do Google sobre como musicar os poemas do enredo pelo app e pela API, controlar estilo e instrumentos e aproximar a voz cantada do Alan do Vale da falada: `docs/estudos/LYRIA-CANCOES.md`. Sem gasto.
 
