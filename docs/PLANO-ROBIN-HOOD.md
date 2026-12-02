@@ -140,6 +140,7 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 10. **Na P3, mexer só na última página** (pág. 16, Cap. 42): Mariana guarda as provas na bolsinha de couro (planta a fuga da P4) e a fala final de Robin deixa de dizer que o bando vai espalhar a notícia (quem espalha é Cauã). A pág. 13 fica como está (§5.3).
 11. **A escaleta das Partes 4 a 6 trata só do enredo.** As atividades são propostas depois, numa segunda etapa, por um **agente especialista em alfabetização**, sobre a escaleta de enredo já aprovada ([receita geral](RECEITA-CLASSICO-VIVO.md) §5, fases 1a e 2).
 12. **Escaleta da P4 (Caps. 43–52), decisões do humano em 2026-12-01**: o **Barão da P1** entra no lugar do Abade ("abade" não diz nada à criança de hoje); o rei tenta cobrar mais do Barão, ele ameaça ir embora e tudo termina num empréstimo ao rei em suaves prestações (o rico passa a receber renda do reino); o dinheiro do cavaleiro sai de uma **façanha do bando** (a pergunta da verdade da *Gest*), não do povo; o Barão aparece **antes** do cavaleiro; o bando pega exatamente a soma da dívida, que volta ao Barão no pagamento; as terras do cavaleiro, perto do rio, valem muito mais que a dívida; **Cauã** só encontra o bando quando é procurado pelo Xerife. Detalhes: [caderno da P4](cadernos/robin-hood-parte-4.md) §3.
+13. **Escaleta da P4, revisão de 2026-12-02**: os antigos Caps. 51 e 52 viram um só (Cauã **não** é cantor contratado no banquete; os lavradores testemunham e a história chega a ele pela escuta); a segunda metade (Caps. 52–59) ganhou primeiro rascunho; o **Cap. 59** mostra só o bando preso e Cauã cantando o hino ***Esperançar*** (a capela → muitos instrumentos, com músicos pelas feiras), **a canção-hino do que vem na P5** e a página de maior investimento em letra, música e animação. A P4 fica com 17 capítulos (43–59). Detalhes e letra: [caderno da P4](cadernos/robin-hood-parte-4.md) §1.2, §1.3 e §3.
 
 ### 5.2 Pendente
 
@@ -147,7 +148,8 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 - **Motivo da viagem do Barão** na pergunta da verdade (P4, Cap. 48): **pode melhorar** (nota do humano); provisório no caderno da P4 §2.
 - **Tamanho de cada parte**: ~16 capítulos como referência; confirmar em cada escaleta.
 - **Teste da canção progressiva no Lyria** (API paga, centavos de dólar): precisa de autorização do humano.
-- **Escaleta da Parte 4** (próximo passo): só enredo; Caps. 43–52 combinados em 2026-12-01 ([caderno da P4](cadernos/robin-hood-parte-4.md)); a segunda metade aguarda os comentários do humano. As atividades vêm depois, com o especialista em alfabetização.
+- **A canção progressiva agora é o hino *Esperançar*** (P4, Cap. 59, a capela → muitos instrumentos), e não mais "voz e alaúde na P4, crescendo na P5" como diz o §4.1: falta o humano decidir como a P5 usa o hino (sugestão: o povo marcha cantando o mesmo hino; caderno da P4 §2).
+- **Escaleta da Parte 4** (próximo passo): só enredo; Caps. 43–51 combinados em 2026-12-01/02 e Caps. 52–59 em primeiro rascunho ([caderno da P4](cadernos/robin-hood-parte-4.md)); o humano vai pensar mais antes de fechar. As atividades vêm depois, com o especialista em alfabetização.
 
 ### 5.3 A menção ao frade na Parte 3
 
