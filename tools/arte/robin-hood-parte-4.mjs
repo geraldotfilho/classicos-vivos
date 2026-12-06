@@ -26,8 +26,7 @@ export default {
         CAUA_SEM_ALAUDE: 'Cauã without his lute (STRICTLY NO lute, empty hands, NO musical instrument): respectful, dignified Indigenous Brazilian young-adult minstrel man in his early twenties, warm bronze-brown skin, straight dark shoulder-length hair, wearing simple practical earth-toned traveler linen tunic and woven shoulder strap',
         RAINHA: 'Queen Eleanor (Rainha Leonor): dignified, intelligent warm-hearted queen in her thirties, graceful golden crown, rich deep-blue and gold layered paper gown, observant kind eyes',
         BARAO: 'The Wealthy Baron: plump pompous wealthy nobleman with smug expression, rich burgundy velvet-toned coat with gold trim, feathered noble cap',
-        RAMIRO: 'Dom Ramiro do Prado (honest indebted knight): kind, dignified middle-aged knight with gentle eyes and short grey-streaked beard, wearing worn patched silver-grey metal chest armor over a mended faded cloak, riding a gentle brown horse',
-        RAMIRO_CIVIL: 'Dom Ramiro do Prado in simple travel clothes (NO armor): kind, dignified middle-aged knight with gentle eyes and short grey-streaked beard, wearing worn mended faded travel tunic and cloak',
+        ROSA: 'Dona Rosa do Prado (warm, dignified parda/Black community farmer leader in her early fifties): warm brown skin, dark curly hair tied neatly under a simple ochre-yellow patterned cloth headscarf, kind strong expressive eyes, wearing practical mended terracotta-brown and cream rustic linen farm work clothes with an apron and sturdy worn boots (STRICTLY NO armor, NO noble cape, NO fancy jewelry)',
         GISBERTO: 'Gisberto the Tracker: lean, quiet, sharp-eyed tracker wearing a hooded dark charcoal-grey forest cloak and soft quiet leather boots (clever, focused, STRICTLY NO weapons, NO blades, NO violence)'
     },
     pedidos: [
@@ -71,19 +70,20 @@ export default {
         {
             id: 'p6-real',
             destino: `${P4}/p6-real.png`,
-            refs: [`${P2}/p15-real.webp`, `${P1}/p2-real.webp`],
-            prompt: `Sunlit dirt road winding through Sherwood Forest bordered by layered paper ferns and oak trees (full-bleed diorama, NO outer border), a fancy noble horse-drawn carriage stopped peacefully on the road (ZERO fighting).
-- Center-left: [ROBIN] bowing politely with a friendly smile, explaining the rule of the forest, while [MARIANA] stands calmly nearby.
-- At the open carriage door: [JOAO] lifting the plush cushioned carriage seat and pulling out a heavy bulging sack of golden coins!
-- Standing beside the carriage: [BARAO] holding a tiny nearly-empty coin pouch, his ears glowing bright red with embarrassment.`
+            refs: [`${P2}/p15-real.webp`, `${P4}/p5-real.webp`],
+            prompt: `Open sunlit country dirt road running along the OUTER EDGE of Sherwood Forest with bright blue sky, rolling green meadow hills on one side, wooden fence posts, wildflowers, and ordinary slender roadside birch and beech trees on the other side (full-bleed diorama, no outer border — CRITICAL: STRICTLY NO giant gnarled Great Oak tree, NO hollow tree trunk, NO secret forest clearing!).
+- Stopped peacefully on the open country road (ZERO fighting): a fancy noble horse-drawn carriage.
+- Left: [ROBIN] bowing politely with a friendly smile, explaining the rule of the road, while [MARIANA] stands calmly nearby.
+- Center at the open carriage door: [JOAO] (tall, broad-shouldered hefty gentle giant) lifting the plush cushioned carriage seat and pulling out a heavy bulging sack of golden coins!
+- Right beside the carriage: [BARAO] (matching the burgundy gold-trimmed noble coat from the SECOND reference) holding a tiny nearly-empty coin pouch, his cheeks and ears glowing bright red with embarrassment.`
         },
         {
             id: 'p7-real',
             destino: `${P4}/p7-real.png`,
-            refs: [`${P2}/p15-real.webp`, `${P1}/p2-real.webp`],
-            prompt: `Same sunlit dirt road in Sherwood Forest in warm afternoon light (full-bleed diorama, NO outer border).
-- Center: [RAMIRO] (kind dignified middle-aged knight with short grey-streaked beard, worn patched silver-grey metal chest armor over a mended faded cloak, riding a gentle brown horse) leaning down honestly holding an open small cloth pouch with just one single gold coin.
-- Beside the horse: [ROBIN] gently closing his hand over Dom Ramiro's hand in warm friendship, while [MARIANA] and [JOAO] smile with deep respect.`
+            refs: [`${P2}/p15-real.webp`],
+            prompt: `Open sunlit country dirt road running along the OUTER EDGE of Sherwood Forest with bright blue sky, rolling green meadow hills on one side, wooden fence posts, wildflowers, and ordinary slender roadside trees on the other side (full-bleed diorama, no outer border — CRITICAL: STRICTLY NO giant gnarled Great Oak tree, NO hollow tree trunk, NO secret forest clearing!).
+- Center-right: [ROSA] (warm, dignified parda/Black woman farmer in her early fifties wearing mended terracotta-brown and cream rustic linen work clothes and an ochre cloth headscarf, NO armor) standing beside her gentle brown mule pulling a small patched empty wooden farm cart; she honestly opens a small cloth pouch holding just ONE single gold coin.
+- Left: [ROBIN] gently closing his hand over Dona Rosa's hand in warm friendship, while [MARIANA] and [JOAO] (tall broad-shouldered hefty giant) smile with deep respect.`
         },
         {
             id: 'p13-real',
@@ -133,17 +133,17 @@ export default {
             destino: `${P4}/p8-real.png`,
             refs: [`${P3}/p15-real.webp`, `${P4}/p7-real.webp`],
             prompt: `EXACT SAME Sherwood Great Oak clearing stage as the FIRST reference image (massive gnarled Great Oak tree, rustic wooden log table, mossy floor, sunlit canopy).
-- CRITICAL: EXACTLY EIGHT unique people gathered around the wooden log table (ZERO duplicate characters — only ONE Lady Mariana!): left to right: [ROBIN], [MARIANA], [RAMIRO] (with empty soup bowl), [CLARA_VERDE], [GRILO], [JOAO], [MARTA_VERDE], and [TOME].
+- CRITICAL: EXACTLY EIGHT unique people gathered around the wooden log table (ZERO duplicate characters — only ONE Lady Mariana and ONE Dona Rosa!): left to right: [ROBIN], [MARIANA], [ROSA] (from the SECOND reference, with an empty wooden soup bowl in front of her), [CLARA_VERDE], [GRILO] (leaf-green tunic), [JOAO] (tall broad-shouldered hefty giant), [MARTA_VERDE], and [TOME].
 - Center of the wooden log table: a gleaming heap of one hundred golden coins poured out from a heavy cloth sack, as the eight friends count them together with hopeful, reassuring smiles.`
         },
         {
             id: 'p9-real',
             destino: `${P4}/p9-real.png`,
             refs: [`${P4}/p5-real.webp`, `${P4}/p7-real.webp`, `${P3}/p10-real.webp`],
-            prompt: `Grand dining hall inside the Wealthy Baron's manor house with rich wood-paneled paper walls and a long oak table (full-bleed diorama, NO outer border).
-- Seated at the table: [BARAO] scowling and [XERIFE] eating greedily from a plate, while a clerk sits at the corner of the table with a blank parchment and inkpot (STRICTLY NO readable text).
-- Standing respectfully facing the table: [RAMIRO_CIVIL] (worn mended travel clothes, NO armor) with a genuinely plural group of village farmers (Black, pardo/brown, Indigenous, white men and women) behind him.
-- Standing quietly behind Dom Ramiro: [JOAO_AJUDANTE] (plain rustic brown-cream helper tunic, simple wide-brimmed brown hat pulled low over his eyes, STRICTLY ZERO green clothing, STRICTLY ZERO orange wig).`
+            prompt: `Grand dining hall inside the Wealthy Baron's manor house with rich wood-paneled paper walls, tall arched window showing village hills outside, and a long oak table (full-bleed diorama, no outer border).
+- Seated at the table: [BARAO] scowling and [XERIFE] eating greedily from a feast plate as the Baron's dinner guest, while a clerk sits at the left end of the table with a blank parchment and inkpot (no writing).
+- Standing respectfully as equals facing the table: [ROSA] (exact look from SECOND reference, wearing mended terracotta-brown/cream farm work clothes and ochre headscarf) side by side with her genuinely plural fellow village farmers (Black, pardo/brown, Indigenous, white men and women).
+- Standing quietly behind Dona Rosa: [JOAO_AJUDANTE] (tall broad-shouldered hefty giant in plain rustic brown-cream helper tunic and simple wide-brimmed brown hat pulled low over his eyes, STRICTLY ZERO green clothing, STRICTLY ZERO orange wig).`
         },
         {
             id: 'p10-real',
@@ -237,26 +237,23 @@ Progressive Activity Stage 3 (Poem Complete!):
             id: 'p9-stage-1',
             destino: `${P4}/p9-stage-1.png`,
             refs: [`${P4}/p9-real.webp`],
-            prompt: `EXACT SAME camera angle, lighting, and Baron's dining hall setting as the FIRST reference image ([BARAO], [XERIFE], clerk, plural farmers, [JOAO_AJUDANTE] in brown helper clothes and low brown hat with zero green and zero orange wig).
+            prompt: `EXACT SAME camera angle, lighting, and Baron's dining hall setting as the FIRST reference image ([BARAO], [XERIFE] eating as guest, clerk, plural farmers, [JOAO_AJUDANTE] in brown helper clothes and low brown hat with zero green and zero orange wig).
 Progressive Activity Stage 1 (100 Gold Coins Paid):
-- CRITICAL: There is strictly ONE [RAMIRO_CIVIL] in the room (do NOT duplicate him!) — he has stepped forward from his spot to the center of the oak table and pours a gleaming pile of one hundred golden coins out of a cloth sack onto the table while the clerk counts them and [BARAO] stares in shock and grumpiness.`
+- CRITICAL: There is strictly ONE [ROSA] in the room (do NOT duplicate her!) — she has stepped forward from her spot to the center of the oak table and pours a gleaming pile of one hundred golden coins out of a cloth sack onto the table while the clerk counts them and [BARAO] stares in shock and grumpiness.`
         },
         {
             id: 'p9-stage-2',
             destino: `${P4}/p9-stage-2.png`,
             refs: [`${P4}/p9-real.webp`],
-            prompt: `EXACT SAME camera angle, lighting, and Baron's dining hall setting as the FIRST reference image ([BARAO], [XERIFE], clerk, [RAMIRO_CIVIL], plural farmers, [JOAO_AJUDANTE] in brown helper clothes and low brown hat with ZERO green and ZERO orange wig).
+            prompt: `EXACT SAME camera angle, lighting, and Baron's dining hall setting as the FIRST reference image ([BARAO], [XERIFE], clerk, [ROSA], plural farmers, [JOAO_AJUDANTE] in brown helper clothes and low brown hat with zero green and zero orange wig).
 Progressive Activity Stage 2 (Receipt Signed):
-- Huffing reluctantly, [BARAO] signs the clean parchment receipt with a feather quill (ONLY decorative wavy lines and a golden wax seal, STRICTLY NO readable text) while the plural village farmers watch closely as witnesses.`
+- Huffing reluctantly, [BARAO] signs the clean parchment receipt with a feather quill (only decorative wavy squiggles and a golden wax seal, no readable letters) while [ROSA] and her plural village neighbors watch closely as witnesses.`
         },
         {
             id: 'p9-stage-3',
             destino: `${P4}/p9-stage-3.png`,
             refs: [`${P4}/p9-real.webp`],
-            prompt: `Same Baron's manor dining hall with a tall open arched window looking out onto the sunlit road outside, matching the exact paper-craft style and characters of the FIRST reference image.
-Progressive Activity Stage 3 (Receipt Safe & Faraway Wink):
-- Outside on the sunlit road seen clearly through the open arched window, [RAMIRO_CIVIL] holds his signed receipt safely while [JOAO_AJUDANTE] (brown helper clothes, ZERO green, ZERO orange wig) walks away safely at a distance, lifting his wide-brimmed brown hat high with a cheeky farewell wave!
-- Inside by the window: [XERIFE] gasps in shock dropping his wooden spoon as he finally recognizes João Pequeno too late, while [BARAO] grumbles beside the table.`
+            prompt: `Same Baron's manor dining hall as the FIRST reference image, with the right-hand arched window replaced by tall open double wooden doors leading out onto the sunlit country road. Inside: ONLY [BARAO] scowling, [XERIFE] gasping in comical shock dropping his wooden spoon, and the seated clerk remain. Walking out through the open doorway: strictly ONE [ROSA] holding a tiny folded wordless parchment with a golden wax seal, her plural neighbors, and strictly ONE bareheaded [JOAO_AJUDANTE] (tall broad-shouldered bearded giant in plain brown-cream helper clothes, zero green, zero orange wig, NO hat on his head) waving his single brown hat high in farewell.`
         },
         {
             id: 'p14-stage-1',
@@ -286,11 +283,12 @@ Progressive Activity Stage 3 (Warm Welcome & Muddy Footprints):
         {
             id: 'p16-stage-1',
             destino: `${P4}/p16-stage-1.png`,
-            refs: [`${P4}/p16-real.webp`],
-            prompt: `EXACT SAME camera angle, dawn lighting, Great Oak clearing, and shallow stream as the FIRST reference image.
-Progressive Activity Stage 1 (Gentle Bowling-Pin Bump):
-- CRITICAL: There is strictly ONE [JOAO] in the entire scene (he moved from the far left into the center — leave the far left empty beside [TOME], do NOT duplicate João!).
-- Center: [JOAO] takes one giant playful step forward with arms spread wide and gently bumps three grey-armored guards at once, sending them tumbling comically onto the soft green grass like bowling pins (100% playful non-violent slapstick humor, no injuries, no spears held by friends). [CAUA] holds only his lute while [MARIANA] prepares to run.`
+            refs: [`${P4}/p16-real.webp`, `${P3}/p15-real.webp`],
+            prompt: `EXACT SAME camera angle, dawn lighting, massive Great Oak clearing, and sparkling shallow stream in the foreground as the FIRST reference image.
+Progressive Activity Stage 1 (Hefty Gentle Giant Behind the Tree Clearing the Path for Mariana):
+- CRITICAL PROPORTIONS & PLACEMENT: There is strictly ONE [JOAO] in the entire scene — he MUST be a VERY TALL, VERY BROAD-SHOULDERED, HEFTY, STRONG GENTLE GIANT (exact bulky barrel-chested giant proportions from the SECOND reference, NEVER skinny or slim!).
+- BACKGROUND PLANE BEHIND THE GREAT OAK TREE: [JOAO] stands back behind the giant oak trunk on the grassy slope with wide outstretched arms, playfully bumping three grey-armored castle guards at once so they tumble comically onto the soft grass like bowling pins (100% playful non-violent slapstick, no injuries, no spears held by friends).
+- FOREGROUND PLANE IN FRONT OF THE OAK: Seizing the moment, [MARIANA] (leather proof-pouch secured tightly at her waist) breaks into a swift sprint toward the sparkling shallow stream on the left while [ROBIN], [CAUA] (holding only his lute), [TOME], [GRILO] (in leaf-green tunic), [CLARA_VERDE], and [MARTA_VERDE] stand ready.`
         },
         {
             id: 'p16-stage-2',

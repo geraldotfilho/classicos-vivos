@@ -80,67 +80,76 @@
         .rh4-ave-4 { left: 36%; top: 22%; width: 4.3%; animation: rh4Revoada4 5.5s ease-in-out -4.1s infinite; }
         .rh4-ave-5 { left: 66%; top: 26%; width: 4.6%; animation: rh4Revoada2 6.2s ease-in-out -0.7s infinite; }
 
-        /* Tocador de canções em cena (Caps. 45, 52, 53, 54 e 59) */
+        /* Tocador de canções e sing-along FORA da gravura (abaixo da barra da legenda — #95/#96) */
         .rh4-musica-barra {
-            position: absolute;
-            left: 10px;
-            bottom: 10px;
-            right: 10px;
-            z-index: 18;
             display: flex;
-            align-items: flex-end;
-            justify-content: space-between;
-            gap: 8px;
-            pointer-events: none;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px 10px;
+            width: 100%;
+            margin-top: 4px;
+            padding: 6px 10px;
+            border-radius: 16px;
+            background: rgba(255, 251, 235, 0.96);
+            border: 2px solid #F59E0B;
+            box-shadow: 0 2px 6px rgba(120, 53, 15, 0.10);
         }
         .rh4-btn-cancao {
-            pointer-events: auto;
+            flex: 0 0 auto;
             display: inline-flex;
             align-items: center;
             gap: 7px;
             min-height: 48px;
-            padding: 8px 15px;
+            padding: 8px 16px;
             border-radius: 9999px;
-            background: rgba(6, 95, 70, 0.94);
-            border: 2px solid #FDE68A;
+            background: #065F46;
+            border: 2px solid #34D399;
             color: #FFFBEB;
             font-family: 'Fredoka', sans-serif;
             font-weight: 700;
-            font-size: clamp(0.82rem, 1.5vw, 0.98rem);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            font-size: clamp(0.84rem, 1.55vw, 0.98rem);
+            box-shadow: 0 3px 0 rgba(6, 78, 59, 0.35);
             cursor: pointer;
             transition: transform 0.16s ease, background-color 0.2s ease;
         }
         .rh4-btn-cancao:active { transform: scale(0.95); }
         .rh4-btn-cancao.tocando {
-            background: rgba(180, 83, 9, 0.96);
-            border-color: #FEF08A;
+            background: #B45309;
+            border-color: #FCD34D;
+            box-shadow: 0 3px 0 rgba(120, 53, 15, 0.35);
             animation: rh4BotaoPulsa 2.2s ease-in-out infinite;
         }
         .rh4-btn-cancao .rh4-nota-ico { font-size: 1.15em; line-height: 1; }
         .rh4-verso-pill {
-            flex: 1 1 auto;
-            max-width: 68%;
-            margin-left: auto;
-            padding: 6px 13px;
-            border-radius: 14px;
-            background: rgba(20, 26, 20, 0.80);
-            border: 1.5px solid rgba(253, 224, 71, 0.65);
-            color: #FEF9C3;
+            flex: 1 1 220px;
+            min-height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 12px;
+            border-radius: 12px;
+            background: #FEF3C7;
+            border: 1.5px solid #F59E0B;
+            color: #78350F;
             font-family: 'Fredoka', sans-serif;
-            font-weight: 600;
-            font-size: clamp(0.82rem, 1.65vw, 1.05rem);
+            font-weight: 700;
+            font-size: clamp(0.86rem, 1.65vw, 1.08rem);
             line-height: 1.25;
             text-align: center;
-            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
             opacity: 0;
-            transform: translateY(6px);
-            transition: opacity 0.28s ease, transform 0.28s ease;
-            pointer-events: none;
+            max-height: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            border-width: 0;
+            overflow: hidden;
+            transition: opacity 0.22s ease;
         }
         .rh4-verso-pill.visivel {
             opacity: 1;
-            transform: translateY(0);
+            max-height: 80px;
+            padding: 5px 12px;
+            border-width: 1.5px;
         }
 
         /* Notas musicais suaves subindo quando a canção está tocando */
@@ -286,55 +295,76 @@
                 src: './audio/cancoes/bonus-1-bando-verde.mp3',
                 rotulo: 'Ouvir a Canção do Bando Verde',
                 versos: [
-                    { ini: 4.4, fim: 7.4, texto: 'Cobraram de quem tem pouco,' },
-                    { ini: 7.4, fim: 10.4, texto: 'Prenderam Mestre Tomé,' },
-                    { ini: 10.4, fim: 13.4, texto: 'Sem prova, só na mentira,' },
-                    { ini: 13.4, fim: 16.4, texto: 'O Bando ficou de pé!' },
-                    { ini: 16.4, fim: 19.4, texto: 'De roupa verde em Xervedo,' },
-                    { ini: 19.4, fim: 22.4, texto: 'Sem deixar o pão faltar,' },
-                    { ini: 22.4, fim: 25.4, texto: 'Defendendo quem tem menos:' },
-                    { ini: 25.4, fim: 28.4, texto: 'Devolver não é roubar!' },
-                    { ini: 28.4, fim: 31.4, texto: 'Mariana deu o verde,' },
-                    { ini: 31.4, fim: 34.4, texto: 'Trouxe a corneta na mão,' },
-                    { ini: 34.4, fim: 37.4, texto: 'O gigante lá da ponte' },
-                    { ini: 37.4, fim: 40.4, texto: 'Se juntou com seu bastão!' },
-                    { ini: 40.4, fim: 43.4, texto: 'Grilo foi pela janela,' },
-                    { ini: 43.4, fim: 46.4, texto: 'Tirou seu pai de mansinho,' },
-                    { ini: 46.4, fim: 49.4, texto: 'A farinha foi voltando' },
-                    { ini: 49.4, fim: 52.4, texto: 'Pro pão de cada vizinho!' },
-                    { ini: 52.4, fim: 55.4, texto: 'De roupa verde em Xervedo,' },
-                    { ini: 55.4, fim: 58.4, texto: 'Sem deixar o pão faltar,' },
-                    { ini: 58.4, fim: 61.4, texto: 'Defendendo quem tem menos:' },
-                    { ini: 61.4, fim: 66.0, texto: 'Devolver não é roubar!' }
+                    { ini: 4.35, fim: 7.15, texto: 'Cobraram de quem tem pouco,' },
+                    { ini: 7.20, fim: 9.56, texto: 'Prenderam Mestre Tomé,' },
+                    { ini: 9.56, fim: 13.20, texto: 'Sem prova, só na mentira,' },
+                    { ini: 13.30, fim: 15.58, texto: 'O Bando ficou de pé!' },
+                    { ini: 15.58, fim: 19.25, texto: 'De roupa verde em Xervedo,' },
+                    { ini: 19.30, fim: 21.90, texto: 'Sem deixar o pão faltar,' },
+                    { ini: 21.90, fim: 25.30, texto: 'Defendendo quem tem menos:' },
+                    { ini: 25.35, fim: 27.42, texto: 'Devolver não é roubar!' },
+                    { ini: 27.42, fim: 31.00, texto: 'Mariana deu o verde,' },
+                    { ini: 31.00, fim: 33.80, texto: 'Trouxe a corneta na mão,' },
+                    { ini: 33.80, fim: 36.98, texto: 'O gigante lá da ponte' },
+                    { ini: 36.98, fim: 39.74, texto: 'Se juntou com seu bastão!' },
+                    { ini: 39.74, fim: 43.20, texto: 'Grilo foi pela janela,' },
+                    { ini: 43.30, fim: 46.08, texto: 'Tirou seu pai de mansinho,' },
+                    { ini: 46.08, fim: 49.06, texto: 'A farinha foi voltando' },
+                    { ini: 49.06, fim: 52.08, texto: 'Pro pão de cada vizinho!' },
+                    { ini: 52.08, fim: 55.06, texto: 'De roupa verde em Xervedo,' },
+                    { ini: 55.06, fim: 58.04, texto: 'Sem deixar o pão faltar,' },
+                    { ini: 58.04, fim: 61.06, texto: 'Defendendo quem tem menos:' },
+                    { ini: 61.06, fim: 65.50, texto: 'Devolver não é roubar!' }
                 ]
             },
             10: {
                 src: './audio/cancoes/bonus-2-flecha-ouro.mp3',
                 rotulo: 'Ouvir a Canção da Flecha de Ouro',
                 versos: [
-                    { ini: 7.5, fim: 16.0, texto: 'O Xerife pegou a Flecha do rei sem pedir!' },
-                    { ini: 16.8, fim: 29.6, texto: 'Flecha de Ouro do rei, quem ganhou foi no torneio!' },
-                    { ini: 37.4, fim: 46.0, texto: 'Armou barreira alta e perdeu feito boneco de neve!' },
-                    { ini: 48.3, fim: 61.5, texto: 'Ô, Xerife, perdeu feio — só rendeu foi gargalhada!' }
+                    { ini: 7.50, fim: 9.68, texto: 'Sem pedir, pegou do rei,' },
+                    { ini: 9.70, fim: 11.40, texto: 'pôs barreira pra tampar;' },
+                    { ini: 11.45, fim: 13.45, texto: 'mas a flecha foi às nuvens,' },
+                    { ini: 13.55, fim: 16.10, texto: 'mergulhou pra não errar!' },
+                    { ini: 16.75, fim: 18.96, texto: 'Flecha de Ouro do rei,' },
+                    { ini: 19.00, fim: 20.72, texto: 'quem ganhou foi no torneio!' },
+                    { ini: 20.76, fim: 22.48, texto: 'Ô, Xerife, perdeu feio!' },
+                    { ini: 22.52, fim: 24.30, texto: 'Diz pra todos: "Foi roubada!"' },
+                    { ini: 24.38, fim: 26.40, texto: 'Que trapaça mais furada!' },
+                    { ini: 27.10, fim: 29.70, texto: 'Só rendeu foi gargalhada!' },
+                    { ini: 37.35, fim: 39.66, texto: 'Cai farinha no chapéu,' },
+                    { ini: 39.68, fim: 41.20, texto: 'feito neve ele ficou;' },
+                    { ini: 41.20, fim: 43.40, texto: 'dois guardas presos na fita,' },
+                    { ini: 43.55, fim: 46.10, texto: 'o campeão escapou!' },
+                    { ini: 48.20, fim: 50.75, texto: 'Flecha de Ouro do rei,' },
+                    { ini: 50.78, fim: 52.44, texto: 'quem ganhou foi no torneio!' },
+                    { ini: 52.44, fim: 54.28, texto: 'Ô, Xerife, perdeu feio!' },
+                    { ini: 54.32, fim: 55.94, texto: 'Diz pra todos: "Foi roubada!"' },
+                    { ini: 55.94, fim: 58.06, texto: 'Que trapaça mais furada!' },
+                    { ini: 58.06, fim: 61.60, texto: 'Só rendeu foi gargalhada!' }
                 ]
             },
             11: {
                 src: './audio/cancoes/bonus-2-rainha.mp3',
                 rotulo: 'Ouvir a Rainha Cantarolar',
                 versos: [
-                    { ini: 2.0, fim: 6.0, texto: 'Flecha de Ouro do rei,' },
-                    { ini: 6.0, fim: 10.0, texto: 'quem ganhou foi no torneio!' },
-                    { ini: 10.0, fim: 14.0, texto: 'Ô, Xerife, perdeu feio!' },
-                    { ini: 14.0, fim: 18.0, texto: 'Diz pra todos: "Foi roubada!"' },
-                    { ini: 18.0, fim: 22.0, texto: 'Que trapaça mais furada!' },
-                    { ini: 22.0, fim: 26.0, texto: 'Só rendeu foi gargalhada!' }
+                    { ini: 1.40, fim: 5.74, texto: 'Flecha de Ouro do rei,' },
+                    { ini: 5.74, fim: 9.78, texto: 'quem ganhou foi no torneio!' },
+                    { ini: 9.78, fim: 13.70, texto: 'Ô, Xerife, perdeu feio!' },
+                    { ini: 13.70, fim: 17.64, texto: 'Diz pra todos: "Foi roubada!"' },
+                    { ini: 17.64, fim: 21.54, texto: 'Que trapaça mais furada!' },
+                    { ini: 21.54, fim: 25.70, texto: 'Só rendeu foi gargalhada!' }
                 ]
             },
             12: {
                 src: './audio/cancoes/bonus-2-censura.mp3',
                 rotulo: 'Ouvir a Melodia na Praça',
                 versos: [
-                    { ini: 0.5, fim: 14.5, texto: '🎶 Ninguém consegue trancar uma melodia numa gaveta!' }
+                    { ini: 0.00, fim: 2.46, texto: 'Flecha de Ouro do rei,' },
+                    { ini: 2.46, fim: 4.24, texto: 'quem ganhou foi no torneio!' },
+                    { ini: 4.28, fim: 6.00, texto: 'Ô, Xerife, perdeu feio!' },
+                    { ini: 6.05, fim: 7.78, texto: 'Diz pra todos: "Foi roubada!"' },
+                    { ini: 7.85, fim: 9.90, texto: 'Que trapaça mais furada!' },
+                    { ini: 10.85, fim: 13.60, texto: 'Só rendeu foi gargalhada!' }
                 ]
             },
             17: {
@@ -413,8 +443,13 @@
                     <span class="rh4-nota n2">♫</span>
                     <span class="rh4-nota n3">♪</span>
                     <span class="rh4-nota n4">♬</span>
-                </div>
-                <div class="rh4-musica-barra">
+                </div>`;
+        }
+
+        function htmlBarraMusica(pagina) {
+            const cfg = CANCOES[pagina];
+            if (!cfg) return '';
+            return `<div class="rh4-musica-barra">
                     <button type="button" id="rh4-btn-${pagina}" class="rh4-btn-cancao" data-rh4-cancao="${pagina}" aria-pressed="false" aria-label="${cfg.rotulo}">
                         <span class="rh4-nota-ico" aria-hidden="true">🎵</span>
                         <span class="rh4-btn-txt">${cfg.rotulo}</span>
@@ -573,6 +608,7 @@
 
         return {
             htmlMusica,
+            htmlBarraMusica,
             htmlPassarosP15,
             tocar,
             parar,
@@ -591,7 +627,6 @@
         autor: 'Howard Pyle e lendas tradicionais',
         parte: 4,
         totalPartes: 6,
-        rascunho: true,
         imagens: './imagens/parte-4/',
         fim: {
             mensagem: '🌟 A canção de Cauã já corre o reino inteiro! E, livre na estrada com as três provas guardadas na bolsa, Lady Mariana não vai descansar. Descubra na Parte 5 como a coragem do povo vai crescer de aldeia em aldeia!',
@@ -604,7 +639,7 @@
                 titulo: 'Parte 4: A Canção de Cauã',
                 texto: `Nesta parte, o portão do palácio está trancado para o povo, e o Xerife manda procurar um gigante de peruca laranja! Mas, longe dali, um novo {{CANTOR|CAN • TOR|🎵}} sobe num banquinho de feira com seu alaúde e espalha as histórias do Bando Verde.
 
-                    Pelas estradas de Xervedo, um Barão esperto e um cavaleiro honesto mostram que a {{VERDADE|VER • DA • DE|✨}} vale muito mais que ouro escondido. Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!
+                    Pelas estradas de Xervedo, um Barão esperto e uma lavradora honesta mostram que a {{VERDADE|VER • DA • DE|✨}} vale muito mais que ouro escondido. Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!
 
                     Quando tentam calar a música no reino inteiro, o povo descobre um jeito criativo de não esquecer a {{CANÇÃO|CAN • ÇÃO|🎶}}. Entre pistas, risadas e coragem, cada voz vai mostrar que ninguém consegue prender uma boa história!`,
                 cena: {
@@ -679,6 +714,7 @@
                     alt: 'Numa feira colorida ao sol da tarde, Cauã em pé num banquinho de madeira toca seu alaúde redondo cercado por uma roda alegre e diversa de famílias, idosos, feirantes e crianças batendo palmas',
                     legendaReal: '🎵 Cauã Canta a História do Bando Verde na Feira!',
                     extra: RH4.htmlMusica(3),
+                    extraAbaixo: RH4.htmlBarraMusica(3),
                     aoTerminarLeitura: () => RH4.tocar(3),
                     aoPararAudio: () => RH4.parar(true),
                     aoReiniciar: () => RH4.aoReiniciar(3),
@@ -777,7 +813,7 @@
 
                     Ao lado do trono, a {{RAINHA|RA • I • NHA|👑}} Leonor franziu a testa e fez uma pergunta que silenciou o salão: — E os saquinhos dessas prestações, de onde vão sair? O Xerife deu um sorriso azedo e ergueu o papel carimbado: o imposto das vilas ia subir ainda mais!
 
-                    Na semana seguinte, a cobrança pesou sobre quem trabalhava duro. Lá embaixo, mais um saco de farinha saía do {{MOINHO|MO • I • NHO|⚙️}} das famílias simples e ia parar no casarão cheio do Barão. Em vez de pagar, agora ele recebia do reino!`,
+                    Na semana seguinte, a cobrança pesou sobre quem trabalhava duro. E veja só que injustiça: logo o Barão, que podia pagar mais, agora recebia do rei em vez de pagar! Como o rei pegou dinheiro emprestado, precisava devolver todo mês — e mais um saco de farinha saía do {{MOINHO|MO • I • NHO|⚙️}} das famílias simples direto para o casarão dele.`,
                 cena: {
                     real: 'p5-real.webp', emoji: '👑',
                     alt: 'No salão do trono do palácio, o Rei Ricardo bate palmas enquanto o Xerife cochicha com ele e o Barão sorri convencido; ao lado do trono, a Rainha Leonor franze a testa preocupada',
@@ -801,7 +837,7 @@
                     O Barão ficou com as orelhas pegando fogo de vergonha e engoliu seco. Fiel à regra, Robin deixou o rico seguir viagem com as dez moedinhas, sem um arranhão. Já o saco escondido, o bando guardou fechadinho no Grande Carvalho, sem gastar nem uma moeda, esperando quem precisasse!`,
                 cena: {
                     real: 'p6-real.webp', emoji: '💰',
-                    alt: 'Numa estrada ensolarada de Xervedo, Robin faz uma reverência diante da carruagem parada do Barão enquanto João Pequeno puxa um saco pesado de moedas escondido debaixo do assento fofo e o Barão cora de vergonha',
+                    alt: 'Numa estrada ensolarada à margem da Floresta de Xervedo, Robin faz uma reverência diante da carruagem parada do Barão enquanto João Pequeno puxa um saco pesado de moedas escondido debaixo do assento fofo e o Barão cora de vergonha',
                     legendaReal: '💰 O Ouro Escondido Debaixo do Assento!',
                     hotspots: [
                         { x: 10, y: 66, w: 26, h: 24, palavra: 'ESTRADA', emoji: '🛤️' },
@@ -811,39 +847,39 @@
                 }
             },
             {
-                capitulo: '🐴 Capítulo 49 • O Cavaleiro de Bolso Vazio', corCapitulo: 'text-amber-700',
+                capitulo: '🌾 Capítulo 49 • A Lavradora de Bolso Vazio', corCapitulo: 'text-amber-700',
                 titulo: 'Uma Moedinha Só e um Coração Honesto',
-                texto: `Na manhã seguinte, pela mesma estrada de Xervedo, passava devagarinho um {{CAVALEIRO|CA • VA • LEI • RO|🛡️}} de ombros caídos, num cavalo manso: poc, poc, poc. Era Dom Ramiro do Prado. Sua {{ARMADURA|AR • MA • DU • RA|⚔️}}, a roupa de metal que protegia o peito, estava toda remendada, e a capa velha tinha costuras feitas à mão.
+                texto: `Na manhã seguinte, pela mesma estrada à margem de Xervedo, passava devagarinho uma {{LAVRADORA|LA • VRA • DO • RA|🌾}} de ombros caídos, puxando uma mula mansa e uma {{CARROÇA|CAR • RO • ÇA|🪵}} vazia toda remendada: toc, toc, toc. Era Dona Rosa do Prado, com seu lenço simples na cabeça e as mãos calejadas de cuidar da terra.
 
-                    Robin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram o viajante com respeito. Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro o senhor carrega nessa viagem?
+                    Robin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram a viajante com respeito. Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro a senhora carrega nessa viagem?
 
-                    Dom Ramiro deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: — Só tenho uma moedinha. É tudo o que me sobrou. João Pequeno pediu licença com jeitinho, espiou as bolsas presas à sela e abriu um sorriso admirado: era a pura verdade!
+                    Dona Rosa deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: — Só tenho uma moedinha. É tudo o que me sobrou. João Pequeno pediu licença com jeitinho, espiou a carroça vazia e abriu um sorriso admirado: era a pura verdade!
 
-                    Robin fechou com carinho a mão do cavaleiro sobre a moedinha. Quem dizia a verdade era amigo da floresta! — Venha dividir nosso {{ALMOÇO|AL • MO • ÇO|🍲}} na clareira! — convidou Robin. Surpreso e de peito mais leve, Dom Ramiro desceu do cavalo e seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!`,
+                    Robin fechou com carinho a mão da lavradora sobre a moedinha. Quem dizia a verdade era amigo da floresta! — Venha dividir nosso {{ALMOÇO|AL • MO • ÇO|🍲}} na clareira! — convidou Robin. Surpresa e de peito mais leve, Dona Rosa seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!`,
                 cena: {
-                    real: 'p7-real.webp', emoji: '🐴',
-                    alt: 'Na estrada ensolarada de Xervedo, Dom Ramiro do Prado em seu cavalo manso e armadura remendada mostra uma única moedinha a Robin, que fecha com carinho a mão do cavaleiro enquanto Mariana e João sorriem',
-                    legendaReal: '🐴 Quem Diz a Verdade É Amigo da Floresta!',
+                    real: 'p7-real.webp', emoji: '🌾',
+                    alt: 'Na estrada ensolarada à margem da Floresta de Xervedo, Dona Rosa do Prado ao lado de sua mula mansa e carroça vazia mostra uma única moedinha a Robin, que fecha com carinho a mão dela enquanto Mariana e João sorriem',
+                    legendaReal: '🌾 Quem Diz a Verdade É Amigo da Floresta!',
                     hotspots: [
-                        { x: 40, y: 20, w: 24, h: 44, palavra: 'CAVALEIRO', emoji: '🛡️' },
-                        { x: 44, y: 42, w: 18, h: 24, palavra: 'ARMADURA', emoji: '⚔️' },
-                        { x: 18, y: 44, w: 22, h: 38, palavra: 'ALMOÇO', emoji: '🍲' }
+                        { x: 40, y: 24, w: 22, h: 46, palavra: 'LAVRADORA', emoji: '🌾' },
+                        { x: 60, y: 38, w: 26, h: 34, palavra: 'CARROÇA', emoji: '🪵' },
+                        { x: 16, y: 40, w: 22, h: 42, palavra: 'ALMOÇO', emoji: '🍲' }
                     ]
                 }
             },
             {
                 capitulo: '🌾 Capítulo 50 • Terras Penhoradas', corCapitulo: 'text-emerald-700',
                 titulo: 'O Barão Não Quer Dinheiro: Quer as Terras do Rio!',
-                texto: `Na clareira de Xervedo, Dom Ramiro tomou a sopa quentinha, mas seguia de olhar triste. Lady Mariana perguntou o que havia acontecido. Ele baixou a colher e contou: uma tempestade de granizo, chuva de pedrinhas de gelo, destruiu toda a {{COLHEITA|CO • LHEI • TA|🌾}} dos lavradores.
+                texto: `Na clareira de Xervedo, Dona Rosa tomou a sopa quentinha, mas seguia de olhar triste. Lady Mariana perguntou o que havia acontecido. Ela baixou a colher e contou: uma grande cheia do rio transbordou pelas margens e levou embora toda a {{COLHEITA|CO • LHEI • TA|🌾}} das famílias da Vila do Rio!
 
-                    Para os trabalhadores não serem presos pelo Xerife nem perderem as casas sem pagar o imposto, Dom Ramiro pagou por todos com dinheiro emprestado do Barão. Como garantia, deixou suas {{TERRAS|TER • RAS|🌿}} boas perto do rio, que valiam muito mais. Com um pouco de prazo, ele pagaria tudo!
+                    Para nenhum vizinho ser preso pelo Xerife nem perder a casa sem pagar o imposto, todas as famílias juntas pegaram dinheiro emprestado com o Barão. Como garantia, deram as {{TERRAS|TER • RAS|🌿}} boas da beira do rio, que valiam muito mais. Com um pouco de prazo até a próxima safra, a vila pagaria tudo!
 
-                    Só que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio! E a {{DÍVIDA|DÍ • VI • DA|💰}} vencia em três dias. — Quanto o senhor deve? — perguntou Robin. — Cem moedas de ouro — suspirou Dom Ramiro.
+                    Só que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio! E a {{DÍVIDA|DÍ • VI • DA|💰}} vencia em três dias. — Quanto a vila deve? — perguntou Robin. — Cem moedas de ouro — suspirou Dona Rosa.
 
-                    Robin buscou o saco fechado do Barão e despejou o ouro na mesa. Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem! Era exatamente a mesma quantia: cem moedas de ouro! Robin emprestou todas ao cavaleiro com um aperto de mão, e João Pequeno bateu no peito: iria junto como ajudante para ver aquele pagamento de perto!`,
+                    Robin buscou o saco fechado do Barão e despejou o ouro na mesa. Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem! Era exatamente a mesma quantia: cem moedas de ouro! Robin emprestou todas às famílias com um aperto de mão firme, e João Pequeno bateu no peito: iria junto como ajudante de Dona Rosa para ver aquele pagamento de perto!`,
                 cena: {
                     real: 'p8-real.webp', emoji: '🌾',
-                    alt: 'Debaixo do Grande Carvalho em Xervedo, os sete amigos do Bando Verde e Dom Ramiro contam juntos uma pilha reluzente de cem moedas de ouro sobre a mesa de tronco',
+                    alt: 'Debaixo do Grande Carvalho em Xervedo, os sete amigos do Bando Verde e Dona Rosa do Prado contam juntos uma pilha reluzente de cem moedas de ouro sobre a mesa de tronco',
                     legendaReal: '🌾 Noventa e Nove… Cem Moedas de Ouro!',
                     camadas: [
                         { id: 'c-sol-p8', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 3 }
@@ -859,16 +895,16 @@
                 capitulo: '📜 Capítulo 51 • O Papel da Quitação', corCapitulo: 'text-amber-700',
                 titulo: 'A Conta Paga e Um Rosto Conhecido!',
                 comandoAtividade: 'Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.',
-                texto: `No dia do vencimento, Dom Ramiro chegou ao casarão do Barão de roupa velha, com os lavradores atrás. Quietinho, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante. À mesa, o Barão resmungava que fora roubado na mata, e o Xerife comia.
+                texto: `No dia do vencimento, Dona Rosa chegou ao casarão do Barão junto com os vizinhos lavradores da Vila do Rio. Quietinho atrás deles, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante. À mesa farta, o Barão recebia o Xerife como convidado naquele dia e resmungava que fora roubado na mata enquanto o amigo comia.
 
-                    Dom Ramiro pediu prazo, mas o Barão bateu na mesa: — Prazo nenhum! Amanhã as terras são minhas! Então o cavaleiro despejou as cem moedas de ouro: tlim, tlam! O ajudante das contas conferiu a {{CONTA|CON • TA|🧮}}: certinha! O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!
+                    Dona Rosa pediu prazo uma última vez, mas o Barão bateu na mesa: — Prazo nenhum! Amanhã as terras do rio são minhas! Então ela despejou as cem moedas de ouro: tlim, tlam! O ajudante das contas conferiu a {{CONTA|CON • TA|🧮}}: certinha! O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!
 
-                    Esperto, Dom Ramiro exigiu um {{RECIBO|RE • CI • BO|🧾}} assinado na hora, o papel da quitação, provando que a dívida acabou, com os lavradores de {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}. Bufando, o Barão assinou, e Dom Ramiro guardou o papel no bolso.
+                    Esperta, Dona Rosa exigiu um {{RECIBO|RE • CI • BO|🧾}} assinado na hora, o papel da quitação, provando que a dívida acabou, com todos os vizinhos de {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}. Bufando, o Barão assinou, e ela guardou o papel bem seguro no bolso.
 
-                    Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: — Bom dia, Xerife! Ouvi tudinho no castelo! O Xerife engasgou e berrou: — É Reinaldo da Folha! O gigante do Bando Verde! Guardas, corram! Tarde demais: eles já sumiam na mata! Seguro, Dom Ramiro agradeceu: — Diga a Robin que minha casa é de vocês!`,
+                    Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: — Bom dia, Xerife! Ouvi tudinho no castelo! O Xerife engasgou e berrou: — É Reinaldo da Folha! O gigante do Bando Verde! Guardas, corram! Tarde demais: eles já sumiam na mata! Segura na trilha, Dona Rosa apertou com carinho a mão de João: — Diga a Robin e aos amigos que, se algum dia precisarem de um lugar seguro para ficar, nossas terras e nossas casas na Vila do Rio são de vocês também!`,
                 cena: {
                     real: 'p9-real.webp', emoji: '📜',
-                    alt: 'No salão de jantar do casarão do Barão, Dom Ramiro de roupa simples está diante da mesa com o Barão e o Xerife, tendo atrás de si os lavradores e João Pequeno disfarçado de ajudante de chapéu abaixado',
+                    alt: 'No salão de jantar do casarão do Barão, Dona Rosa do Prado e seus vizinhos lavradores estão diante da mesa onde o Barão recebe o Xerife como convidado, com João Pequeno atrás disfarçado de ajudante de chapéu abaixado',
                     legendaReal: '📜 Hora de Pagar a Conta e Exigir o Recibo!',
                     precarregar: ['p9-stage-1.webp', 'p9-stage-2.webp', 'p9-stage-3.webp'],
                     narracaoEtapas: false,
@@ -945,6 +981,7 @@
                     alt: 'Na praça da feira de Nortigão, um pregoeiro lê um cartaz sobre um caixote enquanto a multidão plural cai na gargalhada e Cauã observa tudo encostado numa barraca com seu alaúde',
                     legendaReal: '🏹 O Cartaz Vira Piada — e Canção na Feira!',
                     extra: RH4.htmlMusica(10),
+                    extraAbaixo: RH4.htmlBarraMusica(10),
                     aoTerminarLeitura: () => RH4.tocar(10),
                     aoPararAudio: () => RH4.parar(true),
                     aoReiniciar: () => RH4.aoReiniciar(10),
@@ -970,6 +1007,7 @@
                     alt: 'No salão ensolarado do palácio, a Rainha Leonor para com a xícara no ar e olha firme enquanto o Xerife engole seco ao fundo perto do Rei Ricardo',
                     legendaReal: '👑 A Rainha Percebe que a História Não Bate!',
                     extra: RH4.htmlMusica(11),
+                    extraAbaixo: RH4.htmlBarraMusica(11),
                     aoTerminarLeitura: () => RH4.tocar(11),
                     aoPararAudio: () => RH4.parar(true),
                     aoReiniciar: () => RH4.aoReiniciar(11),
@@ -995,6 +1033,7 @@
                     alt: 'Na praça de Nortigão cheia de cartazes com o desenho de Cauã, guardas recolhem um alaúde enquanto atrás deles feirantes cantarolam baixinho e crianças passam o ritmo assobiando',
                     legendaReal: '🚫 Proibida nos Muros, Mas Viva no Assobio do Povo!',
                     extra: RH4.htmlMusica(12),
+                    extraAbaixo: RH4.htmlBarraMusica(12),
                     aoTerminarLeitura: () => RH4.tocar(12),
                     aoPararAudio: () => RH4.parar(true),
                     aoReiniciar: () => RH4.aoReiniciar(12),
@@ -1014,7 +1053,7 @@
 
                     Gisberto lia a floresta como se fosse um livro aberto! Enxergava uma {{PEGADA|PE • GA • DA|👣}} na lama, um {{GALHO|GA • LHO|🌿}} quebrado no arbusto e até cinzas ainda mornas de uma fogueira. Era o mesmo olhar atento que Mariana e Grilo usavam para investigar pistas, só que agora a serviço do lado errado!
 
-                    O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: — Ache o cantor primeiro! Quando ficar cercado, ele vai correr para o Bando Verde e mostrar o esconderijo! Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão.`,
+                    O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: — Ache o cantor primeiro! Quando os guardas cercarem o rapaz, o Bando Verde com certeza vai aparecer para tentar ajudar, e assim você descobre o esconderijo! Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão.`,
                 cena: {
                     real: 'p13-real.webp', emoji: '👣',
                     alt: 'No salão de pedra do castelo, o Xerife entrega o cartaz enrolado e moedas para Gisberto, um rastreador silencioso de capa cinza-escura com capuz e botas macias',
@@ -1134,7 +1173,7 @@
 
                     Num instante, ela sumiu segura entre as árvores da outra margem. Gisberto correu até a beira d'água, se agachou e franziu a testa: a correnteza tinha levado todo o {{RASTRO|RAS • TRO|👣}} embora! As três provas estavam salvas!
 
-                    Cercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão. Os guardas tomaram o alaúde de Cauã e levaram os sete para a {{PRISÃO|PRI • SÃO|🔒}} de pedra. No caminho, Grilo ainda cutucou um guarda: — Moço, nessa cela pelo menos servem café e janta?`,
+                    Cercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão. Os guardas tomaram o alaúde de Cauã e levaram os sete para a {{PRISÃO|PRI • SÃO|🔒}} de pedra. Mesmo de cabeça baixa no caminho, os amigos trocavam um olhar firme: Mariana estava livre, e as provas estavam a salvo!`,
                 cena: {
                     real: 'p16-real.webp', emoji: '💧',
                     alt: 'Ao amanhecer na clareira do Grande Carvalho junto ao Riacho Fundo, Cauã aponta a água corrente para Lady Mariana enquanto os guardas e Gisberto fecham o cerco ao fundo',
@@ -1192,6 +1231,7 @@
                     legendaReal: '🌟 Nenhuma Grade Segura Uma Canção!',
                     precarregar: ['p17-stage-1.webp', 'p17-stage-2.webp', 'p17-stage-3.webp', 'p17-stage-4.webp'],
                     extra: RH4.htmlMusica(17),
+                    extraAbaixo: RH4.htmlBarraMusica(17),
                     aoTerminarLeitura: () => RH4.tocar(17),
                     aoPararAudio: () => RH4.parar(true),
                     aoReiniciar: () => RH4.aoReiniciar(17),

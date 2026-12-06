@@ -486,6 +486,7 @@ function montarPaginaArte(i, pagina) {
                     </button>` : ''}
                 </div>
                 <div id="cartoes-${i}" class="cartoes-area">${montarCartoes(i)}</div>
+                ${cena.extraAbaixo || ''}
             </div>
         </div>`;
 }
