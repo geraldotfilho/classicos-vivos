@@ -1,0 +1,126 @@
+// PAG 3
+                // A gravura mostra a resposta (caneca, bacia, boca): a narração não conduz as etapas
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '☕ Café Quentinho na Caneca!',
+                        '🍌 Bananas na Bacia, em Cima da Mesa!',
+                        '🍰 Um Pedacinho de Bolo para Quem Acorda Cedo!'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'escolha',
+                    rotulo: '☕ Brincadeira do começo igual:',
+                    itens: [
+                        {
+                            id: 'cafe', emoji: '☕', inicio: 'CA',
+                            frase: 'O CAFÉ vai na ___!',
+                            pista: 'Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?',
+                            fala: 'O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!',
+                            opcoes: [
+                                { texto: 'XÍCARA', dica: 'Na xícara? Café vai na xícara, sim, mas xícara começa com xi! A brincadeira é o começo igual: ca... fé. Procure o cá!' },
+                                { texto: 'CANECA', certa: true },
+                                { texto: 'GAVETA', dica: 'Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!' }
+                            ]
+                        },
+                        {
+                            id: 'banana', emoji: '🍌', inicio: 'BA',
+                            frase: 'A BANANA vai na ___!',
+                            pista: 'Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?',
+                            fala: 'A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!',
+                            opcoes: [
+                                { texto: 'CESTA', dica: 'Na cesta? Banana fica na cesta, sim, mas cesta começa com cê! Escute o começo: ba... na... na. Procure o bá!' },
+                                { texto: 'PATA', dica: 'Na pata? Pata é o pé do pato! E pata começa com pá, de pato. Banana começa com bá, de bola!' },
+                                { texto: 'BACIA', certa: true }
+                            ]
+                        },
+                        {
+                            id: 'bolo', emoji: '🍰', inicio: 'BO',
+                            frase: 'O BOLO vai na ___!',
+                            pista: 'E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?',
+                            fala: 'O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!',
+                            opcoes: [
+                                { texto: 'BOCA', certa: true },
+                                { texto: 'MESA', dica: 'Na mesa? O bolo fica na mesa, sim, mas mesa começa com mê! Escute: bo... lo. Procure o bô!' },
+                                { texto: 'TOCA', dica: 'Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!' }
+                            ]
+                        }
+                    ]
+                }
+// PAG 6
+                // A criança escreve a lista: a narração não conduz as gravuras (roubaria a atividade)
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '🔐 Mestra Helena: "A Flecha Está no Meu Cofre!"',
+                        '🎀 Os Guardas da Fita: "Nós Vimos Tudo!"',
+                        '🥁 O Juiz Rufa o Tambor: "Eu Vou Junto!"'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'completar',
+                    rotulo: '📝 A lista das testemunhas:',
+                    ordem: ['cofre', 'fita', 'tambor'],
+                    itens: [
+                        { id: 'cofre', palavra: 'COFRE', silabas: 'CO • FRE', falta: 'CO', posicao: 0,
+                          emoji: '🔐', opcoes: ['CO', 'GO', 'CA'],
+                          dicas: {
+                              GO: 'Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.',
+                              CA: 'Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!'
+                          } },
+                        { id: 'fita', palavra: 'FITA', silabas: 'FI • TA', falta: 'TA', posicao: 2,
+                          emoji: '🎀', opcoes: ['TA', 'DA', 'LA'],
+                          dicas: {
+                              DA: 'Com DA, fica fida! Fida não existe! Escute de novo: fi... ta... fita! Termina com o som de tatu.',
+                              LA: 'Com LA, fica fila! Fila é gente esperando a vez, não enrola guarda nenhum! Escute de novo: fi... ta... fita!'
+                          } },
+                        { id: 'tambor', palavra: 'TAMBOR', silabas: 'TAM • BOR', falta: 'TAM', posicao: 0,
+                          emoji: '🥁', opcoes: ['TAM', 'DAM', 'TA'],
+                          dicas: {
+                              DAM: 'Com DAM, fica dambor! Dambor não existe! Escute de novo: tam... bor... tambor! Começa com o som de tatu.',
+                              TA: 'Com TA, fica tabor! Faltou o som que sai pelo nariz: taaam! Escute: tam... bor... tambor!'
+                          } }
+                    ]
+                }
+// PAG 8
+                // Rascunho: os ids de frase das etapas entram com a narração (Issue #78)
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '☕ Pfff! Café com Sal!',
+                        '🐴 A Capa Roxa com Cheiro de Cavalo Molhado!',
+                        '🙃 Cartazes de Cabeça para Baixo!'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'ordem',
+                    faixaVazia: 'A manhã do Xerife, na ordem:',
+                    ordem: ['cafe', 'capa', 'cartaz'],
+                    // COROA é a distratora (compreensão: as peças são só com o Xerife). CAFÉ, CAPA e CARTAZ começam com CA: só lendo até o fim.
+                    itens: [
+                        { id: 'capa', palavra: 'CAPA', emoji: '🧥', dica: 'Essa é ca... pa, capa! Leia até o fim. A capa vem depois: logo cedinho, o Xerife toma o... ca... fé!' },
+                        { id: 'coroa', palavra: 'COROA', emoji: '👑', dica: 'Coroa? A coroa é do rei, e com o rei e a Rainha ninguém brinca! As trapalhadas são só com o Xerife.' },
+                        { id: 'cafe', palavra: 'CAFÉ', emoji: '☕' },
+                        { id: 'cartaz', palavra: 'CARTAZ', emoji: '🙃', dica: 'Car... taz! Os cartazes ficam lá fora, na praça. O Xerife só sai depois de tomar o café e vestir a capa!', acao: 'celebrarJeitoDoPovo' }
+                    ]
+                }
+// PAG 12
+                    extra: RH5.htmlMusica(12),
+                    aoTerminarLeitura: () => RH5.tocar(12),
+                    aoPararAudio: () => RH5.parar(true),
+                    aoReiniciar: () => RH5.aoReiniciar(12)

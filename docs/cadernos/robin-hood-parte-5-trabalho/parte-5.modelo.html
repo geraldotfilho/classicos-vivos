@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#065F46">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Robin Hood - Parte 5 | Clássicos Vivos</title>
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* Robin Hood Parte 5 (RASCUNHO SÓ DE TEXTO): tocador da Parte 2 de Esperançar no Cap. 71.
+           As ilustrações, animações e o palco sincronizado do hino ficam para a fase de arte. */
+        .rh5-musica-barra {
+            position: absolute;
+            left: 10px;
+            bottom: 10px;
+            right: 10px;
+            z-index: 18;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 8px;
+            pointer-events: none;
+        }
+        .rh5-btn-cancao {
+            pointer-events: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-height: 48px;
+            padding: 8px 15px;
+            border-radius: 9999px;
+            background: rgba(6, 95, 70, 0.94);
+            border: 2px solid #FDE68A;
+            color: #FFFBEB;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.82rem, 1.5vw, 0.98rem);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            cursor: pointer;
+            transition: transform 0.16s ease, background-color 0.2s ease;
+        }
+        .rh5-btn-cancao:active { transform: scale(0.95); }
+        .rh5-btn-cancao.tocando {
+            background: rgba(180, 83, 9, 0.96);
+            border-color: #FEF08A;
+            animation: rh5BotaoPulsa 2.2s ease-in-out infinite;
+        }
+        .rh5-btn-cancao .rh5-nota-ico { font-size: 1.15em; line-height: 1; }
+        .rh5-verso-pill {
+            flex: 1 1 auto;
+            max-width: 68%;
+            margin-left: auto;
+            padding: 6px 13px;
+            border-radius: 14px;
+            background: rgba(20, 26, 20, 0.80);
+            border: 1.5px solid rgba(253, 224, 71, 0.65);
+            color: #FEF9C3;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 600;
+            font-size: clamp(0.82rem, 1.65vw, 1.05rem);
+            line-height: 1.25;
+            text-align: center;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+            opacity: 0;
+            transform: translateY(6px);
+            transition: opacity 0.28s ease, transform 0.28s ease;
+            pointer-events: none;
+        }
+        .rh5-verso-pill.visivel {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Notas musicais suaves subindo quando a canção está tocando */
+        .rh5-notas-voando {
+            position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 9;
+            opacity: 0; transition: opacity 0.4s ease;
+        }
+        .rh5-notas-voando.tocando { opacity: 1; }
+        .rh5-nota {
+            position: absolute;
+            bottom: 18%;
+            font-size: clamp(1.1rem, 2.2vw, 1.7rem);
+            color: #FDE047;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+            animation: rh5NotaSobe 4.2s ease-in-out infinite;
+        }
+        .rh5-nota.n1 { left: 16%; animation-delay: 0s; }
+        .rh5-nota.n2 { left: 38%; animation-delay: -1.1s; animation-duration: 4.8s; }
+        .rh5-nota.n3 { left: 62%; animation-delay: -2.2s; animation-duration: 4.4s; }
+        .rh5-nota.n4 { left: 80%; animation-delay: -3.1s; animation-duration: 5.0s; }
+
+        @keyframes rh5NotaSobe {
+            0%   { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.8); }
+            20%  { opacity: 0.92; }
+            75%  { opacity: 0.72; }
+            100% { opacity: 0; transform: translate3d(16px, -110px, 0) scale(1.12); }
+        }
+        @keyframes rh5BotaoPulsa {
+            0%, 100% { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 0 0 rgba(253, 224, 71, 0.45); }
+            50%      { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), 0 0 0 6px rgba(253, 224, 71, 0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .rh5-nota, .rh5-btn-cancao.tocando { animation: none !important; }
+        }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+    <script>
+    /* =========================================================================
+       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO
+       Tocador da Parte 2 de Esperançar (Cap. 71), recorte esperancar-p5.mp3 da faixa única gravada na P4.
+       Versos: minutagem de esperancar-master.json menos 89,5 s (início do recorte).
+       (protegido com `typeof document !== 'undefined'` para tools/exportar-frases.mjs)
+       ========================================================================= */
+    const RH5 = (() => {
+        const CANCOES = {
+            12: {
+                src: './audio/cancoes/esperancar-p5.mp3',
+                rotulo: 'Ouvir o Hino Esperançar',
+                versos: [
+                    { ini: 1.46, fim: 3.90, texto: 'Sai o povo sem ter medo,' },
+                    { ini: 3.90, fim: 6.24, texto: 'vem gente de cada aldeia,' },
+                    { ini: 6.24, fim: 8.48, texto: 'a verdade vai na frente,' },
+                    { ini: 8.48, fim: 10.90, texto: 'nossa estrada fica cheia!' },
+                    { ini: 10.90, fim: 13.20, texto: 'Lá nos muros do palácio,' },
+                    { ini: 13.20, fim: 15.14, texto: 'o portão vai ter que abrir:' },
+                    { ini: 15.14, fim: 17.34, texto: 'quando o povo canta junto,' },
+                    { ini: 17.34, fim: 19.76, texto: 'até o rei vai nos ouvir!' },
+                    { ini: 19.76, fim: 22.12, texto: 'Esperançar, esperançar,' },
+                    { ini: 22.12, fim: 24.24, texto: 'não é sentar pra esperar:' },
+                    { ini: 24.24, fim: 26.46, texto: 'é levantar, é dar a mão,' },
+                    { ini: 26.46, fim: 28.34, texto: 'é semear e caminhar!' },
+                    { ini: 28.34, fim: 31.56, texto: 'Sozinho eu sou uma gotinha,' },
+                    { ini: 31.56, fim: 33.70, texto: 'juntos temos força de mar!' },
+                    { ini: 35.50, fim: 36.98, texto: 'Esperançar, esperançar!' },
+                    { ini: 38.28, fim: 40.90, texto: 'Quem tem justiça no peito' },
+                    { ini: 40.90, fim: 43.26, texto: 'marcha junto em alegria:' },
+                    { ini: 43.26, fim: 45.58, texto: 'o sol brilha pra nós todos,' },
+                    { ini: 45.58, fim: 48.00, texto: 'vai nascer um novo dia!' },
+                    { ini: 48.00, fim: 50.66, texto: 'Esperançar, esperançar,' },
+                    { ini: 50.66, fim: 52.76, texto: 'não é sentar pra esperar:' },
+                    { ini: 52.76, fim: 55.02, texto: 'é levantar, é dar a mão,' },
+                    { ini: 55.02, fim: 56.84, texto: 'é semear e caminhar!' },
+                    { ini: 56.84, fim: 60.10, texto: 'Sozinho eu sou uma gotinha,' },
+                    { ini: 60.10, fim: 62.24, texto: 'juntos temos força de mar!' },
+                    { ini: 62.24, fim: 65.70, texto: 'Esperançar, esperançar!' },
+                    { ini: 65.70, fim: 68.64, texto: 'Esperançar, esperançar!' },
+                ]
+            }
+        };
+
+        let audio = null;
+        let paginaAtiva = null;
+        let quadroRaf = 0;
+        let iniciando = false;
+
+        function htmlMusica(pagina) {
+            const cfg = CANCOES[pagina];
+            if (!cfg) return '';
+            return `
+                <div id="rh5-notas-${pagina}" class="rh5-notas-voando" aria-hidden="true">
+                    <span class="rh5-nota n1">♪</span>
+                    <span class="rh5-nota n2">♫</span>
+                    <span class="rh5-nota n3">♪</span>
+                    <span class="rh5-nota n4">♬</span>
+                </div>
+                <div class="rh5-musica-barra">
+                    <button type="button" id="rh5-btn-${pagina}" class="rh5-btn-cancao" data-rh5-cancao="${pagina}" aria-pressed="false" aria-label="${cfg.rotulo}">
+                        <span class="rh5-nota-ico" aria-hidden="true">🎵</span>
+                        <span class="rh5-btn-txt">${cfg.rotulo}</span>
+                    </button>
+                    <div id="rh5-verso-${pagina}" class="rh5-verso-pill" aria-live="polite"></div>
+                </div>`;
+        }
+
+        function atualizarUI(pagina, tocando) {
+            if (typeof document === 'undefined') return;
+            const cfg = CANCOES[pagina];
+            if (!cfg) return;
+            const btn = document.getElementById(`rh5-btn-${pagina}`);
+            const notas = document.getElementById(`rh5-notas-${pagina}`);
+            const pill = document.getElementById(`rh5-verso-${pagina}`);
+            if (btn) {
+                btn.classList.toggle('tocando', tocando);
+                btn.setAttribute('aria-pressed', String(tocando));
+                const rotulo = tocando ? 'Pausar Canção' : cfg.rotulo;
+                btn.setAttribute('aria-label', rotulo);
+                const ico = btn.querySelector('.rh5-nota-ico');
+                const txt = btn.querySelector('.rh5-btn-txt');
+                if (ico) ico.textContent = tocando ? '⏸️' : '🎵';
+                if (txt) txt.textContent = rotulo;
+            }
+            if (notas) notas.classList.toggle('tocando', tocando);
+            if (!tocando && pill) {
+                pill.classList.remove('visivel');
+                pill.textContent = '';
+            }
+        }
+
+        function atualizarSincronia() {
+            if (!audio || paginaAtiva === null || audio.paused) return;
+            const cfg = CANCOES[paginaAtiva];
+            const t = audio.currentTime || 0;
+            const pill = document.getElementById(`rh5-verso-${paginaAtiva}`);
+            if (pill && cfg.versos) {
+                const v = cfg.versos.find(x => t >= x.ini && t < x.fim);
+                if (v) {
+                    if (pill.textContent !== v.texto) pill.textContent = v.texto;
+                    pill.classList.add('visivel');
+                } else {
+                    pill.classList.remove('visivel');
+                }
+            }
+            quadroRaf = requestAnimationFrame(atualizarSincronia);
+        }
+
+        function parar(resetar = true) {
+            if (iniciando) return;
+            if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+            if (audio) {
+                try { audio.pause(); if (resetar) audio.currentTime = 0; } catch (e) {}
+            }
+            if (paginaAtiva !== null) atualizarUI(paginaAtiva, false);
+            if (resetar) paginaAtiva = null;
+        }
+
+        function tocar(pagina, { alternar = false } = {}) {
+            if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
+            const cfg = CANCOES[pagina];
+            if (!cfg) return;
+            if (alternar && paginaAtiva === pagina && audio && !audio.paused) {
+                parar(false);
+                return;
+            }
+            parar(paginaAtiva !== pagina);
+            iniciando = true;
+            try {
+                if (typeof stopReadingPage === 'function') stopReadingPage();
+            } catch (e) {}
+            iniciando = false;
+            if (!audio) audio = new Audio();
+            if (paginaAtiva !== pagina) {
+                audio.src = cfg.src;
+                audio.currentTime = 0;
+            }
+            paginaAtiva = pagina;
+            audio.onended = () => {
+                if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+                atualizarUI(pagina, false);
+                paginaAtiva = null;
+            };
+            const p = audio.play();
+            atualizarUI(pagina, true);
+            quadroRaf = requestAnimationFrame(atualizarSincronia);
+            if (p && typeof p.catch === 'function') {
+                p.catch(() => {
+                    if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+                    atualizarUI(pagina, false);
+                    paginaAtiva = null;
+                });
+            }
+        }
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('click', (ev) => {
+                const btn = ev.target.closest && ev.target.closest('[data-rh5-cancao]');
+                if (!btn) return;
+                ev.stopPropagation();
+                tocar(Number(btn.dataset.rh5Cancao), { alternar: true });
+            });
+        }
+
+        return {
+            htmlMusica,
+            tocar,
+            parar,
+            aoReiniciar: (pagina) => { if (paginaAtiva === pagina) parar(true); }
+        };
+    })();
+
+    /* =========================================================================
+       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO (RASCUNHO SÓ DE TEXTO)
+       Sem ilustrações ainda: o motor mostra "Ilustração a caminho" com o emoji da cena.
+       Os nomes de arquivo (pN-real.webp, pN-stage-K.webp) já seguem o padrão para a fase de arte.
+       ========================================================================= */
+    window.LIVRO = {
+        obra: 'Robin Hood',
+        autor: 'Howard Pyle e lendas tradicionais',
+        parte: 5,
+        totalPartes: 6,
+        rascunho: true,
+        imagens: './imagens/parte-5/',
+        fim: {
+            mensagem: /*FIM_MENSAGEM*/,
+            proxima: null,
+            proximaRotulo: 'Parte 6 (em breve)'
+        },
+        paginas: [
+/*PAGINAS*/
+        ],
+        acoes: {
+            celebrarJeitoDoPovo: (api) => {
+                const st = api && api.estado;
+                setTimeout(() => {
+                    if (!st || !st.completo) return;
+                    const sec = typeof document !== 'undefined' && document.getElementById('page-8');
+                    if (sec && sec.classList.contains('page-hidden')) return;
+                    if (api && typeof api.falar === 'function') {
+                        api.falar('Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!');
+                    }
+                    if (api && typeof api.som === 'function') api.som('fanfare');
+                }, 1100);
+            }
+        }
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>
