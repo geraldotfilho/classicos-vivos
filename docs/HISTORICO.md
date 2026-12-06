@@ -4,6 +4,10 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-12-06 — Robin Hood Parte 4 (*A Canção de Cauã*): narração PT-BR gravada e publicação na estante principal
+- **Narração PT-BR (`gemini-3.8-flash-tts` Flex, API autorizada)**: voz de **Cauã** escolhida de ouvido pelo humano entre 5 candidatas (`pt-br-advisor-10`) e elenco novo da Parte 4 adicionado em `robin-hood/audio/narracao/elenco.json` (Barão, Rainha Leonor, Dona Rosa do Prado, Pregoeiro, Feirante, Rapaz). Gravadas **18/18 páginas inteiras**, **51/51 palavras-chave** (37 novas), **48/48 falas de atividade** e `minutagem.json` palavra a palavra (0 rajadas, 18/18 fins inteiros, 95–100% ouvidas; QA em `docs/narracao/qa-robin-hood-parte-4.md`). Gasto: **US$ 0,2624** (`docs/narracao/gastos.csv`).
+- **Publicação na estante principal**: removido `rascunho: true` de `robin-hood/parte-4.html` e da lista de produção (`assets/js/acervo.js`), liberada a capa fixa da Parte 4 em `index.html` (`Partes 1 a 4 · Disponíveis`), adicionada descrição em `sobre.html` e traduções de UI em `assets/js/i18n-site.js` (pt/en/fr/es), ligada a ponte final da Parte 3 → Parte 4 (`robin-hood/parte-3.html`), ligada a Parte 4 em `robin-hood/audio/vozes.js` (`partes` e `minutagem`) e incluídas as 5 canções da Parte 4 no pacote offline `rh-4` via `tools/build-sw.mjs`.
+
 ## 2026-12-06 (manhã) — Robin Hood Parte 4: revisões do autor `#90`–`#99`
 - **Texto e representatividade**: substituído Dom Ramiro por **Dona Rosa do Prado** (lavradora representante da Vila do Rio) + **grande cheia do rio** (`#92`), explicitada a injustiça do empréstimo no Cap. 47 (`#90`), Xerife convidado e oferta comunitária das terras/casas no Cap. 51 (`#93`, `#94`), fala do Xerife corrigida no Cap. 55 (`#97`) e piada de Grilo removida no Cap. 58 (`#99`).
 - **Música e UI**: controles e sing-along movidos **para fora da gravura** via `cena.extraAbaixo` (`livro.js`) nas 5 páginas musicais (`#95`), com letras e minutagem exatas via Whisper local nos Caps. 45, 52, 53 e 54 (`#96`).

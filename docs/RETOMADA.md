@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 4 entregue na `main` como rascunho ilustrado, animado e musical)
+# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 4 narrada e publicada na estante principal)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,10 @@
 
 ## 1. Estado atual
 
+- **2026-12-06 (publicação P4)**: **Robin Hood — Parte 4 (*A Canção de Cauã*) narrada em português e publicada na estante principal (`index.html` → Partes 1 a 4 · Disponíveis)**:
+  - **Narração PT-BR completa** (`gemini-3.8-flash-tts` Flex, API autorizada): voz de **Cauã** escolhida pelo humano (`pt-br-advisor-10`, Opção A), 18/18 páginas inteiras, 51/51 palavras-chave, 48/48 falas de atividade, `minutagem.json` palavra a palavra, 0 rajadas e 18/18 fins inteiros ([`narracao/qa-robin-hood-parte-4.md`](narracao/qa-robin-hood-parte-4.md)). **Gasto**: **US$ 0,2624** (`docs/narracao/gastos.csv`).
+  - **Estante e offline**: removido `rascunho: true`, liberada capa fixa em `index.html`, ponte da Parte 3 → Parte 4, descrição em `sobre.html` / `assets/js/i18n-site.js` (pt/en/fr/es), `robin-hood/audio/vozes.js` atualizado (`partes: [1,2,3,4]`, `minutagem: [2,3,4]`) e `tools/build-sw.mjs` incluindo as 5 canções da Parte 4 no pacote offline `rh-4`.
+  - **Gasto acumulado total da Parte 4**: **US$ 4,47** (`US$ 1,68` Lyria + `US$ 2,525` arte + `US$ 0,2624` narração). Ainda só em português (traduções en/fr/es ficam para depois).
 - **2026-12-06 (revisões P4 `#90`–`#99`)**: **Robin Hood — Parte 4: todas as 10 revisões do autor (`#90` a `#99`) resolvidas e entregues na `main` (`rascunho: true`)** (inclusive `#91`, `#92` e `#94`, que eram pendências para o caderno da P5):
   - **`#92` (Dona Rosa do Prado + grande cheia do rio)**: substituído o cavaleiro branco paternalista por **Dona Rosa do Prado**, lavradora negra/parda representante das famílias da Vila do Rio, e trocada a chuva de granizo por uma **grande cheia do rio** (Caps. 49–51 e Capa + 6 gravuras refeitas: `p7-real`, `p8-real`, `p9-real`, `p9-stage-1..3`).
   - **`#91` (estrada à margem da floresta)**: removida a árvore do Grande Carvalho de `p6-real` e `p7-real` (Caps. 48–49) para preservar o segredo do esconderijo.

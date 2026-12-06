@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '1cea8b1f71ec';
+    const VERSAO_ATUAL = 'ce944f848d5f';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -650,6 +650,74 @@
         "./robin-hood/imagens/parte-3/p9-stage-2.webp",
         "./robin-hood/imagens/parte-3/p9-stage-3.webp",
         "./robin-hood/parte-3.html"
+    ],
+    "rh-4": [
+        "./assets/icones/icone-192.png",
+        "./assets/css/fonts.css",
+        "./assets/css/icons.css",
+        "./assets/css/livro.css",
+        "./assets/css/tailwind.css",
+        "./assets/fonts/fredoka-latin-400-normal.woff2",
+        "./assets/fonts/fredoka-latin-500-normal.woff2",
+        "./assets/fonts/fredoka-latin-600-normal.woff2",
+        "./assets/fonts/fredoka-latin-700-normal.woff2",
+        "./assets/fonts/nunito-latin-400-normal.woff2",
+        "./assets/fonts/nunito-latin-600-normal.woff2",
+        "./assets/fonts/nunito-latin-700-normal.woff2",
+        "./assets/fonts/nunito-latin-800-normal.woff2",
+        "./assets/fonts/nunito-latin-900-normal.woff2",
+        "./assets/icones/bandeiras/br.svg",
+        "./assets/icones/bandeiras/es.svg",
+        "./assets/icones/bandeiras/fr.svg",
+        "./assets/icones/bandeiras/gb.svg",
+        "./assets/js/acervo.js",
+        "./assets/js/colaboracao.js",
+        "./assets/js/i18n-site.js",
+        "./assets/js/livro.js",
+        "./assets/js/texto.js",
+        "./assets/js/desafios.js",
+        "./assets/css/desafios.css",
+        "./robin-hood/imagens/parte-4/p0-real.webp",
+        "./robin-hood/imagens/parte-4/p1-real.webp",
+        "./robin-hood/imagens/parte-4/p10-real.webp",
+        "./robin-hood/imagens/parte-4/p11-real.webp",
+        "./robin-hood/imagens/parte-4/p12-real.webp",
+        "./robin-hood/imagens/parte-4/p13-real.webp",
+        "./robin-hood/imagens/parte-4/p14-real.webp",
+        "./robin-hood/imagens/parte-4/p14-stage-1.webp",
+        "./robin-hood/imagens/parte-4/p14-stage-2.webp",
+        "./robin-hood/imagens/parte-4/p14-stage-3.webp",
+        "./robin-hood/imagens/parte-4/p15-real.webp",
+        "./robin-hood/imagens/parte-4/p16-real.webp",
+        "./robin-hood/imagens/parte-4/p16-stage-1.webp",
+        "./robin-hood/imagens/parte-4/p16-stage-2.webp",
+        "./robin-hood/imagens/parte-4/p16-stage-3.webp",
+        "./robin-hood/imagens/parte-4/p16-stage-4.webp",
+        "./robin-hood/imagens/parte-4/p17-real.webp",
+        "./robin-hood/imagens/parte-4/p17-stage-1.webp",
+        "./robin-hood/imagens/parte-4/p17-stage-2.webp",
+        "./robin-hood/imagens/parte-4/p17-stage-3.webp",
+        "./robin-hood/imagens/parte-4/p17-stage-4.webp",
+        "./robin-hood/imagens/parte-4/p2-real.webp",
+        "./robin-hood/imagens/parte-4/p3-real.webp",
+        "./robin-hood/imagens/parte-4/p4-real.webp",
+        "./robin-hood/imagens/parte-4/p4-stage-1.webp",
+        "./robin-hood/imagens/parte-4/p4-stage-2.webp",
+        "./robin-hood/imagens/parte-4/p4-stage-3.webp",
+        "./robin-hood/imagens/parte-4/p5-real.webp",
+        "./robin-hood/imagens/parte-4/p6-real.webp",
+        "./robin-hood/imagens/parte-4/p7-real.webp",
+        "./robin-hood/imagens/parte-4/p8-real.webp",
+        "./robin-hood/imagens/parte-4/p9-real.webp",
+        "./robin-hood/imagens/parte-4/p9-stage-1.webp",
+        "./robin-hood/imagens/parte-4/p9-stage-2.webp",
+        "./robin-hood/imagens/parte-4/p9-stage-3.webp",
+        "./robin-hood/audio/cancoes/bonus-1-bando-verde.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-censura.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-flecha-ouro.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-rainha.mp3",
+        "./robin-hood/audio/cancoes/esperancar-p4.mp3",
+        "./robin-hood/parte-4.html"
     ]
 };
 

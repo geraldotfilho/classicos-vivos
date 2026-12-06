@@ -18,18 +18,6 @@
    ===================================================================== */
 window.ACERVO_PRODUCAO = [
     {
-        id: 'robin-hood-parte-4',
-        obra: 'Robin Hood',
-        parte: 4,
-        titulo: 'Robin Hood — Parte 4: A Canção de Cauã',
-        nota: 'Rascunho ilustrado com 3 canções inéditas e 4 atividades de alfabetização (narração falada em breve).',
-        situacao: 'rascunho',
-        estante: null,
-        emoji: '🪕',
-        cor: 'from-emerald-600 to-teal-800',
-        href: './robin-hood/parte-4.html'
-    },
-    {
         id: 'viagem-ao-centro-da-terra',
         obra: 'Viagem ao Centro da Terra',
         parte: 1,
