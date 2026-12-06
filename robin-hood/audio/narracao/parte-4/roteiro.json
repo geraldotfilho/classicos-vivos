@@ -1,0 +1,154 @@
+{
+  "_sobre": "Quem fala cada trecho das frases com fala de personagem (texto no formato do campo `fala`, sem mudar palavras). Frases fora daqui são da NARRADORA. Elenco em robin-hood/audio/narracao/elenco.json.",
+  "p1-s13": [
+    ["NARRADORA", "Roxo de raiva, bateu o chapeuzinho na mesa, paf, e berrou aos guardas:"],
+    ["XERIFE", "Revirem a cidade inteira!"]
+  ],
+  "p1-s14": [
+    ["XERIFE", "Tragam um gigante de peruca laranja, bigode enrolado e túnica vermelha!"]
+  ],
+  "p2-s7": [
+    ["NARRADORA", "Um guarda empinou o queixo e barrou o caminho:"],
+    ["GUARDA_PRACA", "O rei não recebe gente da vila."]
+  ],
+  "p2-s8": [
+    ["GUARDA_PRACA", "São ordens novas do Xerife!"]
+  ],
+  "p5-s3": [
+    ["NARRADORA", "O Barão fechou a cara:"],
+    ["BARAO", "Se cobrar mais, levo minhas riquezas, minhas carroças e meu ouro para outro reino!"]
+  ],
+  "p5-s8": [
+    ["NARRADORA", "Ao lado do trono, a rainha Leonor franziu a testa e fez uma pergunta que silenciou o salão:"],
+    ["RAINHA", "E os saquinhos dessas prestações, de onde vão sair?"]
+  ],
+  "p6-s5": [
+    ["ROBIN", "Diga com sinceridade, Barão: quanto dinheiro o senhor leva nessa carruagem?"]
+  ],
+  "p6-s6": [
+    ["NARRADORA", "Com medo de ser roubado, o Barão fez cara de coitado e balançou a bolsinha na mão:"],
+    ["BARAO", "Estou pobre!"]
+  ],
+  "p6-s7": [
+    ["BARAO", "Emprestei tudo ao rei e só tenho dez moedinhas!"]
+  ],
+  "p7-s5": [
+    ["NARRADORA", "Dona Rosa deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada:"],
+    ["DONA_ROSA", "Só tenho uma moedinha."]
+  ],
+  "p7-s6": [
+    ["DONA_ROSA", "É tudo o que me sobrou."]
+  ],
+  "p7-s10": [
+    ["ROBIN", "Venha dividir nosso almoço na clareira!"],
+    ["NARRADORA", "convidou Robin."]
+  ],
+  "p8-s9": [
+    ["ROBIN", "Quanto a vila deve?"],
+    ["NARRADORA", "perguntou Robin."]
+  ],
+  "p8-s10": [
+    ["DONA_ROSA", "Cem moedas de ouro,"],
+    ["NARRADORA", "suspirou Dona Rosa."]
+  ],
+  "p9-s4": [
+    ["NARRADORA", "Dona Rosa pediu prazo uma última vez, mas o Barão bateu na mesa:"],
+    ["BARAO", "Prazo nenhum!"]
+  ],
+  "p9-s5": [
+    ["BARAO", "Amanhã as terras do rio são minhas!"]
+  ],
+  "p9-s11": [
+    ["NARRADORA", "Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando:"],
+    ["JOAO_PEQUENO", "Bom dia, Xerife!"]
+  ],
+  "p9-s12": [
+    ["JOAO_PEQUENO", "Ouvi tudinho no castelo!"]
+  ],
+  "p9-s13": [
+    ["NARRADORA", "O Xerife engasgou e berrou:"],
+    ["XERIFE", "É Reinaldo da Folha!"]
+  ],
+  "p9-s14": [
+    ["XERIFE", "O gigante do Bando Verde!"]
+  ],
+  "p9-s15": [
+    ["XERIFE", "Guardas, corram!"]
+  ],
+  "p9-s17": [
+    ["NARRADORA", "Segura na trilha, Dona Rosa apertou com carinho a mão de João:"],
+    ["DONA_ROSA", "Diga a Robin e aos amigos que, se algum dia precisarem de um lugar seguro para ficar, nossas terras e nossas casas na Vila do Rio são de vocês também!"]
+  ],
+  "p10-s2": [
+    ["NARRADORA", "Ergueu um cartaz novo do Xerife e anunciou, estufando o peito:"],
+    ["PREGOEIRO", "Procura-se o bando de Robin Hood, que roubou a Flecha de Ouro do rei!"]
+  ],
+  "p10-s4": [
+    ["NARRADORA", "Uma feirante enxugou os olhos:"],
+    ["FEIRANTE", "Roubou?"]
+  ],
+  "p10-s5": [
+    ["FEIRANTE", "Eu estava lá no torneio!"]
+  ],
+  "p10-s6": [
+    ["RAPAZ", "Se era do rei, ele pegou escondido!"],
+    ["NARRADORA", "riu um rapaz."]
+  ],
+  "p11-s3": [
+    ["NARRADORA", "Sem nem perceber, a Rainha Leonor entrou no ritmo:"],
+    ["RAINHA", "Flecha de Ouro do rei, quem ganhou foi no torneio…"]
+  ],
+  "p11-s4": [
+    ["NARRADORA", "De repente, a Rainha parou com a xícara no ar e arregalou os olhos:"],
+    ["RAINHA", "Espere aí!"]
+  ],
+  "p11-s5": [
+    ["RAINHA", "A Flecha de Ouro do tesouro do rei?"]
+  ],
+  "p11-s6": [
+    ["RAINHA", "A canção diz que ela foi prêmio de torneio, mas o Xerife jurou que o bando invadiu o castelo para roubar!"]
+  ],
+  "p11-s8": [
+    ["NARRADORA", "O Xerife engoliu seco e desconversou depressa:"],
+    ["XERIFE", "Pura invenção de cantor de feira, Majestade!"]
+  ],
+  "p13-s9": [
+    ["NARRADORA", "O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas:"],
+    ["XERIFE", "Ache o cantor primeiro!"]
+  ],
+  "p13-s10": [
+    ["XERIFE", "Quando os guardas cercarem o rapaz, o Bando Verde com certeza vai aparecer para tentar ajudar, e assim você descobre o esconderijo!"]
+  ],
+  "p14-s6": [
+    ["NARRADORA", "Cauã parou de boca aberta, abraçado ao alaúde:"],
+    ["CAUA", "Então vocês existem mesmo!"]
+  ],
+  "p14-s7": [
+    ["NARRADORA", "Robin deu uma risada alegre e apertou a mão dele:"],
+    ["ROBIN", "E você canta melhor do que a gente luta!"]
+  ],
+  "p15-s4": [
+    ["NARRADORA", "Cauã, que conhecia os sinais da mata de tanto escutar, levantou num salto e sacudiu o ombro de Robin:"],
+    ["CAUA", "Acordem todos!"]
+  ],
+  "p15-s5": [
+    ["CAUA", "Passarinho não grita nem voa assim à toa!"]
+  ],
+  "p15-s6": [
+    ["CAUA", "Tem muita gente chegando entre as árvores!"]
+  ],
+  "p16-s1": [
+    ["NARRADORA", "Sem perder tempo, Cauã apontou para a margem rasa do riacho Fundo, atrás do tronco:"],
+    ["CAUA", "Vá pela água, Mariana!"]
+  ],
+  "p16-s2": [
+    ["CAUA", "A água corrente apaga as pegadas!"]
+  ],
+  "p17-s2": [
+    ["NARRADORA", "Cauã, sem o seu alaúde, olhou para a janelinha alta e falou manso:"],
+    ["CAUA", "Tem uma canção que eu terminei faz poucos dias."]
+  ],
+  "p17-s3": [
+    ["CAUA", "Comecei a cantar nas feiras, e o povo já estava aprendendo o refrão!"]
+  ]
+}

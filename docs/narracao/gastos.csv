@@ -215,3 +215,9 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-05T22:48,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 5 (v5 estilo aberto (102 BPM, sem [m:ss], progressao organica)) --autorizado",1,0,0,0.0800
 2026-12-05T22:57,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 6 (v5b aberto acustico/organico (102 BPM)) --autorizado",1,0,0,0.0800
 2026-12-05T22:58,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 7 (v5c aberto grandioso/epico (104 BPM)) --autorizado",1,0,0,0.0800
+2026-12-06T15:14,"audicao-caua-p4 (5 candidatas gemini-3.8-flash-tts Standard: advisor-10, commercial-5, training-10, advisor-11, tutor-6) --autorizado",5,165,1013,0.0091
+2026-12-06T15:28,"--livro robin-hood --voz narracao --parte 4 --pagina-inteira --autorizado",24,42149,0,0.1927
+2026-12-06T15:30,"--livro robin-hood --voz palavras --parte 4 --autorizado",2,4146,0,0.0188
+2026-12-06T15:31,"--livro robin-hood --voz falas --parte 4 --autorizado",6,8844,0,0.0404
+2026-12-06T15:32,"--livro robin-hood --voz palavras --parte 4 --agrupar 1 --autorizado",1,125,0,0.0006
+2026-12-06T15:33,"--livro robin-hood --voz palavras --parte 4 --ids assobio --forcar --agrupar 1 --autorizado",1,182,0,0.0008

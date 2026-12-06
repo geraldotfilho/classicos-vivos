@@ -1,7 +1,7 @@
 {
   "codigoVoz": "pt-BR",
   "amostra": "Olá! Eu vou ler esta história com você. Vire a página quando quiser!",
-  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Xervedo, Nortigão, Vila do Moinho, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde, Mestre Bento, Mestra Marta, Mestra Helena, Reinaldo da Folha",
+  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Rainha Leonor, Xervedo, Nortigão, Vila do Moinho, Vila do Rio, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde, Mestre Bento, Mestra Marta, Mestra Helena, Reinaldo da Folha, Cauã, Dona Rosa do Prado, Barão, Gisberto, Paulo Freire, esperançar, alaúde",
   "elenco": {
     "NARRADORA": {
       "voz": "pt-br-storyteller-9",
@@ -85,6 +85,34 @@
     "FERREIRA": {
       "voz": "pt-br-advisor-3",
       "estilo": "strong, good-natured woman blacksmith laughing after a fair match, sporting and generous, clear and hearty"
+    },
+    "CAUA": {
+      "voz": "pt-br-advisor-10",
+      "estilo": "warm, gentle, heartfelt young Brazilian folk singer speaking sincerely with quiet hope and alertness; clear, melodic, approachable tone"
+    },
+    "BARAO": {
+      "voz": "pt-br-advisor-9",
+      "estilo": "arrogant, stingy wealthy baron speaking sharply with pompous pride or fake pitiful whining when scared, comic villain, never scary"
+    },
+    "RAINHA": {
+      "voz": "pt-br-concierge-5",
+      "estilo": "intelligent, dignified and curious queen speaking with grace, poise and sharp observation"
+    },
+    "DONA_ROSA": {
+      "voz": "pt-br-advisor-1",
+      "estilo": "warm, dignified, hardworking village farmer woman speaking with quiet courage, honesty and heartfelt gratitude"
+    },
+    "PREGOEIRO": {
+      "voz": "pt-br-storyteller-8",
+      "estilo": "pompous royal town crier proclaiming a sheriff's notice loudly in the town square, theatrical and comic"
+    },
+    "FEIRANTE": {
+      "voz": "pt-br-assistant-5",
+      "estilo": "amused market woman laughing in disbelief while teasing the town crier, cheerful and lively"
+    },
+    "RAPAZ": {
+      "voz": "pt-br-commercial-6",
+      "estilo": "cheerful young villager laughing and joking in the square, playful and bright"
     }
   }
 }

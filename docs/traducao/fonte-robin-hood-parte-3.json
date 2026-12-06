@@ -906,6 +906,12 @@
       "onde": [
         "mensagem do fim da parte"
       ]
+    },
+    {
+      "texto": "Ir para a Parte 4: A Canção de Cauã",
+      "onde": [
+        "botão para a próxima parte"
+      ]
     }
   ]
 }

@@ -75,10 +75,15 @@ try {
     );
     for (const html of globSync('robin-hood/parte-*.html').sort()) {
         const n = (html.match(/parte-(\d+)\.html$/) || [])[1];
-        if (!n || /rascunho:\s*true/.test(readFileSync(html, 'utf8'))) continue;
+        const conteudo = readFileSync(html, 'utf8');
+        if (!n || /rascunho:\s*true/.test(conteudo)) continue;
+        // Canções em cena referenciadas pelo HTML (ex.: Parte 4: ./audio/cancoes/*.mp3) entram no pacote offline da parte
+        const cancoes = [...new Set([...conteudo.matchAll(/audio\/cancoes\/[a-z0-9._-]+\.mp3/gi)].map(m => `robin-hood/${m[0]}`))]
+            .filter(f => existsSync(f)).sort();
         ordenado[`rh-${n}`] = [
             ...comuns,
             ...globSync(`robin-hood/imagens/parte-${n}/**/*.{webp,svg,png}`).sort(),
+            ...cancoes,
             html,
             ...globSync(`robin-hood/traducoes/parte-${n}.*.js`).sort(),
             ...globSync(`robin-hood/desafios/parte-${n}.js`),

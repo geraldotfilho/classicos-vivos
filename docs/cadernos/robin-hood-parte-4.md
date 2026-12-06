@@ -1,6 +1,6 @@
 # Caderno — Robin Hood, Parte 4: A Canção de Cauã
 
-Arquivo: `robin-hood/parte-4.html` (`rascunho: true`) · Trecho de referência: Howard Pyle (1883), caps. 11, 14–15, 19–20 · *A Gest of Robyn Hode*, fyttes 1–4 · Nossos capítulos: **43 a 59** (Capa + 17 capítulos = 18 páginas)
+Arquivo: `robin-hood/parte-4.html` (publicada na estante principal) · Trecho de referência: Howard Pyle (1883), caps. 11, 14–15, 19–20 · *A Gest of Robyn Hode*, fyttes 1–4 · Nossos capítulos: **43 a 59** (Capa + 17 capítulos = 18 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-3.md`](robin-hood-parte-3.md)
 
 | Fase | Situação | Data | Commit/PR | Gasto |
@@ -11,8 +11,8 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Recei
 | 2c Produção das canções no `lyria-3.5` / `lyria-3-clip-preview` (`@prompt-lyria`) | ✅ concluída (7 MP3s finais + minutagem JSON + guia em `docs/estudos/LYRIA-CANCOES.md`) | 2026-12-05 | `24dff99` | US$ 1,68 |
 | 1b Redação dos capítulos (`@escritor-hydrogen` + `@revisor-literario` + `@diversidade-compliance` + auditor adversarial) | ✅ concluída (18 páginas revisadas, 3 *Você sabia?* checados on-line, 51 palavras-chave silabadas) | 2026-12-06 | `feat/robin-hood-parte-4` | US$ 0,00 |
 | 3–4b Ilustrações (35 WebPs Estilo C via API Batch/Standard autorizada) + motor `silabas` + `parte-4.html` + animações + QA Playwright & adversarial | ✅ concluída e entregue na `main` como rascunho (`rascunho: true`) | 2026-12-06 | `26e7023` | US$ 2,04 |
-| 4c Revisões do autor (`#90`–`#99`: Dona Rosa do Prado, cheia do rio, música fora da gravura + sing-along Whisper, estrada sem Carvalho, João forte em `p16-stage-1`) | ✅ concluída e entregue na `main` (rascunho) | 2026-12-06 | `fix/robin-hood-p4-revisoes` | US$ 0,49 |
-| 5 Leitura do rascunho ilustrado em família + 6 Narração falada em PT-BR | 🛑 próximo (conferir revisões `#90`–`#99` no tablet; narração fica por último) | — | — | — |
+| 4c Revisões do autor (`#90`–`#99`: Dona Rosa do Prado, cheia do rio, música fora da gravura + sing-along Whisper, estrada sem Carvalho, João forte em `p16-stage-1`) | ✅ concluída e entregue na `main` (issues `#90`–`#99` fechadas) | 2026-12-06 | `b76aefe` | US$ 0,49 |
+| 5–6 Narração PT-BR (`gemini-3.8-flash-tts` Flex, voz de Cauã `pt-br-advisor-10` escolhida pelo humano) + QA (`qa-robin-hood-parte-4.md`) + `minutagem.json` + **publicação na estante principal** | ✅ publicada (`index.html`, `sobre.html`, `vozes.js`, `offline-manager.js` com as 5 canções) | 2026-12-06 | `feat/robin-hood-p4-publicacao` | US$ 0,26 |
 
 ---
 
