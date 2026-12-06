@@ -460,28 +460,12 @@
       "id": "p3-s7",
       "pagina": 3,
       "paragrafo": 1,
-      "texto": "Para espantar o sono sem acordar ninguém, a cozinha brincava de guardar cada coisa num lugar que começa com o mesmo som.",
-      "fala": "Para espantar o sono sem acordar ninguém, a cozinha brincava de guardar cada coisa num lugar que começa com o mesmo som.",
-      "hash": "967ef7dea2"
+      "texto": "Para espantar o sono da madrugada, a cozinha fervia: tinha café fresquinho, bananas maduras e bolo quentinho saindo do forno.",
+      "fala": "Para espantar o sono da madrugada, a cozinha fervia: tinha café fresquinho, bananas maduras e bolo quentinho saindo do forno.",
+      "hash": "2139e3611f"
     },
     {
       "id": "p3-s8",
-      "pagina": 3,
-      "paragrafo": 1,
-      "texto": "O café na caneca: ca, ca!",
-      "fala": "O café na caneca: ca, ca!",
-      "hash": "8a90230eae"
-    },
-    {
-      "id": "p3-s9",
-      "pagina": 3,
-      "paragrafo": 1,
-      "texto": "Ainda faltava arrumar a banana e o bolo.",
-      "fala": "Ainda faltava arrumar a banana e o bolo.",
-      "hash": "b337bdcd7d"
-    },
-    {
-      "id": "p3-s10",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Seu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\"",
@@ -489,7 +473,7 @@
       "hash": "1973ba52cc"
     },
     {
-      "id": "p3-s11",
+      "id": "p3-s9",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum.",
@@ -497,7 +481,7 @@
       "hash": "e4af909724"
     },
     {
-      "id": "p3-s12",
+      "id": "p3-s10",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.",
@@ -505,7 +489,7 @@
       "hash": "559092f400"
     },
     {
-      "id": "p3-s13",
+      "id": "p3-s11",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "A Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir.",
@@ -513,7 +497,7 @@
       "hash": "480dcc1d88"
     },
     {
-      "id": "p3-s14",
+      "id": "p3-s12",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Lá em cima, o rei roncava nas almofadas: rrronc!",
@@ -521,7 +505,7 @@
       "hash": "194b13de72"
     },
     {
-      "id": "p3-s15",
+      "id": "p3-s13",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.",
@@ -646,36 +630,28 @@
       "id": "p5-s1",
       "pagina": 5,
       "paragrafo": 0,
-      "texto": "Era dia de folga de Davi, o guarda que tinha barrado Mariana no portão.",
-      "fala": "Era dia de folga de Davi, o guarda que tinha barrado Mariana no portão.",
-      "hash": "409e91953e"
+      "texto": "Era dia de folga de Davi, o guarda que barrou Mariana no portão.",
+      "fala": "Era dia de folga de Davi, o guarda que barrou Mariana no portão.",
+      "hash": "f45fb1e210"
     },
     {
       "id": "p5-s2",
       "pagina": 5,
       "paragrafo": 0,
-      "texto": "Ele esperava na pracinha ao pé da colina.",
-      "fala": "Ele esperava na pracinha ao pé da colina.",
-      "hash": "3302133f39"
+      "texto": "Ele esperava na pracinha ao pé da colina quando viu a mãe chegar.",
+      "fala": "Ele esperava na pracinha ao pé da colina quando viu a mãe chegar.",
+      "hash": "f3f562add6"
     },
     {
       "id": "p5-s3",
       "pagina": 5,
       "paragrafo": 0,
-      "texto": "Lá vinha a mãe dele, Dona Nina, que era gente da vila, e das boas.",
-      "fala": "Lá vinha a mãe dele, Dona Nina, que era gente da vila, e das boas.",
-      "hash": "7d1037a89b"
+      "texto": "Dona Nina era gente da vila, e das boas: trazia a trança grisalha, o xale nos ombros, um QUEIJO embrulhado e um pano verde no braço.",
+      "fala": "Dona Nina era gente da vila, e das boas: trazia a trança grisalha, o xale nos ombros, um queijo embrulhado e um pano verde no braço.",
+      "hash": "d0f54a7368"
     },
     {
       "id": "p5-s4",
-      "pagina": 5,
-      "paragrafo": 0,
-      "texto": "Trazia a trança grisalha, um xale nos ombros, um QUEIJO embrulhado e um pano verde no braço.",
-      "fala": "Trazia a trança grisalha, um xale nos ombros, um queijo embrulhado e um pano verde no braço.",
-      "hash": "665e9de326"
-    },
-    {
-      "id": "p5-s5",
       "pagina": 5,
       "paragrafo": 1,
       "texto": "Sentaram num banco de pedra, e ela contou, devagarinho: — Eu estava no torneio, filho.",
@@ -683,7 +659,7 @@
       "hash": "b119bbcd2f"
     },
     {
-      "id": "p5-s6",
+      "id": "p5-s5",
       "pagina": 5,
       "paragrafo": 1,
       "texto": "Vi o Xerife mandar fincar a barreira.",
@@ -691,7 +667,7 @@
       "hash": "506bdb7aef"
     },
     {
-      "id": "p5-s7",
+      "id": "p5-s6",
       "pagina": 5,
       "paragrafo": 1,
       "texto": "Vi Robin acertar mesmo assim!",
@@ -699,15 +675,15 @@
       "hash": "039118ffb5"
     },
     {
-      "id": "p5-s8",
+      "id": "p5-s7",
       "pagina": 5,
       "paragrafo": 1,
-      "texto": "E ouvi o Xerife gritar: a flecha do rei!",
-      "fala": "E ouvi o Xerife gritar: a flecha do rei!",
-      "hash": "52ce484cae"
+      "texto": "Ouvi o Xerife gritar que a flecha era do rei.",
+      "fala": "Ouvi o Xerife gritar que a flecha era do rei.",
+      "hash": "97921cc4ce"
     },
     {
-      "id": "p5-s9",
+      "id": "p5-s8",
       "pagina": 5,
       "paragrafo": 1,
       "texto": "Se era do rei, quem pegou sem avisar foi ele.",
@@ -715,20 +691,28 @@
       "hash": "c42d492401"
     },
     {
-      "id": "p5-s10",
+      "id": "p5-s9",
       "pagina": 5,
       "paragrafo": 1,
-      "texto": "E você fecha o portão para quem quer contar isso ao rei?",
-      "fala": "E você fecha o portão para quem quer contar isso ao rei?",
-      "hash": "0db921e29a"
+      "texto": "E você barra quem quer contar isso ao rei?",
+      "fala": "E você barra quem quer contar isso ao rei?",
+      "hash": "3c73845cac"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Davi ficou vermelho feito TOMATE: — Mas são ordens do Xerife, mãe!",
+      "fala": "Davi ficou vermelho feito tomate: Mas são ordens do Xerife, mãe!",
+      "hash": "7305e63a81"
     },
     {
       "id": "p5-s11",
       "pagina": 5,
       "paragrafo": 2,
-      "texto": "Davi ficou vermelho feito TOMATE: — São ordens do Xerife, mãe!",
-      "fala": "Davi ficou vermelho feito tomate: São ordens do Xerife, mãe!",
-      "hash": "aaaa5e1683"
+      "texto": "Foi ideia dele trancar tudo!",
+      "fala": "Foi ideia dele trancar tudo!",
+      "hash": "185aa5eda6"
     },
     {
       "id": "p5-s12",
@@ -742,41 +726,65 @@
       "id": "p5-s13",
       "pagina": 5,
       "paragrafo": 2,
-      "texto": "Pôs o queijo na mão dele, fechou os dedos do filho por cima e disse, mansinha: — Ordem não muda o que meus olhos viram, filho.",
-      "fala": "Pôs o queijo na mão dele, fechou os dedos do filho por cima e disse, mansinha: Ordem não muda o que meus olhos viram, filho.",
-      "hash": "dff9307c32"
+      "texto": "Pôs o queijo na mão do filho e fechou os dedos dele por cima, mansinha.",
+      "fala": "Pôs o queijo na mão do filho e fechou os dedos dele por cima, mansinha.",
+      "hash": "70f4c662dd"
     },
     {
       "id": "p5-s14",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "À noite, Davi voltou a ser GUARDA do portão, de lança na mão.",
-      "fala": "À noite, Davi voltou a ser guarda do portão, de lança na mão.",
-      "hash": "da2be64d97"
+      "texto": "— Filho, fazer uma coisa injusta só porque alguém mandou, ou porque alguém deu a ideia, não tira a responsabilidade de quem faz.",
+      "fala": "Filho, fazer uma coisa injusta só porque alguém mandou, ou porque alguém deu a ideia, não tira a responsabilidade de quem faz.",
+      "hash": "c178cb6214"
     },
     {
       "id": "p5-s15",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "Lá de baixo, da vila, subia o canto: esperançar, esperançar!",
-      "fala": "Lá de baixo, da vila, subia o canto: esperançar, esperançar!",
-      "hash": "8b5e65897c"
+      "texto": "Se o Xerife manda fechar a porta para a verdade, a mão que tranca o portão ainda é a sua.",
+      "fala": "Se o Xerife manda fechar a porta para a verdade, a mão que tranca o portão ainda é a sua.",
+      "hash": "4b4d278bf1"
     },
     {
       "id": "p5-s16",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "Davi ficou firme, olhando o portão fechado.",
-      "fala": "Davi ficou firme, olhando o portão fechado.",
-      "hash": "c5caf83f0f"
+      "texto": "Quem faz também escolhe, Davi.",
+      "fala": "Quem faz também escolhe, Davi.",
+      "hash": "6040517ade"
     },
     {
       "id": "p5-s17",
       "pagina": 5,
-      "paragrafo": 3,
-      "texto": "Só que, no bolso, os dedos dele apertavam o paninho do queijo da mãe.",
-      "fala": "Só que, no bolso, os dedos dele apertavam o paninho do queijo da mãe.",
-      "hash": "f987d28858"
+      "paragrafo": 4,
+      "texto": "À noite, Davi voltou a ser GUARDA do portão, de lança numa mão.",
+      "fala": "À noite, Davi voltou a ser guarda do portão, de lança numa mão.",
+      "hash": "cc985d4a97"
+    },
+    {
+      "id": "p5-s18",
+      "pagina": 5,
+      "paragrafo": 4,
+      "texto": "Lá de baixo, da vila, subia o canto: \"Esperançar, esperançar!\"",
+      "fala": "Lá de baixo, da vila, subia o canto: Esperançar, esperançar!",
+      "hash": "b0fbdae8b8"
+    },
+    {
+      "id": "p5-s19",
+      "pagina": 5,
+      "paragrafo": 4,
+      "texto": "Davi ficou quieto, olhando o portão fechado.",
+      "fala": "Davi ficou quieto, olhando o portão fechado.",
+      "hash": "11b0287581"
+    },
+    {
+      "id": "p5-s20",
+      "pagina": 5,
+      "paragrafo": 4,
+      "texto": "No bolso, a outra mão apertava o paninho do queijo da mãe.",
+      "fala": "No bolso, a outra mão apertava o paninho do queijo da mãe.",
+      "hash": "c4ba83f709"
     },
     {
       "id": "p6-s0",
@@ -791,25 +799,25 @@
       "id": "p6-s1",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Mariana pegou papel e pena.",
-      "fala": "Mariana pegou papel e pena.",
-      "hash": "dd8187e82c"
+      "texto": "Os papéis precisavam de testemunhas: pessoas que viram tudo com os próprios olhos e podem contar a verdade ao rei.",
+      "fala": "Os papéis precisavam de testemunhas: pessoas que viram tudo com os próprios olhos e podem contar a verdade ao rei.",
+      "hash": "c67c726044"
     },
     {
       "id": "p6-s2",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Com Dona Rosa, bateu à porta de Mestra Helena, a ourives, que trabalha com ouro.",
-      "fala": "Com Dona Rosa, bateu à porta de Mestra Helena, a ourives, que trabalha com ouro.",
-      "hash": "4e552fa2f2"
+      "texto": "Com papel e pena, Mariana e Dona Rosa foram atrás delas.",
+      "fala": "Com papel e pena, Mariana e Dona Rosa foram atrás delas.",
+      "hash": "1d7418d61c"
     },
     {
       "id": "p6-s3",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Ela girou a chave do COFRE: créc!",
-      "fala": "Ela girou a chave do cofre: créc!",
-      "hash": "ad96eed778"
+      "texto": "Primeiro, Mestra Helena girou a chave do COFRE: créc!",
+      "fala": "Primeiro, Mestra Helena girou a chave do cofre: créc!",
+      "hash": "e40d81f327"
     },
     {
       "id": "p6-s4",
@@ -831,44 +839,36 @@
       "id": "p6-s6",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Mariana escreveu o primeiro nome da lista.",
-      "fala": "Mariana escreveu o primeiro nome da lista.",
-      "hash": "ed248f8916"
+      "texto": "Mariana anotou o primeiro nome.",
+      "fala": "Mariana anotou o primeiro nome.",
+      "hash": "f7557514f4"
     },
     {
       "id": "p6-s7",
       "pagina": 6,
       "paragrafo": 1,
-      "texto": "Depois, por recado de Dona Rosa, vieram os dois guardas da FITA, de pano verde escondido no bolso.",
-      "fala": "Depois, por recado de Dona Rosa, vieram os dois guardas da fita, de pano verde escondido no bolso.",
-      "hash": "d58c57b00b"
+      "texto": "Depois, por recado de Dona Rosa, vieram os dois guardas da FITA, de pano verde no bolso.",
+      "fala": "Depois, por recado de Dona Rosa, vieram os dois guardas da fita, de pano verde no bolso.",
+      "hash": "a682c1ab79"
     },
     {
       "id": "p6-s8",
       "pagina": 6,
       "paragrafo": 1,
-      "texto": "Riram de si mesmos: — Ficamos enrolados feito pacote de presente!",
-      "fala": "Riram de si mesmos: Ficamos enrolados feito pacote de presente!",
-      "hash": "a226317818"
+      "texto": "Riram sem jeito: — Ficamos enrolados feito pacote de presente!",
+      "fala": "Riram sem jeito: Ficamos enrolados feito pacote de presente!",
+      "hash": "a4a8a50a1d"
     },
     {
       "id": "p6-s9",
       "pagina": 6,
       "paragrafo": 1,
-      "texto": "Só faltou o laço!",
-      "fala": "Só faltou o laço!",
-      "hash": "5267ca1fac"
+      "texto": "Então baixaram a voz, de orelhas vermelhas: — Carregamos a barreira por ordem do Xerife.",
+      "fala": "Então baixaram a voz, de orelhas vermelhas: Carregamos a barreira por ordem do Xerife.",
+      "hash": "8dda8728b6"
     },
     {
       "id": "p6-s10",
-      "pagina": 6,
-      "paragrafo": 1,
-      "texto": "Então baixaram a voz, de orelhas vermelhas: — Fomos nós que carregamos a barreira, por ordem do Xerife.",
-      "fala": "Então baixaram a voz, de orelhas vermelhas: Fomos nós que carregamos a barreira, por ordem do Xerife.",
-      "hash": "21bd06f2eb"
-    },
-    {
-      "id": "p6-s11",
       "pagina": 6,
       "paragrafo": 1,
       "texto": "Queremos consertar isso!",
@@ -876,7 +876,7 @@
       "hash": "08e41c6e8e"
     },
     {
-      "id": "p6-s12",
+      "id": "p6-s11",
       "pagina": 6,
       "paragrafo": 1,
       "texto": "Mariana anotou mais dois nomes.",
@@ -884,15 +884,15 @@
       "hash": "a5b0ddffef"
     },
     {
-      "id": "p6-s13",
+      "id": "p6-s12",
       "pagina": 6,
       "paragrafo": 2,
-      "texto": "Por último, acharam o juiz do torneio: baixinho, de túnica marrom, com o TAMBOR debaixo do braço.",
-      "fala": "Por último, acharam o juiz do torneio: baixinho, de túnica marrom, com o tambor debaixo do braço.",
-      "hash": "0092b35fa6"
+      "texto": "Por último, acharam o juiz do torneio, de TAMBOR debaixo do braço.",
+      "fala": "Por último, acharam o juiz do torneio, de tambor debaixo do braço.",
+      "hash": "213ec5daea"
     },
     {
-      "id": "p6-s14",
+      "id": "p6-s13",
       "pagina": 6,
       "paragrafo": 2,
       "texto": "Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio.",
@@ -900,7 +900,7 @@
       "hash": "41a2edd53c"
     },
     {
-      "id": "p6-s15",
+      "id": "p6-s14",
       "pagina": 6,
       "paragrafo": 2,
       "texto": "Eu vi!",
@@ -908,15 +908,15 @@
       "hash": "5e96044a8b"
     },
     {
-      "id": "p6-s16",
+      "id": "p6-s15",
       "pagina": 6,
       "paragrafo": 2,
-      "texto": "Mariana anotou o nome dele, com letra redondinha.",
-      "fala": "Mariana anotou o nome dele, com letra redondinha.",
-      "hash": "a764d5b6d4"
+      "texto": "Mariana escreveu o nome dele com letra redondinha.",
+      "fala": "Mariana escreveu o nome dele com letra redondinha.",
+      "hash": "2730e3117e"
     },
     {
-      "id": "p6-s17",
+      "id": "p6-s16",
       "pagina": 6,
       "paragrafo": 3,
       "texto": "Cada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto!",
@@ -924,20 +924,20 @@
       "hash": "d1115dc5df"
     },
     {
+      "id": "p6-s17",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "O juiz bateu o tambor: tum, tum, tum.",
+      "fala": "O juiz bateu o tambor: tum, tum, tum.",
+      "hash": "53e79ee241"
+    },
+    {
       "id": "p6-s18",
       "pagina": 6,
       "paragrafo": 3,
-      "texto": "O juiz bateu o tambor para carimbar a promessa: tum, tum, tum.",
-      "fala": "O juiz bateu o tambor para carimbar a promessa: tum, tum, tum.",
-      "hash": "2624f81cbc"
-    },
-    {
-      "id": "p6-s19",
-      "pagina": 6,
-      "paragrafo": 3,
-      "texto": "À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro nomes no papel.",
-      "fala": "À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro nomes no papel.",
-      "hash": "364fde235a"
+      "texto": "À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro testemunhas no papel.",
+      "fala": "À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro testemunhas no papel.",
+      "hash": "71fdbefa2e"
     },
     {
       "id": "p7-s0",
@@ -1040,9 +1040,9 @@
       "id": "p7-s12",
       "pagina": 7,
       "paragrafo": 3,
-      "texto": "Nisso, a CHAVE de latão tilintou: era Bastião, o guarda da cadeia, com o café numa bandeja.",
-      "fala": "Nisso, a chave de latão tilintou: era Bastião, o guarda da cadeia, com o café numa bandeja.",
-      "hash": "9e84e78e8e"
+      "texto": "Nisso, a CHAVE de latão tilintou: era Bastião, o guarda, trazendo o café.",
+      "fala": "Nisso, a chave de latão tilintou: era Bastião, o guarda, trazendo o café.",
+      "hash": "895af20b7e"
     },
     {
       "id": "p7-s13",
@@ -1064,25 +1064,17 @@
       "id": "p7-s15",
       "pagina": 7,
       "paragrafo": 3,
-      "texto": "O bando trocou um sorriso.",
-      "fala": "O bando trocou um sorriso.",
-      "hash": "1ec01aab64"
+      "texto": "O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana!",
+      "fala": "O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana!",
+      "hash": "a4beb45638"
     },
     {
       "id": "p7-s16",
       "pagina": 7,
       "paragrafo": 3,
-      "texto": "Robin piscou para Grilo: era Mariana, só podia ser!",
-      "fala": "Robin piscou para Grilo: era Mariana, só podia ser!",
-      "hash": "ed8942f536"
-    },
-    {
-      "id": "p7-s17",
-      "pagina": 7,
-      "paragrafo": 3,
-      "texto": "Cauã cantarolou baixinho, e Seu Juca foi atrás com a gaita.",
-      "fala": "Cauã cantarolou baixinho, e Seu Juca foi atrás com a gaita.",
-      "hash": "573e30c79e"
+      "texto": "Cauã estalou os dedos, Seu Juca soprou a gaita, e ali mesmo os dois inventaram uma canção!",
+      "fala": "Cauã estalou os dedos, Seu Juca soprou a gaita, e ali mesmo os dois inventaram uma canção!",
+      "hash": "f574c0b4a1"
     },
     {
       "id": "p8-s0",
@@ -1097,52 +1089,36 @@
       "id": "p8-s1",
       "pagina": 8,
       "paragrafo": 0,
-      "texto": "O refrão corria pelos corredores do palácio, da cozinha à lavanderia, do estábulo à sala dos guardas.",
-      "fala": "O refrão corria pelos corredores do palácio, da cozinha à lavanderia, do estábulo à sala dos guardas.",
-      "hash": "5099bbb03c"
+      "texto": "O refrão e a verdade da flecha já corriam de boca em boca pelos corredores do palácio, da cozinha ao estábulo.",
+      "fala": "O refrão e a verdade da flecha já corriam de boca em boca pelos corredores do palácio, da cozinha ao estábulo.",
+      "hash": "1d3b62d764"
     },
     {
       "id": "p8-s2",
       "pagina": 8,
       "paragrafo": 0,
-      "texto": "O mordomo do Xerife andava magoado: levou a culpa da gaveta vazia e da despensa raspada.",
-      "fala": "O mordomo do Xerife andava magoado: levou a culpa da gaveta vazia e da despensa raspada.",
-      "hash": "b03e80f912"
+      "texto": "Ninguém ali levava mais a sério as ordens injustas do Xerife: ele estava perdendo o apoio e a moral dentro da própria casa.",
+      "fala": "Ninguém ali levava mais a sério as ordens injustas do Xerife: ele estava perdendo o apoio e a moral dentro da própria casa.",
+      "hash": "67de4fc4e3"
     },
     {
       "id": "p8-s3",
       "pagina": 8,
       "paragrafo": 0,
-      "texto": "Cochichou para Dona Celeste: — O próprio Xerife me contou!",
-      "fala": "Cochichou para Dona Celeste: O próprio Xerife me contou!",
-      "hash": "6e4f4dc551"
+      "texto": "Então, um a um, começaram a pregar peças nele do jeito do povo.",
+      "fala": "Então, um a um, começaram a pregar peças nele do jeito do povo.",
+      "hash": "b08ddb8887"
     },
     {
       "id": "p8-s4",
       "pagina": 8,
-      "paragrafo": 0,
-      "texto": "Ele pegou a flecha do rei escondido e perdeu, mesmo com a barreira!",
-      "fala": "Ele pegou a flecha do rei escondido e perdeu, mesmo com a barreira!",
-      "hash": "9ca2b73926"
+      "paragrafo": 1,
+      "texto": "Logo de manhã, o CAFÉ dele chegou com sal no lugar do açúcar.",
+      "fala": "Logo de manhã, o café dele chegou com sal no lugar do açúcar.",
+      "hash": "662c585c34"
     },
     {
       "id": "p8-s5",
-      "pagina": 8,
-      "paragrafo": 1,
-      "texto": "Daí em diante, o Xerife passou a receber recados do jeito do povo.",
-      "fala": "Daí em diante, o Xerife passou a receber recados do jeito do povo.",
-      "hash": "8fee56a8b8"
-    },
-    {
-      "id": "p8-s6",
-      "pagina": 8,
-      "paragrafo": 1,
-      "texto": "De manhã, o CAFÉ dele chegou com sal no lugar do açúcar.",
-      "fala": "De manhã, o café dele chegou com sal no lugar do açúcar.",
-      "hash": "815f81be1f"
-    },
-    {
-      "id": "p8-s7",
       "pagina": 8,
       "paragrafo": 1,
       "texto": "Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara!",
@@ -1150,7 +1126,7 @@
       "hash": "142e2f70f5"
     },
     {
-      "id": "p8-s8",
+      "id": "p8-s6",
       "pagina": 8,
       "paragrafo": 1,
       "texto": "O café do rei e da Rainha chegou normal, docinho.",
@@ -1158,7 +1134,7 @@
       "hash": "472fd68203"
     },
     {
-      "id": "p8-s9",
+      "id": "p8-s7",
       "pagina": 8,
       "paragrafo": 1,
       "texto": "Depois, a CAPA roxa voltou da lavanderia com cheirinho de cavalo molhado.",
@@ -1166,7 +1142,7 @@
       "hash": "2812f97735"
     },
     {
-      "id": "p8-s10",
+      "id": "p8-s8",
       "pagina": 8,
       "paragrafo": 2,
       "texto": "Na rua, cada CARTAZ de Procura-se Mariana apareceu pregado de cabeça para baixo.",
@@ -1174,7 +1150,7 @@
       "hash": "89932838a0"
     },
     {
-      "id": "p8-s11",
+      "id": "p8-s9",
       "pagina": 8,
       "paragrafo": 2,
       "texto": "A ronda marchava tão devagar que um caracol passou na frente!",
@@ -1182,7 +1158,7 @@
       "hash": "2ff975709b"
     },
     {
-      "id": "p8-s12",
+      "id": "p8-s10",
       "pagina": 8,
       "paragrafo": 3,
       "texto": "O Xerife ficou roxo feito a capa: — Quem foi que fez isso?",
@@ -1190,7 +1166,7 @@
       "hash": "94df0055f8"
     },
     {
-      "id": "p8-s13",
+      "id": "p8-s11",
       "pagina": 8,
       "paragrafo": 3,
       "texto": "Ninguém mentiu.",
@@ -1198,7 +1174,7 @@
       "hash": "6d138b65c4"
     },
     {
-      "id": "p8-s14",
+      "id": "p8-s12",
       "pagina": 8,
       "paragrafo": 3,
       "texto": "Uns deram de ombros, outros cantarolaram.",
@@ -1206,7 +1182,7 @@
       "hash": "fa2a4672af"
     },
     {
-      "id": "p8-s15",
+      "id": "p8-s13",
       "pagina": 8,
       "paragrafo": 3,
       "texto": "Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova?",
@@ -1214,7 +1190,7 @@
       "hash": "23c8b81248"
     },
     {
-      "id": "p8-s16",
+      "id": "p8-s14",
       "pagina": 8,
       "paragrafo": 3,
       "texto": "O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!",
@@ -1250,9 +1226,9 @@
       "id": "p9-s3",
       "pagina": 9,
       "paragrafo": 0,
-      "texto": "Na cozinha, ouviu o próprio mordomo, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.",
-      "fala": "Na cozinha, ouviu o próprio mordomo, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.",
-      "hash": "984d95f271"
+      "texto": "Na cozinha, ouviu o próprio mordomo do Xerife, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.",
+      "fala": "Na cozinha, ouviu o próprio mordomo do Xerife, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.",
+      "hash": "fc2d90f6ae"
     },
     {
       "id": "p9-s4",
@@ -1564,57 +1540,57 @@
       "id": "p11-s1",
       "pagina": 11,
       "paragrafo": 0,
-      "texto": "À noite, o povo das aldeias se juntou na estrada, cada um com sua LANTERNA e um pano verde no braço.",
-      "fala": "À noite, o povo das aldeias se juntou na estrada, cada um com sua lanterna e um pano verde no braço.",
-      "hash": "76ca02cbb3"
+      "texto": "À noite, o povo das aldeias se juntou na estrada, cada um de LANTERNA e pano verde no braço.",
+      "fala": "À noite, o povo das aldeias se juntou na estrada, cada um de lanterna e pano verde no braço.",
+      "hash": "2d709723fc"
     },
     {
       "id": "p11-s2",
       "pagina": 11,
       "paragrafo": 0,
-      "texto": "Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz do torneio e os dois guardas da fita.",
-      "fala": "Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz do torneio e os dois guardas da fita.",
-      "hash": "53f872a870"
+      "texto": "Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz e os guardas da fita.",
+      "fala": "Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz e os guardas da fita.",
+      "hash": "142f9002e7"
     },
     {
       "id": "p11-s3",
       "pagina": 11,
       "paragrafo": 0,
-      "texto": "Atrás vinham famílias inteiras: avós de bengala, mães, pais, crianças no colo e nos ombros.",
-      "fala": "Atrás vinham famílias inteiras: avós de bengala, mães, pais, crianças no colo e nos ombros.",
-      "hash": "84667f9a2d"
+      "texto": "Atrás vinham famílias inteiras: avós, mães, pais e crianças nos ombros.",
+      "fala": "Atrás vinham famílias inteiras: avós, mães, pais e crianças nos ombros.",
+      "hash": "d5dec0d763"
     },
     {
       "id": "p11-s4",
       "pagina": 11,
       "paragrafo": 1,
-      "texto": "A fila de luzinhas serpenteava pela estrada feito um rio de vaga-lumes, rumo à colina do palácio.",
-      "fala": "A fila de luzinhas serpenteava pela estrada feito um rio de vaga-lumes, rumo à colina do palácio.",
-      "hash": "ad748b5e18"
+      "texto": "A fila de luzinhas serpenteava pela estrada feito rio de vaga-lumes, rumo à colina.",
+      "fala": "A fila de luzinhas serpenteava pela estrada feito rio de vaga-lumes, rumo à colina.",
+      "hash": "9776d087d5"
     },
     {
       "id": "p11-s5",
       "pagina": 11,
       "paragrafo": 1,
-      "texto": "Ninguém levava arma: só lanternas e cestos de pão quentinho.",
-      "fala": "Ninguém levava arma: só lanternas e cestos de pão quentinho.",
-      "hash": "4e8a7ee32f"
+      "texto": "Ninguém ia querendo violência nem briga: levavam só lanternas, pão quentinho e a vontade firme de serem ouvidos e respeitados, como mereciam.",
+      "fala": "Ninguém ia querendo violência nem briga: levavam só lanternas, pão quentinho e a vontade firme de serem ouvidos e respeitados, como mereciam.",
+      "hash": "5abdb518b0"
     },
     {
       "id": "p11-s6",
       "pagina": 11,
       "paragrafo": 1,
-      "texto": "As CRIANÇAS carregavam duas faixas com versos do refrão, pintadas tão às pressas que as letras saíram grudadas!",
-      "fala": "As crianças carregavam duas faixas com versos do refrão, pintadas tão às pressas que as letras saíram grudadas!",
-      "hash": "301f73932f"
+      "texto": "As CRIANÇAS levavam duas faixas do refrão, pintadas às pressas, com as letras todas grudadas!",
+      "fala": "As crianças levavam duas faixas do refrão, pintadas às pressas, com as letras todas grudadas!",
+      "hash": "3ea8c2c7b6"
     },
     {
       "id": "p11-s7",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "A estrada passava ao pé da colina da cadeia.",
-      "fala": "A estrada passava ao pé da colina da cadeia.",
-      "hash": "2d4f8eb582"
+      "texto": "A estrada passava ao pé da cadeia.",
+      "fala": "A estrada passava ao pé da cadeia.",
+      "hash": "87997035fe"
     },
     {
       "id": "p11-s8",
@@ -1644,9 +1620,9 @@
       "id": "p11-s11",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "Cauã, sem o alaúde, sorriu de coração cheio: a canção tinha virado estrada!",
-      "fala": "Cauã, sem o alaúde, sorriu de coração cheio: a canção tinha virado estrada!",
-      "hash": "d2fd7c4a82"
+      "texto": "Cauã sorriu de coração cheio: a canção tinha virado estrada!",
+      "fala": "Cauã sorriu de coração cheio: a canção tinha virado estrada!",
+      "hash": "053a9d3924"
     },
     {
       "id": "p11-s12",
@@ -2368,6 +2344,259 @@
       "hash": "ce4f135396",
       "paginas": [
         8
+      ]
+    },
+    {
+      "id": "as-criancas-pintaram-as-faixas-c-8fd19c",
+      "tipo": "comando",
+      "chave": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+      "texto": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+      "fala": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+      "hash": "9f97f35fbe",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "as-letras-da-faixa-ficaram-todas-3fdf03",
+      "tipo": "pista",
+      "chave": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+      "texto": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+      "fala": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+      "hash": "8e7c2beb1a",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "e-dar-a-mao-quatro-palavras-e-da-1e0c97",
+      "tipo": "acerto",
+      "chave": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+      "texto": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+      "fala": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+      "hash": "eb17b75279",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "ed-nao-tem-palavra-ed-o-e-e-uma-f6db35",
+      "tipo": "dica",
+      "chave": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+      "texto": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+      "fala": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+      "hash": "d093714a95",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "da-e-ra-escute-e-dar-a-mao-dar-t-214d8a",
+      "tipo": "dica",
+      "chave": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+      "texto": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+      "fala": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+      "hash": "e2ce7ca91e",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "mao-e-uma-palavra-inteirinha-nao-594536",
+      "tipo": "dica",
+      "chave": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+      "texto": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+      "fala": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+      "hash": "dcde62140f",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "agora-a-faixa-grande-escute-junt-af51d5",
+      "tipo": "pista",
+      "chave": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+      "texto": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+      "fala": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+      "hash": "a76a77871c",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "juntos-temos-forca-de-mar-sozinh-d10b71",
+      "tipo": "acerto",
+      "chave": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+      "texto": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+      "fala": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+      "hash": "53ea93f923",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-j-e-087c4c",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: j... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: j... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: j... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "49dc6d6679",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-ju-1208fd",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: ju... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: ju... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: ju... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "55c580fc08",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "jun-tos-e-uma-palavra-so-com-doi-2ff262",
+      "tipo": "dica",
+      "chave": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+      "texto": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+      "fala": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+      "hash": "6dd0512ad0",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-jun-f6fefd",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: junt... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: junt... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: junt... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "a6dab16066",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-jun-c9398c",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: junto... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: junto... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: junto... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "f85da22070",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-t-e-5ed642",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: t... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: t... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: t... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "878e2728da",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "te-mos-e-uma-palavra-so-temos-pe-15ac40",
+      "tipo": "dica",
+      "chave": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+      "texto": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+      "fala": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+      "hash": "8c3b73a50c",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-tem-f66a06",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: tem... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: tem... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: tem... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "35a6210948",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-tem-e13d64",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: temo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: temo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: temo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "daea39e11c",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-f-e-122b3e",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: f... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: f... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: f... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "ff92cebd76",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-fo-e24487",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: fo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: fo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: fo... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "0bce4e8ac0",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "for-ca-e-uma-palavra-so-forca-os-c86fe9",
+      "tipo": "dica",
+      "chave": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+      "texto": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+      "fala": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+      "hash": "ec644a3b30",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "assim-a-palavra-fica-cortada-for-b15a26",
+      "tipo": "dica",
+      "chave": "Assim a palavra fica cortada: forç... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "texto": "Assim a palavra fica cortada: forç... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "fala": "Assim a palavra fica cortada: forç... Escute de novo, devagarinho: juntos... temos... força... de... mar.",
+      "hash": "08dfe884d7",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "d-sozinho-nao-e-palavra-a-palavr-a34b1f",
+      "tipo": "dica",
+      "chave": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+      "texto": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+      "fala": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+      "hash": "34cd71546e",
+      "paginas": [
+        11
+      ]
+    },
+    {
+      "id": "mar-e-uma-palavra-so-curtinha-m-373f83",
+      "tipo": "dica",
+      "chave": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+      "texto": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+      "fala": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+      "hash": "971f270894",
+      "paginas": [
+        11
       ]
     }
   ]

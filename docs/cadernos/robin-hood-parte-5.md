@@ -6,10 +6,10 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.2 e §5.1, item 1
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ primeira versão aprovada pelo humano para seguir (12 capítulos, 60–71) | 2026-12-06 | — | US$ 0,00 |
-| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ 4 desenhadas; 3 programadas no rascunho (Caps. 62, 65, 67); a 4ª (tipo novo `separar`, Cap. 70) fica para o Antigravity ([anexo](robin-hood-parte-5-atividades.md)) | 2026-12-06 | ver §4 | US$ 0,00 |
-| 2c Recortes da Parte 2 de *Esperançar* (`esperancar-p5.mp3`, já gravado na P4) | ✅ conferido: o recorte começa em **89,5 s** da faixa master (não em 1:34; `esperancar-master.json`); tocador com versos sincronizados no Cap. 71 | 2026-12-06 | ver §4 | US$ 0,00 |
-| 1b Redação dos capítulos | ✅ Capa + Caps. 60–71 escritos (Sonnet), lapidados (Opus), auditados por diversidade (Opus) e pelo crítico adversarial no papel do autor (Opus); rascunho **só de texto** em `robin-hood/parte-5.html` | 2026-12-06 | ver §4 | US$ 0,00 |
-| 3–4b Ilustrações, animações e QA visual | ⬜ **Antigravity** (pedidos de arte no §1.7) | — | — | — |
+| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ **4/4 programadas** (Caps. 62, 65, 67 e **Cap. 70 tipo novo `separar`** implementado em `texto.js`/`livro.js`/`livro.css`, + campo `inicio` na Atividade 1) | 2026-12-06 | ver §4 | US$ 0,00 |
+| 2c Recortes da Parte 2 de *Esperançar* + **Bônus 3 (*O Blues da Gaita*, Cap. 66)** | ✅ `esperancar-p5.mp3` conferido no Whisper GPU + **nova canção bônus *O Blues da Gaita*** (`bonus-3-blues-gaita.mp3`, Issue `#104`: `@letrista` → `@diversidade-compliance`/`@revisor-literario` → `@compositor-arranjador` → `@prompt-lyria`, 3 tomadas `lyria-3.5`, T1 campeã 61,57 s, integrada com `extraAbaixo`) | 2026-12-06 | ver §4 | US$ 0,24 |
+| 1b Redação dos capítulos + **revisões do autor (`#101–#106`)** | ✅ Capa + Caps. 60–71 revisados para atender às 6 issues `#101–#106` (Cap. 64 reescrito pelo `@revisor-literario` em 5 parágrafos sobre responsabilidade diante de ordens injustas; Cap. 62 sem comando no texto; Cap. 65 explicando testemunhas; Cap. 66 abrindo o blues; Cap. 67 sem culpa do mordomo + perda de apoio/moral do Xerife + ajuste de 2 palavras no Cap. 68; Cap. 70 sem violência/ouvidos e respeitados) | 2026-12-06 | ver §4 | US$ 0,00 |
+| 3–4b Ilustrações, animações e QA visual | 🟡 **Antigravity em andamento** (`@ilustrador-hydrogen` + `@diversidade-compliance`, 29 artes Estilo C) | 2026-12-06 | — | — |
 | 5 Leitura do rascunho em família + 6 Narração | ⬜ | — | — | — |
 
 ---
@@ -47,8 +47,14 @@ Só enredo (receita geral §5); as atividades vêm na fase 2, com o `@alfabetiza
 
 ### 1.2 Música da Parte 5
 
-- **Só a Parte 2 de *Esperançar*** (`esperancar-p5.mp3`, recorte da faixa única gravada na P4, a partir de **89,5 s** da master (`esperancar-master.json`; a ficha musical previa 1:34); ficha no [caderno da P4](robin-hood-parte-4.md) §1.5), no Cap. 71. **Nenhuma canção nova** na P5; uma canção nova fica para a P6 (decisão de 2026-12-06).
-- Os refrões cantarolados nas outras páginas (cozinha do Cap. 62, aldeias do Cap. 63) ficam **no texto e na imagem, sem áudio**, como o assobio do Cap. 54: nenhuma página adianta a faixa.
+- **Canção bônus 3 — *O Blues da Gaita* (Cap. 66, Issue `#104`)**: improviso acústico de Cauã acompanhado pela gaita diatônica de Seu Juca e palmas do bando (`robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3`, `61,57 s`, `lyria-3.5`, Tomada 1 campeã entre 3 tomadas — US$ 0,24 em `docs/narracao/gastos.csv`; página de audição local em `audicao-bonus-3/index.html`). Integrada no Cap. 66 com `extraAbaixo` (botão + sing-along fora da gravura, minutagem conferida no Whisper local).
+  - **Letra final aprovada** (`@letrista`, `@revisor-literario`, `@diversidade-compliance` — 16 versos em redondilha maior):
+    - *Estrofe 1*: Sol entrou pela janela, / clareando nossa cela! / Seu Juca, mestre cesteiro, / toca gaita, companheiro!
+    - *Refrão*: Toca, gaita, pra valer, / pro medo nunca crescer! / Bate palma sem parar, / a justiça vai ganhar!
+    - *Estrofe 2*: Pano verde na barraca, / até no rabo da vaca! / Nosso bando já sorriu: / Mariana conseguiu!
+    - *Refrão final*: Toca, gaita, pra valer, / pro medo nunca crescer! / Bate palma sem parar, / a justiça vai ganhar!
+- **Parte 2 de *Esperançar* (Cap. 71)**: `esperancar-p5.mp3` (recorte da faixa única gravada na P4, a partir de **89,5 s** da master; tempos de versos conferidos no Whisper GPU local).
+- Os refrões cantarolados nas outras páginas (cozinha do Cap. 62, aldeias do Cap. 63) ficam **no texto e na imagem, sem áudio**, como o assobio do Cap. 54: nenhuma página adianta a faixa do Cap. 71.
 
 ### 1.3 Arte: o que dá para reaproveitar
 
@@ -80,10 +86,10 @@ Critério: nomear só quem fala ou volta; cruzar etnia e gênero com a função,
 
 | # | Pág. (Cap.) | Habilidade | Tipo | Situação |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | 3 (62) | aliteração: CAFÉ→CANECA, BANANA→BACIA, BOLO→BOCA | `escolha` | ✅ programada (o campo `inicio`, que colore o começo comum, ainda não existe no motor) |
-| 2 | 6 (65) | sílaba que falta: COFRE, FITA, TAMBOR | `completar` com sílaba | ✅ programada (com emojis; as figuras recortadas `p6-fig-*.webp` virão com a arte) |
-| 3 | 8 (67) | ordem até o fim da palavra: CAFÉ → CAPA → CARTAZ (distratora COROA) | `ordem` | ✅ programada (`narracaoEtapas: false` até a narração) |
-| 4 | 11 (70) | separar as palavras: É DAR A MÃO, JUNTOS TEMOS FORÇA DE MAR | **`separar` (novo)** | ⬜ Antigravity: programar o tipo no motor (anexo §5) e a configuração (anexo §4.5) |
+| 1 | 3 (62) | aliteração: CAFÉ→CANECA, BANANA→BACIA, BOLO→BOCA | `escolha` | ✅ programada (**campo `inicio` implementado no motor**, destacando o começo igual) |
+| 2 | 6 (65) | sílaba que falta: COFRE, FITA, TAMBOR | `completar` com sílaba | ✅ programada (figuras recortadas `p6-fig-*.webp` entram na Fase 3) |
+| 3 | 8 (67) | ordem até o fim da palavra: CAFÉ → CAPA → CARTAZ (distratora COROA) | `ordem` | ✅ programada (`narracaoEtapas` + `narracaoAcoes` entram na Fase 4) |
+| 4 | 11 (70) | separar as palavras: É DAR A MÃO, JUNTOS TEMOS FORÇA DE MAR | **`separar` (novo)** | ✅ **implementada no motor (`texto.js`, `livro.js`, `livro.css`, `traducoes.mjs`) e validada no Playwright em 1280×800 e 800×1280** |
 
 ### 1.6 Texto: como foi produzido e o que o crítico mudou
 

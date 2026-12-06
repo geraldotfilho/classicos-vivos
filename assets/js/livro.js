@@ -106,7 +106,7 @@ const IDIOMAS = {
             previa: '(prévia: só algumas páginas)', emProducao: '(em produção para esta parte)',
             amostraDe: (nome) => `Ouvir amostra de ${nome}`, amostra: 'Olá! Eu vou ler esta história com você.',
             atividadeRotulo: 'Atividade', ouvirInstrucao: 'Ouvir instrução da atividade', atividadeOpcional: 'Atividade opcional',
-            lenteTrancada: '🔒 Termine a atividade para abrir a Imaginação!', pedidoRotulo: 'Pedido:', letraRotulo: (l) => `Letra ${l}`,
+            lenteTrancada: '🔒 Termine a atividade para abrir a Imaginação!', pedidoRotulo: 'Pedido:', letraRotulo: (l) => `Letra ${l}`, letraSeparar: (l) => `Letra ${l}: a palavra termina aqui?`,
             ouvindoHistoria: '🎧 Ouvindo a história…', verCena: (p) => `Toque para ver a cena: ${p}`,
             // Modo Desafio (segunda camada, docs/DESAFIOS.md)
             nivelLigar: 'Ligar o modo Desafio (para quem já lê sozinho)', nivelDesligar: 'Desligar o modo Desafio',
@@ -158,7 +158,7 @@ const IDIOMAS = {
             previa: '(preview: only some pages)', emProducao: '(in production for this part)',
             amostraDe: (nome) => `Hear a sample of ${nome}`, amostra: 'Hello! I am going to read this story with you.',
             atividadeRotulo: 'Activity', ouvirInstrucao: 'Listen to activity instructions', atividadeOpcional: 'Optional activity',
-            lenteTrancada: '🔒 Finish the activity to open the Imagination!', pedidoRotulo: 'Wants:', letraRotulo: (l) => `Letter ${l}`,
+            lenteTrancada: '🔒 Finish the activity to open the Imagination!', pedidoRotulo: 'Wants:', letraRotulo: (l) => `Letter ${l}`, letraSeparar: (l) => `Letter ${l}: does the word end here?`,
             ouvindoHistoria: '🎧 Listening to the story…', verCena: (p) => `Tap to see it happen: ${p}`,
             nivelLigar: 'Turn on Challenge mode (for children who already read on their own)', nivelDesligar: 'Turn off Challenge mode',
             desafioLigado: '🧩 Challenge mode is on! Look for the purple box at the end of the text.',
@@ -209,7 +209,7 @@ const IDIOMAS = {
             previa: '(aperçu : quelques pages)', emProducao: '(en préparation pour cette partie)',
             amostraDe: (nome) => `Écouter un extrait de ${nome}`, amostra: 'Bonjour ! Je vais lire cette histoire avec toi.',
             atividadeRotulo: 'Activité', ouvirInstrucao: "Écouter l'instruction de l'activité", atividadeOpcional: 'Activité facultative',
-            lenteTrancada: '🔒 Termine l’activité pour ouvrir l’Imagination !', pedidoRotulo: 'Demande :', letraRotulo: (l) => `Lettre ${l}`,
+            lenteTrancada: '🔒 Termine l’activité pour ouvrir l’Imagination !', pedidoRotulo: 'Demande :', letraRotulo: (l) => `Lettre ${l}`, letraSeparar: (l) => `Lettre ${l} : le mot finit ici ?`,
             ouvindoHistoria: '🎧 On écoute l’histoire…', verCena: (p) => `Touche pour voir la scène : ${p}`,
             nivelLigar: 'Activer le mode Défi (pour ceux qui lisent déjà seuls)', nivelDesligar: 'Désactiver le mode Défi',
             desafioLigado: '🧩 Mode Défi activé ! Cherche le cadre violet à la fin du texte.',
@@ -260,7 +260,7 @@ const IDIOMAS = {
             previa: '(avance: solo algunas páginas)', emProducao: '(en producción para esta parte)',
             amostraDe: (nome) => `Oír una muestra de ${nome}`, amostra: '¡Hola! Voy a leer esta historia contigo.',
             atividadeRotulo: 'Actividad', ouvirInstrucao: 'Escuchar la instrucción de la actividad', atividadeOpcional: 'Actividad opcional',
-            lenteTrancada: '🔒 ¡Termina la actividad para abrir la Imaginación!', pedidoRotulo: 'Pide:', letraRotulo: (l) => `Letra ${l}`,
+            lenteTrancada: '🔒 ¡Termina la actividad para abrir la Imaginación!', pedidoRotulo: 'Pide:', letraRotulo: (l) => `Letra ${l}`, letraSeparar: (l) => `Letra ${l}: ¿la palabra termina aquí?`,
             ouvindoHistoria: '🎧 Escuchando la historia…', verCena: (p) => `Toca para ver la escena: ${p}`,
             nivelLigar: 'Activar el modo Desafío (para quien ya lee solo)', nivelDesligar: 'Desactivar el modo Desafío',
             desafioLigado: '🧩 ¡Modo Desafío activado! Busca el recuadro morado al final del texto.',
@@ -422,6 +422,10 @@ function montarCartoes(i) {
     // Montar a palavra por sílabas: a faixa com as casinhas da palavra da vez e a bandeja das sílabas são montadas por mostrarSilabas
     if (c.tipo === 'silabas') {
         return `<div id="silabas-${i}" class="faixa-silabas" aria-live="polite"></div><div id="opcoes-silabas-${i}" class="opcoes-silabas z-20"></div>`;
+    }
+    // Separar palavras grudadas: a tira verde com as letras da faixa é montada por mostrarSeparar
+    if (c.tipo === 'separar') {
+        return `<div id="separar-${i}" class="faixa-separar" aria-live="polite"></div>`;
     }
     // Uma fileira só sempre que couber (até 5 cartões); mais que isso, duas fileiras
     const n = c.itens.length;
@@ -1785,6 +1789,7 @@ function passosDaAtividade(i) {
     if (c.tipo === 'completar') return Texto.ordemDoCompletar(c);
     if (c.tipo === 'escolha') return Texto.ordemDaEscolha(c);
     if (c.tipo === 'silabas') return Texto.ordemDasSilabas(c);
+    if (c.tipo === 'separar') return Texto.ordemDoSeparar(c);
     return null;
 }
 
@@ -1807,8 +1812,8 @@ function temSequenciaNarrada(i) {
     const passos = passosDaAtividade(i);
     if (cena.narracaoEtapas === false || !passos || !passos.length) return false;
     if (Array.isArray(cena.narracaoEtapas)) return true;
-    // Completar a letra / montar por sílabas: a graça é a criança montar; a narração só conduz se a página pedir (lista)
-    if (cartoesDe(i).tipo === 'completar' || cartoesDe(i).tipo === 'silabas') return false;
+    // Completar a letra / montar por sílabas / separar palavras: a graça é a criança montar; a narração só conduz se a página pedir (lista)
+    if (cartoesDe(i).tipo === 'completar' || cartoesDe(i).tipo === 'silabas' || cartoesDe(i).tipo === 'separar') return false;
     const srcs = new Set();
     for (let n = 0; n <= passos.length; n++) srcs.add(realSceneFor(i, estadoSimulado(i, n)).src);
     return srcs.size >= 3;
@@ -2476,6 +2481,8 @@ function atividadeConcluida(i) {
         case 'pedido': return st.usados.size >= c.pedidos.length;
         case 'completar': return st.usados.size >= Texto.ordemDoCompletar(c).length;
         case 'escolha': return st.usados.size >= Texto.ordemDaEscolha(c).length;
+        case 'silabas': return st.usados.size >= Texto.ordemDasSilabas(c).length;
+        case 'separar': return st.usados.size >= Texto.ordemDoSeparar(c).length;
         default: return todosUsados(i);
     }
 }
@@ -3177,17 +3184,27 @@ function marcarRima(palavra, rima) {
     return `${escapeHtml(p.slice(0, p.length - r.length))}<span class="rima-destaque">${escapeHtml(p.slice(p.length - r.length))}</span>`;
 }
 
+/* Destaca o comecinho comum (a aliteração) de uma palavra: <b>CA</b>FÉ · <b>CA</b>NECA */
+function marcarInicio(palavra, inicio) {
+    const p = String(palavra);
+    const ini = String(inicio || '');
+    if (!ini || !p.toLocaleUpperCase().startsWith(ini.toLocaleUpperCase())) return escapeHtml(p);
+    return `<span class="rima-destaque">${escapeHtml(p.slice(0, ini.length))}</span>${escapeHtml(p.slice(ini.length))}`;
+}
+
 /* A frase da faixa em HTML: palavras em MAIÚSCULAS em destaque (a palavra-alvo) e a lacuna (vazia ou já preenchida) */
 function fraseDaEscolhaHtml(item, resposta) {
     const frase = String(t(item.frase) || '');
     const rima = resposta ? t(item.rima) : '';
+    const inicio = resposta ? t(item.inicio) : '';
+    const destacar = (s) => (rima ? marcarRima(s, rima) : inicio ? marcarInicio(s, inicio) : escapeHtml(s));
     const palavras = (s) => s.split(/((?<!\p{L})\p{Lu}{2,}(?!\p{L}))/u).map((parte, k) => (k % 2
-        ? `<b class="escolha-alvo">${rima ? marcarRima(parte, rima) : escapeHtml(parte)}</b>`
+        ? `<b class="escolha-alvo">${destacar(parte)}</b>`
         : escapeHtml(parte))).join('');
     const k = frase.indexOf('___');
     if (k < 0) return palavras(frase);
     const lacuna = resposta
-        ? `<span class="escolha-lacuna lacuna-cheia">${rima ? marcarRima(resposta, rima) : escapeHtml(resposta)}</span>`
+        ? `<span class="escolha-lacuna lacuna-cheia">${destacar(resposta)}</span>`
         : '<span class="escolha-lacuna" aria-label="___"></span>';
     return `${palavras(frase.slice(0, k))}${lacuna}${palavras(frase.slice(k + 3))}`;
 }
@@ -3212,7 +3229,9 @@ function mostrarEscolha(pageIdx) {
             const alvo = (String(t(item.frase) || '').match(/(?<!\p{L})\p{Lu}{2,}(?!\p{L})/u) || [])[0];
             const conteudo = item.rima && alvo
                 ? `${marcarRima(alvo, t(item.rima))} <span aria-hidden="true">·</span> ${marcarRima(resposta, t(item.rima))}`
-                : escapeHtml(resposta);
+                : item.inicio && alvo
+                    ? `${marcarInicio(alvo, t(item.inicio))} <span aria-hidden="true">·</span> ${marcarInicio(resposta, t(item.inicio))}`
+                    : escapeHtml(resposta);
             return `<span class="escolha-pronta">${conteudo}</span>`;
         }).join('')}</div>`;
         faixa.classList.add('escolha-fim');
@@ -3494,6 +3513,186 @@ function handleSilabas(pageIdx, card, coords) {
     };
     Promise.resolve(fala).then(seguir, seguir);
     setTimeout(seguir, ESPERA_MAX_SILABAS);
+}
+
+/* ---- Separar palavras grudadas (tipo 'separar', EF01LP12): ex.: as faixas da marcha na Parte 5 de Robin Hood ----
+   Cada item é uma rodada: { id, frase: 'É DAR A MÃO', pista?, fala?, dicas?: { [letrasAntes]: '...' }, emoji? }.
+   As letras aparecem coladas numa tira verde de pano. Tocar na última letra de qualquer palavra abre o espaço,
+   destaca e lê cada palavra que ficou fechada dos dois lados; erro balança a letra e fala a dica (sem recomeçar).
+   Depois de 2 erros na rodada, a próxima letra certa que falta brilha de leve. */
+const PAUSA_SEPARAR = 700;
+const ESPERA_MAX_SEPARAR = 7500;
+
+function palavraFechadaNoSeparar(w, espacos, totalLetras) {
+    return (w.ini === 0 || espacos.has(w.ini)) && (w.fim === totalLetras || espacos.has(w.fim));
+}
+
+function falarPalavraSeparada(palavra, lang) {
+    const texto = String(palavra || '').toLocaleLowerCase(lang);
+    if (!texto) return;
+    if (vozesGravadas().some(gravadaDisponivel)) {
+        if (isReadingPage) stopReadingPage();
+        else calarTudo();
+        tocarGravacao(urlPalavra(Texto.slug(palavra))).catch(() => falar(texto));
+        return;
+    }
+    falar(texto);
+}
+
+function mostrarSeparar(pageIdx) {
+    const c = cartoesDe(pageIdx);
+    const faixa = document.getElementById(`separar-${pageIdx}`);
+    if (!c || !faixa) return;
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDoSeparar(c);
+    const daVez = ordem[st.usados.size];
+    const lang = IDIOMAS[idioma].lang;
+    const rotulo = c.rotulo ? `<span class="pedido-rotulo">${escapeHtml(t(c.rotulo))}</span>` : '';
+
+    if (!daVez) {
+        faixa.innerHTML = `${rotulo ? `<div class="escolha-topo">${rotulo}</div>` : ''}<div class="separar-prontas">${ordem.map(id => {
+            const item = itemDe(pageIdx, id) || {};
+            return `<span class="separar-pronta">${escapeHtml(String(t(item.frase) || ''))}</span>`;
+        }).join('')}</div>`;
+        faixa.classList.add('separar-fim');
+        return;
+    }
+    faixa.classList.remove('separar-fim');
+
+    const item = itemDe(pageIdx, daVez);
+    const { letras, posicoes, limites } = Texto.posicoesDoSeparar(item, t);
+    const espacos = st.espacos instanceof Set ? st.espacos : (st.espacos = new Set());
+    const passos = ordem.map((id, k) => {
+        const estado = st.usados.has(id) ? 'pedido-servido' : id === daVez ? 'pedido-agora' : 'pedido-depois';
+        return `<span class="escolha-passo ${estado}">${k + 1}</span>`;
+    }).join('');
+    const pista = Texto.pistaDoSeparar(item, t, lang);
+    const dicaAtiva = ((st.erros || {})[daVez] || 0) >= 2;
+    const proximaCerta = dicaAtiva ? posicoes.find(p => !espacos.has(p)) : null;
+
+    // Agrupa letras contíguas entre espaços abertos: a tira só quebra linha em espaço já aberto
+    const cortes = [0, ...Array.from(espacos).filter(p => p > 0 && p < letras.length).sort((a, b) => a - b), letras.length];
+    const blocosHtml = [];
+    for (let b = 0; b < cortes.length - 1; b++) {
+        const ini = cortes[b];
+        const fim = cortes[b + 1];
+        const palavraInteira = limites.some(w => w.ini === ini && w.fim === fim && palavraFechadaNoSeparar(w, espacos, letras.length));
+        const letrasHtml = [];
+        for (let k = ini; k < fim; k++) {
+            const pos = k + 1;
+            const letra = letras[k];
+            const ehUltima = k === letras.length - 1;
+            const jaAberta = espacos.has(pos);
+            if (ehUltima || jaAberta) {
+                letrasHtml.push(`<span class="separar-letra separar-letra-fixa${jaAberta ? ' letra-aberta' : ''}" aria-hidden="true">${escapeHtml(letra)}</span>`);
+            } else {
+                const brilha = proximaCerta === pos ? ' opcao-dica' : '';
+                letrasHtml.push(`<button type="button" class="separar-letra${brilha}" data-separar-page="${pageIdx}" data-separar-id="${escapeHtml(item.id)}" data-separar-pos="${pos}" role="button" aria-label="${escapeHtml(ui('letraSeparar', letra))}">${escapeHtml(letra)}</button>`);
+            }
+        }
+        blocosHtml.push(`<span class="separar-bloco${palavraInteira ? ' bloco-fechado' : ''}">${letrasHtml.join('')}</span>`);
+        if (b < cortes.length - 2) {
+            blocosHtml.push('<span class="separar-espaco" aria-hidden="true"></span>');
+        }
+    }
+    const denso = letras.length >= 16 ? ' tira-densa' : '';
+    faixa.innerHTML = `<div class="escolha-topo">${rotulo}<span class="escolha-passos" aria-hidden="true">${passos}</span></div>
+        <div class="escolha-linha separar-linha">
+            <button type="button" class="btn-ouvir-pista" data-ouvir-comando="${escapeHtml(pista)}" aria-label="${escapeHtml(ui('ouvirInstrucao'))}" title="${escapeHtml(ui('ouvirInstrucao'))}">
+                <i class="ph-fill ph-speaker-high pointer-events-none" aria-hidden="true"></i>
+            </button>
+            <div class="separar-tira${denso}" data-total="${letras.length}">${blocosHtml.join('')}</div>
+        </div>`;
+}
+
+function handleSeparar(pageIdx, btn, ev) {
+    if (sceneBusy[pageIdx]) return;
+    const c = cartoesDe(pageIdx);
+    const st = pageState[pageIdx];
+    if (!c || c.tipo !== 'separar' || !st || st.encaixando) return;
+    const ordem = Texto.ordemDoSeparar(c);
+    const id = ordem[st.usados.size];
+    if (!id || btn.dataset.separarId !== id) return;
+    const item = itemDe(pageIdx, id);
+    const pos = Number(btn.dataset.separarPos);
+    if (!item || !pos) return;
+    const { letras, posicoes, limites } = Texto.posicoesDoSeparar(item, t);
+    const espacos = st.espacos instanceof Set ? st.espacos : (st.espacos = new Set());
+    if (espacos.has(pos)) return;
+    const lang = IDIOMAS[idioma].lang;
+    st.erros = st.erros || {};
+
+    if (!posicoes.includes(pos)) {
+        st.erros[id] = (st.erros[id] || 0) + 1;
+        playSound('hint');
+        nudge(btn);
+        btn.classList.remove('letra-errada');
+        void btn.offsetWidth;
+        btn.classList.add('letra-errada');
+        setTimeout(() => btn.classList.remove('letra-errada'), 1100);
+        if (st.erros[id] >= 2) {
+            const proximaCerta = posicoes.find(p => !espacos.has(p));
+            const alvo = proximaCerta && document.querySelector(`#separar-${pageIdx} .separar-letra[data-separar-pos="${proximaCerta}"]`);
+            if (alvo) alvo.classList.add('opcao-dica');
+        }
+        falar(Texto.dicaDoSeparar(item, pos, t, lang));
+        return;
+    }
+
+    // Acerto: abre o espaço!
+    const fechadasAntes = new Set(limites.filter(w => palavraFechadaNoSeparar(w, espacos, letras.length)).map(w => w.ini));
+    espacos.add(pos);
+    const coords = getEventCoords(ev);
+    if (coords) spawnSparkles(coords.x, coords.y, item.emoji || '✨');
+    const novasFechadas = limites.filter(w => !fechadasAntes.has(w.ini) && palavraFechadaNoSeparar(w, espacos, letras.length));
+    const rodadaPronta = posicoes.every(p => espacos.has(p));
+
+    if (!rodadaPronta) {
+        playSound('wordPop');
+        mostrarSeparar(pageIdx);
+        if (novasFechadas.length === 1) {
+            falarPalavraSeparada(novasFechadas[0].texto, lang);
+        } else if (novasFechadas.length > 1) {
+            falar(novasFechadas.map(w => w.texto.toLocaleLowerCase(lang)).join(', '));
+        }
+        return;
+    }
+
+    // Todos os espaços da faixa foram abertos! Mostra a frase separada e acesa antes de trocar a rodada
+    st.encaixando = true;
+    mostrarSeparar(pageIdx);
+    st.usados.add(id);
+    st.ultimo = id;
+    const fala = falar(Texto.acertoDoSeparar(item, t, lang));
+    lensImaginationState[pageIdx] = false;
+    const terminou = st.usados.size === ordem.length;
+    if (terminou) {
+        st.completo = true;
+        setTimeout(() => playSound('fanfare'), 600);
+        renderScene(pageIdx).then(() => inviteImagination(pageIdx));
+    } else {
+        playSound('wordPop');
+        renderScene(pageIdx);
+    }
+    const inicio = performance.now();
+    let seguiu = false;
+    const seguir = () => {
+        if (seguiu) return;
+        seguiu = true;
+        const espera = Math.max(0, 1600 - (performance.now() - inicio)) + PAUSA_SEPARAR;
+        setTimeout(() => {
+            if (pageState[pageIdx] !== st) return;
+            st.espacos = new Set();
+            st.encaixando = false;
+            mostrarSeparar(pageIdx);
+            const nova = ordem[st.usados.size];
+            if (!terminou && nova && currentPage === pageIdx && !isReadingPage && !(narracaoCena && narracaoCena.pagina === pageIdx)) {
+                falar(Texto.pistaDoSeparar(itemDe(pageIdx, nova), t, lang));
+            }
+        }, espera);
+    };
+    Promise.resolve(fala).then(seguir, seguir);
+    setTimeout(seguir, ESPERA_MAX_SEPARAR);
 }
 
 /* =====================================================================
@@ -3902,7 +4101,7 @@ function initViradaPeloDedo() {
     function comecar(x, y, alvo) {
         g = null;
         // Arrastar um cartão até a cena não pode virar a página
-        if (bloqueado() || !alvo || !alvo.closest || alvo.closest('.draggable-card')) return;
+        if (bloqueado() || !alvo || !alvo.closest || alvo.closest('.draggable-card, .separar-letra')) return;
         g = { x0: x, y0: y, estado: 'possivel', lim: limitesDeRolagem(alvo), amostras: [], p: 0, desloc: 0 };
     }
 
@@ -4063,6 +4262,7 @@ function reiniciarPagina(i, opcoes = {}) {
     if (c && c.tipo === 'completar') mostrarCompletar(i);
     if (c && c.tipo === 'escolha') mostrarEscolha(i);
     if (c && c.tipo === 'silabas') mostrarSilabas(i);
+    if (c && c.tipo === 'separar') mostrarSeparar(i);
     const cenaR = cenaDe(i);
     if (cenaR && typeof cenaR.aoReiniciar === 'function') cenaR.aoReiniciar(apiDaPagina(i));   // ex.: a flecha volta para o arco
     renderScene(i);
@@ -4217,6 +4417,7 @@ function traduzirCartoes(i) {
     if (c.tipo === 'completar') { mostrarCompletar(i); return; }
     if (c.tipo === 'escolha') { mostrarEscolha(i); return; }
     if (c.tipo === 'silabas') { mostrarSilabas(i); return; }
+    if (c.tipo === 'separar') { mostrarSeparar(i); return; }
     const ids = Array.from(area.querySelectorAll('.draggable-card')).map(card => card.dataset.id).sort().join('|');
     if (ids !== c.itens.map(item => item.id).sort().join('|')) {
         pageState[i] = { usados: new Set(), ultimo: null };
@@ -4588,6 +4789,11 @@ function alternarModoDesafio() {
    ===================================================================== */
 function initEventos() {
     document.addEventListener('click', (e) => {
+        const btnSeparar = e.target.closest('.separar-letra[data-separar-pos]');
+        if (btnSeparar) {
+            handleSeparar(Number(btnSeparar.dataset.separarPage), btnSeparar, e);
+            return;
+        }
         const btnComando = e.target.closest('[data-ouvir-comando]');
         if (btnComando) {
             falar(btnComando.dataset.ouvirComando);
@@ -4795,6 +5001,7 @@ function iniciarLivro() {
         if (c && c.tipo === 'completar') mostrarCompletar(i);
         if (c && c.tipo === 'escolha') mostrarEscolha(i);
         if (c && c.tipo === 'silabas') mostrarSilabas(i);
+    if (c && c.tipo === 'separar') mostrarSeparar(i);
         renderCamadas(i);
         atualizarTrava(i);
         if (lensImaginationState[i]) updateLensUI(i, sceneFor(i).badge);   // página que abre na Imaginação

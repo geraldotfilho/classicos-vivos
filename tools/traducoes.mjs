@@ -53,7 +53,7 @@ function textosDoLivro(livro, fonte) {
         (c.falas || []).forEach(f => add(f, onde('fala da voz a cada toque no cartão')));
         add(c.faixaVazia, onde('faixa onde as palavras são escritas'));
         add(c.rotulo, onde('rótulo da faixa do pedido'));
-        if (c.tipo !== 'ordem' && c.tipo !== 'pedido' && c.tipo !== 'completar' && c.tipo !== 'escolha') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
+        if (c.tipo !== 'ordem' && c.tipo !== 'pedido' && c.tipo !== 'completar' && c.tipo !== 'escolha' && c.tipo !== 'silabas' && c.tipo !== 'separar') (c.itens || []).forEach(item => add(item.palavra, onde('cartão (MAIÚSCULAS, curto)')));
         (cena.hotspots || []).forEach(h => add(h.titulo || h.palavra, onde('dica ao passar o dedo na cena')));
     });
     // Legendas escritas dentro de funções (realCena): `legenda: '...'`
@@ -88,7 +88,9 @@ function exportar() {
             // Completar a letra: cada idioma tem as suas palavras, a letra que falta, as distratoras e as dicas
             if (c.tipo === 'completar') p.cartoes = { tipo: 'completar', ordem: c.ordem, itens: c.itens.map(({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas }) => ({ id, palavra, silabas, falta, posicao, emoji, figura, opcoes, dicas })) };
             // Escolha guiada: a frase/pergunta, as opções (palavras ou frases que diferem por pouco) e as dicas mudam com o idioma
-            if (c.tipo === 'escolha') p.cartoes = { tipo: 'escolha', ordem: c.ordem, itens: c.itens.map(({ id, frase, opcoes, rima, pista, fala, emoji }) => ({ id, frase, opcoes, rima, pista, fala, emoji })) };
+            if (c.tipo === 'escolha') p.cartoes = { tipo: 'escolha', ordem: c.ordem, itens: c.itens.map(({ id, frase, opcoes, rima, inicio, pista, fala, emoji }) => ({ id, frase, opcoes, rima, inicio, pista, fala, emoji })) };
+            // Separar palavras: cada idioma traz a sua frase com espaços e as suas dicas
+            if (c.tipo === 'separar') p.cartoes = { tipo: 'separar', ordem: c.ordem, itens: c.itens.map(({ id, frase, pista, fala, dicas, emoji }) => ({ id, frase, pista, fala, dicas, emoji })) };
             return p;
         });
         const destino = `docs/traducao/fonte-${pasta}-parte-${livro.parte}.json`;
@@ -168,6 +170,14 @@ function conferir() {
                         const certas = Texto.opcoesDaEscolha(item).filter(o => o.certa).length;
                         if (certas !== 1) erro(`${onde}: a rodada "${item.id}" precisa de exatamente uma opção \`certa\` (tem ${certas})`);
                         if (item.rima && !Texto.opcoesDaEscolha(item).some(o => o.certa && o.texto.toLocaleUpperCase().endsWith(String(item.rima).toLocaleUpperCase()))) aviso(`${onde}: a opção certa de "${item.id}" não termina com a rima "${item.rima}"`);
+                        if (item.inicio && !Texto.opcoesDaEscolha(item).some(o => o.certa && o.texto.toLocaleUpperCase().startsWith(String(item.inicio).toLocaleUpperCase()))) aviso(`${onde}: a opção certa de "${item.id}" não começa com "${item.inicio}"`);
+                    });
+                }
+                if (c.tipo === 'separar') {
+                    const tc = p.cartoes || {};
+                    if (!tc.itens) erro(`${onde}: separar palavras precisa de \`cartoes: { itens }\` no idioma (frase com espaços e dicas)`);
+                    else tc.itens.forEach(item => {
+                        if (!/\s/.test(String(item.frase || '').trim())) erro(`${onde}: a frase de "${item.id}" em \`separar\` precisa de ao menos um espaço`);
                     });
                 }
                 if (c.tipo === 'pedido') {

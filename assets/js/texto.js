@@ -204,6 +204,19 @@
                 distratorasDasSilabas(x, t).forEach(d => add('dica', d.dica ? t(d.dica) : dicaDistratoraSilabas(x, d.texto, t, lang)));
                 if (x.dicaOrdem) add('dica', t(x.dicaOrdem));
             });
+        } else if (c.tipo === 'separar') {
+            // Separar palavras grudadas: pista da rodada, acerto e cada dica (própria ou padrão)
+            ordemDoSeparar(c).forEach(id => {
+                const x = item(id);
+                if (!x.frase) return;
+                add('pista', pistaDoSeparar(x, t, lang));
+                add('acerto', acertoDoSeparar(x, t, lang));
+                const { letras, posicoes } = posicoesDoSeparar(x, t);
+                const certas = new Set(posicoes);
+                for (let k = 1; k < letras.length; k++) {
+                    if (!certas.has(k)) add('dica', dicaDoSeparar(x, k, t, lang));
+                }
+            });
         }
         return falas;
     }
@@ -361,6 +374,59 @@
         return (d && d.dica) ? t(d.dica) : DICA_DIST_SILABAS[String(lang || 'pt').slice(0, 2)] || DICA_DIST_SILABAS.pt;
     }
 
+    /* ---- Separar palavras grudadas (tipo 'separar', EF01LP12) ----
+       Cada item é uma rodada: { id, frase: 'É DAR A MÃO', pista?, fala?, dicas?: { [letrasAntes]: '...' }, emoji? }.
+       A frase vem pronta, com espaços; o motor tira os espaços para mostrar a tira grudada e calcula as posições certas. */
+    const ordemDoSeparar = (c) => c.ordem || (c.itens || []).map(x => x.id);
+
+    function posicoesDoSeparar(item, t) {
+        const frase = String(t(item.frase) || '').normalize('NFC').trim();
+        const palavras = frase ? frase.split(/\s+/) : [];
+        const letras = [];
+        const posicoes = [];
+        const limites = [];
+        palavras.forEach((p, idx) => {
+            const l = letrasDe(p);
+            const ini = letras.length;
+            letras.push(...l);
+            const fim = letras.length;
+            limites.push({ ini, fim, texto: p });
+            if (idx < palavras.length - 1) posicoes.push(fim);
+        });
+        return { frase, palavras, letras, posicoes, limites };
+    }
+
+    function pistaDoSeparar(item, t, lang) {
+        if (item.pista) return t(item.pista);
+        const { palavras } = posicoesDoSeparar(item, t);
+        return falaNatural(palavras.join('... '), lang);
+    }
+
+    function acertoDoSeparar(item, t, lang) {
+        if (item.fala) return t(item.fala);
+        return falaNatural(String(t(item.frase) || ''), lang);
+    }
+
+    const DICA_SEPARAR = {
+        pt: (pedaco, pausada) => `Assim a palavra fica cortada: ${pedaco}... Escute de novo, devagarinho: ${pausada}.`,
+        en: (pedaco, pausada) => `That cuts the word in half: ${pedaco}... Listen again, slowly: ${pausada}.`,
+        fr: (pedaco, pausada) => `Comme ça le mot est coupé : ${pedaco}... Écoute encore, doucement : ${pausada}.`,
+        es: (pedaco, pausada) => `Así la palabra queda cortada: ${pedaco}... Escucha otra vez, despacito: ${pausada}.`
+    };
+    function dicaDoSeparar(item, letrasAntes, t, lang) {
+        const k = Number(letrasAntes);
+        const propria = item.dicas && (item.dicas[k] || item.dicas[String(k)]);
+        if (propria) return t(propria);
+        const { letras, palavras, limites } = posicoesDoSeparar(item, t);
+        const alvo = limites.find(w => k > w.ini && k < w.fim);
+        const pedaco = alvo
+            ? letras.slice(alvo.ini, k).join('').toLocaleLowerCase(lang || 'pt-BR')
+            : letras.slice(Math.max(0, k - 2), k).join('').toLocaleLowerCase(lang || 'pt-BR');
+        const pausada = palavras.map(p => p.toLocaleLowerCase(lang || 'pt-BR')).join('... ');
+        const molde = DICA_SEPARAR[String(lang || 'pt').slice(0, 2)] || DICA_SEPARAR.pt;
+        return molde(pedaco, pausada);
+    }
+
     /* Nome da letra isolada (a voz do aparelho lê "h" sozinho de qualquer jeito, e o "a" do inglês como artigo) */
     const NOMES_LETRAS = {
         pt: 'á bê cê dê é efe gê agá i jota cá ele eme ene ó pê quê erre esse tê u vê dáblio xis ípsilon zê',
@@ -379,7 +445,8 @@
     const api = { segmentarTexto, frasesDaPagina, paginaParaHtml, falasDaPagina, tituloDaPagina, falaDaFrase, textoDaFrase, falaSilabica, prepararFala, slug, escapeHtml, falasDaAtividade, cartoesSaoLetras, nomeDaLetra,
         ordemDoCompletar, lacunaDoCompletar, opcoesDoCompletar, letraCerta, silabasDoCompletar, falaDaPalavraCompleta, palavrasDoCompletar, dicaDoCompletar,
         ordemDaEscolha, opcoesDaEscolha, opcaoCerta, fraseCompleta, pistaDaEscolha, acertoDaEscolha, dicaDaEscolha,
-        ordemDasSilabas, partesDasSilabas, distratorasDasSilabas, opcoesDasSilabas, pistaDasSilabas, acertoDasSilabas, dicaOrdemDasSilabas, dicaDistratoraSilabas };
+        ordemDasSilabas, partesDasSilabas, distratorasDasSilabas, opcoesDasSilabas, pistaDasSilabas, acertoDasSilabas, dicaOrdemDasSilabas, dicaDistratoraSilabas,
+        ordemDoSeparar, posicoesDoSeparar, pistaDoSeparar, acertoDoSeparar, dicaDoSeparar };
     if (typeof module === 'object' && module.exports) module.exports = api;
     else raiz.Texto = api;
 })(typeof window !== 'undefined' ? window : globalThis);

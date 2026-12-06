@@ -27,10 +27,10 @@
     },
     {
       "indice": 3,
-      "hash": "6e0627c2cb",
+      "hash": "65c6c910ba",
       "capitulo": "🍞 Capítulo 62 • Quem Acorda Antes do Rei",
       "titulo": "Uma Canção Entre as Panelas",
-      "texto": "O palácio acordava antes do sol. Seu Dito, o padeiro, sabia a hora do {{PÃO|PÃO|🍞}} pelo cheiro do forno. Na {{COZINHA|CO • ZI • NHA|🍳}}, Dona Celeste e sua turma mexiam os caldeirões. Tonho dobrava capas em sete pregas, Lu conhecia cada {{CAVALO|CA • VA • LO|🐴}} pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno. Todos vindos das aldeias.\n\nSem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia! Para espantar o sono sem acordar ninguém, a cozinha brincava de guardar cada coisa num lugar que começa com o mesmo som. O café na caneca: ca, ca! Ainda faltava arrumar a banana e o bolo.\n\nSeu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\" Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum. Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.\n\nA Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir. Lá em cima, o rei roncava nas almofadas: rrronc! No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.",
+      "texto": "O palácio acordava antes do sol. Seu Dito, o padeiro, sabia a hora do {{PÃO|PÃO|🍞}} pelo cheiro do forno. Na {{COZINHA|CO • ZI • NHA|🍳}}, Dona Celeste e sua turma mexiam os caldeirões. Tonho dobrava capas em sete pregas, Lu conhecia cada {{CAVALO|CA • VA • LO|🐴}} pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno. Todos vindos das aldeias.\n\nSem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia! Para espantar o sono da madrugada, a cozinha fervia: tinha café fresquinho, bananas maduras e bolo quentinho saindo do forno.\n\nSeu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\" Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum. Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.\n\nA Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir. Lá em cima, o rei roncava nas almofadas: rrronc! No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.",
       "cartoes": {
         "tipo": "escolha",
         "itens": [
@@ -51,6 +51,7 @@
                 "dica": "Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!"
               }
             ],
+            "inicio": "CA",
             "pista": "Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?",
             "fala": "O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!",
             "emoji": "☕"
@@ -72,6 +73,7 @@
                 "certa": true
               }
             ],
+            "inicio": "BA",
             "pista": "Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?",
             "fala": "A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!",
             "emoji": "🍌"
@@ -93,6 +95,7 @@
                 "dica": "Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!"
               }
             ],
+            "inicio": "BO",
             "pista": "E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?",
             "fala": "O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!",
             "emoji": "🍰"
@@ -109,17 +112,17 @@
     },
     {
       "indice": 5,
-      "hash": "b042bb20b2",
+      "hash": "f78a0187a1",
       "capitulo": "🧀 Capítulo 64 • O Guarda do Portão",
       "titulo": "Um queijo embrulhado e uma verdade inteira",
-      "texto": "Era dia de folga de Davi, o guarda que tinha barrado Mariana no portão. Ele esperava na pracinha ao pé da colina. Lá vinha a mãe dele, Dona Nina, que era gente da vila, e das boas. Trazia a trança grisalha, um xale nos ombros, um {{QUEIJO|QUEI • JO|🧀}} embrulhado e um pano verde no braço.\n\nSentaram num banco de pedra, e ela contou, devagarinho: — Eu estava no torneio, filho. Vi o Xerife mandar fincar a barreira. Vi Robin acertar mesmo assim! E ouvi o Xerife gritar: a flecha do rei! Se era do rei, quem pegou sem avisar foi ele. E você fecha o portão para quem quer contar isso ao rei?\n\nDavi ficou vermelho feito {{TOMATE|TO • MA • TE|🍅}}: — São ordens do Xerife, mãe! Dona Nina não brigou. Pôs o queijo na mão dele, fechou os dedos do filho por cima e disse, mansinha: — Ordem não muda o que meus olhos viram, filho.\n\nÀ noite, Davi voltou a ser {{GUARDA|GUAR • DA|💂}} do portão, de lança na mão. Lá de baixo, da vila, subia o canto: esperançar, esperançar! Davi ficou firme, olhando o portão fechado. Só que, no bolso, os dedos dele apertavam o paninho do queijo da mãe."
+      "texto": "Era dia de folga de Davi, o guarda que barrou Mariana no portão. Ele esperava na pracinha ao pé da colina quando viu a mãe chegar. Dona Nina era gente da vila, e das boas: trazia a trança grisalha, o xale nos ombros, um {{QUEIJO|QUEI • JO|🧀}} embrulhado e um pano verde no braço.\n\nSentaram num banco de pedra, e ela contou, devagarinho: — Eu estava no torneio, filho. Vi o Xerife mandar fincar a barreira. Vi Robin acertar mesmo assim! Ouvi o Xerife gritar que a flecha era do rei. Se era do rei, quem pegou sem avisar foi ele. E você barra quem quer contar isso ao rei?\n\nDavi ficou vermelho feito {{TOMATE|TO • MA • TE|🍅}}: — Mas são ordens do Xerife, mãe! Foi ideia dele trancar tudo! Dona Nina não brigou. Pôs o queijo na mão do filho e fechou os dedos dele por cima, mansinha.\n\n— Filho, fazer uma coisa injusta só porque alguém mandou, ou porque alguém deu a ideia, não tira a responsabilidade de quem faz. Se o Xerife manda fechar a porta para a verdade, a mão que tranca o portão ainda é a sua. Quem faz também escolhe, Davi.\n\nÀ noite, Davi voltou a ser {{GUARDA|GUAR • DA|💂}} do portão, de lança numa mão. Lá de baixo, da vila, subia o canto: \"Esperançar, esperançar!\" Davi ficou quieto, olhando o portão fechado. No bolso, a outra mão apertava o paninho do queijo da mãe."
     },
     {
       "indice": 6,
-      "hash": "f4a5c46a07",
+      "hash": "31046c4d52",
       "capitulo": "🔎 Capítulo 65 • As Testemunhas",
       "titulo": "Um nome depois do outro na lista",
-      "texto": "Mariana pegou papel e pena. Com Dona Rosa, bateu à porta de Mestra Helena, a ourives, que trabalha com ouro. Ela girou a chave do {{COFRE|CO • FRE|🔐}}: créc! Lá dentro, brilhava a Flecha de Ouro. — Fui eu que assinei aquele recibo! Mariana escreveu o primeiro nome da lista.\n\nDepois, por recado de Dona Rosa, vieram os dois guardas da {{FITA|FI • TA|🎀}}, de pano verde escondido no bolso. Riram de si mesmos: — Ficamos enrolados feito pacote de presente! Só faltou o laço! Então baixaram a voz, de orelhas vermelhas: — Fomos nós que carregamos a barreira, por ordem do Xerife. Queremos consertar isso! Mariana anotou mais dois nomes.\n\nPor último, acharam o juiz do torneio: baixinho, de túnica marrom, com o {{TAMBOR|TAM • BOR|🥁}} debaixo do braço. Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio. Eu vi! Mariana anotou o nome dele, com letra redondinha.\n\nCada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto! O juiz bateu o tambor para carimbar a promessa: tum, tum, tum. À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro nomes no papel.",
+      "texto": "Os papéis precisavam de testemunhas: pessoas que viram tudo com os próprios olhos e podem contar a verdade ao rei. Com papel e pena, Mariana e Dona Rosa foram atrás delas. Primeiro, Mestra Helena girou a chave do {{COFRE|CO • FRE|🔐}}: créc! Lá dentro, brilhava a Flecha de Ouro. — Fui eu que assinei aquele recibo! Mariana anotou o primeiro nome.\n\nDepois, por recado de Dona Rosa, vieram os dois guardas da {{FITA|FI • TA|🎀}}, de pano verde no bolso. Riram sem jeito: — Ficamos enrolados feito pacote de presente! Então baixaram a voz, de orelhas vermelhas: — Carregamos a barreira por ordem do Xerife. Queremos consertar isso! Mariana anotou mais dois nomes.\n\nPor último, acharam o juiz do torneio, de {{TAMBOR|TAM • BOR|🥁}} debaixo do braço. Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio. Eu vi! Mariana escreveu o nome dele com letra redondinha.\n\nCada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto! O juiz bateu o tambor: tum, tum, tum. À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro testemunhas no papel.",
       "cartoes": {
         "tipo": "completar",
         "ordem": [
@@ -184,17 +187,17 @@
     },
     {
       "indice": 7,
-      "hash": "8882bfa660",
+      "hash": "83559facc7",
       "capitulo": "🎶 Capítulo 66 • O Preso da Gaita",
       "titulo": "Na cela, o medo não cresce",
-      "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda da cadeia, com o café numa bandeja. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando trocou um sorriso. Robin piscou para Grilo: era Mariana, só podia ser! Cauã cantarolou baixinho, e Seu Juca foi atrás com a gaita."
+      "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e ali mesmo os dois inventaram uma canção!"
     },
     {
       "indice": 8,
-      "hash": "3a0b8e0b04",
+      "hash": "8b7049c6d1",
       "capitulo": "🧂 Capítulo 67 • A Verdade Corre Pelos Corredores",
       "titulo": "Sal no café e cartazes de cabeça para baixo",
-      "texto": "O refrão corria pelos corredores do palácio, da cozinha à lavanderia, do estábulo à sala dos guardas. O mordomo do Xerife andava magoado: levou a culpa da gaveta vazia e da despensa raspada. Cochichou para Dona Celeste: — O próprio Xerife me contou! Ele pegou a flecha do rei escondido e perdeu, mesmo com a barreira!\n\nDaí em diante, o Xerife passou a receber recados do jeito do povo. De manhã, o {{CAFÉ|CA • FÉ|☕}} dele chegou com sal no lugar do açúcar. Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara! O café do rei e da Rainha chegou normal, docinho. Depois, a {{CAPA|CA • PA|🧥}} roxa voltou da lavanderia com cheirinho de cavalo molhado.\n\nNa rua, cada {{CARTAZ|CAR • TAZ|🪧}} de Procura-se Mariana apareceu pregado de cabeça para baixo. A ronda marchava tão devagar que um caracol passou na frente!\n\nO Xerife ficou roxo feito a capa: — Quem foi que fez isso? Ninguém mentiu. Uns deram de ombros, outros cantarolaram. Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova? O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!",
+      "texto": "O refrão e a verdade da flecha já corriam de boca em boca pelos corredores do palácio, da cozinha ao estábulo. Ninguém ali levava mais a sério as ordens injustas do Xerife: ele estava perdendo o apoio e a moral dentro da própria casa. Então, um a um, começaram a pregar peças nele do jeito do povo.\n\nLogo de manhã, o {{CAFÉ|CA • FÉ|☕}} dele chegou com sal no lugar do açúcar. Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara! O café do rei e da Rainha chegou normal, docinho. Depois, a {{CAPA|CA • PA|🧥}} roxa voltou da lavanderia com cheirinho de cavalo molhado.\n\nNa rua, cada {{CARTAZ|CAR • TAZ|🪧}} de Procura-se Mariana apareceu pregado de cabeça para baixo. A ronda marchava tão devagar que um caracol passou na frente!\n\nO Xerife ficou roxo feito a capa: — Quem foi que fez isso? Ninguém mentiu. Uns deram de ombros, outros cantarolaram. Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova? O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!",
       "cartoes": {
         "tipo": "ordem",
         "ordem": [
@@ -231,10 +234,10 @@
     },
     {
       "indice": 9,
-      "hash": "2b65b4022f",
+      "hash": "dd88462ba5",
       "capitulo": "👂 Capítulo 68 • A Rainha Escuta",
       "titulo": "Papel na mão, dúvida que vira certeza",
-      "texto": "A Rainha Leonor tinha um costume que o rei não tinha: ela sabia {{OUVIR|OU • VIR|👂}}. Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic. Na cozinha, ouviu o próprio mordomo, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.\n\nDepois veio Tainá, a guarda séria e justa. Tirou do bolso um papel dobradinho: o {{RECIBO|RE • CI • BO|🧾}} do imposto do pai, que planta na roça. — Majestade, o imposto do meu pai é dobrado. Está escrito aqui! A Rainha leu uma vez, leu outra vez, devagarinho. Não era conversa de feira: era papel assinado e gente que ouviu. A dúvida grande virou certeza: o Xerife andava enganando o rei.\n\nA Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo. — Ricardo, preciso falar do Xerife! O rei nem levantou os olhos: — Depois da festa, querida. Os bolinhos, como sempre, ganharam.\n\nEntão a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando."
+      "texto": "A Rainha Leonor tinha um costume que o rei não tinha: ela sabia {{OUVIR|OU • VIR|👂}}. Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic. Na cozinha, ouviu o próprio mordomo do Xerife, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.\n\nDepois veio Tainá, a guarda séria e justa. Tirou do bolso um papel dobradinho: o {{RECIBO|RE • CI • BO|🧾}} do imposto do pai, que planta na roça. — Majestade, o imposto do meu pai é dobrado. Está escrito aqui! A Rainha leu uma vez, leu outra vez, devagarinho. Não era conversa de feira: era papel assinado e gente que ouviu. A dúvida grande virou certeza: o Xerife andava enganando o rei.\n\nA Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo. — Ricardo, preciso falar do Xerife! O rei nem levantou os olhos: — Depois da festa, querida. Os bolinhos, como sempre, ganharam.\n\nEntão a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando."
     },
     {
       "indice": 10,
@@ -245,10 +248,43 @@
     },
     {
       "indice": 11,
-      "hash": "fdf0472134",
+      "hash": "c69b9d35aa",
       "capitulo": "🏮 Capítulo 70 • Lanternas na Estrada",
       "titulo": "Um rio de luzes rumo à colina",
-      "texto": "À noite, o povo das aldeias se juntou na estrada, cada um com sua {{LANTERNA|LAN • TER • NA|🏮}} e um pano verde no braço. Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz do torneio e os dois guardas da fita. Atrás vinham famílias inteiras: avós de bengala, mães, pais, crianças no colo e nos ombros.\n\nA fila de luzinhas serpenteava pela estrada feito um rio de vaga-lumes, rumo à colina do palácio. Ninguém levava arma: só lanternas e cestos de pão quentinho. As {{CRIANÇAS|CRI • AN • ÇAS|🧒}} carregavam duas faixas com versos do refrão, pintadas tão às pressas que as letras saíram grudadas!\n\nA estrada passava ao pé da colina da cadeia. Pela janelinha da cela, o bando viu as luzinhas lá embaixo. — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno. Robin apertou a grade, de olhos brilhando. Cauã, sem o alaúde, sorriu de coração cheio: a canção tinha virado estrada!\n\nDo lado de fora da cadeia, o guarda Bastião reconheceu a própria {{FAMÍLIA|FA • MÍ • LIA|👨‍👩‍👧‍👦}} na multidão: a mulher e os dois filhos, de lanterna no alto. Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!"
+      "texto": "À noite, o povo das aldeias se juntou na estrada, cada um de {{LANTERNA|LAN • TER • NA|🏮}} e pano verde no braço. Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz e os guardas da fita. Atrás vinham famílias inteiras: avós, mães, pais e crianças nos ombros.\n\nA fila de luzinhas serpenteava pela estrada feito rio de vaga-lumes, rumo à colina. Ninguém ia querendo violência nem briga: levavam só lanternas, pão quentinho e a vontade firme de serem ouvidos e respeitados, como mereciam. As {{CRIANÇAS|CRI • AN • ÇAS|🧒}} levavam duas faixas do refrão, pintadas às pressas, com as letras todas grudadas!\n\nA estrada passava ao pé da cadeia. Pela janelinha da cela, o bando viu as luzinhas lá embaixo. — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno. Robin apertou a grade, de olhos brilhando. Cauã sorriu de coração cheio: a canção tinha virado estrada!\n\nDo lado de fora da cadeia, o guarda Bastião reconheceu a própria {{FAMÍLIA|FA • MÍ • LIA|👨‍👩‍👧‍👦}} na multidão: a mulher e os dois filhos, de lanterna no alto. Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!",
+      "cartoes": {
+        "tipo": "separar",
+        "itens": [
+          {
+            "id": "mao",
+            "frase": "É DAR A MÃO",
+            "pista": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+            "fala": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+            "dicas": {
+              "2": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+              "3": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+              "6": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+              "7": "Mão é uma palavra inteirinha, não se separa! Escute: mão."
+            },
+            "emoji": "🤝"
+          },
+          {
+            "id": "mar",
+            "frase": "JUNTOS TEMOS FORÇA DE MAR",
+            "pista": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+            "fala": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+            "dicas": {
+              "3": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+              "8": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+              "14": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+              "17": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+              "19": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+              "20": "Mar é uma palavra só, curtinha: m, a, r, mar!"
+            },
+            "emoji": "🌊"
+          }
+        ]
+      }
     },
     {
       "indice": 12,
@@ -368,7 +404,7 @@
       ]
     },
     {
-      "texto": "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e conta dos panos verdes lá fora",
+      "texto": "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e Cauã improvisa uma canção alegre",
       "onde": [
         "página 7: descrição da ilustração (leitor de tela)"
       ]
@@ -428,15 +464,27 @@
       ]
     },
     {
-      "texto": "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas pintadas, e da janelinha da cela o bando vê as luzes passando",
+      "texto": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+      "onde": [
+        "página 11: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas verdes, e da janelinha da cela o bando vê as luzes passando",
       "onde": [
         "página 11: descrição da ilustração (leitor de tela)"
       ]
     },
     {
-      "texto": "🏮 Lanternas na Estrada",
+      "texto": "🏮 As Aldeias se Juntam na Estrada",
       "onde": [
         "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🏮 As faixas das crianças:",
+      "onde": [
+        "página 11: rótulo da faixa do pedido"
       ]
     },
     {
