@@ -1,0 +1,155 @@
+{
+  "_sobre": "Quem fala cada trecho das frases com fala de personagem (texto no formato do campo `fala`, sem mudar palavras). Frases fora daqui são da NARRADORA. Elenco em robin-hood/audio/narracao/elenco.json.",
+  "p2-s3": [
+    ["NARRADORA", "Dona Rosa abriu a porta com uma lamparina:"],
+    ["DONA_ROSA", "Mariana!"]
+  ],
+  "p2-s4": [
+    ["DONA_ROSA", "Entre, entre!"]
+  ],
+  "p2-s5": [
+    ["DONA_ROSA", "Nossa casa é de vocês, lembra?"]
+  ],
+  "p2-s8": [
+    ["NARRADORA", "Dona Rosa ergueu o seu recibo, o da dívida paga ao Barão:"],
+    ["DONA_ROSA", "Papel assinado salvou nossas terras!"]
+  ],
+  "p2-s9": [
+    ["NARRADORA", "E Mariana contou o plano:"],
+    ["MARIANA", "O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro!"]
+  ],
+  "p4-s7": [
+    ["FEIRANTE", "Vá chamar a aldeia de lá!"]
+  ],
+  "p5-s4": [
+    ["NARRADORA", "Sentaram num banco de pedra, e ela contou, devagarinho:"],
+    ["DONA_NINA", "Eu estava no torneio, filho."]
+  ],
+  "p5-s5": [
+    ["DONA_NINA", "Vi o Xerife mandar fincar a barreira."]
+  ],
+  "p5-s6": [
+    ["DONA_NINA", "Vi Robin acertar mesmo assim!"]
+  ],
+  "p5-s7": [
+    ["DONA_NINA", "Ouvi o Xerife gritar que a flecha era do rei."]
+  ],
+  "p5-s8": [
+    ["DONA_NINA", "Se era do rei, quem pegou sem avisar foi ele."]
+  ],
+  "p5-s9": [
+    ["DONA_NINA", "E você barra quem quer contar isso ao rei?"]
+  ],
+  "p5-s10": [
+    ["NARRADORA", "Davi ficou vermelho feito tomate:"],
+    ["DAVI", "Mas são ordens do Xerife, mãe!"]
+  ],
+  "p5-s11": [
+    ["DAVI", "Foi ideia dele trancar tudo!"]
+  ],
+  "p5-s14": [
+    ["DONA_NINA", "Filho, fazer uma coisa injusta só porque alguém mandou, ou porque alguém deu a ideia, não tira a responsabilidade de quem faz."]
+  ],
+  "p5-s15": [
+    ["DONA_NINA", "Se o Xerife manda fechar a porta para a verdade, a mão que tranca o portão ainda é a sua."]
+  ],
+  "p5-s16": [
+    ["DONA_NINA", "Quem faz também escolhe, Davi."]
+  ],
+  "p6-s5": [
+    ["MESTRA_HELENA", "Fui eu que assinei aquele recibo!"]
+  ],
+  "p6-s8": [
+    ["NARRADORA", "Riram sem jeito:"],
+    ["GUARDAS_FITA", "Ficamos enrolados feito pacote de presente!"]
+  ],
+  "p6-s9": [
+    ["NARRADORA", "Então baixaram a voz, de orelhas vermelhas:"],
+    ["GUARDAS_FITA", "Carregamos a barreira por ordem do Xerife."]
+  ],
+  "p6-s10": [
+    ["GUARDAS_FITA", "Queremos consertar isso!"]
+  ],
+  "p6-s13": [
+    ["NARRADORA", "Ele estufou o peito:"],
+    ["JUIZ", "Mesmo com a barreira, a flecha do viajante caiu no meio do meio."]
+  ],
+  "p6-s14": [
+    ["JUIZ", "Eu vi!"]
+  ],
+  "p6-s16": [
+    ["NARRADORA", "Cada um fez a mesma promessa:"],
+    ["VIZINHOS", "Quando o povo for ao palácio, eu vou junto!"]
+  ],
+  "p7-s4": [
+    ["NARRADORA", "Grilo, que já não aguentava de curiosidade, perguntou:"],
+    ["GRILO", "Seu Juca, por que o senhor está preso?"]
+  ],
+  "p7-s5": [
+    ["SEU_JUCA", "Sou cesteiro da feira, menino."]
+  ],
+  "p7-s6": [
+    ["SEU_JUCA", "Trançava cesto de palha tão grande que cabia pão para a família inteira!"]
+  ],
+  "p7-s7": [
+    ["SEU_JUCA", "Reclamei do imposto dobrado em voz alta."]
+  ],
+  "p7-s8": [
+    ["SEU_JUCA", "E me prenderam, sem julgamento, sem me deixar explicar nada."]
+  ],
+  "p7-s9": [
+    ["NARRADORA", "Ele piscou e soprou um fiozinho de música na gaita:"],
+    ["SEU_JUCA", "Eu toco para o medo não crescer."]
+  ],
+  "p7-s10": [
+    ["NARRADORA", "Mestre Tomé pousou a mão no ombro dele e falou firme:"],
+    ["MESTRE_TOME", "Reclamar de injustiça não é crime, Seu Juca."]
+  ],
+  "p7-s11": [
+    ["MESTRE_TOME", "Eu sei bem: já me prenderam por uma farinha que nem existia!"]
+  ],
+  "p7-s13": [
+    ["BASTIAO", "Lá fora, andam amarrando pano verde em tudo!"]
+  ],
+  "p7-s14": [
+    ["BASTIAO", "Até no rabo da vaca da vizinha!"]
+  ],
+  "p8-s10": [
+    ["NARRADORA", "O Xerife ficou roxo feito a capa:"],
+    ["XERIFE", "Quem foi que fez isso?"]
+  ],
+  "p8-s13": [
+    ["NARRADORA", "Dona Celeste pôs a colher de pau na cintura:"],
+    ["DONA_CELESTE", "O senhor não vive dizendo que não precisa de prova?"]
+  ],
+  "p9-s6": [
+    ["TAINA", "Majestade, o imposto do meu pai é dobrado."]
+  ],
+  "p9-s7": [
+    ["TAINA", "Está escrito aqui!"]
+  ],
+  "p9-s12": [
+    ["RAINHA", "Ricardo, preciso falar do Xerife!"]
+  ],
+  "p9-s13": [
+    ["NARRADORA", "O rei nem levantou os olhos:"],
+    ["REI_RICARDO", "Depois da festa, querida."]
+  ],
+  "p10-s3": [
+    ["XERIFE", "Majestade, assine este novo decreto!"]
+  ],
+  "p10-s4": [
+    ["XERIFE", "Proibido cantar Esperançar!"]
+  ],
+  "p10-s5": [
+    ["XERIFE", "Proibido pano verde!"]
+  ],
+  "p10-s17": [
+    ["MAE_PRACA", "Filho, cantar não é crime,"],
+    ["NARRADORA", "disse uma delas, ajeitando o capacete dele."]
+  ],
+  "p11-s9": [
+    ["GRILO", "Olhem, é o povo todo!"],
+    ["NARRADORA", "sussurrou Grilo, nos ombros de João Pequeno."]
+  ]
+}

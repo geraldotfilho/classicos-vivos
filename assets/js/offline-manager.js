@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '4036d887af1f';
+    const VERSAO_ATUAL = 'b991fc93ea39';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -718,6 +718,65 @@
         "./robin-hood/audio/cancoes/bonus-2-rainha.mp3",
         "./robin-hood/audio/cancoes/esperancar-p4.mp3",
         "./robin-hood/parte-4.html"
+    ],
+    "rh-5": [
+        "./assets/icones/icone-192.png",
+        "./assets/css/fonts.css",
+        "./assets/css/icons.css",
+        "./assets/css/livro.css",
+        "./assets/css/tailwind.css",
+        "./assets/fonts/fredoka-latin-400-normal.woff2",
+        "./assets/fonts/fredoka-latin-500-normal.woff2",
+        "./assets/fonts/fredoka-latin-600-normal.woff2",
+        "./assets/fonts/fredoka-latin-700-normal.woff2",
+        "./assets/fonts/nunito-latin-400-normal.woff2",
+        "./assets/fonts/nunito-latin-600-normal.woff2",
+        "./assets/fonts/nunito-latin-700-normal.woff2",
+        "./assets/fonts/nunito-latin-800-normal.woff2",
+        "./assets/fonts/nunito-latin-900-normal.woff2",
+        "./assets/icones/bandeiras/br.svg",
+        "./assets/icones/bandeiras/es.svg",
+        "./assets/icones/bandeiras/fr.svg",
+        "./assets/icones/bandeiras/gb.svg",
+        "./assets/js/acervo.js",
+        "./assets/js/colaboracao.js",
+        "./assets/js/i18n-site.js",
+        "./assets/js/livro.js",
+        "./assets/js/texto.js",
+        "./assets/js/desafios.js",
+        "./assets/css/desafios.css",
+        "./robin-hood/imagens/parte-5/p0-real.webp",
+        "./robin-hood/imagens/parte-5/p1-real.webp",
+        "./robin-hood/imagens/parte-5/p10-real.webp",
+        "./robin-hood/imagens/parte-5/p11-real.webp",
+        "./robin-hood/imagens/parte-5/p11-stage-1.webp",
+        "./robin-hood/imagens/parte-5/p11-stage-2.webp",
+        "./robin-hood/imagens/parte-5/p12-amanhecer.webp",
+        "./robin-hood/imagens/parte-5/p12-pano.webp",
+        "./robin-hood/imagens/parte-5/p12-real.webp",
+        "./robin-hood/imagens/parte-5/p2-real.webp",
+        "./robin-hood/imagens/parte-5/p3-real.webp",
+        "./robin-hood/imagens/parte-5/p3-stage-1.webp",
+        "./robin-hood/imagens/parte-5/p3-stage-2.webp",
+        "./robin-hood/imagens/parte-5/p3-stage-3.webp",
+        "./robin-hood/imagens/parte-5/p4-real.webp",
+        "./robin-hood/imagens/parte-5/p5-real.webp",
+        "./robin-hood/imagens/parte-5/p6-fig-cofre.webp",
+        "./robin-hood/imagens/parte-5/p6-fig-fita.webp",
+        "./robin-hood/imagens/parte-5/p6-fig-tambor.webp",
+        "./robin-hood/imagens/parte-5/p6-real.webp",
+        "./robin-hood/imagens/parte-5/p6-stage-1.webp",
+        "./robin-hood/imagens/parte-5/p6-stage-2.webp",
+        "./robin-hood/imagens/parte-5/p6-stage-3.webp",
+        "./robin-hood/imagens/parte-5/p7-real.webp",
+        "./robin-hood/imagens/parte-5/p8-real.webp",
+        "./robin-hood/imagens/parte-5/p8-stage-1.webp",
+        "./robin-hood/imagens/parte-5/p8-stage-2.webp",
+        "./robin-hood/imagens/parte-5/p8-stage-3.webp",
+        "./robin-hood/imagens/parte-5/p9-real.webp",
+        "./robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3",
+        "./robin-hood/audio/cancoes/esperancar-p5.mp3",
+        "./robin-hood/parte-5.html"
     ]
 };
 

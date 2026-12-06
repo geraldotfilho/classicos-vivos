@@ -224,3 +224,7 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-06T18:41,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 3 --inicio 1 (P5 Cap.66 O Blues da Gaita) --autorizado",3,0,0,0.2400
 2026-12-06T20:48,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 1 --inicio 4 (P5 Cap.66 O Blues da Gaita v2 so gaita e voz) --autorizado",1,0,0,0.0800
 2026-12-06T20:48,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 1 --inicio 5 (P5 Cap.66 O Blues da Gaita v3 aberto so gaita e voz) --autorizado",1,0,0,0.0800
+2026-12-06T23:39,"--livro robin-hood --voz narracao --parte 5 --pagina-inteira --autorizado",25,30287,0,0.1384
+2026-12-06T23:40,"--livro robin-hood --voz palavras --parte 5 --autorizado",1,2152,0,0.0098
+2026-12-06T23:42,"--livro robin-hood --voz falas --parte 5 --autorizado",6,11773,0,0.0537
+2026-12-06T23:43,"--livro robin-hood --voz palavras --parte 5 --agrupar 1 --ids pregoeiro,criancas,familia,multidao --forcar --autorizado",4,740,0,0.0034
