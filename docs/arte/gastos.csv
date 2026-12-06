@@ -75,3 +75,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-06T14:18,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p9-stage-3 --standard",1,1,881,1120,600,0.0694
 2026-12-06T14:30,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p9-stage-3 --standard",1,1,905,1120,551,0.0693
 2026-12-06T14:42,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p9-stage-3 --standard",1,1,523,1120,390,0.0686
+2026-12-06T17:50,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-4.mjs --ids p16-real,p16-stage-1,p16-stage-2,p16-stage-3",4,4,6369,4480,2328,0.1395
+2026-12-06T17:53,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p16-stage-1 --standard",1,1,1045,1120,489,0.0692

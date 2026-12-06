@@ -4,6 +4,10 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-12-06 (ajuste final Cap. 58) — Robin Hood Parte 4: sincronia da fuga/prisão com a narração, marcadores `▶` no texto e continuidade cronológica das gravuras
+- **Sincronia + trava + marcadores (`robin-hood/parte-4.html`, módulo `RH4P16`)**: Cap. 58 (pág. 16) ganhou `narracaoEtapas` + `narracaoAcoes` com 4 marcadores tocáveis no texto (`pof ▶`, `tchibum, tchibum! ▶`, `se agachou e franziu a testa ▶`, `ergueram as mãos ▶`) e efeitos sonoros sutis; durante a narração a atividade `MARIANA FOGE PELO RIACHO` fica bloqueada (`.page-narrando`) enquanto as gravuras trocam na palavra exata da `minutagem.json`, e ao terminar libera a atividade.
+- **Ilustrações refeitas (`p16-stage-1..3`, API autorizada)**: corrigida a direção da corrida de Mariana para a esquerda rumo ao riacho (`p16-stage-1`), mantidos todos os 7 amigos restantes inclusive Cauã durante o mergulho no riacho (`p16-stage-2`) e refeita `p16-stage-3` com Gisberto sozinho agachado à beira d'água enquanto os guardas cercam os 7 amigos na clareira ao fundo (sem Cauã ao lado dele nem clareira vazia). Gasto adicional: **US$ 0,2087** (`docs/arte/gastos.csv`).
+
 ## 2026-12-06 (tarde) — Robin Hood Parte 5 (*A Força da Canção*): rascunho só de texto (coordenador Claude)
 - **Texto**: Capa + Caps. 60–71 pelo Swarm reduzido no Claude (escritores Sonnet, lapidadores Opus, diversidade Opus, crítico adversarial Opus no papel do autor), sobre a escaleta aprovada; elenco novo nomeado; 3 caixas *Você sabia?* com fontes (`pesquisa/ROBIN-HOOD.md`).
 - **Atividades**: 3 programadas (`escolha` de aliteração, `completar` com sílaba, `ordem` com distratora); a 4ª (`separar`, tipo novo) especificada para o Antigravity.

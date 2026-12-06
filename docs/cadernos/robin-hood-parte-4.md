@@ -12,7 +12,8 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Recei
 | 1b Redação dos capítulos (`@escritor-hydrogen` + `@revisor-literario` + `@diversidade-compliance` + auditor adversarial) | ✅ concluída (18 páginas revisadas, 3 *Você sabia?* checados on-line, 51 palavras-chave silabadas) | 2026-12-06 | `feat/robin-hood-parte-4` | US$ 0,00 |
 | 3–4b Ilustrações (35 WebPs Estilo C via API Batch/Standard autorizada) + motor `silabas` + `parte-4.html` + animações + QA Playwright & adversarial | ✅ concluída e entregue na `main` como rascunho (`rascunho: true`) | 2026-12-06 | `26e7023` | US$ 2,04 |
 | 4c Revisões do autor (`#90`–`#99`: Dona Rosa do Prado, cheia do rio, música fora da gravura + sing-along Whisper, estrada sem Carvalho, João forte em `p16-stage-1`) | ✅ concluída e entregue na `main` (issues `#90`–`#99` fechadas) | 2026-12-06 | `b76aefe` | US$ 0,49 |
-| 5–6 Narração PT-BR (`gemini-3.8-flash-tts` Flex, voz de Cauã `pt-br-advisor-10` escolhida pelo humano) + QA (`qa-robin-hood-parte-4.md`) + `minutagem.json` + **publicação na estante principal** | ✅ publicada (`index.html`, `sobre.html`, `vozes.js`, `offline-manager.js` com as 5 canções) | 2026-12-06 | `feat/robin-hood-p4-publicacao` | US$ 0,26 |
+| 5–6 Narração PT-BR (`gemini-3.8-flash-tts` Flex, voz de Cauã `pt-br-advisor-10` escolhida pelo humano) + QA (`qa-robin-hood-parte-4.md`) + `minutagem.json` + **publicação na estante principal** | ✅ publicada (`index.html`, `sobre.html`, `vozes.js`, `offline-manager.js` com as 5 canções) | 2026-12-06 | `1ad0eb8` | US$ 0,26 |
+| 6b Ajuste final Cap. 58 (sincronia narração + trava da atividade + 4 marcadores `▶` no texto + `p16-stage-1..3` refeitas sem erro cronológico) | ✅ concluído e entregue na `main` | 2026-12-06 | `fix/robin-hood-p4-cap58` | US$ 0,21 |
 
 ---
 
