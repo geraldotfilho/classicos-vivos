@@ -191,10 +191,10 @@ export default {
         {
             id: 'p16-real',
             destino: `${P4}/p16-real.png`,
-            refs: [`${P3}/p15-real.webp`, `${P4}/p3-real.webp`, `${P4}/p13-real.webp`],
-            prompt: `Dawn in the Sherwood Great Oak clearing right beside the shallow, sparkling flowing stream (Riacho Fundo) behind the massive tree trunk (full-bleed diorama, NO outer border).
-- Background: grey-armored guards with lanterns and [GISBERTO] (NO weapons) closing in on the clearing.
-- Foreground: [CAUA] pointing urgently toward the shallow sparkling stream behind the oak trunk; [ROBIN] nodding firmly to [MARIANA] (who holds her leather proof-pouch tightly at her waist). [JOAO], [GRILO], [TOME], [CLARA_VERDE], and [MARTA_VERDE] stand ready beside them.`
+            refs: [`${P4}/p16-stage-4.webp`, `${P4}/p16-real.webp`, `${P4}/p13-real.webp`],
+            prompt: `EXACT SAME dawn Sherwood Great Oak clearing and sparkling shallow stream (Riacho Fundo) flowing along the LEFT foreground as the FIRST reference image (full-bleed diorama, NO outer border, NO signs or writing).
+- FOREGROUND CENTER-RIGHT (strictly ALL EIGHT unique friends, ZERO duplicates): [CAUA] (holding his wooden lute in one hand) points urgently WITH HIS EXTENDED ARM TOWARD THE LEFT AT THE SPARKLING SHALLOW STREAM, telling [MARIANA] (young Black woman in emerald-green dress gripping her brown leather proof-pouch tightly at her waist, turning toward the left stream) to run through the water; [ROBIN] nods firmly encouraging her; beside them stand VERY TALL, BROAD-SHOULDERED, HEFTY giant [JOAO], [TOME], [GRILO] (11–12yo pardo boy in leaf-green tunic), [CLARA_VERDE], and [MARTA_VERDE].
+- BACKGROUND on the distant grassy slopes behind the Great Oak: grey-armored castle guards with lanterns and strictly ONE hooded dark-grey [GISBERTO] (NO weapons) closing in to surround the clearing.`
         },
         {
             id: 'p17-real',
@@ -283,28 +283,27 @@ Progressive Activity Stage 3 (Warm Welcome & Muddy Footprints):
         {
             id: 'p16-stage-1',
             destino: `${P4}/p16-stage-1.png`,
-            refs: [`${P4}/p16-real.webp`, `${P3}/p15-real.webp`],
-            prompt: `EXACT SAME camera angle, dawn lighting, massive Great Oak clearing, and sparkling shallow stream in the foreground as the FIRST reference image.
-Progressive Activity Stage 1 (Hefty Gentle Giant Behind the Tree Clearing the Path for Mariana):
-- CRITICAL PROPORTIONS & PLACEMENT: There is strictly ONE [JOAO] in the entire scene — he MUST be a VERY TALL, VERY BROAD-SHOULDERED, HEFTY, STRONG GENTLE GIANT (exact bulky barrel-chested giant proportions from the SECOND reference, NEVER skinny or slim!).
-- BACKGROUND PLANE BEHIND THE GREAT OAK TREE: [JOAO] stands back behind the giant oak trunk on the grassy slope with wide outstretched arms, playfully bumping three grey-armored castle guards at once so they tumble comically onto the soft grass like bowling pins (100% playful non-violent slapstick, no injuries, no spears held by friends).
-- FOREGROUND PLANE IN FRONT OF THE OAK: Seizing the moment, [MARIANA] (leather proof-pouch secured tightly at her waist) breaks into a swift sprint toward the sparkling shallow stream on the left while [ROBIN], [CAUA] (holding only his lute), [TOME], [GRILO] (in leaf-green tunic), [CLARA_VERDE], and [MARTA_VERDE] stand ready.`
+            refs: [`${P4}/p16-stage-4.webp`, `${P4}/p16-real.webp`],
+            prompt: `EXACT SAME massive Great Oak clearing, dawn lighting, and sparkling shallow stream on the LEFT as the FIRST reference image. Background left slope behind the trunk: hefty barrel-chested giant [JOAO] with wide outstretched arms playfully bumps three grey-armored castle guards so they tumble comically like bowling pins. Foreground center-left: [MARIANA] (brown leather proof-pouch at her waist) sprints swiftly LEFTWARD directly toward the sparkling shallow stream. Foreground right of the oak: [ROBIN], [TOME], [CAUA], [GRILO], [CLARA_VERDE], and [MARTA_VERDE] watch her escape (8 unique friends total, zero duplicates).`
         },
         {
             id: 'p16-stage-2',
             destino: `${P4}/p16-stage-2.png`,
-            refs: [`${P4}/p16-real.webp`],
-            prompt: `EXACT SAME camera angle, dawn lighting, Great Oak clearing, and shallow stream (Riacho Fundo) as the FIRST reference image.
-Progressive Activity Stage 2 (Running Through the Water):
-- Seizing the open path, [MARIANA] (leather proof-pouch secured tightly at her waist) sprints swiftly right through the shallow sparkling water of Riacho Fundo, kicking up playful paper water splashes toward the far bank.`
+            refs: [`${P4}/p16-stage-4.webp`, `${P4}/p16-stage-2.webp`, `${P4}/p13-real.webp`],
+            prompt: `EXACT SAME camera angle, dawn lighting, massive Great Oak clearing, and sparkling shallow stream (Riacho Fundo) on the LEFT foreground as the FIRST reference image (full-bleed diorama, NO outer border).
+Progressive Stage 2 (Mariana Splashing Leftward Through the Shallow Water While All 7 Other Friends Remain in the Clearing):
+- FOREGROUND LEFT (inside the sparkling shallow stream): [MARIANA] (leather proof-pouch secured at her waist) dashes swiftly LEFTWARD right through the shallow sparkling water, kicking up lively paper-craft water splashes toward the dense green trees on the far left bank.
+- MIDGROUND & BACKGROUND CLEARING (ALL SEVEN remaining friends MUST be visible, ZERO duplicates): on the left-back grassy slope, hefty broad-shouldered giant [JOAO] stands beside the three tumbled guards sitting on the grass; in front of the Great Oak stand [ROBIN], [CAUA] (holding his round wooden lute — Cauã MUST be clearly visible!), [TOME], [GRILO] (in leaf-green tunic), [CLARA_VERDE], and [MARTA_VERDE], watching Mariana escape as dark-cloaked [GISBERTO] (NO weapons) and grey-armored castle guards advance from the right to encircle the clearing.`
         },
         {
             id: 'p16-stage-3',
             destino: `${P4}/p16-stage-3.png`,
-            refs: [`${P4}/p16-real.webp`],
-            prompt: `EXACT SAME camera angle, dawn lighting, Great Oak clearing, and shallow stream (Riacho Fundo) as the FIRST reference image.
-Progressive Activity Stage 3 (Current Erases the Trail):
-- [MARIANA] has vanished safely among the trees on the far bank (NO Mariana visible in the clearing); [GISBERTO] (NO weapons) kneels at the edge of the flowing stream frowning in frustration because the clear running water washed every single track away.`
+            refs: [`${P4}/p16-stage-4.webp`, `${P4}/p13-real.webp`],
+            prompt: `EXACT SAME camera angle, dawn lighting, massive Great Oak clearing, and sparkling shallow stream (Riacho Fundo) on the LEFT foreground as the FIRST reference image (full-bleed diorama, NO outer border).
+Progressive Stage 3 (Gisberto Alone at the Water's Edge Finding No Tracks While Guards Surround the 7 Friends in the Clearing Behind Him):
+- CRITICAL CHRONOLOGY: [MARIANA] has ALREADY vanished safely beyond the far-left trees — STRICTLY NO Lady Mariana anywhere in this image!
+- FOREGROUND LEFT AT THE STREAM BANK: strictly ONE dark-cloaked [GISBERTO] (charcoal-grey hooded cloak, NO weapons) crouches COMPLETELY ALONE right at the edge of the sparkling flowing stream, looking down at the clear water with a frustrated frown because the current washed away every single track. STRICTLY NO Cauã and NO other friend next to Gisberto!
+- BACKGROUND CENTER-RIGHT IN THE GREAT OAK CLEARING (NEVER an empty clearing!): clearly visible behind Gisberto around the Great Oak trunk, grey-armored castle guards encircle ALL SEVEN remaining friends standing together calmly — [ROBIN], hefty broad-shouldered giant [JOAO], [GRILO] (leaf-green tunic), [TOME], [CLARA_VERDE], [MARTA_VERDE], and [CAUA] (standing WITH his six friends inside the surrounded group, holding his wooden lute).`
         },
         {
             id: 'p16-stage-4',

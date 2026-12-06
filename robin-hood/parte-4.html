@@ -619,8 +619,104 @@
         };
     })();
 
+    /* Cap. 58 (Pág. 16): sequência sincronizada com a narração (`narracaoEtapas` + `minutagem.json`)
+       e marcadores tocáveis no texto (`narracaoAcoes` com `tocavel`, como na Parte 3). Enquanto a
+       narração corre, a atividade fica bloqueada pelo motor (`.page-narrando`); ao terminar, volta
+       para a criança montar a frase "MARIANA FOGE PELO RIACHO". */
+    const RH4P16 = (() => {
+        const ETAPAS = [null, 'p16-stage-1.webp', 'p16-stage-2.webp', 'p16-stage-3.webp', 'p16-stage-4.webp'];
+        const LEGENDAS = [
+            null,
+            '🎳 João Pequeno Abre Caminho Sem Machucar Ninguém!',
+            '💧 Lady Mariana Dispara pela Água Rasa!',
+            '🌊 A Correnteza Apagou Todo o Rastro!',
+            '🔒 Os Sete Amigos Presos — Mas as Provas Estão Salvas!'
+        ];
+        const st = { etapaPalavra: 0, ultimoUsados: 0 };
+
+        function somEtapa(etapa) {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const nota = (tipo, f0, f1, dur, vol, atraso) => {
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.type = tipo;
+                    o.frequency.setValueAtTime(f0, t + (atraso || 0));
+                    o.frequency.exponentialRampToValueAtTime(f1, t + (atraso || 0) + dur);
+                    g.gain.setValueAtTime(0.0001, t + (atraso || 0));
+                    g.gain.exponentialRampToValueAtTime(vol, t + (atraso || 0) + 0.02);
+                    g.gain.exponentialRampToValueAtTime(0.0001, t + (atraso || 0) + dur);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(t + (atraso || 0)); o.stop(t + (atraso || 0) + dur + 0.03);
+                };
+                if (etapa === 1) {
+                    // Pof! Três guardas caindo feito pinos de boliche no capim fofo
+                    nota('triangle', 220, 78, 0.18, 0.16, 0);
+                    nota('sine', 340, 170, 0.12, 0.10, 0.10);
+                    nota('sine', 290, 140, 0.12, 0.09, 0.20);
+                } else if (etapa === 2) {
+                    // Tchibum, tchibum! Dois respingos luminosos no riacho raso
+                    nota('sine', 360, 760, 0.13, 0.11, 0);
+                    nota('sine', 420, 880, 0.14, 0.11, 0.16);
+                } else if (etapa === 3) {
+                    // Correnteza serena apagando o rastro (dois tons calmos descendo)
+                    nota('sine', 520, 390, 0.24, 0.09, 0);
+                    nota('sine', 440, 330, 0.28, 0.08, 0.16);
+                } else if (etapa === 4) {
+                    // Acorde firme e sereno: amigos presos, provas salvas
+                    nota('triangle', 262, 262, 0.36, 0.08, 0);
+                    nota('triangle', 330, 330, 0.36, 0.07, 0.06);
+                    nota('triangle', 392, 392, 0.42, 0.08, 0.12);
+                }
+            } catch (e) { /* sem som, sem problema */ }
+        }
+
+        function realCena(estado) {
+            let n = 0;
+            if (estado && estado.simulado) {
+                n = estado.usados ? estado.usados.size : 0;
+            } else {
+                const usados = estado && estado.usados ? estado.usados.size : 0;
+                if (usados !== st.ultimoUsados) {
+                    st.ultimoUsados = usados;
+                    st.etapaPalavra = 0;
+                }
+                n = st.etapaPalavra || usados;
+            }
+            if (!n || !ETAPAS[n]) return null;
+            return { src: ETAPAS[n], legenda: LEGENDAS[n] };
+        }
+
+        function acao(api, ctx) {
+            const etapa = ctx && ctx.ponto ? Number(ctx.ponto.etapa) : 0;
+            if (!etapa || !ETAPAS[etapa]) return;
+            if (ctx && ctx.palavra) {
+                st.etapaPalavra = etapa;
+                st.ultimoUsados = api && api.estado && api.estado.usados ? api.estado.usados.size : 0;
+                if (api && typeof api.renderizar === 'function') api.renderizar();
+            } else if (ctx && ctx.instantaneo) {
+                st.etapaPalavra = etapa;
+                return;
+            }
+            if (!(ctx && ctx.instantaneo)) somEtapa(etapa);
+        }
+
+        function reiniciar() {
+            st.etapaPalavra = 0;
+            st.ultimoUsados = 0;
+        }
+
+        function aoTerminarLeitura() {
+            st.etapaPalavra = 0;
+        }
+
+        return { realCena, acao, reiniciar, aoTerminarLeitura };
+    })();
+
     /* =========================================================================
-       ROBIN HOOD — PARTE 4: A CANÇÃO DE CAUÃ (RASCUNHO)
+       ROBIN HOOD — PARTE 4: A CANÇÃO DE CAUÃ
        ========================================================================= */
     window.LIVRO = {
         obra: 'Robin Hood',
@@ -1188,19 +1284,23 @@
                         { x: 68, y: 36, w: 22, h: 36, palavra: 'RASTRO', emoji: '👣' },
                         { x: 14, y: 34, w: 24, h: 40, palavra: 'PRISÃO', emoji: '🔒' }
                     ],
-                    realCena: (st) => {
-                        const n = st.usados.size;
-                        if (n === 0) return null;
-                        const etapas = [null, 'p16-stage-1.webp', 'p16-stage-2.webp', 'p16-stage-3.webp', 'p16-stage-4.webp'];
-                        const legendas = [
-                            null,
-                            '🎳 João Pequeno Abre Caminho Sem Machucar Ninguém!',
-                            '💧 Lady Mariana Dispara pela Água Rasa!',
-                            '🌊 A Correnteza Apagou Todo o Rastro!',
-                            '🔒 Os Sete Amigos Presos — Mas as Provas Estão Salvas!'
-                        ];
-                        return { src: etapas[n], legenda: legendas[n] };
-                    },
+                    // Sincronia fina com a narração (`minutagem.json`) + marcadores ▶ no texto (como na Parte 3).
+                    // Durante a narração, o motor trava a atividade (`.page-narrando`) e troca as gravuras na palavra exata.
+                    narracaoEtapas: [
+                        { frase: 'p16-s4', palavra: 'pof' },
+                        { frase: 'p16-s5', palavra: 'tchibum' },
+                        { frase: 'p16-s7', palavra: 'agachou' },
+                        { frase: 'p16-s9', palavra: 'ergueram' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p16-s4', palavra: 'pof' }, acao: 'fugaEtapa', etapa: 1, tocavel: 'pof' },
+                        { em: { frase: 'p16-s5', palavra: 'tchibum' }, acao: 'fugaEtapa', etapa: 2, tocavel: 'tchibum, tchibum' },
+                        { em: { frase: 'p16-s7', palavra: 'agachou' }, acao: 'fugaEtapa', etapa: 3, tocavel: 'se agachou e franziu a testa' },
+                        { em: { frase: 'p16-s9', palavra: 'ergueram' }, acao: 'fugaEtapa', etapa: 4, tocavel: 'ergueram as mãos' }
+                    ],
+                    aoReiniciar: () => RH4P16.reiniciar(),
+                    aoTerminarLeitura: () => RH4P16.aoTerminarLeitura(),
+                    realCena: (st) => RH4P16.realCena(st),
                     cartoes: {
                         tipo: 'ordem',
                         faixaVazia: 'Como Mariana salva as provas?',
@@ -1244,6 +1344,7 @@
             }
         ],
         acoes: {
+            fugaEtapa: (api, ctx) => RH4P16.acao(api, ctx),
             celebrarFugaRiacho: (api) => {
                 const st = api && api.estado;
                 setTimeout(() => {
