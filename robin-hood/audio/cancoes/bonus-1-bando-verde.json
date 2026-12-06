@@ -1,0 +1,92 @@
+{
+  "titulo": "A Canção do Bando Verde",
+  "capitulo": 45,
+  "tomadaEscolhida": 1,
+  "modelo": "lyria-3.5",
+  "duracaoSegundos": 69.59,
+  "formato": "mp3 44100 Hz stereo 192 kbps",
+  "outputText": "[[A0]]\n[[B1]]\n[4.4:] Cobraram de quem tem pouco,\n[7.4:] Prenderam Mestre Tomé,\n[10.4:] Sem prova, só na mentira,\n[13.4:] O Bando ficou de pé!\n[[C2]]\n[16.4:] De roupa verde em Xervedo,\n[19.4:] Sem deixar o pão faltar,\n[22.4:] Defendendo quem tem menos:\n[25.4:] Devolver não é roubar!\n[[B3]]\n[28.4:] Mariana deu o verde,\n[31.4:] Trouxe a corneta na mão,\n[34.4:] O gigante lá da ponte\n[37.4:] Se juntou com seu bastão!\n[[B4]]\n[40.4:] Grilo foi pela janela,\n[43.4:] Tirou seu pai de mansinho,\n[46.4:] A farinha foi voltando\n[49.4:] Pro pão de cada vizinho!\n[[C5]]\n[52.4:] De roupa verde em Xervedo,\n[55.4:] Sem deixar o pão faltar,\n[58.4:] Defendendo quem tem menos:\n[61.4:] Devolver não é roubar!\n[[D6]]",
+  "versos": [
+    {
+      "tempo": 4.4,
+      "texto": "Cobraram de quem tem pouco,"
+    },
+    {
+      "tempo": 7.4,
+      "texto": "Prenderam Mestre Tomé,"
+    },
+    {
+      "tempo": 10.4,
+      "texto": "Sem prova, só na mentira,"
+    },
+    {
+      "tempo": 13.4,
+      "texto": "O Bando ficou de pé!"
+    },
+    {
+      "tempo": 16.4,
+      "texto": "De roupa verde em Xervedo,"
+    },
+    {
+      "tempo": 19.4,
+      "texto": "Sem deixar o pão faltar,"
+    },
+    {
+      "tempo": 22.4,
+      "texto": "Defendendo quem tem menos:"
+    },
+    {
+      "tempo": 25.4,
+      "texto": "Devolver não é roubar!"
+    },
+    {
+      "tempo": 28.4,
+      "texto": "Mariana deu o verde,"
+    },
+    {
+      "tempo": 31.4,
+      "texto": "Trouxe a corneta na mão,"
+    },
+    {
+      "tempo": 34.4,
+      "texto": "O gigante lá da ponte"
+    },
+    {
+      "tempo": 37.4,
+      "texto": "Se juntou com seu bastão!"
+    },
+    {
+      "tempo": 40.4,
+      "texto": "Grilo foi pela janela,"
+    },
+    {
+      "tempo": 43.4,
+      "texto": "Tirou seu pai de mansinho,"
+    },
+    {
+      "tempo": 46.4,
+      "texto": "A farinha foi voltando"
+    },
+    {
+      "tempo": 49.4,
+      "texto": "Pro pão de cada vizinho!"
+    },
+    {
+      "tempo": 52.4,
+      "texto": "De roupa verde em Xervedo,"
+    },
+    {
+      "tempo": 55.4,
+      "texto": "Sem deixar o pão faltar,"
+    },
+    {
+      "tempo": 58.4,
+      "texto": "Defendendo quem tem menos:"
+    },
+    {
+      "tempo": 61.4,
+      "texto": "Devolver não é roubar!"
+    }
+  ],
+  "prompt": "Playful medieval acoustic folk song for children, cheerful village fair atmosphere, in G major, 4/4 time, 108 BPM, about 70 seconds long.\nVocal style: Warm, gentle young adult male tenor, clear Brazilian Portuguese diction, friendly storyteller phrasing, clean smooth acoustic vocal, bright natural timbre. Sing the Brazilian Portuguese lyrics exactly as written, with clear syllable articulation for children.\nInstrumentation: Acoustic lute in rhythmic fingerpicking during the verses; soft handclaps and a small friendly village square chorus joining in during the choruses.\n\nLyrics:\n\n[0:00 - 0:04] [Intro]\nUpbeat solo acoustic lute in G major, 108 BPM, 4/4 time, cheerful village fair rhythm.\n\n[0:04 - 0:16] [Verse 1] (Solo male tenor with rhythmic fingerpicked lute)\nCobraram de quem tem pouco,\nprenderam Mestre Tomé,\nsem prova, só na mentira,\no Bando ficou de pé!\n\n[0:16 - 0:28] [Chorus] (Male tenor joined by soft handclaps and small village chorus)\nDe roupa verde em Xervedo,\nsem deixar o pão faltar,\ndefendendo quem tem menos:\ndevolver não é roubar!\n\n[0:28 - 0:40] [Verse 2] (Solo male tenor with rhythmic fingerpicked lute)\nMariana deu o verde,\ntrouxe a corneta na mão,\no gigante lá da ponte\nse juntou com seu bastão!\n\n[0:40 - 0:52] [Verse 3] (Solo male tenor with rhythmic fingerpicked lute)\nGrilo foi pela janela,\ntirou seu pai de mansinho,\na farinha foi voltando\npro pão de cada vizinho!\n\n[0:52 - 1:05] [Chorus] (Male tenor joined by soft handclaps and small village chorus)\nDe roupa verde em Xervedo,\nsem deixar o pão faltar,\ndefendendo quem tem menos:\ndevolver não é roubar!\n\n[1:05 - 1:09] [Outro]\nClean acoustic lute cadence resolving warmly on a G major chord."
+}

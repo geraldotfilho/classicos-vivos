@@ -6,7 +6,10 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Recei
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ aprovada pelo humano (17 capítulos, 43–59, e o mapa das canções §1.2) | 2026-12-05 | — | US$ 0,00 |
-| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada), letras e música das canções (`@letrista`, `@compositor-arranjador`, `@prompt-lyria`) e visual | ⬜ próximo: Swarm no Antigravity (`docs/EQUIPE-SWARM.md` §5) | — | — | — |
+| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) e letras das canções (`@letrista`) | ✅ aprovadas pelo humano (4 atividades em progressão + 3 letras finais) | 2026-12-05 | — | US$ 0,00 |
+| 2b Ficha musical (`@compositor-arranjador`) | ✅ aprovada pelo humano (Bônus 1, Bônus 2 e *Esperançar* Partes 1 + 2) | 2026-12-05 | — | US$ 0,00 |
+| 2c Produção das canções no `lyria-3.5` / `lyria-3-clip-preview` (`@prompt-lyria`) | ✅ concluída (7 MP3s finais + minutagem JSON + guia em `docs/estudos/LYRIA-CANCOES.md`) | 2026-12-05 | — | US$ 1,68 |
+| 1b Redação dos capítulos (`@escritor-hydrogen` + `@revisor-literario`, Capa + Caps. 43–59) | ⬜ próximo | — | — | US$ 0,00 |
 
 ---
 
@@ -41,63 +44,210 @@ Só enredo (receita geral §5). As atividades vêm na fase 2, desenhadas pelo `@
 | 14 | 56 | **O Cantor Procurado** | Guardas cercam Cauã no meio da feira. Grilo puxa-o por um beco e o leva pela mata até o Grande Carvalho. **É aí que Cauã encontra o bando**: "Então vocês existem mesmo!" Robin: "E você canta melhor do que a gente luta." Na lama da trilha ficam dois pares de pegadas, e Gisberto as encontra | Adaptação | Cauã chega ao bando (gancho de Grilo na P3); o rastro leva ao esconderijo |  |
 | 15 | 57 | **Os Passarinhos Avisam** | De madrugada, Cauã acorda com os passarinhos **agitados**, gritando de galho em galho, e de repente **uma revoada inteira sai da copa do Grande Carvalho**. Cauã, que aprendeu a escutar a mata: "Passarinho não acorda assim à toa. Tem gente chegando!" Robin toca a corneta, mas a guarda já fecha o círculo. Tarde demais para todos, a tempo para Mariana | Adaptação (gritos de alarme e revoada são o comportamento real das aves diante de gente ou predador) | A escuta de Cauã (Cap. 46) volta; corneta. Animação: revoada a partir dos passarinhos de papel da capa da P1 (`.rh1-passaros`) |  |
 | 16 | 58 | **O Grande Carvalho Cercado** | Cauã mostra a Mariana o caminho pelo riacho: "A água apaga as pegadas." Ela foge com as provas na bolsinha de couro; Gisberto perde o rastro na margem. O bando distrai a guarda e é preso sem violência, com humor (João esbarra em três guardas; Grilo pergunta se na cela tem janta). Cauã vai junto | Adaptação | Pior momento da obra; Mariana salva as provas |  |
-| 17 | 59 | **Esperançar** | **Só o bando preso** (Mariana fica fora desta página). Na cela, todos abatidos; Cauã, sem o alaúde (ficou com os guardas): "Tem uma canção que eu acabei de terminar. Comecei a cantar nas feiras faz poucos dias, e o povo já estava aprendendo o refrão." Começa **a capela**, baixinho; no refrão entram Grilo, João, todos. **A progressão**: a cada instrumento que entra, a imagem sai pela janela da cela e passa de feira em feira, onde músicos que já tinham ouvido Cauã pegam a canção (rabeca, flauta, tambores, pandeiro, uma criança cantando). **Grande coro**: o reino inteiro canta. Última imagem, de volta à cela: o carcereiro, sem perceber, bate o pé no ritmo | Adaptação | **Canção-hino** da P5; o carcereiro planta o marco 1 da P5 | 🎵 **o hino *Esperançar***, a única vez que o leitor o ouve na P4 |
+| 17 | 59 | **Esperançar** | **Só o bando preso** (Mariana fica fora desta página). Na cela, todos abatidos; Cauã, sem o alaúde (ficou com os guardas): "Tem uma canção que eu acabei de terminar. Comecei a cantar nas feiras faz poucos dias, e o povo já estava aprendendo o refrão." Começa **só na voz** (Estrofe 1); na **Estrofe 2**, um **outro preso** (que já estava lá, preso sem prova — planta o marco 1 da P5) entra acompanhando com uma **gaita**; no refrão entram Grilo, João, todos. **A progressão**: a cada instrumento que entra, a imagem sai pela janela da cela e passa de feira em feira, onde músicos que já tinham ouvido Cauã pegam a canção (rabeca, flauta, tambores, pandeiro, uma criança cantando). **Grande coro**: o reino inteiro canta. Última imagem, de volta à cela: o carcereiro, sem perceber, bate o pé no ritmo | Adaptação | **Canção-hino** da P5; o preso na gaita e o carcereiro plantam o marco 1 da P5 | 🎵 **Parte 1 do hino *Esperançar*** (recorte da faixa única de ~3 min; Parte 2 só na P5) |
 
 **Cap. 59 é a página em que mais vamos investir** (ideia do humano, 2026-12-02): na **letra**, na **música** (a capela → progressão com muitos instrumentos → coro) e na **animação** (a mais longa da obra, com os vilarejos e os músicos entrando sincronizados com os tempos da faixa, como na minutagem da narração).
 
-### 1.2 As canções da Parte 4 (aprovadas em 2026-12-05)
+### 1.2 As canções da Parte 4 (letras finais aprovadas em 2026-12-05)
 
 | Cap. | Canção | Tema | Formato |
 | :---: | :--- | :--- | :--- |
-| 45 | 🎵 **Bônus 1: *A Canção do Bando Verde*** | A canção-"capa": as origens do bando, a luta contra a injustiça, a defesa de quem tem menos, "devolver não é roubar" | Só refrão (estrutura curta), **menos de 1 min**, harmonia simples, voz e alaúde |
-| 46 | ✍️ *Esperançar* começa no papel | — | Sem música: Cauã rascunha, risca e recomeça |
-| 52 | 🎵 **Bônus 2: *A Flecha de Ouro*** | Zombeteira: o Xerife pegou a flecha do rei sem avisar, trapaceou, perdeu e agora diz que foi roubada | Só refrão, **menos de 1 min**, harmonia simples, voz e alaúde |
-| 53–54 | 🎵 trechos da bônus 2 | A Rainha cantarola; o decreto proíbe; o povo assobia baixinho | **A mesma faixa** do Cap. 52, recortada (sem gerar de novo) |
-| 59 | 🎵 **O hino *Esperançar*** | Esperançar, a força do povo, resistência | Faixa longa e progressiva (a capela → muitos instrumentos → grande coro), **gerada uma vez só** e reaproveitada na marcha do povo na P5 |
+| 45 | 🎵 **Bônus 1: *A Canção do Bando Verde*** | A canção-"capa": as origens do bando, imposto desigual, Mestre Tomé preso sem prova, Mariana/João/Grilo, defesa de quem tem menos, "devolver não é roubar" | **20 versos** (E1 → Refrão → E2 → E3 → Refrão), voz e alaúde, ritmo ágil de feira |
+| 46 | ✍️ *Esperançar* começa no papel | — | Sem música: Cauã rascunha versos à luz da vela (atividade de rima) |
+| 52 | 🎵 **Bônus 2: *A Flecha de Ouro*** | Zombeteira com graça: o Xerife pegou a flecha do rei sem avisar, pôs barreira, perdeu para a flecha nas nuvens, tomou banho de farinha e diz que foi "roubada" | **20 versos** (E1 → Refrão chiclete *lê, lê, lê / lá, lá, lá* → E2 → Refrão), voz e alaúde |
+| 53–54 | 🎵 trechos da bônus 2 | A Rainha cantarola o refrão; o decreto proíbe; o povo assobia baixinho | **A mesma faixa** do Cap. 52, recortada (sem gerar de novo) |
+| 59 | 🎵 **O hino *Esperançar*** | Esperançar, a força do povo, resistência | **Faixa única longa (~2 min 45 s – 3 min no Lyria)** em **2 partes contínuas**: **Parte 1** (recortada no Cap. 59: Cauã voz → outro preso na gaita na E2 → bando no Refrão 1 → instrumentos feira por feira → Refrão 2) + **Parte 2** (só no Livro 5: 2 ciclos de marcha e coro em torno do palácio → Refrão final + coda) |
 
 **Regras que vêm da conversa com o humano**:
 - **O Lyria não consegue fazer a mesma canção duas vezes** (não fixa melodia entre gerações nem edita faixa pronta). Por isso cada canção é **uma faixa só**, e toda reaparição é **recorte dessa faixa**.
-- ***Esperançar* só é ouvida pelo leitor no Cap. 59.** Cauã a terminou e começou a cantá-la nas feiras **fora das páginas escritas**; nenhuma página antes do Cap. 59 traz o hino cantado (no Cap. 46 ele só aparece no papel).
+- ***Esperançar* só é ouvida pelo leitor no Cap. 59 (Parte 1 recortada)**; a **Parte 2** da mesma faixa fica guardada para a marcha do povo e o cerco ao palácio no **Livro 5**.
 - **A história do cavaleiro e do Barão fica fora das canções** (simplifica; o torneio, ponto alto da série, merece a canção).
 - **O feito do açougueiro (P3) não vira canção**: a bônus 1 é a canção-"capa" das origens.
-- As letras abaixo são **ponto de partida**: o `@letrista` as lapida, o `@compositor-arranjador` define a música e o `@prompt-lyria` monta os prompts (`docs/EQUIPE-SWARM.md`).
 
-### 1.3 O hino *Esperançar*: letra (primeiro rascunho, 2026-12-02)
+### 1.3 Letras finais aprovadas (2026-12-05, `@letrista` + `@revisor-literario` + `@diversidade-compliance`)
 
-Tema pedido pelo humano: **esperançar**, a força do povo, resistência. Referência: o *esperançar* de Paulo Freire ("esperançar não é esperar"). O verso do portão retoma o Cap. 44; "fio e tear" traduz a força do povo para a criança.
+#### Bônus 1 — *A Canção do Bando Verde* (Cap. 45 · 20 versos · redondilha maior)
 
-> **(a capela, Cauã)**
-> Quando a noite fica longa
-> e o caminho some no chão,
-> eu escuto o rio baixinho
-> batendo igual coração.
+> **(Estrofe 1)**
+> Cobraram de quem tem pouco,
+> prenderam Mestre Tomé,
+> sem prova, só na mentira,
+> o Bando ficou de pé!
 >
-> Semente não tem pressa,
-> dorme quieta no escuro,
-> mas um dia empurra a terra
-> e rompe o chão mais duro.
+> **(Refrão — a praça canta junto)**
+> De roupa verde em Xervedo,
+> sem deixar o pão faltar,
+> defendendo quem tem menos:
+> devolver não é roubar!
 >
-> **Refrão** *(entra o bando)*
+> **(Estrofe 2)**
+> Mariana deu o verde,
+> trouxe a corneta na mão,
+> o gigante lá da ponte
+> se juntou com seu bastão!
+>
+> **(Estrofe 3)**
+> Grilo foi pela janela,
+> tirou seu pai de mansinho,
+> a farinha foi voltando
+> pro pão de cada vizinho!
+>
+> **(Refrão final)**
+> De roupa verde em Xervedo,
+> sem deixar o pão faltar,
+> defendendo quem tem menos:
+> devolver não é roubar!
+
+#### Bônus 2 — *A Flecha de Ouro* (Cap. 52 · 20 versos · redondilha maior · recortes nos Caps. 53–54 · v2 aprovada)
+
+> **(Estrofe 1)**
+> Sem pedir, pegou do rei,
+> pôs barreira pra tampar;
+> mas a flecha foi às nuvens,
+> mergulhou pra não errar!
+>
+> **(Refrão chiclete — Rainha no Cap. 53 / povo no Cap. 54)**
+> Flecha de Ouro do rei,
+> quem ganhou foi no torneio!
+> Ô, Xerife, perdeu feio!
+> Diz pra todos: "Foi roubada!"
+> Que trapaça mais furada!
+> Só rendeu foi gargalhada!
+>
+> **(Estrofe 2)**
+> Cai farinha no chapéu,
+> feito neve ele ficou;
+> dois guardas presos na fita,
+> o campeão escapou!
+>
+> **(Refrão final)**
+> Flecha de Ouro do rei,
+> quem ganhou foi no torneio!
+> Ô, Xerife, perdeu feio!
+> Diz pra todos: "Foi roubada!"
+> Que trapaça mais furada!
+> Só rendeu foi gargalhada!
+>
+> *(+ Bloco extra final na mesma geração, após pausa limpa de ~3 s: última repetição do refrão **a capela em voz feminina suave e distraída**, na mesma melodia, para recortar para a **Rainha Leonor no Cap. 53**.)*
+
+#### O Hino — *Esperançar* (faixa única longa ~3 min em 2 partes contínuas · estrofes de 7 sílabas + refrão de 8 sílabas em marcha 4+4)
+
+**PARTE 1 *(recortada no Livro 4, Cap. 59)***
+
+> **(Estrofe 1 — só voz, Cauã na cela)**
+> Quando a noite fica longa,
+> toda a vila tão calada,
+> corre o rio bem baixinho,
+> deixa a terra bem molhada.
+>
+> **(Estrofe 2 — entra outro preso acompanhando na gaita)**
+> Nessa terra, sem ter pressa,
+> sementinha lá no escuro,
+> com a força que desperta,
+> brota até no chão mais duro!
+>
+> **(Refrão 1 — entra o bando inteiro na cela)**
 > Esperançar, esperançar,
-> não é sentar e esperar:
+> não é sentar pra esperar:
 > é levantar, é dar a mão,
-> é semear e caminhar.
-> Sozinho eu sou um fio,
-> juntos somos o tear.
+> é semear e caminhar!
+> Sozinho eu sou uma gotinha,
+> juntos temos força de mar!
 > Esperançar, esperançar!
 >
-> **(entram os instrumentos, feira por feira)**
-> Um canta lá na feira,
-> o outro canta no moinho:
-> quem canta junto com o povo
+> **(Estrofe 3 — entram os instrumentos, feira por feira)**
+> Um já canta lá na feira,
+> outro canta no moinho:
+> quem canta junto do povo
 > nunca mais canta sozinho.
 >
-> Podem trancar a porta,
+> **(Estrofe 4 — todos os instrumentos crescendo)**
+> Podem trancar a janela,
 > podem fechar o portão,
 > mas não há grade nem muro
 > que segure uma canção.
 >
-> **Refrão final** *(grande coro)*
+> **(Refrão 2 — grande coro, clímax e ponto de corte da Parte 4)**
+> Esperançar, esperançar,
+> não é sentar pra esperar:
+> é levantar, é dar a mão,
+> é semear e caminhar!
+> Sozinho eu sou uma gotinha,
+> juntos temos força de mar!
+> Esperançar, esperançar!
+
+`--- [PONTO DE CORTE P4 / INÍCIO P5] ---`
+
+**PARTE 2 *(mais energia, percussão e multidão — só no Livro 5, na marcha e em torno do palácio)***
+
+> **(Estrofe 5 — Ciclo 1: percussão forte, aldeia chamando aldeia)**
+> Sai o povo sem ter medo,
+> vem gente de cada aldeia,
+> a verdade vai na frente,
+> nossa estrada fica cheia!
+>
+> **(Estrofe 6 — Ciclo 1: chegada aos muros e portões do palácio)**
+> Lá nos muros do palácio,
+> o portão vai ter que abrir:
+> quando o povo canta junto,
+> até o rei vai nos ouvir!
+>
+> **(Refrão 3 — Ciclo 1: coro forte da marcha)**
+> Esperançar, esperançar,
+> não é sentar pra esperar:
+> é levantar, é dar a mão,
+> é semear e caminhar!
+> Sozinho eu sou uma gotinha,
+> juntos temos força de mar!
+> Esperançar, esperançar!
+>
+> **(Estrofe 7 — Ciclo 2: o sol nascendo sobre a multidão)**
+> Quem tem justiça no peito
+> marcha junto em alegria:
+> o sol brilha pra nós todos,
+> vai nascer um novo dia!
+>
+> **(Refrão final — Ciclo 2: grande multidão em coro aberto + coda)**
+> Esperançar, esperançar,
+> não é sentar pra esperar:
+> é levantar, é dar a mão,
+> é semear e caminhar!
+> Sozinho eu sou uma gotinha,
+> juntos temos força de mar!
+> Esperançar, esperançar!
+> *(coda)* Esperançar, esperançar!
+
+### 1.4 Atividades de alfabetização aprovadas (2026-12-05, `@alfabetizacao` + `@diversidade-compliance`)
+
+Caps. 45, 52, 53–54 e 59 ficam livres para escuta das canções. Progressão completa em 4 atividades (1 tipo novo no motor: `silabas`, de `ALFABETIZACAO-RECOMENDACOES.md` §8):
+
+| # | Cap. (Pág.) | Habilidade única (BNCC) | Tipo | Conteúdo e gravura progressiva |
+| :---: | :---: | :--- | :--- | :--- |
+| **1** | **Cap. 46** (Pág. 4) *Um Cantor que Escuta* | **Rima** (EF01LP09, EF12LP19) | `escolha` *(versinho com lacuna + rima colorida)* | Versinhos de rascunho de Cauã à luz da vela: `VELA`/`JANELA` (× `MESA`, `PORTA`), `PASSARINHO`/`CAMINHO` (× `MATO`, `RIO`), `CHÃO`/`CANÇÃO` (× `FLOR`, `FOLHA`). Base + 3 etapas até o pergaminho com *"esperançar não é…"* |
+| **2** | **Cap. 51** (Pág. 9) *O Papel da Quitação* | **Síntese silábica** com trocas típicas (EF01LP06/08) | `silabas` *(novo no motor)* | Montar palavras do recibo nas casinhas (sem emoji): `CON•TA` (× `DA`), `PA•GA` (× `BA`), `RE•CI•BO` (× `LE`). `narracaoEtapas: false`. Base + 3 etapas (multidão plural de lavradores ao fundo). |
+| **3** | **Cap. 56** (Pág. 14) *O Cantor Procurado* | **Decodificação atenta — pares mínimos** (EF01LP08/13) | `escolha` *(3 palavras quase iguais)* | Rota de fuga de Grilo e Cauã até a mata verde de **Xervedo** (feira plural ao fundo): `BECO` (× `BICO`, `BOCA`), `MATA` (× `MALA`, `MAPA`), `LAMA` (× `LATA`, `CAMA`). Base + 3 etapas até as pegadas na lama. |
+| **4** | **Cap. 58** (Pág. 16) *O Grande Carvalho Cercado* | **Ordem de frase + compreensão** (EF01LP12, EF12LP01, EF15LP03) | `ordem` *(com distratora)* | **`MARIANA FOGE PELO RIACHO`** (distratora: `TRILHA`, que deixaria pegadas para Gisberto). Base + 4 etapas até Mariana escapar pela outra margem e Gisberto perder o rastro na água. |
+
+### 1.5 Fichas musicais aprovadas (2026-12-05, `@compositor-arranjador`)
+
+- **Perfil vocal fixo de Cauã (constante nas 3 faixas)**: tenor jovem-adulto acolhedor (**C3–C4**, pico suave D4), 1 oitava abaixo da zona de conforto das crianças de 5–8 anos (**C4–C5**, núcleo D4–B4). Bloco positivo para o Lyria: `Warm, gentle young adult male tenor, clear Brazilian Portuguese diction, friendly storyteller phrasing, clean smooth acoustic vocal, bright natural timbre.` + `Sing the Brazilian Portuguese lyrics exactly as written, clear syllable articulation for children.`
+- **Bônus 1 — *A Canção do Bando Verde*** (Cap. 45 · ~1 min 09 s): **Sol Maior (G major)** · **4/4** · **108 BPM** · folk medieval lúdico de feira. Estrofes (`G–D–Em–C`): Cauã + alaúde em dedilhado rítmico; Refrões (`G–C–D–G`): entram palmas suaves e pequeno coro da praça. Forma: Intro `[0:00–0:04]` → E1 `[0:04–0:16]` → Refrão `[0:16–0:28]` → E2 `[0:28–0:40]` → E3 `[0:40–0:52]` → Refrão final `[0:52–1:05]` → Outro `[1:05–1:09]`.
+- **Bônus 2 — *A Flecha de Ouro*** (Cap. 52 · ~1 min 04 s + bloco extra da Rainha ~20 s = ~1 min 24 s total na geração; cortes Caps. 52, 53 e 54): **Fá Maior (F major)** · **`2/4` saltitante** · **136 BPM** · polka/ciranda-giga cômica de teatro de feira (Arranjo A — contraste forte com a Bônus 1). Estrofes (`F–C–Bb–C–F`): Cauã + alaúde percussivo rápido + pandeiro vivo + flauta de madeira travessa; Refrão (`F–Bb–C–F`): entra rabeca saltitante + palmas rápidas no contratempo + coro risonho da feira. Forma: Intro `[0:00–0:04]` → E1 `[0:04–0:15]` → Refrão 1 `[0:15–0:31]` → **`[Interlude]` `[0:31–0:33]`** (2 s limpo para corte Cap. 54) → E2 `[0:33–0:44]` → Refrão 2 `[0:44–1:00]` → `[Outro]` `[1:00–1:04]` (corte limpo da faixa completa de Cauã no Cap. 52) → **Pausa limpa `[1:04–1:07]`** → **`[Solo Female A Cappella]` `[1:07–1:24]`** (última repetição do refrão a capela em voz feminina suave e distraída na mesma melodia, para recorte da Rainha Leonor no Cap. 53).
+- **O Hino — *Esperançar*** (faixa única longa ~2 min 54 s · 2 partes contínuas): **Dó Maior (C major)** (estrofes começam em `Am`: `Am–F–C–G | Am–F–G–C`; refrões em `C`: `C–G–Am–F | C–G–C | F–C–G–C`) · **4/4** · **96 BPM fixos**.
+  - **Parte 1 — Livro 4, Cap. 59 (`[0:00–1:34.5]`)**:
+    - `[0:00–0:13]` E1: só voz de Cauã a capela na cela.
+    - `[0:13–0:26]` E2: entra o outro preso na **gaita de boca** (segura tom e 96 BPM).
+    - `[0:26–0:45]` Refrão 1: entra o bando inteiro na cela (~6 vozes) + gaita + palmas/madeira.
+    - `[0:45–0:58]` E3 (sai pela janela, feira por feira): `0:45` **rabeca** (Feira 1) → `0:49` **flauta de madeira** (Vila do Moinho) → `0:53` **pandeiro + alaúde/violão** + primeiras vozes (Praça da aldeia com criança cantando).
+    - `[0:58–1:11]` E4: entram **tambores de mão** em pulso de marcha + crescendo geral.
+    - `[1:11–1:32]` Refrão 2: grande coro (adultos e crianças) + conjunto completo (nos 4 s finais volta à cela e o carcereiro bate o pé).
+    - `[1:32–1:36]` **Ponte de virada / ponto de corte**: `1:32–1:34` acorde sustentado limpo em Dó Maior (`esperancar-p4.mp3` corta em `1:34.5` com *fade-out* de 1,0 s); `1:34–1:36` **4 batidas firmes de tambores graves de marcha + palmas** puxam a Parte 2 (`esperancar-p5.mp3` entra em `1:34.0`).
+  - **Parte 2 — Livro 5 (`[1:34–2:54]`)**:
+    - `[1:36–1:48]` E5 (Ciclo 1): Cauã + grande coro popular em uníssono decidido; tambores graves (1 e 3), pandeiro e palmas (2 e 4), rabecas em dobra, alaúde/violões em rasgueado cheio, gaita.
+    - `[1:48–2:00]` E6 (Ciclo 1 — muros do palácio): entram flautas de madeira na oitava aguda, tambor médio de marcha e trompas/cornetas folclóricas calorosas.
+    - `[2:00–2:19]` Refrão 3 (Ciclo 1): grande coro em oitavas e terças naturais (crianças C4–C5), palmas coletivas bem audíveis, conjunto pleno.
+    - `[2:19–2:31]` E7 (Ciclo 2 — o sol nascendo): `2:19–2:25` respiro luminoso (tambores recuam só ao tempo 1; entram **sinos suaves/carrilhão**, vozes infantis em destaque cristalino, flautas doces e rabecas em notas longas); `2:25–2:31` rufo crescente de tambores puxa o clímax.
+    - `[2:31–2:54]` Refrão Final + Coda: clímax radiante com grande coro aberto e todos os instrumentos; coda `"Esperançar, esperançar!"` (`2:48–2:54`) com leve *ritardando*, acorde aberto sustentado em Dó Maior (~3 s) + 1 batida final de tambor grave + toque claro de sino, fechando em *decay* acústico natural.
 
 ---
 

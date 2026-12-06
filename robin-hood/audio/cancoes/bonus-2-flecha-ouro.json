@@ -1,0 +1,26 @@
+{
+  "titulo": "A Flecha de Ouro",
+  "capitulo": 52,
+  "recortes": {
+    "cap54_censura": {
+      "arquivo": "bonus-2-censura.mp3",
+      "inicioSegundos": 16.5,
+      "fimSegundos": 31.5,
+      "duracaoSegundos": 15.0
+    }
+  },
+  "tomadaEscolhida": 1,
+  "modelo": "lyria-3.5",
+  "duracaoSegundos": 64.5,
+  "corteFadeOut": "63.0s -> 64.5s (antes do 3o refrao em 67.68s)",
+  "formato": "mp3 44100 Hz stereo 192 kbps",
+  "secoes": [
+    { "secao": "Intro", "inicio": 0.0, "fim": 7.52 },
+    { "secao": "Estrofe 1", "inicio": 7.52, "fim": 16.0 },
+    { "secao": "Refrão 1", "inicio": 16.82, "fim": 29.58 },
+    { "secao": "Interlude", "inicio": 29.58, "fim": 37.4 },
+    { "secao": "Estrofe 2", "inicio": 37.4, "fim": 45.94 },
+    { "secao": "Refrão 2", "inicio": 48.28, "fim": 61.46 },
+    { "secao": "Outro (fade-out)", "inicio": 61.46, "fim": 64.5 }
+  ]
+}

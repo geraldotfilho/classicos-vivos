@@ -1,0 +1,205 @@
+{
+  "titulo": "Hino Esperançar — Parte 1 (Livro 4, Cap. 59)",
+  "capitulo": 59,
+  "tomadaEscolhida": 5,
+  "modelo": "lyria-3.5",
+  "duracaoSegundos": 85.2,
+  "fadeOut": "83.7s -> 85.2s (no silêncio do Interlude antes de 89.5s)",
+  "formato": "mp3 44100 Hz stereo 192 kbps",
+  "secoes": [
+    {
+      "secao": "Estrofe 1 (só voz, Cauã na cela)",
+      "parte": 1,
+      "inicio": 0.0,
+      "fim": 10.4
+    },
+    {
+      "secao": "Estrofe 2 (entra acompanhamento sutil)",
+      "parte": 1,
+      "inicio": 10.4,
+      "fim": 21.62
+    },
+    {
+      "secao": "Refrão 1 (bando + palmas)",
+      "parte": 1,
+      "inicio": 21.62,
+      "fim": 38.24
+    },
+    {
+      "secao": "Estrofe 3 (instrumentos entrando gradualmente)",
+      "parte": 1,
+      "inicio": 38.76,
+      "fim": 48.16
+    },
+    {
+      "secao": "Estrofe 4 (percussão + vozes crescendo)",
+      "parte": 1,
+      "inicio": 48.16,
+      "fim": 59.74
+    },
+    {
+      "secao": "Refrão 2 (grande coro + conjunto)",
+      "parte": 1,
+      "inicio": 59.74,
+      "fim": 75.76
+    },
+    {
+      "secao": "Acorde sustentado + fade-out",
+      "parte": "ponte",
+      "inicio": 75.76,
+      "fim": 85.2
+    }
+  ],
+  "versos": [
+    {
+      "inicio": 0.0,
+      "fim": 2.98,
+      "verso": "Quando a noite fica longa,"
+    },
+    {
+      "inicio": 3.1,
+      "fim": 5.3,
+      "verso": "toda a vila tão calada,"
+    },
+    {
+      "inicio": 5.54,
+      "fim": 6.74,
+      "verso": "corre o rio bem baixinho,"
+    },
+    {
+      "inicio": 6.74,
+      "fim": 9.16,
+      "verso": "deixa a terra bem molhada."
+    },
+    {
+      "inicio": 10.4,
+      "fim": 12.52,
+      "verso": "Nessa terra, sem ter pressa,"
+    },
+    {
+      "inicio": 12.88,
+      "fim": 14.84,
+      "verso": "sementinha lá no escuro,"
+    },
+    {
+      "inicio": 15.08,
+      "fim": 16.98,
+      "verso": "com a força que desperta,"
+    },
+    {
+      "inicio": 17.14,
+      "fim": 19.94,
+      "verso": "brota até no chão mais duro!"
+    },
+    {
+      "inicio": 21.62,
+      "fim": 23.22,
+      "verso": "Esperançar, esperançar,"
+    },
+    {
+      "inicio": 23.5,
+      "fim": 25.36,
+      "verso": "não é sentar pra esperar:"
+    },
+    {
+      "inicio": 25.36,
+      "fim": 27.66,
+      "verso": "é levantar, é dar a mão,"
+    },
+    {
+      "inicio": 27.66,
+      "fim": 29.54,
+      "verso": "é semear e caminhar!"
+    },
+    {
+      "inicio": 29.54,
+      "fim": 32.16,
+      "verso": "Sozinho eu sou uma gotinha,"
+    },
+    {
+      "inicio": 32.16,
+      "fim": 34.66,
+      "verso": "juntos temos força de mar!"
+    },
+    {
+      "inicio": 34.66,
+      "fim": 38.24,
+      "verso": "Esperançar, esperançar!"
+    },
+    {
+      "inicio": 38.76,
+      "fim": 41.22,
+      "verso": "Um já canta lá na feira,"
+    },
+    {
+      "inicio": 41.44,
+      "fim": 43.2,
+      "verso": "outro canta no moinho:"
+    },
+    {
+      "inicio": 43.2,
+      "fim": 45.76,
+      "verso": "quem canta junto do povo"
+    },
+    {
+      "inicio": 45.94,
+      "fim": 48.16,
+      "verso": "nunca mais canta sozinho."
+    },
+    {
+      "inicio": 48.16,
+      "fim": 50.42,
+      "verso": "Podem trancar a janela,"
+    },
+    {
+      "inicio": 50.56,
+      "fim": 52.9,
+      "verso": "podem fechar o portão,"
+    },
+    {
+      "inicio": 52.9,
+      "fim": 54.9,
+      "verso": "mas não há grade nem muro"
+    },
+    {
+      "inicio": 54.9,
+      "fim": 57.48,
+      "verso": "que segure uma canção."
+    },
+    {
+      "inicio": 59.74,
+      "fim": 61.26,
+      "verso": "Esperançar, esperançar,"
+    },
+    {
+      "inicio": 61.48,
+      "fim": 63.36,
+      "verso": "não é sentar pra esperar:"
+    },
+    {
+      "inicio": 63.36,
+      "fim": 65.86,
+      "verso": "é levantar, é dar a mão,"
+    },
+    {
+      "inicio": 65.86,
+      "fim": 67.42,
+      "verso": "é semear e caminhar!"
+    },
+    {
+      "inicio": 67.42,
+      "fim": 70.68,
+      "verso": "Sozinho eu sou uma gotinha,"
+    },
+    {
+      "inicio": 70.94,
+      "fim": 72.8,
+      "verso": "juntos temos força de mar!"
+    },
+    {
+      "inicio": 74.24,
+      "fim": 75.76,
+      "verso": "Esperançar, esperançar!"
+    }
+  ]
+}

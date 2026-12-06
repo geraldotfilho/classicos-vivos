@@ -1,0 +1,42 @@
+{
+  "titulo": "A Flecha de Ouro (Rainha Leonor a capela)",
+  "capitulo": 53,
+  "tomadaEscolhida": 1,
+  "modelo": "lyria-3-clip-preview",
+  "duracaoSegundos": 26.54,
+  "formato": "mp3 44100 Hz stereo 192 kbps",
+  "outputText": "[2.0:6.0] Flecha de Ouro do rei,\n[6.0:10.0] quem ganhou foi no torneio!\n[10.0:14.0] Ô, Xerife, perdeu feio!\n[14.0:18.0] Diz pra todos: \"Foi roubada!\"\n[18.0:22.0] Que trapaça mais furada!\n[22.0:26.0] Só rendeu foi gargalhada!",
+  "versos": [
+    {
+      "inicio": 2,
+      "fim": 6,
+      "texto": "Flecha de Ouro do rei,"
+    },
+    {
+      "inicio": 6,
+      "fim": 10,
+      "texto": "quem ganhou foi no torneio!"
+    },
+    {
+      "inicio": 10,
+      "fim": 14,
+      "texto": "Ô, Xerife, perdeu feio!"
+    },
+    {
+      "inicio": 14,
+      "fim": 18,
+      "texto": "Diz pra todos: \"Foi roubada!\""
+    },
+    {
+      "inicio": 18,
+      "fim": 22,
+      "texto": "Que trapaça mais furada!"
+    },
+    {
+      "inicio": 22,
+      "fim": 26,
+      "texto": "Só rendeu foi gargalhada!"
+    }
+  ],
+  "prompt": "Pure a cappella solo female vocal, unaccompanied singing only, single soft, gentle, absent-minded young queen voice in Brazilian Portuguese, humming and singing playfully to herself in a quiet stone palace hall. Bouncy medieval folk polka melody in F major, 2/4 time, 136 BPM, about 25 seconds long. Sing the Brazilian Portuguese lyrics exactly as written, with clear syllable articulation and a light, absent-minded smile.\n\nLyrics:\n\n[0:00 - 0:02] [Intro]\nSoft, gentle solo female voice humming lightly to herself in F major, 2/4 time.\n\n[0:02 - 0:22] [Verse - Solo Female A Cappella] (Pure unaccompanied solo female voice, soft and absent-minded)\nFlecha de Ouro do rei,\nquem ganhou foi no torneio!\nÔ, Xerife, perdeu feio!\nDiz pra todos: \"Foi roubada!\"\nQue trapaça mais furada!\nSó rendeu foi gargalhada!\n\n[0:22 - 0:26] [Outro]\nSoft, gentle solo female voice fading out into a light playful hum."
+}
