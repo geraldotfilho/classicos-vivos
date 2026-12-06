@@ -1,6 +1,6 @@
-# Robin Hood, Parte 5: atividades de alfabetização (proposta v1, `@alfabetizacao`)
+# Robin Hood, Parte 5: atividades de alfabetização (`@alfabetizacao`, aprovadas pelo coordenador Claude)
 
-Feita sobre a escaleta aprovada em 2026-12-06 (`docs/cadernos/robin-hood-parte-5.md` §1). Leitor de referência: criança de 6 anos lendo com um adulto. **Nada foi programado; tudo depende do aval do humano.**
+Feita sobre a escaleta aprovada em 2026-12-06 (`docs/cadernos/robin-hood-parte-5.md` §1). Leitor de referência: criança de 6 anos lendo com um adulto. **Situação (2026-12-06, coordenador Claude, com delegação do humano):** as atividades 1, 2 e 3 estão **programadas** no rascunho `robin-hood/parte-5.html` (tipos que o motor já tem). Diferenças em relação a esta proposta: o campo `inicio` (1) e as `figura` recortadas (2) ainda não existem no motor ou nas imagens, então a atividade 2 usa emojis por enquanto (🔐 no COFRE); `narracaoEtapas` da atividade 3 ficou `false` até haver narração; a fala final da atividade 3 não diz "deve ter sido o vento" (ninguém do povo mente). **A atividade 4 (tipo novo `separar`) não foi programada**: fica para o Antigravity, com a especificação do §5; o texto do Cap. 70 já traz as duas faixas.
 
 ## 0. Resumo
 
@@ -286,7 +286,7 @@ A narração conta a manhã do Xerife cumprida "do jeito do povo", e as gravuras
 
 Uma quarta palavra, **COROA**, não entra: com o rei e a Rainha ninguém brinca (decisão 8 do humano).
 
-No fim, o povo responde bem sério: "Deve ter sido o vento, senhor Xerife!"
+No fim, a fala celebra as três peças e lembra que o povo, bem sério, só cantarolava o refrão (ninguém do povo mente: decisão do coordenador sobre o parecer de diversidade).
 
 ### 3.2 Por que nasce da história
 
@@ -313,7 +313,7 @@ No fim, o povo responde bem sério: "Deve ter sido o vento, senhor Xerife!"
 ### 3.5 Configuração (`cartoes` e `acoes`)
 
 ```js
-comandoAtividade: 'Leia os cartões e toque nas trapalhadas do Xerife na ordem do dia, da manhã até a rua. Cuidado: uma palavra não entra!',
+comandoAtividade: 'Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!',
 // …
 cena: {
     real: 'p8-real.webp', emoji: '😤',
@@ -360,7 +360,7 @@ acoes: {
             const sec = typeof document !== 'undefined' && document.getElementById('page-8');
             if (sec && sec.classList.contains('page-hidden')) return;
             if (api && typeof api.falar === 'function') {
-                api.falar('Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério: deve ter sido o vento, senhor Xerife!');
+                api.falar('Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!');
             }
             if (api && typeof api.som === 'function') api.som('fanfare');
         }, 1100);
@@ -385,7 +385,7 @@ acoes: {
 - **Base:** o Xerife no salão do palácio de manhã (ele mora lá desde a P4, sem explicação), diante de uma bandeja de café. Uma criada assobia olhando para o teto, e um guarda está em posição de sentido, com cara de anjo.
 - **Etapa 1:** o Xerife cospe o café (borrifo cômico). Ao fundo, na mesa do rei e da Rainha, tudo normal.
 - **Etapa 2:** o Xerife veste a capa roxa e tapa o nariz; linhas de cheiro e um cavalo espiando pela janela.
-- **Etapa 3:** na praça, os cartazes "Procura-se" estão de cabeça para baixo. O Xerife entorta a cabeça para ler, e um guarda aponta o vento, com uma folha voando.
+- **Etapa 3:** na praça, os cartazes "Procura-se" estão de cabeça para baixo. O Xerife entorta a cabeça para ler, e um guarda cantarola, olhando para o céu, com uma folha voando.
 - **Os cartazes sem texto legível** (só o desenho invertido de um rosto), para evitar letra errada da IA.
 
 ---

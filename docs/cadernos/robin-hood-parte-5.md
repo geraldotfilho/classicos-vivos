@@ -6,10 +6,10 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.2 e §5.1, item 1
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ primeira versão aprovada pelo humano para seguir (12 capítulos, 60–71) | 2026-12-06 | — | US$ 0,00 |
-| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ⬜ | — | — | — |
-| 2c Recortes da Parte 2 de *Esperançar* (`esperancar-p5.mp3`, já gravado na P4) | ⬜ conferir o recorte e a minutagem | — | — | — |
-| 1b Redação dos capítulos | ⬜ | — | — | — |
-| 3–4b Ilustrações, `parte-5.html`, animações e QA | ⬜ | — | — | — |
+| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ 4 desenhadas; 3 programadas no rascunho (Caps. 62, 65, 67); a 4ª (tipo novo `separar`, Cap. 70) fica para o Antigravity ([anexo](robin-hood-parte-5-atividades.md)) | 2026-12-06 | ver §4 | US$ 0,00 |
+| 2c Recortes da Parte 2 de *Esperançar* (`esperancar-p5.mp3`, já gravado na P4) | ✅ conferido: o recorte começa em **89,5 s** da faixa master (não em 1:34; `esperancar-master.json`); tocador com versos sincronizados no Cap. 71 | 2026-12-06 | ver §4 | US$ 0,00 |
+| 1b Redação dos capítulos | ✅ Capa + Caps. 60–71 escritos (Sonnet), lapidados (Opus), auditados por diversidade (Opus) e pelo crítico adversarial no papel do autor (Opus); rascunho **só de texto** em `robin-hood/parte-5.html` | 2026-12-06 | ver §4 | US$ 0,00 |
+| 3–4b Ilustrações, animações e QA visual | ⬜ **Antigravity** (pedidos de arte no §1.7) | — | — | — |
 | 5 Leitura do rascunho em família + 6 Narração | ⬜ | — | — | — |
 
 ---
@@ -47,7 +47,7 @@ Só enredo (receita geral §5); as atividades vêm na fase 2, com o `@alfabetiza
 
 ### 1.2 Música da Parte 5
 
-- **Só a Parte 2 de *Esperançar*** (`esperancar-p5.mp3`, recorte da faixa única gravada na P4, a partir de `1:34.0`; ficha no [caderno da P4](robin-hood-parte-4.md) §1.5), no Cap. 71. **Nenhuma canção nova** na P5; uma canção nova fica para a P6 (decisão de 2026-12-06).
+- **Só a Parte 2 de *Esperançar*** (`esperancar-p5.mp3`, recorte da faixa única gravada na P4, a partir de **89,5 s** da master (`esperancar-master.json`; a ficha musical previa 1:34); ficha no [caderno da P4](robin-hood-parte-4.md) §1.5), no Cap. 71. **Nenhuma canção nova** na P5; uma canção nova fica para a P6 (decisão de 2026-12-06).
 - Os refrões cantarolados nas outras páginas (cozinha do Cap. 62, aldeias do Cap. 63) ficam **no texto e na imagem, sem áudio**, como o assobio do Cap. 54: nenhuma página adianta a faixa.
 
 ### 1.3 Arte: o que dá para reaproveitar
@@ -56,13 +56,70 @@ Só enredo (receita geral §5); as atividades vêm na fase 2, com o `@alfabetiza
 - **Cela do Cap. 59**: base dos interlúdios dos Caps. 66 e 70.
 - **Palácio por dentro (cozinha, lavanderia, corredores)**: cenários novos, que servem de palco-base para os Caps. 62, 67 e 68 (Estilo C, `DIRETRIZES_ROBIN_HOOD.md` §11).
 
+### 1.4 Elenco novo e nomes (escolhidos pelo coordenador com o `@diversidade-compliance`, por delegação do humano, 2026-12-06)
+
+Critério: nomear só quem fala ou volta; cruzar etnia e gênero com a função, para o palácio não virar "quem manda é branco, quem serve é negro"; funções de autoridade técnica com personagens negros, pardos, indígenas e asiáticos; nenhuma cor de pele dita no texto (só na arte).
+
+| Personagem (caps.) | Nome | Ficha para a arte |
+| :--- | :--- | :--- |
+| Representante da Vila do Rio (61, 63, 65, 70, 71) | **Dona Rosa do Prado** (da P4 corrigida) | lenço simples, mãos calejadas, mula mansa e carroça remendada; líder escolhida pelas famílias |
+| Guarda do portão (44, 64, 71) | **Davi** | o mesmo do Cap. 44 (branco, armadura cinza), certinho, fica vermelho fácil |
+| Mãe dele (64, 71) | **Dona Nina** | branca, ~55 anos, trança grisalha, xale, faz queijo; estava no torneio |
+| Preso da gaita (59, 66) | **Seu Juca** | o idoso do Cap. 59, cesteiro da feira, bigode branco |
+| Guarda da cadeia (59, 66, 70) | **Bastião** | o do Cap. 59 (branco, chave de latão); esposa **Zezé** (negra) e dois filhos pardos |
+| Cozinheira-chefe do palácio (62, 67, 68) | **Dona Celeste** | branca, ~60 anos, ruivo-grisalha, sardas, colher de pau de maestra |
+| Padeiro (62) | **Seu Dito** | pardo, ~45 anos, alto, bigode fino |
+| Lavanderia (62) | **Tonho** | negro, ~25 anos, avental azul, dobra capas em sete pregas |
+| Chefe da estrebaria (62) | **Lu** | jovem de origem asiática, botas, conhece cada cavalo pelo passo |
+| Guarda do palácio (68) | **Tainá** | indígena, ~25 anos, séria e justa; mostra o recibo do imposto do pai |
+| Criada (53, 62, 68) | **Dona Filó** | a do Cap. 53 (branca, mais velha, touca) |
+| Mordomo do Xerife (36, 67, 68) | **o mordomo** | o da P3; magoado com a culpa da gaveta vazia, conta a confissão e vira testemunha para a P6 |
+| Mestra Helena (42, 65) | — | nunca desenhada: parda, ~65 anos, óculos redondos, cabelo crespo branco, avental de couro, lupa |
+
+### 1.5 Atividades (detalhe no [anexo](robin-hood-parte-5-atividades.md))
+
+| # | Pág. (Cap.) | Habilidade | Tipo | Situação |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | 3 (62) | aliteração: CAFÉ→CANECA, BANANA→BACIA, BOLO→BOCA | `escolha` | ✅ programada (o campo `inicio`, que colore o começo comum, ainda não existe no motor) |
+| 2 | 6 (65) | sílaba que falta: COFRE, FITA, TAMBOR | `completar` com sílaba | ✅ programada (com emojis; as figuras recortadas `p6-fig-*.webp` virão com a arte) |
+| 3 | 8 (67) | ordem até o fim da palavra: CAFÉ → CAPA → CARTAZ (distratora COROA) | `ordem` | ✅ programada (`narracaoEtapas: false` até a narração) |
+| 4 | 11 (70) | separar as palavras: É DAR A MÃO, JUNTOS TEMOS FORÇA DE MAR | **`separar` (novo)** | ⬜ Antigravity: programar o tipo no motor (anexo §5) e a configuração (anexo §4.5) |
+
+### 1.6 Texto: como foi produzido e o que o crítico mudou
+
+- Método do Swarm reduzido no Claude (`RECEITA-COORDENADOR-CLAUDE.md`): direção por capítulo do coordenador → 3 escritores Sonnet em paralelo (um por bloco) → 3 lapidadores Opus → passada de diversidade (Opus) → **crítico adversarial com contexto limpo no papel do autor** (Opus, lendo antes as Issues `revisao-autor` para imitar o rigor do humano). O humano, sem tempo, delegou ao crítico a aprovação dos blocos.
+- Veredito do crítico: **aprovado com ajustes** (6 bloqueios + 45 ajustes, aplicados) e a diversidade, 10 ajustes (aplicados). Bloqueios corrigidos: o juiz não diz mais "foi tudo justo" (testemunha que a flecha acertou **mesmo com a barreira**); os guardas da fita vêm até Mariana por recado de Dona Rosa (ela, procurada, não vai atrás de guardas); Seu Juca foi preso "sem julgamento, sem me deixar explicar" (não mistura "sem prova" com a reclamação que ele admite); Robin ganha gestos na cela (Caps. 66 e 70); o Cap. 71 termina com o céu clareando e o tambor (a música é que traz o sol e o "novo dia").
+- Outras escolhas: ninguém do povo mente nas pegadinhas (Dona Celeste: "O senhor não vive dizendo que não precisa de prova?"); o café salgado é "só uma pitadinha, e só naquela xícara", dito por quem "nunca brincava com comida"; a mãe do guarda no Cap. 69 diz "Filho, cantar não é crime"; a Rainha ouve o **próprio mordomo** (testemunha direta) e o recibo de Tainá; Mariana e Dona Rosa chegam **juntas** ao portão. Licenças mantidas da obra: café e gaita de boca (anacrônicos, já presentes na P4).
+- Caixas *Você sabia?* (conferidas na web, `pesquisa/ROBIN-HOOD.md`): Cap. 60 (água corrente e rastros), Cap. 63 (notícias de boca em boca por mercadores e feiras), Cap. 70 (lanternas de vela e janelinhas de chifre). Uma sobre Leonor da Aquitânia (Cap. 68) foi descartada: ela era **mãe** de Ricardo, e a Rainha Leonor da história é a **esposa** do rei.
+
+### 1.7 Pedidos para a arte (para o Antigravity; parecer do `@diversidade-compliance` sobre o texto final)
+
+Arquivos esperados em `robin-hood/imagens/parte-5/` com os nomes que a página já usa: `pN-real.webp` (N = 0 a 12) e, nas atividades, `p3-stage-1..3`, `p6-stage-1..3`, `p8-stage-1..3` (+ `p6-fig-cofre/fita/tambor.webp` se a figura recortada for adotada; ver anexo §2.6) e `p11-stage-*` para a atividade nova. As etapas das gravuras de cada atividade estão no anexo (§1.7, §2.7, §3.7, §4.7). Reaproveitar: o portão do Cap. 44 (só a tomada inicial do Cap. 71, depois **panorâmica nova** da multidão), a cela do Cap. 59 (Caps. 66 e 70) e palcos-base novos do palácio por dentro (cozinha, lavanderia, corredores; Caps. 62, 67, 68). **Corrigir na cela do Cap. 59 antes de reaproveitar**: Grilo parece criança pequena e de túnica amarela, e Robin está com o arco dentro da cela.
+
+Regras gerais: a multidão é plural em etnia (negros, pardos, indígenas, brancos, asiáticos), idade (bebês, crianças, idosos) e corpo (pessoa de bengala ou muleta, cadeira de rodas puxada à mão ou carroça adaptada, se couber). Todo pano verde é amarrado e nada é pintado no corpo. Nenhuma criança trabalha no palácio. Rei e Rainha sem caricatura de corpo. Os rostos já fixados mantêm a etnia da P4 (Davi, Bastião, Seu Juca, a criada Dona Filó, o mordomo, o juiz e os guardas da fita são brancos).
+
+- **Capa:** Mariana de capa comum (sem verde) e bolsinha de couro. Gisberto ao fundo, sério e competente, sem cara de bobo. Fila de lanternas fechadas (nunca tochas).
+- **P1 (Cap. 60):** riacho raso, água pela canela. Gisberto concentrado no brejo, com sapos olhando. O humor fica na situação.
+- **P2 (Cap. 61):** **Dona Rosa como na P4**: lenço simples na cabeça, mãos calejadas, roupa de lavradora limpa e cuidada (não esfarrapada), mula mansa e carroça remendada à porta. A roda das famílias com muitas mãos levantadas tem homens, mulheres, idosos e jovens. A lavradora do pano verde é uma mulher idosa. Dona Rosa riscando a rota no chão no centro da cena, ao lado de Mariana (não atrás dela).
+- **P3 (Cap. 62):** fichas da escaleta §2. Dona Celeste (branca, ruivo-grisalha, sardas) regendo com a colher de pau. Seu Dito (pardo, alto, bigode fino) no forno. Tonho (negro, avental azul) dobrando a capa roxa. Lu (asiática, botas, chefe da estrebaria) com um cavalo. Dona Filó nas flores. A "turma da cozinha" é mista (homens e mulheres de várias etnias), **só adultos**. A Rainha na porta, ouvindo e de pé, sem mandar. Ninguém de pele escura sozinho em função subalterna.
+- **P4 (Cap. 63):** Dona Rosa **na mula**, à frente do grupo junto com Mariana, e lavradores de carroça e a pé. Menina na garupa da avó, moleiro, feirante. Pano verde no **cabresto** do burrinho (nada preso na orelha). Algumas portas sem pano, sem que isso seja destacado (o pano é escolha).
+- **P5 (Cap. 64):** Dona Nina, branca, trança grisalha, xale marrom, queijo no pano. Davi, o mesmo do Cap. 44, branco e de armadura cinza. Gesto de carinho entre os dois, sem bronca.
+- **P6 (Cap. 65):** Mestra Helena, parda, ~65 anos, óculos redondos, cabelo crespo curto e branco, avental de couro, lupa: segura a flecha com cuidado de perita. Os dois guardas da fita iguais aos da P2. O juiz baixinho de túnica marrom. Dona Rosa ao lado de Mariana na lista.
+- **P7 (Cap. 66):** cela clara de manhã, sem correntes. Seu Juca como no Cap. 59. O bando sem armas, **Cauã sem alaúde**, Grilo de 11–12 anos e de verde (corrigir o erro da p17 antes de reaproveitar a cela). Bastião com a bandeja de café, simpático.
+- **P8 (Cap. 67):** nada de close no sal sendo posto na xícara (não mostrar como se faz). Mostrar o efeito: careta do Xerife, capa cheirando com o cavalo ao fundo, cartaz de cabeça para baixo, caracol passando a ronda. Ninho só se for na bota esquecida na janela, com o passarinho chegando sozinho. Rei e Rainha fora da cena das peças.
+- **P9 (Cap. 68):** Tainá, indígena, ~25 anos, armadura cinza, cabelo liso preso, mostrando o recibo à Rainha, olho no olho. O mordomo cochichando na cozinha, com Dona Celeste ao lado. O rei com os bolinhos **no colo**, sem exagero de corpo. A Rainha à janela, só olhando.
+- **P10 (Cap. 69):** carimbo batendo em branco na mão do Xerife (o rei só cochila, sem caricatura). Guardas com lanças **de pé** diante das mães que cantam, e uma mãe ajeitando o capacete do filho. Pregoeiro no caixote. O chapéu de papel no burrinho é leve e não machuca.
+- **P11 (Cap. 70):** **lanternas fechadas** (de vidro ou papel com proteção), nunca tochas. Na frente: Mariana, Dona Rosa (lenço, mula), Mestra Helena, o juiz e os guardas da fita, lado a lado. Crianças no colo e nos ombros, e as faixas carregadas por crianças *junto de adultos*, no meio do cortejo. Avós de bengala. Quem trabalha no palácio pode aparecer na fila, de roupa de trabalho. Bastião (branco) acenando para Zezé (negra) e os dois filhos pardos; a lanterna fica na mão de Zezé ou presa num bastão alto e não na mão das crianças pequenas.
+- **P12 (Cap. 71):** **Mariana e Dona Rosa lado a lado** diante do portão. Os dois guardas são os do Cap. 44, e as lanças cruzam no começo e depois ficam **de pé, pontas para o céu**. Há uma distância visível entre o povo e o portão: ninguém encosta, empurra ou sobe no muro. Crianças **no meio e atrás**, nos ombros ou no colo, nunca na frente das lanças. Multidão plural, com Dona Nina (pano verde) e Davi a olhando. Quem trabalha no palácio (Celeste, Dito, Tonho, Lu, Filó) olha das janelas e da cozinha, de roupa de trabalho. A Rainha à janela alta, só olhando. A luz do sol nascendo cobre todos por igual.
+
 ---
 
 ## 2. Pendências (não bloqueiam a fase seguinte)
 
-- **Dom Ramiro e as terras do rio**: dependem da solução da **Issue #92** (cavaleiro menos paternalista, mais próximo dos lavradores) e da fala nova da **#94** ("minhas terras são de vocês também"). O abrigo do Cap. 61 é **coletivo** para funcionar com qualquer solução.
+- ~~Dom Ramiro e as terras do rio~~: resolvido na P4 (Issues #92/#94: **Dona Rosa do Prado**, lavradora representante da Vila do Rio); a P5 já usa a versão publicada.
 - **Grande Carvalho (Issue #91)**: o esconderijo é sagrado; a P5 não volta a ele.
-- **Nomes provisórios a decidir**: o guarda do portão e a mãe dele (Cap. 64), o preso da gaita (Cap. 66), a cozinheira (Caps. 62 e 67).
+- ~~Nomes provisórios~~: escolhidos (§1.4); o humano pode trocar qualquer um na leitura.
+- **Para o Antigravity**: arte (§1.7), animações (mapa ficando verde no Cap. 63; palco sincronizado do Cap. 71 com `esperancar-p5.mp3`, como o Cap. 59), a atividade 4 (`separar`), o campo `inicio` (opcional), hotspots das palavras-chave em cada cena e, por último, a narração PT-BR (`docs/narracao/frases-robin-hood-parte-5.json` já exportado).
 - **Propostas do agente sem objeção do humano, a confirmar na leitura**: o guarda do portão ser o mesmo do Cap. 44; o mordomo do Xerife levar a confissão para dentro do palácio; a Parte 2 inteira só no Cap. 71; se for preciso encurtar, os Caps. 66 e 70 viram um só interlúdio de cela.
 
 ## 3. Decisões do humano nesta escaleta (2026-12-06)
@@ -76,3 +133,9 @@ Só enredo (receita geral §5); as atividades vêm na fase 2, com o `@alfabetiza
 7. **Música**: só a Parte 2 de *Esperançar*; outra canção, só na P6.
 8. **O cumprimento "do jeito do povo" das ordens do Xerife** aparece de forma concreta para a criança (sal no café, suco salgado, bife doce, capa com cheiro de cavalo molhado…), **só com o Xerife como alvo**: nas monarquias resta respeito ao rei e à rainha.
 9. **O Xerife mora no palácio**, como os cortesãos dos grandes palácios (pesquisa §2); fica implícito, sem explicação no texto.
+
+## 4. Registro da produção (coordenador Claude, 2026-12-06)
+
+- Sessão na nuvem, branch `claude/vigilant-pasteur-orx4ys`, em paralelo ao Antigravity (que fazia as revisões e a narração da P4). Pausa das 11h54 às 14h40 por fim de cota, com retomada agendada.
+- Entregue na `main` como **rascunho só de texto**: `robin-hood/parte-5.html` (`rascunho: true`, sem imagens: o motor mostra "Ilustração a caminho" com o emoji da cena), listado em `assets/js/acervo.js` (aparece em `sobre.html` → Rascunhos). Tocador da Parte 2 de *Esperançar* no Cap. 71 (botão 🎵, toca ao fim da leitura, faixa de versos sincronizada pela minutagem da master − 89,5 s), sem o palco animado.
+- QA: Playwright em 1280×800 e 800×1280, as 13 páginas sem erro de console e as atividades 1–3 completadas até o fim. Gasto de API: **US$ 0,00**.

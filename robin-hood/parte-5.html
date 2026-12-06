@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#065F46">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Robin Hood - Parte 5 | Clássicos Vivos</title>
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* Robin Hood Parte 5 (RASCUNHO SÓ DE TEXTO): tocador da Parte 2 de Esperançar no Cap. 71.
+           As ilustrações, animações e o palco sincronizado do hino ficam para a fase de arte. */
+        .rh5-musica-barra {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px 10px;
+            width: 100%;
+            margin-top: 4px;
+            padding: 6px 10px;
+            border-radius: 16px;
+            background: rgba(255, 251, 235, 0.96);
+            border: 2px solid #F59E0B;
+            box-shadow: 0 2px 6px rgba(120, 53, 15, 0.10);
+        }
+        .rh5-btn-cancao {
+            flex: 0 0 auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-height: 48px;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            background: #065F46;
+            border: 2px solid #34D399;
+            color: #FFFBEB;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.84rem, 1.55vw, 0.98rem);
+            box-shadow: 0 3px 0 rgba(6, 78, 59, 0.35);
+            cursor: pointer;
+            transition: transform 0.16s ease, background-color 0.2s ease;
+        }
+        .rh5-btn-cancao:active { transform: scale(0.95); }
+        .rh5-btn-cancao.tocando {
+            background: #B45309;
+            border-color: #FCD34D;
+            box-shadow: 0 3px 0 rgba(120, 53, 15, 0.35);
+            animation: rh5BotaoPulsa 2.2s ease-in-out infinite;
+        }
+        .rh5-btn-cancao .rh5-nota-ico { font-size: 1.15em; line-height: 1; }
+        .rh5-verso-pill {
+            flex: 1 1 220px;
+            min-height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 12px;
+            border-radius: 12px;
+            background: #FEF3C7;
+            border: 1.5px solid #F59E0B;
+            color: #78350F;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.86rem, 1.65vw, 1.08rem);
+            line-height: 1.25;
+            text-align: center;
+            opacity: 0;
+            max-height: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            border-width: 0;
+            overflow: hidden;
+            transition: opacity 0.22s ease;
+        }
+        .rh5-verso-pill.visivel {
+            opacity: 1;
+            max-height: 80px;
+            padding: 5px 12px;
+            border-width: 1.5px;
+        }
+
+        /* Notas musicais suaves subindo quando a canção está tocando */
+        .rh5-notas-voando {
+            position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 9;
+            opacity: 0; transition: opacity 0.4s ease;
+        }
+        .rh5-notas-voando.tocando { opacity: 1; }
+        .rh5-nota {
+            position: absolute;
+            bottom: 18%;
+            font-size: clamp(1.1rem, 2.2vw, 1.7rem);
+            color: #FDE047;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+            animation: rh5NotaSobe 4.2s ease-in-out infinite;
+        }
+        .rh5-nota.n1 { left: 16%; animation-delay: 0s; }
+        .rh5-nota.n2 { left: 38%; animation-delay: -1.1s; animation-duration: 4.8s; }
+        .rh5-nota.n3 { left: 62%; animation-delay: -2.2s; animation-duration: 4.4s; }
+        .rh5-nota.n4 { left: 80%; animation-delay: -3.1s; animation-duration: 5.0s; }
+
+        @keyframes rh5NotaSobe {
+            0%   { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.8); }
+            20%  { opacity: 0.92; }
+            75%  { opacity: 0.72; }
+            100% { opacity: 0; transform: translate3d(16px, -110px, 0) scale(1.12); }
+        }
+        @keyframes rh5BotaoPulsa {
+            0%, 100% { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), 0 0 0 0 rgba(253, 224, 71, 0.45); }
+            50%      { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), 0 0 0 6px rgba(253, 224, 71, 0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .rh5-nota, .rh5-btn-cancao.tocando { animation: none !important; }
+        }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+    <script>
+    /* =========================================================================
+       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO
+       Tocador da Parte 2 de Esperançar (Cap. 71), recorte esperancar-p5.mp3 da faixa única gravada na P4.
+       Versos: minutagem de esperancar-master.json menos 89,5 s (início do recorte).
+       (protegido com `typeof document !== 'undefined'` para tools/exportar-frases.mjs)
+       ========================================================================= */
+    const RH5 = (() => {
+        const CANCOES = {
+            12: {
+                src: './audio/cancoes/esperancar-p5.mp3',
+                rotulo: 'Ouvir o Hino Esperançar',
+                versos: [
+                    { ini: 1.46, fim: 3.90, texto: 'Sai o povo sem ter medo,' },
+                    { ini: 3.90, fim: 6.24, texto: 'vem gente de cada aldeia,' },
+                    { ini: 6.24, fim: 8.48, texto: 'a verdade vai na frente,' },
+                    { ini: 8.48, fim: 10.90, texto: 'nossa estrada fica cheia!' },
+                    { ini: 10.90, fim: 13.20, texto: 'Lá nos muros do palácio,' },
+                    { ini: 13.20, fim: 15.14, texto: 'o portão vai ter que abrir:' },
+                    { ini: 15.14, fim: 17.34, texto: 'quando o povo canta junto,' },
+                    { ini: 17.34, fim: 19.76, texto: 'até o rei vai nos ouvir!' },
+                    { ini: 19.76, fim: 22.12, texto: 'Esperançar, esperançar,' },
+                    { ini: 22.12, fim: 24.24, texto: 'não é sentar pra esperar:' },
+                    { ini: 24.24, fim: 26.46, texto: 'é levantar, é dar a mão,' },
+                    { ini: 26.46, fim: 28.34, texto: 'é semear e caminhar!' },
+                    { ini: 28.34, fim: 31.56, texto: 'Sozinho eu sou uma gotinha,' },
+                    { ini: 31.56, fim: 33.70, texto: 'juntos temos força de mar!' },
+                    { ini: 35.50, fim: 36.98, texto: 'Esperançar, esperançar!' },
+                    { ini: 38.28, fim: 40.90, texto: 'Quem tem justiça no peito' },
+                    { ini: 40.90, fim: 43.26, texto: 'marcha junto em alegria:' },
+                    { ini: 43.26, fim: 45.58, texto: 'o sol brilha pra nós todos,' },
+                    { ini: 45.58, fim: 48.00, texto: 'vai nascer um novo dia!' },
+                    { ini: 48.00, fim: 50.66, texto: 'Esperançar, esperançar,' },
+                    { ini: 50.66, fim: 52.76, texto: 'não é sentar pra esperar:' },
+                    { ini: 52.76, fim: 55.02, texto: 'é levantar, é dar a mão,' },
+                    { ini: 55.02, fim: 56.84, texto: 'é semear e caminhar!' },
+                    { ini: 56.84, fim: 60.10, texto: 'Sozinho eu sou uma gotinha,' },
+                    { ini: 60.10, fim: 62.24, texto: 'juntos temos força de mar!' },
+                    { ini: 62.24, fim: 65.70, texto: 'Esperançar, esperançar!' },
+                    { ini: 65.70, fim: 68.64, texto: 'Esperançar, esperançar!' },
+                ]
+            }
+        };
+
+        let audio = null;
+        let paginaAtiva = null;
+        let quadroRaf = 0;
+        let iniciando = false;
+
+        function htmlMusica(pagina) {
+            const cfg = CANCOES[pagina];
+            if (!cfg) return '';
+            return `
+                <div id="rh5-notas-${pagina}" class="rh5-notas-voando" aria-hidden="true">
+                    <span class="rh5-nota n1">♪</span>
+                    <span class="rh5-nota n2">♫</span>
+                    <span class="rh5-nota n3">♪</span>
+                    <span class="rh5-nota n4">♬</span>
+                </div>`;
+        }
+
+        /* Controles fora da gravura (cena.extraAbaixo), como na P4 depois da Issue #95 */
+        function htmlBarraMusica(pagina) {
+            const cfg = CANCOES[pagina];
+            if (!cfg) return '';
+            return `<div class="rh5-musica-barra">
+                    <button type="button" id="rh5-btn-${pagina}" class="rh5-btn-cancao" data-rh5-cancao="${pagina}" aria-pressed="false" aria-label="${cfg.rotulo}">
+                        <span class="rh5-nota-ico" aria-hidden="true">🎵</span>
+                        <span class="rh5-btn-txt">${cfg.rotulo}</span>
+                    </button>
+                    <div id="rh5-verso-${pagina}" class="rh5-verso-pill" aria-live="polite"></div>
+                </div>`;
+        }
+
+        function atualizarUI(pagina, tocando) {
+            if (typeof document === 'undefined') return;
+            const cfg = CANCOES[pagina];
+            if (!cfg) return;
+            const btn = document.getElementById(`rh5-btn-${pagina}`);
+            const notas = document.getElementById(`rh5-notas-${pagina}`);
+            const pill = document.getElementById(`rh5-verso-${pagina}`);
+            if (btn) {
+                btn.classList.toggle('tocando', tocando);
+                btn.setAttribute('aria-pressed', String(tocando));
+                const rotulo = tocando ? 'Pausar Canção' : cfg.rotulo;
+                btn.setAttribute('aria-label', rotulo);
+                const ico = btn.querySelector('.rh5-nota-ico');
+                const txt = btn.querySelector('.rh5-btn-txt');
+                if (ico) ico.textContent = tocando ? '⏸️' : '🎵';
+                if (txt) txt.textContent = rotulo;
+            }
+            if (notas) notas.classList.toggle('tocando', tocando);
+            if (!tocando && pill) {
+                pill.classList.remove('visivel');
+                pill.textContent = '';
+            }
+        }
+
+        function atualizarSincronia() {
+            if (!audio || paginaAtiva === null || audio.paused) return;
+            const cfg = CANCOES[paginaAtiva];
+            const t = audio.currentTime || 0;
+            const pill = document.getElementById(`rh5-verso-${paginaAtiva}`);
+            if (pill && cfg.versos) {
+                const v = cfg.versos.find(x => t >= x.ini && t < x.fim);
+                if (v) {
+                    if (pill.textContent !== v.texto) pill.textContent = v.texto;
+                    pill.classList.add('visivel');
+                } else {
+                    pill.classList.remove('visivel');
+                }
+            }
+            quadroRaf = requestAnimationFrame(atualizarSincronia);
+        }
+
+        function parar(resetar = true) {
+            if (iniciando) return;
+            if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+            if (audio) {
+                try { audio.pause(); if (resetar) audio.currentTime = 0; } catch (e) {}
+            }
+            if (paginaAtiva !== null) atualizarUI(paginaAtiva, false);
+            if (resetar) paginaAtiva = null;
+        }
+
+        function tocar(pagina, { alternar = false } = {}) {
+            if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
+            const cfg = CANCOES[pagina];
+            if (!cfg) return;
+            if (alternar && paginaAtiva === pagina && audio && !audio.paused) {
+                parar(false);
+                return;
+            }
+            parar(paginaAtiva !== pagina);
+            iniciando = true;
+            try {
+                if (typeof stopReadingPage === 'function') stopReadingPage();
+            } catch (e) {}
+            iniciando = false;
+            if (!audio) audio = new Audio();
+            if (paginaAtiva !== pagina) {
+                audio.src = cfg.src;
+                audio.currentTime = 0;
+            }
+            paginaAtiva = pagina;
+            audio.onended = () => {
+                if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+                atualizarUI(pagina, false);
+                paginaAtiva = null;
+            };
+            const p = audio.play();
+            atualizarUI(pagina, true);
+            quadroRaf = requestAnimationFrame(atualizarSincronia);
+            if (p && typeof p.catch === 'function') {
+                p.catch(() => {
+                    if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+                    atualizarUI(pagina, false);
+                    paginaAtiva = null;
+                });
+            }
+        }
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('click', (ev) => {
+                const btn = ev.target.closest && ev.target.closest('[data-rh5-cancao]');
+                if (!btn) return;
+                ev.stopPropagation();
+                tocar(Number(btn.dataset.rh5Cancao), { alternar: true });
+            });
+        }
+
+        return {
+            htmlMusica,
+            htmlBarraMusica,
+            tocar,
+            parar,
+            aoReiniciar: (pagina) => { if (paginaAtiva === pagina) parar(true); }
+        };
+    })();
+
+    /* =========================================================================
+       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO (RASCUNHO SÓ DE TEXTO)
+       Sem ilustrações ainda: o motor mostra "Ilustração a caminho" com o emoji da cena.
+       Os nomes de arquivo (pN-real.webp, pN-stage-K.webp) já seguem o padrão para a fase de arte.
+       ========================================================================= */
+    window.LIVRO = {
+        obra: 'Robin Hood',
+        autor: 'Howard Pyle e lendas tradicionais',
+        parte: 5,
+        totalPartes: 6,
+        rascunho: true,
+        imagens: './imagens/parte-5/',
+        fim: {
+            mensagem: "🌟 O sol nasceu sobre a colina e a canção do povo já passou por cima dos muros, mas o portão do palácio continua fechado! O que o Rei Ricardo vai fazer quando escutar de verdade? Descubra na Parte 6!",
+            proxima: null,
+            proximaRotulo: 'Parte 6 (em breve)'
+        },
+        paginas: [
+            {
+                capa: true,
+                titulo: "Parte 5: A Força da Canção",
+                texto: `Nesta parte, Lady Mariana está sozinha no meio da noite, com muita {{CORAGEM|CO • RA • GEM|💪}} no peito e a bolsinha de couro na cintura. Na bolsinha vão as três provas. E, atrás dela, vem Gisberto, o rastreador de botas macias, que enxerga até um galhinho quebrado no escuro.
+
+                    Logo uma {{ALDEIA|AL • DEI • A|🏘️}} chama a outra, e panos verdes brotam nas portas, nas janelas e nos chapéus. Até dentro do palácio, quem acorda antes do rei começa a cantarolar baixinho. E aparece um decreto novo que ninguém, ninguém mesmo, consegue cumprir!
+
+                    Numa noite escura, a estrada da colina se enche de luzinhas, uma atrás da outra. Cada pessoa leva uma {{LANTERNA|LAN • TER • NA|🏮}} acesa e uma canção na boca. Será que uma canção chega mais longe do que um muro alto?`,
+                cena: {
+                    real: 'p0-real.webp', emoji: "🌟",
+                    alt: "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão",
+                    legendaReal: "🌟 A Força da Canção"
+                }
+            },
+            {
+                capitulo: "🌊 Capítulo 60 • A Outra Margem", corCapitulo: 'text-emerald-700',
+                titulo: "Pegadas de Trás para a Frente",
+                voceSabia: "Água corrente é uma ótima ajudante de quem não quer ser seguido: ela amassa e leva embora as pegadas! Mas quem sabe seguir rastros olha as margens, onde a lama guarda o pé e o capim fica amassado. Por isso Mariana escolheu pisar nas pedras!",
+                texto: `O dia inteiro, Lady Mariana andou riacho abaixo, pela água rasa, para não deixar rastro. Só quando escureceu, plof, ela subiu na outra margem, pingando da capa até as botas. Onde estariam os sete amigos agora? Apertou a bolsinha bem fechada: as três provas continuavam sequinhas.
+
+                    Então o vento trouxe uma cantiga lá de longe. Não era a voz de Cauã. Eram muitas vozes juntas, vindas das aldeias: "Esperançar, esperançar, não é sentar pra esperar!" Mariana sorriu no escuro. Ela não estava sozinha.
+
+                    Do outro lado da água, uma lanterna balançava entre as árvores. Era Gisberto, procurando a trilha. Mariana pensou feito rastreador: ele quer pegadas? Pois vai ganhar pegadas! Andou pelo barro até o brejo, deixando uma {{PEGADA|PE • GA • DA|👣}} atrás da outra. Depois voltou de costas, pisando dentro das mesmas marcas, e saiu pulando de {{PEDRA|PE • DRA|🪨}} em pedra para o lado oposto.
+
+                    Gisberto cruzou o riacho, achou as pegadas fresquinhas e sorriu, frio. Seguiu as marcas sem perder nenhuma. Elas terminavam no brejo, onde só havia lama e um {{SAPO|SA • PO|🐸}} gordo: croac! Gisberto era muito bom no que fazia. Mas, naquela noite, Mariana foi melhor. Ela já ia longe, rumo às terras do rio.`,
+                cena: {
+                    real: 'p1-real.webp', emoji: "🌊",
+                    alt: "À noite, Lady Mariana sai molhada do Riacho Fundo na outra margem e pisa de pedra em pedra enquanto, ao longe, a lanterna de Gisberto procura a trilha",
+                    legendaReal: "🌊 Pegadas para o Lado Errado"
+                }
+            },
+            {
+                capitulo: "🌾 Capítulo 61 • As Terras do Rio", corCapitulo: 'text-amber-700',
+                titulo: "O Primeiro Pano Verde",
+                texto: `Ainda era noite quando Mariana chegou à Vila do Rio, onde a roça é de todas as famílias juntas. Toc, toc! Dona Rosa abriu a porta com uma lamparina: — Mariana! Entre, entre! Nossa casa é de vocês, lembra?
+
+                    No terreiro, as famílias fizeram uma roda. Mariana mostrou as três {{PROVAS|PRO • VAS|🔎}}: o rascunho do cartaz com carimbo roxo, a carta da barreira e o recibo da Flecha de Ouro. Dona Rosa ergueu o seu recibo, o da dívida paga ao Barão: — Papel assinado salvou nossas terras! E Mariana contou o plano: — O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro!
+
+                    Dona Rosa perguntou à roda quem ia junto. Subiu uma {{MÃO|MÃO|✋}}, depois outra, depois mais outra, até não sobrar nenhuma no colo. Uma lavradora rasgou a ponta de um pano verde, verde feito o bando, e amarrou no braço. Era o primeiro sinal.
+
+                    Logo cada família tinha um pano verde no braço. Dona Rosa riscou o chão com um graveto: aqui, o rio; ali, o moinho; lá, a feira. O {{GALO|GA • LO|🐓}} nem tinha cantado, e as terras do rio já eram as primeiras a ficar verdes.`,
+                cena: {
+                    real: 'p2-real.webp', emoji: "🌾",
+                    alt: "Na Vila do Rio, de madrugada, Dona Rosa e as famílias lavradoras fazem uma roda perto do fogão enquanto Mariana mostra as três provas e uma lavradora amarra um pano verde no braço",
+                    legendaReal: "🌾 O Primeiro Pano Verde"
+                }
+            },
+            {
+                capitulo: "🍞 Capítulo 62 • Quem Acorda Antes do Rei", corCapitulo: 'text-purple-700',
+                titulo: "Uma Canção Entre as Panelas",
+                comandoAtividade: "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.",
+                texto: `O palácio acordava antes do sol. Seu Dito, o padeiro, sabia a hora do {{PÃO|PÃO|🍞}} pelo cheiro do forno. Na {{COZINHA|CO • ZI • NHA|🍳}}, Dona Celeste e sua turma mexiam os caldeirões. Tonho dobrava capas em sete pregas, Lu conhecia cada {{CAVALO|CA • VA • LO|🐴}} pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno. Todos vindos das aldeias.
+
+                    Sem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia! Para espantar o sono sem acordar ninguém, a cozinha brincava de guardar cada coisa num lugar que começa com o mesmo som. O café na caneca: ca, ca! Ainda faltava arrumar a banana e o bolo.
+
+                    Seu Dito amassava a massa e cantarolava: "Esperançar, esperançar..." Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum. Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.
+
+                    A Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir. Lá em cima, o rei roncava nas almofadas: rrronc! No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.`,
+                cena: {
+                    real: 'p3-real.webp', emoji: "🍞",
+                    alt: "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir",
+                    legendaReal: "🍞 Quem Acorda Antes do Rei",
+                // A gravura mostra a resposta (caneca, bacia, boca): a narração não conduz as etapas
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '☕ Café Quentinho na Caneca!',
+                        '🍌 Bananas na Bacia, em Cima da Mesa!',
+                        '🍰 Um Pedacinho de Bolo para Quem Acorda Cedo!'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'escolha',
+                    rotulo: '☕ Brincadeira do começo igual:',
+                    itens: [
+                        {
+                            id: 'cafe', emoji: '☕', inicio: 'CA',
+                            frase: 'O CAFÉ vai na ___!',
+                            pista: 'Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?',
+                            fala: 'O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!',
+                            opcoes: [
+                                { texto: 'XÍCARA', dica: 'Na xícara? Café vai na xícara, sim, mas xícara começa com xi! A brincadeira é o começo igual: ca... fé. Procure o cá!' },
+                                { texto: 'CANECA', certa: true },
+                                { texto: 'GAVETA', dica: 'Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!' }
+                            ]
+                        },
+                        {
+                            id: 'banana', emoji: '🍌', inicio: 'BA',
+                            frase: 'A BANANA vai na ___!',
+                            pista: 'Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?',
+                            fala: 'A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!',
+                            opcoes: [
+                                { texto: 'CESTA', dica: 'Na cesta? Banana fica na cesta, sim, mas cesta começa com cê! Escute o começo: ba... na... na. Procure o bá!' },
+                                { texto: 'PATA', dica: 'Na pata? Pata é o pé do pato! E pata começa com pá, de pato. Banana começa com bá, de bola!' },
+                                { texto: 'BACIA', certa: true }
+                            ]
+                        },
+                        {
+                            id: 'bolo', emoji: '🍰', inicio: 'BO',
+                            frase: 'O BOLO vai na ___!',
+                            pista: 'E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?',
+                            fala: 'O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!',
+                            opcoes: [
+                                { texto: 'BOCA', certa: true },
+                                { texto: 'MESA', dica: 'Na mesa? O bolo fica na mesa, sim, mas mesa começa com mê! Escute: bo... lo. Procure o bô!' },
+                                { texto: 'TOCA', dica: 'Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!' }
+                            ]
+                        }
+                    ]
+                }
+                }
+            },
+            {
+                capitulo: "🗺️ Capítulo 63 • Aldeia Chama Aldeia", corCapitulo: 'text-rose-700',
+                titulo: "O Reino Vai Ficando Verde",
+                voceSabia: "Antes do correio, as notícias andavam de pé, de carroça e de barco! Quem trazia as novidades eram os mercadores, os peregrinos e os viajantes, e as feiras e os mercados eram os melhores lugares para contar e ouvir. Uma boa história podia atravessar o reino de boca em boca!",
+                texto: `De manhã cedinho, Mariana, Dona Rosa e os lavradores da Vila do Rio pegaram a estrada. Uns iam de carroça, outros a pé na poeira, e Dona Rosa na mula mansa: poc, poc. Mariana ia de capa comum, com o capuz baixo. Por onde passavam, o povo já cantarolava o refrão, desde a noite em que a canção escapou da cela.
+
+                    Em cada {{ALDEIA|AL • DEI • A|🏘️}}, Mariana contava o que levava na bolsinha e mostrava de pertinho a quem pedisse. E cada aldeia mandava alguém chamar a seguinte: uma menina na garupa da avó, um moleiro com farinha no bigode, uma feirante de cesto no braço. — Vá chamar a aldeia de lá!
+
+                    Quem quis amarrou pano verde na porta, na janela, no chapéu e até no cabresto de um burrinho. Quem desenhasse o {{MAPA|MA • PA|🗺️}} do reino naquela semana ia gastar muita tinta {{VERDE|VER • DE|💚}}: aldeia por aldeia, tudo ia ficando verdinho, feito grama depois da chuva.
+
+                    Por último, chegaram à Vila do Moinho, onde tudo tinha começado. O espantalho do milharal ganhou um pano verde no braço de palha e pareceu sorrir. E a roda do moinho girou, chuá, chuá, chuá, com uma fita verde dançando na ponta.`,
+                cena: {
+                    real: 'p4-real.webp', emoji: "🗺️",
+                    alt: "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
+                    legendaReal: "🗺️ Aldeia Chama Aldeia"
+                }
+            },
+            {
+                capitulo: "🧀 Capítulo 64 • O Guarda do Portão", corCapitulo: 'text-teal-700',
+                titulo: "Um queijo embrulhado e uma verdade inteira",
+                texto: `Era dia de folga de Davi, o guarda que tinha barrado Mariana no portão. Ele esperava na pracinha ao pé da colina. Lá vinha a mãe dele, Dona Nina, que era gente da vila, e das boas. Trazia a trança grisalha, um xale nos ombros, um {{QUEIJO|QUEI • JO|🧀}} embrulhado e um pano verde no braço.
+
+                    Sentaram num banco de pedra, e ela contou, devagarinho: — Eu estava no torneio, filho. Vi o Xerife mandar fincar a barreira. Vi Robin acertar mesmo assim! E ouvi o Xerife gritar: a flecha do rei! Se era do rei, quem pegou sem avisar foi ele. E você fecha o portão para quem quer contar isso ao rei?
+
+                    Davi ficou vermelho feito {{TOMATE|TO • MA • TE|🍅}}: — São ordens do Xerife, mãe! Dona Nina não brigou. Pôs o queijo na mão dele, fechou os dedos do filho por cima e disse, mansinha: — Ordem não muda o que meus olhos viram, filho.
+
+                    À noite, Davi voltou a ser {{GUARDA|GUAR • DA|💂}} do portão, de lança na mão. Lá de baixo, da vila, subia o canto: esperançar, esperançar! Davi ficou firme, olhando o portão fechado. Só que, no bolso, os dedos dele apertavam o paninho do queijo da mãe.`,
+                cena: {
+                    real: 'p5-real.webp', emoji: "🧀",
+                    alt: "Na pracinha ao pé da colina, o guarda Davi, de folga, recebe a visita da mãe, Dona Nina, que traz um queijo e um pano verde amarrado no braço",
+                    legendaReal: "🧀 O Guarda do Portão e Sua Mãe"
+                }
+            },
+            {
+                capitulo: "🔎 Capítulo 65 • As Testemunhas", corCapitulo: 'text-sky-700',
+                titulo: "Um nome depois do outro na lista",
+                comandoAtividade: "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.",
+                texto: `Mariana pegou papel e pena. Com Dona Rosa, bateu à porta de Mestra Helena, a ourives, que trabalha com ouro. Ela girou a chave do {{COFRE|CO • FRE|🔐}}: créc! Lá dentro, brilhava a Flecha de Ouro. — Fui eu que assinei aquele recibo! Mariana escreveu o primeiro nome da lista.
+
+                    Depois, por recado de Dona Rosa, vieram os dois guardas da {{FITA|FI • TA|🎀}}, de pano verde escondido no bolso. Riram de si mesmos: — Ficamos enrolados feito pacote de presente! Só faltou o laço! Então baixaram a voz, de orelhas vermelhas: — Fomos nós que carregamos a barreira, por ordem do Xerife. Queremos consertar isso! Mariana anotou mais dois nomes.
+
+                    Por último, acharam o juiz do torneio: baixinho, de túnica marrom, com o {{TAMBOR|TAM • BOR|🥁}} debaixo do braço. Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio. Eu vi! Mariana anotou o nome dele, com letra redondinha.
+
+                    Cada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto! O juiz bateu o tambor para carimbar a promessa: tum, tum, tum. À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro nomes no papel.`,
+                cena: {
+                    real: 'p6-real.webp', emoji: "📝",
+                    alt: "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor",
+                    legendaReal: "📝 Quem Viu de Perto Vai Contar",
+                // A criança escreve a lista: a narração não conduz as gravuras (roubaria a atividade)
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '🔐 Mestra Helena e a Flecha no Cofre',
+                        '🎀 Os Guardas da Fita Contam Tudo',
+                        '🥁 O Juiz Rufa o Tambor e Vai Junto'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'completar',
+                    rotulo: '📝 A lista das testemunhas:',
+                    ordem: ['cofre', 'fita', 'tambor'],
+                    itens: [
+                        { id: 'cofre', palavra: 'COFRE', silabas: 'CO • FRE', falta: 'CO', posicao: 0,
+                          emoji: '🔐', opcoes: ['CO', 'GO', 'CA'],
+                          dicas: {
+                              GO: 'Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.',
+                              CA: 'Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!'
+                          } },
+                        { id: 'fita', palavra: 'FITA', silabas: 'FI • TA', falta: 'TA', posicao: 2,
+                          emoji: '🎀', opcoes: ['TA', 'DA', 'LA'],
+                          dicas: {
+                              DA: 'Com DA, fica fida! Fida não existe! Escute de novo: fi... ta... fita! Termina com o som de tatu.',
+                              LA: 'Com LA, fica fila! Fila é gente esperando a vez, não enrola guarda nenhum! Escute de novo: fi... ta... fita!'
+                          } },
+                        { id: 'tambor', palavra: 'TAMBOR', silabas: 'TAM • BOR', falta: 'TAM', posicao: 0,
+                          emoji: '🥁', opcoes: ['TAM', 'DAM', 'TA'],
+                          dicas: {
+                              DAM: 'Com DAM, fica dambor! Dambor não existe! Escute de novo: tam... bor... tambor! Começa com o som de tatu.',
+                              TA: 'Com TA, fica tabor! Faltou o som que sai pelo nariz: taaam! Escute: tam... bor... tambor!'
+                          } }
+                    ]
+                }
+                }
+            },
+            {
+                capitulo: "🎶 Capítulo 66 • O Preso da Gaita", corCapitulo: 'text-emerald-700',
+                titulo: "Na cela, o medo não cresce",
+                texto: `De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?
+
+                    — Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.
+
+                    Mestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!
+
+                    Nisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda da cadeia, com o café numa bandeja. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando trocou um sorriso. Robin piscou para Grilo: era Mariana, só podia ser! Cauã cantarolou baixinho, e Seu Juca foi atrás com a gaita.`,
+                cena: {
+                    real: 'p7-real.webp', emoji: "🎶",
+                    alt: "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e conta dos panos verdes lá fora",
+                    legendaReal: "🎶 O Preso da Gaita"
+                }
+            },
+            {
+                capitulo: "🧂 Capítulo 67 • A Verdade Corre Pelos Corredores", corCapitulo: 'text-amber-700',
+                titulo: "Sal no café e cartazes de cabeça para baixo",
+                comandoAtividade: "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!",
+                texto: `O refrão corria pelos corredores do palácio, da cozinha à lavanderia, do estábulo à sala dos guardas. O mordomo do Xerife andava magoado: levou a culpa da gaveta vazia e da despensa raspada. Cochichou para Dona Celeste: — O próprio Xerife me contou! Ele pegou a flecha do rei escondido e perdeu, mesmo com a barreira!
+
+                    Daí em diante, o Xerife passou a receber recados do jeito do povo. De manhã, o {{CAFÉ|CA • FÉ|☕}} dele chegou com sal no lugar do açúcar. Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara! O café do rei e da Rainha chegou normal, docinho. Depois, a {{CAPA|CA • PA|🧥}} roxa voltou da lavanderia com cheirinho de cavalo molhado.
+
+                    Na rua, cada {{CARTAZ|CAR • TAZ|🪧}} de Procura-se Mariana apareceu pregado de cabeça para baixo. A ronda marchava tão devagar que um caracol passou na frente!
+
+                    O Xerife ficou roxo feito a capa: — Quem foi que fez isso? Ninguém mentiu. Uns deram de ombros, outros cantarolaram. Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova? O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!`,
+                cena: {
+                    real: 'p8-real.webp', emoji: "😤",
+                    alt: "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente",
+                    legendaReal: "😤 Uma Manhã Muito Estranha para o Xerife",
+                // Rascunho: os ids de frase das etapas entram com a narração (Issue #78)
+                narracaoEtapas: false,
+                realCena: (st) => {
+                    const n = st.usados.size;
+                    if (n === 0) return null;
+                    const etapas = [null, 'p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp'];
+                    const legendas = [
+                        null,
+                        '☕ Pfff! Café com Sal!',
+                        '🐴 A Capa Roxa com Cheiro de Cavalo Molhado!',
+                        '🙃 Cartazes de Cabeça para Baixo!'
+                    ];
+                    return { src: etapas[n], legenda: legendas[n] };
+                },
+                cartoes: {
+                    tipo: 'ordem',
+                    faixaVazia: 'A manhã do Xerife, na ordem:',
+                    ordem: ['cafe', 'capa', 'cartaz'],
+                    // COROA é a distratora (compreensão: as peças são só com o Xerife). CAFÉ, CAPA e CARTAZ começam com CA: só lendo até o fim.
+                    itens: [
+                        { id: 'capa', palavra: 'CAPA', emoji: '🧥', dica: 'Essa é ca... pa, capa! Leia até o fim. A capa vem depois: logo cedinho, o Xerife toma o... ca... fé!' },
+                        { id: 'coroa', palavra: 'COROA', emoji: '👑', dica: 'Coroa? A coroa é do rei, e com o rei e a Rainha ninguém brinca! As trapalhadas são só com o Xerife.' },
+                        { id: 'cafe', palavra: 'CAFÉ', emoji: '☕' },
+                        { id: 'cartaz', palavra: 'CARTAZ', emoji: '🙃', dica: 'Car... taz! Os cartazes ficam lá fora, na praça. O Xerife só sai depois de tomar o café e vestir a capa!', acao: 'celebrarJeitoDoPovo' }
+                    ]
+                }
+                }
+            },
+            {
+                capitulo: "👂 Capítulo 68 • A Rainha Escuta", corCapitulo: 'text-purple-700',
+                titulo: "Papel na mão, dúvida que vira certeza",
+                texto: `A Rainha Leonor tinha um costume que o rei não tinha: ela sabia {{OUVIR|OU • VIR|👂}}. Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic. Na cozinha, ouviu o próprio mordomo, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.
+
+                    Depois veio Tainá, a guarda séria e justa. Tirou do bolso um papel dobradinho: o {{RECIBO|RE • CI • BO|🧾}} do imposto do pai, que planta na roça. — Majestade, o imposto do meu pai é dobrado. Está escrito aqui! A Rainha leu uma vez, leu outra vez, devagarinho. Não era conversa de feira: era papel assinado e gente que ouviu. A dúvida grande virou certeza: o Xerife andava enganando o rei.
+
+                    A Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo. — Ricardo, preciso falar do Xerife! O rei nem levantou os olhos: — Depois da festa, querida. Os bolinhos, como sempre, ganharam.
+
+                    Então a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando.`,
+                cena: {
+                    real: 'p9-real.webp', emoji: "👂",
+                    alt: "A Rainha Leonor escuta a criada, a cozinheira e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
+                    legendaReal: "👂 A Rainha Escuta"
+                }
+            },
+            {
+                capitulo: "📜 Capítulo 69 • O Decreto que Ninguém Cumpre", corCapitulo: 'text-rose-700',
+                titulo: "Plac! Um carimbo sem tinta",
+                texto: `O Xerife via verde por toda parte: no chapéu do carroceiro, na janela da padaria, até na corda do varal! Correu ao salão, onde o rei cochilava nas almofadas. — Majestade, assine este novo decreto! Proibido cantar Esperançar! Proibido pano verde! O rei rabiscou o nome sem nem abrir direito os olhos.
+
+                    Com tanta pressa, o Xerife esqueceu de molhar o {{CARIMBO|CA • RIM • BO|🔏}} na tinta. Bateu com força: plac! E nada. No papel, nem um pinguinho de roxo. O lugar do carimbo ficou branquinho, branquinho, feito lençol lavado.
+
+                    Mesmo assim, o {{PREGOEIRO|PRE • GO • EI • RO|📢}}, que lê os avisos do reino em voz alta, subiu no caixote da praça. Leu tão baixinho, tão baixinho, que nem o pombo do telhado escutou. Depois, o Xerife mandou os guardas prenderem quem cantasse. Na praça, encontraram as próprias mães e avós cantando! Pararam, de boca aberta.
+
+                    — Filho, cantar não é crime — disse uma delas, ajeitando o capacete dele. Ninguém prendeu ninguém. Na feira, o {{DECRETO|DE • CRE • TO|📜}} sem carimbo virou piada: um feirante dobrou o papel em forma de chapéu e pôs na cabeça do seu burrinho. E a praça inteira cantou mais alto, rindo de orelha a orelha.`,
+                cena: {
+                    real: 'p10-real.webp', emoji: "📜",
+                    alt: "O Xerife bate o carimbo num decreto que sai em branco enquanto, na praça, o pregoeiro lê baixinho e o povo canta",
+                    legendaReal: "📜 O Decreto que Ninguém Cumpre"
+                }
+            },
+            {
+                capitulo: "🏮 Capítulo 70 • Lanternas na Estrada", corCapitulo: 'text-teal-700',
+                titulo: "Um rio de luzes rumo à colina",
+                voceSabia: "Antes da luz elétrica, quem andava de noite levava uma lanterna com uma velinha dentro! Antes de o vidro se espalhar, as janelinhas eram muitas vezes de lâminas finas de chifre de animal, que deixavam a luz passar e protegiam a chama do vento.",
+                texto: `À noite, o povo das aldeias se juntou na estrada, cada um com sua {{LANTERNA|LAN • TER • NA|🏮}} e um pano verde no braço. Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz do torneio e os dois guardas da fita. Atrás vinham famílias inteiras: avós de bengala, mães, pais, crianças no colo e nos ombros.
+
+                    A fila de luzinhas serpenteava pela estrada feito um rio de vaga-lumes, rumo à colina do palácio. Ninguém levava arma: só lanternas e cestos de pão quentinho. As {{CRIANÇAS|CRI • AN • ÇAS|🧒}} carregavam duas faixas com versos do refrão, pintadas tão às pressas que as letras saíram grudadas!
+
+                    A estrada passava ao pé da colina da cadeia. Pela janelinha da cela, o bando viu as luzinhas lá embaixo. — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno. Robin apertou a grade, de olhos brilhando. Cauã, sem o alaúde, sorriu de coração cheio: a canção tinha virado estrada!
+
+                    Do lado de fora da cadeia, o guarda Bastião reconheceu a própria {{FAMÍLIA|FA • MÍ • LIA|👨‍👩‍👧‍👦}} na multidão: a mulher e os dois filhos, de lanterna no alto. Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!`,
+                cena: {
+                    real: 'p11-real.webp', emoji: "🏮",
+                    alt: "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas pintadas, e da janelinha da cela o bando vê as luzes passando",
+                    legendaReal: "🏮 Lanternas na Estrada"
+                }
+            },
+            {
+                capitulo: "🌅 Capítulo 71 • Esperançar: o Portão", corCapitulo: 'text-sky-700',
+                titulo: "Quando o sol chega à colina",
+                texto: `No fim da madrugada, Mariana e Dona Rosa pararam diante do mesmo {{PORTÃO|POR • TÃO|🚪}} de ferro, grande e frio. Os mesmos dois guardas cruzaram as lanças: clanc! Um deles era Davi, aquele que tinha dito: "O rei não recebe gente da vila!" Mas desta vez ninguém estava sozinho.
+
+                    Atrás delas, a {{MULTIDÃO|MUL • TI • DÃO|👥}} enchia a colina: feirantes, lavradores, testemunhas, avós e crianças sonolentas, de lanternas na mão. Nos muros, os guardas reconheciam mães, irmãos e vizinhos. Davi viu Dona Nina, de pano verde no braço, e ela piscou para ele. As lanças foram ficando de pé, uma a uma.
+
+                    Então alguém começou a cantarolar o refrão, de boca fechada. Depois outro, e mais outro, até o som subir pelos muros feito trepadeira. Da janela alta, a Rainha escutava, de olhos brilhando. Lá dentro, o rei acordou com o canto, e o bolinho de mel caiu da mão dele: pof!
+
+                    Lá no fundo, o céu começou a clarear. Ninguém empurrou nem gritou: o povo ficou firme, de mãos dadas, esperando o {{SOL|SOL|☀️}}. O portão continuava fechado... por enquanto. Então o juiz ergueu o tambor: tum, tum, tum, tum! E a colina inteira começou a cantar.`,
+                cena: {
+                    real: 'p12-real.webp', emoji: "🌅",
+                    alt: "Ao amanhecer, Mariana diante do portão do palácio com a multidão plural enchendo a colina atrás dela, lanternas e panos verdes, enquanto a Rainha olha da janela",
+                    legendaReal: "🌅 O Povo Diante do Portão",
+                    extra: RH5.htmlMusica(12),
+                    extraAbaixo: RH5.htmlBarraMusica(12),
+                    aoTerminarLeitura: () => RH5.tocar(12),
+                    aoPararAudio: () => RH5.parar(true),
+                    aoReiniciar: () => RH5.aoReiniciar(12)
+                }
+            }
+        ],
+        acoes: {
+            celebrarJeitoDoPovo: (api) => {
+                const st = api && api.estado;
+                setTimeout(() => {
+                    if (!st || !st.completo) return;
+                    const sec = typeof document !== 'undefined' && document.getElementById('page-8');
+                    if (sec && sec.classList.contains('page-hidden')) return;
+                    if (api && typeof api.falar === 'function') {
+                        api.falar('Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!');
+                    }
+                    if (api && typeof api.som === 'function') api.som('fanfare');
+                }, 1100);
+            }
+        }
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>

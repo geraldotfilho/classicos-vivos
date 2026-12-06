@@ -4,6 +4,11 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-12-06 (tarde) — Robin Hood Parte 5 (*A Força da Canção*): rascunho só de texto (coordenador Claude)
+- **Texto**: Capa + Caps. 60–71 pelo Swarm reduzido no Claude (escritores Sonnet, lapidadores Opus, diversidade Opus, crítico adversarial Opus no papel do autor), sobre a escaleta aprovada; elenco novo nomeado; 3 caixas *Você sabia?* com fontes (`pesquisa/ROBIN-HOOD.md`).
+- **Atividades**: 3 programadas (`escolha` de aliteração, `completar` com sílaba, `ordem` com distratora); a 4ª (`separar`, tipo novo) especificada para o Antigravity.
+- **Página**: `robin-hood/parte-5.html` (`rascunho: true`), sem imagens, com o tocador da Parte 2 de *Esperançar* no Cap. 71; QA Playwright nos dois tamanhos. Gasto: US$ 0,00. Caderno: [`cadernos/robin-hood-parte-5.md`](cadernos/robin-hood-parte-5.md).
+
 ## 2026-12-06 — Robin Hood Parte 4 (*A Canção de Cauã*): narração PT-BR gravada e publicação na estante principal
 - **Narração PT-BR (`gemini-3.8-flash-tts` Flex, API autorizada)**: voz de **Cauã** escolhida de ouvido pelo humano entre 5 candidatas (`pt-br-advisor-10`) e elenco novo da Parte 4 adicionado em `robin-hood/audio/narracao/elenco.json` (Barão, Rainha Leonor, Dona Rosa do Prado, Pregoeiro, Feirante, Rapaz). Gravadas **18/18 páginas inteiras**, **51/51 palavras-chave** (37 novas), **48/48 falas de atividade** e `minutagem.json` palavra a palavra (0 rajadas, 18/18 fins inteiros, 95–100% ouvidas; QA em `docs/narracao/qa-robin-hood-parte-4.md`). Gasto: **US$ 0,2624** (`docs/narracao/gastos.csv`).
 - **Publicação na estante principal**: removido `rascunho: true` de `robin-hood/parte-4.html` e da lista de produção (`assets/js/acervo.js`), liberada a capa fixa da Parte 4 em `index.html` (`Partes 1 a 4 · Disponíveis`), adicionada descrição em `sobre.html` e traduções de UI em `assets/js/i18n-site.js` (pt/en/fr/es), ligada a ponte final da Parte 3 → Parte 4 (`robin-hood/parte-3.html`), ligada a Parte 4 em `robin-hood/audio/vozes.js` (`partes` e `minutagem`) e incluídas as 5 canções da Parte 4 no pacote offline `rh-4` via `tools/build-sw.mjs`.

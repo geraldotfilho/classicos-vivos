@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 4 narrada e publicada na estante principal)
+# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 4 publicada; Parte 5 na main como rascunho só de texto)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,13 @@
 
 ## 1. Estado atual
 
+- **2026-12-06 (tarde, coordenador Claude)**: **Robin Hood — Parte 5 (*A Força da Canção*) na `main` como rascunho só de texto** (`robin-hood/parte-5.html`, `rascunho: true`, listada em `assets/js/acervo.js` → `sobre.html` → Rascunhos), feita na nuvem por um **Swarm reduzido no Claude** (`RECEITA-COORDENADOR-CLAUDE.md`) enquanto o Antigravity terminava a P4:
+  - **13 páginas (Capa + Caps. 60–71)** sobre a escaleta aprovada: escritores Sonnet → lapidadores Opus → `@diversidade-compliance` (Opus) → **crítico adversarial no papel do autor** (Opus, por delegação do humano, que estava sem tempo: aprovado com ajustes, 6 bloqueios e 45 ajustes aplicados). Todas com 4 parágrafos, 187–195 palavras e 3 palavras-chave; 3 caixas *Você sabia?* conferidas na web.
+  - **Elenco novo com nomes** escolhidos pelo coordenador com a diversidade (Davi, Dona Nina, Seu Juca, Bastião, Dona Celeste, Seu Dito, Tonho, Lu, Tainá, Dona Filó), Dona Rosa do Prado da P4 corrigida. Fichas visuais no caderno §1.4.
+  - **Atividades**: 4 desenhadas pelo `@alfabetizacao`; **3 programadas** (Cap. 62 `escolha` de aliteração, Cap. 65 `completar` com sílaba, Cap. 67 `ordem` com distratora); a 4ª (Cap. 70, tipo novo **`separar`**) fica especificada para o Antigravity ([anexo](cadernos/robin-hood-parte-5-atividades.md)).
+  - **Sem imagens**: cada cena mostra "Ilustração a caminho" com o emoji; os nomes `pN-real.webp` / `pN-stage-K.webp` já estão na página. **Cap. 71** já toca a **Parte 2 de *Esperançar*** (`esperancar-p5.mp3`, que começa em 89,5 s da master) com os versos sincronizados, controles fora da gravura (`extraAbaixo`).
+  - QA Playwright em 1280×800 e 800×1280 sem erros, atividades até o fim. **Gasto: US$ 0,00.**
+  - 🛑 **Próximo**: o humano abre o `/swarm` no Antigravity com o prompt de [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §5.1 (arte, animação do Cap. 71, atividade `separar`, depois narração). O humano pode ler o texto já no site e abrir Issues `revisao-autor`.
 - **2026-12-06 (publicação P4)**: **Robin Hood — Parte 4 (*A Canção de Cauã*) narrada em português e publicada na estante principal (`index.html` → Partes 1 a 4 · Disponíveis)**:
   - **Narração PT-BR completa** (`gemini-3.8-flash-tts` Flex, API autorizada): voz de **Cauã** escolhida pelo humano (`pt-br-advisor-10`, Opção A), 18/18 páginas inteiras, 51/51 palavras-chave, 48/48 falas de atividade, `minutagem.json` palavra a palavra, 0 rajadas e 18/18 fins inteiros ([`narracao/qa-robin-hood-parte-4.md`](narracao/qa-robin-hood-parte-4.md)). **Gasto**: **US$ 0,2624** (`docs/narracao/gastos.csv`).
   - **Estante e offline**: removido `rascunho: true`, liberada capa fixa em `index.html`, ponte da Parte 3 → Parte 4, descrição em `sobre.html` / `assets/js/i18n-site.js` (pt/en/fr/es), `robin-hood/audio/vozes.js` atualizado (`partes: [1,2,3,4]`, `minutagem: [2,3,4]`) e `tools/build-sw.mjs` incluindo as 5 canções da Parte 4 no pacote offline `rh-4`.
