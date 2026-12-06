@@ -1,8 +1,8 @@
 # 🗺️ Plano — Robin Hood (Obra Completa em 6 Partes)
 
-**Fase 0 da receita geral: o Mapa da Obra.** Planejado e **aprovado pelo humano em 2026-11-21** (`✅`), reorganizado em **6 partes** em 2026-11-26 e com a **trilha até o fim refeita com o humano em 2026-11-30 e 2026-12-01** (§2 e §5), depois da publicação das Partes 1 a 3. Segue o modelo de [`PLANO-DOM-QUIXOTE-VOLUME-2.md`](PLANO-DOM-QUIXOTE-VOLUME-2.md) e a receita geral ([`RECEITA-CLASSICO-VIVO.md`](RECEITA-CLASSICO-VIVO.md) §3).
+**Fase 0 da receita geral: o Mapa da Obra.** Planejado e **aprovado pelo humano em 2026-11-21** (`✅`), reorganizado em **6 partes** em 2026-11-26 e com a **trilha até o fim refeita com o humano em 2026-11-30 e 2026-12-01** (§2 e §5) e **revista para as Partes 5 e 6 em 2026-12-06**, depois do rascunho da P4, depois da publicação das Partes 1 a 3. Segue o modelo de [`PLANO-DOM-QUIXOTE-VOLUME-2.md`](PLANO-DOM-QUIXOTE-VOLUME-2.md) e a receita geral ([`RECEITA-CLASSICO-VIVO.md`](RECEITA-CLASSICO-VIVO.md) §3).
 
-> **Situação: ✅ Fase 0 fechada · ✅ Partes 1, 2 e 3 publicadas na estante principal · ✅ trilha macro das Partes 4 a 6 aprovada (2026-12-01) · ✅ escaleta da Parte 4 aprovada (2026-12-05; [caderno](cadernos/robin-hood-parte-4.md)) · ⬜ produção da P4 no Swarm.**
+> **Situação: ✅ Fase 0 fechada · ✅ Partes 1, 2 e 3 publicadas na estante principal · ✅ trilha macro das Partes 4 a 6 aprovada (2026-12-01) · ✅ escaleta da Parte 4 aprovada (2026-12-05; [caderno](cadernos/robin-hood-parte-4.md)) · ✅ P4 em rascunho na `main` (2026-12-06) · ✅ trilha das Partes 5 e 6 revista (2026-12-06, §2.2 e §2.3) · ⬜ escaleta da Parte 5.**
 > **Documentos desta obra**: [pesquisa com fontes](pesquisa/ROBIN-HOOD.md) · [receita específica](receitas/ROBIN-HOOD.md) · [diretrizes de escrita (1 página)](DIRETRIZES_ROBIN_HOOD.md) · cadernos das partes [1](cadernos/robin-hood-parte-1.md), [2](cadernos/robin-hood-parte-2.md) e [3](cadernos/robin-hood-parte-3.md) · [estudo das canções no Lyria](estudos/LYRIA-CANCOES.md).
 
 ---
@@ -17,12 +17,12 @@ As partes cresceram ao serem escritas (P1: 11 capítulos; P2: 15; P3: 16). **Ref
 | **2** | **A Flecha de Ouro e o Resgate na Torre** | Pyle 3–4 | 12–26 | **Torneio, trapaça e resgate**: Clara Escarlate, empate e desempate, a flecha que foi às nuvens (nasce o **arco da Flecha do Rei**, §3.1), fitas escarlates, Clara presa sem prova, pistas e resgate na Torre Velha | ✅ publicada |
 | **3** | **O Açougueiro e a Cozinha do Castelo** | Pyle 5–7 | 27–42 | **Esperteza e primeiras provas**: a mentira do Xerife ao rei, o açougueiro da feira, João Pequeno no castelo, Mestra Marta, a carta da barreira e o recibo de Mestra Helena | ✅ publicada |
 | **4** | **A Canção de Cauã** *(provisório)* | Pyle 11, 14–15, 19–20 · *Gest* (fyttes 1–4) | 43–59 | **A fama e a caçada**: o cantor Cauã espalha os feitos do bando, o Barão que empresta ao rei e quer as terras do cavaleiro endividado, a Rainha como contraponto ao Xerife, o reino inteiro caça o bando, o Grande Carvalho descoberto, **o bando preso** e Mariana escapa com as provas | ✅ escaleta aprovada (2026-12-05) |
-| **5** | **A Força da Canção** *(provisório)* | Adaptação (pilar 3) · *Gest* (o cavaleiro retribui) | ~59–~74 | **O povo cresce**: prisão curta, leve e ativa; **Mariana protagonista** junta testemunhas pelas aldeias; a canção ganha instrumentos e coro de aldeia em aldeia; o povo marcha para o palácio | ⬜ aguardando |
-| **6** | **O Hóspede Encapuzado e as Novas Leis** | Pyle 21 · *Gest* (fyttes 7–8) · final institucional | ~75–~90 | **O rei escuta**: o povo cerca o palácio, a Rainha convence o rei a ouvir, o rei sai encapuzado e vê a verdade, julgamento das provas, o Xerife perde o cargo, imposto justo e corpo independente de peritos, festa no Grande Carvalho | ⬜ aguardando |
+| **5** | **A Força da Canção** *(provisório)* | Adaptação (pilar 3) · *Gest* (o cavaleiro retribui) | 60–~71 | **O povo se levanta**: Mariana mobiliza as aldeias com as provas, enquanto, dentro do palácio, quem trabalha (guardas incluídos) também é do povo e a verdade se espalha até a Rainha, que escuta; tudo converge no povo diante do portão do palácio, cantando a Parte 2 de *Esperançar* | ⬜ escaleta |
+| **6** | **O Hóspede Encapuzado e as Novas Leis** | Pyle 21 · *Gest* (fyttes 7–8) · final institucional | ~72–~86 | **O rei escuta**: com o povo no portão, a Rainha (já convencida) convence o rei a ver com os próprios olhos, o rei sai encapuzado e vê a verdade, julgamento das provas, o Xerife perde o cargo, imposto justo e corpo independente de peritos, festa final com uma canção nova | ⬜ aguardando |
 
 ---
 
-## 2. Trilha das Partes 4 a 6 (marcos aprovados em 2026-12-01)
+## 2. Trilha das Partes 4 a 6 (marcos aprovados em 2026-12-01; P5 e P6 revistas em 2026-12-06)
 
 Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora (§2.4). Os marcos são **macro**: a ordem fina e o número de capítulos saem da escaleta de cada parte (Fase 0 da parte, aprovada pelo humano).
 
@@ -38,22 +38,30 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 | 6 | **O esconderijo descoberto**: a guarda cerca o Grande Carvalho e **todo o bando é preso, inclusive Cauã**; **Lady Mariana escapa com as provas** (carta da barreira, rascunho do cartaz, recibo): o grande feito heroico dela | Adaptação | ✅ pior momento da obra |
 | 7 | **Fim com esperança**: na cela, Cauã canta o hino ***Esperançar***, que sai pela janela de feira em feira até o grande coro (Cap. 59; decisão de 2026-12-02, que substituiu a "última imagem com Mariana na mata") | Adaptação | ✅ proteção da infância (§2.5); o hino (§4.1) |
 
-### 2.2 Parte 5 — A Força da Canção *(provisório)*
+### 2.2 Parte 5 — A Força da Canção *(provisório; revista em 2026-12-06)*
+
+A prisão do bando (antigo marco 1) **já foi contada no Cap. 59 da P4** (o preso da gaita, o guarda da cadeia batendo o pé) e *Esperançar* **já deu início à mobilização** na P4. A P5 corre em **duas linhas paralelas**, fora e dentro do palácio, que se encontram no portão. Mais curta que a P4 (~12 capítulos).
 
 | # | Marco | Fonte | Decisão |
 | :---: | :--- | :--- | :--- |
-| 1 | **Prisão leve e ativa**: o bando canta na cela, o carcereiro se pega cantarolando, Grilo ensina a letra aos outros presos; esses presos também foram trancados **sem prova** e viram novas testemunhas | Adaptação (pilar 2) | ✅ os heróis não ficam parados nem sofrendo |
-| 2 | **Mariana protagonista**: percorre as aldeias com as provas e junta testemunhas (o juiz do torneio, Mestra Helena, Mestre Bento, feirantes, a arqueira da vila) | Adaptação (arco da Flecha do Rei) | ✅ |
-| 3 | **O cavaleiro retribui**: abriga Mariana e marcha com o povo (confiança retribuída, como na *Gest*) | *Gest* | 🔀 |
-| 4 | **O povo canta o hino**: a revolta por ter o bando preso vira mobilização, e o povo marcha cantando ***Esperançar***, **a mesma gravação** do Cap. 59 da P4 (completa ou recortada), não uma nova progressão (decisão de 2026-12-05) | Adaptação (pilar 3) | ✅ o hino (§4.1) |
-| 5 | **Gancho**: o povo marcha rumo ao palácio | Adaptação | ✅ |
+| F1 | **Mariana sozinha**: despista Gisberto com o olhar de perita e é abrigada **pela comunidade das terras do rio** (lavradores e Dom Ramiro; a forma depende da Issue #92) | *Gest* (confiança retribuída) | 🔀 abrigo coletivo |
+| F2 | **Mariana mobiliza o povo**, ativa, de aldeia em aldeia (feiras, moinhos), sobre a mobilização que o hino já começou; cada aldeia chama a seguinte; um **sinal verde** (pano no braço ou na porta) marca quem aderiu | Adaptação (pilar 3) · fio das roupas verdes | ✅ |
+| F3 | **As testemunhas** se juntam à marcha (juiz do torneio, Mestra Helena, guardas da barreira…) | Arco da Flecha do Rei (§3.1) | ✅ |
+| D1 | **O palácio também é do povo**: cozinheiras, lavadeiras, padeiro, cavalariço, a criada do Cap. 53 e **os guardas** vêm das aldeias; sem eles, o palácio para | Adaptação | ✅ ideia do humano (2026-12-06) |
+| D2 | **Família de guarda**: mães, pais e filhos das aldeias tentam convencer os guardas da verdade | Adaptação | ✅ |
+| D3 | **A verdade se espalha dentro do palácio**, de um em um, e as ordens do Xerife passam a ser cumpridas com menos vontade | Adaptação | ✅ |
+| D4 | **A Rainha, que tem o hábito de ouvir** (ao contrário do rei), vai se convencendo aos poucos pelo que ouve de quem trabalha no palácio | Adaptação | ✅ planta a P6 |
+| — | **Interlúdios curtos na cela**: o bando segue presente e com esperança | Adaptação | ✅ (§2.5) |
+| 5 | **Gancho, as duas linhas se encontram**: o povo inteiro diante do portão, cantando a **Parte 2 de *Esperançar*** (a mesma faixa do Cap. 59). Arte: uma tomada inicial pode reaproveitar o portão do Cap. 44, mas depois é preciso uma **panorâmica nova** com a grande multidão atrás de Mariana; os guardas reconhecem as famílias; o portão ainda está fechado | Adaptação | ✅ |
+
+**Fica de fora da P5 (decisão de 2026-12-06)**: a primeira roda em que poucos escutam (a mobilização já vem do hino), um julgamento às pressas marcado pelo Xerife, a redenção de Gisberto e qualquer canção nova (só a Parte 2 de *Esperançar*). Mariana **não** fala direto com a Rainha: a Rainha se convence pelo que ouve dentro do palácio.
 
 ### 2.3 Parte 6 — O Hóspede Encapuzado e as Novas Leis
 
 | # | Marco | Fonte | Decisão |
 | :---: | :--- | :--- | :--- |
-| 1 | **O povo cerca o palácio** cantando e pede a libertação do bando e que o rei escute | Adaptação (pilar 3) | ✅ |
-| 2 | **A Rainha convence o rei** da importância de ouvir o povo; o rei **sai encapuzado** para ver de perto a verdade, no meio do povo (o "hóspede encapuzado") | Pyle 21 · *Gest* fyttes 7–8 | 🔀 o rei deixa de ser o político encastelado |
+| 1 | **O povo diante do palácio** (vindo do fim da P5) pede a libertação do bando e que o rei escute; os guardas, que são do povo, já duvidam das ordens | Adaptação (pilar 3) | ✅ |
+| 2 | **A Rainha, já convencida na P5, convence o rei** da importância de ouvir o povo; o rei **sai encapuzado** para ver de perto a verdade, no meio do povo (o "hóspede encapuzado") | Pyle 21 · *Gest* fyttes 7–8 | 🔀 o rei deixa de ser o político encastelado |
 | 3 | **O bando é libertado** e chega a hora de mostrar as provas | Adaptação | ✅ |
 | 4 | **O julgamento das provas**: carta, rascunho, recibo, a Flecha de Ouro no cofre de Mestra Helena e as testemunhas mostram a disputa justa e o verdadeiro culpado | Arco da Flecha do Rei (§3.1) | ✅ |
 | 5 | **O Xerife perde o cargo** (o ponto frágil plantado na P3, Cap. 36), sem violência | Adaptação | ✅ |
@@ -74,7 +82,7 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 
 ### 2.5 Cuidados com o leitor de 6 anos nas Partes 4 e 5
 
-- **O bando não fica preso por muito tempo de sofrimento**: a prisão é contada com humor e ação (cantoria, Grilo ensinando a letra, presos que viram testemunhas), e a P5 é de Mariana e do povo, não da cela.
+- **O bando não fica preso por muito tempo de sofrimento**: a prisão é contada com humor e esperança (o hino na cela, o preso da gaita, o guarda da cadeia batendo o pé), e a P5 é de Mariana e do povo, não da cela, com interlúdios curtos para o leitor não perder os heróis de vista.
 - **Cada parte termina com esperança**, mesmo a P4 (Mariana livre com as provas; a canção na boca do povo).
 - A captura é sem violência: cercados e levados, ninguém ferido.
 
@@ -91,7 +99,8 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 | **O Grande Carvalho** | P1 | P4 (descoberto pela guarda) → P6 (festa final, de volta) |
 | **A Rainha Leonor** | P4 (contraponto ao Xerife) | **P6** (convence o rei a ouvir o povo) |
 | **O rei alienado** | P1 cap. 1 (almofadas) · P3 (acredita no Xerife sem conferir) | P4 (manda caçar o bando) → **P6** (sai encapuzado e escuta) |
-| **A canção do povo** | P4 (Cauã, voz e alaúde) | P5 (instrumentos e coro) → P6 (o povo canta no portão) |
+| **A canção do povo** | P4 (Cauã, voz e alaúde; *Esperançar* Parte 1) | P5 (a marcha e o portão: *Esperançar* Parte 2) → P6 (uma canção nova) |
+| **O palácio também é do povo** | P4 (a criada cantarola no Cap. 53) | P5 (guardas e serviçais das aldeias; a verdade chega à Rainha) → P6 (o portão se abre sem violência) |
 | **A Flecha do Rei e o valor da prova** (§3.1) | P2 caps. 17–19 | P3 (a mentira ao rei; carta, rascunho e recibo) → P4 (Mariana salva as provas) → P5 (testemunhas) → **P6** (julgamento) |
 
 ### 3.1 O arco da Flecha do Rei (decisão do humano, 2026-11-28; atualizado em 2026-12-01)
@@ -120,6 +129,7 @@ Decisão de cada bloco: ✅ entra · 🔀 entra adaptado · ✂️ fica de fora 
 - **O mapa das canções da P4 (aprovado em 2026-12-05; [caderno da P4](cadernos/robin-hood-parte-4.md) §1.2)**: **bônus 1, *A Canção do Bando Verde*** (Cap. 45, a canção-"capa" das origens e do "devolver não é roubar"); ***Esperançar*** só no papel (Cap. 46); **bônus 2, *A Flecha de Ouro*** (Cap. 52, zomba do Xerife; seus trechos voltam nos Caps. 53 e 54); e o **hino *Esperançar*** (Cap. 59). As bônus são curtas (só refrão, menos de 1 min, harmonia simples, voz e alaúde). A história do cavaleiro e do Barão fica fora das canções.
 - **Uma faixa por canção (regra do humano, 2026-12-05)**: o Lyria não consegue fazer a mesma canção duas vezes (não fixa melodia entre gerações nem edita uma faixa pronta). Toda reaparição de uma canção é **recorte da mesma gravação**, e nenhuma página adianta uma canção que só será gerada depois.
 - **O hino *Esperançar* (a canção progressiva)**: **uma só faixa**, longa, que começa **a capela**, ganha instrumentos um a um (rabeca, flauta, tambores, pandeiro…) e termina num grande coro, com a animação das feiras presa aos tempos da faixa, como na minutagem da narração. O leitor só a ouve no **Cap. 59 da P4**; na **P5**, o povo marcha cantando **a mesma gravação**. (Substitui a ideia de 2026-12-01 de uma faixa "voz e alaúde" recortada entre a P4 e a P5.)
+- **Partes 5 e 6 (decisão de 2026-12-06)**: a P5 tem **só a Parte 2 de *Esperançar*** (recorte da faixa do Cap. 59); **uma canção nova fica para a P6**.
 - **Quem faz**: `@letrista`, `@compositor-arranjador` e `@prompt-lyria` no Swarm ([`EQUIPE-SWARM.md`](EQUIPE-SWARM.md)); geração pela API só com autorização do humano.
 - Como fazer (app × API, letra exata, estrutura e tempos no prompt, a voz de Cauã cantando e falando): [`estudos/LYRIA-CANCOES.md`](estudos/LYRIA-CANCOES.md). Nada foi gerado ainda.
 
@@ -145,6 +155,8 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 12. **Escaleta da P4 (Caps. 43–52), decisões do humano em 2026-12-01**: o **Barão da P1** entra no lugar do Abade ("abade" não diz nada à criança de hoje); o rei tenta cobrar mais do Barão, ele ameaça ir embora e tudo termina num empréstimo ao rei em suaves prestações (o rico passa a receber renda do reino); o dinheiro do cavaleiro sai de uma **façanha do bando** (a pergunta da verdade da *Gest*), não do povo; o Barão aparece **antes** do cavaleiro; o bando pega exatamente a soma da dívida, que volta ao Barão no pagamento; as terras do cavaleiro, perto do rio, valem muito mais que a dívida; **Cauã** só encontra o bando quando é procurado pelo Xerife. Detalhes: [caderno da P4](cadernos/robin-hood-parte-4.md) §3.
 13. **Escaleta da P4, revisão de 2026-12-02**: os antigos Caps. 51 e 52 viram um só (Cauã **não** é cantor contratado no banquete; os lavradores testemunham e a história chega a ele pela escuta); a segunda metade (Caps. 52–59) ganhou primeiro rascunho; o **Cap. 59** mostra só o bando preso e Cauã cantando o hino ***Esperançar*** (a capela → muitos instrumentos, com músicos pelas feiras), **a canção-hino do que vem na P5** e a página de maior investimento em letra, música e animação. A P4 fica com 17 capítulos (43–59). Detalhes e letra: [caderno da P4](cadernos/robin-hood-parte-4.md) §1.2, §1.3 e §3.
 14. **Escaleta da P4 aprovada (2026-12-05)**, com 17 capítulos (43–59) e o mapa das canções (§4.1): bônus 1 das origens do bando (Cap. 45); bônus 2 zombeteira da Flecha de Ouro (Cap. 52), cantarolada pela Rainha (Cap. 53) e **proibida por decreto** (Cap. 54, **a censura**: o Xerife pede ao rei que cace o cantor); *Esperançar* rascunhada no papel (Cap. 46) e ouvida só no Cap. 59; o cavaleiro oferece a casa (Cap. 51, planta a P5); a revoada dos passarinhos avisa da guarda (Cap. 57); Caps. 57 e 58 separados; na P5 o povo marcha com o mesmo hino. Detalhes: [caderno da P4](cadernos/robin-hood-parte-4.md) §3, itens 14 a 20.
+
+15. **Trilha das Partes 5 e 6 revista (2026-12-06)**, depois do rascunho da P4: a P5 começa com Mariana (a prisão já foi contada no Cap. 59) e corre em duas linhas, **Mariana mobilizando ativamente as aldeias** e **o palácio que também é do povo** (serviçais e guardas são filhos e pais de aldeões; a verdade se espalha lá dentro até a Rainha, que tem o hábito de ouvir); as linhas se encontram com o povo diante do portão (panorâmica nova da multidão). Cortados para a parte correr em menos capítulos: a primeira roda em que poucos escutam, o julgamento às pressas, a redenção de Gisberto. Música: só a Parte 2 de *Esperançar* na P5; uma canção nova na P6. Detalhes: §2.2 e §2.3.
 
 ### 5.2 Pendente
 
