@@ -83,3 +83,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-06T19:14,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-5.mjs --ids p12-amanhecer,p3-stage-1,p3-stage-2,p3-stage-3,p6-stage-1,p6-stage-2,p6-stage-3,p8-stage-1,p8-stage-2,p8-stage-3,p11-stage-1,p11-stage-2",12,12,10425,13440,5974,0.4148
 2026-12-06T19:20,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-5.mjs --ids p3-stage-3,p6-stage-2,p11-stage-2 --standard",3,3,1572,3360,1182,0.2059
 2026-12-06T19:25,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-5.mjs --ids p6-stage-2 --standard",1,1,522,1120,355,0.0685
+2026-12-06T21:09,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-5.mjs --ids p12-amanhecer,p11-stage-1 --standard",2,2,1215,2240,1102,0.1383
+2026-12-06T21:22,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-5.mjs --ids p7-real --standard",1,1,713,1120,542,0.0692

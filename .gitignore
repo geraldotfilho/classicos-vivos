@@ -4,6 +4,8 @@ node_modules/
 */audio/**/*.wav
 # Imagens recebidas da API antes da escolha (tools/gerar-imagens.mjs)
 .cache-arte/
+# Páginas locais de audição de tomadas do Lyria (offline, fora do Git)
+*/audio/cancoes/audicao-*/
 __pycache__/
 .env
 .env.*

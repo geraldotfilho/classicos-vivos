@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 4 publicada; Parte 5 na main como rascunho só de texto)
+# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 5 completa em rascunho ilustrado, musical e animado na main)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,14 @@
 
 ## 1. Estado atual
 
+- **2026-12-06 (final da tarde, Swarm Antigravity)**: **Robin Hood — Parte 5 (*A Força da Canção*) completa em rascunho ilustrado, musical e animado na `main`** (`robin-hood/parte-5.html`, `rascunho: true`, listada em `sobre.html` → Rascunhos):
+  - **Revisões do autor (`#101–#106`)**: todas as 6 issues atendidas e fechadas (Cap. 62 sem comando no texto; Cap. 64 reescrito pelo `@revisor-literario` em 5 parágrafos sobre responsabilidade diante de ordens injustas; Cap. 65 explicando testemunhas; Cap. 66 com o blues improvisado + Bastião acompanhando no violão; Cap. 67 retirando a culpa do mordomo e mostrando perda de apoio/moral do Xerife + ajuste no Cap. 68; Cap. 70 trocando "sem armas" por "ninguém ia querendo violência, mas apenas serem ouvidos e respeitados").
+  - **Faixa bônus *O Blues da Gaita* (Cap. 66, Tomada 3 escolhida pelo autor e filho)** + **Parte 2 de *Esperançar* (Cap. 71)**: ambas integradas com `extraAbaixo` (botão e sing-along 100% fora da gravura, minutagem conferida no Whisper local GPU). Gasto Lyria: **US$ 0,40** (5 tomadas `lyria-3.5` em `docs/narracao/gastos.csv`).
+  - **Motor `separar` + campo `inicio`**: implementado o tipo novo `separar` (`assets/js/texto.js`, `assets/js/livro.js`, `assets/css/livro.css`, `tools/traducoes.mjs`) com a Atividade 4 no Cap. 70 (`É DAR A MÃO`, `JUNTOS TEMOS FORÇA DE MAR`), além do campo `inicio` (aliteração na Atividade 1, Cap. 62).
+  - **Arte Estilo C (29 `.webp`)**: 13 bases, 11 `stage-*`, 3 figuras recortadas (`p6-fig-cofre/fita/tambor.webp`), panorâmica 4:1 `p12-pano.webp` e `p12-amanhecer.webp` auditadas visualmente por `@diversidade-compliance` e com ajustes cirúrgicos finais (`p5-real`, `p7-real` com Bastião tocando violão, `p12-pano`, `p12-amanhecer`, `p11-stage-1`). Gasto de arte: **US$ 1,71** (`docs/arte/gastos.csv`).
+  - **Animações e hotspots**: palco `<canvas>` único panorâmico sincronizado no Cap. 71 (`p12-real` → `p12-pano` 4:1 → `p12-amanhecer`), mapa de papel recortado ficando verde no Cap. 63 (`verdinho ▶` + botão abaixo da cena), `narracaoEtapas` + 3 marcadores `▶` + trava `.page-narrando` no Cap. 67, animações sutis (sol na cela, lanternas, cozinha, Flecha de Ouro) e 39 hotspots calibrados.
+  - **QA adversarial (contexto limpo) + Playwright**: 3 bloqueios reais e 7 ajustes corrigidos antes do merge; 13/13 páginas, 4/4 atividades e 2 tocadores musicais validados com 0 erros em 1280×800 e 800×1280. **Gasto total P5 (API autorizada)**: **US$ 2,11** (`US$ 0,40` Lyria + `US$ 1,71` arte).
+  - 🛑 **Próximo**: leitura em família do rascunho da P5; depois, Passo 6 (narração PT-BR e publicação na estante principal).
 - **2026-12-06 (tarde, coordenador Claude)**: **Robin Hood — Parte 5 (*A Força da Canção*) na `main` como rascunho só de texto** (`robin-hood/parte-5.html`, `rascunho: true`, listada em `assets/js/acervo.js` → `sobre.html` → Rascunhos), feita na nuvem por um **Swarm reduzido no Claude** (`RECEITA-COORDENADOR-CLAUDE.md`) enquanto o Antigravity terminava a P4:
   - **13 páginas (Capa + Caps. 60–71)** sobre a escaleta aprovada: escritores Sonnet → lapidadores Opus → `@diversidade-compliance` (Opus) → **crítico adversarial no papel do autor** (Opus, por delegação do humano, que estava sem tempo: aprovado com ajustes, 6 bloqueios e 45 ajustes aplicados). Todas com 4 parágrafos, 187–195 palavras e 3 palavras-chave; 3 caixas *Você sabia?* conferidas na web.
   - **Elenco novo com nomes** escolhidos pelo coordenador com a diversidade (Davi, Dona Nina, Seu Juca, Bastião, Dona Celeste, Seu Dito, Tonho, Lu, Tainá, Dona Filó), Dona Rosa do Prado da P4 corrigida. Fichas visuais no caderno §1.4.

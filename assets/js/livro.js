@@ -4417,7 +4417,7 @@ function traduzirCartoes(i) {
     if (c.tipo === 'completar') { mostrarCompletar(i); return; }
     if (c.tipo === 'escolha') { mostrarEscolha(i); return; }
     if (c.tipo === 'silabas') { mostrarSilabas(i); return; }
-    if (c.tipo === 'separar') { mostrarSeparar(i); return; }
+    if (c.tipo === 'separar') { if (pageState[i]) { pageState[i].espacos = new Set(); pageState[i].encaixando = false; } mostrarSeparar(i); return; }
     const ids = Array.from(area.querySelectorAll('.draggable-card')).map(card => card.dataset.id).sort().join('|');
     if (ids !== c.itens.map(item => item.id).sort().join('|')) {
         pageState[i] = { usados: new Set(), ultimo: null };

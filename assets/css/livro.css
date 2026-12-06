@@ -1645,9 +1645,9 @@ h1, h2, h3, h4, .font-display {
 }
 .separar-letra:active { transform: scale(0.93); }
 .separar-tira.tira-densa .separar-letra {
-    min-width: 19px;
+    min-width: clamp(15px, 1.8vw, 22px);
     padding: 0 2px;
-    font-size: clamp(0.76rem, 1.45vw, 1.12rem);
+    font-size: clamp(0.74rem, 1.4vw, 1.1rem);
 }
 .separar-letra.separar-letra-fixa {
     cursor: default;

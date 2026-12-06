@@ -222,3 +222,5 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-06T15:32,"--livro robin-hood --voz palavras --parte 4 --agrupar 1 --autorizado",1,125,0,0.0006
 2026-12-06T15:33,"--livro robin-hood --voz palavras --parte 4 --ids assobio --forcar --agrupar 1 --autorizado",1,182,0,0.0008
 2026-12-06T18:41,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 3 --inicio 1 (P5 Cap.66 O Blues da Gaita) --autorizado",3,0,0,0.2400
+2026-12-06T20:48,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 1 --inicio 4 (P5 Cap.66 O Blues da Gaita v2 so gaita e voz) --autorizado",1,0,0,0.0800
+2026-12-06T20:48,"lyria lyria-3.5 --prefixo bonus-3-blues-gaita --tomadas 1 --inicio 5 (P5 Cap.66 O Blues da Gaita v3 aberto so gaita e voz) --autorizado",1,0,0,0.0800

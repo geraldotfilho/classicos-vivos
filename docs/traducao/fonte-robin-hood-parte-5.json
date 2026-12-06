@@ -190,10 +190,10 @@
     },
     {
       "indice": 7,
-      "hash": "83559facc7",
+      "hash": "5e37a10337",
       "capitulo": "🎶 Capítulo 66 • O Preso da Gaita",
       "titulo": "Na cela, o medo não cresce",
-      "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e ali mesmo os dois inventaram uma canção!"
+      "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e Bastião puxou o violãozinho que guardava no corredor para acompanhar os dois numa canção!"
     },
     {
       "indice": 8,
@@ -311,6 +311,26 @@
       ]
     },
     {
+      "texto": "CORAGEM",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ALDEIA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LANTERNA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "À noite, Lady Mariana sai molhada do Riacho Fundo na outra margem e pisa de pedra em pedra enquanto, ao longe, a lanterna de Gisberto procura a trilha",
       "onde": [
         "página 1: descrição da ilustração (leitor de tela)"
@@ -323,6 +343,24 @@
       ]
     },
     {
+      "texto": "PEGADA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PEDRA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SAPO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Na Vila do Rio, de madrugada, Dona Rosa e as famílias lavradoras fazem uma roda perto do fogão enquanto Mariana mostra as três provas e uma lavradora amarra um pano verde no braço",
       "onde": [
         "página 2: descrição da ilustração (leitor de tela)"
@@ -332,6 +370,24 @@
       "texto": "🌾 O Primeiro Pano Verde",
       "onde": [
         "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PROVAS",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÃO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GALO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -359,6 +415,24 @@
       ]
     },
     {
+      "texto": "PÃO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COZINHA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAVALO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
       "onde": [
         "página 4: descrição da ilustração (leitor de tela)"
@@ -371,6 +445,18 @@
       ]
     },
     {
+      "texto": "MAPA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDE",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Na pracinha ao pé da colina, o guarda Davi, de folga, recebe a visita da mãe, Dona Nina, que traz um queijo e um pano verde amarrado no braço",
       "onde": [
         "página 5: descrição da ilustração (leitor de tela)"
@@ -380,6 +466,24 @@
       "texto": "🧀 O Guarda do Portão e Sua Mãe",
       "onde": [
         "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "QUEIJO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TOMATE",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GUARDA",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -407,7 +511,25 @@
       ]
     },
     {
-      "texto": "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e Cauã improvisa uma canção alegre",
+      "texto": "COFRE",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FITA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TAMBOR",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "Na cela de pedra iluminada pelo sol da manhã, o bando escuta Seu Juca tocar a gaita enquanto Cauã canta improvisando e o guarda Bastião acompanha no violão ao lado da bandeja de café",
       "onde": [
         "página 7: descrição da ilustração (leitor de tela)"
       ]
@@ -416,6 +538,24 @@
       "texto": "🎶 O Preso da Gaita",
       "onde": [
         "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CESTO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÚSICA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CHAVE",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -443,7 +583,25 @@
       ]
     },
     {
-      "texto": "A Rainha Leonor escuta a criada, a cozinheira e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
+      "texto": "CAFÉ",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAPA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARTAZ",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "A Rainha Leonor escuta o mordomo do Xerife, Dona Celeste e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
       "onde": [
         "página 9: descrição da ilustração (leitor de tela)"
       ]
@@ -452,6 +610,24 @@
       "texto": "👂 A Rainha Escuta",
       "onde": [
         "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "OUVIR",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RECIBO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JANELA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -464,6 +640,24 @@
       "texto": "📜 O Decreto que Ninguém Cumpre",
       "onde": [
         "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CARIMBO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PREGOEIRO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DECRETO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -491,6 +685,18 @@
       ]
     },
     {
+      "texto": "CRIANÇAS",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FAMÍLIA",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Ao amanhecer, Mariana diante do portão do palácio com a multidão plural enchendo a colina atrás dela, lanternas e panos verdes, enquanto a Rainha olha da janela",
       "onde": [
         "página 12: descrição da ilustração (leitor de tela)"
@@ -500,6 +706,24 @@
       "texto": "🌅 O Povo Diante do Portão",
       "onde": [
         "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PORTÃO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MULTIDÃO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SOL",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
       ]
     },
     {

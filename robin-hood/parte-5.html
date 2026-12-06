@@ -15,8 +15,207 @@
     <link rel="manifest" href="../manifest.webmanifest">
     <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
     <style>
-        /* Robin Hood Parte 5 (RASCUNHO SÓ DE TEXTO): tocador da Parte 2 de Esperançar no Cap. 71.
-           As ilustrações, animações e o palco sincronizado do hino ficam para a fase de arte. */
+        /* =====================================================================
+           ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO
+           Animações orgânicas (véus CSS ::before/::after, ZERO mix-blend-mode),
+           Mapa ficando verde (Cap. 63), Tocadores fora da gravura (extraAbaixo)
+           e Palco cinematográfico <canvas> único sincronizado (Cap. 71).
+           ===================================================================== */
+
+        /* Camadas atmosféricas full-frame (zero mix-blend-mode, composição GPU) */
+        .camada[data-camada="c-lanternas-p0"],
+        .camada[data-camada="c-cozinha-p3"],
+        .camada[data-camada="c-flecha-p6"],
+        .camada[data-camada="c-sol-p7"],
+        .camada[data-camada="c-lanternas-p11"],
+        .camada[data-camada="c-lanternas-p12"] {
+            overflow: hidden;
+            contain: strict;
+        }
+        .camada[data-camada="c-lanternas-p0"] .camada-arte,
+        .camada[data-camada="c-cozinha-p3"] .camada-arte,
+        .camada[data-camada="c-flecha-p6"] .camada-arte,
+        .camada[data-camada="c-sol-p7"] .camada-arte,
+        .camada[data-camada="c-lanternas-p11"] .camada-arte,
+        .camada[data-camada="c-lanternas-p12"] .camada-arte {
+            position: relative;
+        }
+
+        /* Capa (Pág. 0): cintilação suave das lanternas fechadas + vaga-lumes no ar noturno */
+        .camada[data-camada="c-lanternas-p0"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='l0'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.82'/%3E%3Cstop offset='38%25' stop-color='%23FCD34D' stop-opacity='0.40'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='195' cy='422' r='44' fill='url(%23l0)'/%3E%3Ccircle cx='252' cy='456' r='46' fill='url(%23l0)'/%3E%3Ccircle cx='360' cy='488' r='54' fill='url(%23l0)'/%3E%3Ccircle cx='522' cy='506' r='58' fill='url(%23l0)'/%3E%3Ccircle cx='798' cy='474' r='54' fill='url(%23l0)'/%3E%3Ccircle cx='985' cy='502' r='48' fill='url(%23l0)'/%3E%3Ccircle cx='462' cy='346' r='26' fill='url(%23l0)'/%3E%3Ccircle cx='748' cy='318' r='24' fill='url(%23l0)'/%3E%3Ccircle cx='885' cy='286' r='22' fill='url(%23l0)'/%3E%3C/svg%3E");
+            animation: rh5LanternaRespira 3.6s ease-in-out infinite;
+        }
+        .camada[data-camada="c-lanternas-p0"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='v0'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.95'/%3E%3Cstop offset='45%25' stop-color='%23FDE68A' stop-opacity='0.65'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='310' cy='320' r='9' fill='url(%23v0)'/%3E%3Ccircle cx='630' cy='280' r='8' fill='url(%23v0)'/%3E%3Ccircle cx='860' cy='360' r='9' fill='url(%23v0)'/%3E%3Ccircle cx='1060' cy='310' r='8' fill='url(%23v0)'/%3E%3Ccircle cx='430' cy='420' r='7' fill='url(%23v0)'/%3E%3C/svg%3E");
+            animation: rh5Vagalume 5.2s ease-in-out infinite;
+        }
+
+        /* Cap. 62 (Pág. 3): luz acolhedora das lamparinas/forno + vapor suave na cozinha */
+        .camada[data-camada="c-cozinha-p3"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='k3'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.66'/%3E%3Cstop offset='42%25' stop-color='%23FDBA74' stop-opacity='0.30'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='154' r='64' fill='url(%23k3)'/%3E%3Ccircle cx='70' cy='414' r='68' fill='url(%23k3)'/%3E%3Ccircle cx='330' cy='316' r='115' fill='url(%23k3)' opacity='0.82'/%3E%3Ccircle cx='695' cy='48' r='98' fill='url(%23k3)' opacity='0.72'/%3E%3Ccircle cx='644' cy='340' r='62' fill='url(%23k3)'/%3E%3Ccircle cx='858' cy='168' r='64' fill='url(%23k3)'/%3E%3C/svg%3E");
+            animation: rh5Lamparina 3.4s ease-in-out infinite;
+        }
+        .camada[data-camada="c-cozinha-p3"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='s3' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='8'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23s3)' fill='none' stroke='%23FFF7ED' stroke-linecap='round' opacity='0.52'%3E%3Cpath d='M385 385 C372 350 402 320 388 282' stroke-width='12'/%3E%3Cpath d='M525 495 C512 458 544 426 528 386' stroke-width='11'/%3E%3Cpath d='M760 515 C746 476 776 446 762 406' stroke-width='10'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh5Vapor 4.6s ease-in-out infinite;
+        }
+
+        /* Cap. 65 (Pág. 6 — stages 1..3): brilho discreto na Flecha de Ouro dentro do cofre aberto */
+        .camada[data-camada="c-flecha-p6"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='f6'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.82'/%3E%3Cstop offset='38%25' stop-color='%23FDE047' stop-opacity='0.42'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cellipse cx='152' cy='390' rx='88' ry='54' fill='url(%23f6)'/%3E%3C/svg%3E");
+            animation: rh5LanternaRespira 2.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-flecha-p6"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M188 366 L191 378 L203 381 L191 384 L188 396 L185 384 L173 381 L185 378 Z' opacity='0.95'/%3E%3Cpath d='M124 380 L126 388 L134 390 L126 392 L124 400 L122 392 L114 390 L122 388 Z' opacity='0.88'/%3E%3Cpath d='M158 370 L159.5 376 L165.5 377.5 L159.5 379 L158 385 L156.5 379 L150.5 377.5 L156.5 376 Z' opacity='0.90'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh5Cintilar 2.4s ease-in-out infinite;
+        }
+
+        /* Cap. 66 (Pág. 7): luz solar quente da manhã entrando pela janelinha gradeada da cela */
+        .camada[data-camada="c-sol-p7"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='g7' x1='0.5' y1='0.14' x2='0.5' y2='0.78'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.64'/%3E%3Cstop offset='46%25' stop-color='%23FDE68A' stop-opacity='0.26'/%3E%3Cstop offset='100%25' stop-color='%23FCD34D' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b7' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b7)'%3E%3Cpolygon points='608,132 768,132 965,595 415,595' fill='url(%23g7)'/%3E%3Cpolygon points='650,132 728,132 820,565 555,565' fill='url(%23g7)' opacity='0.70'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh5SolRespira 5.0s ease-in-out infinite;
+        }
+        .camada[data-camada="c-sol-p7"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d7'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.94'/%3E%3Cstop offset='48%25' stop-color='%23FDE047' stop-opacity='0.62'/%3E%3Cstop offset='100%25' stop-color='%23FDE047' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='635' cy='250' r='9' fill='url(%23d7)'/%3E%3Ccircle cx='710' cy='298' r='10' fill='url(%23d7)'/%3E%3Ccircle cx='670' cy='345' r='8' fill='url(%23d7)'/%3E%3Ccircle cx='752' cy='380' r='9' fill='url(%23d7)'/%3E%3Ccircle cx='592' cy='365' r='8' fill='url(%23d7)'/%3E%3C/svg%3E");
+            animation: rh5Poeira 5.4s ease-in-out infinite;
+        }
+
+        /* Cap. 70 (Pág. 11 — real/stage-1/stage-2): rio de lanternas fechadas + vaga-lumes noturnos */
+        .camada[data-camada="c-lanternas-p11"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='l11'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.82'/%3E%3Cstop offset='40%25' stop-color='%23FCD34D' stop-opacity='0.38'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='110' cy='432' r='54' fill='url(%23l11)'/%3E%3Ccircle cx='462' cy='432' r='56' fill='url(%23l11)'/%3E%3Ccircle cx='495' cy='318' r='32' fill='url(%23l11)'/%3E%3Ccircle cx='662' cy='260' r='28' fill='url(%23l11)'/%3E%3Ccircle cx='775' cy='248' r='26' fill='url(%23l11)'/%3E%3Ccircle cx='912' cy='232' r='24' fill='url(%23l11)'/%3E%3Ccircle cx='1010' cy='224' r='24' fill='url(%23l11)'/%3E%3Ccircle cx='1262' cy='106' r='52' fill='url(%23l11)' opacity='0.78'/%3E%3C/svg%3E");
+            animation: rh5LanternaRespira 3.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-lanternas-p11"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='v11'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.94'/%3E%3Cstop offset='48%25' stop-color='%23FDE68A' stop-opacity='0.64'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='280' cy='210' r='8' fill='url(%23v11)'/%3E%3Ccircle cx='565' cy='190' r='9' fill='url(%23v11)'/%3E%3Ccircle cx='850' cy='168' r='8' fill='url(%23v11)'/%3E%3Ccircle cx='1110' cy='180' r='9' fill='url(%23v11)'/%3E%3C/svg%3E");
+            animation: rh5Vagalume 5.6s ease-in-out infinite;
+        }
+
+        /* Cap. 71 (Pág. 12 — parado em t = 0): lanterninhas cintilando suavemente sem rAF ativo */
+        .camada[data-camada="c-lanternas-p12"] {
+            transition: opacity 0.45s ease;
+        }
+        #page-12.rh5-p12-em-cena .camada[data-camada="c-lanternas-p12"] {
+            opacity: 0 !important;
+        }
+        .camada[data-camada="c-lanternas-p12"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='l12'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.86'/%3E%3Cstop offset='38%25' stop-color='%23FCD34D' stop-opacity='0.44'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='325' cy='528' r='74' fill='url(%23l12)'/%3E%3Ccircle cx='1046' cy='530' r='74' fill='url(%23l12)'/%3E%3C/svg%3E");
+            animation: rh5LanternaRespira 3.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-lanternas-p12"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='v12'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.92'/%3E%3Cstop offset='46%25' stop-color='%23FDE68A' stop-opacity='0.58'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='286' cy='462' r='8' fill='url(%23v12)'/%3E%3Ccircle cx='1090' cy='468' r='8' fill='url(%23v12)'/%3E%3Ccircle cx='688' cy='168' r='7' fill='url(%23v12)'/%3E%3C/svg%3E");
+            animation: rh5Vagalume 4.8s ease-in-out infinite;
+        }
+
+        /* Cap. 71 (Pág. 12): palco cinematográfico num ÚNICO <canvas> (≤1,5× DPR, ≤1,5 Mpx, contain: strict) */
+        .rh5-p12-palco {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 4;
+            overflow: hidden;
+            contain: strict;
+        }
+        .rh5-p12-canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            contain: strict;
+        }
+
+        /* Cap. 63 (Pág. 4): mapa de papel recortado ficando verde aldeia por aldeia */
+        .rh5-mapa-palco {
+            position: absolute;
+            inset: 0;
+            z-index: 8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3.5%;
+            background: rgba(28, 22, 14, 0.36);
+            pointer-events: none;
+            opacity: 0;
+            transform: scale(0.96);
+            transition: opacity 0.42s ease, transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+            contain: layout paint;
+        }
+        .rh5-mapa-palco.aberto {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .rh5-mapa-svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+            filter: drop-shadow(0 8px 18px rgba(32, 20, 8, 0.42));
+        }
+        .rh5-mapa-rota {
+            stroke-dasharray: 420;
+            stroke-dashoffset: 420;
+            transition: stroke-dashoffset 1.05s ease-in-out;
+        }
+        .rh5-mapa-palco.etapa-2 .rh5-rota-12,
+        .rh5-mapa-palco.etapa-3 .rh5-rota-12,
+        .rh5-mapa-palco.etapa-4 .rh5-rota-12 { stroke-dashoffset: 0; }
+        .rh5-mapa-palco.etapa-3 .rh5-rota-23,
+        .rh5-mapa-palco.etapa-4 .rh5-rota-23 { stroke-dashoffset: 0; }
+        .rh5-mapa-palco.etapa-4 .rh5-rota-34 { stroke-dashoffset: 0; }
+
+        .rh5-vila-verde {
+            opacity: 0;
+            transform-box: fill-box;
+            transform-origin: center;
+            transform: scale(0.45);
+            transition: opacity 0.55s ease, transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .rh5-mapa-palco.etapa-1 .rh5-v1,
+        .rh5-mapa-palco.etapa-2 .rh5-v1,
+        .rh5-mapa-palco.etapa-3 .rh5-v1,
+        .rh5-mapa-palco.etapa-4 .rh5-v1,
+        .rh5-mapa-palco.etapa-2 .rh5-v2,
+        .rh5-mapa-palco.etapa-3 .rh5-v2,
+        .rh5-mapa-palco.etapa-4 .rh5-v2,
+        .rh5-mapa-palco.etapa-3 .rh5-v3,
+        .rh5-mapa-palco.etapa-4 .rh5-v3,
+        .rh5-mapa-palco.etapa-4 .rh5-v4 {
+            opacity: 1;
+            transform: scale(1);
+        }
+        .rh5-mapa-faixa-fim {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+        .rh5-mapa-palco.etapa-4 .rh5-mapa-faixa-fim {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Tocador de canções e botão do mapa FORA da gravura (cena.extraAbaixo) */
         .rh5-musica-barra {
             display: flex;
             flex-wrap: wrap;
@@ -58,9 +257,9 @@
         }
         .rh5-btn-cancao .rh5-nota-ico { font-size: 1.15em; line-height: 1; }
         .rh5-verso-pill {
+            display: none;
             flex: 1 1 220px;
             min-height: 36px;
-            display: flex;
             align-items: center;
             justify-content: center;
             padding: 5px 12px;
@@ -74,18 +273,12 @@
             line-height: 1.25;
             text-align: center;
             opacity: 0;
-            max-height: 0;
-            padding-top: 0;
-            padding-bottom: 0;
-            border-width: 0;
             overflow: hidden;
             transition: opacity 0.22s ease;
         }
         .rh5-verso-pill.visivel {
+            display: flex;
             opacity: 1;
-            max-height: 80px;
-            padding: 5px 12px;
-            border-width: 1.5px;
         }
 
         /* Notas musicais suaves subindo quando a canção está tocando */
@@ -107,6 +300,34 @@
         .rh5-nota.n3 { left: 62%; animation-delay: -2.2s; animation-duration: 4.4s; }
         .rh5-nota.n4 { left: 80%; animation-delay: -3.1s; animation-duration: 5.0s; }
 
+        @keyframes rh5LanternaRespira {
+            0%, 100% { opacity: 0.62; }
+            50%      { opacity: 0.98; }
+        }
+        @keyframes rh5Lamparina {
+            0%, 100% { opacity: 0.66; }
+            50%      { opacity: 0.96; }
+        }
+        @keyframes rh5Vapor {
+            0%, 100% { opacity: 0.28; transform: translate3d(0, 8px, 0); }
+            50%      { opacity: 0.66; transform: translate3d(6px, -12px, 0); }
+        }
+        @keyframes rh5Vagalume {
+            0%, 100% { opacity: 0.30; transform: translate3d(-4px, 6px, 0); }
+            50%      { opacity: 0.92; transform: translate3d(7px, -9px, 0); }
+        }
+        @keyframes rh5Cintilar {
+            0%, 100% { opacity: 0.35; }
+            50%      { opacity: 1; }
+        }
+        @keyframes rh5SolRespira {
+            0%, 100% { opacity: 0.56; }
+            50%      { opacity: 0.90; }
+        }
+        @keyframes rh5Poeira {
+            0%, 100% { opacity: 0.34; transform: translate3d(0, 6px, 0); }
+            50%      { opacity: 0.88; transform: translate3d(7px, -10px, 0); }
+        }
         @keyframes rh5NotaSobe {
             0%   { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.8); }
             20%  { opacity: 0.92; }
@@ -118,7 +339,24 @@
             50%      { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), 0 0 0 6px rgba(253, 224, 71, 0); }
         }
         @media (prefers-reduced-motion: reduce) {
-            .rh5-nota, .rh5-btn-cancao.tocando { animation: none !important; }
+            .camada[data-camada="c-lanternas-p0"] .camada-arte::before,
+            .camada[data-camada="c-lanternas-p0"] .camada-arte::after,
+            .camada[data-camada="c-cozinha-p3"] .camada-arte::before,
+            .camada[data-camada="c-cozinha-p3"] .camada-arte::after,
+            .camada[data-camada="c-flecha-p6"] .camada-arte::before,
+            .camada[data-camada="c-flecha-p6"] .camada-arte::after,
+            .camada[data-camada="c-sol-p7"] .camada-arte::before,
+            .camada[data-camada="c-sol-p7"] .camada-arte::after,
+            .camada[data-camada="c-lanternas-p11"] .camada-arte::before,
+            .camada[data-camada="c-lanternas-p11"] .camada-arte::after,
+            .camada[data-camada="c-lanternas-p12"] .camada-arte::before,
+            .camada[data-camada="c-lanternas-p12"] .camada-arte::after,
+            .rh5-nota, .rh5-btn-cancao.tocando {
+                animation: none !important;
+            }
+            .rh5-mapa-palco, .rh5-mapa-rota, .rh5-vila-verde, .rh5-mapa-faixa-fim {
+                transition: none !important;
+            }
         }
     </style>
 </head>
@@ -127,9 +365,9 @@
     <script>
     /* =========================================================================
        ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO
-       Tocador da Parte 2 de Esperançar (Cap. 71), recorte esperancar-p5.mp3 da faixa única gravada na P4.
-       Versos: minutagem de esperancar-master.json menos 89,5 s (início do recorte).
-       (protegido com `typeof document !== 'undefined'` para tools/exportar-frases.mjs)
+       Controlador de canções + Palco cinematográfico <canvas> único (Cap. 71)
+       + Mapa de papel recortado ficando verde (Cap. 63) + Sincronia do Cap. 67.
+       (todo acesso a document/window protegido para tools/exportar-frases.mjs)
        ========================================================================= */
     const RH5 = (() => {
         const CANCOES = {
@@ -137,27 +375,28 @@
                 src: './audio/cancoes/bonus-3-blues-gaita.mp3',
                 rotulo: 'Ouvir o Blues da Gaita',
                 versos: [
-                    { ini: 4.30, fim: 7.28, texto: 'Sol entrou pela janela,' },
-                    { ini: 7.72, fim: 9.70, texto: 'clareando nossa cela!' },
-                    { ini: 9.70, fim: 12.18, texto: 'Seu Juca, mestre cesteiro,' },
-                    { ini: 12.68, fim: 14.64, texto: 'toca gaita, companheiro!' },
-                    { ini: 14.64, fim: 17.26, texto: 'Toca, gaita, pra valer,' },
-                    { ini: 17.66, fim: 19.72, texto: 'pro medo nunca crescer!' },
-                    { ini: 19.72, fim: 21.86, texto: 'Bate palma sem parar,' },
-                    { ini: 22.64, fim: 24.48, texto: 'a justiça vai ganhar!' },
-                    { ini: 24.48, fim: 27.30, texto: 'Pano verde na barraca,' },
-                    { ini: 27.70, fim: 29.82, texto: 'até no rabo da vaca!' },
-                    { ini: 29.82, fim: 32.22, texto: 'Nosso bando já sorriu:' },
-                    { ini: 32.46, fim: 34.58, texto: 'Mariana conseguiu!' },
-                    { ini: 34.58, fim: 37.14, texto: 'Toca, gaita, pra valer,' },
-                    { ini: 37.64, fim: 39.76, texto: 'pro medo nunca crescer!' },
-                    { ini: 39.76, fim: 41.88, texto: 'Bate palma sem parar,' },
-                    { ini: 42.64, fim: 44.52, texto: 'a justiça vai ganhar!' }
+                    { ini: 10.80, fim: 14.05, texto: 'Sol entrou pela janela,' },
+                    { ini: 14.05, fim: 16.28, texto: 'clareando nossa cela!' },
+                    { ini: 16.28, fim: 18.90, texto: 'Seu Juca, mestre cesteiro,' },
+                    { ini: 18.90, fim: 21.16, texto: 'toca gaita, companheiro!' },
+                    { ini: 21.16, fim: 23.60, texto: 'Toca, gaita, pra valer,' },
+                    { ini: 23.60, fim: 25.86, texto: 'pro medo nunca crescer!' },
+                    { ini: 25.86, fim: 28.30, texto: 'Bate palma sem parar,' },
+                    { ini: 28.30, fim: 30.80, texto: 'a justiça vai ganhar!' },
+                    { ini: 40.20, fim: 43.12, texto: 'Pano verde na barraca,' },
+                    { ini: 43.12, fim: 45.44, texto: 'até no rabo da vaca!' },
+                    { ini: 45.44, fim: 47.90, texto: 'Nosso bando já sorriu:' },
+                    { ini: 47.90, fim: 50.28, texto: 'Mariana conseguiu!' },
+                    { ini: 50.28, fim: 52.70, texto: 'Toca, gaita, pra valer,' },
+                    { ini: 52.70, fim: 54.90, texto: 'pro medo nunca crescer!' },
+                    { ini: 54.90, fim: 57.50, texto: 'Bate palma sem parar,' },
+                    { ini: 57.50, fim: 60.00, texto: 'a justiça vai ganhar!' }
                 ]
             },
             12: {
                 src: './audio/cancoes/esperancar-p5.mp3',
                 rotulo: 'Ouvir o Hino Esperançar',
+                hino: true,
                 versos: [
                     { ini: 1.46, fim: 3.90, texto: 'Sai o povo sem ter medo,' },
                     { ini: 3.90, fim: 6.24, texto: 'vem gente de cada aldeia,' },
@@ -195,10 +434,230 @@
         let quadroRaf = 0;
         let iniciando = false;
 
+        /* ---- Palco cinematográfico em <canvas> único (Cap. 71, pág. 12) ---- */
+        const palco12 = {
+            el: null,
+            canvas: null,
+            ctx: null,
+            w: 0,
+            h: 0,
+            cssW: 0,
+            cssH: 0,
+            tempo: 0,
+            imgs: null,
+            observado: false,
+            clancAte: 0
+        };
+
+        function reduzido() {
+            return typeof window !== 'undefined' && window.matchMedia &&
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        }
+        function limitar(v, a, b) { return Math.max(a, Math.min(b, v)); }
+        function suave(a, b, x) {
+            const u = limitar((x - a) / Math.max(0.0001, b - a), 0, 1);
+            return u * u * (3 - 2 * u);
+        }
+
+        function garantirImagensP12() {
+            if (typeof Image === 'undefined') return null;
+            if (palco12.imgs) return palco12.imgs;
+            const carregar = (src) => {
+                const im = new Image();
+                im.decoding = 'async';
+                im.onload = () => desenharP12(palco12.tempo);
+                im.src = src;
+                return im;
+            };
+            palco12.imgs = {
+                real: carregar('./imagens/parte-5/p12-real.webp'),
+                pano: carregar('./imagens/parte-5/p12-pano.webp'),
+                amanhecer: carregar('./imagens/parte-5/p12-amanhecer.webp')
+            };
+            return palco12.imgs;
+        }
+
+        function pagina12Visivel() {
+            if (typeof document === 'undefined') return false;
+            if (document.visibilityState === 'hidden') return false;
+            const sec = document.getElementById('page-12');
+            return !!(sec && !sec.classList.contains('page-hidden'));
+        }
+
+        function medirP12() {
+            if (typeof document === 'undefined') return false;
+            const el = palco12.el || document.getElementById('rh5-p12-palco');
+            const cv = palco12.canvas || document.getElementById('rh5-p12-canvas');
+            if (!el || !cv) return false;
+            palco12.el = el;
+            palco12.canvas = cv;
+            const r = el.getBoundingClientRect();
+            const w = r.width, h = r.height;
+            if (!w || !h) return false;
+            palco12.cssW = w;
+            palco12.cssH = h;
+            const dpr = (typeof window !== 'undefined' && window.devicePixelRatio) || 1;
+            const k = Math.min(dpr, 1.5, Math.sqrt(1.5e6 / Math.max(1, w * h)));
+            const pw = Math.max(1, Math.round(w * k));
+            const ph = Math.max(1, Math.round(h * k));
+            if (pw !== palco12.w || ph !== palco12.h || !palco12.ctx) {
+                cv.width = pw;
+                cv.height = ph;
+                palco12.w = pw;
+                palco12.h = ph;
+                palco12.ctx = cv.getContext('2d', { alpha: true }) || cv.getContext('2d');
+            }
+            return !!palco12.ctx;
+        }
+
+        function desenharCover(ctx, im, cw, ch, alfa) {
+            if (!im || !im.complete || !im.naturalWidth || alfa <= 0.002) return;
+            const iw = im.naturalWidth, ih = im.naturalHeight;
+            const esc = Math.max(cw / iw, ch / ih);
+            const dw = iw * esc, dh = ih * esc;
+            const dx = (cw - dw) * 0.5, dy = (ch - dh) * 0.5;
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            ctx.drawImage(im, dx, dy, dw, dh);
+            ctx.restore();
+        }
+
+        function desenharPano(ctx, im, cw, ch, u, alfa) {
+            if (!im || !im.complete || !im.naturalWidth || alfa <= 0.002) return;
+            const iw = im.naturalWidth, ih = im.naturalHeight;
+            const sw = Math.min(iw, ih * (cw / ch));
+            const sx = Math.max(0, (iw - sw) * limitar(u, 0, 1));
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            ctx.drawImage(im, sx, 0, sw, ih, 0, 0, cw, ch);
+            ctx.restore();
+        }
+
+        function desenharP12(t) {
+            palco12.tempo = Math.max(0, Number(t) || 0);
+            if (typeof document === 'undefined') return;
+            const sec = document.getElementById('page-12');
+            if (sec) sec.classList.toggle('rh5-p12-em-cena', palco12.tempo > 0.22);
+            const imgs = garantirImagensP12();
+            if (!medirP12()) return;
+            const ctx = palco12.ctx, cw = palco12.w, ch = palco12.h;
+            const red = reduzido();
+            const tt = palco12.tempo;
+
+            ctx.fillStyle = '#182436';
+            ctx.fillRect(0, 0, cw, ch);
+
+            // Posição panorâmica u ∈ [0, 1] sincronizada com Estrofe 5 (0–11s), Estrofe 6 + Refrão 3 (11–38s)
+            let u = 0;
+            if (red) {
+                u = tt < 11 ? 0 : (tt < 25 ? 0.52 : 1);
+            } else {
+                u = suave(0.4, 37.2, tt);
+            }
+
+            if (tt <= 0.05) {
+                if (imgs.real && imgs.real.complete && imgs.real.naturalWidth) {
+                    desenharCover(ctx, imgs.real, cw, ch, 1);
+                } else {
+                    ctx.clearRect(0, 0, cw, ch);
+                }
+            } else if (tt < 38.0) {
+                const panoPronto = !!(imgs.pano && imgs.pano.complete && imgs.pano.naturalWidth);
+                const alfaPano = red ? (tt >= 0.8 ? 1 : 0) : suave(0.0, 2.4, tt);
+                if (!panoPronto || alfaPano < 0.998) desenharCover(ctx, imgs.real, cw, ch, 1);
+                if (panoPronto) desenharPano(ctx, imgs.pano, cw, ch, u, alfaPano);
+
+                // Brilho dourado quente e suave no Refrão 3 (19,7–37,9 s), sem mix-blend-mode
+                if (tt >= 19.5 && tt <= 38.0) {
+                    const pulso = red ? 0.10 : (0.07 + 0.05 * (0.5 + 0.5 * Math.sin((tt - 19.5) * 2.2)));
+                    const gr = ctx.createRadialGradient(cw * 0.5, ch * 0.42, cw * 0.04, cw * 0.5, ch * 0.42, cw * 0.65);
+                    gr.addColorStop(0, `rgba(254, 240, 138, ${(pulso * 1.4).toFixed(3)})`);
+                    gr.addColorStop(0.55, `rgba(251, 191, 36, ${(pulso * 0.45).toFixed(3)})`);
+                    gr.addColorStop(1, 'rgba(251, 191, 36, 0)');
+                    ctx.fillStyle = gr;
+                    ctx.fillRect(0, 0, cw, ch);
+                }
+            } else {
+                // 38–74,8 s (Estrofe 7 + Refrão final + Coda): crossfade luminoso para p12-amanhecer.webp
+                const solPronto = !!(imgs.amanhecer && imgs.amanhecer.complete && imgs.amanhecer.naturalWidth);
+                const panoPronto = !!(imgs.pano && imgs.pano.complete && imgs.pano.naturalWidth);
+                const alfaSol = red ? 1 : suave(38.0, 41.2, tt);
+                if (!solPronto || alfaSol < 0.998) {
+                    if (panoPronto) desenharPano(ctx, imgs.pano, cw, ch, 1, 1);
+                    else desenharCover(ctx, imgs.real, cw, ch, 1);
+                }
+                if (solPronto) desenharCover(ctx, imgs.amanhecer, cw, ch, alfaSol);
+
+                // Gradiente solar quente nascendo suavemente sobre todos por igual até o fim da canção
+                const nascer = suave(39.0, 68.0, tt);
+                const refraoFim = (tt >= 48.0 && tt <= 68.8)
+                    ? (red ? 0.05 : 0.045 * (0.5 + 0.5 * Math.sin((tt - 48.0) * 2.0)))
+                    : 0;
+                const forca = (0.10 + 0.16 * nascer + refraoFim) * alfaSol;
+                const gx = cw * 0.265, gy = ch * 0.30;
+                const gr = ctx.createRadialGradient(gx, gy, cw * 0.02, gx, gy, cw * (0.48 + 0.46 * nascer));
+                gr.addColorStop(0, `rgba(255, 251, 215, ${(forca * 1.25).toFixed(3)})`);
+                gr.addColorStop(0.38, `rgba(253, 224, 110, ${(forca * 0.58).toFixed(3)})`);
+                gr.addColorStop(0.76, `rgba(251, 191, 36, ${(forca * 0.22).toFixed(3)})`);
+                gr.addColorStop(1, 'rgba(251, 191, 36, 0)');
+                ctx.fillStyle = gr;
+                ctx.fillRect(0, 0, cw, ch);
+            }
+
+            // Breve cintilação metálica ao tocar em "clanc!"
+            if (palco12.clancAte && Date.now() < palco12.clancAte) {
+                const gr = ctx.createRadialGradient(cw * 0.50, ch * 0.46, 2, cw * 0.50, ch * 0.46, cw * 0.16);
+                gr.addColorStop(0, 'rgba(255, 255, 255, 0.72)');
+                gr.addColorStop(0.45, 'rgba(254, 240, 138, 0.32)');
+                gr.addColorStop(1, 'rgba(254, 240, 138, 0)');
+                ctx.fillStyle = gr;
+                ctx.fillRect(0, 0, cw, ch);
+            }
+        }
+
+        function conectarPalcoP12() {
+            if (typeof document === 'undefined' || palco12.observado) return;
+            const el = document.getElementById('rh5-p12-palco');
+            const sec = document.getElementById('page-12');
+            if (!el || !sec) return;
+            palco12.observado = true;
+            if (typeof ResizeObserver !== 'undefined') {
+                const ro = new ResizeObserver(() => {
+                    if (pagina12Visivel()) desenharP12(palco12.tempo);
+                });
+                ro.observe(el);
+            }
+            if (typeof MutationObserver !== 'undefined') {
+                const mo = new MutationObserver(() => {
+                    if (pagina12Visivel()) {
+                        garantirImagensP12();
+                        desenharP12(palco12.tempo);
+                    } else if (quadroRaf && paginaAtiva === 12) {
+                        cancelAnimationFrame(quadroRaf);
+                        quadroRaf = 0;
+                    }
+                });
+                mo.observe(sec, { attributes: true, attributeFilter: ['class'] });
+            }
+            document.addEventListener('visibilitychange', () => {
+                if (document.visibilityState === 'hidden') {
+                    if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
+                } else if (paginaAtiva !== null && audio && !audio.paused && !quadroRaf) {
+                    quadroRaf = requestAnimationFrame(atualizarSincronia);
+                } else if (pagina12Visivel()) {
+                    desenharP12(palco12.tempo);
+                }
+            });
+            if (pagina12Visivel()) desenharP12(palco12.tempo);
+        }
+
         function htmlMusica(pagina) {
             const cfg = CANCOES[pagina];
             if (!cfg) return '';
-            return `
+            const palco = cfg.hino
+                ? `<div id="rh5-p12-palco" class="rh5-p12-palco" aria-hidden="true"><canvas id="rh5-p12-canvas" class="rh5-p12-canvas"></canvas></div>`
+                : '';
+            return `${palco}
                 <div id="rh5-notas-${pagina}" class="rh5-notas-voando" aria-hidden="true">
                     <span class="rh5-nota n1">♪</span>
                     <span class="rh5-nota n2">♫</span>
@@ -245,7 +704,9 @@
         }
 
         function atualizarSincronia() {
+            quadroRaf = 0;
             if (!audio || paginaAtiva === null || audio.paused) return;
+            if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
             const cfg = CANCOES[paginaAtiva];
             const t = audio.currentTime || 0;
             const pill = document.getElementById(`rh5-verso-${paginaAtiva}`);
@@ -258,16 +719,26 @@
                     pill.classList.remove('visivel');
                 }
             }
+            if (cfg.hino) {
+                if (!pagina12Visivel()) return;
+                desenharP12(t);
+            }
             quadroRaf = requestAnimationFrame(atualizarSincronia);
         }
 
+        let tamborTimer = 0;
+
         function parar(resetar = true) {
             if (iniciando) return;
+            if (tamborTimer) { clearTimeout(tamborTimer); tamborTimer = 0; }
             if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
             if (audio) {
                 try { audio.pause(); if (resetar) audio.currentTime = 0; } catch (e) {}
             }
-            if (paginaAtiva !== null) atualizarUI(paginaAtiva, false);
+            if (paginaAtiva !== null) {
+                atualizarUI(paginaAtiva, false);
+                if (resetar && CANCOES[paginaAtiva] && CANCOES[paginaAtiva].hino) desenharP12(0);
+            }
             if (resetar) paginaAtiva = null;
         }
 
@@ -289,22 +760,79 @@
             if (paginaAtiva !== pagina) {
                 audio.src = cfg.src;
                 audio.currentTime = 0;
+                if (cfg.hino) desenharP12(0);
             }
             paginaAtiva = pagina;
             audio.onended = () => {
                 if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
                 atualizarUI(pagina, false);
+                if (cfg.hino) desenharP12(74.8);
                 paginaAtiva = null;
             };
             const p = audio.play();
             atualizarUI(pagina, true);
-            quadroRaf = requestAnimationFrame(atualizarSincronia);
+            if (!quadroRaf) quadroRaf = requestAnimationFrame(atualizarSincronia);
             if (p && typeof p.catch === 'function') {
                 p.catch(() => {
                     if (quadroRaf) { cancelAnimationFrame(quadroRaf); quadroRaf = 0; }
                     atualizarUI(pagina, false);
                     paginaAtiva = null;
                 });
+            }
+        }
+
+        function somP12(marco) {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const nota = (tipo, f0, f1, dur, vol, atr) => {
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.type = tipo;
+                    o.frequency.setValueAtTime(f0, t + (atr || 0));
+                    o.frequency.exponentialRampToValueAtTime(f1, t + (atr || 0) + dur);
+                    g.gain.setValueAtTime(0.0001, t + (atr || 0));
+                    g.gain.exponentialRampToValueAtTime(vol, t + (atr || 0) + 0.015);
+                    g.gain.exponentialRampToValueAtTime(0.0001, t + (atr || 0) + dur);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(t + (atr || 0)); o.stop(t + (atr || 0) + dur + 0.03);
+                };
+                if (marco === 'clanc') {
+                    // Lanças metálicas se cruzando: clanc!
+                    nota('triangle', 1240, 880, 0.16, 0.12, 0);
+                    nota('sine', 1860, 1320, 0.22, 0.09, 0.02);
+                } else if (marco === 'pof') {
+                    // Bolinho de mel caindo da mão do rei: pof!
+                    nota('sine', 290, 96, 0.18, 0.15, 0);
+                    nota('triangle', 190, 120, 0.12, 0.08, 0.09);
+                } else if (marco === 'tambor') {
+                    // Juiz erguendo o tambor: tum, tum, tum, tum!
+                    [0, 0.22, 0.44, 0.66].forEach((a, idx) => {
+                        nota('triangle', idx === 3 ? 165 : 138, 62, 0.18, 0.18, a);
+                    });
+                }
+            } catch (e) {}
+        }
+
+        function acaoMarco12(api, ctx) {
+            const marco = ctx && ctx.ponto ? ctx.ponto.marco : '';
+            if (ctx && ctx.instantaneo) return;
+            somP12(marco);
+            if (marco === 'clanc') {
+                palco12.clancAte = Date.now() + 340;
+                if (!audio || audio.paused) desenharP12(0);
+                setTimeout(() => { palco12.clancAte = 0; if ((!audio || audio.paused) && palco12.tempo <= 0.05) desenharP12(0); }, 360);
+            } else if (marco === 'pof') {
+                if (!audio || audio.paused) desenharP12(37.0);
+            } else if (marco === 'tambor') {
+                if (ctx && ctx.palavra) {
+                    if (tamborTimer) clearTimeout(tamborTimer);
+                    tamborTimer = setTimeout(() => {
+                        tamborTimer = 0;
+                        if (pagina12Visivel()) tocar(12);
+                    }, 780);
+                }
             }
         }
 
@@ -315,6 +843,8 @@
                 ev.stopPropagation();
                 tocar(Number(btn.dataset.rh5Cancao), { alternar: true });
             });
+            window.addEventListener('load', () => conectarPalcoP12());
+            setTimeout(() => conectarPalcoP12(), 120);
         }
 
         return {
@@ -322,14 +852,349 @@
             htmlBarraMusica,
             tocar,
             parar,
-            aoReiniciar: (pagina) => { if (paginaAtiva === pagina) parar(true); }
+            desenharP12,
+            acaoMarco12,
+            aoReiniciar: (pagina) => {
+                if (paginaAtiva === pagina) parar(true);
+                if (CANCOES[pagina] && CANCOES[pagina].hino) desenharP12(0);
+            }
         };
     })();
 
     /* =========================================================================
-       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO (RASCUNHO SÓ DE TEXTO)
-       Sem ilustrações ainda: o motor mostra "Ilustração a caminho" com o emoji da cena.
-       Os nomes de arquivo (pN-real.webp, pN-stage-K.webp) já seguem o padrão para a fase de arte.
+       Cap. 63 (Pág. 4): Mapa de papel recortado do reino ficando verde
+       Vila do Rio → Feiras → Moinhos → Vila do Moinho (sem tampar a cena fixa)
+       ========================================================================= */
+    const RH5Mapa = (() => {
+        let timers = [];
+        let aberto = false;
+
+        function limparTimers() {
+            timers.forEach(id => clearTimeout(id));
+            timers = [];
+        }
+
+        function tocarNota(freq) {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const o = ctx.createOscillator(), g = ctx.createGain();
+                o.type = 'sine';
+                o.frequency.setValueAtTime(freq, t);
+                g.gain.setValueAtTime(0.0001, t);
+                g.gain.exponentialRampToValueAtTime(0.11, t + 0.02);
+                g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
+                o.connect(g); g.connect(ctx.destination);
+                o.start(t); o.stop(t + 0.30);
+            } catch (e) {}
+        }
+
+        function atualizarBotao(visivel) {
+            if (typeof document === 'undefined') return;
+            const btn = document.getElementById('rh5-btn-mapa-4');
+            if (!btn) return;
+            btn.classList.toggle('tocando', visivel);
+            btn.setAttribute('aria-pressed', String(visivel));
+            const txt = btn.querySelector('.rh5-btn-txt');
+            if (txt) txt.textContent = visivel ? 'Voltar para a cena' : 'Ver o mapa ficar verde';
+        }
+
+        function fechar() {
+            limparTimers();
+            aberto = false;
+            if (typeof document === 'undefined') return;
+            const el = document.getElementById('rh5-mapa-p4');
+            if (el) el.classList.remove('aberto', 'etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
+            atualizarBotao(false);
+        }
+
+        function iniciar({ alternar = false } = {}) {
+            if (typeof document === 'undefined') return;
+            if (alternar && aberto) { fechar(); return; }
+            limparTimers();
+            const el = document.getElementById('rh5-mapa-p4');
+            if (!el) return;
+            aberto = true;
+            atualizarBotao(true);
+            el.classList.remove('etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
+            el.classList.add('aberto');
+
+            const red = typeof window !== 'undefined' && window.matchMedia &&
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (red) {
+                el.classList.add('etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
+                tocarNota(587.3);
+                timers.push(setTimeout(() => fechar(), 4800));
+                return;
+            }
+
+            const passos = [
+                { ms: 260, cls: 'etapa-1', freq: 523.25 },
+                { ms: 1450, cls: 'etapa-2', freq: 587.33 },
+                { ms: 2650, cls: 'etapa-3', freq: 659.25 },
+                { ms: 3850, cls: 'etapa-4', freq: 783.99 }
+            ];
+            passos.forEach(p => {
+                timers.push(setTimeout(() => {
+                    if (!aberto) return;
+                    el.classList.add(p.cls);
+                    tocarNota(p.freq);
+                }, p.ms));
+            });
+            timers.push(setTimeout(() => { if (aberto) fechar(); }, 6500));
+        }
+
+        function htmlMapa() {
+            return `<div id="rh5-mapa-p4" class="rh5-mapa-palco" aria-hidden="true">
+                <svg class="rh5-mapa-svg" viewBox="0 0 1376 768" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa do reino ficando verde aldeia por aldeia">
+                    <defs>
+                        <linearGradient id="rh5-perg" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#FAF0D2"/>
+                            <stop offset="55%" stop-color="#F1DEAE"/>
+                            <stop offset="100%" stop-color="#E5C98E"/>
+                        </linearGradient>
+                        <linearGradient id="rh5-rio" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#7DD3FC"/>
+                            <stop offset="100%" stop-color="#38BDF8"/>
+                        </linearGradient>
+                    </defs>
+                    <!-- Pergaminho de papel recortado com bordas em camadas -->
+                    <rect x="44" y="34" width="1288" height="700" rx="30" fill="#B68B4C"/>
+                    <rect x="56" y="44" width="1264" height="680" rx="24" fill="url(#rh5-perg)" stroke="#C7A264" stroke-width="5"/>
+                    <rect x="76" y="64" width="1224" height="640" rx="18" fill="none" stroke="#CFAF74" stroke-width="3" stroke-dasharray="12 10"/>
+
+                    <!-- Colinas suaves de papel -->
+                    <path d="M90 610 Q280 510 510 570 T980 540 T1286 595 L1286 688 L90 688 Z" fill="#E3CE98" opacity="0.72"/>
+                    <path d="M90 360 Q320 260 610 315 T1286 270 L1286 430 L90 430 Z" fill="#E8D4A2" opacity="0.58"/>
+
+                    <!-- Rio serpenteando pela Vila do Rio -->
+                    <path d="M94 656 C188 612 222 542 290 502 C352 466 372 396 426 356" fill="none" stroke="#0284C7" stroke-width="34" stroke-linecap="round" opacity="0.22"/>
+                    <path d="M94 652 C188 608 222 538 290 498 C352 462 372 392 426 352" fill="none" stroke="url(#rh5-rio)" stroke-width="24" stroke-linecap="round"/>
+
+                    <!-- Rosa dos ventos discreta -->
+                    <g transform="translate(154 134)" opacity="0.82">
+                        <circle cx="0" cy="0" r="34" fill="#FBF5E4" stroke="#B68B4C" stroke-width="3"/>
+                        <path d="M0 -28 L7 -7 L28 0 L7 7 L0 28 L-7 7 L-28 0 L-7 -7 Z" fill="#B45309"/>
+                        <circle cx="0" cy="0" r="6" fill="#FDE68A"/>
+                    </g>
+
+                    <!-- Título do mapa -->
+                    <g transform="translate(688 112)">
+                        <rect x="-245" y="-30" width="490" height="54" rx="27" fill="#FFFBEB" stroke="#B45309" stroke-width="3"/>
+                        <text x="0" y="6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#78350F">🗺️ O Reino Vai Ficando Verde</text>
+                    </g>
+
+                    <!-- Estrada base (pontilhada marrom) -->
+                    <path d="M248 532 Q365 445 505 326" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
+                    <path d="M535 328 Q685 368 830 462" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
+                    <path d="M858 456 Q998 395 1110 278" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
+
+                    <!-- Estrada ficando verde passo a passo -->
+                    <path class="rh5-mapa-rota rh5-rota-12" d="M248 532 Q365 445 505 326" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
+                    <path class="rh5-mapa-rota rh5-rota-23" d="M535 328 Q685 368 830 462" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
+                    <path class="rh5-mapa-rota rh5-rota-34" d="M858 456 Q998 395 1110 278" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
+
+                    <!-- ALDEIA 1: Vila do Rio -->
+                    <g transform="translate(238 538)">
+                        <ellipse class="rh5-vila-verde rh5-v1" cx="0" cy="8" rx="116" ry="74" fill="#4ADE80" opacity="0.46"/>
+                        <ellipse class="rh5-vila-verde rh5-v1" cx="0" cy="8" rx="84" ry="52" fill="#22C55E" opacity="0.62"/>
+                        <rect x="-46" y="-26" width="54" height="44" rx="4" fill="#FFF7ED" stroke="#854D0E" stroke-width="3"/>
+                        <polygon points="-54,-24 -19,-58 16,-24" fill="#B45309"/>
+                        <rect x="14" y="-16" width="40" height="34" rx="4" fill="#FEF3C7" stroke="#854D0E" stroke-width="3"/>
+                        <polygon points="8,-14 34,-42 60,-14" fill="#92400E"/>
+                        <!-- Fita verde brotando -->
+                        <g class="rh5-vila-verde rh5-v1">
+                            <path d="M-24,-58 L-24,-84 L4,-74 L-24,-64 Z" fill="#15803D"/>
+                            <circle cx="-24" cy="-58" r="5" fill="#166534"/>
+                            <rect x="-32" y="-12" width="26" height="9" rx="4" fill="#16A34A"/>
+                        </g>
+                        <rect x="-86" y="32" width="172" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
+                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">1. Vila do Rio</text>
+                    </g>
+
+                    <!-- ALDEIA 2: Feiras -->
+                    <g transform="translate(520 320)">
+                        <ellipse class="rh5-vila-verde rh5-v2" cx="0" cy="8" rx="116" ry="72" fill="#4ADE80" opacity="0.46"/>
+                        <ellipse class="rh5-vila-verde rh5-v2" cx="0" cy="8" rx="82" ry="50" fill="#22C55E" opacity="0.62"/>
+                        <!-- Barraca de feira -->
+                        <rect x="-48" y="-20" width="96" height="40" rx="5" fill="#FFF7ED" stroke="#9A3412" stroke-width="3"/>
+                        <path d="M-56,-20 L-42,-46 L42,-46 L56,-20 Z" fill="#EA580C"/>
+                        <path d="M-24,-20 L-16,-46 L16,-46 L24,-20 Z" fill="#FDE047"/>
+                        <g class="rh5-vila-verde rh5-v2">
+                            <path d="M0,-46 L0,-76 L30,-66 L0,-56 Z" fill="#15803D"/>
+                            <path d="M-48,-16 Q0,-2 48,-16" fill="none" stroke="#16A34A" stroke-width="8" stroke-linecap="round"/>
+                        </g>
+                        <rect x="-76" y="32" width="152" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
+                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">2. Feiras</text>
+                    </g>
+
+                    <!-- ALDEIA 3: Moinhos -->
+                    <g transform="translate(842 462)">
+                        <ellipse class="rh5-vila-verde rh5-v3" cx="0" cy="8" rx="116" ry="72" fill="#4ADE80" opacity="0.46"/>
+                        <ellipse class="rh5-vila-verde rh5-v3" cx="0" cy="8" rx="82" ry="50" fill="#22C55E" opacity="0.62"/>
+                        <!-- Moinho de vento -->
+                        <path d="M-26,20 L-18,-36 L18,-36 L26,20 Z" fill="#E7E5E4" stroke="#57534E" stroke-width="3"/>
+                        <polygon points="-24,-36 0,-60 24,-36" fill="#92400E"/>
+                        <g stroke="#78350F" stroke-width="7" stroke-linecap="round">
+                            <line x1="-34" y1="-64" x2="34" y2="-10"/>
+                            <line x1="34" y1="-64" x2="-34" y2="-10"/>
+                        </g>
+                        <g class="rh5-vila-verde rh5-v3">
+                            <circle cx="0" cy="-37" r="10" fill="#16A34A"/>
+                            <path d="M30,-60 C46,-70 54,-56 44,-46" fill="none" stroke="#15803D" stroke-width="7" stroke-linecap="round"/>
+                        </g>
+                        <rect x="-82" y="32" width="164" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
+                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">3. Moinhos</text>
+                    </g>
+
+                    <!-- ALDEIA 4: Vila do Moinho -->
+                    <g transform="translate(1118 268)">
+                        <ellipse class="rh5-vila-verde rh5-v4" cx="0" cy="8" rx="126" ry="78" fill="#4ADE80" opacity="0.50"/>
+                        <ellipse class="rh5-vila-verde rh5-v4" cx="0" cy="8" rx="90" ry="56" fill="#16A34A" opacity="0.64"/>
+                        <!-- Casa do moinho + roda d'água + espantalho -->
+                        <rect x="-46" y="-28" width="60" height="48" rx="4" fill="#FFF7ED" stroke="#78350F" stroke-width="3"/>
+                        <polygon points="-54,-28 -16,-62 22,-28" fill="#B45309"/>
+                        <circle cx="24" cy="-2" r="22" fill="none" stroke="#78350F" stroke-width="6"/>
+                        <line x1="24" y1="-24" x2="24" y2="20" stroke="#78350F" stroke-width="4"/>
+                        <line x1="2" y1="-2" x2="46" y2="-2" stroke="#78350F" stroke-width="4"/>
+                        <g class="rh5-vila-verde rh5-v4">
+                            <path d="M-16,-62 L-16,-94 L18,-82 L-16,-70 Z" fill="#15803D"/>
+                            <path d="M40,-16 C60,-28 66,-6 52,4" fill="none" stroke="#22C55E" stroke-width="8" stroke-linecap="round"/>
+                        </g>
+                        <rect x="-102" y="34" width="204" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
+                        <text x="0" y="58" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">4. Vila do Moinho</text>
+                    </g>
+
+                    <!-- Faixa final quando todo o reino fica verde -->
+                    <g transform="translate(688 656)">
+                        <g class="rh5-mapa-faixa-fim">
+                            <rect x="-385" y="-26" width="770" height="52" rx="26" fill="#065F46" stroke="#34D399" stroke-width="3"/>
+                            <text x="0" y="8" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="23" fill="#FFFBEB">💚 Aldeia por aldeia, tudo ficou verdinho feito grama depois da chuva!</text>
+                        </g>
+                    </g>
+                </svg>
+            </div>`;
+        }
+
+        function htmlBotao() {
+            return `<div class="rh5-musica-barra">
+                <button type="button" id="rh5-btn-mapa-4" class="rh5-btn-cancao" data-rh5-mapa="4" aria-pressed="false" aria-label="Ver o mapa ficar verde">
+                    <span class="rh5-nota-ico" aria-hidden="true">🗺️</span>
+                    <span class="rh5-btn-txt">Ver o mapa ficar verde</span>
+                </button>
+            </div>`;
+        }
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('click', (ev) => {
+                const btn = ev.target.closest && ev.target.closest('[data-rh5-mapa]');
+                if (!btn) return;
+                ev.stopPropagation();
+                iniciar({ alternar: true });
+            });
+        }
+
+        return { htmlMapa, htmlBotao, iniciar, fechar };
+    })();
+
+    /* =========================================================================
+       Cap. 67 (Pág. 8): sincronia fina da narração + marcadores ▶ tocáveis
+       (mesmo padrão do Cap. 58 da Parte 4: respeita st.simulado, trava cartões
+       com .page-narrando durante a leitura e zera passo manual ao reiniciar)
+       ========================================================================= */
+    const RH5P8 = (() => {
+        const ETAPAS = [null, 'p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp'];
+        const LEGENDAS = [
+            null,
+            '☕ Pfff! Café com Sal!',
+            '🐴 A Capa Roxa com Cheiro de Cavalo Molhado!',
+            '🙃 Cartazes de Cabeça para Baixo!'
+        ];
+        const st = { etapaPalavra: 0, ultimoUsados: 0 };
+
+        function somEtapa(etapa) {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const nota = (tipo, f0, f1, dur, vol, atr) => {
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.type = tipo;
+                    o.frequency.setValueAtTime(f0, t + (atr || 0));
+                    o.frequency.exponentialRampToValueAtTime(f1, t + (atr || 0) + dur);
+                    g.gain.setValueAtTime(0.0001, t + (atr || 0));
+                    g.gain.exponentialRampToValueAtTime(vol, t + (atr || 0) + 0.02);
+                    g.gain.exponentialRampToValueAtTime(0.0001, t + (atr || 0) + dur);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(t + (atr || 0)); o.stop(t + (atr || 0) + dur + 0.03);
+                };
+                if (etapa === 1) {
+                    // Pfff! Gole salgado de café
+                    nota('triangle', 480, 140, 0.22, 0.14, 0);
+                    nota('sine', 240, 110, 0.14, 0.10, 0.12);
+                } else if (etapa === 2) {
+                    // Cheirinho de cavalo molhado (glissando brincalhão)
+                    nota('sine', 320, 620, 0.15, 0.11, 0);
+                    nota('sine', 580, 290, 0.20, 0.11, 0.14);
+                } else if (etapa === 3) {
+                    // Cartaz de cabeça para baixo (apito cômico descendo)
+                    nota('triangle', 660, 220, 0.26, 0.12, 0);
+                    nota('sine', 280, 390, 0.14, 0.09, 0.24);
+                }
+            } catch (e) {}
+        }
+
+        function realCena(estado) {
+            let n = 0;
+            if (estado && estado.simulado) {
+                n = estado.usados ? estado.usados.size : 0;
+            } else {
+                const usados = estado && estado.usados ? estado.usados.size : 0;
+                if (usados !== st.ultimoUsados) {
+                    st.ultimoUsados = usados;
+                    st.etapaPalavra = 0;
+                }
+                n = st.etapaPalavra || usados;
+            }
+            if (!n || !ETAPAS[n]) return null;
+            return { src: ETAPAS[n], legenda: LEGENDAS[n] };
+        }
+
+        function acao(api, ctx) {
+            const etapa = ctx && ctx.ponto ? Number(ctx.ponto.etapa) : 0;
+            if (!etapa || !ETAPAS[etapa]) return;
+            if (ctx && ctx.palavra) {
+                st.etapaPalavra = etapa;
+                st.ultimoUsados = api && api.estado && api.estado.usados ? api.estado.usados.size : 0;
+                if (api && typeof api.renderizar === 'function') api.renderizar();
+            } else if (ctx && ctx.instantaneo) {
+                return;
+            }
+            if (!(ctx && ctx.instantaneo)) somEtapa(etapa);
+        }
+
+        let geracao = 0;
+
+        function reiniciar() {
+            geracao++;
+            st.etapaPalavra = 0;
+            st.ultimoUsados = 0;
+        }
+
+        function aoTerminarLeitura() {
+            st.etapaPalavra = 0;
+        }
+
+        function geracaoAtual() { return geracao; }
+
+        return { realCena, acao, reiniciar, aoTerminarLeitura, geracaoAtual };
+    })();
+
+    /* =========================================================================
+       ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO (RASCUNHO ILUSTRADO E ANIMADO)
        ========================================================================= */
     window.LIVRO = {
         obra: 'Robin Hood',
@@ -355,7 +1220,15 @@
                 cena: {
                     real: 'p0-real.webp', emoji: "🌟",
                     alt: "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão",
-                    legendaReal: "🌟 A Força da Canção"
+                    legendaReal: "🌟 A Força da Canção",
+                    camadas: [
+                        { id: 'c-lanternas-p0', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 42, y: 36, w: 16, h: 58, palavra: 'CORAGEM', emoji: '💪' },
+                        { x: 52, y: 20, w: 26, h: 26, palavra: 'ALDEIA', emoji: '🏘️' },
+                        { x: 24, y: 54, w: 18, h: 22, palavra: 'LANTERNA', emoji: '🏮' }
+                    ]
                 }
             },
             {
@@ -372,7 +1245,12 @@
                 cena: {
                     real: 'p1-real.webp', emoji: "🌊",
                     alt: "À noite, Lady Mariana sai molhada do Riacho Fundo na outra margem e pisa de pedra em pedra enquanto, ao longe, a lanterna de Gisberto procura a trilha",
-                    legendaReal: "🌊 Pegadas para o Lado Errado"
+                    legendaReal: "🌊 Pegadas para o Lado Errado",
+                    hotspots: [
+                        { x: 20, y: 61, w: 13, h: 14, palavra: 'PEGADA', emoji: '👣' },
+                        { x: 34, y: 71, w: 38, h: 22, palavra: 'PEDRA', emoji: '🪨' },
+                        { x: 31, y: 55, w: 11, h: 15, palavra: 'SAPO', emoji: '🐸' }
+                    ]
                 }
             },
             {
@@ -388,7 +1266,12 @@
                 cena: {
                     real: 'p2-real.webp', emoji: "🌾",
                     alt: "Na Vila do Rio, de madrugada, Dona Rosa e as famílias lavradoras fazem uma roda perto do fogão enquanto Mariana mostra as três provas e uma lavradora amarra um pano verde no braço",
-                    legendaReal: "🌾 O Primeiro Pano Verde"
+                    legendaReal: "🌾 O Primeiro Pano Verde",
+                    hotspots: [
+                        { x: 49, y: 52, w: 16, h: 28, palavra: 'PROVAS', emoji: '🔎' },
+                        { x: 5, y: 27, w: 16, h: 24, palavra: 'MÃO', emoji: '✋' },
+                        { x: 64, y: 12, w: 22, h: 24, palavra: 'GALO', emoji: '🐓' }
+                    ]
                 }
             },
             {
@@ -406,6 +1289,15 @@
                     real: 'p3-real.webp', emoji: "🍞",
                     alt: "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir",
                     legendaReal: "🍞 Quem Acorda Antes do Rei",
+                    precarregar: ['p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-cozinha-p3', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 24, y: 44, w: 20, h: 36, palavra: 'PÃO', emoji: '🍞' },
+                        { x: 6, y: 38, w: 18, h: 48, palavra: 'COZINHA', emoji: '🍳' },
+                        { x: 72, y: 17, w: 11, h: 26, palavra: 'CAVALO', emoji: '🐴' }
+                    ],
                 // A gravura mostra a resposta (caneca, bacia, boca): a narração não conduz as etapas
                 narracaoEtapas: false,
                 realCena: (st) => {
@@ -475,7 +1367,19 @@
                 cena: {
                     real: 'p4-real.webp', emoji: "🗺️",
                     alt: "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
-                    legendaReal: "🗺️ Aldeia Chama Aldeia"
+                    legendaReal: "🗺️ Aldeia Chama Aldeia",
+                    extra: RH5Mapa.htmlMapa(),
+                    extraAbaixo: RH5Mapa.htmlBotao(),
+                    narracaoAcoes: [
+                        { em: { frase: 'p4-s9', palavra: 'verdinho' }, acao: 'animarMapaVerde', tocavel: 'verdinho' }
+                    ],
+                    aoReiniciar: () => RH5Mapa.fechar(),
+                    aoPararAudio: () => RH5Mapa.fechar(),
+                    hotspots: [
+                        { x: 59, y: 10, w: 22, h: 40, palavra: 'ALDEIA', emoji: '🏘️' },
+                        { x: 34, y: 36, w: 28, h: 52, palavra: 'MAPA', emoji: '🗺️' },
+                        { x: 4, y: 20, w: 24, h: 30, palavra: 'VERDE', emoji: '💚' }
+                    ]
                 }
             },
             {
@@ -493,7 +1397,12 @@
                 cena: {
                     real: 'p5-real.webp', emoji: "🧀",
                     alt: "Na pracinha ao pé da colina, o guarda Davi, de folga, recebe a visita da mãe, Dona Nina, que traz um queijo e um pano verde amarrado no braço",
-                    legendaReal: "🧀 O Guarda do Portão e Sua Mãe"
+                    legendaReal: "🧀 O Guarda do Portão e Sua Mãe",
+                    hotspots: [
+                        { x: 46, y: 51, w: 13, h: 17, palavra: 'QUEIJO', emoji: '🧀' },
+                        { x: 34, y: 24, w: 12, h: 22, palavra: 'TOMATE', emoji: '🍅' },
+                        { x: 21, y: 52, w: 24, h: 32, palavra: 'GUARDA', emoji: '💂' }
+                    ]
                 }
             },
             {
@@ -511,6 +1420,15 @@
                     real: 'p6-real.webp', emoji: "📝",
                     alt: "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor",
                     legendaReal: "📝 Quem Viu de Perto Vai Contar",
+                    precarregar: ['p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-flecha-p6', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size >= 1 }
+                    ],
+                    hotspots: [
+                        { x: 3, y: 43, w: 14, h: 21, palavra: 'COFRE', emoji: '🔐' },
+                        { x: 26, y: 22, w: 16, h: 48, palavra: 'FITA', emoji: '🎀' },
+                        { x: 42, y: 42, w: 12, h: 22, palavra: 'TAMBOR', emoji: '🥁' }
+                    ],
                 // A criança escreve a lista: a narração não conduz as gravuras (roubaria a atividade)
                 narracaoEtapas: false,
                 realCena: (st) => {
@@ -561,11 +1479,19 @@
 
                     Mestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!
 
-                    Nisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e ali mesmo os dois inventaram uma canção!`,
+                    Nisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e Bastião puxou o violãozinho que guardava no corredor para acompanhar os dois numa canção!`,
                 cena: {
                     real: 'p7-real.webp', emoji: "🎶",
-                    alt: "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e Cauã improvisa uma canção alegre",
+                    alt: "Na cela de pedra iluminada pelo sol da manhã, o bando escuta Seu Juca tocar a gaita enquanto Cauã canta improvisando e o guarda Bastião acompanha no violão ao lado da bandeja de café",
                     legendaReal: "🎶 O Preso da Gaita",
+                    camadas: [
+                        { id: 'c-sol-p7', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 60, y: 68, w: 19, h: 16, palavra: 'CESTO', emoji: '🧺' },
+                        { x: 44, y: 45, w: 14, h: 32, palavra: 'MÚSICA', emoji: '🎵' },
+                        { x: 86, y: 68, w: 12, h: 20, palavra: 'CHAVE', emoji: '🗝️' }
+                    ],
                     extra: RH5.htmlMusica(7),
                     extraAbaixo: RH5.htmlBarraMusica(7),
                     aoTerminarLeitura: () => RH5.tocar(7),
@@ -588,20 +1514,26 @@
                     real: 'p8-real.webp', emoji: "😤",
                     alt: "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente",
                     legendaReal: "😤 Uma Manhã Muito Estranha para o Xerife",
-                // Rascunho: os ids de frase das etapas entram com a narração (Issue #78)
-                narracaoEtapas: false,
-                realCena: (st) => {
-                    const n = st.usados.size;
-                    if (n === 0) return null;
-                    const etapas = [null, 'p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp'];
-                    const legendas = [
-                        null,
-                        '☕ Pfff! Café com Sal!',
-                        '🐴 A Capa Roxa com Cheiro de Cavalo Molhado!',
-                        '🙃 Cartazes de Cabeça para Baixo!'
-                    ];
-                    return { src: etapas[n], legenda: legendas[n] };
-                },
+                    precarregar: ['p8-stage-1.webp', 'p8-stage-2.webp', 'p8-stage-3.webp'],
+                    hotspots: [
+                        { x: 31, y: 48, w: 13, h: 18, palavra: 'CAFÉ', emoji: '☕' },
+                        { x: 44, y: 42, w: 16, h: 36, palavra: 'CAPA', emoji: '🧥' },
+                        { x: 74, y: 31, w: 14, h: 52, palavra: 'CARTAZ', emoji: '🪧' }
+                    ],
+                    // Sincronia fina com a narração + marcadores ▶ no texto (mesmo padrão do Cap. 58 da Parte 4)
+                    narracaoEtapas: [
+                        { frase: 'p8-s4', palavra: 'sal' },
+                        { frase: 'p8-s7', palavra: 'cavalo' },
+                        { frase: 'p8-s8', palavra: 'cabeça' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p8-s4', palavra: 'sal' }, acao: 'xerifeEtapa', etapa: 1, tocavel: 'sal' },
+                        { em: { frase: 'p8-s7', palavra: 'cavalo' }, acao: 'xerifeEtapa', etapa: 2, tocavel: 'cavalo molhado' },
+                        { em: { frase: 'p8-s8', palavra: 'cabeça' }, acao: 'xerifeEtapa', etapa: 3, tocavel: 'cabeça para baixo' }
+                    ],
+                    aoReiniciar: () => RH5P8.reiniciar(),
+                    aoTerminarLeitura: () => RH5P8.aoTerminarLeitura(),
+                    realCena: (st) => RH5P8.realCena(st),
                 cartoes: {
                     tipo: 'ordem',
                     faixaVazia: 'A manhã do Xerife, na ordem:',
@@ -628,8 +1560,13 @@
                     Então a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando.`,
                 cena: {
                     real: 'p9-real.webp', emoji: "👂",
-                    alt: "A Rainha Leonor escuta a criada, a cozinheira e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
-                    legendaReal: "👂 A Rainha Escuta"
+                    alt: "A Rainha Leonor escuta o mordomo do Xerife, Dona Celeste e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
+                    legendaReal: "👂 A Rainha Escuta",
+                    hotspots: [
+                        { x: 28, y: 30, w: 17, h: 46, palavra: 'OUVIR', emoji: '👂' },
+                        { x: 45, y: 54, w: 11, h: 19, palavra: 'RECIBO', emoji: '🧾' },
+                        { x: 42, y: 11, w: 15, h: 36, palavra: 'JANELA', emoji: '🪟' }
+                    ]
                 }
             },
             {
@@ -645,7 +1582,12 @@
                 cena: {
                     real: 'p10-real.webp', emoji: "📜",
                     alt: "O Xerife bate o carimbo num decreto que sai em branco enquanto, na praça, o pregoeiro lê baixinho e o povo canta",
-                    legendaReal: "📜 O Decreto que Ninguém Cumpre"
+                    legendaReal: "📜 O Decreto que Ninguém Cumpre",
+                    hotspots: [
+                        { x: 30, y: 60, w: 12, h: 14, palavra: 'CARIMBO', emoji: '🔏' },
+                        { x: 54, y: 43, w: 13, h: 40, palavra: 'PREGOEIRO', emoji: '📢' },
+                        { x: 33, y: 74, w: 16, h: 18, palavra: 'DECRETO', emoji: '📜' }
+                    ]
                 }
             },
             {
@@ -665,6 +1607,14 @@
                     alt: "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas verdes, e da janelinha da cela o bando vê as luzes passando",
                     legendaReal: "🏮 As Aldeias se Juntam na Estrada",
                     precarregar: ['p11-stage-1.webp', 'p11-stage-2.webp'],
+                    camadas: [
+                        { id: 'c-lanternas-p11', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 5, y: 46, w: 7, h: 18, palavra: 'LANTERNA', emoji: '🏮' },
+                        { x: 73, y: 62, w: 24, h: 32, palavra: 'CRIANÇAS', emoji: '🧒' },
+                        { x: 13, y: 26, w: 17, h: 48, palavra: 'FAMÍLIA', emoji: '👨‍👩‍👧‍👦' }
+                    ],
                     narracaoEtapas: false,
                     realCena: (st) => {
                         const n = st.usados.size;
@@ -725,6 +1675,20 @@
                     real: 'p12-real.webp', emoji: "🌅",
                     alt: "Ao amanhecer, Mariana diante do portão do palácio com a multidão plural enchendo a colina atrás dela, lanternas e panos verdes, enquanto a Rainha olha da janela",
                     legendaReal: "🌅 O Povo Diante do Portão",
+                    precarregar: ['p12-pano.webp', 'p12-amanhecer.webp'],
+                    camadas: [
+                        { id: 'c-lanternas-p12', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 5 }
+                    ],
+                    hotspots: [
+                        { x: 38, y: 16, w: 24, h: 52, palavra: 'PORTÃO', emoji: '🚪' },
+                        { x: 2, y: 38, w: 24, h: 42, palavra: 'MULTIDÃO', emoji: '👥' },
+                        { x: 18, y: 6, w: 18, h: 28, palavra: 'SOL', emoji: '☀️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p12-s2', palavra: 'clanc' }, acao: 'p12Marco', marco: 'clanc', tocavel: 'clanc' },
+                        { em: { frase: 'p12-s12', palavra: 'pof' }, acao: 'p12Marco', marco: 'pof', tocavel: 'pof' },
+                        { em: { frase: 'p12-s16', palavra: 'tum' }, acao: 'p12Marco', marco: 'tambor', tocavel: 'tum, tum, tum, tum' }
+                    ],
                     extra: RH5.htmlMusica(12),
                     extraAbaixo: RH5.htmlBarraMusica(12),
                     aoTerminarLeitura: () => RH5.tocar(12),
@@ -734,10 +1698,17 @@
             }
         ],
         acoes: {
+            animarMapaVerde: (api, ctx) => {
+                if (ctx && ctx.instantaneo) return;
+                RH5Mapa.iniciar();
+            },
+            xerifeEtapa: (api, ctx) => RH5P8.acao(api, ctx),
+            p12Marco: (api, ctx) => RH5.acaoMarco12(api, ctx),
             celebrarJeitoDoPovo: (api) => {
                 const st = api && api.estado;
+                const gen = RH5P8.geracaoAtual();
                 setTimeout(() => {
-                    if (!st || !st.completo) return;
+                    if (!st || !st.completo || RH5P8.geracaoAtual() !== gen) return;
                     const sec = typeof document !== 'undefined' && document.getElementById('page-8');
                     if (sec && sec.classList.contains('page-hidden')) return;
                     if (api && typeof api.falar === 'function') {

@@ -7,9 +7,9 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.2 e §5.1, item 1
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ primeira versão aprovada pelo humano para seguir (12 capítulos, 60–71) | 2026-12-06 | — | US$ 0,00 |
 | 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ **4/4 programadas** (Caps. 62, 65, 67 e **Cap. 70 tipo novo `separar`** implementado em `texto.js`/`livro.js`/`livro.css`, + campo `inicio` na Atividade 1) | 2026-12-06 | ver §4 | US$ 0,00 |
-| 2c Recortes da Parte 2 de *Esperançar* + **Bônus 3 (*O Blues da Gaita*, Cap. 66)** | ✅ `esperancar-p5.mp3` conferido no Whisper GPU + **nova canção bônus *O Blues da Gaita*** (`bonus-3-blues-gaita.mp3`, Issue `#104`: `@letrista` → `@diversidade-compliance`/`@revisor-literario` → `@compositor-arranjador` → `@prompt-lyria`, 3 tomadas `lyria-3.5`, T1 campeã 61,57 s, integrada com `extraAbaixo`) | 2026-12-06 | ver §4 | US$ 0,24 |
+| 2c Recortes da Parte 2 de *Esperançar* + **Bônus 3 (*O Blues da Gaita*, Cap. 66)** | ✅ `esperancar-p5.mp3` conferido no Whisper GPU + **nova canção bônus *O Blues da Gaita*** (`bonus-3-blues-gaita.mp3`, Issue `#104`: **Tomada 3 escolhida pelo autor e seu filho** entre 5 tomadas `lyria-3.5`, 63,11 s, com Bastião acompanhando no violão na história e em `p7-real.webp`, integrada com `extraAbaixo`) | 2026-12-06 | ver §4 | US$ 0,40 |
 | 1b Redação dos capítulos + **revisões do autor (`#101–#106`)** | ✅ Capa + Caps. 60–71 revisados para atender às 6 issues `#101–#106` (Cap. 64 reescrito pelo `@revisor-literario` em 5 parágrafos sobre responsabilidade diante de ordens injustas; Cap. 62 sem comando no texto; Cap. 65 explicando testemunhas; Cap. 66 abrindo o blues; Cap. 67 sem culpa do mordomo + perda de apoio/moral do Xerife + ajuste de 2 palavras no Cap. 68; Cap. 70 sem violência/ouvidos e respeitados) | 2026-12-06 | ver §4 | US$ 0,00 |
-| 3–4b Ilustrações, animações e QA visual | 🟡 **Antigravity em andamento** (`@ilustrador-hydrogen` + `@diversidade-compliance`, 29 artes Estilo C) | 2026-12-06 | — | — |
+| 3–4b Ilustrações, animações e QA visual + adversarial | ✅ **29/29 WebPs Estilo C** auditados por `@diversidade-compliance` (+ cirúrgicas finais em `p12-amanhecer`, `p11-stage-1` e `p7-real` com Bastião no violão) + palco `<canvas>` 4:1 do Cap. 71 + mapa verde Cap. 63 + marcadores `▶` Cap. 67 + 39 hotspots + QA adversarial e Playwright 1280×800 / 800×1280 (0 erros) | 2026-12-06 | ver §4 | US$ 1,71 |
 | 5 Leitura do rascunho em família + 6 Narração | ⬜ | — | — | — |
 
 ---
@@ -47,7 +47,7 @@ Só enredo (receita geral §5); as atividades vêm na fase 2, com o `@alfabetiza
 
 ### 1.2 Música da Parte 5
 
-- **Canção bônus 3 — *O Blues da Gaita* (Cap. 66, Issue `#104`)**: improviso acústico de Cauã acompanhado pela gaita diatônica de Seu Juca e palmas do bando (`robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3`, `61,57 s`, `lyria-3.5`, Tomada 1 campeã entre 3 tomadas — US$ 0,24 em `docs/narracao/gastos.csv`; página de audição local em `audicao-bonus-3/index.html`). Integrada no Cap. 66 com `extraAbaixo` (botão + sing-along fora da gravura, minutagem conferida no Whisper local).
+- **Canção bônus 3 — *O Blues da Gaita* (Cap. 66, Issue `#104`)**: improviso acústico de Cauã acompanhado pela gaita diatônica de Seu Juca, palmas do bando e o violãozinho do guarda Bastião (`robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3`, `63,11 s`, `lyria-3.5`, **Tomada 3 escolhida pelo autor e seu filho** entre 5 tomadas; gasto total Lyria: **US$ 0,40** em `docs/narracao/gastos.csv`). Integrada no Cap. 66 com `extraAbaixo` (botão + sing-along fora da gravura, minutagem conferida no Whisper local GPU).
   - **Letra final aprovada** (`@letrista`, `@revisor-literario`, `@diversidade-compliance` — 16 versos em redondilha maior):
     - *Estrofe 1*: Sol entrou pela janela, / clareando nossa cela! / Seu Juca, mestre cesteiro, / toca gaita, companheiro!
     - *Refrão*: Toca, gaita, pra valer, / pro medo nunca crescer! / Bate palma sem parar, / a justiça vai ganhar!
@@ -87,8 +87,8 @@ Critério: nomear só quem fala ou volta; cruzar etnia e gênero com a função,
 | # | Pág. (Cap.) | Habilidade | Tipo | Situação |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | 3 (62) | aliteração: CAFÉ→CANECA, BANANA→BACIA, BOLO→BOCA | `escolha` | ✅ programada (**campo `inicio` implementado no motor**, destacando o começo igual) |
-| 2 | 6 (65) | sílaba que falta: COFRE, FITA, TAMBOR | `completar` com sílaba | ✅ programada (figuras recortadas `p6-fig-*.webp` entram na Fase 3) |
-| 3 | 8 (67) | ordem até o fim da palavra: CAFÉ → CAPA → CARTAZ (distratora COROA) | `ordem` | ✅ programada (`narracaoEtapas` + `narracaoAcoes` entram na Fase 4) |
+| 2 | 6 (65) | sílaba que falta: COFRE, FITA, TAMBOR | `completar` com sílaba | ✅ programada (**3 figuras recortadas `p6-fig-cofre/fita/tambor.webp` integradas**) |
+| 3 | 8 (67) | ordem até o fim da palavra: CAFÉ → CAPA → CARTAZ (distratora COROA) | `ordem` | ✅ programada (**`narracaoEtapas` + `narracaoAcoes` com 3 marcadores `▶` e trava `.page-narrando` integrados**) |
 | 4 | 11 (70) | separar as palavras: É DAR A MÃO, JUNTOS TEMOS FORÇA DE MAR | **`separar` (novo)** | ✅ **implementada no motor (`texto.js`, `livro.js`, `livro.css`, `traducoes.mjs`) e validada no Playwright em 1280×800 e 800×1280** |
 
 ### 1.6 Texto: como foi produzido e o que o crítico mudou

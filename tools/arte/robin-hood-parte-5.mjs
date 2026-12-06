@@ -131,18 +131,11 @@ export default {
         {
             id: 'p7-real',
             destino: `${P5}/p7-real.png`,
-            refs: [`${P4}/p17-real.webp`, `${P4}/p17-stage-4.webp`, `${P4}/p15-real.webp`],
-            prompt: `Bright morning inside a clean grey stone prison cell with warm golden sunlight streaming through a high barred window (STRICTLY NO chains, NO shackles, NO weapons anywhere! Full-bleed diorama, NO outer border).
-- Inside the cell (EXACTLY SEVEN Green Band friends + Seu Juca — STRICTLY NO Lady Mariana! ZERO duplicates!):
-  1. [ROBIN_SEM_ARCO] (STRICTLY NO bow, NO quiver, NO arrows — empty hands! smiling and winking warmly at Grilo),
-  2. [JOAO] (VERY TALL, BROAD-SHOULDERED, HEFTY bearded giant),
-  3. [GRILO_VERDE] (11–12 year old pardo boy chest-high to adults wearing a LEAF-GREEN tunic — NEVER a tiny toddler, NEVER yellow!),
-  4. [TOME] (strong Black man in flour-dusted white apron resting a firm encouraging hand on Seu Juca's shoulder),
-  5. [CLARA_VERDE] (scarlet neckerchief over leaf-green tunic),
-  6. [MARTA_VERDE] (Asian woman in white apron over leaf-green tunic),
-  7. [CAUA_SEM_ALAUDE] (Indigenous young man, STRICTLY NO lute, snapping his fingers and singing joyfully!).
-- Seated on the wooden bench: [SEU_JUCA] (cheerful elderly white man with fluffy white mustache) blowing a shiny silver pocket harmonica.
-- Outside the iron cell bars: [BASTIAO] (friendly white jailer with brass key on his belt) smiling as he brings a breakfast tray with warm coffee.`
+            refs: [`${P5}/p7-real.webp`],
+            prompt: `Repaint the reference image EXACTLY as it is—same 16:9 full-bleed paper-craft diorama, same sunlit stone prison cell, same EXACT 7 Green Band friends inside (Robin without bow, tall broad-shouldered João Pequeno, 11-12yo Grilo in leaf-green, Mestre Tomé hand on Seu Juca's shoulder, Clara Escarlate, Mestra Marta, Cauã snapping fingers without lute) and Seu Juca playing his silver harmonica on the bench.
+ONLY ONE surgical change on the RIGHT SIDE outside the iron bars:
+- Keep the exact same friendly white jailer [BASTIAO] (grey tunic, brass key hanging at his belt, warm joyful smile), but instead of holding the coffee tray in his hands, the wooden breakfast tray with the two steaming coffee mugs now rests safely on the wooden bench right beside him, while [BASTIAO] happily holds and strums a warm wooden acoustic guitar (violão) to accompany Seu Juca's harmonica and Cauã's singing!
+- Everything else inside the cell and the sunlight shaft stays 100% identical. STRICTLY ZERO text.`
         },
         {
             id: 'p8-real',
@@ -202,10 +195,11 @@ export default {
         {
             id: 'p12-amanhecer',
             destino: `${P5}/p12-amanhecer.png`,
-            refs: [`${P5}/p12-pano.webp`],
-            prompt: `EXACT SAME palace hilltop, grand STILL-CLOSED wrought-iron gate, palace windows, and peaceful plural crowd as the reference panorama, framed in 16:9 widescreen (full-bleed diorama, NO outer border).
-- Climax of dawn: a radiant golden sun rises over the hill, bathing EVERYONE equally in warm golden morning light.
-- Before the STILL-CLOSED gate (respectful space kept, spears held upright pointing to the sky): [MARIANA_PANO_VERDE] and [ROSA] stand side by side as the entire plural crowd holds hands peacefully and sings joyfully together, while [RAINHA] watches with glowing eyes from the high palace window.`
+            refs: [`${P5}/p12-amanhecer.webp`],
+            prompt: `Repaint the reference image EXACTLY as it is—same 16:9 full-bleed paper-craft diorama, same radiant golden sunrise over the hill, same plural crowd singing on the left, same Mariana and Dona Rosa side by side in the center before the STILL-CLOSED wrought-iron palace gate, same Queen Eleanor watching warmly from the high arched stone window on the upper right.
+ONLY ONE surgical change on the LOWER RIGHT in front of the outer stone palace wall:
+- COMPLETELY REMOVE King Richard (the crowned king in green robe), the young Asian worker (Lu), and the white maid (Dona Filó) from standing outside on the lower right! The King is STILL INSIDE the palace and MUST NOT appear outside!
+- On the lower right beside the closed wrought-iron gate, keep ONLY the two grey-armored palace guards (Davi and his partner, both holding their spears UPRIGHT pointing to the sky, smiling warmly) next to the plain stone palace wall and wildflowers/foliage. Everything else stays identical. STRICTLY ZERO text.`
         },
 
         // =========================================================================
@@ -291,9 +285,9 @@ Progressive Stage 3 (Upside-Down Posters & Snail Patrol):
             id: 'p11-stage-1',
             destino: `${P5}/p11-stage-1.png`,
             refs: [`${P5}/p11-real.webp`],
-            prompt: `EXACT SAME camera angle, starry night country road, distant prison with lit high window, and plural crowd as the FIRST reference image.
-Progressive Stage 1 (First Blank Green Banner Raised & Front Lanterns Lit):
-- The children beside adults lift the FIRST 100% SOLID BLANK GREEN cloth banner high (STRICTLY ZERO painted letters, ZERO text!), while the front rows of CLOSED glass lanterns glow brightly warm gold (STRICTLY NO torches!).`
+            prompt: `Repaint the FIRST reference image with the EXACT SAME camera angle, starry night country road, distant prison with lit high window, Mariana, Dona Rosa, Mestra Helena, the Judge, the two guards, and the plural crowd. Make TWO super-clear, unmistakable changes for Progressive Stage 1:
+1. On the lower right, the children and adults LIFT THE FIRST 100% SOLID BLANK GREEN CLOTH BANNER HIGH ABOVE THEIR HEADS on two wooden poles (raised clearly up into the air — NOT down at waist height! STRICTLY ZERO painted letters, ZERO words, ZERO symbols on the solid green cloth!).
+2. Along the front half of the crowd (including Dona Rosa, Mariana's companions, and the front families), many CLOSED glass lanterns glow brightly warm golden yellow, illuminating their smiling faces (STRICTLY CLOSED glass lanterns, NEVER open torches!).`
         },
         {
             id: 'p11-stage-2',
