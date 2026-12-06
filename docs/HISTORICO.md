@@ -4,6 +4,11 @@ O que já foi entregue, sprint a sprint, em ordem cronológica (o mais antigo pr
 
 ---
 
+## 2026-12-06 — Robin Hood Parte 4 (*A Canção de Cauã*): rascunho ilustrado, musical e animado entregue na `main`
+- Produzido `robin-hood/parte-4.html` (`rascunho: true`, registrado em `assets/js/acervo.js`) com 18 páginas (Capa + Caps. 43–59), 35 ilustrações WebP Estilo C, 4 atividades de alfabetização (incluindo o novo tipo `silabas` no motor `assets/js/texto.js` + `assets/js/livro.js` + `assets/css/livro.css`), 3 canções inéditas produzidas no Lyria (5 tocadores em cena + sequência sincronizada do Hino *Esperançar* no Cap. 59) e animações orgânicas (revoada de 5 passarinhos no Cap. 57, vela no Cap. 46, riacho no Cap. 58).
+- Passou por auditoria adversarial de texto, auditoria visual `@diversidade-compliance`, auditoria adversarial final de QA/UI/Animações e bateria Playwright em tablet paisagem (1280×800) e retrato (800×1280).
+- Gastos de API autorizada: **US$ 1,68** (Lyria, 7 MP3s finais + Parte 2 do hino reservada para a P5) + **US$ 2,04** (arte `gemini-3.1-flash-image`, 35 WebPs finais) = **US$ 3,72**. Narração falada (TTS) adiada para após a leitura em família. Caderno: `docs/cadernos/robin-hood-parte-4.md`.
+
 ## 2026-12-01 — Estante: botões offline nas Partes 2 e 3 de Robin Hood
 - Só a Parte 1 mostrava "Atualizar" e a lixeira: a lista de volumes em `renderTodosControlesOffline()` (`index.html`) tinha só `'rh-1'`. Agora a lista é lida das barras `offline-ctrl-*` presentes na página, e cada parte nova ganha os botões sozinha.
 

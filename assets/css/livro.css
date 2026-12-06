@@ -1459,6 +1459,98 @@ h1, h2, h3, h4, .font-display {
     .escolha-lacuna, .escolha-lacuna.lacuna-cheia, .escolha-resposta, .escolha-pronta, .draggable-card.carta-opcao.opcao-dica { animation: none; }
 }
 
+/* Montar a palavra por sílabas (tipo 'silabas': ex. escrever o recibo do Barão na Parte 4 de Robin Hood) */
+.faixa-silabas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    padding: 5px 10px;
+    border-radius: 14px;
+    background: rgba(255, 251, 235, 0.94);
+    border: 2px solid #F59E0B;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    color: #78350F;
+    line-height: 1.15;
+}
+.silabas-casinhas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+.silaba-casinha {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 3.1em;
+    height: 1.9em;
+    padding: 0 10px;
+    border-radius: 11px;
+    background: #FFFFFF;
+    border: 2.5px dashed #F59E0B;
+    color: #92400E;
+    font-size: clamp(1rem, 2.3vw, 1.35rem);
+    letter-spacing: 0.04em;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.silaba-casinha.casinha-agora {
+    background: #FEF3C7;
+    border-color: #D97706;
+    animation: lacunaPulsa 2s ease-in-out infinite;
+}
+.silaba-casinha.casinha-cheia {
+    background: #D1FAE5;
+    border: 2.5px solid #10B981;
+    color: #065F46;
+    animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.silaba-casinha.casinha-errada {
+    background: #FEE2E2;
+    border: 2.5px solid #EF4444;
+    color: #991B1B;
+    animation: gentleNudge 0.4s ease;
+}
+.opcoes-silabas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+.draggable-card.carta-silaba {
+    flex: 1 1 0;
+    min-width: 68px;
+    max-width: 150px;
+    min-height: 48px;
+    padding: 6px 10px;
+    border-radius: 14px;
+    background: #FFFFFF;
+    border: 2.5px solid #D97706;
+    box-shadow: 0 3px 0 rgba(180, 83, 9, 0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+    letter-spacing: 0.04em;
+    color: #78350F;
+    text-transform: uppercase;
+}
+.draggable-card.carta-silaba.opcao-dica { animation: opcaoDica 1.8s ease-in-out infinite; }
+.faixa-silabas.silabas-fim { gap: 6px; }
+@media (orientation: portrait) {
+    .silaba-casinha { font-size: clamp(1.1rem, 3.6vw, 1.45rem); }
+    .draggable-card.carta-silaba { font-size: clamp(1.15rem, 3.8vw, 1.5rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .silaba-casinha, .silaba-casinha.casinha-agora, .silaba-casinha.casinha-cheia, .draggable-card.carta-silaba.opcao-dica { animation: none; }
+}
+
 /* Fim da parte: convite para a próxima */
 .fim-parte {
     background: rgba(253, 230, 138, 0.9);

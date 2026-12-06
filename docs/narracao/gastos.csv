@@ -199,3 +199,19 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-11-29T18:06,"--livro robin-hood --voz falas --parte 3 --lote --autorizado",1,811,0,0.0037
 2026-11-29T18:09,"--livro robin-hood --voz falas --parte 3 --lote --autorizado",1,591,0,0.0027
 2026-11-29T18:12,"--livro robin-hood --voz palavras --parte 3 --agrupar 1 --lote --autorizado",6,1022,0,0.0046
+2026-12-05T17:09,"lyria lyria-3.5 --prefixo bonus-1 --tomadas 1 (falha parser steps; audio nao salvo) --autorizado",1,0,0,0.0800
+2026-12-05T20:10,"lyria lyria-3.5 --prefixo bonus-1 --tomadas 2 --inicio 1 (v1 inicial) --autorizado",2,0,0,0.1600
+2026-12-05T20:12,"lyria lyria-3.5 --prefixo bonus-1 --tomadas 2 --inicio 3 (v2 com harmonia de acordes e contraste refrao) --autorizado",2,0,0,0.1600
+2026-12-05T20:33,"lyria lyria-3.5 --prefixo bonus-2 --tomadas 2 --inicio 1 (v1 6/8 116 BPM com interlude turnaround) --autorizado",2,0,0,0.1600
+2026-12-05T20:35,"lyria lyria-3.5 --prefixo bonus-2 --tomadas 2 --inicio 3 (v2 6/8 jig bounce, palmas 2 e 5, pausa limpa 2s antes de Puf!) --autorizado",2,0,0,0.1600
+2026-12-05T20:52,"lyria lyria-3.5 --prefixo bonus-2-v2 --tomadas 3 --inicio 1 (v2 2/4 136 BPM Fa Maior + pausa 3s + Rainha a capela) --autorizado",3,0,0,0.2400
+2026-12-05T21:05,"lyria lyria-3.5 --prefixo bonus-2-v2 --tomadas 1 --inicio 4 (v3 teste cirurgico: sem voz feminina no cabecalho + secoes explicitas + Coda a capela) --autorizado",1,0,0,0.0800
+2026-12-05T21:14,"lyria lyria-3-clip-preview --prefixo rainha-teste --tomadas 1 --inicio 1 (experimento 1 chamada: Rainha a capela 30s) --autorizado",1,0,0,0.0400
+2026-12-05T21:27,"lyria lyria-3-clip-preview --prefixo rainha-teste --tomadas 1 --inicio 2 (v2 136 BPM 2/4 (2x refrao em 30s)) --autorizado",1,0,0,0.0400
+2026-12-05T21:41,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 1 (v1 hino completo progressivo (~2m54s, 96 BPM, Do Maior)) --autorizado",1,0,0,0.0800
+2026-12-05T21:59,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 2 (v2 MPB Coral Ciranda-Marcha (102 BPM, Do Maior, ~2m38s, Interlude 3s)) --autorizado",1,0,0,0.0800
+2026-12-05T22:20,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 3 (v3 Samba-Reggae Bahia (104 BPM, Do Maior, ~2m40s, sem [m:ss])) --autorizado",1,0,0,0.0800
+2026-12-05T22:32,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 4 (v4 Samba-Reggae percussao pura + alternancia de vozes (106 BPM, sem [m:ss])) --autorizado",1,0,0,0.0800
+2026-12-05T22:48,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 5 (v5 estilo aberto (102 BPM, sem [m:ss], progressao organica)) --autorizado",1,0,0,0.0800
+2026-12-05T22:57,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 6 (v5b aberto acustico/organico (102 BPM)) --autorizado",1,0,0,0.0800
+2026-12-05T22:58,"lyria lyria-3.5 --prefixo esperancar --tomadas 1 --inicio 7 (v5c aberto grandioso/epico (104 BPM)) --autorizado",1,0,0,0.0800

@@ -194,6 +194,16 @@
                 if (!silabasDoCompletar(x, t, pagina.texto)) add('cartao', palavra(x));
                 opcoesDoCompletar(x).filter(o => !letraCerta(x, o, t)).forEach(o => add('dica', dicaDoCompletar(x, o, t, lang, pagina.texto)));
             });
+        } else if (c.tipo === 'silabas') {
+            // Montar palavra com sílabas: pista falada da palavra-alvo, fala do acerto, dica de cada distratora e dica de ordem
+            ordemDasSilabas(c).forEach(id => {
+                const x = item(id);
+                if (!x.palavra) return;
+                add('pista', pistaDasSilabas(x, t, lang));
+                add('acerto', acertoDasSilabas(x, t, lang));
+                distratorasDasSilabas(x, t).forEach(d => add('dica', d.dica ? t(d.dica) : dicaDistratoraSilabas(x, d.texto, t, lang)));
+                if (x.dicaOrdem) add('dica', t(x.dicaOrdem));
+            });
         }
         return falas;
     }
@@ -320,6 +330,37 @@
         return opcao.dica ? t(opcao.dica) : DICA_ESCOLHA[String(lang || 'pt').slice(0, 2)] || DICA_ESCOLHA.pt;
     }
 
+    /* ---- Montar palavra com sílabas (tipo 'silabas', docs/ALFABETIZACAO-RECOMENDACOES.md §8) ----
+       Cada item é uma rodada: { id, palavra: 'CONTA', silabas: ['CON', 'TA'], pista: '...', fala: '...',
+       opcoes?: ['TA', 'CON', 'DA'], distratoras?: [{ texto: 'DA', dica: '...' }], dicaOrdem?: '...' }. */
+    const ordemDasSilabas = (c) => c.ordem || (c.itens || []).map(x => x.id);
+    const partesDasSilabas = (item, t) => (item.silabas || []).map(s => String(t(s)).normalize('NFC'));
+    function distratorasDasSilabas(item, t) {
+        return (item.distratoras || []).map(d => (typeof d === 'string' ? { texto: d } : { ...d }))
+            .map(d => ({ ...d, texto: String(t(d.texto ?? '')).normalize('NFC') }));
+    }
+    function opcoesDasSilabas(item, t) {
+        if (Array.isArray(item.opcoes) && item.opcoes.length) return item.opcoes.map(s => String(t(s)).normalize('NFC'));
+        return [...partesDasSilabas(item, t), ...distratorasDasSilabas(item, t).map(d => d.texto)];
+    }
+    function pistaDasSilabas(item, t, lang) {
+        return item.pista ? t(item.pista) : falaNatural(String(t(item.palavra) || ''), lang);
+    }
+    function acertoDasSilabas(item, t, lang) {
+        if (item.fala) return t(item.fala);
+        const sil = partesDasSilabas(item, t);
+        return sil.length ? falaSilabica(String(t(item.palavra) || ''), sil.join(' • ')) : falaNatural(String(t(item.palavra) || ''), lang);
+    }
+    const DICA_ORDEM_SILABAS = { pt: 'Esse pedacinho vem depois! Escute o começo da palavra.', en: 'That piece comes later! Listen to the start of the word.', fr: 'Ce morceau vient après ! Écoute le début du mot.', es: '¡Ese trocito viene después! Escucha el principio de la palabra.' };
+    function dicaOrdemDasSilabas(item, t, lang) {
+        return item.dicaOrdem ? t(item.dicaOrdem) : DICA_ORDEM_SILABAS[String(lang || 'pt').slice(0, 2)] || DICA_ORDEM_SILABAS.pt;
+    }
+    const DICA_DIST_SILABAS = { pt: 'Esse pedacinho não entra nessa palavra! Escute de novo, devagarinho.', en: 'That piece is not in this word! Listen again slowly.', fr: 'Ce morceau ne va pas dans ce mot ! Écoute encore.', es: '¡Ese trocito no va en esta palabra! Escucha otra vez.' };
+    function dicaDistratoraSilabas(item, texto, t, lang) {
+        const d = distratorasDasSilabas(item, t).find(x => x.texto.toLocaleUpperCase(lang) === String(texto).normalize('NFC').toLocaleUpperCase(lang));
+        return (d && d.dica) ? t(d.dica) : DICA_DIST_SILABAS[String(lang || 'pt').slice(0, 2)] || DICA_DIST_SILABAS.pt;
+    }
+
     /* Nome da letra isolada (a voz do aparelho lê "h" sozinho de qualquer jeito, e o "a" do inglês como artigo) */
     const NOMES_LETRAS = {
         pt: 'á bê cê dê é efe gê agá i jota cá ele eme ene ó pê quê erre esse tê u vê dáblio xis ípsilon zê',
@@ -337,7 +378,8 @@
 
     const api = { segmentarTexto, frasesDaPagina, paginaParaHtml, falasDaPagina, tituloDaPagina, falaDaFrase, textoDaFrase, falaSilabica, prepararFala, slug, escapeHtml, falasDaAtividade, cartoesSaoLetras, nomeDaLetra,
         ordemDoCompletar, lacunaDoCompletar, opcoesDoCompletar, letraCerta, silabasDoCompletar, falaDaPalavraCompleta, palavrasDoCompletar, dicaDoCompletar,
-        ordemDaEscolha, opcoesDaEscolha, opcaoCerta, fraseCompleta, pistaDaEscolha, acertoDaEscolha, dicaDaEscolha };
+        ordemDaEscolha, opcoesDaEscolha, opcaoCerta, fraseCompleta, pistaDaEscolha, acertoDaEscolha, dicaDaEscolha,
+        ordemDasSilabas, partesDasSilabas, distratorasDasSilabas, opcoesDasSilabas, pistaDasSilabas, acertoDasSilabas, dicaOrdemDasSilabas, dicaDistratoraSilabas };
     if (typeof module === 'object' && module.exports) module.exports = api;
     else raiz.Texto = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -419,6 +419,10 @@ function montarCartoes(i) {
     if (c.tipo === 'escolha') {
         return `<div id="escolha-${i}" class="faixa-escolha" aria-live="polite"></div><div id="opcoes-${i}" class="opcoes-escolha z-20"></div>`;
     }
+    // Montar a palavra por sílabas: a faixa com as casinhas da palavra da vez e a bandeja das sílabas são montadas por mostrarSilabas
+    if (c.tipo === 'silabas') {
+        return `<div id="silabas-${i}" class="faixa-silabas" aria-live="polite"></div><div id="opcoes-silabas-${i}" class="opcoes-silabas z-20"></div>`;
+    }
     // Uma fileira só sempre que couber (até 5 cartões); mais que isso, duas fileiras
     const n = c.itens.length;
     const cols = GRID_COLS[c.colunas || (n <= 5 ? n : Math.min(Math.ceil(n / 2), 6))];
@@ -994,9 +998,18 @@ function falarComAparelho(texto, { taxa, voz, aoComecar, aoLimite } = {}) {
     });
 }
 
+let calandoAudio = false;
 function calarTudo() {
     pararGravacao();
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    if (calandoAudio) return;
+    calandoAudio = true;
+    try {
+        const cena = cenaDe(currentPage);
+        if (cena && typeof cena.aoPararAudio === 'function') cena.aoPararAudio(apiDaPagina(currentPage));
+    } catch (e) {} finally {
+        calandoAudio = false;
+    }
 }
 
 /* =====================================================================
@@ -1594,6 +1607,8 @@ function lerPagina(inicio = 0) {
         if (i >= sentences.length) {
             pararGravacao();
             setReadingPageUI(false);
+            const cenaFim = cenaDe(currentPage);
+            if (cenaFim && typeof cenaFim.aoTerminarLeitura === 'function') cenaFim.aoTerminarLeitura(apiDaPagina(currentPage));
             return;
         }
         const sentence = sentences[i];
@@ -1697,6 +1712,8 @@ function lerPaginaInteira(voz, gravada, sentences, session, inicio, reserva) {
         pararGravacao();
         clearSentenceHighlight();
         setReadingPageUI(false);
+        const cenaFim = cenaDe(currentPage);
+        if (cenaFim && typeof cenaFim.aoTerminarLeitura === 'function') cenaFim.aoTerminarLeitura(apiDaPagina(currentPage));
     }, () => {
         cancelAnimationFrame(quadro);
         if (session === readingSession) reserva();   // sem o arquivo: frase por frase (e a voz do aparelho)
@@ -1766,6 +1783,7 @@ function passosDaAtividade(i) {
     if (c.tipo === 'ordem' || c.tipo === 'progressivo') return c.ordem || null;
     if (c.tipo === 'completar') return Texto.ordemDoCompletar(c);
     if (c.tipo === 'escolha') return Texto.ordemDaEscolha(c);
+    if (c.tipo === 'silabas') return Texto.ordemDasSilabas(c);
     return null;
 }
 
@@ -1788,8 +1806,8 @@ function temSequenciaNarrada(i) {
     const passos = passosDaAtividade(i);
     if (cena.narracaoEtapas === false || !passos || !passos.length) return false;
     if (Array.isArray(cena.narracaoEtapas)) return true;
-    // Completar a letra: a graça é a criança completar; a narração só conduz as gravuras se a página pedir (lista)
-    if (cartoesDe(i).tipo === 'completar') return false;
+    // Completar a letra / montar por sílabas: a graça é a criança montar; a narração só conduz se a página pedir (lista)
+    if (cartoesDe(i).tipo === 'completar' || cartoesDe(i).tipo === 'silabas') return false;
     const srcs = new Set();
     for (let n = 0; n <= passos.length; n++) srcs.add(realSceneFor(i, estadoSimulado(i, n)).src);
     return srcs.size >= 3;
@@ -2673,6 +2691,9 @@ function triggerCardInteraction(card, coords) {
         case 'escolha':
             handleEscolha(i, card, coords);
             break;
+        case 'silabas':
+            handleSilabas(i, card, coords);
+            break;
         case 'variante': {
             // Itens independentes, em qualquer ordem: a cena mostra a variante do último item
             completeCard(card, coords);
@@ -3302,6 +3323,178 @@ function handleEscolha(pageIdx, card, coords) {
     setTimeout(seguir, ESPERA_MAX_ESCOLHA);
 }
 
+/* ---- Montar a palavra por sílabas (tipo 'silabas'): ex.: o recibo do Barão na Parte 4 de Robin Hood ----
+   Cada item é uma palavra dividida em sílabas (`silabas: ['CON', 'TA']`), com opções na bandeja (sílabas certas
+   embaralhadas + 1 ou mais distratoras com dica fonética). Sem castigo: sílaba errada ou fora da ordem balança,
+   fala a dica e depois de 2 erros na casinha da vez a sílaba certa brilha de leve. Ao completar todas as casinhas,
+   lê a palavra inteira, avança a gravura e passa para a próxima palavra (no fim, celebra e mostra as palavras prontas). */
+const PAUSA_SILABAS = 700;
+const ESPERA_MAX_SILABAS = 6500;
+
+function mostrarSilabas(pageIdx) {
+    const c = cartoesDe(pageIdx);
+    const faixa = document.getElementById(`silabas-${pageIdx}`);
+    const bandeja = document.getElementById(`opcoes-silabas-${pageIdx}`);
+    if (!c || !faixa || !bandeja) return;
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDasSilabas(c);
+    const daVez = ordem[st.usados.size];
+    const lang = IDIOMAS[idioma].lang;
+    const rotulo = c.rotulo ? `<span class="pedido-rotulo">${escapeHtml(t(c.rotulo))}</span>` : '';
+
+    if (!daVez) {
+        faixa.innerHTML = `${rotulo ? `<div class="escolha-topo">${rotulo}</div>` : ''}<div class="escolha-prontas">${ordem.map(id => {
+            const item = itemDe(pageIdx, id) || {};
+            const palavra = String(t(item.palavra) || Texto.partesDasSilabas(item, t).join(''));
+            return `<span class="escolha-pronta">${escapeHtml(palavra)}</span>`;
+        }).join('')}</div>`;
+        faixa.classList.add('silabas-fim');
+        bandeja.replaceChildren();
+        return;
+    }
+    faixa.classList.remove('silabas-fim');
+
+    const item = itemDe(pageIdx, daVez);
+    const partes = Texto.partesDasSilabas(item, t);
+    const feitas = st.silabaIdx || 0;
+    const passos = ordem.map((id, k) => {
+        const estado = st.usados.has(id) ? 'pedido-servido' : id === daVez ? 'pedido-agora' : 'pedido-depois';
+        return `<span class="escolha-passo ${estado}">${k + 1}</span>`;
+    }).join('');
+    const pista = Texto.pistaDasSilabas(item, t, lang);
+    const casinhas = partes.map((s, k) => {
+        if (k < feitas) return `<span class="silaba-casinha casinha-cheia">${escapeHtml(s)}</span>`;
+        if (k === feitas) return `<span class="silaba-casinha casinha-agora" data-slot="${k}" aria-label="___"></span>`;
+        return `<span class="silaba-casinha" data-slot="${k}" aria-label="___"></span>`;
+    }).join('');
+    faixa.innerHTML = `<div class="escolha-topo">${rotulo}<span class="escolha-passos" aria-hidden="true">${passos}</span></div>
+        <div class="escolha-linha">
+            <button type="button" class="btn-ouvir-pista" data-ouvir-comando="${escapeHtml(pista)}" aria-label="${escapeHtml(ui('ouvirInstrucao'))}" title="${escapeHtml(ui('ouvirInstrucao'))}">
+                <i class="ph-fill ph-speaker-high pointer-events-none" aria-hidden="true"></i>
+            </button>
+            <div class="silabas-casinhas">${casinhas}</div>
+        </div>`;
+
+    const opcoes = Texto.opcoesDasSilabas(item, t);
+    const usadaCont = {};
+    partes.slice(0, feitas).forEach(s => { const k = s.toLocaleUpperCase(); usadaCont[k] = (usadaCont[k] || 0) + 1; });
+    const esperada = (partes[feitas] || '').toLocaleUpperCase();
+    const chaveErro = `${daVez}:${feitas}`;
+    const dica = ((st.erros || {})[chaveErro] || 0) >= 2;
+    let brilhou = false;
+    const visiveis = [];
+    opcoes.forEach(s => {
+        const k = s.toLocaleUpperCase();
+        if (usadaCont[k] > 0) { usadaCont[k]--; return; }
+        const marcarDica = dica && !brilhou && k === esperada;
+        if (marcarDica) brilhou = true;
+        visiveis.push(`<div class="draggable-card carta-silaba${marcarDica ? ' opcao-dica' : ''}" data-drop-target="drop-zone-${pageIdx}" data-id="${escapeHtml(item.id)}"
+             data-silaba="${escapeHtml(s)}" data-word="${escapeHtml(s)}" data-emoji="${escapeHtml(item.emoji || '✨')}"
+             role="button">${escapeHtml(s)}</div>`);
+    });
+    bandeja.innerHTML = visiveis.join('');
+    initDraggableCards(bandeja);
+}
+
+function handleSilabas(pageIdx, card, coords) {
+    const c = cartoesDe(pageIdx);
+    const st = pageState[pageIdx];
+    const ordem = Texto.ordemDasSilabas(c);
+    const id = ordem[st.usados.size];
+    if (!id || st.encaixando || card.dataset.id !== id) return;
+    const item = itemDe(pageIdx, id);
+    const partes = Texto.partesDasSilabas(item, t);
+    const feitas = st.silabaIdx || 0;
+    const esperada = partes[feitas];
+    const escolhida = card.dataset.silaba || '';
+    const lang = IDIOMAS[idioma].lang;
+    st.erros = st.erros || {};
+    const chaveErro = `${id}:${feitas}`;
+
+    if (escolhida.toLocaleUpperCase() !== String(esperada || '').toLocaleUpperCase()) {
+        st.erros[chaveErro] = (st.erros[chaveErro] || 0) + 1;
+        playSound('hint');
+        nudge(card);
+        card.classList.remove('opcao-errada');
+        void card.offsetWidth;
+        card.classList.add('opcao-errada');
+        setTimeout(() => card.classList.remove('opcao-errada'), 1200);
+        const casinha = document.querySelector(`#silabas-${pageIdx} .silaba-casinha.casinha-agora`);
+        if (casinha) {
+            clearTimeout(st.tempoErro);
+            casinha.textContent = escolhida;
+            casinha.classList.remove('casinha-errada');
+            void casinha.offsetWidth;
+            casinha.classList.add('casinha-errada');
+            st.tempoErro = setTimeout(() => {
+                if (casinha.classList.contains('casinha-cheia')) return;
+                casinha.textContent = '';
+                casinha.classList.remove('casinha-errada');
+            }, 1100);
+        }
+        if (st.erros[chaveErro] >= 2) {
+            const certa = Array.from(document.querySelectorAll(`#opcoes-silabas-${pageIdx} .carta-silaba`))
+                .find(el => String(el.dataset.silaba || '').toLocaleUpperCase() === String(esperada || '').toLocaleUpperCase());
+            if (certa) certa.classList.add('opcao-dica');
+        }
+        const distr = Texto.distratorasDasSilabas(item, t).find(d => d.texto.toLocaleUpperCase() === escolhida.toLocaleUpperCase());
+        const dicaTexto = distr ? Texto.dicaDistratoraSilabas(item, distr.texto, t, lang) : Texto.dicaOrdemDasSilabas(item, t, lang);
+        falar(dicaTexto);
+        return;
+    }
+
+    st.silabaIdx = feitas + 1;
+    completeCard(card, coords);
+    const palavraFeita = st.silabaIdx >= partes.length;
+
+    if (!palavraFeita) {
+        playSound('wordPop');
+        mostrarSilabas(pageIdx);
+        return;
+    }
+
+    // Palavra inteira formada!
+    st.encaixando = true;
+    st.silabaIdx = 0;
+    st.usados.add(id);
+    st.ultimo = id;
+    document.querySelectorAll(`#silabas-${pageIdx} .silaba-casinha`).forEach((el, k) => {
+        el.textContent = partes[k] || '';
+        el.classList.remove('casinha-agora', 'casinha-errada');
+        el.classList.add('casinha-cheia');
+    });
+    document.querySelectorAll(`#opcoes-silabas-${pageIdx} .carta-silaba`).forEach(outra => { if (outra !== card) outra.classList.add('card-waiting'); });
+    const fala = falar(Texto.acertoDasSilabas(item, t, lang));
+    lensImaginationState[pageIdx] = false;
+    const terminou = st.usados.size === ordem.length;
+    if (terminou) {
+        st.completo = true;
+        setTimeout(() => playSound('fanfare'), 600);
+        renderScene(pageIdx).then(() => inviteImagination(pageIdx));
+    } else {
+        playSound('wordPop');
+        renderScene(pageIdx);
+    }
+    const inicio = performance.now();
+    let seguiu = false;
+    const seguir = () => {
+        if (seguiu) return;
+        seguiu = true;
+        const espera = Math.max(0, 1500 - (performance.now() - inicio)) + PAUSA_SILABAS;
+        setTimeout(() => {
+            if (pageState[pageIdx] !== st) return;
+            st.encaixando = false;
+            mostrarSilabas(pageIdx);
+            const nova = ordem[st.usados.size];
+            if (!terminou && nova && currentPage === pageIdx && !isReadingPage && !(narracaoCena && narracaoCena.pagina === pageIdx)) {
+                falar(Texto.pistaDasSilabas(itemDe(pageIdx, nova), t, lang));
+            }
+        }, espera);
+    };
+    Promise.resolve(fala).then(seguir, seguir);
+    setTimeout(seguir, ESPERA_MAX_SILABAS);
+}
+
 /* =====================================================================
    PARTÍCULAS VISUAIS, NAVEGAÇÃO DE PÁGINAS E SWIPE PARA TABLET
    ===================================================================== */
@@ -3868,6 +4061,7 @@ function reiniciarPagina(i, opcoes = {}) {
     if (c && c.tipo === 'pedido') mostrarPedido(i);
     if (c && c.tipo === 'completar') mostrarCompletar(i);
     if (c && c.tipo === 'escolha') mostrarEscolha(i);
+    if (c && c.tipo === 'silabas') mostrarSilabas(i);
     const cenaR = cenaDe(i);
     if (cenaR && typeof cenaR.aoReiniciar === 'function') cenaR.aoReiniciar(apiDaPagina(i));   // ex.: a flecha volta para o arco
     renderScene(i);
@@ -4021,6 +4215,7 @@ function traduzirCartoes(i) {
     // Completar: a faixa e as letras são refeitas no idioma atual (uma tradução pode trazer as suas palavras e letras)
     if (c.tipo === 'completar') { mostrarCompletar(i); return; }
     if (c.tipo === 'escolha') { mostrarEscolha(i); return; }
+    if (c.tipo === 'silabas') { mostrarSilabas(i); return; }
     const ids = Array.from(area.querySelectorAll('.draggable-card')).map(card => card.dataset.id).sort().join('|');
     if (ids !== c.itens.map(item => item.id).sort().join('|')) {
         pageState[i] = { usados: new Set(), ultimo: null };
@@ -4598,6 +4793,7 @@ function iniciarLivro() {
         if (c && c.tipo === 'pedido') mostrarPedido(i);
         if (c && c.tipo === 'completar') mostrarCompletar(i);
         if (c && c.tipo === 'escolha') mostrarEscolha(i);
+        if (c && c.tipo === 'silabas') mostrarSilabas(i);
         renderCamadas(i);
         atualizarTrava(i);
         if (lensImaginationState[i]) updateLensUI(i, sceneFor(i).badge);   // página que abre na Imaginação
