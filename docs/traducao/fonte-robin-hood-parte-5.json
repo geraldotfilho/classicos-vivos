@@ -138,6 +138,7 @@
             "falta": "CO",
             "posicao": 0,
             "emoji": "🔐",
+            "figura": "p6-fig-cofre.webp",
             "opcoes": [
               "CO",
               "GO",
@@ -155,6 +156,7 @@
             "falta": "TA",
             "posicao": 2,
             "emoji": "🎀",
+            "figura": "p6-fig-fita.webp",
             "opcoes": [
               "TA",
               "DA",
@@ -172,6 +174,7 @@
             "falta": "TAM",
             "posicao": 0,
             "emoji": "🥁",
+            "figura": "p6-fig-tambor.webp",
             "opcoes": [
               "TAM",
               "DAM",
