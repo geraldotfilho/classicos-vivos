@@ -1,0 +1,2764 @@
+{
+  "obra": "Robin Hood",
+  "parte": 4,
+  "audio": "robin-hood/audio/<voz>/parte-4/<id>.mp3",
+  "audioPalavras": "robin-hood/audio/palavras/<slug>.mp3",
+  "frases": [
+    {
+      "id": "p0-s0",
+      "pagina": 0,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Robin Hood. Parte 4: A Canção de Cauã",
+      "fala": "Robin Hood. Parte 4: A Canção de Cauã",
+      "hash": "e3f47ed110"
+    },
+    {
+      "id": "p0-s1",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Nesta parte, o portão do palácio está trancado para o povo, e o Xerife manda procurar um gigante de peruca laranja!",
+      "fala": "Nesta parte, o portão do palácio está trancado para o povo, e o Xerife manda procurar um gigante de peruca laranja!",
+      "hash": "a9e7b88acb"
+    },
+    {
+      "id": "p0-s2",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Mas, longe dali, um novo CANTOR sobe num banquinho de feira com seu alaúde e espalha as histórias do Bando Verde.",
+      "fala": "Mas, longe dali, um novo cantor sobe num banquinho de feira com seu alaúde e espalha as histórias do Bando Verde.",
+      "hash": "293aa5f503"
+    },
+    {
+      "id": "p0-s3",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Pelas estradas de Xervedo, um Barão esperto e um cavaleiro honesto mostram que a VERDADE vale muito mais que ouro escondido.",
+      "fala": "Pelas estradas de Xervedo, um Barão esperto e um cavaleiro honesto mostram que a verdade vale muito mais que ouro escondido.",
+      "hash": "d7eeefb8b8"
+    },
+    {
+      "id": "p0-s4",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!",
+      "fala": "Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!",
+      "hash": "0463fc600a"
+    },
+    {
+      "id": "p0-s5",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "Quando tentam calar a música no reino inteiro, o povo descobre um jeito criativo de não esquecer a CANÇÃO.",
+      "fala": "Quando tentam calar a música no reino inteiro, o povo descobre um jeito criativo de não esquecer a canção.",
+      "hash": "2c9b8f238d"
+    },
+    {
+      "id": "p0-s6",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "Entre pistas, risadas e coragem, cada voz vai mostrar que ninguém consegue prender uma boa história!",
+      "fala": "Entre pistas, risadas e coragem, cada voz vai mostrar que ninguém consegue prender uma boa história!",
+      "hash": "eec4a7c097"
+    },
+    {
+      "id": "p1-s0",
+      "pagina": 1,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 43. O Chapeuzinho na Gaveta Vazia. Sumiu Tudo — Menos Uma Lembrancinha!",
+      "fala": "Capítulo 43. O Chapeuzinho na Gaveta Vazia. Sumiu Tudo, Menos Uma Lembrancinha!",
+      "hash": "2ae192cb7a"
+    },
+    {
+      "id": "p1-s1",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Na manhã seguinte, o Xerife voltou da estrada com a barriga roncando, sonhando com bolo dourado e mel.",
+      "fala": "Na manhã seguinte, o Xerife voltou da estrada com a barriga roncando, sonhando com bolo dourado e mel.",
+      "hash": "39465b4c82"
+    },
+    {
+      "id": "p1-s2",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Quando abriu a DESPENSA, arregalou os olhos: sobravam só migalhas!",
+      "fala": "Quando abriu a despensa, arregalou os olhos: sobravam só migalhas!",
+      "hash": "928859dc53"
+    },
+    {
+      "id": "p1-s3",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "O mordomo gaguejou que Mestra Marta e Reinaldo da Folha tinham sumido.",
+      "fala": "O mordomo gaguejou que Mestra Marta e Reinaldo da Folha tinham sumido.",
+      "hash": "5183d23648"
+    },
+    {
+      "id": "p1-s4",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Os guardas coçaram o capacete, sem jeito: abriram o portão e ainda deram tchau para a carroça!",
+      "fala": "Os guardas coçaram o capacete, sem jeito: abriram o portão e ainda deram tchau para a carroça!",
+      "hash": "96a9eafb72"
+    },
+    {
+      "id": "p1-s5",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Desconfiado, o Xerife correu ao escritório.",
+      "fala": "Desconfiado, o Xerife correu ao escritório.",
+      "hash": "ca6143a0e3"
+    },
+    {
+      "id": "p1-s6",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Revirou os livros de contas sobre a mesa e puxou a GAVETA de segredos: tudo vazio!",
+      "fala": "Revirou os livros de contas sobre a mesa e puxou a gaveta de segredos: tudo vazio!",
+      "hash": "44ec6c868a"
+    },
+    {
+      "id": "p1-s7",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Sumiram o rascunho do cartaz com carimbo roxo e a carta da barreira.",
+      "fala": "Sumiram o rascunho do cartaz com carimbo roxo e a carta da barreira.",
+      "hash": "d8785de83f"
+    },
+    {
+      "id": "p1-s8",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "E, equilibrado de brincadeira ao lado, estava só um chapeuzinho minúsculo de papel dobrado, igualzinho ao de Reinaldo!",
+      "fala": "E, equilibrado de brincadeira ao lado, estava só um chapeuzinho minúsculo de papel dobrado, igualzinho ao de Reinaldo!",
+      "hash": "a7b01a5300"
+    },
+    {
+      "id": "p1-s9",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "As pernas do Xerife tremeram feito gelatina.",
+      "fala": "As pernas do Xerife tremeram feito gelatina.",
+      "hash": "0b3f145a4f"
+    },
+    {
+      "id": "p1-s10",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Alguém tinha nas mãos provas escritas pela própria letra dele!",
+      "fala": "Alguém tinha nas mãos provas escritas pela própria letra dele!",
+      "hash": "6bbead2f32"
+    },
+    {
+      "id": "p1-s11",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Se aqueles papéis chegassem ao Rei Ricardo, adeus emprego e manto roxo!",
+      "fala": "Se aqueles papéis chegassem ao Rei Ricardo, adeus emprego e manto roxo!",
+      "hash": "dd2d2d21a7"
+    },
+    {
+      "id": "p1-s12",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Só que ele ainda nem imaginava quem era o tal Reinaldo.",
+      "fala": "Só que ele ainda nem imaginava quem era o tal Reinaldo.",
+      "hash": "47a0191c8b"
+    },
+    {
+      "id": "p1-s13",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Roxo de raiva, bateu o chapeuzinho na mesa, paf, e berrou aos guardas: — Revirem a cidade inteira!",
+      "fala": "Roxo de raiva, bateu o chapeuzinho na mesa, paf, e berrou aos guardas: Revirem a cidade inteira!",
+      "hash": "95c9457dd6"
+    },
+    {
+      "id": "p1-s14",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Tragam um GIGANTE de peruca laranja, bigode enrolado e túnica vermelha!",
+      "fala": "Tragam um gigante de peruca laranja, bigode enrolado e túnica vermelha!",
+      "hash": "ab3803cec7"
+    },
+    {
+      "id": "p1-s15",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Sem entender nada, os guardas saíram marchando, tum, tum, tum, e o castelo virou correria!",
+      "fala": "Sem entender nada, os guardas saíram marchando, tum, tum, tum, e o castelo virou correria!",
+      "hash": "f5aa8801ae"
+    },
+    {
+      "id": "p2-s0",
+      "pagina": 2,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 44. O Portão que Não Abre. O Rei Não Recebe Gente da Vila",
+      "fala": "Capítulo 44. O Portão que Não Abre. O Rei Não Recebe Gente da Vila",
+      "hash": "7354d7e60e"
+    },
+    {
+      "id": "p2-s1",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Enquanto o castelo do Xerife fervia, os sete amigos conversavam debaixo do Grande Carvalho.",
+      "fala": "Enquanto o castelo do Xerife fervia, os sete amigos conversavam debaixo do Grande Carvalho.",
+      "hash": "2ac436d3c9"
+    },
+    {
+      "id": "p2-s2",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Queriam levar as provas ao Rei Ricardo!",
+      "fala": "Queriam levar as provas ao Rei Ricardo!",
+      "hash": "5ce73496aa"
+    },
+    {
+      "id": "p2-s3",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Mas, para não arriscar, Lady Mariana vestiu uma capa comum, sem nada de verde, deixou as três provas — o rascunho, a carta da barreira e o recibo da Flecha de Ouro — com Robin e subiu sozinha até o PALÁCIO.",
+      "fala": "Mas, para não arriscar, Lady Mariana vestiu uma capa comum, sem nada de verde, deixou as três provas, o rascunho, a carta da barreira e o recibo da Flecha de Ouro, com Robin e subiu sozinha até o palácio.",
+      "hash": "066041cf81"
+    },
+    {
+      "id": "p2-s4",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "No alto da colina de Nortigão, o enorme PORTÃO de ferro estava trancado.",
+      "fala": "No alto da colina de Nortigão, o enorme portão de ferro estava trancado.",
+      "hash": "f4ccc64d6a"
+    },
+    {
+      "id": "p2-s5",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Dois guardas de armadura cruzaram as lanças bem na frente: clanc!",
+      "fala": "Dois guardas de armadura cruzaram as lanças bem na frente: clanc!",
+      "hash": "bc2dfcaabc"
+    },
+    {
+      "id": "p2-s6",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Mariana olhou nos olhos deles e pediu, com voz calma e firme, para falar com o rei sobre um assunto muito importante das vilas.",
+      "fala": "Mariana olhou nos olhos deles e pediu, com voz calma e firme, para falar com o rei sobre um assunto muito importante das vilas.",
+      "hash": "bc0055299e"
+    },
+    {
+      "id": "p2-s7",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Um guarda empinou o queixo e barrou o caminho: — O rei não recebe gente da vila.",
+      "fala": "Um guarda empinou o queixo e barrou o caminho: O rei não recebe gente da vila.",
+      "hash": "e296179cc5"
+    },
+    {
+      "id": "p2-s8",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "São ordens novas do Xerife!",
+      "fala": "São ordens novas do Xerife!",
+      "hash": "2f89f0c145"
+    },
+    {
+      "id": "p2-s9",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Lá dentro, atrás das cortinas de veludo e afundado em almofadas macias, o Rei Ricardo nem desconfiava do que acontecia do lado de fora.",
+      "fala": "Lá dentro, atrás das cortinas de veludo e afundado em almofadas macias, o Rei Ricardo nem desconfiava do que acontecia do lado de fora.",
+      "hash": "ba7bf6b4b4"
+    },
+    {
+      "id": "p2-s10",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "De volta ao Grande Carvalho, Mariana contou tudo e prendeu as três provas bem seguras na BOLSA de couro da cintura.",
+      "fala": "De volta ao Grande Carvalho, Mariana contou tudo e prendeu as três provas bem seguras na bolsa de couro da cintura.",
+      "hash": "659e19a026"
+    },
+    {
+      "id": "p2-s11",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Os amigos trocaram um olhar firme: não adiantava forçar a entrada agora.",
+      "fala": "Os amigos trocaram um olhar firme: não adiantava forçar a entrada agora.",
+      "hash": "da07461a9a"
+    },
+    {
+      "id": "p2-s12",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Iam guardar os papéis e esperar a hora certa de o rei abrir aquele portão e escutar o povo!",
+      "fala": "Iam guardar os papéis e esperar a hora certa de o rei abrir aquele portão e escutar o povo!",
+      "hash": "ca771b13e0"
+    },
+    {
+      "id": "p3-s0",
+      "pagina": 3,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 45. O Cantor da Feira. Uma Música que Corre de Boca em Boca",
+      "fala": "Capítulo 45. O Cantor da Feira. Uma Música que Corre de Boca em Boca",
+      "hash": "edcdde1d08"
+    },
+    {
+      "id": "p3-s1",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Enquanto o portão do palácio seguia trancado, uma feira colorida fervia de gente bem longe dali.",
+      "fala": "Enquanto o portão do palácio seguia trancado, uma feira colorida fervia de gente bem longe dali.",
+      "hash": "92ee6f4e35"
+    },
+    {
+      "id": "p3-s2",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Um jovem CANTOR de roupas simples, cabelos lisos escuros e sorriso aberto subiu num banquinho de madeira.",
+      "fala": "Um jovem cantor de roupas simples, cabelos lisos escuros e sorriso aberto subiu num banquinho de madeira.",
+      "hash": "3d4648e4d0"
+    },
+    {
+      "id": "p3-s3",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Era Cauã, abraçado ao seu ALAÚDE, um instrumento redondo de cordas, parecido com um violão.",
+      "fala": "Era Cauã, abraçado ao seu alaúde, um instrumento redondo de cordas, parecido com um violão.",
+      "hash": "83f9586099"
+    },
+    {
+      "id": "p3-s4",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Dlim, dlim, dlim!",
+      "fala": "Dlim, dlim, dlim!",
+      "hash": "f434064e5d"
+    },
+    {
+      "id": "p3-s5",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Assim que os dedos de Cauã tocaram as cordas, o falatório da praça silenciou.",
+      "fala": "Assim que os dedos de Cauã tocaram as cordas, o falatório da praça silenciou.",
+      "hash": "03ddc1b332"
+    },
+    {
+      "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Mães, pais, avós, feirantes e crianças foram chegando de mansinho e formaram uma roda alegre em volta dele, curiosos com a novidade que vinha da Vila do Moinho.",
+      "fala": "Mães, pais, avós, feirantes e crianças foram chegando de mansinho e formaram uma roda alegre em volta dele, curiosos com a novidade que vinha da Vila do Moinho.",
+      "hash": "92acdd3bbe"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Com voz calorosa, Cauã puxou a CANÇÃO do Bando Verde!",
+      "fala": "Com voz calorosa, Cauã puxou a canção do Bando Verde!",
+      "hash": "6c17b4eb4e"
+    },
+    {
+      "id": "p3-s8",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Cantou sobre o imposto desigual, sobre Mestre Tomé preso sem prova, as roupas verdes de Xervedo e a defesa de quem tem menos.",
+      "fala": "Cantou sobre o imposto desigual, sobre Mestre Tomé preso sem prova, as roupas verdes de Xervedo e a defesa de quem tem menos.",
+      "hash": "18a52fdc0a"
+    },
+    {
+      "id": "p3-s9",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Quando chegou ao refrão, \"devolver não é roubar!\", a praça inteira bateu palmas no ritmo e cantou junto!",
+      "fala": "Quando chegou ao refrão, devolver não é roubar! a praça inteira bateu palmas no ritmo e cantou junto!",
+      "hash": "6fc7657cab"
+    },
+    {
+      "id": "p3-s10",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Cauã nunca tinha visto Robin Hood nem seus amigos de perto.",
+      "fala": "Cauã nunca tinha visto Robin Hood nem seus amigos de perto.",
+      "hash": "fea866bc0f"
+    },
+    {
+      "id": "p3-s11",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Mesmo assim, adorava transformar em música as histórias verdadeiras que escutava do povo.",
+      "fala": "Mesmo assim, adorava transformar em música as histórias verdadeiras que escutava do povo.",
+      "hash": "795bb75b45"
+    },
+    {
+      "id": "p3-s12",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Naquela tarde, a cantiga saiu voando da feira, de boca em boca, pronta para correr o reino inteiro!",
+      "fala": "Naquela tarde, a cantiga saiu voando da feira, de boca em boca, pronta para correr o reino inteiro!",
+      "hash": "2521978e3a"
+    },
+    {
+      "id": "p4-s0",
+      "pagina": 4,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 46. Um Cantor que Escuta. Um Verso Pela Metade à Luz da Vela",
+      "fala": "Capítulo 46. Um Cantor que Escuta. Um Verso Pela Metade à Luz da Vela",
+      "hash": "c81af8151d"
+    },
+    {
+      "id": "p4-s1",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "De dia, Cauã caminhava de aldeia em aldeia, escutando tudo.",
+      "fala": "De dia, Cauã caminhava de aldeia em aldeia, escutando tudo.",
+      "hash": "89194f7c75"
+    },
+    {
+      "id": "p4-s2",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Ouvia os lavradores, gente que planta na roça, a água dos riachos e o canto de cada PASSARINHO nos galhos.",
+      "fala": "Ouvia os lavradores, gente que planta na roça, a água dos riachos e o canto de cada passarinho nos galhos.",
+      "hash": "be27a024f6"
+    },
+    {
+      "id": "p4-s3",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Assim, percebia logo quando a mata estava calma ou agitada.",
+      "fala": "Assim, percebia logo quando a mata estava calma ou agitada.",
+      "hash": "c0c9c5f621"
+    },
+    {
+      "id": "p4-s4",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "À noite, acendia uma VELA dourada perto da janela e abria folhas de papel.",
+      "fala": "À noite, acendia uma vela dourada perto da janela e abria folhas de papel.",
+      "hash": "3b2b031dac"
+    },
+    {
+      "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Queria fazer uma poesia com o que um dia ouviu de um velho sábio, vindo de uma terra distante de altos coqueiros: transformar esperança em ação, em esperançar!",
+      "fala": "Queria fazer uma poesia com o que um dia ouviu de um velho sábio, vindo de uma terra distante de altos coqueiros: transformar esperança em ação, em esperançar!",
+      "hash": "55d477f5a6"
+    },
+    {
+      "id": "p4-s6",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Esperançar não é ficar esperando tudo cair do céu; é levantar, dar as mãos e fazer o bem acontecer!",
+      "fala": "Esperançar não é ficar esperando tudo cair do céu; é levantar, dar as mãos e fazer o bem acontecer!",
+      "hash": "df746683cc"
+    },
+    {
+      "id": "p4-s7",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Só que achar as palavras certas dá trabalho!",
+      "fala": "Só que achar as palavras certas dá trabalho!",
+      "hash": "1c5de20fd3"
+    },
+    {
+      "id": "p4-s8",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Cauã escrevia um verso, riscava tudo e amassava a folha: crac!",
+      "fala": "Cauã escrevia um verso, riscava tudo e amassava a folha: crac!",
+      "hash": "61cb139f33"
+    },
+    {
+      "id": "p4-s9",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "O cesto já transbordava de bolinhas de papel.",
+      "fala": "O cesto já transbordava de bolinhas de papel.",
+      "hash": "9d47935500"
+    },
+    {
+      "id": "p4-s10",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Pensou no rio molhando o chão e numa SEMENTE brotando na terra, mas ainda faltava o coração da poesia.",
+      "fala": "Pensou no rio molhando o chão e numa semente brotando na terra, mas ainda faltava o coração da poesia.",
+      "hash": "c50a6235e8"
+    },
+    {
+      "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Já bem tarde, uma ideia acendeu na cabeça dele.",
+      "fala": "Já bem tarde, uma ideia acendeu na cabeça dele.",
+      "hash": "2b042fb1c2"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Cauã sorriu, molhou a pena na tinta e rabiscou no alto da folha: \"esperançar não é sentar pra esperar, é levantar, é dar a mão…\"",
+      "fala": "Cauã sorriu, molhou a pena na tinta e rabiscou no alto da folha: esperançar não é sentar pra esperar, é levantar, é dar a mão…",
+      "hash": "2dc93038ad"
+    },
+    {
+      "id": "p4-s13",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Guardou o papel com cuidado: um dia, aquela poesia ia virar a maior canção do reino!",
+      "fala": "Guardou o papel com cuidado: um dia, aquela poesia ia virar a maior canção do reino!",
+      "hash": "3768f89624"
+    },
+    {
+      "id": "p5-s0",
+      "pagina": 5,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 47. A Festa em Suaves Prestações. Quando Quem Tem Muito Passa a Receber",
+      "fala": "Capítulo 47. A Festa em Suaves Prestações. Quando Quem Tem Muito Passa a Receber",
+      "hash": "ce4804ddc1"
+    },
+    {
+      "id": "p5-s1",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "No palácio de Nortigão, o Rei Ricardo queria dar outra festa gigante, mas o cofre estava raspado!",
+      "fala": "No palácio de Nortigão, o Rei Ricardo queria dar outra festa gigante, mas o cofre estava raspado!",
+      "hash": "d729a37782"
+    },
+    {
+      "id": "p5-s2",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Resolveu cobrar mais imposto do BARÃO, o homem riquíssimo do começo da história, aquele da carroça de cinquenta sacos de farinha.",
+      "fala": "Resolveu cobrar mais imposto do barão, o homem riquíssimo do começo da história, aquele da carroça de cinquenta sacos de farinha.",
+      "hash": "6ea095e877"
+    },
+    {
+      "id": "p5-s3",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "O Barão fechou a cara: — Se cobrar mais, levo minhas riquezas, minhas carroças e meu ouro para outro reino!",
+      "fala": "O Barão fechou a cara: Se cobrar mais, levo minhas riquezas, minhas carroças e meu ouro para outro reino!",
+      "hash": "32427d8d1d"
+    },
+    {
+      "id": "p5-s4",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "O rei arregalou os olhos, assustado, e o Xerife cochichou um jeitinho no ouvido dele.",
+      "fala": "O rei arregalou os olhos, assustado, e o Xerife cochichou um jeitinho no ouvido dele.",
+      "hash": "9b567d8f41"
+    },
+    {
+      "id": "p5-s5",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "O Barão sorriu e propôs o acordo: em vez de pagar imposto, emprestava dinheiro ao rei!",
+      "fala": "O Barão sorriu e propôs o acordo: em vez de pagar imposto, emprestava dinheiro ao rei!",
+      "hash": "198e838bd9"
+    },
+    {
+      "id": "p5-s6",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "O pagamento viria em suaves prestações, pagas aos pouquinhos, só com um pouquinho a mais.",
+      "fala": "O pagamento viria em suaves prestações, pagas aos pouquinhos, só com um pouquinho a mais.",
+      "hash": "99442cfe1a"
+    },
+    {
+      "id": "p5-s7",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Encantado, o rei bateu palmas!",
+      "fala": "Encantado, o rei bateu palmas!",
+      "hash": "b52232e794"
+    },
+    {
+      "id": "p5-s8",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Ao lado do trono, a RAINHA Leonor franziu a testa e fez uma pergunta que silenciou o salão: — E os saquinhos dessas prestações, de onde vão sair?",
+      "fala": "Ao lado do trono, a rainha Leonor franziu a testa e fez uma pergunta que silenciou o salão: E os saquinhos dessas prestações, de onde vão sair?",
+      "hash": "87ad98370b"
+    },
+    {
+      "id": "p5-s9",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "O Xerife deu um sorriso azedo e ergueu o papel carimbado: o imposto das vilas ia subir ainda mais!",
+      "fala": "O Xerife deu um sorriso azedo e ergueu o papel carimbado: o imposto das vilas ia subir ainda mais!",
+      "hash": "28a7f60149"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Na semana seguinte, a cobrança pesou sobre quem trabalhava duro.",
+      "fala": "Na semana seguinte, a cobrança pesou sobre quem trabalhava duro.",
+      "hash": "cb88b2d86d"
+    },
+    {
+      "id": "p5-s11",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Lá embaixo, mais um saco de farinha saía do MOINHO das famílias simples e ia parar no casarão cheio do Barão.",
+      "fala": "Lá embaixo, mais um saco de farinha saía do moinho das famílias simples e ia parar no casarão cheio do Barão.",
+      "hash": "789d6940de"
+    },
+    {
+      "id": "p5-s12",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Em vez de pagar, agora ele recebia do reino!",
+      "fala": "Em vez de pagar, agora ele recebia do reino!",
+      "hash": "ff02d97db7"
+    },
+    {
+      "id": "p6-s0",
+      "pagina": 6,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 48. A Pergunta da Verdade. Quem Diz a Verdade Segue em Paz",
+      "fala": "Capítulo 48. A Pergunta da Verdade. Quem Diz a Verdade Segue em Paz",
+      "hash": "5ef5b899b7"
+    },
+    {
+      "id": "p6-s1",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Dias depois, a carruagem elegante do Barão balançava pela ESTRADA de Xervedo.",
+      "fala": "Dias depois, a carruagem elegante do Barão balançava pela estrada de Xervedo.",
+      "hash": "a1621a3eb4"
+    },
+    {
+      "id": "p6-s2",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Ele ia à cidade vizinha comprar cavalos de raça e joias novas para o seu casarão, levando o ouro bem escondido.",
+      "fala": "Ele ia à cidade vizinha comprar cavalos de raça e joias novas para o seu casarão, levando o ouro bem escondido.",
+      "hash": "d41aaeee86"
+    },
+    {
+      "id": "p6-s3",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "De repente, Robin Hood, Lady Mariana e João Pequeno surgiram diante dos cavalos, sorrindo, sem nenhuma briga.",
+      "fala": "De repente, Robin Hood, Lady Mariana e João Pequeno surgiram diante dos cavalos, sorrindo, sem nenhuma briga.",
+      "hash": "4333c9480a"
+    },
+    {
+      "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Robin fez uma reverência caprichada e explicou a regra da mata: quem diz a VERDADE sobre o que traz segue viagem com tudo; quem mente perde o que escondeu!",
+      "fala": "Robin fez uma reverência caprichada e explicou a regra da mata: quem diz a verdade sobre o que traz segue viagem com tudo; quem mente perde o que escondeu!",
+      "hash": "2d035b4ffd"
+    },
+    {
+      "id": "p6-s5",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— Diga com sinceridade, Barão: quanto dinheiro o senhor leva nessa carruagem?",
+      "fala": "Diga com sinceridade, Barão: quanto dinheiro o senhor leva nessa carruagem?",
+      "hash": "81541690fb"
+    },
+    {
+      "id": "p6-s6",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Com medo de ser roubado, o Barão fez cara de coitado e balançou a bolsinha na mão: — Estou pobre!",
+      "fala": "Com medo de ser roubado, o Barão fez cara de coitado e balançou a bolsinha na mão: Estou pobre!",
+      "hash": "fc1a309580"
+    },
+    {
+      "id": "p6-s7",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Emprestei tudo ao rei e só tenho dez moedinhas!",
+      "fala": "Emprestei tudo ao rei e só tenho dez moedinhas!",
+      "hash": "9105047f61"
+    },
+    {
+      "id": "p6-s8",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Então João Pequeno ergueu o assento fofo da carruagem e puxou lá de baixo um saco pesado, tlim, tlam, cheinho de MOEDAS de ouro!",
+      "fala": "Então João Pequeno ergueu o assento fofo da carruagem e puxou lá de baixo um saco pesado, tlim, tlam, cheinho de moedas de ouro!",
+      "hash": "4c50dd4504"
+    },
+    {
+      "id": "p6-s9",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "O Barão ficou com as orelhas pegando fogo de vergonha e engoliu seco.",
+      "fala": "O Barão ficou com as orelhas pegando fogo de vergonha e engoliu seco.",
+      "hash": "e605a51fae"
+    },
+    {
+      "id": "p6-s10",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Fiel à regra, Robin deixou o rico seguir viagem com as dez moedinhas, sem um arranhão.",
+      "fala": "Fiel à regra, Robin deixou o rico seguir viagem com as dez moedinhas, sem um arranhão.",
+      "hash": "d581468fa2"
+    },
+    {
+      "id": "p6-s11",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Já o saco escondido, o bando guardou fechadinho no Grande Carvalho, sem gastar nem uma moeda, esperando quem precisasse!",
+      "fala": "Já o saco escondido, o bando guardou fechadinho no Grande Carvalho, sem gastar nem uma moeda, esperando quem precisasse!",
+      "hash": "d8f5bf9ed3"
+    },
+    {
+      "id": "p7-s0",
+      "pagina": 7,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 49. O Cavaleiro de Bolso Vazio. Uma Moedinha Só e um Coração Honesto",
+      "fala": "Capítulo 49. O Cavaleiro de Bolso Vazio. Uma Moedinha Só e um Coração Honesto",
+      "hash": "b513435329"
+    },
+    {
+      "id": "p7-s1",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Na manhã seguinte, pela mesma estrada de Xervedo, passava devagarinho um CAVALEIRO de ombros caídos, num cavalo manso: poc, poc, poc.",
+      "fala": "Na manhã seguinte, pela mesma estrada de Xervedo, passava devagarinho um cavaleiro de ombros caídos, num cavalo manso: poc, poc, poc.",
+      "hash": "af99daeb8c"
+    },
+    {
+      "id": "p7-s2",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Era Dom Ramiro do Prado.",
+      "fala": "Era Dom Ramiro do Prado.",
+      "hash": "30a794b8a2"
+    },
+    {
+      "id": "p7-s3",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Sua ARMADURA, a roupa de metal que protegia o peito, estava toda remendada, e a capa velha tinha costuras feitas à mão.",
+      "fala": "Sua armadura, a roupa de metal que protegia o peito, estava toda remendada, e a capa velha tinha costuras feitas à mão.",
+      "hash": "df9e1848b8"
+    },
+    {
+      "id": "p7-s4",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Robin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram o viajante com respeito.",
+      "fala": "Robin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram o viajante com respeito.",
+      "hash": "7c7147531f"
+    },
+    {
+      "id": "p7-s5",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro o senhor carrega nessa viagem?",
+      "fala": "Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro o senhor carrega nessa viagem?",
+      "hash": "f76659ac81"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Dom Ramiro deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: — Só tenho uma moedinha.",
+      "fala": "Dom Ramiro deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: Só tenho uma moedinha.",
+      "hash": "6c21106687"
+    },
+    {
+      "id": "p7-s7",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "É tudo o que me sobrou.",
+      "fala": "É tudo o que me sobrou.",
+      "hash": "76e25a487f"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "João Pequeno pediu licença com jeitinho, espiou as bolsas presas à sela e abriu um sorriso admirado: era a pura verdade!",
+      "fala": "João Pequeno pediu licença com jeitinho, espiou as bolsas presas à sela e abriu um sorriso admirado: era a pura verdade!",
+      "hash": "bc3b74b3b9"
+    },
+    {
+      "id": "p7-s9",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Robin fechou com carinho a mão do cavaleiro sobre a moedinha.",
+      "fala": "Robin fechou com carinho a mão do cavaleiro sobre a moedinha.",
+      "hash": "2890546475"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Quem dizia a verdade era amigo da floresta!",
+      "fala": "Quem dizia a verdade era amigo da floresta!",
+      "hash": "652c9c3c7e"
+    },
+    {
+      "id": "p7-s11",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "— Venha dividir nosso ALMOÇO na clareira! — convidou Robin.",
+      "fala": "Venha dividir nosso almoço na clareira! convidou Robin.",
+      "hash": "e82f0c10d7"
+    },
+    {
+      "id": "p7-s12",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Surpreso e de peito mais leve, Dom Ramiro desceu do cavalo e seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!",
+      "fala": "Surpreso e de peito mais leve, Dom Ramiro desceu do cavalo e seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!",
+      "hash": "6c944ce415"
+    },
+    {
+      "id": "p8-s0",
+      "pagina": 8,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 50. Terras Penhoradas. O Barão Não Quer Dinheiro: Quer as Terras do Rio!",
+      "fala": "Capítulo 50. Terras Penhoradas. O Barão Não Quer Dinheiro: Quer as Terras do Rio!",
+      "hash": "4ce1a9cf47"
+    },
+    {
+      "id": "p8-s1",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Na clareira de Xervedo, Dom Ramiro tomou a sopa quentinha, mas seguia de olhar triste.",
+      "fala": "Na clareira de Xervedo, Dom Ramiro tomou a sopa quentinha, mas seguia de olhar triste.",
+      "hash": "1750065472"
+    },
+    {
+      "id": "p8-s2",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Lady Mariana perguntou o que havia acontecido.",
+      "fala": "Lady Mariana perguntou o que havia acontecido.",
+      "hash": "f159068597"
+    },
+    {
+      "id": "p8-s3",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Ele baixou a colher e contou: uma tempestade de granizo, chuva de pedrinhas de gelo, destruiu toda a COLHEITA dos lavradores.",
+      "fala": "Ele baixou a colher e contou: uma tempestade de granizo, chuva de pedrinhas de gelo, destruiu toda a colheita dos lavradores.",
+      "hash": "f3070113e8"
+    },
+    {
+      "id": "p8-s4",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Para os trabalhadores não serem presos pelo Xerife nem perderem as casas sem pagar o imposto, Dom Ramiro pagou por todos com dinheiro emprestado do Barão.",
+      "fala": "Para os trabalhadores não serem presos pelo Xerife nem perderem as casas sem pagar o imposto, Dom Ramiro pagou por todos com dinheiro emprestado do Barão.",
+      "hash": "f6ece1b175"
+    },
+    {
+      "id": "p8-s5",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Como garantia, deixou suas TERRAS boas perto do rio, que valiam muito mais.",
+      "fala": "Como garantia, deixou suas terras boas perto do rio, que valiam muito mais.",
+      "hash": "3864904e74"
+    },
+    {
+      "id": "p8-s6",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Com um pouco de prazo, ele pagaria tudo!",
+      "fala": "Com um pouco de prazo, ele pagaria tudo!",
+      "hash": "cb6fb28687"
+    },
+    {
+      "id": "p8-s7",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Só que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio!",
+      "fala": "Só que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio!",
+      "hash": "2cbed79c74"
+    },
+    {
+      "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "E a DÍVIDA vencia em três dias.",
+      "fala": "E a dívida vencia em três dias.",
+      "hash": "13560d83e7"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "— Quanto o senhor deve? — perguntou Robin.",
+      "fala": "Quanto o senhor deve? perguntou Robin.",
+      "hash": "4b319add7f"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "— Cem moedas de ouro — suspirou Dom Ramiro.",
+      "fala": "Cem moedas de ouro, suspirou Dom Ramiro.",
+      "hash": "a13b2fb4a3"
+    },
+    {
+      "id": "p8-s11",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Robin buscou o saco fechado do Barão e despejou o ouro na mesa.",
+      "fala": "Robin buscou o saco fechado do Barão e despejou o ouro na mesa.",
+      "hash": "4f2eb36895"
+    },
+    {
+      "id": "p8-s12",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem!",
+      "fala": "Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem!",
+      "hash": "ec5085af20"
+    },
+    {
+      "id": "p8-s13",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Era exatamente a mesma quantia: cem moedas de ouro!",
+      "fala": "Era exatamente a mesma quantia: cem moedas de ouro!",
+      "hash": "16778ea6b8"
+    },
+    {
+      "id": "p8-s14",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Robin emprestou todas ao cavaleiro com um aperto de mão, e João Pequeno bateu no peito: iria junto como ajudante para ver aquele pagamento de perto!",
+      "fala": "Robin emprestou todas ao cavaleiro com um aperto de mão, e João Pequeno bateu no peito: iria junto como ajudante para ver aquele pagamento de perto!",
+      "hash": "77deac7426"
+    },
+    {
+      "id": "p9-s0",
+      "pagina": 9,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 51. O Papel da Quitação. A Conta Paga e Um Rosto Conhecido!",
+      "fala": "Capítulo 51. O Papel da Quitação. A Conta Paga e Um Rosto Conhecido!",
+      "hash": "195839561f"
+    },
+    {
+      "id": "p9-s1",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "No dia do vencimento, Dom Ramiro chegou ao casarão do Barão de roupa velha, com os lavradores atrás.",
+      "fala": "No dia do vencimento, Dom Ramiro chegou ao casarão do Barão de roupa velha, com os lavradores atrás.",
+      "hash": "f1dc087254"
+    },
+    {
+      "id": "p9-s2",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Quietinho, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante.",
+      "fala": "Quietinho, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante.",
+      "hash": "a88d64e166"
+    },
+    {
+      "id": "p9-s3",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "À mesa, o Barão resmungava que fora roubado na mata, e o Xerife comia.",
+      "fala": "À mesa, o Barão resmungava que fora roubado na mata, e o Xerife comia.",
+      "hash": "f9429608fc"
+    },
+    {
+      "id": "p9-s4",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Dom Ramiro pediu prazo, mas o Barão bateu na mesa: — Prazo nenhum!",
+      "fala": "Dom Ramiro pediu prazo, mas o Barão bateu na mesa: Prazo nenhum!",
+      "hash": "836abc7d8c"
+    },
+    {
+      "id": "p9-s5",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Amanhã as terras são minhas!",
+      "fala": "Amanhã as terras são minhas!",
+      "hash": "741d0af4d2"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Então o cavaleiro despejou as cem moedas de ouro: tlim, tlam!",
+      "fala": "Então o cavaleiro despejou as cem moedas de ouro: tlim, tlam!",
+      "hash": "23b5836f14"
+    },
+    {
+      "id": "p9-s7",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "O ajudante das contas conferiu a CONTA: certinha!",
+      "fala": "O ajudante das contas conferiu a conta: certinha!",
+      "hash": "2923e682d4"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!",
+      "fala": "O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!",
+      "hash": "de934fb8d9"
+    },
+    {
+      "id": "p9-s9",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Esperto, Dom Ramiro exigiu um RECIBO assinado na hora, o papel da quitação, provando que a dívida acabou, com os lavradores de TESTEMUNHA.",
+      "fala": "Esperto, Dom Ramiro exigiu um recibo assinado na hora, o papel da quitação, provando que a dívida acabou, com os lavradores de testemunha.",
+      "hash": "af13729861"
+    },
+    {
+      "id": "p9-s10",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Bufando, o Barão assinou, e Dom Ramiro guardou o papel no bolso.",
+      "fala": "Bufando, o Barão assinou, e Dom Ramiro guardou o papel no bolso.",
+      "hash": "1943c45a09"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: — Bom dia, Xerife!",
+      "fala": "Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: Bom dia, Xerife!",
+      "hash": "f2bab71589"
+    },
+    {
+      "id": "p9-s12",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Ouvi tudinho no castelo!",
+      "fala": "Ouvi tudinho no castelo!",
+      "hash": "803db5bb5e"
+    },
+    {
+      "id": "p9-s13",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "O Xerife engasgou e berrou: — É Reinaldo da Folha!",
+      "fala": "O Xerife engasgou e berrou: É Reinaldo da Folha!",
+      "hash": "bc8828cbff"
+    },
+    {
+      "id": "p9-s14",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "O gigante do Bando Verde!",
+      "fala": "O gigante do Bando Verde!",
+      "hash": "05cdeaff4a"
+    },
+    {
+      "id": "p9-s15",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Guardas, corram!",
+      "fala": "Guardas, corram!",
+      "hash": "8cb9853b09"
+    },
+    {
+      "id": "p9-s16",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Tarde demais: eles já sumiam na mata!",
+      "fala": "Tarde demais: eles já sumiam na mata!",
+      "hash": "5f10fe95d4"
+    },
+    {
+      "id": "p9-s17",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Seguro, Dom Ramiro agradeceu: — Diga a Robin que minha casa é de vocês!",
+      "fala": "Seguro, Dom Ramiro agradeceu: Diga a Robin que minha casa é de vocês!",
+      "hash": "46b6fc6613"
+    },
+    {
+      "id": "p10-s0",
+      "pagina": 10,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 52. A Canção da Flecha de Ouro. Quando a Mentira Vira Gargalhada na Praça",
+      "fala": "Capítulo 52. A Canção da Flecha de Ouro. Quando a Mentira Vira Gargalhada na Praça",
+      "hash": "43fa2f327e"
+    },
+    {
+      "id": "p10-s1",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Numa feira animada de Nortigão, um pregoeiro, o mensageiro que lê os avisos do reino em voz alta, subiu num caixote.",
+      "fala": "Numa feira animada de Nortigão, um pregoeiro, o mensageiro que lê os avisos do reino em voz alta, subiu num caixote.",
+      "hash": "ad9b395914"
+    },
+    {
+      "id": "p10-s2",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Ergueu um CARTAZ novo do Xerife e anunciou, estufando o peito: — Procura-se o bando de Robin Hood, que roubou a Flecha de Ouro do rei!",
+      "fala": "Ergueu um cartaz novo do Xerife e anunciou, estufando o peito: Procura-se o bando de Robin Hood, que roubou a Flecha de Ouro do rei!",
+      "hash": "56dd897bb5"
+    },
+    {
+      "id": "p10-s3",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Em vez de medo, a praça inteira explodiu numa RISADA!",
+      "fala": "Em vez de medo, a praça inteira explodiu numa risada!",
+      "hash": "ea6e45be3a"
+    },
+    {
+      "id": "p10-s4",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Uma feirante enxugou os olhos: — Roubou?",
+      "fala": "Uma feirante enxugou os olhos: Roubou?",
+      "hash": "e4a197083c"
+    },
+    {
+      "id": "p10-s5",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Eu estava lá no TORNEIO!",
+      "fala": "Eu estava lá no torneio!",
+      "hash": "0971f498f3"
+    },
+    {
+      "id": "p10-s6",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "— Se era do rei, ele pegou escondido! — riu um rapaz.",
+      "fala": "Se era do rei, ele pegou escondido! riu um rapaz.",
+      "hash": "86225114a5"
+    },
+    {
+      "id": "p10-s7",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Uma menina imitou a flecha subindo às nuvens, zup, e todos riram do Xerife feito boneco de neve!",
+      "fala": "Uma menina imitou a flecha subindo às nuvens, zup, e todos riram do Xerife feito boneco de neve!",
+      "hash": "4fcec799db"
+    },
+    {
+      "id": "p10-s8",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Encostado numa barraca de frutas, Cauã escutou cada pedacinho daquela história, de olhos brilhando.",
+      "fala": "Encostado numa barraca de frutas, Cauã escutou cada pedacinho daquela história, de olhos brilhando.",
+      "hash": "3ffda19af5"
+    },
+    {
+      "id": "p10-s9",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Era boa demais para ficar parada ali!",
+      "fala": "Era boa demais para ficar parada ali!",
+      "hash": "0a86c41f27"
+    },
+    {
+      "id": "p10-s10",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Com um sorriso travesso, correu para o seu alaúde e transformou a trapalhada inteira numa cantiga saltitante.",
+      "fala": "Com um sorriso travesso, correu para o seu alaúde e transformou a trapalhada inteira numa cantiga saltitante.",
+      "hash": "e52af05620"
+    },
+    {
+      "id": "p10-s11",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Dias depois, Cauã já cantava de aldeia em aldeia a canção da Flecha de Ouro: que o Xerife pegou a flecha do rei sem pedir, trapaceou, perdeu feio e agora jurava que foi roubada!",
+      "fala": "Dias depois, Cauã já cantava de aldeia em aldeia a canção da Flecha de Ouro: que o Xerife pegou a flecha do rei sem pedir, trapaceou, perdeu feio e agora jurava que foi roubada!",
+      "hash": "7fbd07a2df"
+    },
+    {
+      "id": "p10-s12",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "E cada praça onde a música chegava caía na gargalhada!",
+      "fala": "E cada praça onde a música chegava caía na gargalhada!",
+      "hash": "839bb8ca50"
+    },
+    {
+      "id": "p11-s0",
+      "pagina": 11,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 53. A Rainha Pergunta. Uma Cantiga Que Entrou Pelas Janelas do Palácio",
+      "fala": "Capítulo 53. A Rainha Pergunta. Uma Cantiga Que Entrou Pelas Janelas do Palácio",
+      "hash": "a4e39d8837"
+    },
+    {
+      "id": "p11-s1",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "A cantiga da Flecha de Ouro grudava tanto na cabeça que subiu a colina e entrou pelas janelas do palácio!",
+      "fala": "A cantiga da Flecha de Ouro grudava tanto na cabeça que subiu a colina e entrou pelas janelas do palácio!",
+      "hash": "01205aaf94"
+    },
+    {
+      "id": "p11-s2",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Certa manhã, uma criada arrumava os vasos de flores cantarolando baixinho.",
+      "fala": "Certa manhã, uma criada arrumava os vasos de flores cantarolando baixinho.",
+      "hash": "6bfb28eba4"
+    },
+    {
+      "id": "p11-s3",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Sem nem perceber, a Rainha Leonor entrou no ritmo: \"Flecha de Ouro do rei, quem ganhou foi no torneio…\"",
+      "fala": "Sem nem perceber, a Rainha Leonor entrou no ritmo: Flecha de Ouro do rei, quem ganhou foi no torneio…",
+      "hash": "641d189559"
+    },
+    {
+      "id": "p11-s4",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "De repente, a Rainha parou com a xícara no ar e arregalou os olhos: — Espere aí!",
+      "fala": "De repente, a Rainha parou com a xícara no ar e arregalou os olhos: Espere aí!",
+      "hash": "4de7d3f552"
+    },
+    {
+      "id": "p11-s5",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "A Flecha de Ouro do TESOURO do rei?",
+      "fala": "A Flecha de Ouro do tesouro do rei?",
+      "hash": "c659aa8685"
+    },
+    {
+      "id": "p11-s6",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "A canção diz que ela foi PRÊMIO de torneio, mas o Xerife jurou que o bando invadiu o castelo para roubar!",
+      "fala": "A canção diz que ela foi prêmio de torneio, mas o Xerife jurou que o bando invadiu o castelo para roubar!",
+      "hash": "0055e4c747"
+    },
+    {
+      "id": "p11-s7",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Mais tarde, no salão, a Rainha perguntou direto ao Xerife, diante do Rei Ricardo.",
+      "fala": "Mais tarde, no salão, a Rainha perguntou direto ao Xerife, diante do Rei Ricardo.",
+      "hash": "07e9d27c8a"
+    },
+    {
+      "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "O Xerife engoliu seco e desconversou depressa: — Pura invenção de cantor de feira, Majestade!",
+      "fala": "O Xerife engoliu seco e desconversou depressa: Pura invenção de cantor de feira, Majestade!",
+      "hash": "cd27e84594"
+    },
+    {
+      "id": "p11-s9",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Afundado nas almofadas macias com seus bolinhos de mel, o rei bocejou e deu de ombros.",
+      "fala": "Afundado nas almofadas macias com seus bolinhos de mel, o rei bocejou e deu de ombros.",
+      "hash": "05da2ea7fc"
+    },
+    {
+      "id": "p11-s10",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Mas a Rainha Leonor não sossegou: ficou com uma DÚVIDA grande na cabeça.",
+      "fala": "Mas a Rainha Leonor não sossegou: ficou com uma dúvida grande na cabeça.",
+      "hash": "de88df8dc1"
+    },
+    {
+      "id": "p11-s11",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Sabia que uma cantiga sozinha ainda não era prova de verdade.",
+      "fala": "Sabia que uma cantiga sozinha ainda não era prova de verdade.",
+      "hash": "46779f92fe"
+    },
+    {
+      "id": "p11-s12",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Mesmo assim, olhou bem firme para o Xerife e passou a prestar muita atenção em tudo o que vinha de fora do palácio!",
+      "fala": "Mesmo assim, olhou bem firme para o Xerife e passou a prestar muita atenção em tudo o que vinha de fora do palácio!",
+      "hash": "3d36c4df94"
+    },
+    {
+      "id": "p12-s0",
+      "pagina": 12,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 54. A Canção Proibida. Ninguém Consegue Prender Uma Melodia",
+      "fala": "Capítulo 54. A Canção Proibida. Ninguém Consegue Prender Uma Melodia",
+      "hash": "de5cebe52c"
+    },
+    {
+      "id": "p12-s1",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "O Xerife saiu do salão roendo as unhas.",
+      "fala": "O Xerife saiu do salão roendo as unhas.",
+      "hash": "8e8b86913e"
+    },
+    {
+      "id": "p12-s2",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "O Bando Verde já era caçado, mas agora o maior perigo era o cantor!",
+      "fala": "O Bando Verde já era caçado, mas agora o maior perigo era o cantor!",
+      "hash": "841893d17a"
+    },
+    {
+      "id": "p12-s3",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Se o rei acreditasse naquela música, o Xerife perdia o emprego na hora.",
+      "fala": "Se o rei acreditasse naquela música, o Xerife perdia o emprego na hora.",
+      "hash": "c9a1e4c643"
+    },
+    {
+      "id": "p12-s4",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Voltou depressa e convenceu o rei de que a cantiga desrespeitava a Coroa.",
+      "fala": "Voltou depressa e convenceu o rei de que a cantiga desrespeitava a Coroa.",
+      "hash": "3009c2ad65"
+    },
+    {
+      "id": "p12-s5",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Sem sair das almofadas, o Rei Ricardo bateu o carimbo, plac, num novo DECRETO, uma ordem oficial do reino: ficava PROIBIDO cantar a canção da Flecha de Ouro!",
+      "fala": "Sem sair das almofadas, o Rei Ricardo bateu o carimbo, plac, num novo decreto, uma ordem oficial do reino: ficava proibido cantar a canção da Flecha de Ouro!",
+      "hash": "fdd635fe45"
+    },
+    {
+      "id": "p12-s6",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "E os guardas deviam prender o cantor assim que o encontrassem.",
+      "fala": "E os guardas deviam prender o cantor assim que o encontrassem.",
+      "hash": "ede78404e2"
+    },
+    {
+      "id": "p12-s7",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Na manhã seguinte, cartazes com o desenho de Cauã e seu alaúde cobriram os muros.",
+      "fala": "Na manhã seguinte, cartazes com o desenho de Cauã e seu alaúde cobriram os muros.",
+      "hash": "fe9ab0e8c7"
+    },
+    {
+      "id": "p12-s8",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Guardas tomavam instrumentos nas feiras, e um pregoeiro mandou calar uma roda de crianças na praça.",
+      "fala": "Guardas tomavam instrumentos nas feiras, e um pregoeiro mandou calar uma roda de crianças na praça.",
+      "hash": "d2e4878722"
+    },
+    {
+      "id": "p12-s9",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "O povo se olhou, espantado: por que tanto medo de uma simples cantiga?",
+      "fala": "O povo se olhou, espantado: por que tanto medo de uma simples cantiga?",
+      "hash": "4b57317fc9"
+    },
+    {
+      "id": "p12-s10",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Mas ninguém consegue trancar uma melodia numa gaveta!",
+      "fala": "Mas ninguém consegue trancar uma melodia numa gaveta!",
+      "hash": "7e849c0a36"
+    },
+    {
+      "id": "p12-s11",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Bastava os guardas virarem a esquina para os feirantes cantarolarem baixinho, de boca fechada, e as crianças passarem o ritmo num ASSOBIO alegre: fiu, fiu, fiu!",
+      "fala": "Bastava os guardas virarem a esquina para os feirantes cantarolarem baixinho, de boca fechada, e as crianças passarem o ritmo num assobio alegre: fiu, fiu, fiu!",
+      "hash": "8acaaa2ffc"
+    },
+    {
+      "id": "p12-s12",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Quando quem manda proíbe uma canção, todo mundo percebe que ela conta algo que ele não quer que se saiba!",
+      "fala": "Quando quem manda proíbe uma canção, todo mundo percebe que ela conta algo que ele não quer que se saiba!",
+      "hash": "431dc51810"
+    },
+    {
+      "id": "p13-s0",
+      "pagina": 13,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 55. Gisberto, o Rastreador. O Olhar de Pistas Usado Para o Lado Errado",
+      "fala": "Capítulo 55. Gisberto, o Rastreador. O Olhar de Pistas Usado Para o Lado Errado",
+      "hash": "3a3218c173"
+    },
+    {
+      "id": "p13-s1",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "O Xerife andava de um lado para o outro, bufando.",
+      "fala": "O Xerife andava de um lado para o outro, bufando.",
+      "hash": "d5894f69f4"
+    },
+    {
+      "id": "p13-s2",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Seus guardas de armadura pesada faziam tanto barulho marchando, clanc, clanc, que nunca achavam o Bando Verde nem o cantor!",
+      "fala": "Seus guardas de armadura pesada faziam tanto barulho marchando, clanc, clanc, que nunca achavam o Bando Verde nem o cantor!",
+      "hash": "ca871c499a"
+    },
+    {
+      "id": "p13-s3",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Para achar gente esperta na mata, ele precisava de alguém muito mais silencioso.",
+      "fala": "Para achar gente esperta na mata, ele precisava de alguém muito mais silencioso.",
+      "hash": "b2a4c7a2e6"
+    },
+    {
+      "id": "p13-s4",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Então contratou Gisberto, o RASTREADOR mais famoso da região, alguém que sabe seguir pistas deixadas pelo caminho.",
+      "fala": "Então contratou Gisberto, o rastreador mais famoso da região, alguém que sabe seguir pistas deixadas pelo caminho.",
+      "hash": "427a168f5f"
+    },
+    {
+      "id": "p13-s5",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Gisberto entrou no salão sem fazer um som sequer, de capa escura, olhos afiados e botas macias que não estalavam nas pedras.",
+      "fala": "Gisberto entrou no salão sem fazer um som sequer, de capa escura, olhos afiados e botas macias que não estalavam nas pedras.",
+      "hash": "0e52f61a0d"
+    },
+    {
+      "id": "p13-s6",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Gisberto lia a floresta como se fosse um livro aberto!",
+      "fala": "Gisberto lia a floresta como se fosse um livro aberto!",
+      "hash": "d826b2f10c"
+    },
+    {
+      "id": "p13-s7",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Enxergava uma PEGADA na lama, um GALHO quebrado no arbusto e até cinzas ainda mornas de uma fogueira.",
+      "fala": "Enxergava uma pegada na lama, um galho quebrado no arbusto e até cinzas ainda mornas de uma fogueira.",
+      "hash": "edb771bbd8"
+    },
+    {
+      "id": "p13-s8",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Era o mesmo olhar atento que Mariana e Grilo usavam para investigar pistas, só que agora a serviço do lado errado!",
+      "fala": "Era o mesmo olhar atento que Mariana e Grilo usavam para investigar pistas, só que agora a serviço do lado errado!",
+      "hash": "3ab535cd9e"
+    },
+    {
+      "id": "p13-s9",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: — Ache o cantor primeiro!",
+      "fala": "O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: Ache o cantor primeiro!",
+      "hash": "50d24367e8"
+    },
+    {
+      "id": "p13-s10",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "Quando ficar cercado, ele vai correr para o Bando Verde e mostrar o esconderijo!",
+      "fala": "Quando ficar cercado, ele vai correr para o Bando Verde e mostrar o esconderijo!",
+      "hash": "e2c8242faf"
+    },
+    {
+      "id": "p13-s11",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão.",
+      "fala": "Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão.",
+      "hash": "ed44dc27b2"
+    },
+    {
+      "id": "p14-s0",
+      "pagina": 14,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 56. O Cantor Procurado. Então Vocês Existem Mesmo!",
+      "fala": "Capítulo 56. O Cantor Procurado. Então Vocês Existem Mesmo!",
+      "hash": "4a4132ca57"
+    },
+    {
+      "id": "p14-s1",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Na feira de Nortigão, um guarda reconheceu Cauã pelo desenho do cartaz e apontou o dedo!",
+      "fala": "Na feira de Nortigão, um guarda reconheceu Cauã pelo desenho do cartaz e apontou o dedo!",
+      "hash": "c76e41bc45"
+    },
+    {
+      "id": "p14-s2",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Três guardas vieram fechando o cerco.",
+      "fala": "Três guardas vieram fechando o cerco.",
+      "hash": "832da60bde"
+    },
+    {
+      "id": "p14-s3",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "De repente, uma mão ágil puxou Cauã pela manga para dentro de um BECO estreito entre duas casas: era Grilo, piscando e fazendo sinal para correr!",
+      "fala": "De repente, uma mão ágil puxou Cauã pela manga para dentro de um beco estreito entre duas casas: era Grilo, piscando e fazendo sinal para correr!",
+      "hash": "3e0cc6c609"
+    },
+    {
+      "id": "p14-s4",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Os dois dispararam pelas ruelas, deixando os guardas perdidos lá atrás, e mergulharam na MATA verde de Xervedo.",
+      "fala": "Os dois dispararam pelas ruelas, deixando os guardas perdidos lá atrás, e mergulharam na mata verde de Xervedo.",
+      "hash": "684d2fe6af"
+    },
+    {
+      "id": "p14-s5",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Depois de cruzar o Riacho Fundo, chegaram ofegantes à clareira do Grande Carvalho, onde Robin Hood, Lady Mariana, João Pequeno, Mestre Tomé, Clara e Mestra Marta esperavam.",
+      "fala": "Depois de cruzar o Riacho Fundo, chegaram ofegantes à clareira do Grande Carvalho, onde Robin Hood, Lady Mariana, João Pequeno, Mestre Tomé, Clara e Mestra Marta esperavam.",
+      "hash": "c8034001c7"
+    },
+    {
+      "id": "p14-s6",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Cauã parou de boca aberta, abraçado ao alaúde: — Então vocês existem mesmo!",
+      "fala": "Cauã parou de boca aberta, abraçado ao alaúde: Então vocês existem mesmo!",
+      "hash": "50007f4efa"
+    },
+    {
+      "id": "p14-s7",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Robin deu uma risada alegre e apertou a mão dele: — E você canta melhor do que a gente luta!",
+      "fala": "Robin deu uma risada alegre e apertou a mão dele: E você canta melhor do que a gente luta!",
+      "hash": "343653e3d3"
+    },
+    {
+      "id": "p14-s8",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Todos bateram palmas, recebendo o novo amigo.",
+      "fala": "Todos bateram palmas, recebendo o novo amigo.",
+      "hash": "24c4518651"
+    },
+    {
+      "id": "p14-s9",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Só que, na pressa da corrida pela trilha úmida, os dois deixaram dois pares de pegadas fundas na LAMA.",
+      "fala": "Só que, na pressa da corrida pela trilha úmida, os dois deixaram dois pares de pegadas fundas na lama.",
+      "hash": "232da1b1af"
+    },
+    {
+      "id": "p14-s10",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Bem atrás, entre as samambaias, Gisberto se agachou sem fazer ruído, olhou aquelas marcas frescas e abriu um sorriso frio: agora tinha o caminho até o esconderijo!",
+      "fala": "Bem atrás, entre as samambaias, Gisberto se agachou sem fazer ruído, olhou aquelas marcas frescas e abriu um sorriso frio: agora tinha o caminho até o esconderijo!",
+      "hash": "213fff5fdf"
+    },
+    {
+      "id": "p15-s0",
+      "pagina": 15,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 57. Os Passarinhos Avisam. Uma Revoada na Copa do Grande Carvalho",
+      "fala": "Capítulo 57. Os Passarinhos Avisam. Uma Revoada na Copa do Grande Carvalho",
+      "hash": "983befc001"
+    },
+    {
+      "id": "p15-s1",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "De madrugada, quando o céu de Xervedo mal começava a clarear, Cauã abriu os olhos de repente.",
+      "fala": "De madrugada, quando o céu de Xervedo mal começava a clarear, Cauã abriu os olhos de repente.",
+      "hash": "1be6ed9f33"
+    },
+    {
+      "id": "p15-s2",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Lá no alto, dezenas de passarinhos gritavam agitados, pulando de galho em galho: piu, piu, tchiu!",
+      "fala": "Lá no alto, dezenas de passarinhos gritavam agitados, pulando de galho em galho: piu, piu, tchiu!",
+      "hash": "f972ab2a92"
+    },
+    {
+      "id": "p15-s3",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "No segundo seguinte, uma REVOADA inteira levantou voo da copa do Grande Carvalho, batendo asas: fruuu!",
+      "fala": "No segundo seguinte, uma revoada inteira levantou voo da copa do Grande Carvalho, batendo asas: fruuu!",
+      "hash": "03343440d4"
+    },
+    {
+      "id": "p15-s4",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Cauã, que conhecia os sinais da mata de tanto escutar, levantou num salto e sacudiu o ombro de Robin: — Acordem todos!",
+      "fala": "Cauã, que conhecia os sinais da mata de tanto escutar, levantou num salto e sacudiu o ombro de Robin: Acordem todos!",
+      "hash": "49e728d9f4"
+    },
+    {
+      "id": "p15-s5",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Passarinho não grita nem voa assim à toa!",
+      "fala": "Passarinho não grita nem voa assim à toa!",
+      "hash": "deba858aeb"
+    },
+    {
+      "id": "p15-s6",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Tem muita gente chegando entre as árvores!",
+      "fala": "Tem muita gente chegando entre as árvores!",
+      "hash": "b7da8d19c6"
+    },
+    {
+      "id": "p15-s7",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Robin agarrou a CORNETA dourada e soprou três vezes com toda a força: tuuu, tuuu, tuuu!",
+      "fala": "Robin agarrou a corneta dourada e soprou três vezes com toda a força: tuuu, tuuu, tuuu!",
+      "hash": "289b5b8d22"
+    },
+    {
+      "id": "p15-s8",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Num piscar de olhos, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara e Mestra Marta pularam de pé, bem acordados.",
+      "fala": "Num piscar de olhos, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara e Mestra Marta pularam de pé, bem acordados.",
+      "hash": "7689537b88"
+    },
+    {
+      "id": "p15-s9",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Entre os troncos já surgiam lanternas, capacetes e a capa escura de Gisberto, guiando dezenas de guardas do Xerife.",
+      "fala": "Entre os troncos já surgiam lanternas, capacetes e a capa escura de Gisberto, guiando dezenas de guardas do Xerife.",
+      "hash": "28c28dd96e"
+    },
+    {
+      "id": "p15-s10",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "O CERCO fechava a clareira de todos os lados!",
+      "fala": "O cerco fechava a clareira de todos os lados!",
+      "hash": "b351b5abad"
+    },
+    {
+      "id": "p15-s11",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Era tarde para os oito escaparem juntos, mas Mariana apertou firme a bolsa de couro das provas na cintura: ainda restava um segundo precioso!",
+      "fala": "Era tarde para os oito escaparem juntos, mas Mariana apertou firme a bolsa de couro das provas na cintura: ainda restava um segundo precioso!",
+      "hash": "25b8cbd1d3"
+    },
+    {
+      "id": "p16-s0",
+      "pagina": 16,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 58. O Grande Carvalho Cercado. A Água Apaga as Pegadas",
+      "fala": "Capítulo 58. O Grande Carvalho Cercado. A Água Apaga as Pegadas",
+      "hash": "8c068b9a24"
+    },
+    {
+      "id": "p16-s1",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Sem perder tempo, Cauã apontou para a margem rasa do RIACHO Fundo, atrás do tronco: — Vá pela água, Mariana!",
+      "fala": "Sem perder tempo, Cauã apontou para a margem rasa do riacho Fundo, atrás do tronco: Vá pela água, Mariana!",
+      "hash": "d31e135f6f"
+    },
+    {
+      "id": "p16-s2",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "A água corrente apaga as pegadas!",
+      "fala": "A água corrente apaga as pegadas!",
+      "hash": "c02c0585bf"
+    },
+    {
+      "id": "p16-s3",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Robin acenou firme para a amiga: com as três provas na bolsa da cintura, ela precisava escapar!",
+      "fala": "Robin acenou firme para a amiga: com as três provas na bolsa da cintura, ela precisava escapar!",
+      "hash": "76e829a93b"
+    },
+    {
+      "id": "p16-s4",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Para abrir caminho, João Pequeno deu um passo grandão e esbarrou, pof, em três guardas de uma vez, que caíram sentados no capim fofo feito pinos de boliche!",
+      "fala": "Para abrir caminho, João Pequeno deu um passo grandão e esbarrou, pof, em três guardas de uma vez, que caíram sentados no capim fofo feito pinos de boliche!",
+      "hash": "504c2664c7"
+    },
+    {
+      "id": "p16-s5",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Aproveitando a confusão, Mariana disparou correndo pela água rasa, levantando respingos: tchibum, tchibum!",
+      "fala": "Aproveitando a confusão, Mariana disparou correndo pela água rasa, levantando respingos: tchibum, tchibum!",
+      "hash": "d31cfd80f7"
+    },
+    {
+      "id": "p16-s6",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Num instante, ela sumiu segura entre as árvores da outra margem.",
+      "fala": "Num instante, ela sumiu segura entre as árvores da outra margem.",
+      "hash": "1688dc62f4"
+    },
+    {
+      "id": "p16-s7",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Gisberto correu até a beira d'água, se agachou e franziu a testa: a correnteza tinha levado todo o RASTRO embora!",
+      "fala": "Gisberto correu até a beira d'água, se agachou e franziu a testa: a correnteza tinha levado todo o rastro embora!",
+      "hash": "4aabd44614"
+    },
+    {
+      "id": "p16-s8",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "As três provas estavam salvas!",
+      "fala": "As três provas estavam salvas!",
+      "hash": "6af99e8563"
+    },
+    {
+      "id": "p16-s9",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Cercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão.",
+      "fala": "Cercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão.",
+      "hash": "f90631e53f"
+    },
+    {
+      "id": "p16-s10",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Os guardas tomaram o alaúde de Cauã e levaram os sete para a PRISÃO de pedra.",
+      "fala": "Os guardas tomaram o alaúde de Cauã e levaram os sete para a prisão de pedra.",
+      "hash": "7847779dad"
+    },
+    {
+      "id": "p16-s11",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "No caminho, Grilo ainda cutucou um guarda: — Moço, nessa cela pelo menos servem café e janta?",
+      "fala": "No caminho, Grilo ainda cutucou um guarda: Moço, nessa cela pelo menos servem café e janta?",
+      "hash": "37f5b1b72b"
+    },
+    {
+      "id": "p17-s0",
+      "pagina": 17,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 59. Esperançar. Nenhuma Grade Segura Uma Canção",
+      "fala": "Capítulo 59. Esperançar. Nenhuma Grade Segura Uma Canção",
+      "hash": "69bdfcaee0"
+    },
+    {
+      "id": "p17-s1",
+      "pagina": 17,
+      "paragrafo": 0,
+      "texto": "Na CELA de pedra, os sete amigos estavam quietos e de cabeça baixa.",
+      "fala": "Na cela de pedra, os sete amigos estavam quietos e de cabeça baixa.",
+      "hash": "34b4483e2c"
+    },
+    {
+      "id": "p17-s2",
+      "pagina": 17,
+      "paragrafo": 0,
+      "texto": "Cauã, sem o seu alaúde, olhou para a janelinha alta e falou manso: — Tem uma canção que eu terminei faz poucos dias.",
+      "fala": "Cauã, sem o seu alaúde, olhou para a janelinha alta e falou manso: Tem uma canção que eu terminei faz poucos dias.",
+      "hash": "058d3dd194"
+    },
+    {
+      "id": "p17-s3",
+      "pagina": 17,
+      "paragrafo": 0,
+      "texto": "Comecei a cantar nas feiras, e o povo já estava aprendendo o refrão!",
+      "fala": "Comecei a cantar nas feiras, e o povo já estava aprendendo o refrão!",
+      "hash": "3c4359b437"
+    },
+    {
+      "id": "p17-s4",
+      "pagina": 17,
+      "paragrafo": 1,
+      "texto": "Cauã respirou fundo e começou só na voz, bem baixinho.",
+      "fala": "Cauã respirou fundo e começou só na voz, bem baixinho.",
+      "hash": "5108e0e57a"
+    },
+    {
+      "id": "p17-s5",
+      "pagina": 17,
+      "paragrafo": 1,
+      "texto": "Na segunda estrofe, outro preso, trancado ali sem prova, tirou uma gaita do bolso e acompanhou o ritmo com um sorriso!",
+      "fala": "Na segunda estrofe, outro preso, trancado ali sem prova, tirou uma gaita do bolso e acompanhou o ritmo com um sorriso!",
+      "hash": "8704ce27c1"
+    },
+    {
+      "id": "p17-s6",
+      "pagina": 17,
+      "paragrafo": 1,
+      "texto": "Quando chegou o refrão, \"esperançar, esperançar!\", Grilo ergueu a cabeça, João Pequeno engrossou o canto e todos os amigos cantaram juntos!",
+      "fala": "Quando chegou o refrão, esperançar, esperançar! Grilo ergueu a cabeça, João Pequeno engrossou o canto e todos os amigos cantaram juntos!",
+      "hash": "ab79b473e4"
+    },
+    {
+      "id": "p17-s7",
+      "pagina": 17,
+      "paragrafo": 2,
+      "texto": "A melodia escapou pela janela gradeada e voou pela noite até as casas, os moinhos e as praças da vila.",
+      "fala": "A melodia escapou pela janela gradeada e voou pela noite até as casas, os moinhos e as praças da vila.",
+      "hash": "610dc03a2f"
+    },
+    {
+      "id": "p17-s8",
+      "pagina": 17,
+      "paragrafo": 2,
+      "texto": "Músicos que já conheciam Cauã pegaram seus instrumentos e foram entrando um por um, junto com mães, pais e crianças, formando um grande CORO de ESPERANÇAR pelo reino inteiro!",
+      "fala": "Músicos que já conheciam Cauã pegaram seus instrumentos e foram entrando um por um, junto com mães, pais e crianças, formando um grande coro de esperançar pelo reino inteiro!",
+      "hash": "2152e22901"
+    },
+    {
+      "id": "p17-s9",
+      "pagina": 17,
+      "paragrafo": 3,
+      "texto": "Lá dentro da cadeia, os olhos dos sete amigos voltaram a brilhar, porque nenhuma grade segura uma canção!",
+      "fala": "Lá dentro da cadeia, os olhos dos sete amigos voltaram a brilhar, porque nenhuma grade segura uma canção!",
+      "hash": "064f2987d6"
+    },
+    {
+      "id": "p17-s10",
+      "pagina": 17,
+      "paragrafo": 3,
+      "texto": "E, sentado do lado de fora com a chave no cinto, o guarda da cadeia, sem nem perceber, começou a bater o pé no ritmo da música: tum, tum, tum!",
+      "fala": "E, sentado do lado de fora com a chave no cinto, o guarda da cadeia, sem nem perceber, começou a bater o pé no ritmo da música: tum, tum, tum!",
+      "hash": "54d1147914"
+    }
+  ],
+  "palavras": [
+    {
+      "slug": "cantor",
+      "palavra": "CANTOR",
+      "silabas": "CAN • TOR",
+      "fala": "can... tor... cantor!",
+      "hash": "85ddb72321"
+    },
+    {
+      "slug": "verdade",
+      "palavra": "VERDADE",
+      "silabas": "VER • DA • DE",
+      "fala": "ver... da... de... verdade!",
+      "hash": "e383b7e1c2"
+    },
+    {
+      "slug": "cancao",
+      "palavra": "CANÇÃO",
+      "silabas": "CAN • ÇÃO",
+      "fala": "can... ção... canção!",
+      "hash": "39b2cc343d"
+    },
+    {
+      "slug": "despensa",
+      "palavra": "DESPENSA",
+      "silabas": "DES • PEN • SA",
+      "fala": "des... pen... sa... despensa!",
+      "hash": "1705c0faf0"
+    },
+    {
+      "slug": "gaveta",
+      "palavra": "GAVETA",
+      "silabas": "GA • VE • TA",
+      "fala": "ga... ve... ta... gaveta!",
+      "hash": "9767b427f7"
+    },
+    {
+      "slug": "gigante",
+      "palavra": "GIGANTE",
+      "silabas": "GI • GAN • TE",
+      "fala": "gi... gan... te... gigante!",
+      "hash": "c6fb15b05c"
+    },
+    {
+      "slug": "palacio",
+      "palavra": "PALÁCIO",
+      "silabas": "PA • LÁ • CIO",
+      "fala": "pa... lá... cio... palácio!",
+      "hash": "33debd9bac"
+    },
+    {
+      "slug": "portao",
+      "palavra": "PORTÃO",
+      "silabas": "POR • TÃO",
+      "fala": "por... tão... portão!",
+      "hash": "c022e07277"
+    },
+    {
+      "slug": "bolsa",
+      "palavra": "BOLSA",
+      "silabas": "BOL • SA",
+      "fala": "bol... sa... bolsa!",
+      "hash": "f5275d52f4"
+    },
+    {
+      "slug": "alaude",
+      "palavra": "ALAÚDE",
+      "silabas": "A • LA • Ú • DE",
+      "fala": "a... la... ú... de... alaúde!",
+      "hash": "bd4a10c211"
+    },
+    {
+      "slug": "passarinho",
+      "palavra": "PASSARINHO",
+      "silabas": "PAS • SA • RI • NHO",
+      "fala": "pas... sa... ri... nho... passarinho!",
+      "hash": "a61497d787"
+    },
+    {
+      "slug": "vela",
+      "palavra": "VELA",
+      "silabas": "VE • LA",
+      "fala": "ve... la... vela!",
+      "hash": "5293275031"
+    },
+    {
+      "slug": "semente",
+      "palavra": "SEMENTE",
+      "silabas": "SE • MEN • TE",
+      "fala": "se... men... te... semente!",
+      "hash": "1475ffc27a"
+    },
+    {
+      "slug": "barao",
+      "palavra": "BARÃO",
+      "silabas": "BA • RÃO",
+      "fala": "ba... rão... barão!",
+      "hash": "e7f799d08b"
+    },
+    {
+      "slug": "rainha",
+      "palavra": "RAINHA",
+      "silabas": "RA • I • NHA",
+      "fala": "ra... i... nha... rainha!",
+      "hash": "5efae3cab9"
+    },
+    {
+      "slug": "moinho",
+      "palavra": "MOINHO",
+      "silabas": "MO • I • NHO",
+      "fala": "mo... i... nho... moinho!",
+      "hash": "25c7ed7e3f"
+    },
+    {
+      "slug": "estrada",
+      "palavra": "ESTRADA",
+      "silabas": "ES • TRA • DA",
+      "fala": "es... tra... da... estrada!",
+      "hash": "303a3c074f"
+    },
+    {
+      "slug": "moedas",
+      "palavra": "MOEDAS",
+      "silabas": "MO • E • DAS",
+      "fala": "mo... e... das... moedas!",
+      "hash": "76566b9d47"
+    },
+    {
+      "slug": "cavaleiro",
+      "palavra": "CAVALEIRO",
+      "silabas": "CA • VA • LEI • RO",
+      "fala": "ca... va... lei... ro... cavaleiro!",
+      "hash": "987649b069"
+    },
+    {
+      "slug": "armadura",
+      "palavra": "ARMADURA",
+      "silabas": "AR • MA • DU • RA",
+      "fala": "ar... ma... du... ra... armadura!",
+      "hash": "dfc0acfbb3"
+    },
+    {
+      "slug": "almoco",
+      "palavra": "ALMOÇO",
+      "silabas": "AL • MO • ÇO",
+      "fala": "al... mo... ço... almoço!",
+      "hash": "50461420bb"
+    },
+    {
+      "slug": "colheita",
+      "palavra": "COLHEITA",
+      "silabas": "CO • LHEI • TA",
+      "fala": "co... lhei... ta... colheita!",
+      "hash": "136f81ff80"
+    },
+    {
+      "slug": "terras",
+      "palavra": "TERRAS",
+      "silabas": "TER • RAS",
+      "fala": "ter... ras... terras!",
+      "hash": "8ec0c9dc50"
+    },
+    {
+      "slug": "divida",
+      "palavra": "DÍVIDA",
+      "silabas": "DÍ • VI • DA",
+      "fala": "dí... vi... da... dívida!",
+      "hash": "a1051b93a0"
+    },
+    {
+      "slug": "conta",
+      "palavra": "CONTA",
+      "silabas": "CON • TA",
+      "fala": "con... ta... conta!",
+      "hash": "9196293e8d"
+    },
+    {
+      "slug": "recibo",
+      "palavra": "RECIBO",
+      "silabas": "RE • CI • BO",
+      "fala": "re... ci... bo... recibo!",
+      "hash": "416b64f9a3"
+    },
+    {
+      "slug": "testemunha",
+      "palavra": "TESTEMUNHA",
+      "silabas": "TES • TE • MU • NHA",
+      "fala": "tes... te... mu... nha... testemunha!",
+      "hash": "83ac8dcfa5"
+    },
+    {
+      "slug": "cartaz",
+      "palavra": "CARTAZ",
+      "silabas": "CAR • TAZ",
+      "fala": "car... taz... cartaz!",
+      "hash": "aecfdaffef"
+    },
+    {
+      "slug": "risada",
+      "palavra": "RISADA",
+      "silabas": "RI • SA • DA",
+      "fala": "ri... sa... da... risada!",
+      "hash": "f0bb9faa58"
+    },
+    {
+      "slug": "torneio",
+      "palavra": "TORNEIO",
+      "silabas": "TOR • NEI • O",
+      "fala": "tor... nei... o... torneio!",
+      "hash": "ed4c03b1ba"
+    },
+    {
+      "slug": "tesouro",
+      "palavra": "TESOURO",
+      "silabas": "TE • SOU • RO",
+      "fala": "te... sou... ro... tesouro!",
+      "hash": "ca49400377"
+    },
+    {
+      "slug": "premio",
+      "palavra": "PRÊMIO",
+      "silabas": "PRÊ • MIO",
+      "fala": "prê... mio... prêmio!",
+      "hash": "4f86d4dfaf"
+    },
+    {
+      "slug": "duvida",
+      "palavra": "DÚVIDA",
+      "silabas": "DÚ • VI • DA",
+      "fala": "dú... vi... da... dúvida!",
+      "hash": "9e3a9c9a62"
+    },
+    {
+      "slug": "decreto",
+      "palavra": "DECRETO",
+      "silabas": "DE • CRE • TO",
+      "fala": "de... cre... to... decreto!",
+      "hash": "f1279c4461"
+    },
+    {
+      "slug": "proibido",
+      "palavra": "PROIBIDO",
+      "silabas": "PRO • I • BI • DO",
+      "fala": "pro... i... bi... do... proibido!",
+      "hash": "dfb0ae07dc"
+    },
+    {
+      "slug": "assobio",
+      "palavra": "ASSOBIO",
+      "silabas": "AS • SO • BI • O",
+      "fala": "as... so... bi... o... assobio!",
+      "hash": "b0f8c057af"
+    },
+    {
+      "slug": "rastreador",
+      "palavra": "RASTREADOR",
+      "silabas": "RAS • TRE • A • DOR",
+      "fala": "ras... tre... a... dor... rastreador!",
+      "hash": "3dc623d1bf"
+    },
+    {
+      "slug": "pegada",
+      "palavra": "PEGADA",
+      "silabas": "PE • GA • DA",
+      "fala": "pe... ga... da... pegada!",
+      "hash": "47c12e1fc1"
+    },
+    {
+      "slug": "galho",
+      "palavra": "GALHO",
+      "silabas": "GA • LHO",
+      "fala": "ga... lho... galho!",
+      "hash": "1aaf72175e"
+    },
+    {
+      "slug": "beco",
+      "palavra": "BECO",
+      "silabas": "BE • CO",
+      "fala": "be... co... beco!",
+      "hash": "47efb83db6"
+    },
+    {
+      "slug": "mata",
+      "palavra": "MATA",
+      "silabas": "MA • TA",
+      "fala": "ma... ta... mata!",
+      "hash": "131703cecb"
+    },
+    {
+      "slug": "lama",
+      "palavra": "LAMA",
+      "silabas": "LA • MA",
+      "fala": "la... ma... lama!",
+      "hash": "54271232a2"
+    },
+    {
+      "slug": "revoada",
+      "palavra": "REVOADA",
+      "silabas": "RE • VO • A • DA",
+      "fala": "re... vo... a... da... revoada!",
+      "hash": "e5d987636d"
+    },
+    {
+      "slug": "corneta",
+      "palavra": "CORNETA",
+      "silabas": "COR • NE • TA",
+      "fala": "cor... ne... ta... corneta!",
+      "hash": "13f6243527"
+    },
+    {
+      "slug": "cerco",
+      "palavra": "CERCO",
+      "silabas": "CER • CO",
+      "fala": "cer... co... cerco!",
+      "hash": "19bbd9d341"
+    },
+    {
+      "slug": "riacho",
+      "palavra": "RIACHO",
+      "silabas": "RI • A • CHO",
+      "fala": "ri... a... cho... riacho!",
+      "hash": "ee31b244d8"
+    },
+    {
+      "slug": "rastro",
+      "palavra": "RASTRO",
+      "silabas": "RAS • TRO",
+      "fala": "ras... tro... rastro!",
+      "hash": "c00412f97d"
+    },
+    {
+      "slug": "prisao",
+      "palavra": "PRISÃO",
+      "silabas": "PRI • SÃO",
+      "fala": "pri... são... prisão!",
+      "hash": "7c4a010ef8"
+    },
+    {
+      "slug": "cela",
+      "palavra": "CELA",
+      "silabas": "CE • LA",
+      "fala": "ce... la... cela!",
+      "hash": "d62c38630b"
+    },
+    {
+      "slug": "coro",
+      "palavra": "CORO",
+      "silabas": "CO • RO",
+      "fala": "co... ro... coro!",
+      "hash": "0ecde6731a"
+    },
+    {
+      "slug": "esperancar",
+      "palavra": "ESPERANÇAR",
+      "silabas": "ES • PE • RAN • ÇAR",
+      "fala": "es... pe... ran... çar... esperançar!",
+      "hash": "d5eace05ee"
+    }
+  ],
+  "audioFalas": "robin-hood/audio/falas/<id>.mp3",
+  "falas": [
+    {
+      "id": "ajude-caua-a-terminar-os-versinh-9069d1",
+      "tipo": "comando",
+      "chave": "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.",
+      "texto": "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.",
+      "fala": "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.",
+      "hash": "341a0736f0",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "escute-o-versinho-de-caua-brilha-ef78f4",
+      "tipo": "pista",
+      "chave": "Escute o versinho de Cauã: Brilha a vela, junto da... Qual palavra rima com vela?",
+      "texto": "Escute o versinho de Cauã: Brilha a vela, junto da... Qual palavra rima com vela?",
+      "fala": "Escute o versinho de Cauã: Brilha a vela, junto da... Qual palavra rima com vela?",
+      "hash": "dca8d29ae6",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "brilha-a-vela-junto-da-janela-ve-38fa3a",
+      "tipo": "acerto",
+      "chave": "Brilha a vela, junto da janela! Vela, janela: rimou!",
+      "texto": "Brilha a vela, junto da janela! Vela, janela: rimou!",
+      "fala": "Brilha a vela, junto da janela! Vela, janela: rimou!",
+      "hash": "600aa6323b",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "junto-da-mesa-a-vela-fica-na-mes-a9bf92",
+      "tipo": "dica",
+      "chave": "Junto da mesa? A vela fica na mesa, mas não rima! Vela termina com o som ela... qual palavra termina com ela?",
+      "texto": "Junto da mesa? A vela fica na mesa, mas não rima! Vela termina com o som ela... qual palavra termina com ela?",
+      "fala": "Junto da mesa? A vela fica na mesa, mas não rima! Vela termina com o som ela... qual palavra termina com ela?",
+      "hash": "59ea05f346",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "junto-da-porta-porta-termina-com-40c9a7",
+      "tipo": "dica",
+      "chave": "Junto da porta? Porta termina com orta, não combina com vela! Procure o finalzinho ela!",
+      "texto": "Junto da porta? Porta termina com orta, não combina com vela! Procure o finalzinho ela!",
+      "fala": "Junto da porta? Porta termina com orta, não combina com vela! Procure o finalzinho ela!",
+      "hash": "9bdca2c252",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "mais-um-verso-no-papel-canta-o-p-c7e8a6",
+      "tipo": "pista",
+      "chave": "Mais um verso no papel: Canta o passarinho, mostrando o... Qual palavra rima com passarinho?",
+      "texto": "Mais um verso no papel: Canta o passarinho, mostrando o... Qual palavra rima com passarinho?",
+      "fala": "Mais um verso no papel: Canta o passarinho, mostrando o... Qual palavra rima com passarinho?",
+      "hash": "78d4d5ec67",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "canta-o-passarinho-mostrando-o-c-06c9e8",
+      "tipo": "acerto",
+      "chave": "Canta o passarinho, mostrando o caminho! Passarinho, caminho: rimou!",
+      "texto": "Canta o passarinho, mostrando o caminho! Passarinho, caminho: rimou!",
+      "fala": "Canta o passarinho, mostrando o caminho! Passarinho, caminho: rimou!",
+      "hash": "0240fdaee3",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "mostrando-o-mato-mato-termina-co-522b08",
+      "tipo": "dica",
+      "chave": "Mostrando o mato? Mato termina com ato, não rima com passarinho! Procure o finalzinho inho!",
+      "texto": "Mostrando o mato? Mato termina com ato, não rima com passarinho! Procure o finalzinho inho!",
+      "fala": "Mostrando o mato? Mato termina com ato, não rima com passarinho! Procure o finalzinho inho!",
+      "hash": "d5145bb794",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "mostrando-o-rio-tem-rio-na-mata-74c3e1",
+      "tipo": "dica",
+      "chave": "Mostrando o rio? Tem rio na mata, mas rio não rima com passarinho! Escute o som inho no final!",
+      "texto": "Mostrando o rio? Tem rio na mata, mas rio não rima com passarinho! Escute o som inho no final!",
+      "fala": "Mostrando o rio? Tem rio na mata, mas rio não rima com passarinho! Escute o som inho no final!",
+      "hash": "b5972ebf97",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "ultimo-verso-do-rascunho-brota-a-a5e7f2",
+      "tipo": "pista",
+      "chave": "Último verso do rascunho: Brota a semente no chão, nasce uma... Qual palavra rima com chão?",
+      "texto": "Último verso do rascunho: Brota a semente no chão, nasce uma... Qual palavra rima com chão?",
+      "fala": "Último verso do rascunho: Brota a semente no chão, nasce uma... Qual palavra rima com chão?",
+      "hash": "bbc90591b4",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "brota-a-semente-no-chao-nasce-um-875eb9",
+      "tipo": "acerto",
+      "chave": "Brota a semente no chão, nasce uma canção! Chão, canção: rimou! E Cauã começa a escrever: esperançar não é sentar pra esperar!",
+      "texto": "Brota a semente no chão, nasce uma canção! Chão, canção: rimou! E Cauã começa a escrever: esperançar não é sentar pra esperar!",
+      "fala": "Brota a semente no chão, nasce uma canção! Chão, canção: rimou! E Cauã começa a escrever: esperançar não é sentar pra esperar!",
+      "hash": "5c2b331001",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "nasce-uma-flor-da-semente-nasce-dec631",
+      "tipo": "dica",
+      "chave": "Nasce uma flor? Da semente nasce flor, mas flor não rima com chão! Chão termina com o som ão!",
+      "texto": "Nasce uma flor? Da semente nasce flor, mas flor não rima com chão! Chão termina com o som ão!",
+      "fala": "Nasce uma flor? Da semente nasce flor, mas flor não rima com chão! Chão termina com o som ão!",
+      "hash": "06d81f8f80",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "nasce-uma-folha-folha-termina-co-3d8bd3",
+      "tipo": "dica",
+      "chave": "Nasce uma folha? Folha termina com olha, não combina com chão! Procure o finalzinho ão!",
+      "texto": "Nasce uma folha? Folha termina com olha, não combina com chão! Procure o finalzinho ão!",
+      "fala": "Nasce uma folha? Folha termina com olha, não combina com chão! Procure o finalzinho ão!",
+      "hash": "180eaae63a",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "ajude-a-escrever-o-papel-da-quit-b85f12",
+      "tipo": "comando",
+      "chave": "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.",
+      "texto": "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.",
+      "fala": "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.",
+      "hash": "96870b8a49",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "a-primeira-palavra-do-papel-e-co-8a1f45",
+      "tipo": "pista",
+      "chave": "A primeira palavra do papel é: conta! Monte... conta!",
+      "texto": "A primeira palavra do papel é: conta! Monte... conta!",
+      "fala": "A primeira palavra do papel é: conta! Monte... conta!",
+      "hash": "4a6315a874",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "con-ta-conta-o-ajudante-das-cont-fd6601",
+      "tipo": "acerto",
+      "chave": "Con... ta! Conta! O ajudante das contas conferiu moeda por moeda!",
+      "texto": "Con... ta! Conta! O ajudante das contas conferiu moeda por moeda!",
+      "fala": "Con... ta! Conta! O ajudante das contas conferiu moeda por moeda!",
+      "hash": "e7ccfcbd46",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "com-da-fica-con-da-nao-e-conda-e-5c00f5",
+      "tipo": "dica",
+      "chave": "Com dá, fica con... da! Não é conda, é con... ta! Termina com o som tê, de tatu!",
+      "texto": "Com dá, fica con... da! Não é conda, é con... ta! Termina com o som tê, de tatu!",
+      "fala": "Com dá, fica con... da! Não é conda, é con... ta! Termina com o som tê, de tatu!",
+      "hash": "f8245e4ef4",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "ta-vem-no-final-qual-pedacinho-c-de1379",
+      "tipo": "dica",
+      "chave": "Tá vem no final! Qual pedacinho começa a palavra... con... ta?",
+      "texto": "Tá vem no final! Qual pedacinho começa a palavra... con... ta?",
+      "fala": "Tá vem no final! Qual pedacinho começa a palavra... con... ta?",
+      "hash": "13707baa10",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "agora-escreva-que-a-divida-esta-962348",
+      "tipo": "pista",
+      "chave": "Agora escreva que a dívida está: paga! Monte... paga!",
+      "texto": "Agora escreva que a dívida está: paga! Monte... paga!",
+      "fala": "Agora escreva que a dívida está: paga! Monte... paga!",
+      "hash": "951b557f41",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "pa-ga-paga-a-divida-esta-toda-pa-06af2f",
+      "tipo": "acerto",
+      "chave": "Pa... ga! Paga! A dívida está toda paga!",
+      "texto": "Pa... ga! Paga! A dívida está toda paga!",
+      "fala": "Pa... ga! Paga! A dívida está toda paga!",
+      "hash": "59c4a15dd3",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "com-ba-fica-ba-ga-paga-comeca-co-e5b846",
+      "tipo": "dica",
+      "chave": "Com bá, fica ba... ga! Paga começa com o som pê, de pato: pa... ga!",
+      "texto": "Com bá, fica ba... ga! Paga começa com o som pê, de pato: pa... ga!",
+      "fala": "Com bá, fica ba... ga! Paga começa com o som pê, de pato: pa... ga!",
+      "hash": "6d6a74e33d",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "ga-vem-depois-como-comeca-a-pala-5d531f",
+      "tipo": "dica",
+      "chave": "Gá vem depois! Como começa a palavra... pa... ga?",
+      "texto": "Gá vem depois! Como começa a palavra... pa... ga?",
+      "fala": "Gá vem depois! Como começa a palavra... pa... ga?",
+      "hash": "751131776d",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "por-ultimo-monte-a-palavra-recib-27b354",
+      "tipo": "pista",
+      "chave": "Por último, monte a palavra: recibo!",
+      "texto": "Por último, monte a palavra: recibo!",
+      "fala": "Por último, monte a palavra: recibo!",
+      "hash": "2917c424a8",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "re-ci-bo-recibo-com-o-recibo-ass-9ba8a1",
+      "tipo": "acerto",
+      "chave": "Re... ci... bo! Recibo! Com o recibo assinado, as terras dos lavradores estão salvas!",
+      "texto": "Re... ci... bo! Recibo! Com o recibo assinado, as terras dos lavradores estão salvas!",
+      "fala": "Re... ci... bo! Recibo! Com o recibo assinado, as terras dos lavradores estão salvas!",
+      "hash": "33a2e72d57",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "com-le-fica-le-ci-bo-recibo-come-0cd826",
+      "tipo": "dica",
+      "chave": "Com lê, fica le... ci... bo! Recibo começa com o som forte de erre, como rato: re... ci... bo!",
+      "texto": "Com lê, fica le... ci... bo! Recibo começa com o som forte de erre, como rato: re... ci... bo!",
+      "fala": "Com lê, fica le... ci... bo! Recibo começa com o som forte de erre, como rato: re... ci... bo!",
+      "hash": "b769b82566",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "esse-pedacinho-vem-depois-escute-00e4c5",
+      "tipo": "dica",
+      "chave": "Esse pedacinho vem depois! Escute o começo: re... ci... bo!",
+      "texto": "Esse pedacinho vem depois! Escute o começo: re... ci... bo!",
+      "fala": "Esse pedacinho vem depois! Escute o começo: re... ci... bo!",
+      "hash": "3dd62fe0f9",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "ajude-grilo-a-guiar-caua-ate-o-e-ef09f7",
+      "tipo": "comando",
+      "chave": "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.",
+      "texto": "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.",
+      "fala": "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.",
+      "hash": "b48b5945a5",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "por-onde-grilo-puxa-caua-para-es-23f6c2",
+      "tipo": "pista",
+      "chave": "Por onde Grilo puxa Cauã para escapar da feira? Leia bem as três palavras!",
+      "texto": "Por onde Grilo puxa Cauã para escapar da feira? Leia bem as três palavras!",
+      "fala": "Por onde Grilo puxa Cauã para escapar da feira? Leia bem as três palavras!",
+      "hash": "760a1d1e9e",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "pelo-beco-grilo-puxa-caua-depres-f707eb",
+      "tipo": "acerto",
+      "chave": "Pelo beco! Grilo puxa Cauã depressa pelo beco estreito!",
+      "texto": "Pelo beco! Grilo puxa Cauã depressa pelo beco estreito!",
+      "fala": "Pelo beco! Grilo puxa Cauã depressa pelo beco estreito!",
+      "hash": "652df3b708",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "bico-bico-e-de-passarinho-olhe-a-549247",
+      "tipo": "dica",
+      "chave": "Bico? Bico é de passarinho! Olhe a segunda letra: be... co tem ê, não í!",
+      "texto": "Bico? Bico é de passarinho! Olhe a segunda letra: be... co tem ê, não í!",
+      "fala": "Bico? Bico é de passarinho! Olhe a segunda letra: be... co tem ê, não í!",
+      "hash": "f4b3129d0b",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "boca-ninguem-se-esconde-dentro-d-f1cd23",
+      "tipo": "dica",
+      "chave": "Boca? Ninguém se esconde dentro de uma boca! Leia devagarinho: be... co!",
+      "texto": "Boca? Ninguém se esconde dentro de uma boca! Leia devagarinho: be... co!",
+      "fala": "Boca? Ninguém se esconde dentro de uma boca! Leia devagarinho: be... co!",
+      "hash": "f184bf6fce",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "depois-do-beco-para-onde-os-dois-e47d6e",
+      "tipo": "pista",
+      "chave": "Depois do beco, para onde os dois correm para se esconder?",
+      "texto": "Depois do beco, para onde os dois correm para se esconder?",
+      "fala": "Depois do beco, para onde os dois correm para se esconder?",
+      "hash": "58ad48b5b7",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "para-a-mata-entre-as-arvores-ver-3509fb",
+      "tipo": "acerto",
+      "chave": "Para a mata! Entre as árvores verdes, os guardas não alcançam!",
+      "texto": "Para a mata! Entre as árvores verdes, os guardas não alcançam!",
+      "fala": "Para a mata! Entre as árvores verdes, os guardas não alcançam!",
+      "hash": "11f2a69c4b",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "mala-caua-e-grilo-nao-cabem-numa-7b4e45",
+      "tipo": "dica",
+      "chave": "Mala? Cauã e Grilo não cabem numa mala! Olhe o final: ma... ta termina com tá, de tatu!",
+      "texto": "Mala? Cauã e Grilo não cabem numa mala! Olhe o final: ma... ta termina com tá, de tatu!",
+      "fala": "Mala? Cauã e Grilo não cabem numa mala! Olhe o final: ma... ta termina com tá, de tatu!",
+      "hash": "ea37b351a6",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "mapa-mapa-e-de-papel-nao-da-para-dadf0c",
+      "tipo": "dica",
+      "chave": "Mapa? Mapa é de papel, não dá para correr dentro dele! Procure ma... ta, com tê!",
+      "texto": "Mapa? Mapa é de papel, não dá para correr dentro dele! Procure ma... ta, com tê!",
+      "fala": "Mapa? Mapa é de papel, não dá para correr dentro dele! Procure ma... ta, com tê!",
+      "hash": "27f75150e8",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "onde-ficam-marcadas-as-pegadas-d-358766",
+      "tipo": "pista",
+      "chave": "Onde ficam marcadas as pegadas deles na trilha?",
+      "texto": "Onde ficam marcadas as pegadas deles na trilha?",
+      "fala": "Onde ficam marcadas as pegadas deles na trilha?",
+      "hash": "4ec0ead6a1",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "na-lama-os-dois-chegaram-ao-gran-8aad20",
+      "tipo": "acerto",
+      "chave": "Na lama! Os dois chegaram ao Grande Carvalho, mas deixaram pegadas na lama!",
+      "texto": "Na lama! Os dois chegaram ao Grande Carvalho, mas deixaram pegadas na lama!",
+      "fala": "Na lama! Os dois chegaram ao Grande Carvalho, mas deixaram pegadas na lama!",
+      "hash": "c8f29cf18c",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "lata-pegada-nao-afunda-numa-lata-f525a8",
+      "tipo": "dica",
+      "chave": "Lata? Pegada não afunda numa lata! Olhe a segunda parte: la... ma tem eme!",
+      "texto": "Lata? Pegada não afunda numa lata! Olhe a segunda parte: la... ma tem eme!",
+      "fala": "Lata? Pegada não afunda numa lata! Olhe a segunda parte: la... ma tem eme!",
+      "hash": "07cb2fbec2",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "cama-nao-tem-cama-no-meio-da-tri-34557f",
+      "tipo": "dica",
+      "chave": "Cama? Não tem cama no meio da trilha! Começa com ele: la... ma!",
+      "texto": "Cama? Não tem cama no meio da trilha! Começa com ele: la... ma!",
+      "fala": "Cama? Não tem cama no meio da trilha! Começa com ele: la... ma!",
+      "hash": "341ac3bc44",
+      "paginas": [
+        14
+      ]
+    },
+    {
+      "id": "monte-a-frase-que-mostra-como-ma-21117a",
+      "tipo": "comando",
+      "chave": "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.",
+      "texto": "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.",
+      "fala": "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.",
+      "hash": "0f973a793b",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "mariana-0dcc3c",
+      "tipo": "cartao",
+      "chave": "mariana",
+      "texto": "mariana",
+      "fala": "mariana",
+      "hash": "338bc3c847",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "foge-3f7851",
+      "tipo": "cartao",
+      "chave": "foge",
+      "texto": "foge",
+      "fala": "foge",
+      "hash": "0adc34bf44",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "pelo-58a250",
+      "tipo": "cartao",
+      "chave": "pelo",
+      "texto": "pelo",
+      "fala": "pelo",
+      "hash": "58bdf19468",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "riacho-b4bbc7",
+      "tipo": "cartao",
+      "chave": "riacho",
+      "texto": "riacho",
+      "fala": "riacho",
+      "hash": "e0a446c190",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "quem-e-que-foge-com-as-provas-co-f47bdb",
+      "tipo": "dica",
+      "chave": "Quem é que foge com as provas? Comece pelo nome dela!",
+      "texto": "Quem é que foge com as provas? Comece pelo nome dela!",
+      "fala": "Quem é que foge com as provas? Comece pelo nome dela!",
+      "hash": "0a7bb6a378",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "pela-trilha-ai-nao-na-trilha-fic-d89068",
+      "tipo": "dica",
+      "chave": "Pela trilha? Ai, não! Na trilha ficam as pegadas e Gisberto encontra Mariana! Qual lugar tem água para apagar o rastro?",
+      "texto": "Pela trilha? Ai, não! Na trilha ficam as pegadas e Gisberto encontra Mariana! Qual lugar tem água para apagar o rastro?",
+      "fala": "Pela trilha? Ai, não! Na trilha ficam as pegadas e Gisberto encontra Mariana! Qual lugar tem água para apagar o rastro?",
+      "hash": "a96def66f8",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "quase-antes-de-riacho-falta-a-pa-7d17be",
+      "tipo": "dica",
+      "chave": "Quase! Antes de riacho, falta a palavrinha que liga: Mariana foge... pelo... riacho!",
+      "texto": "Quase! Antes de riacho, falta a palavrinha que liga: Mariana foge... pelo... riacho!",
+      "fala": "Quase! Antes de riacho, falta a palavrinha que liga: Mariana foge... pelo... riacho!",
+      "hash": "6c9c09a006",
+      "paginas": [
+        16
+      ]
+    },
+    {
+      "id": "pelo-vem-antes-do-lugar-leia-o-q-0a6637",
+      "tipo": "dica",
+      "chave": "Pelo vem antes do lugar! Leia o que já montamos e veja o que falta.",
+      "texto": "Pelo vem antes do lugar! Leia o que já montamos e veja o que falta.",
+      "fala": "Pelo vem antes do lugar! Leia o que já montamos e veja o que falta.",
+      "hash": "fd42db819e",
+      "paginas": [
+        16
+      ]
+    }
+  ]
+}

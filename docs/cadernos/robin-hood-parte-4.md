@@ -1,6 +1,6 @@
-# Caderno — Robin Hood, Parte 4: A Canção de Cauã *(título provisório)*
+# Caderno — Robin Hood, Parte 4: A Canção de Cauã
 
-Arquivo: `robin-hood/parte-4.html` (ainda não existe) · Trecho de referência: Howard Pyle (1883), caps. 11, 14–15, 19–20 · *A Gest of Robyn Hode*, fyttes 1–4 · Nossos capítulos: **43 a 59** (Capa + 17 capítulos)
+Arquivo: `robin-hood/parte-4.html` (`rascunho: true`) · Trecho de referência: Howard Pyle (1883), caps. 11, 14–15, 19–20 · *A Gest of Robyn Hode*, fyttes 1–4 · Nossos capítulos: **43 a 59** (Capa + 17 capítulos = 18 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-3.md`](robin-hood-parte-3.md)
 
 | Fase | Situação | Data | Commit/PR | Gasto |
@@ -8,8 +8,10 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Recei
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ aprovada pelo humano (17 capítulos, 43–59, e o mapa das canções §1.2) | 2026-12-05 | — | US$ 0,00 |
 | 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) e letras das canções (`@letrista`) | ✅ aprovadas pelo humano (4 atividades em progressão + 3 letras finais) | 2026-12-05 | — | US$ 0,00 |
 | 2b Ficha musical (`@compositor-arranjador`) | ✅ aprovada pelo humano (Bônus 1, Bônus 2 e *Esperançar* Partes 1 + 2) | 2026-12-05 | — | US$ 0,00 |
-| 2c Produção das canções no `lyria-3.5` / `lyria-3-clip-preview` (`@prompt-lyria`) | ✅ concluída (7 MP3s finais + minutagem JSON + guia em `docs/estudos/LYRIA-CANCOES.md`) | 2026-12-05 | — | US$ 1,68 |
-| 1b Redação dos capítulos (`@escritor-hydrogen` + `@revisor-literario`, Capa + Caps. 43–59) | ⬜ próximo | — | — | US$ 0,00 |
+| 2c Produção das canções no `lyria-3.5` / `lyria-3-clip-preview` (`@prompt-lyria`) | ✅ concluída (7 MP3s finais + minutagem JSON + guia em `docs/estudos/LYRIA-CANCOES.md`) | 2026-12-05 | `24dff99` | US$ 1,68 |
+| 1b Redação dos capítulos (`@escritor-hydrogen` + `@revisor-literario` + `@diversidade-compliance` + auditor adversarial) | ✅ concluída (18 páginas revisadas, 3 *Você sabia?* checados on-line, 51 palavras-chave silabadas) | 2026-12-06 | `feat/robin-hood-parte-4` | US$ 0,00 |
+| 3–4b Ilustrações (35 WebPs Estilo C via API Batch/Standard autorizada) + motor `silabas` + `parte-4.html` + animações + QA Playwright & adversarial | ✅ concluída e entregue na `main` como rascunho (`rascunho: true`) | 2026-12-06 | merge `main` | US$ 2,04 |
+| 5 Leitura do rascunho ilustrado em família + 6 Narração falada em PT-BR | 🛑 próximo (aguardando leitura com o filho e issues; narração fica por último) | — | — | — |
 
 ---
 

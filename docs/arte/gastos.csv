@@ -61,3 +61,11 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-11-29T13:09,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1040,2240,738,0.0686
 2026-11-29T13:11,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1054,2240,873,0.0688
 2026-11-29T13:14,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-3-disfarce.mjs",2,2,1056,2240,870,0.0688
+2026-12-06T02:28,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-4.mjs --ids p1-real,p2-real,p3-real,p5-real,p6-real,p7-real,p13-real,p17-stage-2,p17-stage-3",9,8,6492,8960,3911,0.2763
+2026-12-06T02:33,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-4.mjs --ids p1-real,p17-stage-2,p17-stage-3,p0-real,p4-real,p8-real,p9-real,p10-real,p11-real,p12-real,p14-real,p15-real,p16-real,p17-real",14,14,13694,15680,7030,0.4844
+2026-12-06T02:42,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-4.mjs --ids p1-real,p4-real,p8-real,p10-real,p12-real,p15-real,p17-stage-2,p9-stage-1,p9-stage-2,p9-stage-3,p14-stage-1,p14-stage-2,p14-stage-3,p16-stage-1,p16-stage-2,p16-stage-3,p16-stage-4,p17-stage-1,p17-stage-4",19,19,15486,21280,9742,0.6569
+2026-12-06T02:54,gemini-3.1-flash-image,batch,"--lista tools/arte/robin-hood-parte-4.mjs --ids p4-stage-1,p4-stage-2,p4-stage-3,p10-real,p9-stage-1,p14-stage-2,p16-stage-1,p16-stage-4",8,8,5708,8960,3745,0.2758
+2026-12-06T03:03,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p16-stage-4 --standard",1,1,1290,1120,482,0.0693
+2026-12-06T03:12,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p16-stage-4 --standard",1,1,1252,1120,509,0.0694
+2026-12-06T03:31,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p12-real,p15-real --standard",2,2,2029,2240,1188,0.1390
+2026-12-06T03:41,gemini-3.1-flash-image,standard,"--lista tools/arte/robin-hood-parte-4.mjs --ids p12-real --standard",1,1,595,1120,510,0.0690
