@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-4036d887af1f';
+const CACHE = 'classicos-vivos-b991fc93ea39';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -33,7 +33,7 @@ const FILES = [
     ],
     [
         "./assets/css/tailwind.css",
-        "fcf9917d"
+        "4706a24c"
     ],
     [
         "./assets/fonts/fredoka-latin-400-normal.woff2",
@@ -89,7 +89,7 @@ const FILES = [
     ],
     [
         "./assets/js/acervo.js",
-        "20d30b80"
+        "4e305d04"
     ],
     [
         "./assets/js/colaboracao.js",
@@ -105,7 +105,7 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "916b816a"
+        "6283199b"
     ],
     [
         "./assets/js/livro.js",
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "e68299c1"
+        "a02325cf"
     ],
     [
         "./assets/js/texto.js",
@@ -1109,7 +1109,7 @@ const FILES = [
     ],
     [
         "./index.html",
-        "1c9a41e2"
+        "e6151b78"
     ],
     [
         "./manifest.webmanifest",
@@ -1761,15 +1761,15 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-4.html",
-        "5011aa30"
+        "9fab0672"
     ],
     [
         "./robin-hood/parte-5.html",
-        "98f46134"
+        "397d41b6"
     ],
     [
         "./sobre.html",
-        "890c1d86"
+        "1d950e07"
     ]
 ];
 

@@ -18,18 +18,6 @@
    ===================================================================== */
 window.ACERVO_PRODUCAO = [
     {
-        id: 'robin-hood-parte-5',
-        obra: 'Robin Hood',
-        parte: 5,
-        titulo: 'Robin Hood — Parte 5: A Força da Canção',
-        nota: 'Rascunho só de texto (ilustrações a caminho), com 3 atividades de alfabetização e a Parte 2 do hino Esperançar no fim.',
-        situacao: 'rascunho',
-        estante: null,
-        emoji: '🏮',
-        cor: 'from-emerald-600 to-teal-800',
-        href: './robin-hood/parte-5.html'
-    },
-    {
         id: 'viagem-ao-centro-da-terra',
         obra: 'Viagem ao Centro da Terra',
         parte: 1,

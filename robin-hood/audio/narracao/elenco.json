@@ -1,7 +1,7 @@
 {
   "codigoVoz": "pt-BR",
   "amostra": "Olá! Eu vou ler esta história com você. Vire a página quando quiser!",
-  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Rainha Leonor, Xervedo, Nortigão, Vila do Moinho, Vila do Rio, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde, Mestre Bento, Mestra Marta, Mestra Helena, Reinaldo da Folha, Cauã, Dona Rosa do Prado, Barão, Gisberto, Paulo Freire, esperançar, alaúde",
+  "nomes": "Robin Hood, Lady Mariana, João Pequeno, Grilo, Mestre Tomé, Clara Escarlate, Xerife de Nortigão, Rei Ricardo, Rainha Leonor, Xervedo, Nortigão, Vila do Moinho, Vila do Rio, Grande Carvalho, Riacho Fundo, Torre Velha, Bando Verde, Mestre Bento, Mestra Marta, Mestra Helena, Reinaldo da Folha, Cauã, Dona Rosa do Prado, Barão, Gisberto, Paulo Freire, esperançar, alaúde, Davi, Dona Nina, Seu Juca, Bastião, Dona Celeste, Seu Dito, Tonho, Lu, Dona Filó, Tainá",
   "elenco": {
     "NARRADORA": {
       "voz": "pt-br-storyteller-9",
@@ -113,6 +113,42 @@
     "RAPAZ": {
       "voz": "pt-br-commercial-6",
       "estilo": "cheerful young villager laughing and joking in the square, playful and bright"
+    },
+    "DONA_NINA": {
+      "voz": "pt-br-training-8",
+      "estilo": "warm, gentle yet firm village mother in her fifties speaking quietly and honestly with love to her son"
+    },
+    "DAVI": {
+      "voz": "pt-br-tutor-2",
+      "estilo": "young castle gate guard speaking defensively at first, flustered and earnest"
+    },
+    "MESTRA_HELENA": {
+      "voz": "pt-br-storyteller-7",
+      "estilo": "dignified, crisp and trustworthy older goldsmith in her sixties, clear and assured"
+    },
+    "GUARDAS_FITA": {
+      "voz": "pt-br-advisor-11",
+      "estilo": "sheepish, good-natured young guards chuckling awkwardly and speaking earnestly to make amends"
+    },
+    "SEU_JUCA": {
+      "voz": "pt-br-concierge-3",
+      "estilo": "cheerful, resonant older basket-weaver with a warm chuckle and calm courage"
+    },
+    "BASTIAO": {
+      "voz": "pt-br-concierge-9",
+      "estilo": "friendly, warm-hearted prison guard sharing lively news cheerfully"
+    },
+    "DONA_CELESTE": {
+      "voz": "pt-br-storyteller-1",
+      "estilo": "firm, sharp-witted head palace cook in her sixties, calm, confident and quietly amused"
+    },
+    "TAINA": {
+      "voz": "pt-br-storyteller-3",
+      "estilo": "serious, fair-minded young Indigenous guard speaking clearly and respectfully with quiet conviction"
+    },
+    "MAE_PRACA": {
+      "voz": "pt-br-assistant-6",
+      "estilo": "warm, loving mother in the town square speaking gently and firmly to a young guard"
     }
   }
 }

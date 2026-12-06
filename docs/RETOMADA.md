@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 5 completa em rascunho ilustrado, musical e animado na main)
+# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 5 narrada em PT-BR e publicada na estante principal)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,11 @@
 
 ## 1. Estado atual
 
+- **2026-12-06 (noite, publicação P5)**: **Robin Hood — Parte 5 (*A Força da Canção*) narrada em português e publicada na estante principal (`index.html` → Partes 1 a 5 · Disponíveis)**:
+  - **Narração PT-BR completa** (`gemini-3.8-flash-tts` Flex, API autorizada): 9 novas vozes de contraste adicionadas em `robin-hood/audio/narracao/elenco.json` (Dona Nina, Davi, Mestra Helena, Guardas da Fita, Seu Juca, Bastião, Dona Celeste, Tainá, Mãe da Praça; reaproveitando todo o elenco fixo da P1–P4), 45 frases de personagem validadas 100% em `parte-5/roteiro.json`, **13/13 páginas inteiras**, **37/37 palavras-chave**, **49/49 falas de atividade**, `minutagem.json` palavra a palavra (98%–100% ouvidas), **0 rajadas** e **13/13 fins inteiros** ([`narracao/qa-robin-hood-parte-5.md`](narracao/qa-robin-hood-parte-5.md)). **Gasto de narração**: **US$ 0,2053** (`docs/narracao/gastos.csv`).
+  - **Estante e offline**: removido `rascunho: true` de `robin-hood/parte-5.html`, liberada capa fixa da Parte 5 em `index.html` (e cadeado na Parte 6), ponte da Parte 4 → Parte 5, descrição em `sobre.html` e `assets/js/i18n-site.js` (pt/en/fr/es), removida de `assets/js/acervo.js`, `robin-hood/audio/vozes.js` atualizado (`partes: [1,2,3,4,5]`, `minutagem: [2,3,4,5]`) e pacote offline `rh-5` com as 2 canções gerado pelo `npm run build`.
+  - **Gasto acumulado total da Parte 5**: **US$ 2,32** (`US$ 0,40` Lyria + `US$ 1,71` arte + `US$ 0,21` narração). Ainda só em português (traduções en/fr/es ficam para depois).
+  - 🛑 **Próximo passo**: **Robin Hood — Parte 6 (*O Hóspede Encapuzado e as Novas Leis*)** — fechar a escaleta da P6 com o humano!
 - **2026-12-06 (final da tarde, Swarm Antigravity)**: **Robin Hood — Parte 5 (*A Força da Canção*) completa em rascunho ilustrado, musical e animado na `main`** (`robin-hood/parte-5.html`, `rascunho: true`, listada em `sobre.html` → Rascunhos):
   - **Revisões do autor (`#101–#106`)**: todas as 6 issues atendidas e fechadas (Cap. 62 sem comando no texto; Cap. 64 reescrito pelo `@revisor-literario` em 5 parágrafos sobre responsabilidade diante de ordens injustas; Cap. 65 explicando testemunhas; Cap. 66 com o blues improvisado + Bastião acompanhando no violão; Cap. 67 retirando a culpa do mordomo e mostrando perda de apoio/moral do Xerife + ajuste no Cap. 68; Cap. 70 trocando "sem armas" por "ninguém ia querendo violência, mas apenas serem ouvidos e respeitados").
   - **Faixa bônus *O Blues da Gaita* (Cap. 66, Tomada 3 escolhida pelo autor e filho)** + **Parte 2 de *Esperançar* (Cap. 71)**: ambas integradas com `extraAbaixo` (botão e sing-along 100% fora da gravura, minutagem conferida no Whisper local GPU). Gasto Lyria: **US$ 0,40** (5 tomadas `lyria-3.5` em `docs/narracao/gastos.csv`).
