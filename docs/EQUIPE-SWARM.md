@@ -149,6 +149,29 @@ Quando houver outro agente trabalhando na `main`:
 
 ## 5. Prompt pronto para abrir uma nova conversa com `/swarm`
 
+### 5.1 Robin Hood — Parte 5: continuar depois do texto (feito pelo coordenador Claude em 2026-12-06)
+
+O texto da P5 (Capa + Caps. 60–71), as atividades 1–3 e o tocador da Parte 2 de *Esperançar* já estão na `main` como **rascunho só de texto** (`robin-hood/parte-5.html`). O Swarm do Antigravity segue com a arte, a animação, a atividade nova e a narração. Copie e cole (ajustando a última linha para autorizar a API, se for o caso):
+
+```text
+/swarm Vamos continuar Robin Hood — Parte 5 (A Força da Canção). O texto, as atividades 1–3 e o tocador do hino já estão na main como rascunho só de texto (robin-hood/parte-5.html), feitos por um Swarm reduzido no Claude.
+
+Antes de criar qualquer agente, leia:
+1. docs/RETOMADA.md
+2. docs/EQUIPE-SWARM.md (escalação e matriz de contexto limpo)
+3. docs/PLANO-ROBIN-HOOD.md, docs/receitas/ROBIN-HOOD.md e docs/DIRETRIZES_ROBIN_HOOD.md (§6 e §11, arte Estilo C)
+4. docs/cadernos/robin-hood-parte-5.md, sobretudo §1.4 (elenco e fichas visuais), §1.7 (pedidos para a arte, por página) e §2 (pendências), e o anexo docs/cadernos/robin-hood-parte-5-atividades.md (etapas das gravuras das atividades e a especificação do tipo novo `separar`, §4 e §5)
+5. O texto da P5 em docs/traducao/fonte-robin-hood-parte-5.json (não reescreva o texto sem o meu ok; ajustes pequenos para casar com a arte, sim, registrados no caderno)
+
+Trabalhe em branch própria (feat/robin-hood-parte-5), uma coisa por vez, e não mexa na Parte 4.
+
+Ordem: (1) @ilustrador-hydrogen: pedidos de arte das 13 páginas + etapas das atividades (caderno §1.7 e anexo), com a cela do Cap. 59 corrigida antes de reaproveitar; @diversidade-compliance confere prompts e imagens; (2) @diretor-animacao: mapa ficando verde no Cap. 63 e o palco sincronizado do Cap. 71 com esperancar-p5.mp3 (como o Cap. 59 da P4; versos no RH5 da página), hotspots das palavras-chave; (3) engenharia: tipo `separar` no motor e a atividade 4 do Cap. 70 (e, se quiser, o campo `inicio` da atividade 1 e as figuras recortadas da atividade 2); (4) QA Playwright nos dois tamanhos e entrega na main ainda como rascunho, para a leitura em família; (5) só depois, narração PT-BR.
+
+Nenhuma chamada à API paga sem minha autorização.
+```
+
+### 5.2 Modelo usado na Parte 4 (referência)
+
 Copie e cole ao abrir a nova sessão (ajustando apenas a última linha se quiser autorizar API ou mudar o foco):
 
 ```text

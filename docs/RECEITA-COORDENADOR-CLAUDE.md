@@ -91,3 +91,7 @@ Diga só o que avaliar, contra qual checklist e em que formato devolver. Não co
 > Coordenador Claude: leia docs/RECEITA-COORDENADOR-CLAUDE.md e siga o método para a fase N da Parte M de <obra> (caderno docs/cadernos/<obra>-parte-M.md). [Autorizo a API paga do Gemini para as ilustrações da Parte M, até US$ X.]
 
 Ao terminar: build, testes, caderno, `RETOMADA.md`, entrega na `main` (`AGENTS.md` §6) e um resumo com o que mudou, o que espera o humano 🛑 e quanto foi gasto.
+
+## 8. Diário (lições de uso real)
+
+- **2026-12-06, Robin Hood P5 (texto e atividades, em paralelo ao Antigravity)**: funcionou bem dividir a parte em **3 blocos escritos em paralelo** (um escritor Sonnet por bloco, todos com a mesma **direção por capítulo** fixando nomes, continuidade e o que acontece em cada parágrafo), depois um lapidador Opus por bloco. Com o humano sem tempo, um **crítico adversarial Opus no papel do autor** (instruído a ler antes as Issues `revisao-autor` para imitar o rigor dele) substituiu as paradas por bloco e achou bloqueios reais de continuidade (o juiz "foi tudo justo" contra a barreira da P2; uma prisão "sem prova" que o próprio preso desmentia). Os pedidos das atividades (palavras que o texto precisa trazer, e as que **não pode** trazer para não entregar a resposta) entram na direção antes da redação. Quando a cota acabou, o coordenador parou os subagentes, salvou o trabalho na branch e agendou a retomada com `send_later` no horário pedido. Legendas das cenas **sem dois-pontos** (o motor mostra só o que vem depois deles).

@@ -1,0 +1,467 @@
+{
+  "obra": "Robin Hood",
+  "autor": "Howard Pyle e lendas tradicionais",
+  "parte": 5,
+  "traducao": "robin-hood/traducoes/parte-5.<idioma>.js",
+  "paginas": [
+    {
+      "indice": 0,
+      "hash": "092f90d886",
+      "capa": true,
+      "titulo": "Parte 5: A Força da Canção",
+      "texto": "Nesta parte, Lady Mariana está sozinha no meio da noite, com muita {{CORAGEM|CO • RA • GEM|💪}} no peito e a bolsinha de couro na cintura. Na bolsinha vão as três provas. E, atrás dela, vem Gisberto, o rastreador de botas macias, que enxerga até um galhinho quebrado no escuro.\n\nLogo uma {{ALDEIA|AL • DEI • A|🏘️}} chama a outra, e panos verdes brotam nas portas, nas janelas e nos chapéus. Até dentro do palácio, quem acorda antes do rei começa a cantarolar baixinho. E aparece um decreto novo que ninguém, ninguém mesmo, consegue cumprir!\n\nNuma noite escura, a estrada da colina se enche de luzinhas, uma atrás da outra. Cada pessoa leva uma {{LANTERNA|LAN • TER • NA|🏮}} acesa e uma canção na boca. Será que uma canção chega mais longe do que um muro alto?"
+    },
+    {
+      "indice": 1,
+      "hash": "759f9d7811",
+      "capitulo": "🌊 Capítulo 60 • A Outra Margem",
+      "titulo": "Pegadas de Trás para a Frente",
+      "texto": "O dia inteiro, Lady Mariana andou riacho abaixo, pela água rasa, para não deixar rastro. Só quando escureceu, plof, ela subiu na outra margem, pingando da capa até as botas. Onde estariam os sete amigos agora? Apertou a bolsinha bem fechada: as três provas continuavam sequinhas.\n\nEntão o vento trouxe uma cantiga lá de longe. Não era a voz de Cauã. Eram muitas vozes juntas, vindas das aldeias: \"Esperançar, esperançar, não é sentar pra esperar!\" Mariana sorriu no escuro. Ela não estava sozinha.\n\nDo outro lado da água, uma lanterna balançava entre as árvores. Era Gisberto, procurando a trilha. Mariana pensou feito rastreador: ele quer pegadas? Pois vai ganhar pegadas! Andou pelo barro até o brejo, deixando uma {{PEGADA|PE • GA • DA|👣}} atrás da outra. Depois voltou de costas, pisando dentro das mesmas marcas, e saiu pulando de {{PEDRA|PE • DRA|🪨}} em pedra para o lado oposto.\n\nGisberto cruzou o riacho, achou as pegadas fresquinhas e sorriu, frio. Seguiu as marcas sem perder nenhuma. Elas terminavam no brejo, onde só havia lama e um {{SAPO|SA • PO|🐸}} gordo: croac! Gisberto era muito bom no que fazia. Mas, naquela noite, Mariana foi melhor. Ela já ia longe, rumo às terras do rio."
+    },
+    {
+      "indice": 2,
+      "hash": "c0ab3d1adb",
+      "capitulo": "🌾 Capítulo 61 • As Terras do Rio",
+      "titulo": "O Primeiro Pano Verde",
+      "texto": "Ainda era noite quando Mariana chegou à Vila do Rio, onde a roça é de todas as famílias juntas. Toc, toc! Dona Rosa abriu a porta com uma lamparina: — Mariana! Entre, entre! Nossa casa é de vocês, lembra?\n\nNo terreiro, as famílias fizeram uma roda. Mariana mostrou as três {{PROVAS|PRO • VAS|🔎}}: o rascunho do cartaz com carimbo roxo, a carta da barreira e o recibo da Flecha de Ouro. Dona Rosa ergueu o seu recibo, o da dívida paga ao Barão: — Papel assinado salvou nossas terras! E Mariana contou o plano: — O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro!\n\nDona Rosa perguntou à roda quem ia junto. Subiu uma {{MÃO|MÃO|✋}}, depois outra, depois mais outra, até não sobrar nenhuma no colo. Uma lavradora rasgou a ponta de um pano verde, verde feito o bando, e amarrou no braço. Era o primeiro sinal.\n\nLogo cada família tinha um pano verde no braço. Dona Rosa riscou o chão com um graveto: aqui, o rio; ali, o moinho; lá, a feira. O {{GALO|GA • LO|🐓}} nem tinha cantado, e as terras do rio já eram as primeiras a ficar verdes."
+    },
+    {
+      "indice": 3,
+      "hash": "6e0627c2cb",
+      "capitulo": "🍞 Capítulo 62 • Quem Acorda Antes do Rei",
+      "titulo": "Uma Canção Entre as Panelas",
+      "texto": "O palácio acordava antes do sol. Seu Dito, o padeiro, sabia a hora do {{PÃO|PÃO|🍞}} pelo cheiro do forno. Na {{COZINHA|CO • ZI • NHA|🍳}}, Dona Celeste e sua turma mexiam os caldeirões. Tonho dobrava capas em sete pregas, Lu conhecia cada {{CAVALO|CA • VA • LO|🐴}} pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno. Todos vindos das aldeias.\n\nSem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia! Para espantar o sono sem acordar ninguém, a cozinha brincava de guardar cada coisa num lugar que começa com o mesmo som. O café na caneca: ca, ca! Ainda faltava arrumar a banana e o bolo.\n\nSeu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\" Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum. Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.\n\nA Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir. Lá em cima, o rei roncava nas almofadas: rrronc! No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.",
+      "cartoes": {
+        "tipo": "escolha",
+        "itens": [
+          {
+            "id": "cafe",
+            "frase": "O CAFÉ vai na ___!",
+            "opcoes": [
+              {
+                "texto": "XÍCARA",
+                "dica": "Na xícara? Café vai na xícara, sim, mas xícara começa com xi! A brincadeira é o começo igual: ca... fé. Procure o cá!"
+              },
+              {
+                "texto": "CANECA",
+                "certa": true
+              },
+              {
+                "texto": "GAVETA",
+                "dica": "Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!"
+              }
+            ],
+            "pista": "Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?",
+            "fala": "O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!",
+            "emoji": "☕"
+          },
+          {
+            "id": "banana",
+            "frase": "A BANANA vai na ___!",
+            "opcoes": [
+              {
+                "texto": "CESTA",
+                "dica": "Na cesta? Banana fica na cesta, sim, mas cesta começa com cê! Escute o começo: ba... na... na. Procure o bá!"
+              },
+              {
+                "texto": "PATA",
+                "dica": "Na pata? Pata é o pé do pato! E pata começa com pá, de pato. Banana começa com bá, de bola!"
+              },
+              {
+                "texto": "BACIA",
+                "certa": true
+              }
+            ],
+            "pista": "Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?",
+            "fala": "A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!",
+            "emoji": "🍌"
+          },
+          {
+            "id": "bolo",
+            "frase": "O BOLO vai na ___!",
+            "opcoes": [
+              {
+                "texto": "BOCA",
+                "certa": true
+              },
+              {
+                "texto": "MESA",
+                "dica": "Na mesa? O bolo fica na mesa, sim, mas mesa começa com mê! Escute: bo... lo. Procure o bô!"
+              },
+              {
+                "texto": "TOCA",
+                "dica": "Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!"
+              }
+            ],
+            "pista": "E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?",
+            "fala": "O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!",
+            "emoji": "🍰"
+          }
+        ]
+      }
+    },
+    {
+      "indice": 4,
+      "hash": "c2279c32b2",
+      "capitulo": "🗺️ Capítulo 63 • Aldeia Chama Aldeia",
+      "titulo": "O Reino Vai Ficando Verde",
+      "texto": "De manhã cedinho, Mariana, Dona Rosa e os lavradores da Vila do Rio pegaram a estrada. Uns iam de carroça, outros a pé na poeira, e Dona Rosa na mula mansa: poc, poc. Mariana ia de capa comum, com o capuz baixo. Por onde passavam, o povo já cantarolava o refrão, desde a noite em que a canção escapou da cela.\n\nEm cada {{ALDEIA|AL • DEI • A|🏘️}}, Mariana contava o que levava na bolsinha e mostrava de pertinho a quem pedisse. E cada aldeia mandava alguém chamar a seguinte: uma menina na garupa da avó, um moleiro com farinha no bigode, uma feirante de cesto no braço. — Vá chamar a aldeia de lá!\n\nQuem quis amarrou pano verde na porta, na janela, no chapéu e até no cabresto de um burrinho. Quem desenhasse o {{MAPA|MA • PA|🗺️}} do reino naquela semana ia gastar muita tinta {{VERDE|VER • DE|💚}}: aldeia por aldeia, tudo ia ficando verdinho, feito grama depois da chuva.\n\nPor último, chegaram à Vila do Moinho, onde tudo tinha começado. O espantalho do milharal ganhou um pano verde no braço de palha e pareceu sorrir. E a roda do moinho girou, chuá, chuá, chuá, com uma fita verde dançando na ponta."
+    },
+    {
+      "indice": 5,
+      "hash": "b042bb20b2",
+      "capitulo": "🧀 Capítulo 64 • O Guarda do Portão",
+      "titulo": "Um queijo embrulhado e uma verdade inteira",
+      "texto": "Era dia de folga de Davi, o guarda que tinha barrado Mariana no portão. Ele esperava na pracinha ao pé da colina. Lá vinha a mãe dele, Dona Nina, que era gente da vila, e das boas. Trazia a trança grisalha, um xale nos ombros, um {{QUEIJO|QUEI • JO|🧀}} embrulhado e um pano verde no braço.\n\nSentaram num banco de pedra, e ela contou, devagarinho: — Eu estava no torneio, filho. Vi o Xerife mandar fincar a barreira. Vi Robin acertar mesmo assim! E ouvi o Xerife gritar: a flecha do rei! Se era do rei, quem pegou sem avisar foi ele. E você fecha o portão para quem quer contar isso ao rei?\n\nDavi ficou vermelho feito {{TOMATE|TO • MA • TE|🍅}}: — São ordens do Xerife, mãe! Dona Nina não brigou. Pôs o queijo na mão dele, fechou os dedos do filho por cima e disse, mansinha: — Ordem não muda o que meus olhos viram, filho.\n\nÀ noite, Davi voltou a ser {{GUARDA|GUAR • DA|💂}} do portão, de lança na mão. Lá de baixo, da vila, subia o canto: esperançar, esperançar! Davi ficou firme, olhando o portão fechado. Só que, no bolso, os dedos dele apertavam o paninho do queijo da mãe."
+    },
+    {
+      "indice": 6,
+      "hash": "f4a5c46a07",
+      "capitulo": "🔎 Capítulo 65 • As Testemunhas",
+      "titulo": "Um nome depois do outro na lista",
+      "texto": "Mariana pegou papel e pena. Com Dona Rosa, bateu à porta de Mestra Helena, a ourives, que trabalha com ouro. Ela girou a chave do {{COFRE|CO • FRE|🔐}}: créc! Lá dentro, brilhava a Flecha de Ouro. — Fui eu que assinei aquele recibo! Mariana escreveu o primeiro nome da lista.\n\nDepois, por recado de Dona Rosa, vieram os dois guardas da {{FITA|FI • TA|🎀}}, de pano verde escondido no bolso. Riram de si mesmos: — Ficamos enrolados feito pacote de presente! Só faltou o laço! Então baixaram a voz, de orelhas vermelhas: — Fomos nós que carregamos a barreira, por ordem do Xerife. Queremos consertar isso! Mariana anotou mais dois nomes.\n\nPor último, acharam o juiz do torneio: baixinho, de túnica marrom, com o {{TAMBOR|TAM • BOR|🥁}} debaixo do braço. Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio. Eu vi! Mariana anotou o nome dele, com letra redondinha.\n\nCada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto! O juiz bateu o tambor para carimbar a promessa: tum, tum, tum. À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro nomes no papel.",
+      "cartoes": {
+        "tipo": "completar",
+        "ordem": [
+          "cofre",
+          "fita",
+          "tambor"
+        ],
+        "itens": [
+          {
+            "id": "cofre",
+            "palavra": "COFRE",
+            "silabas": "CO • FRE",
+            "falta": "CO",
+            "posicao": 0,
+            "emoji": "🔐",
+            "opcoes": [
+              "CO",
+              "GO",
+              "CA"
+            ],
+            "dicas": {
+              "GO": "Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.",
+              "CA": "Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!"
+            }
+          },
+          {
+            "id": "fita",
+            "palavra": "FITA",
+            "silabas": "FI • TA",
+            "falta": "TA",
+            "posicao": 2,
+            "emoji": "🎀",
+            "opcoes": [
+              "TA",
+              "DA",
+              "LA"
+            ],
+            "dicas": {
+              "DA": "Com DA, fica fida! Fida não existe! Escute de novo: fi... ta... fita! Termina com o som de tatu.",
+              "LA": "Com LA, fica fila! Fila é gente esperando a vez, não enrola guarda nenhum! Escute de novo: fi... ta... fita!"
+            }
+          },
+          {
+            "id": "tambor",
+            "palavra": "TAMBOR",
+            "silabas": "TAM • BOR",
+            "falta": "TAM",
+            "posicao": 0,
+            "emoji": "🥁",
+            "opcoes": [
+              "TAM",
+              "DAM",
+              "TA"
+            ],
+            "dicas": {
+              "DAM": "Com DAM, fica dambor! Dambor não existe! Escute de novo: tam... bor... tambor! Começa com o som de tatu.",
+              "TA": "Com TA, fica tabor! Faltou o som que sai pelo nariz: taaam! Escute: tam... bor... tambor!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "indice": 7,
+      "hash": "8882bfa660",
+      "capitulo": "🎶 Capítulo 66 • O Preso da Gaita",
+      "titulo": "Na cela, o medo não cresce",
+      "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda da cadeia, com o café numa bandeja. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando trocou um sorriso. Robin piscou para Grilo: era Mariana, só podia ser! Cauã cantarolou baixinho, e Seu Juca foi atrás com a gaita."
+    },
+    {
+      "indice": 8,
+      "hash": "3a0b8e0b04",
+      "capitulo": "🧂 Capítulo 67 • A Verdade Corre Pelos Corredores",
+      "titulo": "Sal no café e cartazes de cabeça para baixo",
+      "texto": "O refrão corria pelos corredores do palácio, da cozinha à lavanderia, do estábulo à sala dos guardas. O mordomo do Xerife andava magoado: levou a culpa da gaveta vazia e da despensa raspada. Cochichou para Dona Celeste: — O próprio Xerife me contou! Ele pegou a flecha do rei escondido e perdeu, mesmo com a barreira!\n\nDaí em diante, o Xerife passou a receber recados do jeito do povo. De manhã, o {{CAFÉ|CA • FÉ|☕}} dele chegou com sal no lugar do açúcar. Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara! O café do rei e da Rainha chegou normal, docinho. Depois, a {{CAPA|CA • PA|🧥}} roxa voltou da lavanderia com cheirinho de cavalo molhado.\n\nNa rua, cada {{CARTAZ|CAR • TAZ|🪧}} de Procura-se Mariana apareceu pregado de cabeça para baixo. A ronda marchava tão devagar que um caracol passou na frente!\n\nO Xerife ficou roxo feito a capa: — Quem foi que fez isso? Ninguém mentiu. Uns deram de ombros, outros cantarolaram. Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova? O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!",
+      "cartoes": {
+        "tipo": "ordem",
+        "ordem": [
+          "cafe",
+          "capa",
+          "cartaz"
+        ],
+        "itens": [
+          {
+            "id": "capa",
+            "palavra": "CAPA",
+            "emoji": "🧥",
+            "dica": "Essa é ca... pa, capa! Leia até o fim. A capa vem depois: logo cedinho, o Xerife toma o... ca... fé!"
+          },
+          {
+            "id": "coroa",
+            "palavra": "COROA",
+            "emoji": "👑",
+            "dica": "Coroa? A coroa é do rei, e com o rei e a Rainha ninguém brinca! As trapalhadas são só com o Xerife."
+          },
+          {
+            "id": "cafe",
+            "palavra": "CAFÉ",
+            "emoji": "☕"
+          },
+          {
+            "id": "cartaz",
+            "palavra": "CARTAZ",
+            "emoji": "🙃",
+            "dica": "Car... taz! Os cartazes ficam lá fora, na praça. O Xerife só sai depois de tomar o café e vestir a capa!"
+          }
+        ]
+      }
+    },
+    {
+      "indice": 9,
+      "hash": "2b65b4022f",
+      "capitulo": "👂 Capítulo 68 • A Rainha Escuta",
+      "titulo": "Papel na mão, dúvida que vira certeza",
+      "texto": "A Rainha Leonor tinha um costume que o rei não tinha: ela sabia {{OUVIR|OU • VIR|👂}}. Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic. Na cozinha, ouviu o próprio mordomo, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.\n\nDepois veio Tainá, a guarda séria e justa. Tirou do bolso um papel dobradinho: o {{RECIBO|RE • CI • BO|🧾}} do imposto do pai, que planta na roça. — Majestade, o imposto do meu pai é dobrado. Está escrito aqui! A Rainha leu uma vez, leu outra vez, devagarinho. Não era conversa de feira: era papel assinado e gente que ouviu. A dúvida grande virou certeza: o Xerife andava enganando o rei.\n\nA Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo. — Ricardo, preciso falar do Xerife! O rei nem levantou os olhos: — Depois da festa, querida. Os bolinhos, como sempre, ganharam.\n\nEntão a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando."
+    },
+    {
+      "indice": 10,
+      "hash": "df2d367664",
+      "capitulo": "📜 Capítulo 69 • O Decreto que Ninguém Cumpre",
+      "titulo": "Plac! Um carimbo sem tinta",
+      "texto": "O Xerife via verde por toda parte: no chapéu do carroceiro, na janela da padaria, até na corda do varal! Correu ao salão, onde o rei cochilava nas almofadas. — Majestade, assine este novo decreto! Proibido cantar Esperançar! Proibido pano verde! O rei rabiscou o nome sem nem abrir direito os olhos.\n\nCom tanta pressa, o Xerife esqueceu de molhar o {{CARIMBO|CA • RIM • BO|🔏}} na tinta. Bateu com força: plac! E nada. No papel, nem um pinguinho de roxo. O lugar do carimbo ficou branquinho, branquinho, feito lençol lavado.\n\nMesmo assim, o {{PREGOEIRO|PRE • GO • EI • RO|📢}}, que lê os avisos do reino em voz alta, subiu no caixote da praça. Leu tão baixinho, tão baixinho, que nem o pombo do telhado escutou. Depois, o Xerife mandou os guardas prenderem quem cantasse. Na praça, encontraram as próprias mães e avós cantando! Pararam, de boca aberta.\n\n— Filho, cantar não é crime — disse uma delas, ajeitando o capacete dele. Ninguém prendeu ninguém. Na feira, o {{DECRETO|DE • CRE • TO|📜}} sem carimbo virou piada: um feirante dobrou o papel em forma de chapéu e pôs na cabeça do seu burrinho. E a praça inteira cantou mais alto, rindo de orelha a orelha."
+    },
+    {
+      "indice": 11,
+      "hash": "fdf0472134",
+      "capitulo": "🏮 Capítulo 70 • Lanternas na Estrada",
+      "titulo": "Um rio de luzes rumo à colina",
+      "texto": "À noite, o povo das aldeias se juntou na estrada, cada um com sua {{LANTERNA|LAN • TER • NA|🏮}} e um pano verde no braço. Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz do torneio e os dois guardas da fita. Atrás vinham famílias inteiras: avós de bengala, mães, pais, crianças no colo e nos ombros.\n\nA fila de luzinhas serpenteava pela estrada feito um rio de vaga-lumes, rumo à colina do palácio. Ninguém levava arma: só lanternas e cestos de pão quentinho. As {{CRIANÇAS|CRI • AN • ÇAS|🧒}} carregavam duas faixas com versos do refrão, pintadas tão às pressas que as letras saíram grudadas!\n\nA estrada passava ao pé da colina da cadeia. Pela janelinha da cela, o bando viu as luzinhas lá embaixo. — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno. Robin apertou a grade, de olhos brilhando. Cauã, sem o alaúde, sorriu de coração cheio: a canção tinha virado estrada!\n\nDo lado de fora da cadeia, o guarda Bastião reconheceu a própria {{FAMÍLIA|FA • MÍ • LIA|👨‍👩‍👧‍👦}} na multidão: a mulher e os dois filhos, de lanterna no alto. Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!"
+    },
+    {
+      "indice": 12,
+      "hash": "2fd7e43cac",
+      "capitulo": "🌅 Capítulo 71 • Esperançar: o Portão",
+      "titulo": "Quando o sol chega à colina",
+      "texto": "No fim da madrugada, Mariana e Dona Rosa pararam diante do mesmo {{PORTÃO|POR • TÃO|🚪}} de ferro, grande e frio. Os mesmos dois guardas cruzaram as lanças: clanc! Um deles era Davi, aquele que tinha dito: \"O rei não recebe gente da vila!\" Mas desta vez ninguém estava sozinho.\n\nAtrás delas, a {{MULTIDÃO|MUL • TI • DÃO|👥}} enchia a colina: feirantes, lavradores, testemunhas, avós e crianças sonolentas, de lanternas na mão. Nos muros, os guardas reconheciam mães, irmãos e vizinhos. Davi viu Dona Nina, de pano verde no braço, e ela piscou para ele. As lanças foram ficando de pé, uma a uma.\n\nEntão alguém começou a cantarolar o refrão, de boca fechada. Depois outro, e mais outro, até o som subir pelos muros feito trepadeira. Da janela alta, a Rainha escutava, de olhos brilhando. Lá dentro, o rei acordou com o canto, e o bolinho de mel caiu da mão dele: pof!\n\nLá no fundo, o céu começou a clarear. Ninguém empurrou nem gritou: o povo ficou firme, de mãos dadas, esperando o {{SOL|SOL|☀️}}. O portão continuava fechado... por enquanto. Então o juiz ergueu o tambor: tum, tum, tum, tum! E a colina inteira começou a cantar."
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌟 A Força da Canção",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "À noite, Lady Mariana sai molhada do Riacho Fundo na outra margem e pisa de pedra em pedra enquanto, ao longe, a lanterna de Gisberto procura a trilha",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌊 Pegadas para o Lado Errado",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Na Vila do Rio, de madrugada, Dona Rosa e as famílias lavradoras fazem uma roda perto do fogão enquanto Mariana mostra as três provas e uma lavradora amarra um pano verde no braço",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 O Primeiro Pano Verde",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.",
+      "onde": [
+        "página 3: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍞 Quem Acorda Antes do Rei",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "☕ Brincadeira do começo igual:",
+      "onde": [
+        "página 3: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🗺️ Aldeia Chama Aldeia",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Na pracinha ao pé da colina, o guarda Davi, de folga, recebe a visita da mãe, Dona Nina, que traz um queijo e um pano verde amarrado no braço",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧀 O Guarda do Portão e Sua Mãe",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.",
+      "onde": [
+        "página 6: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📝 Quem Viu de Perto Vai Contar",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📝 A lista das testemunhas:",
+      "onde": [
+        "página 6: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "Na cela de pedra, o bando escuta Seu Juca tocar a gaita enquanto o guarda Bastião traz o café e conta dos panos verdes lá fora",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎶 O Preso da Gaita",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!",
+      "onde": [
+        "página 8: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "😤 Uma Manhã Muito Estranha para o Xerife",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "A manhã do Xerife, na ordem:",
+      "onde": [
+        "página 8: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "A Rainha Leonor escuta a criada, a cozinheira e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👂 A Rainha Escuta",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "O Xerife bate o carimbo num decreto que sai em branco enquanto, na praça, o pregoeiro lê baixinho e o povo canta",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📜 O Decreto que Ninguém Cumpre",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas pintadas, e da janelinha da cela o bando vê as luzes passando",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏮 Lanternas na Estrada",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ao amanhecer, Mariana diante do portão do palácio com a multidão plural enchendo a colina atrás dela, lanternas e panos verdes, enquanto a Rainha olha da janela",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌅 O Povo Diante do Portão",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🌟 O sol nasceu sobre a colina e a canção do povo já passou por cima dos muros, mas o portão do palácio continua fechado! O que o Rei Ricardo vai fazer quando escutar de verdade? Descubra na Parte 6!",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "Parte 6 (em breve)",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}
