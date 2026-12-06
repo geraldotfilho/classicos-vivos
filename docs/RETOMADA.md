@@ -10,6 +10,14 @@
 
 ## 1. Estado atual
 
+- **2026-12-06 (manhã)**: **Robin Hood — Parte 4: revisões do autor `#90` a `#99` resolvidas e entregues na `main` (`rascunho: true`)**:
+  - **`#92` (Dona Rosa do Prado + grande cheia do rio)**: substituído o cavaleiro branco paternalista por **Dona Rosa do Prado**, lavradora negra/parda representante das famílias da Vila do Rio, e trocada a chuva de granizo por uma **grande cheia do rio** (Caps. 49–51 e Capa + 6 gravuras refeitas: `p7-real`, `p8-real`, `p9-real`, `p9-stage-1..3`).
+  - **`#91` (estrada à margem da floresta)**: removida a árvore do Grande Carvalho de `p6-real` e `p7-real` (Caps. 48–49) para preservar o segredo do esconderijo.
+  - **`#90`, `#93`, `#94`, `#97`, `#99` (textos)**: injustiça explícita do empréstimo do Barão (Cap. 47), Xerife como convidado do Barão (Cap. 51), convite comunitário de Dona Rosa oferecendo as terras e casas da Vila do Rio (Cap. 51), fala corrigida do Xerife sobre o Bando Verde tentar ajudar Cauã (Cap. 55) e retirada da piada de Grilo (Cap. 58).
+  - **`#95` e `#96` (música e sing-along)**: controles e letra movidos **para fora da gravura** em todas as 5 páginas musicais (`cena.extraAbaixo` no motor `livro.js`), e letra/minutagem de Bônus 1, Bônus 2, Rainha e Censura extraídas palavra por palavra no Whisper local.
+  - **`#98` (`p16-stage-1`)**: João Pequeno refeito forte/corpulento atrás da árvore esbarrando nos guardas enquanto Mariana dispara para o riacho em primeiro plano.
+  - **Gasto adicional de arte (API autorizada)**: **US$ 0,485** (8 imagens finais em Batch + ajustes cirúrgicos em `p9-stage-3`; registrado em `docs/arte/gastos.csv`). Issues `#90`–`#99` fechadas no GitHub.
+  - 🛑 **Próximo passo**: conferir as revisões no tablet em família; aprovado o rascunho, gravar a narração falada em PT-BR e publicar na estante.
 - **2026-12-06 (madrugada, Swarm autônomo)**: **Robin Hood — Parte 4 (*A Canção de Cauã*) concluída e entregue na `main` como rascunho (`robin-hood/parte-4.html`, `rascunho: true`, listada em `assets/js/acervo.js` / `sobre.html`)**:
   - **18 páginas (Capa + Caps. 43–59)** com textos revisados pelo humano até o Cap. 55 e auditados por `@revisor-literario`, `@diversidade-compliance` e subagente adversarial de texto (51 palavras-chave silabadas, 54 hotspots táteis, 3 caixas *Você sabia?* checadas on-line em `docs/pesquisa/ROBIN-HOOD.md`: menestréis, Paulo Freire / *esperançar*, alarme de revoada das aves).
   - **4 atividades de alfabetização** progressivas, incluindo o **novo tipo `silabas`** no motor (`assets/js/texto.js`, `assets/js/livro.js`, `assets/css/livro.css`): Cap. 46 (`escolha` rima), Cap. 51 (`silabas`: `CON•TA`, `PA•GA`, `RE•CI•BO`), Cap. 56 (`escolha` pares mínimos: `BECO`, `MATA`, `LAMA`), Cap. 58 (`ordem` frase + distratora `TRILHA`: `MARIANA FOGE PELO RIACHO`).
