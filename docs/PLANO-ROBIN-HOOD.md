@@ -66,7 +66,10 @@ A prisão do bando (antigo marco 1) **já foi contada no Cap. 59 da P4** (o pres
 | 4 | **O julgamento das provas**: carta, rascunho, recibo, a Flecha de Ouro no cofre de Mestra Helena e as testemunhas mostram a disputa justa e o verdadeiro culpado | Arco da Flecha do Rei (§3.1) | ✅ |
 | 5 | **O Xerife perde o cargo** (o ponto frágil plantado na P3, Cap. 36), sem violência | Adaptação | ✅ |
 | 6 | **As novas leis**: imposto justo (quem tem muito contribui mais, o Barão também) e um **corpo independente de peritos das provas** que não obedece ao Xerife | Final institucional | ✅ |
-| 7 | **Festa sob o Grande Carvalho**: Grilo, o investigador desde a P2, e Mestre Tomé, preso sem prova na P1, fecham os seus arcos | Pyle 22 substituído | ✅ final sereno e alegre |
+| 6b | **O reino que cuida e a casa do povo** (decisão de 2026-12-08): o imposto justo volta ao povo em serviços (o começo de um estado social: escola, casa de cura, água limpa, celeiro comum) e nasce um **parlamento** de representantes eleitos pelas aldeias, que faz as leis; **até o rei tem de cumprir** | Final institucional | ✅ |
+| 7 | **A grande festa popular no palácio, agora aberto ao povo** (a festa que o rei tanto queria; decisão de 2026-12-08, no lugar da festa sob o Grande Carvalho, que fica preservado: Issue #91): Grilo, o investigador desde a P2, e Mestre Tomé, preso sem prova na P1, fecham os seus arcos | Pyle 22 substituído | ✅ final sereno e alegre |
+
+**Escaleta da P6**: primeiro rascunho no [caderno da P6](cadernos/robin-hood-parte-6.md) (2026-12-08, 14 capítulos, 72–85; §5.1 item 16).
 
 ### 2.4 O que ficou de fora (e por quê)
 
@@ -157,6 +160,7 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 14. **Escaleta da P4 aprovada (2026-12-05)**, com 17 capítulos (43–59) e o mapa das canções (§4.1): bônus 1 das origens do bando (Cap. 45); bônus 2 zombeteira da Flecha de Ouro (Cap. 52), cantarolada pela Rainha (Cap. 53) e **proibida por decreto** (Cap. 54, **a censura**: o Xerife pede ao rei que cace o cantor); *Esperançar* rascunhada no papel (Cap. 46) e ouvida só no Cap. 59; o cavaleiro oferece a casa (Cap. 51, planta a P5); a revoada dos passarinhos avisa da guarda (Cap. 57); Caps. 57 e 58 separados; na P5 o povo marcha com o mesmo hino. Detalhes: [caderno da P4](cadernos/robin-hood-parte-4.md) §3, itens 14 a 20.
 
 15. **Trilha das Partes 5 e 6 revista (2026-12-06)**, depois do rascunho da P4: a P5 começa com Mariana (a prisão já foi contada no Cap. 59) e corre em duas linhas, **Mariana mobilizando ativamente as aldeias** e **o palácio que também é do povo** (serviçais e guardas são filhos e pais de aldeões; a verdade se espalha lá dentro até a Rainha, que tem o hábito de ouvir); as linhas se encontram com o povo diante do portão (panorâmica nova da multidão). Cortados para a parte correr em menos capítulos: a primeira roda em que poucos escutam, o julgamento às pressas, a redenção de Gisberto. Música: só a Parte 2 de *Esperançar* na P5; uma canção nova na P6. Detalhes: §2.2 e §2.3.
+16. **Escaleta da P6, primeiro rascunho (2026-12-08)**: o rei encapuzado vai **primeiro à cela** (o banquete de Pyle 21 vira a hospitalidade do bando preso) e **só depois** ao povo diante do portão; **a Rainha ganha protagonismo**: tem a ideia do disfarce, **preside o julgamento** e fica **no lugar do Xerife, como conselheira do rei**; **Mariana chefia o corpo de peritos**, com **Grilo como aprendiz**; o Xerife tem um fim pouco nobre e cômico (a definir); dois capítulos novos antes da festa, o **estado social** (o imposto volta em serviços) e o **parlamento** (representantes eleitos fazem as leis, que até o rei cumpre); a **festa final é popular, no palácio aberto ao povo**. Detalhes: [caderno da P6](cadernos/robin-hood-parte-6.md) §1.1.
 
 ### 5.2 Pendente
 
