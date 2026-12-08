@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-06, Robin Hood Parte 5 narrada em PT-BR e publicada na estante principal)
+# 🔁 Retomada — onde o trabalho parou (2026-12-08, primeiro rascunho da escaleta da Robin Hood Parte 6)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,8 @@
 
 ## 1. Estado atual
 
+- **2026-12-08 (escaleta P6, primeiro rascunho)**: **Robin Hood — Parte 6 (*O Hóspede Encapuzado e as Novas Leis*): primeiro rascunho da escaleta de enredo combinado com o humano no chat** ([`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md), Capa + 14 capítulos, 72–85). O rei encapuzado vai primeiro à cela e depois ao povo; a **Rainha** tem a ideia do disfarce, preside o julgamento e fica no lugar do Xerife como conselheira do rei; **Mariana** chefia o corpo de peritos, com **Grilo** como aprendiz; capítulos novos do **estado social** (Cap. 82) e do **parlamento** eleito, cujas leis até o rei cumpre (Cap. 83); **festa popular no palácio** aberto ao povo (Cap. 85, canção nova). Plano atualizado (§2.3 e §5.1 item 16). O recibo de Tainá fica fora da P6 (a P5 não muda). **Gasto: US$ 0,00.**
+  - 🛑 **Próximo passo**: fechar com o humano as pendências do caderno §2 (o fim cômico do Xerife, Gisberto, tamanho da parte, a eleição na Casa do Povo, a canção nova) e aprovar a escaleta; depois, atividades com o `@alfabetizacao`.
 - **2026-12-06 (noite, publicação P5)**: **Robin Hood — Parte 5 (*A Força da Canção*) narrada em português e publicada na estante principal (`index.html` → Partes 1 a 5 · Disponíveis)**:
   - **Narração PT-BR completa** (`gemini-3.8-flash-tts` Flex, API autorizada): 9 novas vozes de contraste adicionadas em `robin-hood/audio/narracao/elenco.json` (Dona Nina, Davi, Mestra Helena, Guardas da Fita, Seu Juca, Bastião, Dona Celeste, Tainá, Mãe da Praça; reaproveitando todo o elenco fixo da P1–P4), 45 frases de personagem validadas 100% em `parte-5/roteiro.json`, **13/13 páginas inteiras**, **37/37 palavras-chave**, **49/49 falas de atividade**, `minutagem.json` palavra a palavra (98%–100% ouvidas), **0 rajadas** e **13/13 fins inteiros** ([`narracao/qa-robin-hood-parte-5.md`](narracao/qa-robin-hood-parte-5.md)). **Gasto de narração**: **US$ 0,2053** (`docs/narracao/gastos.csv`).
   - **Estante e offline**: removido `rascunho: true` de `robin-hood/parte-5.html`, liberada capa fixa da Parte 5 em `index.html` (e cadeado na Parte 6), ponte da Parte 4 → Parte 5, descrição em `sobre.html` e `assets/js/i18n-site.js` (pt/en/fr/es), removida de `assets/js/acervo.js`, `robin-hood/audio/vozes.js` atualizado (`partes: [1,2,3,4,5]`, `minutagem: [2,3,4,5]`) e pacote offline `rh-5` com as 2 canções gerado pelo `npm run build`.
