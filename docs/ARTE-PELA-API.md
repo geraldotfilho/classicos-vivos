@@ -1,20 +1,23 @@
-# 🖼️ Arte pela API do Gemini (Nano Banana 2, modo Batch)
+# 🖼️ Arte pela API do Gemini (Nano Banana 3, modo Batch)
 
 > Regras gerais de ilustração (valem para qualquer obra e qualquer agente): receita geral, `docs/RECEITA-CLASSICO-VIVO.md` §6.3. As regras da Imaginação de Dom Quixote (§4.1 abaixo) estão resumidas em `docs/receitas/DOM-QUIXOTE.md` §3.
 
-Caminho de reserva para as ilustrações quando a cota do Antigravity acaba. **Só com autorização do humano no prompt inicial da sessão** (AGENTS.md §2.7) e só para o que ele autorizou. Primeiro uso: 2026-10-24, Parte 2, páginas 4 a 8 (10 cenas + 5 camadas), **US$ 0,57**. Na mesma tarde, a pedido do humano, as **9 Imaginações da Parte 2 foram refeitas** com a bíblia da Imaginação (§4.1): **US$ 0,42**. Total da Parte 2: **US$ 0,99**. À noite, com autorização do humano, as **Partes 3 e 4 inteiras** (33 cenas + 10 camadas): **US$ 1,60** (§5). **Dom Quixote está todo ilustrado.** Em 2026-10-25, a **nova Parte 4** (rascunho, 11 páginas): 26 imagens aceitas em 28, **US$ 0,90**; na revisão da fase 5, mais 9 aceitas em 11, **US$ 0,38** (caderno da parte, §6; método de continuidade no §4.3).
+**Modelo padrão do projeto (adotado em 2026-12-13)**: **Nano Banana 3 (`gemini-nano-banana-3`, lançado em 2026-12-08)** — tanto na geração nativa do Antigravity (`image-generator`, sem custo extra dentro da cota do plano Pro) quanto pela API paga (`npm run gerar:imagens`, modo Batch, **metade do preço** do antigo Nano Banana 2). **A API paga só é usada com autorização do humano no prompt inicial da sessão** (`AGENTS.md` §2.7) e só para o que ele autorizou.
 
-## 1. Modelo e preço (página de preços do Gemini, 2026-10-24)
-| Modelo | ID | Imagem 1K Standard | **Batch** | 512 px Batch |
-| :--- | :--- | :--- | :--- | :--- |
-| **Nano Banana 2** (o do Antigravity, o usado) | `gemini-3.1-flash-image` | US$ 0,067 | **US$ 0,034** | US$ 0,022 |
-| Nano Banana 2.1 (mais novo) | `gemini-nano-banana-2.1` | US$ 0,034 | US$ 0,017 | — |
-| Nano Banana Pro | `gemini-3-pro-image` | US$ 0,134 | US$ 0,067 | — |
+*Registro histórico (Nano Banana 2)*: Primeiro uso em 2026-10-24, Parte 2, páginas 4 a 8 (10 cenas + 5 camadas), **US$ 0,57**; 9 Imaginações refeitas: **US$ 0,42** (total P2: **US$ 0,99**); Partes 3 e 4 inteiras: **US$ 1,60** (§5); nova Parte 4: **US$ 0,90** + **US$ 0,38**; Robin Hood P1–P5 também foram ilustradas originalmente no Nano Banana 2. Em **2026-12-13**, o Nano Banana 3 foi validado na reconstrução panorâmica completa do Cap. 60 de Robin Hood P5 (edição cirúrgica, ponte panorâmica sem emenda 3,2:1 e sprites de animação em 3 quadros) e passou a ser o padrão oficial.
 
-- **Batch = metade do preço**, e na prática cada lote voltou em **2 a 4 minutos** (a meta oficial é 24 h). O Flex não existe para o Nano Banana 2. Use Standard (`--standard`) só se o Batch travar.
-- O 16:9 em 1K sai exatamente em **1376 × 768**, o tamanho do livro. Não peça 2K.
-- As imagens de referência quase não custam (~300 tokens cada, a US$ 0,25/milhão no Batch): mande 1 ou 2 por pedido sem medo. O raciocínio do modelo (~400 tokens por imagem) também é desprezível.
-- O Nano Banana 2.1 custaria a metade, mas **mudaria o traço** em relação às cenas já feitas no Antigravity. Só trocar com a aprovação do humano, de preferência no começo de um livro novo.
+## 1. Modelo e preço (atualizado em 2026-12-13)
+| Modelo | ID | Imagem 1K Standard | **1K Batch (-50%)** | **2K Batch** | Observação |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Nano Banana 3 (PADRÃO — Antigravity e API)** | `gemini-nano-banana-3` | ~US$ 0,034 | **~US$ 0,017** | ~US$ 0,025 | Edição por objeto, RGBA nativo, decomposição em camadas, até 8K |
+| Nano Banana 2 (legado, usado em DQ e RH P1–P5) | `gemini-3.1-flash-image` | US$ 0,067 | US$ 0,034 | US$ 0,050 | Mantido em `PRECO` para listas antigas |
+| Nano Banana 2.1 (legado) | `gemini-nano-banana-2.1` | US$ 0,034 | US$ 0,017 | — | Superado pelo Nano Banana 3 pelo mesmo custo |
+| Nano Banana Pro | `gemini-3-pro-image` | US$ 0,134 | US$ 0,067 | — | Só para casos excepcionais |
+
+- **Batch = metade do preço** (~US$ 0,017 por imagem 1K no Nano Banana 3; entrada US$ 0,75/M, texto/raciocínio US$ 3,75/M, imagem US$ 15/M no Batch), e na prática cada lote volta em **2 a 4 minutos** (a meta oficial é 24 h). Use Standard (`--standard`, ~US$ 0,034/img) só para uma edição cirúrgica isolada ou se o Batch travar.
+- Em 16:9, 1K gera `1376 × 768` pela API (e `1344 × 756` no Antigravity nativo, também 16:9 exato — ambos otimizados por `tools/otimizar-imagens.py`). Não peça 2K em cenas 16:9 comuns; reserve 2K para panorâmicas largas (`4:1`).
+- As imagens de referência continuam muito baratas (~US$ 0,0008 por imagem no Batch): mande 1 a 3 referências da própria obra sem medo para travar estilo, luz e personagens.
+- **Uso já aprovado em obras em andamento (ex.: Robin Hood Parte 6)**: testado em 2026-12-13 usando fundos prontos e fichas de personagens de Robin Hood, o Nano Banana 3 manteve fielmente o Estilo C (diorama de papel recortado 3D). Não é preciso esperar um livro novo para adotá-lo — basta ancorar os prompts nas referências da obra.
 
 ## 2. Como rodar
 ```bash
@@ -72,6 +75,24 @@ Lição da revisão da nova Parte 4 (2026-10-25): a gravura do cap. 26 trouxe os
 5. **Uma Imaginação antiga como referência impõe a composição dela.** A chegada à aldeia com a `p2-imag` da v1 como referência voltou com a composição antiga e perdeu a piada (Teresa abraçando o burrico). Para a Imaginação de uma cena nova, use só a `-real` nova + uma Imaginação de **outra** cena (para o estilo), e abra o prompt com "KEEP THE COMPOSITION OF THE FIRST REFERENCE IMAGE EXACTLY" e a piada da cena descrita.
 6. **Personagem duplicado e distância**: na romaria vista de longe, a Imaginação pôs dois Sanchos e trouxe a procissão para perto. Resolveu: "Sancho ONCE (only one Sancho in the whole picture)" e "as SMALL as in the reality version (no taller than one tenth of the picture height)".
 
+### 4.4 Ganhos, técnicas e cuidados do Nano Banana 3 (validados em 2026-12-13)
+Testado na prática em Robin Hood Parte 5 (Cap. 60 — `p1-real.webp`, `p1-pano.webp` e sprites do sapo), o **Nano Banana 3** trouxe quatro saltos práticos e alguns cuidados importantes:
+
+1. **Edição cirúrgica por objeto (Object-Level Editing)**: ao pedir alteração pontual numa cena pronta (ex.: trocar pegadas na lama mantendo todo o resto idêntico), o modelo preserva **95%–99% da cena pixel a pixel**, sem deslocar câmera, personagens ou `hotspots`. Ideal para revisões de autor, cenas progressivas (`stage-*`) e Lente da Imaginação.
+2. **Sprites multi-quadro alinhados pixel a pixel para animações orgânicas**:
+   - Gere o **Quadro 1** (repouso) → faça edição cirúrgica dele para o **Quadro 3** (ação cheia, ex.: sapo com papo inflado) → gere o **Quadro 2** (intermediário 50%) passando os Quadros 1 e 3 juntos como referência.
+   - **Regra de recorte para multi-quadro**: nunca recorte cada quadro isoladamente pela sua própria borda (isso desloca o centro quando um elemento cresce, como o papo do sapo). Calcule a **caixa delimitadora unificada (união dos 3 quadros)** antes de recortar para WebP — assim o morfismo em `requestAnimationFrame` (`repouso → meio → coachando`) fica 100% imóvel nos pés e fluido no movimento.
+3. **Transparência alfa nativa (PNG RGBA) e decomposição em camadas (3–6 camadas)**:
+   - Pela **API (`gemini-nano-banana-3`)**, o modelo suporta saída **RGBA PNG transparente nativa**, decomposição de cena em camadas (fundo + sujeitos + primeiro plano), máscaras binárias, cores por HEX e até SVG em camadas — eliminando halos de recorte em poeira, fumaça e papéis claros.
+   - **Atenção no Antigravity nativo (`image-generator`)**: a ferramenta nativa do Antigravity salva a saída em **`.jpg`** (que não carrega canal alfa). Portanto, ao gerar sprites **pelo Antigravity nativo**, **continue pedindo fundo magenta puro `#FF00FF`** (sem sombra no chão, sem contorno branco) e recorte com `tools/recortar-camada.py` (ou caixa unificada para multi-quadros).
+4. **Panorâmicas largas — Antigravity nativo vs. API**:
+   - Pela **API**, `proporcao: '4:1'` (`2K`, ex.: `4128 × 1024`) sai pronta num único pedido.
+   - No **Antigravity nativo**, o `generate_image` vai só até **`16:9`**. **Técnica comprovada com custo zero**: gere uma cena `16:9` com os dois polos bem definidos (esquerda e direita), monte uma tela `16:9` de ponte colocando uma faixa-âncora da esquerda (ex.: 200 px) na borda esquerda, uma faixa-âncora da direita (ex.: 100 px) na borda direita e **magenta puro `#FF00FF` no meio**, peça ao Nano Banana 3 o *inpainting* contínuo apenas do miolo magenta (ele preserva as âncoras com desvio médio ~1,2/255!) e costure com *feather* cosseno. Resultado real em Robin Hood P5 Cap. 60: `p1-pano.webp` (`2408 × 756`, 3,19:1) sem nenhuma emenda visível.
+5. **Cuidados e pontos negativos do Nano Banana 3**:
+   - **Acabamento "polido/ceroso" sem reforço de textura**: avaliações iniciais mostram que, em prompts pouco específicos, o Nano Banana 3 pode deixar peles ou superfícies lisas/comerciais demais. Sempre reforce textura artesanal orgânica (*textured matte craft paper, cotton fibers, soft drop shadows* em Robin Hood; *warm handmade watercolor, cotton paper grain, soft colored pencil* em Dom Quixote) e ancore com referências aprovadas da obra.
+   - **Custos incrementais na API**: decomposição em camadas, *grounding* de busca e níveis altos de *Thinking* somam tokens extras à fatura — use só quando realmente necessário; para cenas normais, o pedido enxuto padrão continua em ~US$ 0,017 (Batch 1K).
+   - **Cota do Antigravity**: a geração nativa continua gratuita dentro do plano Pro, mas sujeita à cota e ao limite de proporção `16:9` + saída `.jpg`.
+
 ## 5. Partes 3 e 4 (2026-10-24, noite): o que mudou no método
 - **Módulo comum** `tools/arte/dom-quixote-comum.mjs`: estilo, fichas de todos os personagens (Realidade) e a bíblia da Imaginação, importados por `dom-quixote-parte-3.mjs` e `-parte-4.mjs`. O cache fica separado por lista (`.cache-arte/<lista>/<id>/`), porque os ids (`p0-real`...) se repetem entre as partes.
 - **A bíblia ganhou uma regra**: "só aparecem os personagens e animais que estão na Realidade". Sem ela, o modelo punha o burrico de Sancho dentro do salão do castelo e o cavaleiro dourado em cenas em que ele não estava.
@@ -79,5 +100,6 @@ Lição da revisão da nova Parte 4 (2026-10-25): a gravura do cap. 26 trouxe os
 - **Personagens novos em cadeia**: o padre e o barbeiro nascem na P3 p4 e servem de referência para a P3 p5 e p7 e para a P4 p1; Doroteia nasce na P3 p5. Isso define as rodadas: (1) Realidades sem dependência + camadas soltas; (2) Realidades com personagens já criados, Imaginações e camadas da cena; (3) refeitas; (4) o que depende da rodada 3.
 - **Resultado**: 47 imagens geradas, 43 aceitas (4 refeitas: 3 Imaginações que acrescentavam personagens ou não mudavam o cenário e o Clavilenho), **US$ 1,60** para as duas partes (~US$ 0,037 por imagem aceita). Cada lote voltou em 2 a 4 minutos.
 
-## 6. Custo de referência para um livro novo
-Custo médio real: **~US$ 0,037 por imagem aceita** (já com as refeitas). Um livro de 4 partes como Dom Quixote (~85 imagens entre cenas e camadas) sai por cerca de **US$ 3,20**.
+## 6. Custo de referência para um livro novo (Nano Banana 3, Batch)
+- **Nano Banana 3 (padrão atual, desde 2026-12-13)**: custo médio estimado de **~US$ 0,019 por imagem aceita** (já contando ~10–13% de refeitas; ~US$ 0,017 bruto em 1K Batch). Um livro de 4 partes (~85 imagens entre cenas e camadas) sai por cerca de **US$ 1,60** — metade do custo anterior — e com **custo zero** enquanto couber na cota nativa do Antigravity.
+- *Referência histórica (Nano Banana 2)*: ~US$ 0,037 por imagem aceita (~US$ 3,20 para um livro de 4 partes).

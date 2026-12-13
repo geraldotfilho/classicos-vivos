@@ -1,5 +1,5 @@
-// Gera ilustrações pela API do Gemini (Nano Banana 2, `gemini-3.1-flash-image`), no modo Batch (metade do preço).
-// Passo a passo e lições aprendidas: docs/ARTE-PELA-API.md.
+// Gera ilustrações pela API do Gemini (padrão: Nano Banana 3, `gemini-nano-banana-3`), no modo Batch (metade do preço).
+// Passo a passo, custos e lições aprendidas: docs/ARTE-PELA-API.md.
 //
 // ⚠️ REGRA DO HUMANO (AGENTS.md §2.7): as imagens normalmente saem do Antigravity (cota do plano Pro). A API paga
 // só é usada para imagens quando o humano autoriza no prompt inicial da sessão, e só para o que ele autorizou
@@ -29,13 +29,16 @@ const API = 'https://generativelanguage.googleapis.com/v1beta';
 const CACHE = join(RAIZ, '.cache-arte');
 const GASTOS = join(RAIZ, 'docs/arte/gastos.csv');
 
-// Preços por milhão de tokens (página de preços do Gemini, 2026-10-24). Batch = metade do Standard.
-// Imagem 1K = 1.120 tokens (US$ 0,067 Standard, US$ 0,034 Batch); 512 px = 747 tokens.
+// Preços por milhão de tokens (página de preços do Gemini; atualizado em 2026-12-13 com Nano Banana 3). Batch = metade do Standard.
+// Nano Banana 3 (`gemini-nano-banana-3`, padrão): 1K ≈ 1.120 tokens (≈ US$ 0,034 Standard, ≈ US$ 0,017 Batch); 2K ≈ US$ 0,025 Batch.
+// Nano Banana 2 (`gemini-3.1-flash-image`, legado): 1K ≈ US$ 0,067 Standard, US$ 0,034 Batch; 512 px = 747 tokens.
+const MODELO_PADRAO = 'gemini-nano-banana-3';
 const PRECO = {
+    'gemini-nano-banana-3': { entrada: 1.5, texto: 7.5, imagem: 30 },
     'gemini-3.1-flash-image': { entrada: 0.5, texto: 3, imagem: 60 },
     'gemini-nano-banana-2.1': { entrada: 1.5, texto: 7.5, imagem: 30 }
 };
-const TOKENS_IMAGEM = { '512': 747, '1K': 1120, '2K': 1680 };
+const TOKENS_IMAGEM = { '512': 747, '1K': 1120, '2K': 1680, '4K': 3780 };
 
 function opcoes(argv) {
     const o = {};
@@ -54,8 +57,9 @@ if (!o.lista) {
 }
 const lista = (await import(pathToFileURL(resolve(RAIZ, o.lista)).href)).default;
 const NOME_LISTA = basename(o.lista, '.mjs');   // cache separado por lista: os ids (p0-real...) se repetem entre as partes
-const modelo = o.modelo || lista.modelo;
+const modelo = o.modelo || lista.modelo || MODELO_PADRAO;
 const preco = PRECO[modelo];
+if (!preco) throw new Error(`modelo sem tabela de preço em gerar-imagens.mjs: ${modelo}`);
 const fator = o.standard ? 1 : 0.5;
 const ids = o.ids ? o.ids.split(',') : lista.pedidos.map(p => p.id);
 const pedidos = ids.map(id => {

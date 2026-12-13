@@ -199,7 +199,7 @@
                     etapa: 'Etapa 4: Pintura em Aquarela Digital e Camadas Táteis',
                     fase: 'Fase 4 · Arte Visual',
                     desc: 'Geração das ilustrações panorâmicas (1376 × 768 px) em formato WebP leve, no estilo aquarela suave com iluminação lírica, e recorte de camadas transparentes que reagem ao toque.',
-                    ia: 'Google Imagen 3 / Nano Banana 2 (via API Batch ou geração direta no Antigravity), guiados por prompts artesanais detalhados; scripts de recorte e otimização WebP.',
+                    ia: 'Google Imagen 3 / Nano Banana 2 e 3 (via API Batch ou geração direta no Antigravity), guiados por prompts artesanais detalhados; scripts de recorte e otimização WebP.',
                     humano: 'Curadoria artística visual minuciosa: cada pintura é avaliada. Se um olhar parecer frio ou a cena não transmitir ternura, o prompt é retrabalhado até a ilustração ficar perfeita.'
                 },
                 {
@@ -454,7 +454,7 @@
                     etapa: 'Step 4: Digital Watercolour Painting & Tactile Layers',
                     fase: 'Phase 4 · Visual Art',
                     desc: 'Generating wide panoramic paintings (1376 × 768 px) in lightweight WebP format, featuring a delicate watercolour style with warm lighting, plus transparent interactive layers that react to touch.',
-                    ia: 'Google Imagen 3 / Nano Banana 2 (via Batch API or Antigravity generation) guided by descriptive prompts; Python/Node scripts for cutout layering and WebP optimization.',
+                    ia: 'Google Imagen 3 / Nano Banana 2 & 3 (via Batch API or Antigravity generation) guided by descriptive prompts; Python/Node scripts for cutout layering and WebP optimization.',
                     humano: 'Rigorous manual art curation: every image is inspected. If an expression feels cold or a scene lacks warmth, the prompt is reworked until it feels just right.'
                 },
                 {
@@ -709,7 +709,7 @@
                     etapa: 'Étape 4 : Peinture à l\'Aquarelle Numérique & Couches Tactiles',
                     fase: 'Phase 4 · Art Visuel',
                     desc: 'Génération de peintures panoramiques (1376 × 768 px) au format WebP léger, dans un style aquarelle délicat avec lumière douce, et détourage d\'éléments transparents réactifs.',
-                    ia: 'Google Imagen 3 / Nano Banana 2 (via API Batch ou génération assistée) guidés par des prompts minutieux ; scripts d\'optimisation WebP.',
+                    ia: 'Google Imagen 3 / Nano Banana 2 et 3 (via API Batch ou génération assistée) guidés par des prompts minutieux ; scripts d\'optimisation WebP.',
                     humano: 'Curation artistique exigeante : chaque image est examinée. Si un visage paraît distant ou si l\'atmosphère manque de tendresse, le prompt est retravaillé.'
                 },
                 {
@@ -964,7 +964,7 @@
                     etapa: 'Etapa 4: Pintura en Acuarela Digital y Capas Táctiles',
                     fase: 'Fase 4 · Arte Visual',
                     desc: 'Generación de pinturas panorámicas (1376 × 768 px) en formato WebP ligero, con estilo de acuarela suave e iluminación lírica, y recorte de capas transparentes que reaccionan al tacto.',
-                    ia: 'Google Imagen 3 / Nano Banana 2 (vía API Batch o generación asistida) guiados por prompts artesanales detallados; scripts de optimización WebP.',
+                    ia: 'Google Imagen 3 / Nano Banana 2 y 3 (vía API Batch o generación asistida) guiados por prompts artesanales detallados; scripts de optimización WebP.',
                     humano: 'Criterio artístico minucioso: cada imagen se inspecciona. Si una mirada parece fría o la escena no transmite ternura, el prompt se reelabora hasta alcanzar la excelencia.'
                 },
                 {
