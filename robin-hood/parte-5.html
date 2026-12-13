@@ -147,72 +147,28 @@
             contain: strict;
         }
 
-        /* Cap. 63 (Pág. 4): mapa de papel recortado ficando verde aldeia por aldeia */
+        /* Cap. 63 (Pág. 4): Mapa-maquete 3D em papel recortado ficando verde num único <canvas> */
         .rh5-mapa-palco {
             position: absolute;
             inset: 0;
             z-index: 8;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 3.5%;
-            background: rgba(28, 22, 14, 0.36);
+            background: #dcebf2;
             pointer-events: none;
             opacity: 0;
-            transform: scale(0.96);
-            transition: opacity 0.42s ease, transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
-            contain: layout paint;
+            transform: scale(0.95);
+            transition: opacity 0.42s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+            contain: strict;
+            isolation: isolate;
         }
         .rh5-mapa-palco.aberto {
             opacity: 1;
             transform: scale(1);
         }
-        .rh5-mapa-svg {
+        .rh5-mapa-canvas {
+            display: block;
             width: 100%;
             height: 100%;
-            display: block;
-            filter: drop-shadow(0 8px 18px rgba(32, 20, 8, 0.42));
-        }
-        .rh5-mapa-rota {
-            stroke-dasharray: 420;
-            stroke-dashoffset: 420;
-            transition: stroke-dashoffset 1.05s ease-in-out;
-        }
-        .rh5-mapa-palco.etapa-2 .rh5-rota-12,
-        .rh5-mapa-palco.etapa-3 .rh5-rota-12,
-        .rh5-mapa-palco.etapa-4 .rh5-rota-12 { stroke-dashoffset: 0; }
-        .rh5-mapa-palco.etapa-3 .rh5-rota-23,
-        .rh5-mapa-palco.etapa-4 .rh5-rota-23 { stroke-dashoffset: 0; }
-        .rh5-mapa-palco.etapa-4 .rh5-rota-34 { stroke-dashoffset: 0; }
-
-        .rh5-vila-verde {
-            opacity: 0;
-            transform-box: fill-box;
-            transform-origin: center;
-            transform: scale(0.45);
-            transition: opacity 0.55s ease, transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
-        .rh5-mapa-palco.etapa-1 .rh5-v1,
-        .rh5-mapa-palco.etapa-2 .rh5-v1,
-        .rh5-mapa-palco.etapa-3 .rh5-v1,
-        .rh5-mapa-palco.etapa-4 .rh5-v1,
-        .rh5-mapa-palco.etapa-2 .rh5-v2,
-        .rh5-mapa-palco.etapa-3 .rh5-v2,
-        .rh5-mapa-palco.etapa-4 .rh5-v2,
-        .rh5-mapa-palco.etapa-3 .rh5-v3,
-        .rh5-mapa-palco.etapa-4 .rh5-v3,
-        .rh5-mapa-palco.etapa-4 .rh5-v4 {
-            opacity: 1;
-            transform: scale(1);
-        }
-        .rh5-mapa-faixa-fim {
-            opacity: 0;
-            transform: translateY(10px);
-            transition: opacity 0.5s ease, transform 0.5s ease;
-        }
-        .rh5-mapa-palco.etapa-4 .rh5-mapa-faixa-fim {
-            opacity: 1;
-            transform: translateY(0);
+            contain: strict;
         }
 
         /* Tocador de canções e botão do mapa FORA da gravura (cena.extraAbaixo) */
@@ -491,7 +447,7 @@
                 animation: none !important;
             }
             .rh5-p1-bolha.ativo { opacity: 1 !important; }
-            .rh5-mapa-palco, .rh5-mapa-rota, .rh5-vila-verde, .rh5-mapa-faixa-fim {
+            .rh5-mapa-palco {
                 transition: none !important;
             }
         }
@@ -999,219 +955,731 @@
     })();
 
     /* =========================================================================
-       Cap. 63 (Pág. 4): Mapa de papel recortado do reino ficando verde
-       Vila do Rio → Feiras → Moinhos → Vila do Moinho (sem tampar a cena fixa)
+       Cap. 63 (Pág. 4): Mapa-maquete 3D em papel recortado ficando verde
+       Par pixel-alinhado (p4-mapa-antes.webp → p4-mapa-verde.webp, 1344×756)
+       com sobrevoo cinematográfico de câmera, onda orgânica de verde, folhinhas,
+       respingos na roda d'água ("chuá, chuá") e acorde musical em <canvas> único.
        ========================================================================= */
     const RH5Mapa = (() => {
-        let timers = [];
-        let aberto = false;
+        const W = 1344, H = 756;
+        // Polilinha-mestre contínua sobre as estradas pintadas:
+        // Vila do Rio (0) → Feiras (idx 4) → Moinho de Vento (idx 12) → Vila do Moinho (idx 19) → Portão do Palácio (fim)
+        const PTS_MESTRE = [
+            // Trecho 1: Vila do Rio → ponte de cima → Feiras (indices 0..4)
+            [260, 550], [335, 516], [395, 470], [462, 428], [558, 396],
+            // Trecho 2: Feiras → estrada central → Moinho de Vento (indices 5..12)
+            [645, 428], [686, 475], [675, 530], [602, 578], [576, 638], [668, 666], [742, 608], [845, 578],
+            // Trecho 3: Moinho de Vento → estrada do moinho → Vila do Moinho (indices 13..19)
+            [742, 608], [675, 530], [690, 470], [765, 408], [860, 360], [965, 378], [1055, 365],
+            // Trecho 4: Vila do Moinho → junção → curvas da colina até o portão do palácio (indices 20..28)
+            [965, 378], [860, 355], [826, 322], [764, 300], [795, 278], [835, 258], [795, 236], [758, 218], [790, 198]
+        ];
+        const RODA = { x: 1126, y: 355 };
+        const ESPANTALHO = { x: 1254, y: 404 };
 
-        function limparTimers() {
-            timers.forEach(id => clearTimeout(id));
-            timers = [];
+        function prepararPolilinha(pts) {
+            const acc = [0];
+            for (let i = 1; i < pts.length; i++) {
+                acc.push(acc[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+            }
+            return { pts, acc, total: acc[acc.length - 1] };
+        }
+        const POLI_MESTRE = prepararPolilinha(PTS_MESTRE);
+        const D_V1 = POLI_MESTRE.acc[0];
+        const D_V2 = POLI_MESTRE.acc[4];
+        const D_V3 = POLI_MESTRE.acc[12];
+        const D_V4 = POLI_MESTRE.acc[19];
+        const D_FIM = POLI_MESTRE.total;
+
+        // Marcos exatos de chegada física do grupo em cada vila (o grupo chega antes de a vila ganhar verde!)
+        const VILAS = [
+            { id: 1, nome: '1. Vila do Rio',     x: 245,  y: 525, d: D_V1, tChega: 0.45,  rMax: 230, freq: 523.25 },
+            { id: 2, nome: '2. Feiras',          x: 565,  y: 365, d: D_V2, tChega: 5.10,  rMax: 245, freq: 587.33 },
+            { id: 3, nome: '3. Moinho de Vento', x: 868,  y: 490, d: D_V3, tChega: 11.70, rMax: 255, freq: 659.25 },
+            { id: 4, nome: '4. Vila do Moinho',  x: 1145, y: 385, d: D_V4, tChega: 18.30, rMax: 290, freq: 783.99 }
+        ];
+        const DUR_MARCHA = 25.6; // chegada da frente da multidão ao portão do palácio
+
+        // Distância percorrida pela vanguarda do grupo unido em função do tempo t (s)
+        function distMestre(t) {
+            if (reduzido()) return D_FIM;
+            if (t <= 1.25) return D_V1;
+            if (t <= 5.10) return lerp(D_V1, D_V2, suave((t - 1.25) / (5.10 - 1.25)));
+            if (t <= 6.00) return D_V2; // pausa breve para o grupo de Feiras vestir verde e se juntar
+            if (t <= 11.70) return lerp(D_V2, D_V3, suave((t - 6.00) / (11.70 - 6.00)));
+            if (t <= 12.60) return D_V3; // pausa breve no Moinho de Vento
+            if (t <= 18.30) return lerp(D_V3, D_V4, suave((t - 12.60) / (18.30 - 12.60)));
+            if (t <= 19.30) return D_V4; // pausa na Vila do Moinho (espantalho + roda d'água!)
+            if (t <= DUR_MARCHA) return lerp(D_V4, D_FIM, suave((t - 19.30) / (DUR_MARCHA - 19.30)));
+            return D_FIM;
         }
 
-        function tocarNota(freq) {
+        const st = {
+            aberto: false,
+            raf: 0,
+            t0: 0,
+            tempo: 0,
+            marcos: new Set(),
+            folhas: [],
+            pessoas: [],
+            imgs: null,
+            buf: null,
+            bctx: null,
+            observado: false
+        };
+
+        function amostrarPoli(poli, dist) {
+            const d = Math.max(0, Math.min(poli.total, dist));
+            const { pts, acc } = poli;
+            for (let i = 0; i < acc.length - 1; i++) {
+                if (d <= acc[i + 1] || i === acc.length - 2) {
+                    const seg = Math.max(0.001, acc[i + 1] - acc[i]);
+                    const f = (d - acc[i]) / seg;
+                    const x = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f;
+                    const y = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f;
+                    const dx = pts[i + 1][0] - pts[i][0], dy = pts[i + 1][1] - pts[i][1];
+                    const len = Math.hypot(dx, dy) || 1;
+                    return { x, y, nx: -dy / len, ny: dx / len, dir: dx >= 0 ? 1 : -1 };
+                }
+            }
+            const ult = pts[pts.length - 1];
+            return { x: ult[0], y: ult[1], nx: 0, ny: -1, dir: 1 };
+        }
+
+        // Cria ~84 aldeões plurais distribuídos pelas 4 aldeias: aguardam SEM verde na sua vila até o grupo
+        // chegar fisicamente ali; ao chegar, vestem elementos verdes e se juntam à marcha crescente até o palácio
+        function criarMultidao() {
+            let seed = 632026;
+            const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+            const peles = ['#6B3E26', '#8D5524', '#B87B50', '#D9A679', '#F0C8A4', '#4A2B18'];
+            const roupas = ['#9A5B36', '#B57B46', '#7C5A43', '#C99B63', '#8C624A', '#6D7A86', '#A8644B', '#C2A679'];
+            const cabelos = ['#231914', '#3D281D', '#5C3D28', '#8C6849', '#A8A29E'];
+            const grupos = [
+                { vila: 1, qtd: 14, dVila: D_V1, tChega: 0.45,  esperaX: 258,  esperaY: 546, atrasoMin: 0,   atrasoMax: 58 },
+                { vila: 2, qtd: 20, dVila: D_V2, tChega: 5.10,  esperaX: 556,  esperaY: 394, atrasoMin: 14,  atrasoMax: 118 },
+                { vila: 3, qtd: 24, dVila: D_V3, tChega: 11.70, esperaX: 842,  esperaY: 572, atrasoMin: 26,  atrasoMax: 175 },
+                { vila: 4, qtd: 26, dVila: D_V4, tChega: 18.30, esperaX: 1054, esperaY: 368, atrasoMin: 36,  atrasoMax: 230 }
+            ];
+            const lista = [];
+            grupos.forEach((g) => {
+                for (let i = 0; i < g.qtd; i++) {
+                    const fr = i / Math.max(1, g.qtd - 1);
+                    const atrasoDist = lerp(g.atrasoMin, g.atrasoMax, fr) + rnd() * 14;
+                    // Destino na grande multidão diante do portão do palácio (últimos 185 px da subida)
+                    const distFim = D_FIM - 4 - rnd() * 185;
+                    lista.push({
+                        vila: g.vila,
+                        dVila: g.dVila,
+                        tChega: g.tChega,
+                        tVerde: g.tChega + fr * 0.55,
+                        atrasoDist,
+                        distFim,
+                        lat: (rnd() - 0.5) * 18,
+                        latFim: (rnd() - 0.5) * 38,
+                        espX: g.esperaX + (rnd() - 0.5) * 56,
+                        espY: g.esperaY + (rnd() - 0.5) * 24,
+                        fase: rnd() * Math.PI * 2,
+                        freq: 8.4 + rnd() * 2.8,
+                        alt: 0.88 + rnd() * 0.25,
+                        pele: peles[Math.floor(rnd() * peles.length)],
+                        roupa: roupas[Math.floor(rnd() * roupas.length)],
+                        cabelo: cabelos[Math.floor(rnd() * cabelos.length)],
+                        estiloVerde: i % 4 // 0: faixa cruzada, 1: lenço verde, 2: chapéu verde, 3: bandeirinha verde
+                    });
+                }
+            });
+            st.pessoas = lista;
+        }
+
+        // Desenha um aldeão minimalista em papel recortado (poucos detalhes, escala por perspectiva, salto orgânico)
+        function desenharPessoa(ctx, p, x, y, esc, andando, temVerde, t, dir) {
+            const h = 19 * esc * p.alt;
+            const w = 8.4 * esc * p.alt;
+            const ciclo = andando ? t * p.freq + p.fase : t * 3.2 + p.fase;
+            const pulo = andando ? Math.abs(Math.sin(ciclo)) * 3.4 * esc : (temVerde > 0.5 ? Math.abs(Math.sin(ciclo)) * 1.4 * esc : 0);
+            const ginga = andando ? Math.sin(ciclo) * 0.12 : Math.sin(ciclo * 0.7) * 0.04;
+            const passo = andando ? Math.sin(ciclo) * 2.2 * esc : 0;
+
+            // Sombra macia ancorada na estrada
+            ctx.fillStyle = 'rgba(42, 26, 12, 0.30)';
+            ctx.beginPath();
+            ctx.ellipse(x, y + 1 * esc, w * 0.62, 2.2 * esc, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.save();
+            ctx.translate(x, y - pulo);
+            ctx.rotate(ginga);
+
+            // Perninhas alternando no passinho
+            ctx.strokeStyle = '#4A3222';
+            ctx.lineWidth = Math.max(1.2, 2.1 * esc);
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(-w * 0.22, -h * 0.22);
+            ctx.lineTo(-w * 0.22 + passo, 0);
+            ctx.moveTo(w * 0.22, -h * 0.22);
+            ctx.lineTo(w * 0.22 - passo, 0);
+            ctx.stroke();
+
+            // Túnica/capa arredondada em papel fosco
+            ctx.fillStyle = p.roupa;
+            ctx.beginPath();
+            ctx.moveTo(-w * 0.42, -h * 0.68);
+            ctx.quadraticCurveTo(0, -h * 0.74, w * 0.42, -h * 0.68);
+            ctx.lineTo(w * 0.56, -h * 0.16);
+            ctx.quadraticCurveTo(0, -h * 0.10, -w * 0.56, -h * 0.16);
+            ctx.closePath();
+            ctx.fill();
+
+            // Cabeça + cabelinho simples
+            const rCab = w * 0.42;
+            const yCab = -h * 0.84;
+            ctx.fillStyle = p.pele;
+            ctx.beginPath();
+            ctx.arc(0, yCab, rCab, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = p.cabelo;
+            ctx.beginPath();
+            ctx.arc(0, yCab - rCab * 0.18, rCab * 0.96, Math.PI * 1.05, Math.PI * 1.95);
+            ctx.fill();
+
+            // Elementos verdes que surgem quando a aldeia adere!
+            if (temVerde > 0.02) {
+                ctx.save();
+                ctx.globalAlpha = temVerde;
+                if (p.estiloVerde === 0) {
+                    // Faixa / braçadeira verde vibrante cruzando a túnica
+                    ctx.strokeStyle = '#16A34A';
+                    ctx.lineWidth = Math.max(1.6, 2.8 * esc);
+                    ctx.beginPath();
+                    ctx.moveTo(-w * 0.44, -h * 0.56);
+                    ctx.lineTo(w * 0.44, -h * 0.38);
+                    ctx.stroke();
+                } else if (p.estiloVerde === 1) {
+                    // Lenço verde no pescoço com pontinha esvoaçando
+                    ctx.fillStyle = '#15803D';
+                    ctx.beginPath();
+                    ctx.ellipse(0, -h * 0.66, w * 0.46, 2.2 * esc, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.strokeStyle = '#22C55E';
+                    ctx.lineWidth = Math.max(1.4, 2.2 * esc);
+                    ctx.beginPath();
+                    ctx.moveTo(-dir * w * 0.25, -h * 0.66);
+                    ctx.lineTo(-dir * w * 0.72, -h * 0.55 + Math.sin(ciclo) * 1.5 * esc);
+                    ctx.stroke();
+                } else if (p.estiloVerde === 2) {
+                    // Chapéu / boina verde de papel recortado
+                    ctx.fillStyle = '#15803D';
+                    ctx.beginPath();
+                    ctx.ellipse(0, yCab - rCab * 0.62, rCab * 1.35, rCab * 0.42, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.fillStyle = '#22C55E';
+                    ctx.beginPath();
+                    ctx.arc(0, yCab - rCab * 0.72, rCab * 0.78, Math.PI, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    // Braçadeira verde + bandeirinha verde erguida balançando
+                    ctx.strokeStyle = '#78350F';
+                    ctx.lineWidth = Math.max(1.0, 1.5 * esc);
+                    ctx.beginPath();
+                    ctx.moveTo(dir * w * 0.42, -h * 0.48);
+                    ctx.lineTo(dir * w * 0.52, -h * 1.24);
+                    ctx.stroke();
+                    const onda = Math.sin(t * 7 + p.fase) * 2.0 * esc;
+                    ctx.fillStyle = '#16A34A';
+                    ctx.beginPath();
+                    ctx.moveTo(dir * w * 0.52, -h * 1.24);
+                    ctx.lineTo(dir * (w * 0.52 + 7.5 * esc), -h * 1.12 + onda);
+                    ctx.lineTo(dir * w * 0.52, -h * 0.96);
+                    ctx.closePath();
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+
+            ctx.restore();
+        }
+
+        const reduzido = () => !!(typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        const suave = (t) => { const c = Math.max(0, Math.min(1, t)); return c * c * (3 - 2 * c); };
+        const lerp = (a, b, t) => a + (b - a) * t;
+        const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
+
+        function pagina4Visivel() {
+            if (typeof document === 'undefined') return false;
+            const sec = document.getElementById('page-4');
+            return !!(sec && !sec.classList.contains('page-hidden'));
+        }
+
+        function carregarImagens() {
+            if (st.imgs || typeof Image === 'undefined') return;
+            const load = (src) => {
+                const im = new Image();
+                im.decoding = 'async';
+                im.onload = () => { if (st.aberto) desenhar(st.tempo); };
+                im.src = src;
+                return im;
+            };
+            st.imgs = {
+                antes: load('./imagens/parte-5/p4-mapa-antes.webp'),
+                verde: load('./imagens/parte-5/p4-mapa-verde.webp')
+            };
+        }
+
+        function garantirBuffer() {
+            if (st.buf || typeof document === 'undefined') return;
+            st.buf = document.createElement('canvas');
+            st.buf.width = W;
+            st.buf.height = H;
+            st.bctx = st.buf.getContext('2d');
+        }
+
+        function tocarNota(freq, vol) {
             try {
                 if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
                 const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
                 if (!ctx) return;
                 const t = ctx.currentTime;
-                const o = ctx.createOscillator(), g = ctx.createGain();
-                o.type = 'sine';
+                const o = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
+                o.type = 'triangle';
                 o.frequency.setValueAtTime(freq, t);
+                o2.type = 'sine';
+                o2.frequency.setValueAtTime(freq * 2, t);
                 g.gain.setValueAtTime(0.0001, t);
-                g.gain.exponentialRampToValueAtTime(0.11, t + 0.02);
-                g.gain.exponentialRampToValueAtTime(0.0001, t + 0.28);
-                o.connect(g); g.connect(ctx.destination);
-                o.start(t); o.stop(t + 0.30);
+                g.gain.exponentialRampToValueAtTime(vol || 0.12, t + 0.02);
+                g.gain.exponentialRampToValueAtTime(0.0001, t + 0.42);
+                const g2 = ctx.createGain();
+                g2.gain.value = 0.25;
+                o.connect(g); o2.connect(g2); g2.connect(g); g.connect(ctx.destination);
+                o.start(t); o2.start(t);
+                o.stop(t + 0.45); o2.stop(t + 0.45);
             } catch (e) {}
         }
 
-        function atualizarBotao(visivel) {
+        function tocarAcordeFinal() {
+            [523.25, 659.25, 783.99, 1046.5].forEach((f, idx) => {
+                setTimeout(() => { if (st.aberto) tocarNota(f, 0.08); }, idx * 75);
+            });
+        }
+
+        // Som suave da roda d'água girando ("chuá, chuá, chuá") em Web Audio
+        function tocarAguaRoda() {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const pulso = (atraso) => {
+                    const t = ctx.currentTime + atraso;
+                    const dur = 0.28;
+                    const n = ctx.createBuffer(1, Math.floor(ctx.sampleRate * dur), ctx.sampleRate);
+                    const d = n.getChannelData(0);
+                    for (let i = 0; i < d.length; i++) {
+                        const env = Math.sin((i / d.length) * Math.PI);
+                        d[i] = (Math.random() * 2 - 1) * env;
+                    }
+                    const s = ctx.createBufferSource();
+                    const f = ctx.createBiquadFilter();
+                    const g = ctx.createGain();
+                    s.buffer = n;
+                    f.type = 'bandpass';
+                    f.Q.value = 1.6;
+                    f.frequency.setValueAtTime(820, t);
+                    f.frequency.exponentialRampToValueAtTime(1450, t + dur * 0.5);
+                    f.frequency.exponentialRampToValueAtTime(680, t + dur);
+                    g.gain.setValueAtTime(0.09, t);
+                    s.connect(f); f.connect(g); g.connect(ctx.destination);
+                    s.start(t);
+                };
+                pulso(0.05);
+                pulso(0.42);
+                pulso(0.79);
+            } catch (e) {}
+        }
+
+        function soltarFolhas(cx, cy, qtd) {
+            const cores = ['#22C55E', '#16A34A', '#4ADE80', '#86EFAC', '#FDE047'];
+            for (let i = 0; i < qtd; i++) {
+                const ang = (Math.PI * 2 * i) / qtd + (Math.random() - 0.5) * 0.5;
+                const vel = 38 + Math.random() * 75;
+                st.folhas.push({
+                    x: cx + (Math.random() - 0.5) * 32,
+                    y: cy + (Math.random() - 0.5) * 24,
+                    vx: Math.cos(ang) * vel,
+                    vy: Math.sin(ang) * vel - 48 - Math.random() * 45,
+                    rot: Math.random() * Math.PI * 2,
+                    vr: (Math.random() - 0.5) * 6,
+                    tam: 5.5 + Math.random() * 5.5,
+                    cor: cores[i % cores.length],
+                    t0: st.tempo,
+                    vida: 1.15 + Math.random() * 0.75
+                });
+            }
+        }
+
+        function legenda(txt) {
+            const b = typeof document !== 'undefined' && document.getElementById('lens-badge-4');
+            if (b && txt) b.textContent = txt;
+        }
+
+        function atualizarBotoes(visivel) {
             if (typeof document === 'undefined') return;
             const btn = document.getElementById('rh5-btn-mapa-4');
-            if (!btn) return;
-            btn.classList.toggle('tocando', visivel);
-            btn.setAttribute('aria-pressed', String(visivel));
-            const txt = btn.querySelector('.rh5-btn-txt');
-            if (txt) txt.textContent = visivel ? 'Voltar para a cena' : 'Ver o mapa ficar verde';
+            const btnRever = document.getElementById('rh5-btn-mapa-rever');
+            if (btn) {
+                btn.classList.toggle('tocando', visivel);
+                btn.setAttribute('aria-pressed', String(visivel));
+                const ico = btn.querySelector('.rh5-nota-ico');
+                const txt = btn.querySelector('.rh5-btn-txt');
+                if (ico) ico.textContent = visivel ? '🌾' : '🗺️';
+                if (txt) txt.textContent = visivel ? 'Voltar para a estrada' : 'Ver o mapa ficar verde';
+                btn.setAttribute('aria-label', visivel ? 'Voltar para a estrada' : 'Ver o mapa ficar verde');
+            }
+            if (btnRever) {
+                btnRever.style.display = visivel ? 'inline-flex' : 'none';
+            }
+        }
+
+        // Câmera cinematográfica acompanhando o grupo caminhando de vila em vila e abrindo no plano geral na subida ao palácio
+        function cameraEm(t) {
+            if (reduzido() || t >= 21.8) return { cx: W / 2, cy: H / 2, z: 1 };
+            const d = distMestre(t);
+            const p = amostrarPoli(POLI_MESTRE, d);
+            // Aproxima suavemente de 1.0 → 1.62 no primeiro 0.9s; acompanha o grupo com folga até Vila do Moinho;
+            // abre suavemente para o plano geral (1.0) entre 19.3s e 21.8s para revelar a grande marcha até o palácio
+            if (t < 0.9) {
+                const e = suave(t / 0.9);
+                return { cx: lerp(W / 2, p.x + 55, e), cy: lerp(H / 2, p.y - 25, e), z: lerp(1.0, 1.62, e) };
+            }
+            if (t <= 19.3) {
+                return { cx: p.x + 28, cy: p.y - 18, z: 1.62 };
+            }
+            const e = suave((t - 19.3) / 2.5);
+            return { cx: lerp(p.x + 28, W / 2, e), cy: lerp(p.y - 18, H / 2, e), z: lerp(1.62, 1.0, e) };
+        }
+
+        function desenharPontoNaRota(pts, u) {
+            const segs = pts.length - 1;
+            const pos = limitar(u, 0, 1) * segs;
+            const i = Math.min(segs - 1, Math.floor(pos));
+            const f = pos - i;
+            return [lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)];
+        }
+
+        function pill(ctx, x, y, texto, alfa) {
+            if (alfa <= 0.01) return;
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            ctx.font = '700 22px Fredoka, Nunito, sans-serif';
+            const tw = ctx.measureText(texto).width;
+            const pw = tw + 26, ph = 34, rx = x - pw / 2, ry = y - ph / 2;
+            ctx.fillStyle = 'rgba(255, 251, 235, 0.94)';
+            ctx.strokeStyle = '#15803D';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.roundRect(rx, ry, pw, ph, 17);
+            ctx.fill();
+            ctx.stroke();
+            ctx.fillStyle = '#065F46';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(texto, x, y + 1);
+            ctx.restore();
+        }
+
+        function desenhar(t) {
+            const canvas = typeof document !== 'undefined' && document.getElementById('rh5-mapa-canvas');
+            const palco = typeof document !== 'undefined' && document.getElementById('rh5-mapa-p4');
+            if (!canvas || !palco) return;
+            const bw = palco.clientWidth, bh = palco.clientHeight;
+            if (!bw || !bh) return;
+            const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+            const cw = Math.round(bw * dpr), ch = Math.round(bh * dpr);
+            if (canvas.width !== cw || canvas.height !== ch) {
+                canvas.width = cw;
+                canvas.height = ch;
+            }
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            carregarImagens();
+            const imA = st.imgs && st.imgs.antes;
+            const imB = st.imgs && st.imgs.verde;
+            const okA = !!(imA && imA.complete && imA.naturalWidth);
+            const okB = !!(imB && imB.complete && imB.naturalWidth);
+
+            ctx.clearRect(0, 0, cw, ch);
+            if (!okA && !okB) return;
+
+            const cam = cameraEm(t);
+            const sBase = Math.max(cw / W, ch / H);
+            const s = sBase * cam.z;
+            let tx = cw / 2 - cam.cx * s;
+            let ty = ch / 2 - cam.cy * s;
+            tx = Math.min(0, Math.max(cw - W * s, tx));
+            ty = Math.min(0, Math.max(ch - H * s, ty));
+
+            ctx.save();
+            ctx.translate(tx, ty);
+            ctx.scale(s, s);
+
+            // 1. Base (campo já verde, mas vilas ainda sem panos verdes)
+            if (okA) ctx.drawImage(imA, 0, 0, W, H);
+
+            // 2. Panos, laços e bandeirinhas verdes brotam EM CADA VILA somente quando o grupo chega nela!
+            if (okB) {
+                const completo = reduzido() || t >= 20.4;
+                if (completo) {
+                    ctx.drawImage(imB, 0, 0, W, H);
+                } else {
+                    garantirBuffer();
+                    if (st.bctx) {
+                        const m = st.bctx;
+                        m.clearRect(0, 0, W, H);
+                        m.globalCompositeOperation = 'source-over';
+
+                        const bola = (x, y, r) => {
+                            if (r <= 1) return;
+                            const gr = m.createRadialGradient(x, y, r * 0.48, x, y, r);
+                            gr.addColorStop(0, 'rgba(0,0,0,1)');
+                            gr.addColorStop(0.78, 'rgba(0,0,0,0.92)');
+                            gr.addColorStop(1, 'rgba(0,0,0,0)');
+                            m.fillStyle = gr;
+                            m.beginPath();
+                            m.arc(x, y, r, 0, Math.PI * 2);
+                            m.fill();
+                        };
+
+                        VILAS.forEach((v) => {
+                            const u = suave((t - v.tChega) / 1.10);
+                            if (u > 0) bola(v.x, v.y, v.rMax * u);
+                        });
+
+                        m.globalCompositeOperation = 'source-in';
+                        m.drawImage(imB, 0, 0, W, H);
+                        m.globalCompositeOperation = 'source-over';
+                        ctx.drawImage(st.buf, 0, 0, W, H);
+                    }
+                }
+            }
+
+            // 3. Multidão orgânica unida: cada vila aguarda SEM verde até o grupo original chegar fisicamente ali;
+            // ao chegar, os moradores vestem verde e entram juntos na marcha crescente até a multidão diante do palácio!
+            if (!st.pessoas.length) criarMultidao();
+            if (st.pessoas.length) {
+                const dLider = distMestre(t);
+                // Na chegada ao palácio, a cauda da multidão continua avançando suavemente até se reunir diante do portão
+                const dCaudaExtra = t > DUR_MARCHA ? (t - DUR_MARCHA) * 95 : 0;
+                const visiveis = [];
+                for (let i = 0; i < st.pessoas.length; i++) {
+                    const p = st.pessoas[i];
+                    const temVerde = reduzido() ? 1 : suave((t - p.tVerde) / 0.45);
+                    let x, y, dir = 1, andando = false;
+
+                    if (reduzido()) {
+                        const q = amostrarPoli(POLI_MESTRE, p.distFim);
+                        x = q.x + q.nx * p.latFim * 0.42;
+                        y = q.y + q.ny * p.latFim * 0.25;
+                        dir = q.dir;
+                    } else {
+                        // A distância alvo do morador na polilinha-mestre acompanha o líder com defasagem natural `atrasoDist`
+                        const dAlvo = dLider + dCaudaExtra - p.atrasoDist;
+                        if (t < p.tChega || dAlvo <= p.dVila + 1) {
+                            // Ainda aguardando na sua vila (sem verde antes de tChega; vestindo verde durante a pausa)
+                            x = p.espX;
+                            y = p.espY;
+                        } else if (dAlvo < p.distFim) {
+                            const q = amostrarPoli(POLI_MESTRE, dAlvo);
+                            const fatorPersp = limitar((q.y - 170) / 460, 0.36, 1.05);
+                            const ent = suave((dAlvo - p.dVila) / 42);
+                            const ex = q.x + q.nx * p.lat * fatorPersp;
+                            const ey = q.y + q.ny * p.lat * fatorPersp * 0.5;
+                            x = lerp(p.espX, ex, ent);
+                            y = lerp(p.espY, ey, ent);
+                            dir = q.dir;
+                            // Durante as pausas curtas em cada vila, quem já alcançou o grupo naquela vila faz uma paradinha alegre
+                            const emPausa = (t > 5.12 && t < 5.96 && dAlvo >= D_V2 - 90)
+                                || (t > 11.72 && t < 12.56 && dAlvo >= D_V3 - 130)
+                                || (t > 18.32 && t < 19.26 && dAlvo >= D_V4 - 160);
+                            andando = !emPausa;
+                        } else {
+                            // Chegou na grande multidão diante do portão do palácio!
+                            const q = amostrarPoli(POLI_MESTRE, p.distFim);
+                            const fatorPersp = limitar((q.y - 170) / 460, 0.36, 1.05);
+                            x = q.x + q.nx * p.latFim * fatorPersp;
+                            y = q.y + q.ny * p.latFim * fatorPersp * 0.45;
+                            dir = q.dir;
+                            andando = false;
+                        }
+                    }
+                    const esc = limitar(0.38 + ((y - 195) / 445) * 0.67, 0.36, 1.08);
+                    visiveis.push({ p, x, y, esc, andando, temVerde, dir });
+                }
+                visiveis.sort((a, b) => a.y - b.y);
+                for (let i = 0; i < visiveis.length; i++) {
+                    const v = visiveis[i];
+                    desenharPessoa(ctx, v.p, v.x, v.y, v.esc, v.andando, v.temVerde, t, v.dir);
+                }
+            }
+
+            // 4. Roda d'água viva ("chuá, chuá, chuá, com uma fita verde dançando na ponta") + brilho no espantalho
+            if (!reduzido() && t >= 18.35) {
+                const age = t - 18.35;
+                // Fita verde brilhando ao redor do aro da roda d'água girando
+                const ang = age * 2.1;
+                const fx = RODA.x + Math.cos(ang) * 32;
+                const fy = RODA.y + Math.sin(ang) * 32;
+                ctx.save();
+                ctx.strokeStyle = '#15803D';
+                ctx.lineWidth = 5;
+                ctx.lineCap = 'round';
+                ctx.beginPath();
+                ctx.moveTo(fx, fy);
+                ctx.quadraticCurveTo(fx + Math.cos(ang + 0.7) * 14, fy + Math.sin(ang + 0.7) * 14, fx + Math.cos(ang + 1.2) * 20, fy + Math.sin(ang + 1.2) * 20);
+                ctx.stroke();
+                ctx.strokeStyle = '#4ADE80';
+                ctx.lineWidth = 2.5;
+                ctx.stroke();
+
+                // Gotinhas de água saltando na base da roda
+                for (let g = 0; g < 5; g++) {
+                    const ph = (age * 2.3 + g * 0.2) % 1;
+                    const gx = RODA.x - 16 + g * 7 + Math.sin(ph * 4 + g) * 4;
+                    const gy = RODA.y + 34 - Math.sin(ph * Math.PI) * 18;
+                    ctx.fillStyle = `rgba(224, 242, 254, ${(Math.sin(ph * Math.PI) * 0.92).toFixed(3)})`;
+                    ctx.beginPath();
+                    ctx.arc(gx, gy, 3.2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                // Brilho quentinho no espantalho sorrindo com pano verde
+                if (age < 2.2) {
+                    const ea = Math.sin(limitar(age / 2.2, 0, 1) * Math.PI) * 0.7;
+                    const ge = ctx.createRadialGradient(ESPANTALHO.x, ESPANTALHO.y, 4, ESPANTALHO.x, ESPANTALHO.y, 46);
+                    ge.addColorStop(0, `rgba(254, 240, 138, ${ea.toFixed(3)})`);
+                    ge.addColorStop(1, 'rgba(254, 240, 138, 0)');
+                    ctx.fillStyle = ge;
+                    ctx.beginPath();
+                    ctx.arc(ESPANTALHO.x, ESPANTALHO.y, 46, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+
+            // 5. Folhinhas de papel recortado voando a cada aldeia que fica verde
+            if (st.folhas.length) {
+                st.folhas = st.folhas.filter((f) => {
+                    const dt = t - f.t0;
+                    if (dt < 0 || dt > f.vida) return false;
+                    const u = dt / f.vida;
+                    const x = f.x + f.vx * dt + Math.sin(dt * 5 + f.rot) * 10;
+                    const y = f.y + f.vy * dt + 42 * dt * dt;
+                    ctx.save();
+                    ctx.globalAlpha = (1 - u * u) * 0.92;
+                    ctx.translate(x, y);
+                    ctx.rotate(f.rot + f.vr * dt);
+                    ctx.fillStyle = f.cor;
+                    ctx.beginPath();
+                    ctx.ellipse(0, 0, f.tam, f.tam * 0.55, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.restore();
+                    return true;
+                });
+            }
+
+            // 6. Rótulos discretos em papel creme que brotam em cada aldeia quando o grupo chega
+            VILAS.forEach((v) => {
+                const a = reduzido() ? 1 : suave((t - (v.tChega + 0.15)) / 0.45);
+                if (a > 0) {
+                    const ly = v.id === 1 ? v.y + 84 : v.id === 4 ? v.y + 92 : v.y + 74;
+                    pill(ctx, v.x, ly, v.nome, a * 0.96);
+                }
+            });
+
+            ctx.restore();
+        }
+
+        function atualizarMarcos(t) {
+            VILAS.forEach((v) => {
+                if (t >= v.tChega && !st.marcos.has(v.id)) {
+                    st.marcos.add(v.id);
+                    tocarNota(v.freq, 0.12);
+                    soltarFolhas(v.x, v.y, 14);
+                    legenda(`💚 ${v.nome} Ganhou Panos Verdes!`);
+                    if (v.id === 4) {
+                        tocarAguaRoda();
+                    }
+                }
+            });
+            if (t >= 20.6 && !st.marcos.has('subida')) {
+                st.marcos.add('subida');
+                legenda('💚 As Aldeias Unidas Sobem Rumo ao Palácio!');
+            }
+            if (t >= DUR_MARCHA && !st.marcos.has('fim')) {
+                st.marcos.add('fim');
+                tocarAcordeFinal();
+                legenda('💚 Uma Grande Multidão de Verde Diante do Palácio!');
+            }
+        }
+
+        function laço(agora) {
+            if (!st.aberto || !pagina4Visivel()) {
+                st.raf = 0;
+                return;
+            }
+            st.tempo = (agora - st.t0) / 1000;
+            atualizarMarcos(st.tempo);
+            desenhar(st.tempo);
+            if (!reduzido()) {
+                st.raf = requestAnimationFrame(laço);
+            } else {
+                st.raf = 0;
+            }
         }
 
         function fechar() {
-            limparTimers();
-            aberto = false;
+            if (st.raf) { cancelAnimationFrame(st.raf); st.raf = 0; }
+            st.aberto = false;
+            st.folhas = [];
+            st.marcos.clear();
             if (typeof document === 'undefined') return;
             const el = document.getElementById('rh5-mapa-p4');
-            if (el) el.classList.remove('aberto', 'etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
-            atualizarBotao(false);
+            if (el) el.classList.remove('aberto');
+            atualizarBotoes(false);
+            legenda('🗺️ Aldeia Chama Aldeia');
         }
 
-        function iniciar({ alternar = false } = {}) {
+        function iniciar({ alternar = false, recomecar = false } = {}) {
             if (typeof document === 'undefined') return;
-            if (alternar && aberto) { fechar(); return; }
-            limparTimers();
+            if (alternar && st.aberto && !recomecar) { fechar(); return; }
+            if (st.raf) { cancelAnimationFrame(st.raf); st.raf = 0; }
             const el = document.getElementById('rh5-mapa-p4');
             if (!el) return;
-            aberto = true;
-            atualizarBotao(true);
-            el.classList.remove('etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
-            el.classList.add('aberto');
 
-            const red = typeof window !== 'undefined' && window.matchMedia &&
-                window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            if (red) {
-                el.classList.add('etapa-1', 'etapa-2', 'etapa-3', 'etapa-4');
-                tocarNota(587.3);
-                timers.push(setTimeout(() => fechar(), 4800));
+            carregarImagens();
+            criarMultidao();
+            st.aberto = true;
+            st.tempo = 0;
+            st.t0 = performance.now();
+            st.folhas = [];
+            st.marcos.clear();
+            el.classList.add('aberto');
+            atualizarBotoes(true);
+            legenda('🗺️ O Reino Vai Ficando Verde...');
+
+            if (reduzido()) {
+                st.tempo = DUR_MARCHA + 3;
+                tocarNota(587.33, 0.11);
+                legenda('💚 Uma Grande Multidão de Verde Diante do Palácio!');
+                desenhar(st.tempo);
                 return;
             }
-
-            const passos = [
-                { ms: 260, cls: 'etapa-1', freq: 523.25 },
-                { ms: 1450, cls: 'etapa-2', freq: 587.33 },
-                { ms: 2650, cls: 'etapa-3', freq: 659.25 },
-                { ms: 3850, cls: 'etapa-4', freq: 783.99 }
-            ];
-            passos.forEach(p => {
-                timers.push(setTimeout(() => {
-                    if (!aberto) return;
-                    el.classList.add(p.cls);
-                    tocarNota(p.freq);
-                }, p.ms));
-            });
-            timers.push(setTimeout(() => { if (aberto) fechar(); }, 6500));
+            desenhar(0);
+            st.raf = requestAnimationFrame(laço);
         }
 
         function htmlMapa() {
             return `<div id="rh5-mapa-p4" class="rh5-mapa-palco" aria-hidden="true">
-                <svg class="rh5-mapa-svg" viewBox="0 0 1376 768" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa do reino ficando verde aldeia por aldeia">
-                    <defs>
-                        <linearGradient id="rh5-perg" x1="0" y1="0" x2="1" y2="1">
-                            <stop offset="0%" stop-color="#FAF0D2"/>
-                            <stop offset="55%" stop-color="#F1DEAE"/>
-                            <stop offset="100%" stop-color="#E5C98E"/>
-                        </linearGradient>
-                        <linearGradient id="rh5-rio" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#7DD3FC"/>
-                            <stop offset="100%" stop-color="#38BDF8"/>
-                        </linearGradient>
-                    </defs>
-                    <!-- Pergaminho de papel recortado com bordas em camadas -->
-                    <rect x="44" y="34" width="1288" height="700" rx="30" fill="#B68B4C"/>
-                    <rect x="56" y="44" width="1264" height="680" rx="24" fill="url(#rh5-perg)" stroke="#C7A264" stroke-width="5"/>
-                    <rect x="76" y="64" width="1224" height="640" rx="18" fill="none" stroke="#CFAF74" stroke-width="3" stroke-dasharray="12 10"/>
-
-                    <!-- Colinas suaves de papel -->
-                    <path d="M90 610 Q280 510 510 570 T980 540 T1286 595 L1286 688 L90 688 Z" fill="#E3CE98" opacity="0.72"/>
-                    <path d="M90 360 Q320 260 610 315 T1286 270 L1286 430 L90 430 Z" fill="#E8D4A2" opacity="0.58"/>
-
-                    <!-- Rio serpenteando pela Vila do Rio -->
-                    <path d="M94 656 C188 612 222 542 290 502 C352 466 372 396 426 356" fill="none" stroke="#0284C7" stroke-width="34" stroke-linecap="round" opacity="0.22"/>
-                    <path d="M94 652 C188 608 222 538 290 498 C352 462 372 392 426 352" fill="none" stroke="url(#rh5-rio)" stroke-width="24" stroke-linecap="round"/>
-
-                    <!-- Rosa dos ventos discreta -->
-                    <g transform="translate(154 134)" opacity="0.82">
-                        <circle cx="0" cy="0" r="34" fill="#FBF5E4" stroke="#B68B4C" stroke-width="3"/>
-                        <path d="M0 -28 L7 -7 L28 0 L7 7 L0 28 L-7 7 L-28 0 L-7 -7 Z" fill="#B45309"/>
-                        <circle cx="0" cy="0" r="6" fill="#FDE68A"/>
-                    </g>
-
-                    <!-- Título do mapa -->
-                    <g transform="translate(688 112)">
-                        <rect x="-245" y="-30" width="490" height="54" rx="27" fill="#FFFBEB" stroke="#B45309" stroke-width="3"/>
-                        <text x="0" y="6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#78350F">🗺️ O Reino Vai Ficando Verde</text>
-                    </g>
-
-                    <!-- Estrada base (pontilhada marrom) -->
-                    <path d="M248 532 Q365 445 505 326" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
-                    <path d="M535 328 Q685 368 830 462" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
-                    <path d="M858 456 Q998 395 1110 278" fill="none" stroke="#A67C46" stroke-width="9" stroke-linecap="round" stroke-dasharray="14 14"/>
-
-                    <!-- Estrada ficando verde passo a passo -->
-                    <path class="rh5-mapa-rota rh5-rota-12" d="M248 532 Q365 445 505 326" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
-                    <path class="rh5-mapa-rota rh5-rota-23" d="M535 328 Q685 368 830 462" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
-                    <path class="rh5-mapa-rota rh5-rota-34" d="M858 456 Q998 395 1110 278" fill="none" stroke="#15803D" stroke-width="11" stroke-linecap="round"/>
-
-                    <!-- ALDEIA 1: Vila do Rio -->
-                    <g transform="translate(238 538)">
-                        <ellipse class="rh5-vila-verde rh5-v1" cx="0" cy="8" rx="116" ry="74" fill="#4ADE80" opacity="0.46"/>
-                        <ellipse class="rh5-vila-verde rh5-v1" cx="0" cy="8" rx="84" ry="52" fill="#22C55E" opacity="0.62"/>
-                        <rect x="-46" y="-26" width="54" height="44" rx="4" fill="#FFF7ED" stroke="#854D0E" stroke-width="3"/>
-                        <polygon points="-54,-24 -19,-58 16,-24" fill="#B45309"/>
-                        <rect x="14" y="-16" width="40" height="34" rx="4" fill="#FEF3C7" stroke="#854D0E" stroke-width="3"/>
-                        <polygon points="8,-14 34,-42 60,-14" fill="#92400E"/>
-                        <!-- Fita verde brotando -->
-                        <g class="rh5-vila-verde rh5-v1">
-                            <path d="M-24,-58 L-24,-84 L4,-74 L-24,-64 Z" fill="#15803D"/>
-                            <circle cx="-24" cy="-58" r="5" fill="#166534"/>
-                            <rect x="-32" y="-12" width="26" height="9" rx="4" fill="#16A34A"/>
-                        </g>
-                        <rect x="-86" y="32" width="172" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
-                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">1. Vila do Rio</text>
-                    </g>
-
-                    <!-- ALDEIA 2: Feiras -->
-                    <g transform="translate(520 320)">
-                        <ellipse class="rh5-vila-verde rh5-v2" cx="0" cy="8" rx="116" ry="72" fill="#4ADE80" opacity="0.46"/>
-                        <ellipse class="rh5-vila-verde rh5-v2" cx="0" cy="8" rx="82" ry="50" fill="#22C55E" opacity="0.62"/>
-                        <!-- Barraca de feira -->
-                        <rect x="-48" y="-20" width="96" height="40" rx="5" fill="#FFF7ED" stroke="#9A3412" stroke-width="3"/>
-                        <path d="M-56,-20 L-42,-46 L42,-46 L56,-20 Z" fill="#EA580C"/>
-                        <path d="M-24,-20 L-16,-46 L16,-46 L24,-20 Z" fill="#FDE047"/>
-                        <g class="rh5-vila-verde rh5-v2">
-                            <path d="M0,-46 L0,-76 L30,-66 L0,-56 Z" fill="#15803D"/>
-                            <path d="M-48,-16 Q0,-2 48,-16" fill="none" stroke="#16A34A" stroke-width="8" stroke-linecap="round"/>
-                        </g>
-                        <rect x="-76" y="32" width="152" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
-                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">2. Feiras</text>
-                    </g>
-
-                    <!-- ALDEIA 3: Moinhos -->
-                    <g transform="translate(842 462)">
-                        <ellipse class="rh5-vila-verde rh5-v3" cx="0" cy="8" rx="116" ry="72" fill="#4ADE80" opacity="0.46"/>
-                        <ellipse class="rh5-vila-verde rh5-v3" cx="0" cy="8" rx="82" ry="50" fill="#22C55E" opacity="0.62"/>
-                        <!-- Moinho de vento -->
-                        <path d="M-26,20 L-18,-36 L18,-36 L26,20 Z" fill="#E7E5E4" stroke="#57534E" stroke-width="3"/>
-                        <polygon points="-24,-36 0,-60 24,-36" fill="#92400E"/>
-                        <g stroke="#78350F" stroke-width="7" stroke-linecap="round">
-                            <line x1="-34" y1="-64" x2="34" y2="-10"/>
-                            <line x1="34" y1="-64" x2="-34" y2="-10"/>
-                        </g>
-                        <g class="rh5-vila-verde rh5-v3">
-                            <circle cx="0" cy="-37" r="10" fill="#16A34A"/>
-                            <path d="M30,-60 C46,-70 54,-56 44,-46" fill="none" stroke="#15803D" stroke-width="7" stroke-linecap="round"/>
-                        </g>
-                        <rect x="-82" y="32" width="164" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
-                        <text x="0" y="56" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">3. Moinhos</text>
-                    </g>
-
-                    <!-- ALDEIA 4: Vila do Moinho -->
-                    <g transform="translate(1118 268)">
-                        <ellipse class="rh5-vila-verde rh5-v4" cx="0" cy="8" rx="126" ry="78" fill="#4ADE80" opacity="0.50"/>
-                        <ellipse class="rh5-vila-verde rh5-v4" cx="0" cy="8" rx="90" ry="56" fill="#16A34A" opacity="0.64"/>
-                        <!-- Casa do moinho + roda d'água + espantalho -->
-                        <rect x="-46" y="-28" width="60" height="48" rx="4" fill="#FFF7ED" stroke="#78350F" stroke-width="3"/>
-                        <polygon points="-54,-28 -16,-62 22,-28" fill="#B45309"/>
-                        <circle cx="24" cy="-2" r="22" fill="none" stroke="#78350F" stroke-width="6"/>
-                        <line x1="24" y1="-24" x2="24" y2="20" stroke="#78350F" stroke-width="4"/>
-                        <line x1="2" y1="-2" x2="46" y2="-2" stroke="#78350F" stroke-width="4"/>
-                        <g class="rh5-vila-verde rh5-v4">
-                            <path d="M-16,-62 L-16,-94 L18,-82 L-16,-70 Z" fill="#15803D"/>
-                            <path d="M40,-16 C60,-28 66,-6 52,4" fill="none" stroke="#22C55E" stroke-width="8" stroke-linecap="round"/>
-                        </g>
-                        <rect x="-102" y="34" width="204" height="36" rx="18" fill="#FFFBEB" stroke="#15803D" stroke-width="3"/>
-                        <text x="0" y="58" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="22" fill="#065F46">4. Vila do Moinho</text>
-                    </g>
-
-                    <!-- Faixa final quando todo o reino fica verde -->
-                    <g transform="translate(688 656)">
-                        <g class="rh5-mapa-faixa-fim">
-                            <rect x="-385" y="-26" width="770" height="52" rx="26" fill="#065F46" stroke="#34D399" stroke-width="3"/>
-                            <text x="0" y="8" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="23" fill="#FFFBEB">💚 Aldeia por aldeia, tudo ficou verdinho feito grama depois da chuva!</text>
-                        </g>
-                    </g>
-                </svg>
+                <canvas id="rh5-mapa-canvas" class="rh5-mapa-canvas" role="img" aria-label="Mapa-maquete 3D em papel recortado do reino ficando verde aldeia por aldeia"></canvas>
             </div>`;
         }
 
@@ -1221,11 +1689,43 @@
                     <span class="rh5-nota-ico" aria-hidden="true">🗺️</span>
                     <span class="rh5-btn-txt">Ver o mapa ficar verde</span>
                 </button>
+                <button type="button" id="rh5-btn-mapa-rever" class="rh5-btn-cancao" data-rh5-mapa-rever="4" style="display:none" aria-label="Rever o mapa ficando verde">
+                    <span class="rh5-nota-ico" aria-hidden="true">🔄</span>
+                    <span class="rh5-btn-txt">Ver de novo</span>
+                </button>
             </div>`;
         }
 
+        function conectar() {
+            if (typeof document === 'undefined' || st.observado) return;
+            const palco = document.getElementById('rh5-mapa-p4');
+            const sec = document.getElementById('page-4');
+            if (!palco || !sec) return;
+            st.observado = true;
+            if (typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(() => { if (st.aberto) desenhar(st.tempo); }).observe(palco);
+            }
+            if (typeof MutationObserver !== 'undefined') {
+                new MutationObserver(() => {
+                    if (!pagina4Visivel() && st.raf) {
+                        cancelAnimationFrame(st.raf);
+                        st.raf = 0;
+                    } else if (pagina4Visivel() && st.aberto && !st.raf && !reduzido()) {
+                        st.raf = requestAnimationFrame(laço);
+                    }
+                }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+            }
+        }
+
         if (typeof document !== 'undefined') {
+            document.addEventListener('DOMContentLoaded', () => setTimeout(conectar, 0));
             document.addEventListener('click', (ev) => {
+                const rev = ev.target.closest && ev.target.closest('[data-rh5-mapa-rever]');
+                if (rev) {
+                    ev.stopPropagation();
+                    iniciar({ recomecar: true });
+                    return;
+                }
                 const btn = ev.target.closest && ev.target.closest('[data-rh5-mapa]');
                 if (!btn) return;
                 ev.stopPropagation();
@@ -1233,7 +1733,7 @@
             });
         }
 
-        return { htmlMapa, htmlBotao, iniciar, fechar };
+        return { htmlMapa, htmlBotao, iniciar, fechar, desenhar };
     })();
 
     /* =========================================================================
@@ -2032,6 +2532,7 @@
                     real: 'p4-real.webp', emoji: "🗺️",
                     alt: "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
                     legendaReal: "🗺️ Aldeia Chama Aldeia",
+                    precarregar: ['p4-mapa-antes.webp', 'p4-mapa-verde.webp'],
                     extra: RH5Mapa.htmlMapa(),
                     extraAbaixo: RH5Mapa.htmlBotao(),
                     narracaoAcoes: [
