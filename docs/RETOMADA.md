@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-13, noite: escaleta final da Robin Hood Parte 6 aprovada + Nano Banana 3 como padrão)
+# 🔁 Retomada — onde o trabalho parou (2026-12-13, noite: Robin Hood Parte 6 em rascunho de texto + 4 atividades)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,12 @@
 
 ## 1. Estado atual
 
+- **2026-12-13 (noite — primeira versão de texto + 4 atividades da Robin Hood Parte 6 em rascunho)**:
+  - **Robin Hood — Parte 6 (*O Hóspede Encapuzado e as Novas Leis*)** montada em [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) (`rascunho: true`, registrada em [`assets/js/acervo.js`](../assets/js/acervo.js) → `sobre.html` → Rascunhos), fechando **Fases 2 e 1b** ([`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md)).
+  - **16 páginas (Capa + Caps. 72–86)**: 5 blocos redigidos, lapidados por `@revisor-literario`, auditados por `@diversidade-compliance` (5 notas factuais checadas na web registradas em [`pesquisa/ROBIN-HOOD.md`](pesquisa/ROBIN-HOOD.md): Magna Carta 1215, Parlamento de 1265, Lei 12.030/2009 Polícia Científica, Resolução CNJ 225/2016 Justiça Restaurativa e Frevo IPHAN/UNESCO + licença declarada de *milho*) e aprovados por `@autor-opus`.
+  - **4 atividades de alfabetização** (rotação 4/4 frente à P5, zero código novo no motor): Pág. 3 / Cap. 74 (`escolha` rima: `CANTINHO`/`SOZINHO`, `VERDADE`/`AMIZADE`, `VISITANTE`/`IMPORTANTE`), Pág. 6 / Cap. 77 (`silabas`: `CARIMBO`, `RASCUNHO`, `RECIBO`), Pág. 10 / Cap. 81 (`completar` dígrafos `CH`/`LH`/`NH`: `CHUVA`, `MILHO`, `GALINHA`), Pág. 13 / Cap. 84 (`ordem` + distratora `POUCOS`: `A LEI VALE PARA TODOS`, com `celebrarCasaDoPovo`).
+  - **Canção em ritmo de frevo (Caps. 85–86)** mantida reservada para o autor humano pensar e refinar agora com os textos prontos (Fase 2c). **Gasto: US$ 0,00.**
+  - 🛑 **Próximo passo**: leitura do rascunho de texto pelo autor (Fase 3), criação/refino do hino em ritmo de frevo dos Caps. 85–86 (Fase 2c) e depois arte em Nano Banana 3 + animações (Fases 4–4b).
 - **2026-12-13 (noite — escaleta definitiva da Robin Hood Parte 6 aprovada pelo humano)**:
   - **Robin Hood — Parte 6 (*O Hóspede Encapuzado e as Novas Leis*): escaleta de enredo 100% fechada e aprovada** ([`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md), **Capa + 15 capítulos, Caps. 72–86 = 16 páginas**; [`PLANO-ROBIN-HOOD.md`](PLANO-ROBIN-HOOD.md) §1, §2.3 e §5.1 item 17).
   - **Principais decisões fechadas**:

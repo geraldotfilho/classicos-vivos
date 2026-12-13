@@ -1,0 +1,2548 @@
+{
+  "obra": "Robin Hood",
+  "parte": 6,
+  "audio": "robin-hood/audio/<voz>/parte-6/<id>.mp3",
+  "audioPalavras": "robin-hood/audio/palavras/<slug>.mp3",
+  "frases": [
+    {
+      "id": "p0-s0",
+      "pagina": 0,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Robin Hood. Parte 6: O Hóspede Encapuzado e as Novas Leis",
+      "fala": "Robin Hood. Parte 6: O Hóspede Encapuzado e as Novas Leis",
+      "hash": "96428f5eb1"
+    },
+    {
+      "id": "p0-s1",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Nesta parte, o sol desponta na colina de Nortigão, e o PORTÃO de ferro do palácio continua fechado.",
+      "fala": "Nesta parte, o sol desponta na colina de Nortigão, e o portão de ferro do palácio continua fechado.",
+      "hash": "06d9319d63"
+    },
+    {
+      "id": "p0-s2",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas.",
+      "fala": "Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas.",
+      "hash": "56b018ed6f"
+    },
+    {
+      "id": "p0-s3",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias.",
+      "fala": "Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias.",
+      "hash": "d0ae8d228d"
+    },
+    {
+      "id": "p0-s4",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "O dia da VERDADE chegou!",
+      "fala": "O dia da verdade chegou!",
+      "hash": "5cbfa2abeb"
+    },
+    {
+      "id": "p0-s5",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Bem cedinho, um visitante misterioso de capa simples e CAPUZ escapa pelos fundos do palácio.",
+      "fala": "Bem cedinho, um visitante misterioso de capa simples e capuz escapa pelos fundos do palácio.",
+      "hash": "a4c6a6ed42"
+    },
+    {
+      "id": "p0-s6",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Ninguém faz ideia de quem anda escondido ali debaixo!",
+      "fala": "Ninguém faz ideia de quem anda escondido ali debaixo!",
+      "hash": "67ebd3eb7a"
+    },
+    {
+      "id": "p0-s7",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Primeiro, ele bate numa cela cheia de música.",
+      "fala": "Primeiro, ele bate numa cela cheia de música.",
+      "hash": "6f89ce9f7a"
+    },
+    {
+      "id": "p0-s8",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho.",
+      "fala": "Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho.",
+      "hash": "4ee89cb644"
+    },
+    {
+      "id": "p0-s9",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "Logo as provas chegam à mesa, e o reino inteiro constrói um novo combinado de leis mais justas.",
+      "fala": "Logo as provas chegam à mesa, e o reino inteiro constrói um novo combinado de leis mais justas.",
+      "hash": "44a9050572"
+    },
+    {
+      "id": "p0-s10",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "Será que esse portão finalmente vai se abrir para uma grande festa?",
+      "fala": "Será que esse portão finalmente vai se abrir para uma grande festa?",
+      "hash": "7cc37f8f8d"
+    },
+    {
+      "id": "p1-s0",
+      "pagina": 1,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 72. Lanças de Pé. Ninguém Se Mexe Diante da Canção",
+      "fala": "Capítulo 72. Lanças de Pé. Ninguém Se Mexe Diante da Canção",
+      "hash": "bfdcd3ddf0"
+    },
+    {
+      "id": "p1-s1",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "O sol dourava a colina, e o canto das aldeias subia pelos muros.",
+      "fala": "O sol dourava a colina, e o canto das aldeias subia pelos muros.",
+      "hash": "2e16c7b40d"
+    },
+    {
+      "id": "p1-s2",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado.",
+      "fala": "Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado.",
+      "hash": "0d132b5247"
+    },
+    {
+      "id": "p1-s3",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a MULTIDÃO.",
+      "fala": "O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a multidão.",
+      "hash": "30d5f752fe"
+    },
+    {
+      "id": "p1-s4",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Ninguém se mexeu!",
+      "fala": "Ninguém se mexeu!",
+      "hash": "d1021625be"
+    },
+    {
+      "id": "p1-s5",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as LANÇAS continuaram de pé, apontadas para o céu.",
+      "fala": "Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as lanças continuaram de pé, apontadas para o céu.",
+      "hash": "44aeffe899"
+    },
+    {
+      "id": "p1-s6",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Bufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa!",
+      "fala": "Bufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa!",
+      "hash": "2a68d998fa"
+    },
+    {
+      "id": "p1-s7",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Entrou no salão esbaforido.",
+      "fala": "Entrou no salão esbaforido.",
+      "hash": "ede774fbd5"
+    },
+    {
+      "id": "p1-s8",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete.",
+      "fala": "O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete.",
+      "hash": "c021b7da4d"
+    },
+    {
+      "id": "p1-s9",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "— Majestade, é uma REVOLTA! — gritou, apontando para a janela.",
+      "fala": "Majestade, é uma revolta! gritou, apontando para a janela.",
+      "hash": "1a1fc557c6"
+    },
+    {
+      "id": "p1-s10",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "— Mande prender todo mundo agora mesmo!",
+      "fala": "Mande prender todo mundo agora mesmo!",
+      "hash": "07bec0e039"
+    },
+    {
+      "id": "p1-s11",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "A Rainha Leonor deu um passo à frente e o cortou, serena e firme: — Não é revolta, Xerife.",
+      "fala": "A Rainha Leonor deu um passo à frente e o cortou, serena e firme: Não é revolta, Xerife.",
+      "hash": "1c82c14115"
+    },
+    {
+      "id": "p1-s12",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "É gente querendo ser ouvida.",
+      "fala": "É gente querendo ser ouvida.",
+      "hash": "2b7e17e487"
+    },
+    {
+      "id": "p1-s13",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Olhe lá fora: ninguém está derrubando portão nem procurando briga.",
+      "fala": "Olhe lá fora: ninguém está derrubando portão nem procurando briga.",
+      "hash": "b200a6c7c3"
+    },
+    {
+      "id": "p1-s14",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "O Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito.",
+      "fala": "O Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito.",
+      "hash": "d2ab5aab7a"
+    },
+    {
+      "id": "p1-s15",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "O rei olhou para fora.",
+      "fala": "O rei olhou para fora.",
+      "hash": "6b77cddc00"
+    },
+    {
+      "id": "p1-s16",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Olhou para o Xerife suando frio e olhou para a Rainha.",
+      "fala": "Olhou para o Xerife suando frio e olhou para a Rainha.",
+      "hash": "e9edc76aea"
+    },
+    {
+      "id": "p1-s17",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Pela primeira vez, ficou calado, pensando de verdade.",
+      "fala": "Pela primeira vez, ficou calado, pensando de verdade.",
+      "hash": "aa83aaf473"
+    },
+    {
+      "id": "p2-s0",
+      "pagina": 2,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 73. O Plano da Rainha. Sem Coroa e Sem Xerife",
+      "fala": "Capítulo 73. O Plano da Rainha. Sem Coroa e Sem Xerife",
+      "hash": "d3afc9e057"
+    },
+    {
+      "id": "p2-s1",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "A Rainha Leonor pediu ao Xerife que esperasse no corredor por um instante.",
+      "fala": "A Rainha Leonor pediu ao Xerife que esperasse no corredor por um instante.",
+      "hash": "7d44bcc69c"
+    },
+    {
+      "id": "p2-s2",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a CONFISSÃO do próprio mordomo do Xerife.",
+      "fala": "A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a confissão do próprio mordomo do Xerife.",
+      "hash": "8b932c4b7a"
+    },
+    {
+      "id": "p2-s3",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!",
+      "fala": "O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!",
+      "hash": "048b3b13c0"
+    },
+    {
+      "id": "p2-s4",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "O Rei Ricardo arregalou os olhos, sem acreditar: — O meu próprio Xerife fez uma coisa dessas?!",
+      "fala": "O Rei Ricardo arregalou os olhos, sem acreditar: O meu próprio Xerife fez uma coisa dessas?!",
+      "hash": "8e6755e05a"
+    },
+    {
+      "id": "p2-s5",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "A Rainha segurou as mãos dele, firme e carinhosa: — Não precisa acreditar só em mim, Ricardo.",
+      "fala": "A Rainha segurou as mãos dele, firme e carinhosa: Não precisa acreditar só em mim, Ricardo.",
+      "hash": "45906c0613"
+    },
+    {
+      "id": "p2-s6",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Desça lá fora e veja tudo com os próprios olhos, sem COROA e sem Xerife!",
+      "fala": "Desça lá fora e veja tudo com os próprios olhos, sem coroa e sem Xerife!",
+      "hash": "1d11552474"
+    },
+    {
+      "id": "p2-s7",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "A um sinal da Rainha, Tonho chegou da lavanderia trazendo uma capa simples de viagem, com um CAPUZ bem fundo.",
+      "fala": "A um sinal da Rainha, Tonho chegou da lavanderia trazendo uma capa simples de viagem, com um capuz bem fundo.",
+      "hash": "b493acde5c"
+    },
+    {
+      "id": "p2-s8",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Pela primeira vez na vida, o rei largou o veludo fofo e vestiu aquele pano grosso.",
+      "fala": "Pela primeira vez na vida, o rei largou o veludo fofo e vestiu aquele pano grosso.",
+      "hash": "fbd90007d5"
+    },
+    {
+      "id": "p2-s9",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Ficou todo desajeitado, puxando o capuz caído sobre o nariz!",
+      "fala": "Ficou todo desajeitado, puxando o capuz caído sobre o nariz!",
+      "hash": "953fcb4107"
+    },
+    {
+      "id": "p2-s10",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Enquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão.",
+      "fala": "Enquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão.",
+      "hash": "ddeeb4ff8d"
+    },
+    {
+      "id": "p2-s11",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "E barrou o Xerife com o sorriso mais calmo do mundo: — O rei está descansando, Xerife.",
+      "fala": "E barrou o Xerife com o sorriso mais calmo do mundo: O rei está descansando, Xerife.",
+      "hash": "e5acbd987a"
+    },
+    {
+      "id": "p2-s12",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Não incomode!",
+      "fala": "Não incomode!",
+      "hash": "ed87aa5896"
+    },
+    {
+      "id": "p3-s0",
+      "pagina": 3,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 74. O Hóspede da Cela. Pão Dividido e Versos na Gaita",
+      "fala": "Capítulo 74. O Hóspede da Cela. Pão Dividido e Versos na Gaita",
+      "hash": "11967b6052"
+    },
+    {
+      "id": "p3-s1",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto.",
+      "fala": "Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto.",
+      "hash": "045e4f96eb"
+    },
+    {
+      "id": "p3-s2",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Antes de subir ao portão, ele passou primeiro pela cadeia para ver os prisioneiros de perto.",
+      "fala": "Antes de subir ao portão, ele passou primeiro pela cadeia para ver os prisioneiros de perto.",
+      "hash": "c3493aef9b"
+    },
+    {
+      "id": "p3-s3",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Bastião, com a chave de latão no cinto, tlim, tlim, deixou entrar um VISITANTE e piscou, certo de que era amigo das aldeias.",
+      "fala": "Bastião, com a chave de latão no cinto, tlim, tlim, deixou entrar um visitante e piscou, certo de que era amigo das aldeias.",
+      "hash": "62961fa247"
+    },
+    {
+      "id": "p3-s4",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Mesmo presos na cela clara, os sete amigos e Seu Juca receberam o desconhecido como HÓSPEDE de honra!",
+      "fala": "Mesmo presos na cela clara, os sete amigos e Seu Juca receberam o desconhecido como hóspede de honra!",
+      "hash": "34c0496f56"
+    },
+    {
+      "id": "p3-s5",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Partiram o pão fresco e serviram água fria na caneca.",
+      "fala": "Partiram o pão fresco e serviram água fria na caneca.",
+      "hash": "b8591ee245"
+    },
+    {
+      "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.",
+      "fala": "Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.",
+      "hash": "77f2cb9e26"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Seu Juca puxou a GAITA prateada, e Cauã, só na voz, improvisou versinhos rimados de boas-vindas enquanto o bando batia palmas no ritmo.",
+      "fala": "Seu Juca puxou a gaita prateada, e Cauã, só na voz, improvisou versinhos rimados de boas-vindas enquanto o bando batia palmas no ritmo.",
+      "hash": "84808352d3"
+    },
+    {
+      "id": "p3-s8",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?",
+      "fala": "Entre um gole e outro, o visitante perguntou baixinho: E aquela história da Flecha de Ouro, como foi?",
+      "hash": "2b8da3145e"
+    },
+    {
+      "id": "p3-s9",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Robin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens.",
+      "fala": "Robin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens.",
+      "hash": "56473d3664"
+    },
+    {
+      "id": "p3-s10",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "— E vocês têm como provar tudo isso? — perguntou o visitante.",
+      "fala": "E vocês têm como provar tudo isso? perguntou o visitante.",
+      "hash": "e3817e8709"
+    },
+    {
+      "id": "p3-s11",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Robin sorriu tranquilo: — Quem tem as provas é Mariana.",
+      "fala": "Robin sorriu tranquilo: Quem tem as provas é Mariana.",
+      "hash": "7861dd9034"
+    },
+    {
+      "id": "p3-s12",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Ela está lá fora, esperando o rei ouvir.",
+      "fala": "Ela está lá fora, esperando o rei ouvir.",
+      "hash": "4455e4c096"
+    },
+    {
+      "id": "p4-s0",
+      "pagina": 4,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 75. Subindo com o Povo. Pedrinhas na Bota e Pão Quentinho",
+      "fala": "Capítulo 75. Subindo com o Povo. Pedrinhas na Bota e Pão Quentinho",
+      "hash": "a3df1a0207"
+    },
+    {
+      "id": "p4-s1",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Saindo da cadeia, o visitante encapuzado começou a subir a COLINA bem atrás da multidão.",
+      "fala": "Saindo da cadeia, o visitante encapuzado começou a subir a colina bem atrás da multidão.",
+      "hash": "ebbfd82542"
+    },
+    {
+      "id": "p4-s2",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem.",
+      "fala": "Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem.",
+      "hash": "a5fa4aa49b"
+    },
+    {
+      "id": "p4-s3",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "As pedrinhas da ESTRADA apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!",
+      "fala": "As pedrinhas da estrada apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!",
+      "hash": "5c0b0b149f"
+    },
+    {
+      "id": "p4-s4",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Perto dali, Dona Nina, de xale nos ombros e trança grisalha, reparou no passo cansado dele.",
+      "fala": "Perto dali, Dona Nina, de xale nos ombros e trança grisalha, reparou no passo cansado dele.",
+      "hash": "472daae034"
+    },
+    {
+      "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um PANO verde para amarrar no braço.",
+      "fala": "Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um pano verde para amarrar no braço.",
+      "hash": "ac824d82a3"
+    },
+    {
+      "id": "p4-s6",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.",
+      "fala": "O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.",
+      "hash": "979cf5ce5e"
+    },
+    {
+      "id": "p4-s7",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Subindo no meio das famílias, o rei escutou de verdade.",
+      "fala": "Subindo no meio das famílias, o rei escutou de verdade.",
+      "hash": "e805d322a2"
+    },
+    {
+      "id": "p4-s8",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Um feirante contou que o imposto dobrado esvaziava a mesa de casa.",
+      "fala": "Um feirante contou que o imposto dobrado esvaziava a mesa de casa.",
+      "hash": "77652de0c6"
+    },
+    {
+      "id": "p4-s9",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Uma lavradora falou de vizinhos trancados sem prova nem julgamento.",
+      "fala": "Uma lavradora falou de vizinhos trancados sem prova nem julgamento.",
+      "hash": "8332e81210"
+    },
+    {
+      "id": "p4-s10",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Ninguém gritava nem procurava briga: só diziam firme o que viviam todo dia.",
+      "fala": "Ninguém gritava nem procurava briga: só diziam firme o que viviam todo dia.",
+      "hash": "4611ee176a"
+    },
+    {
+      "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Suado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina.",
+      "fala": "Suado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina.",
+      "hash": "c1cee5fcac"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora.",
+      "fala": "Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora.",
+      "hash": "796899928b"
+    },
+    {
+      "id": "p5-s0",
+      "pagina": 5,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 76. O Capuz Cai. O Portão Se Abre por Dentro",
+      "fala": "Capítulo 76. O Capuz Cai. O Portão Se Abre por Dentro",
+      "hash": "6d01353e18"
+    },
+    {
+      "id": "p5-s1",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Do alto do MURO, o Xerife apareceu todo estufado e berrou: — Guardas, parem de olhar para o céu!",
+      "fala": "Do alto do muro, o Xerife apareceu todo estufado e berrou: Guardas, parem de olhar para o céu!",
+      "hash": "c7a98a18ac"
+    },
+    {
+      "id": "p5-s2",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Prendam todos eles agora!",
+      "fala": "Prendam todos eles agora!",
+      "hash": "f837bffdf4"
+    },
+    {
+      "id": "p5-s3",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Os guardas continuaram imóveis, de lanças de pé.",
+      "fala": "Os guardas continuaram imóveis, de lanças de pé.",
+      "hash": "1c02035097"
+    },
+    {
+      "id": "p5-s4",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "E ninguém na multidão recuou nem meio passo.",
+      "fala": "E ninguém na multidão recuou nem meio passo.",
+      "hash": "ca178c5ef8"
+    },
+    {
+      "id": "p5-s5",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Então o homem de capa simples e pano verde no braço abriu caminho até a frente.",
+      "fala": "Então o homem de capa simples e pano verde no braço abriu caminho até a frente.",
+      "hash": "37cb11ee41"
+    },
+    {
+      "id": "p5-s6",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Subiu no caixote do pregoeiro e puxou o capuz para trás.",
+      "fala": "Subiu no caixote do pregoeiro e puxou o capuz para trás.",
+      "hash": "80593aaad3"
+    },
+    {
+      "id": "p5-s7",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "A colina inteira caiu num SILÊNCIO de prender a respiração: era o Rei Ricardo!",
+      "fala": "A colina inteira caiu num silêncio de prender a respiração: era o Rei Ricardo!",
+      "hash": "e224808567"
+    },
+    {
+      "id": "p5-s8",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Lá em cima, o Xerife quase escorregou do muro de susto!",
+      "fala": "Lá em cima, o Xerife quase escorregou do muro de susto!",
+      "hash": "12226c1b94"
+    },
+    {
+      "id": "p5-s9",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora!",
+      "fala": "Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: Abram o portão agora!",
+      "hash": "c4f8eda5a7"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "As grandes folhas de ferro giraram por dentro, rangendo largo: rreeec!",
+      "fala": "As grandes folhas de ferro giraram por dentro, rangendo largo: rreeec!",
+      "hash": "e7827129c0"
+    },
+    {
+      "id": "p5-s11",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "O rei olhou para o povo e mandou soltar na mesma hora o Bando Verde e Seu Juca da cadeia.",
+      "fala": "O rei olhou para o povo e mandou soltar na mesma hora o Bando Verde e Seu Juca da cadeia.",
+      "hash": "c192e3def4"
+    },
+    {
+      "id": "p5-s12",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Bastião voou até a grade, e a chave de latão cantou, tlim, tlim!",
+      "fala": "Bastião voou até a grade, e a chave de latão cantou, tlim, tlim!",
+      "hash": "00bcd60e6e"
+    },
+    {
+      "id": "p5-s13",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Os sete amigos e Seu Juca subiram a colina num pulo.",
+      "fala": "Os sete amigos e Seu Juca subiram a colina num pulo.",
+      "hash": "c2eb1c7bc9"
+    },
+    {
+      "id": "p5-s14",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Mariana correu ao encontro deles num ABRAÇO apertado, de olhos brilhando e a bolsinha das provas firme na mão.",
+      "fala": "Mariana correu ao encontro deles num abraço apertado, de olhos brilhando e a bolsinha das provas firme na mão.",
+      "hash": "ee82998f0c"
+    },
+    {
+      "id": "p6-s0",
+      "pagina": 6,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 77. As Provas na Mesa. Quando os Papéis Falam Mais Alto",
+      "fala": "Capítulo 77. As Provas na Mesa. Quando os Papéis Falam Mais Alto",
+      "hash": "3d6e4a907f"
+    },
+    {
+      "id": "p6-s1",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "O grande salão do palácio abriu as portas para o povo entrar.",
+      "fala": "O grande salão do palácio abriu as portas para o povo entrar.",
+      "hash": "2f70ea8cf2"
+    },
+    {
+      "id": "p6-s2",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "O rei pediu à Rainha Leonor que conduzisse o JULGAMENTO, porque ela sabia ouvir.",
+      "fala": "O rei pediu à Rainha Leonor que conduzisse o julgamento, porque ela sabia ouvir.",
+      "hash": "62111d00c0"
+    },
+    {
+      "id": "p6-s3",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "A Rainha bateu a palma na MESA e avisou firme: — Canção bonita não é prova.",
+      "fala": "A Rainha bateu a palma na mesa e avisou firme: Canção bonita não é prova.",
+      "hash": "2bd69c8804"
+    },
+    {
+      "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "O que vocês têm para mostrar aqui?",
+      "fala": "O que vocês têm para mostrar aqui?",
+      "hash": "ceac01fe64"
+    },
+    {
+      "id": "p6-s5",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Lady Mariana deu um passo à frente e abriu a bolsinha de couro.",
+      "fala": "Lady Mariana deu um passo à frente e abriu a bolsinha de couro.",
+      "hash": "db3c9053a8"
+    },
+    {
+      "id": "p6-s6",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira.",
+      "fala": "Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira.",
+      "hash": "bc0549c821"
+    },
+    {
+      "id": "p6-s7",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Bem embaixo, brilhava o carimbo roxo cheio de tinta, bem diferente do decreto em branco!",
+      "fala": "Bem embaixo, brilhava o carimbo roxo cheio de tinta, bem diferente do decreto em branco!",
+      "hash": "70347deae7"
+    },
+    {
+      "id": "p6-s8",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Depois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou!",
+      "fala": "Depois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou!",
+      "hash": "32bea369b7"
+    },
+    {
+      "id": "p6-s9",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Na mesma hora, a própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
+      "fala": "Na mesma hora, a própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
+      "hash": "950c905598"
+    },
+    {
+      "id": "p6-s10",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Logo atrás vieram as TESTEMUNHAS: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.",
+      "fala": "Logo atrás vieram as testemunhas: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.",
+      "hash": "6b1879db10"
+    },
+    {
+      "id": "p6-s11",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "A mentira inteira desmoronou diante do salão lotado.",
+      "fala": "A mentira inteira desmoronou diante do salão lotado.",
+      "hash": "2a8abd3a1c"
+    },
+    {
+      "id": "p6-s12",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer.",
+      "fala": "A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer.",
+      "hash": "254305cbea"
+    },
+    {
+      "id": "p6-s13",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!",
+      "fala": "Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!",
+      "hash": "25cfcf2a0c"
+    },
+    {
+      "id": "p7-s0",
+      "pagina": 7,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 78. Cheiro de Cavalo Molhado. Todo Mundo Tem Direito à Defesa",
+      "fala": "Capítulo 78. Cheiro de Cavalo Molhado. Todo Mundo Tem Direito à Defesa",
+      "hash": "8cdade68a7"
+    },
+    {
+      "id": "p7-s1",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "De repente, a cortina de veludo tremeu sozinha — e um CHEIRO forte invadiu o salão.",
+      "fala": "De repente, a cortina de veludo tremeu sozinha, e um cheiro forte invadiu o salão.",
+      "hash": "6869198a27"
+    },
+    {
+      "id": "p7-s2",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Cheiro de cavalo molhado!",
+      "fala": "Cheiro de cavalo molhado!",
+      "hash": "7098dc7688"
+    },
+    {
+      "id": "p7-s3",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Atrás do pano grosso, lá estava a capa roxa do Xerife, vinda da lavanderia.",
+      "fala": "Atrás do pano grosso, lá estava a capa roxa do Xerife, vinda da lavanderia.",
+      "hash": "a0e1030a38"
+    },
+    {
+      "id": "p7-s4",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Descoberto, ele saiu choramingando, enxugando o nariz na manga e implorando para não ir preso.",
+      "fala": "Descoberto, ele saiu choramingando, enxugando o nariz na manga e implorando para não ir preso.",
+      "hash": "7aa1e09336"
+    },
+    {
+      "id": "p7-s5",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Boa parte do salão gritou pedindo cadeia na mesma hora.",
+      "fala": "Boa parte do salão gritou pedindo cadeia na mesma hora.",
+      "hash": "913a59f94f"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio!",
+      "fala": "Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: Silêncio!",
+      "hash": "3241965a6e"
+    },
+    {
+      "id": "p7-s7",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Todo mundo tem direito à DEFESA, até mesmo o Xerife diante de tantas provas.",
+      "fala": "Todo mundo tem direito à defesa, até mesmo o Xerife diante de tantas provas.",
+      "hash": "72124470a6"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Sem ouvir o acusado, não existe justiça de verdade!",
+      "fala": "Sem ouvir o acusado, não existe justiça de verdade!",
+      "hash": "f2c7460aaf"
+    },
+    {
+      "id": "p7-s9",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "O Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer?",
+      "fala": "O Xerife engoliu seco e tentou se esgueirar: E se eu disser que foi tudo sem querer?",
+      "hash": "c1bc36f2f8"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "O salão inteiro bufou de revolta.",
+      "fala": "O salão inteiro bufou de revolta.",
+      "hash": "cb3701b59b"
+    },
+    {
+      "id": "p7-s11",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Clara Escarlate deu um passo à frente, firme: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e tranca gente inocente na torre sem querer!",
+      "fala": "Clara Escarlate deu um passo à frente, firme: Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e tranca gente inocente na torre sem querer!",
+      "hash": "97a9c1ea30"
+    },
+    {
+      "id": "p7-s12",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Encostado na parede, o Xerife ainda arriscou outra desculpa: — Então eu fiz tudo sem pensar!",
+      "fala": "Encostado na parede, o Xerife ainda arriscou outra desculpa: Então eu fiz tudo sem pensar!",
+      "hash": "bb76b35530"
+    },
+    {
+      "id": "p7-s13",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Novo burburinho correu pelo salão.",
+      "fala": "Novo burburinho correu pelo salão.",
+      "hash": "5e35b1cfb9"
+    },
+    {
+      "id": "p7-s14",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "A Rainha olhou bem nos olhos dele: — Quem ocupa um CARGO que cuida da vida de tantas famílias não tem o direito de agir sem pensar.",
+      "fala": "A Rainha olhou bem nos olhos dele: Quem ocupa um cargo que cuida da vida de tantas famílias não tem o direito de agir sem pensar.",
+      "hash": "acdd23b21a"
+    },
+    {
+      "id": "p8-s0",
+      "pagina": 8,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 79. A Assinatura do Rei. Uma Coroa Trocada de Mãos",
+      "fala": "Capítulo 79. A Assinatura do Rei. Uma Coroa Trocada de Mãos",
+      "hash": "ff5ac00401"
+    },
+    {
+      "id": "p8-s1",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Encurralado, o Xerife ergueu o queixo, certo de que ia virar o jogo e melar o julgamento: — Esperem aí!",
+      "fala": "Encurralado, o Xerife ergueu o queixo, certo de que ia virar o jogo e melar o julgamento: Esperem aí!",
+      "hash": "f7f5b163b6"
+    },
+    {
+      "id": "p8-s2",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "E o rei?!",
+      "fala": "E o rei?!",
+      "hash": "f372509b45"
+    },
+    {
+      "id": "p8-s3",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Tudo o que eu fiz tinha a ASSINATURA dele!",
+      "fala": "Tudo o que eu fiz tinha a assinatura dele!",
+      "hash": "f0088e3bac"
+    },
+    {
+      "id": "p8-s4",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "O salão inteiro prendeu a respiração e olhou para Ricardo.",
+      "fala": "O salão inteiro prendeu a respiração e olhou para Ricardo.",
+      "hash": "162eabe383"
+    },
+    {
+      "id": "p8-s5",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Em vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente.",
+      "fala": "Em vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente.",
+      "hash": "7e43e01065"
+    },
+    {
+      "id": "p8-s6",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "O rosto dele trazia a calma de quem tinha mudado na cela e na colina.",
+      "fala": "O rosto dele trazia a calma de quem tinha mudado na cela e na colina.",
+      "hash": "9ac04fb718"
+    },
+    {
+      "id": "p8-s7",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Tirou a COROA devagar e falou firme: — É verdade.",
+      "fala": "Tirou a coroa devagar e falou firme: É verdade.",
+      "hash": "9ecdd38880"
+    },
+    {
+      "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Eu governei de olhos fechados entre almofadas, sem enxergar o povo.",
+      "fala": "Eu governei de olhos fechados entre almofadas, sem enxergar o povo.",
+      "hash": "c95083a0e9"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Não tenho cabeça para ser rei.",
+      "fala": "Não tenho cabeça para ser rei.",
+      "hash": "1985eee068"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Diante de todos, Ricardo renunciou ao TRONO e propôs que a Rainha Leonor assumisse a coroa, porque ela sabia ouvir e tinha coragem para cuidar do reino.",
+      "fala": "Diante de todos, Ricardo renunciou ao trono e propôs que a Rainha Leonor assumisse a coroa, porque ela sabia ouvir e tinha coragem para cuidar do reino.",
+      "hash": "8997c2d6af"
+    },
+    {
+      "id": "p8-s11",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!",
+      "fala": "O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!",
+      "hash": "6c78f5e269"
+    },
+    {
+      "id": "p8-s12",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Já sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: — Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente.",
+      "fala": "Já sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente.",
+      "hash": "cea50cd15c"
+    },
+    {
+      "id": "p8-s13",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "E ficou firme ali, pronto até para ir para a prisão.",
+      "fala": "E ficou firme ali, pronto até para ir para a prisão.",
+      "hash": "aa2a91562f"
+    },
+    {
+      "id": "p8-s14",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "O queixo do Xerife caiu até o chão!",
+      "fala": "O queixo do Xerife caiu até o chão!",
+      "hash": "16d4a2ba40"
+    },
+    {
+      "id": "p9-s0",
+      "pagina": 9,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 80. A Farinha Derramada. Reparação em Vez de Vingança",
+      "fala": "Capítulo 80. A Farinha Derramada. Reparação em Vez de Vingança",
+      "hash": "bd90720418"
+    },
+    {
+      "id": "p9-s1",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Vendo o ex-Rei pronto para a prisão, o Barão exigiu uma cela para Robin pelo ouro da estrada!",
+      "fala": "Vendo o ex-Rei pronto para a prisão, o Barão exigiu uma cela para Robin pelo ouro da estrada!",
+      "hash": "11be7c56d2"
+    },
+    {
+      "id": "p9-s2",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Na hora, Dona Rosa rebateu firme: — O seu ouro voltou com recibo!",
+      "fala": "Na hora, Dona Rosa rebateu firme: O seu ouro voltou com recibo!",
+      "hash": "b4083ae5a4"
+    },
+    {
+      "id": "p9-s3",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "E o senhor, que quis tomar nossas terras quando a cheia levou a colheita?!",
+      "fala": "E o senhor, que quis tomar nossas terras quando a cheia levou a colheita?!",
+      "hash": "00a38e73d7"
+    },
+    {
+      "id": "p9-s4",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "O Barão disse que estava na lei.",
+      "fala": "O Barão disse que estava na lei.",
+      "hash": "6f72ab4787"
+    },
+    {
+      "id": "p9-s5",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "O povo gritou que aquela lei só protegia rico, e o salão virou tumulto.",
+      "fala": "O povo gritou que aquela lei só protegia rico, e o salão virou tumulto.",
+      "hash": "f0af34f2c1"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz.",
+      "fala": "Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz.",
+      "hash": "8a993f33d8"
+    },
+    {
+      "id": "p9-s7",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Todos calaram para ouvir o filho do moleiro.",
+      "fala": "Todos calaram para ouvir o filho do moleiro.",
+      "hash": "bb7b8e31c7"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "— Se alguém derruba a FARINHA do meu pai na lama, trancar essa pessoa junta a farinha do chão?",
+      "fala": "Se alguém derruba a farinha do meu pai na lama, trancar essa pessoa junta a farinha do chão?",
+      "hash": "6b263a77bf"
+    },
+    {
+      "id": "p9-s9",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Enche a barriga de quem ficou sem pão?",
+      "fala": "Enche a barriga de quem ficou sem pão?",
+      "hash": "56798084a6"
+    },
+    {
+      "id": "p9-s10",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Vingança só deixa celas cheias e panelas vazias!",
+      "fala": "Vingança só deixa celas cheias e panelas vazias!",
+      "hash": "ad222f2ca2"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Mais importante que punição é a REPARAÇÃO!",
+      "fala": "Mais importante que punição é a reparação!",
+      "hash": "f3d95b9d13"
+    },
+    {
+      "id": "p9-s12",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Firme diante do Barão, Grilo completou: — Ninguém queria viver escondido na mata!",
+      "fala": "Firme diante do Barão, Grilo completou: Ninguém queria viver escondido na mata!",
+      "hash": "1df06e9d54"
+    },
+    {
+      "id": "p9-s13",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Mas é difícil não quebrar regras quando o sistema inteiro é injusto, toma a terra de quem perdeu tudo na cheia e obriga as pessoas a lutar pela vida e pela liberdade.",
+      "fala": "Mas é difícil não quebrar regras quando o sistema inteiro é injusto, toma a terra de quem perdeu tudo na cheia e obriga as pessoas a lutar pela vida e pela liberdade.",
+      "hash": "878a9ba892"
+    },
+    {
+      "id": "p9-s14",
+      "pagina": 9,
+      "paragrafo": 4,
+      "texto": "O salão respirou fundo, tocado pelo menino.",
+      "fala": "O salão respirou fundo, tocado pelo menino.",
+      "hash": "6917a22126"
+    },
+    {
+      "id": "p9-s15",
+      "pagina": 9,
+      "paragrafo": 4,
+      "texto": "Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez.",
+      "fala": "Lady Mariana ficou ao lado de Grilo: Quem causou o estrago vai consertar o que fez.",
+      "hash": "d3be2d06fd"
+    },
+    {
+      "id": "p9-s16",
+      "pagina": 9,
+      "paragrafo": 4,
+      "texto": "E, para ninguém mais fugir para a mata, precisamos de um novo COMBINADO: regras justas que todos sigam!",
+      "fala": "E, para ninguém mais fugir para a mata, precisamos de um novo combinado: regras justas que todos sigam!",
+      "hash": "6bb98cbe67"
+    },
+    {
+      "id": "p10-s0",
+      "pagina": 10,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 81. Imposto Justo e Terra para Plantar. Boa Viagem, Mas a Terra Fica!",
+      "fala": "Capítulo 81. Imposto Justo e Terra para Plantar. Boa Viagem, Mas a Terra Fica!",
+      "hash": "0e09ab6409"
+    },
+    {
+      "id": "p10-s1",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "No mesmo instante começou o novo combinado.",
+      "fala": "No mesmo instante começou o novo combinado.",
+      "hash": "135e330e1c"
+    },
+    {
+      "id": "p10-s2",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "A Rainha Leonor anunciou a primeira regra do IMPOSTO justo: quem tem muito contribui mais, quem tem pouco contribui pouquinho.",
+      "fala": "A Rainha Leonor anunciou a primeira regra do imposto justo: quem tem muito contribui mais, quem tem pouco contribui pouquinho.",
+      "hash": "bbcaa028f3"
+    },
+    {
+      "id": "p10-s3",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "E acabavam ali as suaves prestações do Barão!",
+      "fala": "E acabavam ali as suaves prestações do Barão!",
+      "hash": "0e31e45373"
+    },
+    {
+      "id": "p10-s4",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Então Dona Rosa do Prado deu um passo ao centro e exigiu TERRA para quem não tem onde plantar: — O ex-Rei e o Barão guardam campos enormes e parados!",
+      "fala": "Então Dona Rosa do Prado deu um passo ao centro e exigiu terra para quem não tem onde plantar: O ex-Rei e o Barão guardam campos enormes e parados!",
+      "hash": "a68178a31b"
+    },
+    {
+      "id": "p10-s5",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!",
+      "fala": "Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!",
+      "hash": "24e560b8aa"
+    },
+    {
+      "id": "p10-s6",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "A Rainha Leonor concordou na hora.",
+      "fala": "A Rainha Leonor concordou na hora.",
+      "hash": "89d2e4c02a"
+    },
+    {
+      "id": "p10-s7",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Como reparação pelo mal feito, a Coroa e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
+      "fala": "Como reparação pelo mal feito, a Coroa e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
+      "hash": "c50b58123f"
+    },
+    {
+      "id": "p10-s8",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o ACORDO.",
+      "fala": "Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o acordo.",
+      "hash": "cc151305d9"
+    },
+    {
+      "id": "p10-s9",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, eu vou embora deste reino!",
+      "fala": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: Se for assim, eu vou embora deste reino!",
+      "hash": "271ff6ee91"
+    },
+    {
+      "id": "p10-s10",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão — mas a terra fica!",
+      "fala": "Desta vez, a Rainha respondeu com calma: Boa viagem, Barão, mas a terra fica!",
+      "hash": "427007b912"
+    },
+    {
+      "id": "p10-s11",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "O salão inteiro explodiu na gargalhada.",
+      "fala": "O salão inteiro explodiu na gargalhada.",
+      "hash": "c44ffdcb5f"
+    },
+    {
+      "id": "p10-s12",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!",
+      "fala": "O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!",
+      "hash": "d21baecafd"
+    },
+    {
+      "id": "p11-s0",
+      "pagina": 11,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 82. Os Guardiões das Provas. Quem Só Obedece à Verdade",
+      "fala": "Capítulo 82. Os Guardiões das Provas. Quem Só Obedece à Verdade",
+      "hash": "63e035ccd7"
+    },
+    {
+      "id": "p11-s1",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem PROVAS reais!",
+      "fala": "Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem provas reais!",
+      "hash": "a047ddd59d"
+    },
+    {
+      "id": "p11-s2",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento.",
+      "fala": "Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento.",
+      "hash": "0c01257da0"
+    },
+    {
+      "id": "p11-s3",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "A Rainha Leonor cravou a regra de ouro diante de todos: os Guardiões das Provas não obedecem ao Xerife, nem ao Barão, nem mesmo à própria Rainha.",
+      "fala": "A Rainha Leonor cravou a regra de ouro diante de todos: os Guardiões das Provas não obedecem ao Xerife, nem ao Barão, nem mesmo à própria Rainha.",
+      "hash": "1efcc06d88"
+    },
+    {
+      "id": "p11-s4",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Eles obedecem apenas às pistas e à VERDADE!",
+      "fala": "Eles obedecem apenas às pistas e à verdade!",
+      "hash": "74e4d29439"
+    },
+    {
+      "id": "p11-s5",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, com seu olhar atento desde Xervedo.",
+      "fala": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, com seu olhar atento desde Xervedo.",
+      "hash": "15db0d7641"
+    },
+    {
+      "id": "p11-s6",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "E Grilo entrou como APRENDIZ: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de ir à escola e brincar.",
+      "fala": "E Grilo entrou como aprendiz: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de ir à escola e brincar.",
+      "hash": "9efbf1ab7f"
+    },
+    {
+      "id": "p11-s7",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Mestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo.",
+      "fala": "Mestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo.",
+      "hash": "86aff4d2b0"
+    },
+    {
+      "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "O menino apontou a lente para a própria bota e caiu na risada: um grãozinho de farinha parecia uma pedra gigante!",
+      "fala": "O menino apontou a lente para a própria bota e caiu na risada: um grãozinho de farinha parecia uma pedra gigante!",
+      "hash": "c1c1b24817"
+    },
+    {
+      "id": "p11-s9",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Agora a verdade tinha guardiões no reino inteiro.",
+      "fala": "Agora a verdade tinha guardiões no reino inteiro.",
+      "hash": "80ea3ef35c"
+    },
+    {
+      "id": "p12-s0",
+      "pagina": 12,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 83. O Reino que Cuida. Para Onde Vai o Imposto Justo",
+      "fala": "Capítulo 83. O Reino que Cuida. Para Onde Vai o Imposto Justo",
+      "hash": "06fa0db131"
+    },
+    {
+      "id": "p12-s1",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas.",
+      "fala": "Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas.",
+      "hash": "802d1af42a"
+    },
+    {
+      "id": "p12-s2",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de CUIDADO para todo mundo.",
+      "fala": "A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de cuidado para todo mundo.",
+      "hash": "c15dd8fa91"
+    },
+    {
+      "id": "p12-s3",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Em cada vila, nasceu uma ESCOLA de portas abertas, onde todas as crianças podiam aprender a ler, contar e fazer perguntas.",
+      "fala": "Em cada vila, nasceu uma escola de portas abertas, onde todas as crianças podiam aprender a ler, contar e fazer perguntas.",
+      "hash": "4dcac377b6"
+    },
+    {
+      "id": "p12-s4",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Bem perto dali, abriu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse.",
+      "fala": "Bem perto dali, abriu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse.",
+      "hash": "7a9ac3e8c5"
+    },
+    {
+      "id": "p12-s5",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "As aldeias cavaram poços de água fresquinha e limpa perto das casas e ergueram um grande CELEIRO comum no alto do morro, bem longe do rio.",
+      "fala": "As aldeias cavaram poços de água fresquinha e limpa perto das casas e ergueram um grande celeiro comum no alto do morro, bem longe do rio.",
+      "hash": "1e86d3f139"
+    },
+    {
+      "id": "p12-s6",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Se outra grande cheia viesse, o trigo ficaria sequinho, e ninguém mais precisaria pedir ouro emprestado ao Barão!",
+      "fala": "Se outra grande cheia viesse, o trigo ficaria sequinho, e ninguém mais precisaria pedir ouro emprestado ao Barão!",
+      "hash": "e0ed26443b"
+    },
+    {
+      "id": "p12-s7",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Em mutirão alegre, consertaram estradas e pontes com tábuas firmes, ligando a Vila do Moinho, a Vila do Rio e todas as feiras.",
+      "fala": "Em mutirão alegre, consertaram estradas e pontes com tábuas firmes, ligando a Vila do Moinho, a Vila do Rio e todas as feiras.",
+      "hash": "21666ab11f"
+    },
+    {
+      "id": "p12-s8",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Mestre Tomé, João Pequeno e Dona Rosa sorriam vendo o reino ganhar vida: imposto justo é cuidado que volta para todos.",
+      "fala": "Mestre Tomé, João Pequeno e Dona Rosa sorriam vendo o reino ganhar vida: imposto justo é cuidado que volta para todos.",
+      "hash": "6d183bfd57"
+    },
+    {
+      "id": "p13-s0",
+      "pagina": 13,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 84. A Casa do Povo. Até a Rainha Cumpre a Lei",
+      "fala": "Capítulo 84. A Casa do Povo. Até a Rainha Cumpre a Lei",
+      "hash": "94591b9b61"
+    },
+    {
+      "id": "p13-s1",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Faltava a última regra do novo combinado: quem ia escrever as LEIS do reino?",
+      "fala": "Faltava a última regra do novo combinado: quem ia escrever as leis do reino?",
+      "hash": "c4aafe0f3e"
+    },
+    {
+      "id": "p13-s2",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Em cada aldeia, o povo se juntou na praça e escolheu seus representantes levantando a MÃO.",
+      "fala": "Em cada aldeia, o povo se juntou na praça e escolheu seus representantes levantando a mão.",
+      "hash": "750124e1b4"
+    },
+    {
+      "id": "p13-s3",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Na Vila do Rio, dezenas de braços subiram juntos, escolhendo Dona Rosa do Prado.",
+      "fala": "Na Vila do Rio, dezenas de braços subiram juntos, escolhendo Dona Rosa do Prado.",
+      "hash": "e51e164514"
+    },
+    {
+      "id": "p13-s4",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio aberto, chamado Casa do Povo.",
+      "fala": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio aberto, chamado Casa do Povo.",
+      "hash": "c491cb7bc7"
+    },
+    {
+      "id": "p13-s5",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente.",
+      "fala": "Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente.",
+      "hash": "afc1e269f0"
+    },
+    {
+      "id": "p13-s6",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Então a Rainha Leonor fez a pergunta mais sábia do dia: — Não basta o reino ter sorte de encontrar uma rainha que escuta.",
+      "fala": "Então a Rainha Leonor fez a pergunta mais sábia do dia: Não basta o reino ter sorte de encontrar uma rainha que escuta.",
+      "hash": "62fbefb37d"
+    },
+    {
+      "id": "p13-s7",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "E depois de mim?",
+      "fala": "E depois de mim?",
+      "hash": "a49ac6af8d"
+    },
+    {
+      "id": "p13-s8",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande LIVRO das Leis.",
+      "fala": "Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande livro das Leis.",
+      "hash": "e989b9cd4d"
+    },
+    {
+      "id": "p13-s9",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "O salão inteiro aplaudiu emocionado.",
+      "fala": "O salão inteiro aplaudiu emocionado.",
+      "hash": "b9724d3b52"
+    },
+    {
+      "id": "p13-s10",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo!",
+      "fala": "A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo!",
+      "hash": "0ed68afc1b"
+    },
+    {
+      "id": "p13-s11",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "De pé ao lado de Dona Rosa e dos representantes, Leonor sorriu feliz.",
+      "fala": "De pé ao lado de Dona Rosa e dos representantes, Leonor sorriu feliz.",
+      "hash": "e5ebd828ac"
+    },
+    {
+      "id": "p14-s0",
+      "pagina": 14,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 85. Para a Festa Acontecer, Alguém Tem que Trabalhar! Convidados de Honra e Bandejas na Mão",
+      "fala": "Capítulo 85. Para a Festa Acontecer, Alguém Tem que Trabalhar! Convidados de Honra e Bandejas na Mão",
+      "hash": "80fbd42142"
+    },
+    {
+      "id": "p14-s1",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "O pátio do palácio se abriu de par em par para a festa do povo!",
+      "fala": "O pátio do palácio se abriu de par em par para a festa do povo!",
+      "hash": "b8fe6fa2b9"
+    },
+    {
+      "id": "p14-s2",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Robin soprou a corneta dourada: tuuu, tuuu, tuuu!",
+      "fala": "Robin soprou a corneta dourada: tuuu, tuuu, tuuu!",
+      "hash": "5bc9b85319"
+    },
+    {
+      "id": "p14-s3",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Cauã abraçou seu ALAÚDE de volta, e os músicos puxaram uma melodia instrumental animada de sopros, tambores e pandeiros que fazia todo mundo balançar!",
+      "fala": "Cauã abraçou seu alaúde de volta, e os músicos puxaram uma melodia instrumental animada de sopros, tambores e pandeiros que fazia todo mundo balançar!",
+      "hash": "bfb5c1400a"
+    },
+    {
+      "id": "p14-s4",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Hoje era dia de descanso para quem sempre trabalhou duro nos bastidores.",
+      "fala": "Hoje era dia de descanso para quem sempre trabalhou duro nos bastidores.",
+      "hash": "ae8ca9d9a2"
+    },
+    {
+      "id": "p14-s5",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra, ao lado de Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
+      "fala": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra, ao lado de Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
+      "hash": "414884c60c"
+    },
+    {
+      "id": "p14-s6",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Quer dizer… quase todos estavam sentados!",
+      "fala": "Quer dizer… quase todos estavam sentados!",
+      "hash": "461b942753"
+    },
+    {
+      "id": "p14-s7",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "Pelo combinado da reparação, os guardas que cumpriram ordens injustas cuidavam da limpeza do pátio.",
+      "fala": "Pelo combinado da reparação, os guardas que cumpriram ordens injustas cuidavam da limpeza do pátio.",
+      "hash": "27cb1d2dc2"
+    },
+    {
+      "id": "p14-s8",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "E o ex-Xerife cuidava dos banheiros da festa, de balde, escovão e ESPUMA de sabão até o nariz, fazendo careta enquanto a música corria solta!",
+      "fala": "E o ex-Xerife cuidava dos banheiros da festa, de balde, escovão e espuma de sabão até o nariz, fazendo careta enquanto a música corria solta!",
+      "hash": "c2bb24d029"
+    },
+    {
+      "id": "p14-s9",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Já o ex-Rei Ricardo e o Barão, sempre tão acostumados a serem servidos, corriam de um lado para o outro de BANDEJA na mão, levando suco e pão sem parar!",
+      "fala": "Já o ex-Rei Ricardo e o Barão, sempre tão acostumados a serem servidos, corriam de um lado para o outro de bandeja na mão, levando suco e pão sem parar!",
+      "hash": "3af5818635"
+    },
+    {
+      "id": "p14-s10",
+      "pagina": 14,
+      "paragrafo": 3,
+      "texto": "Todos riam com carinho: afinal de contas, para a festa acontecer, alguém tem que trabalhar!",
+      "fala": "Todos riam com carinho: afinal de contas, para a festa acontecer, alguém tem que trabalhar!",
+      "hash": "3d60a171ac"
+    },
+    {
+      "id": "p15-s0",
+      "pagina": 15,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 86. A Grande Festa do Povo. Quando Nenhum Muro Fica Fechado",
+      "fala": "Capítulo 86. A Grande Festa do Povo. Quando Nenhum Muro Fica Fechado",
+      "hash": "f7cf0d5e6c"
+    },
+    {
+      "id": "p15-s1",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado.",
+      "fala": "O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado.",
+      "hash": "d525fd98af"
+    },
+    {
+      "id": "p15-s2",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Cauã dedilhou o alaúde recuperado, respirou fundo e soltou a voz numa CANÇÃO nova e vibrante, celebrando o novo combinado.",
+      "fala": "Cauã dedilhou o alaúde recuperado, respirou fundo e soltou a voz numa canção nova e vibrante, celebrando o novo combinado.",
+      "hash": "2d956e936a"
+    },
+    {
+      "id": "p15-s3",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Logo o coro do povo inteiro cantava junto, batendo palmas e girando no compasso!",
+      "fala": "Logo o coro do povo inteiro cantava junto, batendo palmas e girando no compasso!",
+      "hash": "749d38304c"
+    },
+    {
+      "id": "p15-s4",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "No meio da roda, toda a jornada se encontrava.",
+      "fala": "No meio da roda, toda a jornada se encontrava.",
+      "hash": "4a2f38d71e"
+    },
+    {
+      "id": "p15-s5",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Robin e Lady Mariana sorriam diante do portão aberto.",
+      "fala": "Robin e Lady Mariana sorriam diante do portão aberto.",
+      "hash": "e8649d3679"
+    },
+    {
+      "id": "p15-s6",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé.",
+      "fala": "Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé.",
+      "hash": "5f7effd084"
+    },
+    {
+      "id": "p15-s7",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma CIRANDA animada.",
+      "fala": "João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma ciranda animada.",
+      "hash": "99fd79e5c1"
+    },
+    {
+      "id": "p15-s8",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Perto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita.",
+      "fala": "Perto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita.",
+      "hash": "c58e6f1edd"
+    },
+    {
+      "id": "p15-s9",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo.",
+      "fala": "E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo.",
+      "hash": "3b6d382653"
+    },
+    {
+      "id": "p15-s10",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora brilhavam livres no coração de Nortigão.",
+      "fala": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora brilhavam livres no coração de Nortigão.",
+      "hash": "0563c2cbab"
+    },
+    {
+      "id": "p15-s11",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Quando o povo se une com coragem, escuta e JUSTIÇA, nenhum muro fica fechado para sempre.",
+      "fala": "Quando o povo se une com coragem, escuta e justiça, nenhum muro fica fechado para sempre.",
+      "hash": "199a471439"
+    },
+    {
+      "id": "p15-s12",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "E a canção do povo subiu livre até as nuvens!",
+      "fala": "E a canção do povo subiu livre até as nuvens!",
+      "hash": "4ace840277"
+    }
+  ],
+  "palavras": [
+    {
+      "slug": "portao",
+      "palavra": "PORTÃO",
+      "silabas": "POR • TÃO",
+      "fala": "por... tão... portão!",
+      "hash": "c022e07277"
+    },
+    {
+      "slug": "verdade",
+      "palavra": "VERDADE",
+      "silabas": "VER • DA • DE",
+      "fala": "ver... da... de... verdade!",
+      "hash": "e383b7e1c2"
+    },
+    {
+      "slug": "capuz",
+      "palavra": "CAPUZ",
+      "silabas": "CA • PUZ",
+      "fala": "ca... puz... capuz!",
+      "hash": "9c1a68f97b"
+    },
+    {
+      "slug": "multidao",
+      "palavra": "MULTIDÃO",
+      "silabas": "MUL • TI • DÃO",
+      "fala": "mul... ti... dão... multidão!",
+      "hash": "9c39e0f46b"
+    },
+    {
+      "slug": "lancas",
+      "palavra": "LANÇAS",
+      "silabas": "LAN • ÇAS",
+      "fala": "lan... ças... lanças!",
+      "hash": "f3f42eab07"
+    },
+    {
+      "slug": "revolta",
+      "palavra": "REVOLTA",
+      "silabas": "RE • VOL • TA",
+      "fala": "re... vol... ta... revolta!",
+      "hash": "7d863fb4b6"
+    },
+    {
+      "slug": "confissao",
+      "palavra": "CONFISSÃO",
+      "silabas": "CON • FIS • SÃO",
+      "fala": "con... fis... são... confissão!",
+      "hash": "67fa072c15"
+    },
+    {
+      "slug": "coroa",
+      "palavra": "COROA",
+      "silabas": "CO • RO • A",
+      "fala": "co... ro... a... coroa!",
+      "hash": "096a0d0aa0"
+    },
+    {
+      "slug": "visitante",
+      "palavra": "VISITANTE",
+      "silabas": "VI • SI • TAN • TE",
+      "fala": "vi... si... tan... te... visitante!",
+      "hash": "dd92def3b4"
+    },
+    {
+      "slug": "hospede",
+      "palavra": "HÓSPEDE",
+      "silabas": "HÓS • PE • DE",
+      "fala": "hós... pe... de... hóspede!",
+      "hash": "5595bb0fef"
+    },
+    {
+      "slug": "gaita",
+      "palavra": "GAITA",
+      "silabas": "GAI • TA",
+      "fala": "gai... ta... gaita!",
+      "hash": "e54966a66d"
+    },
+    {
+      "slug": "colina",
+      "palavra": "COLINA",
+      "silabas": "CO • LI • NA",
+      "fala": "co... li... na... colina!",
+      "hash": "5adbb71c3b"
+    },
+    {
+      "slug": "estrada",
+      "palavra": "ESTRADA",
+      "silabas": "ES • TRA • DA",
+      "fala": "es... tra... da... estrada!",
+      "hash": "303a3c074f"
+    },
+    {
+      "slug": "pano",
+      "palavra": "PANO",
+      "silabas": "PA • NO",
+      "fala": "pa... no... pano!",
+      "hash": "476b3f9e70"
+    },
+    {
+      "slug": "muro",
+      "palavra": "MURO",
+      "silabas": "MU • RO",
+      "fala": "mu... ro... muro!",
+      "hash": "ca03cce5b0"
+    },
+    {
+      "slug": "silencio",
+      "palavra": "SILÊNCIO",
+      "silabas": "SI • LÊN • CIO",
+      "fala": "si... lên... cio... silêncio!",
+      "hash": "540bdf5177"
+    },
+    {
+      "slug": "abraco",
+      "palavra": "ABRAÇO",
+      "silabas": "A • BRA • ÇO",
+      "fala": "a... bra... ço... abraço!",
+      "hash": "a0ec8d7e52"
+    },
+    {
+      "slug": "julgamento",
+      "palavra": "JULGAMENTO",
+      "silabas": "JUL • GA • MEN • TO",
+      "fala": "jul... ga... men... to... julgamento!",
+      "hash": "922824dda5"
+    },
+    {
+      "slug": "mesa",
+      "palavra": "MESA",
+      "silabas": "ME • SA",
+      "fala": "me... sa... mesa!",
+      "hash": "9c48d7a211"
+    },
+    {
+      "slug": "testemunhas",
+      "palavra": "TESTEMUNHAS",
+      "silabas": "TES • TE • MU • NHAS",
+      "fala": "tes... te... mu... nhas... testemunhas!",
+      "hash": "258786556d"
+    },
+    {
+      "slug": "cheiro",
+      "palavra": "CHEIRO",
+      "silabas": "CHEI • RO",
+      "fala": "chei... ro... cheiro!",
+      "hash": "9b30cca233"
+    },
+    {
+      "slug": "defesa",
+      "palavra": "DEFESA",
+      "silabas": "DE • FE • SA",
+      "fala": "de... fe... sa... defesa!",
+      "hash": "3fdadc29dd"
+    },
+    {
+      "slug": "cargo",
+      "palavra": "CARGO",
+      "silabas": "CAR • GO",
+      "fala": "car... go... cargo!",
+      "hash": "02a5ab7887"
+    },
+    {
+      "slug": "assinatura",
+      "palavra": "ASSINATURA",
+      "silabas": "AS • SI • NA • TU • RA",
+      "fala": "as... si... na... tu... ra... assinatura!",
+      "hash": "d5fd4d6245"
+    },
+    {
+      "slug": "trono",
+      "palavra": "TRONO",
+      "silabas": "TRO • NO",
+      "fala": "tro... no... trono!",
+      "hash": "ca7a684b9c"
+    },
+    {
+      "slug": "farinha",
+      "palavra": "FARINHA",
+      "silabas": "FA • RI • NHA",
+      "fala": "fa... ri... nha... farinha!",
+      "hash": "4633571ebc"
+    },
+    {
+      "slug": "reparacao",
+      "palavra": "REPARAÇÃO",
+      "silabas": "RE • PA • RA • ÇÃO",
+      "fala": "re... pa... ra... ção... reparação!",
+      "hash": "fb6efa1c30"
+    },
+    {
+      "slug": "combinado",
+      "palavra": "COMBINADO",
+      "silabas": "COM • BI • NA • DO",
+      "fala": "com... bi... na... do... combinado!",
+      "hash": "47c3e9e843"
+    },
+    {
+      "slug": "imposto",
+      "palavra": "IMPOSTO",
+      "silabas": "IM • POS • TO",
+      "fala": "im... pos... to... imposto!",
+      "hash": "c12f761556"
+    },
+    {
+      "slug": "terra",
+      "palavra": "TERRA",
+      "silabas": "TER • RA",
+      "fala": "ter... ra... terra!",
+      "hash": "0aeb5a3c9c"
+    },
+    {
+      "slug": "acordo",
+      "palavra": "ACORDO",
+      "silabas": "A • COR • DO",
+      "fala": "a... cor... do... acordo!",
+      "hash": "48e3844d6a"
+    },
+    {
+      "slug": "chuva",
+      "palavra": "CHUVA",
+      "silabas": "CHU • VA",
+      "fala": "chu... va... chuva!",
+      "hash": "7d27c24435",
+      "completar": true
+    },
+    {
+      "slug": "milho",
+      "palavra": "MILHO",
+      "silabas": "MI • LHO",
+      "fala": "mi... lho... milho!",
+      "hash": "bc1fd4972a",
+      "completar": true
+    },
+    {
+      "slug": "galinha",
+      "palavra": "GALINHA",
+      "silabas": "GA • LI • NHA",
+      "fala": "ga... li... nha... galinha!",
+      "hash": "0d9639895d",
+      "completar": true
+    },
+    {
+      "slug": "provas",
+      "palavra": "PROVAS",
+      "silabas": "PRO • VAS",
+      "fala": "pro... vas... provas!",
+      "hash": "a6fbc1259a"
+    },
+    {
+      "slug": "aprendiz",
+      "palavra": "APRENDIZ",
+      "silabas": "A • PREN • DIZ",
+      "fala": "a... pren... diz... aprendiz!",
+      "hash": "fd98dad927"
+    },
+    {
+      "slug": "cuidado",
+      "palavra": "CUIDADO",
+      "silabas": "CUI • DA • DO",
+      "fala": "cui... da... do... cuidado!",
+      "hash": "e71903580c"
+    },
+    {
+      "slug": "escola",
+      "palavra": "ESCOLA",
+      "silabas": "ES • CO • LA",
+      "fala": "es... co... la... escola!",
+      "hash": "6b0b076a15"
+    },
+    {
+      "slug": "celeiro",
+      "palavra": "CELEIRO",
+      "silabas": "CE • LEI • RO",
+      "fala": "ce... lei... ro... celeiro!",
+      "hash": "ba1d3ad73a"
+    },
+    {
+      "slug": "leis",
+      "palavra": "LEIS",
+      "silabas": "LEIS",
+      "fala": "leis... leis!",
+      "hash": "3d827e22ee"
+    },
+    {
+      "slug": "mao",
+      "palavra": "MÃO",
+      "silabas": "MÃO",
+      "fala": "mão... mão!",
+      "hash": "828fb9a619"
+    },
+    {
+      "slug": "livro",
+      "palavra": "LIVRO",
+      "silabas": "LI • VRO",
+      "fala": "li... vro... livro!",
+      "hash": "a6ad403f32"
+    },
+    {
+      "slug": "alaude",
+      "palavra": "ALAÚDE",
+      "silabas": "A • LA • Ú • DE",
+      "fala": "a... la... ú... de... alaúde!",
+      "hash": "bd4a10c211"
+    },
+    {
+      "slug": "espuma",
+      "palavra": "ESPUMA",
+      "silabas": "ES • PU • MA",
+      "fala": "es... pu... ma... espuma!",
+      "hash": "e973ee4c86"
+    },
+    {
+      "slug": "bandeja",
+      "palavra": "BANDEJA",
+      "silabas": "BAN • DE • JA",
+      "fala": "ban... de... ja... bandeja!",
+      "hash": "51f0f7a6c3"
+    },
+    {
+      "slug": "cancao",
+      "palavra": "CANÇÃO",
+      "silabas": "CAN • ÇÃO",
+      "fala": "can... ção... canção!",
+      "hash": "39b2cc343d"
+    },
+    {
+      "slug": "ciranda",
+      "palavra": "CIRANDA",
+      "silabas": "CI • RAN • DA",
+      "fala": "ci... ran... da... ciranda!",
+      "hash": "e44641f0cc"
+    },
+    {
+      "slug": "justica",
+      "palavra": "JUSTIÇA",
+      "silabas": "JUS • TI • ÇA",
+      "fala": "jus... ti... ça... justiça!",
+      "hash": "8e08976eda"
+    }
+  ],
+  "audioFalas": "robin-hood/audio/falas/<id>.mp3",
+  "falas": [
+    {
+      "id": "ajude-caua-a-completar-os-versin-a82429",
+      "tipo": "comando",
+      "chave": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+      "texto": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+      "fala": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+      "hash": "2962d4ebfa",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "caua-inventou-um-versinho-para-o-7492f0",
+      "tipo": "pista",
+      "chave": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+      "texto": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+      "fala": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+      "hash": "e9202121bc",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "quem-chega-ao-nosso-cantinho-nun-1e3843",
+      "tipo": "acerto",
+      "chave": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+      "texto": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+      "fala": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+      "hash": "ab43e80c88",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "nunca-mais-fica-triste-faz-senti-8516fa",
+      "tipo": "dica",
+      "chave": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!",
+      "texto": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!",
+      "fala": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!",
+      "hash": "6a080ca6b4",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "nunca-mais-fica-calado-calado-te-881b33",
+      "tipo": "dica",
+      "chave": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!",
+      "texto": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!",
+      "fala": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!",
+      "hash": "204bfc8e31",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "agora-o-segundo-versinho-de-caua-9e0eba",
+      "tipo": "pista",
+      "chave": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+      "texto": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+      "fala": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+      "hash": "73cd9b4453",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "aqui-so-se-diz-verdade-e-se-ganh-25f164",
+      "tipo": "acerto",
+      "chave": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+      "texto": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+      "fala": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+      "hash": "54b9e3600c",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "se-ganha-uma-comida-eles-dividem-134dc9",
+      "tipo": "dica",
+      "chave": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!",
+      "texto": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!",
+      "fala": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!",
+      "hash": "1672f4b3a2",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "se-ganha-uma-alegria-que-bonito-8d6e8c",
+      "tipo": "dica",
+      "chave": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!",
+      "texto": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!",
+      "fala": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!",
+      "hash": "bc91ba3e5e",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "o-ultimo-versinho-de-caua-bem-na-fca141",
+      "tipo": "pista",
+      "chave": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+      "texto": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+      "fala": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+      "hash": "fe1277b1bf",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "escute-bem-visitante-nossa-histo-3caf25",
+      "tipo": "acerto",
+      "chave": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+      "texto": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+      "fala": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+      "hash": "a6da328631",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "nossa-historia-e-bonita-e-bonita-4893b6",
+      "tipo": "dica",
+      "chave": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!",
+      "texto": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!",
+      "fala": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!",
+      "hash": "772aa5a887",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "nossa-historia-e-verdadeira-e-me-d78d08",
+      "tipo": "dica",
+      "chave": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!",
+      "texto": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!",
+      "fala": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!",
+      "hash": "e830110b12",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "id": "ajude-a-rainha-a-conferir-as-pro-6adda2",
+      "tipo": "comando",
+      "chave": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+      "texto": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+      "fala": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+      "hash": "08d12b5470",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "a-primeira-prova-e-a-carta-da-ba-9e31c7",
+      "tipo": "pista",
+      "chave": "A primeira prova é a carta da barreira com o carimbo roxo de tinta! Monte a palavra: ca... rim... bo... carimbo!",
+      "texto": "A primeira prova é a carta da barreira com o carimbo roxo de tinta! Monte a palavra: ca... rim... bo... carimbo!",
+      "fala": "A primeira prova é a carta da barreira com o carimbo roxo de tinta! Monte a palavra: ca... rim... bo... carimbo!",
+      "hash": "9eda2848c5",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "ca-rim-bo-carimbo-o-carimbo-roxo-313081",
+      "tipo": "acerto",
+      "chave": "Ca... rim... bo... carimbo! O carimbo roxo com tinta bem forte na carta da barreira!",
+      "texto": "Ca... rim... bo... carimbo! O carimbo roxo com tinta bem forte na carta da barreira!",
+      "fala": "Ca... rim... bo... carimbo! O carimbo roxo com tinta bem forte na carta da barreira!",
+      "hash": "3688a6ba09",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "com-po-fica-carimpo-carimpo-nao-bde6ad",
+      "tipo": "dica",
+      "chave": "Com PO fica carimpo! Carimpo não existe! Escute o finalzinho de carimbo: ca... rim... bo! Termina com o som de bola.",
+      "texto": "Com PO fica carimpo! Carimpo não existe! Escute o finalzinho de carimbo: ca... rim... bo! Termina com o som de bola.",
+      "fala": "Com PO fica carimpo! Carimpo não existe! Escute o finalzinho de carimbo: ca... rim... bo! Termina com o som de bola.",
+      "hash": "d029981c1f",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "esse-pedacinho-vem-depois-escute-606ec2",
+      "tipo": "dica",
+      "chave": "Esse pedacinho vem depois! Escute o começo de carimbo: cá!",
+      "texto": "Esse pedacinho vem depois! Escute o começo de carimbo: cá!",
+      "fala": "Esse pedacinho vem depois! Escute o começo de carimbo: cá!",
+      "hash": "fb167f794c",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "agora-a-segunda-prova-da-bolsinh-9cdcf5",
+      "tipo": "pista",
+      "chave": "Agora a segunda prova da bolsinha de Mariana: o rascunho do cartaz! Monte a palavra: ras... cu... nho... rascunho!",
+      "texto": "Agora a segunda prova da bolsinha de Mariana: o rascunho do cartaz! Monte a palavra: ras... cu... nho... rascunho!",
+      "fala": "Agora a segunda prova da bolsinha de Mariana: o rascunho do cartaz! Monte a palavra: ras... cu... nho... rascunho!",
+      "hash": "3a4041162b",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "ras-cu-nho-rascunho-o-rascunho-d-26ccbf",
+      "tipo": "acerto",
+      "chave": "Ras... cu... nho... rascunho! O rascunho do cartaz do torneio, com a letra do Xerife!",
+      "texto": "Ras... cu... nho... rascunho! O rascunho do cartaz do torneio, com a letra do Xerife!",
+      "fala": "Ras... cu... nho... rascunho! O rascunho do cartaz do torneio, com a letra do Xerife!",
+      "hash": "adc35f185f",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "com-gu-fica-rasgunho-rasgunho-e-db55bf",
+      "tipo": "dica",
+      "chave": "Com GU fica rasgunho! Rasgunho é palavra de mentirinha! Escute o meio de rascunho: ras... cu... nho! Tem o som de casa.",
+      "texto": "Com GU fica rasgunho! Rasgunho é palavra de mentirinha! Escute o meio de rascunho: ras... cu... nho! Tem o som de casa.",
+      "fala": "Com GU fica rasgunho! Rasgunho é palavra de mentirinha! Escute o meio de rascunho: ras... cu... nho! Tem o som de casa.",
+      "hash": "831e98a322",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "esse-pedacinho-vem-depois-comece-39fa41",
+      "tipo": "dica",
+      "chave": "Esse pedacinho vem depois! Comece pelo primeiro som de rascunho: ras!",
+      "texto": "Esse pedacinho vem depois! Comece pelo primeiro som de rascunho: ras!",
+      "fala": "Esse pedacinho vem depois! Comece pelo primeiro som de rascunho: ras!",
+      "hash": "a8ce39839a",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "e-a-ultima-prova-que-mestra-hele-b811f7",
+      "tipo": "pista",
+      "chave": "E a última prova, que Mestra Helena trouxe junto com a Flecha de Ouro: o recibo assinado! Monte a palavra: re... ci... bo... recibo!",
+      "texto": "E a última prova, que Mestra Helena trouxe junto com a Flecha de Ouro: o recibo assinado! Monte a palavra: re... ci... bo... recibo!",
+      "fala": "E a última prova, que Mestra Helena trouxe junto com a Flecha de Ouro: o recibo assinado! Monte a palavra: re... ci... bo... recibo!",
+      "hash": "da3694cd14",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "re-ci-bo-recibo-assinado-por-mes-d0f152",
+      "tipo": "acerto",
+      "chave": "Re... ci... bo... recibo! Assinado por Mestra Helena, junto com a Flecha de Ouro! E cadê o Xerife?!",
+      "texto": "Re... ci... bo... recibo! Assinado por Mestra Helena, junto com a Flecha de Ouro! E cadê o Xerife?!",
+      "fala": "Re... ci... bo... recibo! Assinado por Mestra Helena, junto com a Flecha de Ouro! E cadê o Xerife?!",
+      "hash": "a25e67dfbb",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "com-le-fica-lecibo-lecibo-nao-ex-fb8fd5",
+      "tipo": "dica",
+      "chave": "Com LE fica lecibo! Lecibo não existe! Escute: re... ci... bo, começa com o som forte de rato!",
+      "texto": "Com LE fica lecibo! Lecibo não existe! Escute: re... ci... bo, começa com o som forte de rato!",
+      "fala": "Com LE fica lecibo! Lecibo não existe! Escute: re... ci... bo, começa com o som forte de rato!",
+      "hash": "7ee332ad37",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "esse-pedacinho-vem-depois-escute-28073d",
+      "tipo": "dica",
+      "chave": "Esse pedacinho vem depois! Escute o começo de recibo: re!",
+      "texto": "Esse pedacinho vem depois! Escute o começo de recibo: re!",
+      "fala": "Esse pedacinho vem depois! Escute o começo de recibo: re!",
+      "hash": "58cf524696",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "ajude-as-familias-a-planejar-a-n-4d1288",
+      "tipo": "comando",
+      "chave": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+      "texto": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+      "fala": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+      "hash": "a5d604fd99",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-lh-fica-lhuva-lhuva-nao-exis-2651c9",
+      "tipo": "dica",
+      "chave": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+      "texto": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+      "fala": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+      "hash": "373482b009",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-nh-fica-nhuva-nhuva-nao-exis-cef4b6",
+      "tipo": "dica",
+      "chave": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!",
+      "texto": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!",
+      "fala": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!",
+      "hash": "63ddc323ab",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-nh-fica-minho-minho-nao-e-co-f427de",
+      "tipo": "dica",
+      "chave": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "texto": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "fala": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "hash": "519e04a33d",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-ch-fica-micho-que-engracado-a25a2b",
+      "tipo": "dica",
+      "chave": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "texto": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "fala": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!",
+      "hash": "9601f08134",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-lh-fica-galilha-galilha-nao-d6b40b",
+      "tipo": "dica",
+      "chave": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+      "texto": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+      "fala": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+      "hash": "bf3658cc65",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "com-ch-fica-galicha-galicha-e-pa-e9b108",
+      "tipo": "dica",
+      "chave": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!",
+      "texto": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!",
+      "fala": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!",
+      "hash": "cee63512ef",
+      "paginas": [
+        10
+      ]
+    },
+    {
+      "id": "ajude-a-gravar-a-primeira-regra-12cd87",
+      "tipo": "comando",
+      "chave": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+      "texto": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+      "fala": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+      "hash": "8d7a3e1f27",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "a-86f7e4",
+      "tipo": "cartao",
+      "chave": "a",
+      "texto": "a",
+      "fala": "a",
+      "hash": "d549767f8f",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "lei-a56ad0",
+      "tipo": "cartao",
+      "chave": "lei",
+      "texto": "lei",
+      "fala": "lei",
+      "hash": "c0454299bc",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "vale-24c4de",
+      "tipo": "cartao",
+      "chave": "vale",
+      "texto": "vale",
+      "fala": "vale",
+      "hash": "090a1ba60c",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "para-d2f9be",
+      "tipo": "cartao",
+      "chave": "para",
+      "texto": "para",
+      "fala": "para",
+      "hash": "69ab61e526",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "todos-a90108",
+      "tipo": "cartao",
+      "chave": "todos",
+      "texto": "todos",
+      "fala": "todos",
+      "hash": "6045ed77fa",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "lei-vem-logo-depois-da-primeira-7ce8be",
+      "tipo": "dica",
+      "chave": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!",
+      "texto": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!",
+      "fala": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!",
+      "hash": "cb6b756b90",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "todos-fecha-a-frase-la-no-fim-le-e80f6e",
+      "tipo": "dica",
+      "chave": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!",
+      "texto": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!",
+      "fala": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!",
+      "hash": "0bdd9a0a3e",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "poucos-nao-antes-a-lei-so-proteg-fa3235",
+      "tipo": "dica",
+      "chave": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!",
+      "texto": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!",
+      "fala": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos, até para a Rainha!",
+      "hash": "bab5c98eb5",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "para-vem-quase-no-fim-leia-o-que-9ee795",
+      "tipo": "dica",
+      "chave": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos.",
+      "texto": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos.",
+      "fala": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos.",
+      "hash": "2b52a92b23",
+      "paginas": [
+        13
+      ]
+    },
+    {
+      "id": "vale-vem-depois-de-a-lei-escute-eb9260",
+      "tipo": "dica",
+      "chave": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!",
+      "texto": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!",
+      "fala": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!",
+      "hash": "754fe6c07e",
+      "paginas": [
+        13
+      ]
+    }
+  ]
+}

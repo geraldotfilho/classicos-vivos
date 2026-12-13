@@ -1,0 +1,574 @@
+{
+  "obra": "Robin Hood",
+  "autor": "Howard Pyle e lendas tradicionais",
+  "parte": 6,
+  "traducao": "robin-hood/traducoes/parte-6.<idioma>.js",
+  "paginas": [
+    {
+      "indice": 0,
+      "hash": "6d417c3cd1",
+      "capa": true,
+      "titulo": "Parte 6: O Hóspede Encapuzado e as Novas Leis",
+      "texto": "Nesta parte, o sol desponta na colina de Nortigão, e o {{PORTÃO|POR • TÃO|🚪}} de ferro do palácio continua fechado. Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas. Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias. O dia da {{VERDADE|VER • DA • DE|✨}} chegou!\n\nBem cedinho, um visitante misterioso de capa simples e {{CAPUZ|CA • PUZ|🧥}} escapa pelos fundos do palácio. Ninguém faz ideia de quem anda escondido ali debaixo! Primeiro, ele bate numa cela cheia de música. Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho.\n\nLogo as provas chegam à mesa, e o reino inteiro constrói um novo combinado de leis mais justas. Será que esse portão finalmente vai se abrir para uma grande festa?"
+    },
+    {
+      "indice": 1,
+      "hash": "dcad5d6c06",
+      "capitulo": "🛡️ Capítulo 72 • Lanças de Pé",
+      "titulo": "Ninguém Se Mexe Diante da Canção",
+      "texto": "O sol dourava a colina, e o canto das aldeias subia pelos muros. Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado. O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a {{MULTIDÃO|MUL • TI • DÃO|👥}}. Ninguém se mexeu! Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as {{LANÇAS|LAN • ÇAS|🛡️}} continuaram de pé, apontadas para o céu.\n\nBufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa! Entrou no salão esbaforido. O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete. — Majestade, é uma {{REVOLTA|RE • VOL • TA|📢}}! — gritou, apontando para a janela. — Mande prender todo mundo agora mesmo!\n\nA Rainha Leonor deu um passo à frente e o cortou, serena e firme: — Não é revolta, Xerife. É gente querendo ser ouvida. Olhe lá fora: ninguém está derrubando portão nem procurando briga.\n\nO Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito. O rei olhou para fora. Olhou para o Xerife suando frio e olhou para a Rainha. Pela primeira vez, ficou calado, pensando de verdade."
+    },
+    {
+      "indice": 2,
+      "hash": "8c306e91de",
+      "capitulo": "🧥 Capítulo 73 • O Plano da Rainha",
+      "titulo": "Sem Coroa e Sem Xerife",
+      "texto": "A Rainha Leonor pediu ao Xerife que esperasse no corredor por um instante. A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a {{CONFISSÃO|CON • FIS • SÃO|🗣️}} do próprio mordomo do Xerife. O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!\n\nO Rei Ricardo arregalou os olhos, sem acreditar: — O meu próprio Xerife fez uma coisa dessas?! A Rainha segurou as mãos dele, firme e carinhosa: — Não precisa acreditar só em mim, Ricardo. Desça lá fora e veja tudo com os próprios olhos, sem {{COROA|CO • RO • A|👑}} e sem Xerife!\n\nA um sinal da Rainha, Tonho chegou da lavanderia trazendo uma capa simples de viagem, com um {{CAPUZ|CA • PUZ|🧥}} bem fundo. Pela primeira vez na vida, o rei largou o veludo fofo e vestiu aquele pano grosso. Ficou todo desajeitado, puxando o capuz caído sobre o nariz!\n\nEnquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão. E barrou o Xerife com o sorriso mais calmo do mundo: — O rei está descansando, Xerife. Não incomode!"
+    },
+    {
+      "indice": 3,
+      "hash": "f1f6f76f9d",
+      "capitulo": "🍞 Capítulo 74 • O Hóspede da Cela",
+      "titulo": "Pão Dividido e Versos na Gaita",
+      "texto": "Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto. Antes de subir ao portão, ele passou primeiro pela cadeia para ver os prisioneiros de perto. Bastião, com a chave de latão no cinto, tlim, tlim, deixou entrar um {{VISITANTE|VI • SI • TAN • TE|🧥}} e piscou, certo de que era amigo das aldeias.\n\nMesmo presos na cela clara, os sete amigos e Seu Juca receberam o desconhecido como {{HÓSPEDE|HÓS • PE • DE|🍞}} de honra! Partiram o pão fresco e serviram água fria na caneca. Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.\n\nSeu Juca puxou a {{GAITA|GAI • TA|🎶}} prateada, e Cauã, só na voz, improvisou versinhos rimados de boas-vindas enquanto o bando batia palmas no ritmo. Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?\n\nRobin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens. — E vocês têm como provar tudo isso? — perguntou o visitante. Robin sorriu tranquilo: — Quem tem as provas é Mariana. Ela está lá fora, esperando o rei ouvir.",
+      "cartoes": {
+        "tipo": "escolha",
+        "itens": [
+          {
+            "id": "cantinho",
+            "frase": "Quem chega ao nosso CANTINHO / nunca mais fica ___!",
+            "opcoes": [
+              {
+                "texto": "TRISTE",
+                "dica": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!"
+              },
+              {
+                "texto": "SOZINHO",
+                "certa": true
+              },
+              {
+                "texto": "CALADO",
+                "dica": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!"
+              }
+            ],
+            "rima": "INHO",
+            "pista": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+            "fala": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+            "emoji": "🪑"
+          },
+          {
+            "id": "verdade",
+            "frase": "Aqui só se diz VERDADE / e se ganha uma ___!",
+            "opcoes": [
+              {
+                "texto": "COMIDA",
+                "dica": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!"
+              },
+              {
+                "texto": "ALEGRIA",
+                "dica": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!"
+              },
+              {
+                "texto": "AMIZADE",
+                "certa": true
+              }
+            ],
+            "rima": "ADE",
+            "pista": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+            "fala": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+            "emoji": "🎶"
+          },
+          {
+            "id": "visitante",
+            "frase": "Escute bem, VISITANTE: / nossa história é ___!",
+            "opcoes": [
+              {
+                "texto": "IMPORTANTE",
+                "certa": true
+              },
+              {
+                "texto": "BONITA",
+                "dica": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!"
+              },
+              {
+                "texto": "VERDADEIRA",
+                "dica": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!"
+              }
+            ],
+            "rima": "ANTE",
+            "pista": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+            "fala": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+            "emoji": "🏹"
+          }
+        ]
+      }
+    },
+    {
+      "indice": 4,
+      "hash": "052c0d9a29",
+      "capitulo": "🥾 Capítulo 75 • Subindo com o Povo",
+      "titulo": "Pedrinhas na Bota e Pão Quentinho",
+      "texto": "Saindo da cadeia, o visitante encapuzado começou a subir a {{COLINA|CO • LI • NA|⛰️}} bem atrás da multidão. Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem. As pedrinhas da {{ESTRADA|ES • TRA • DA|🛤️}} apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!\n\nPerto dali, Dona Nina, de xale nos ombros e trança grisalha, reparou no passo cansado dele. Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um {{PANO|PA • NO|💚}} verde para amarrar no braço. O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.\n\nSubindo no meio das famílias, o rei escutou de verdade. Um feirante contou que o imposto dobrado esvaziava a mesa de casa. Uma lavradora falou de vizinhos trancados sem prova nem julgamento. Ninguém gritava nem procurava briga: só diziam firme o que viviam todo dia.\n\nSuado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina. Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora."
+    },
+    {
+      "indice": 5,
+      "hash": "74ac8d7c10",
+      "capitulo": "👑 Capítulo 76 • O Capuz Cai",
+      "titulo": "O Portão Se Abre por Dentro",
+      "texto": "Do alto do {{MURO|MU • RO|🧱}}, o Xerife apareceu todo estufado e berrou: — Guardas, parem de olhar para o céu! Prendam todos eles agora! Os guardas continuaram imóveis, de lanças de pé. E ninguém na multidão recuou nem meio passo.\n\nEntão o homem de capa simples e pano verde no braço abriu caminho até a frente. Subiu no caixote do pregoeiro e puxou o capuz para trás. A colina inteira caiu num {{SILÊNCIO|SI • LÊN • CIO|🤫}} de prender a respiração: era o Rei Ricardo! Lá em cima, o Xerife quase escorregou do muro de susto!\n\nDa janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora! As grandes folhas de ferro giraram por dentro, rangendo largo: rreeec! O rei olhou para o povo e mandou soltar na mesma hora o Bando Verde e Seu Juca da cadeia.\n\nBastião voou até a grade, e a chave de latão cantou, tlim, tlim! Os sete amigos e Seu Juca subiram a colina num pulo. Mariana correu ao encontro deles num {{ABRAÇO|A • BRA • ÇO|🫂}} apertado, de olhos brilhando e a bolsinha das provas firme na mão."
+    },
+    {
+      "indice": 6,
+      "hash": "da987eb9d2",
+      "capitulo": "⚖️ Capítulo 77 • As Provas na Mesa",
+      "titulo": "Quando os Papéis Falam Mais Alto",
+      "texto": "O grande salão do palácio abriu as portas para o povo entrar. O rei pediu à Rainha Leonor que conduzisse o {{JULGAMENTO|JUL • GA • MEN • TO|⚖️}}, porque ela sabia ouvir. A Rainha bateu a palma na {{MESA|ME • SA|🪵}} e avisou firme: — Canção bonita não é prova. O que vocês têm para mostrar aqui?\n\nLady Mariana deu um passo à frente e abriu a bolsinha de couro. Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira. Bem embaixo, brilhava o carimbo roxo cheio de tinta, bem diferente do decreto em branco!\n\nDepois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou! Na mesma hora, a própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira. Logo atrás vieram as {{TESTEMUNHAS|TES • TE • MU • NHAS|🗣️}}: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.\n\nA mentira inteira desmoronou diante do salão lotado. A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer. Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!"
+    },
+    {
+      "indice": 7,
+      "hash": "9eba1621b2",
+      "capitulo": "🐴 Capítulo 78 • Cheiro de Cavalo Molhado",
+      "titulo": "Todo Mundo Tem Direito à Defesa",
+      "texto": "De repente, a cortina de veludo tremeu sozinha — e um {{CHEIRO|CHEI • RO|🐴}} forte invadiu o salão. Cheiro de cavalo molhado! Atrás do pano grosso, lá estava a capa roxa do Xerife, vinda da lavanderia. Descoberto, ele saiu choramingando, enxugando o nariz na manga e implorando para não ir preso.\n\nBoa parte do salão gritou pedindo cadeia na mesma hora. Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio! Todo mundo tem direito à {{DEFESA|DE • FE • SA|🛡️}}, até mesmo o Xerife diante de tantas provas. Sem ouvir o acusado, não existe justiça de verdade!\n\nO Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer? O salão inteiro bufou de revolta. Clara Escarlate deu um passo à frente, firme: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e tranca gente inocente na torre sem querer!\n\nEncostado na parede, o Xerife ainda arriscou outra desculpa: — Então eu fiz tudo sem pensar! Novo burburinho correu pelo salão. A Rainha olhou bem nos olhos dele: — Quem ocupa um {{CARGO|CAR • GO|⚖️}} que cuida da vida de tantas famílias não tem o direito de agir sem pensar."
+    },
+    {
+      "indice": 8,
+      "hash": "a5bfa86ac4",
+      "capitulo": "👑 Capítulo 79 • A Assinatura do Rei",
+      "titulo": "Uma Coroa Trocada de Mãos",
+      "texto": "Encurralado, o Xerife ergueu o queixo, certo de que ia virar o jogo e melar o julgamento: — Esperem aí! E o rei?! Tudo o que eu fiz tinha a {{ASSINATURA|AS • SI • NA • TU • RA|✍️}} dele! O salão inteiro prendeu a respiração e olhou para Ricardo.\n\nEm vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente. O rosto dele trazia a calma de quem tinha mudado na cela e na colina. Tirou a {{COROA|CO • RO • A|👑}} devagar e falou firme: — É verdade. Eu governei de olhos fechados entre almofadas, sem enxergar o povo. Não tenho cabeça para ser rei.\n\nDiante de todos, Ricardo renunciou ao {{TRONO|TRO • NO|🏛️}} e propôs que a Rainha Leonor assumisse a coroa, porque ela sabia ouvir e tinha coragem para cuidar do reino. O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!\n\nJá sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: — Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente. E ficou firme ali, pronto até para ir para a prisão. O queixo do Xerife caiu até o chão!"
+    },
+    {
+      "indice": 9,
+      "hash": "f5ad0402e6",
+      "capitulo": "🌾 Capítulo 80 • A Farinha Derramada",
+      "titulo": "Reparação em Vez de Vingança",
+      "texto": "Vendo o ex-Rei pronto para a prisão, o Barão exigiu uma cela para Robin pelo ouro da estrada! Na hora, Dona Rosa rebateu firme: — O seu ouro voltou com recibo! E o senhor, que quis tomar nossas terras quando a cheia levou a colheita?!\n\nO Barão disse que estava na lei. O povo gritou que aquela lei só protegia rico, e o salão virou tumulto. Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz. Todos calaram para ouvir o filho do moleiro.\n\n— Se alguém derruba a {{FARINHA|FA • RI • NHA|🌾}} do meu pai na lama, trancar essa pessoa junta a farinha do chão? Enche a barriga de quem ficou sem pão? Vingança só deixa celas cheias e panelas vazias! Mais importante que punição é a {{REPARAÇÃO|RE • PA • RA • ÇÃO|🤝}}!\n\nFirme diante do Barão, Grilo completou: — Ninguém queria viver escondido na mata! Mas é difícil não quebrar regras quando o sistema inteiro é injusto, toma a terra de quem perdeu tudo na cheia e obriga as pessoas a lutar pela vida e pela liberdade.\n\nO salão respirou fundo, tocado pelo menino. Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez. E, para ninguém mais fugir para a mata, precisamos de um novo {{COMBINADO|COM • BI • NA • DO|📜}}: regras justas que todos sigam!"
+    },
+    {
+      "indice": 10,
+      "hash": "c35fbb6a24",
+      "capitulo": "🌱 Capítulo 81 • Imposto Justo e Terra para Plantar",
+      "titulo": "Boa Viagem, Mas a Terra Fica!",
+      "texto": "No mesmo instante começou o novo combinado. A Rainha Leonor anunciou a primeira regra do {{IMPOSTO|IM • POS • TO|🪙}} justo: quem tem muito contribui mais, quem tem pouco contribui pouquinho. E acabavam ali as suaves prestações do Barão!\n\nEntão Dona Rosa do Prado deu um passo ao centro e exigiu {{TERRA|TER • RA|🌱}} para quem não tem onde plantar: — O ex-Rei e o Barão guardam campos enormes e parados! Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!\n\nA Rainha Leonor concordou na hora. Como reparação pelo mal feito, a Coroa e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos. Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o {{ACORDO|A • COR • DO|🤝}}.\n\nO Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, eu vou embora deste reino! Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão — mas a terra fica! O salão inteiro explodiu na gargalhada. O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!",
+      "cartoes": {
+        "tipo": "completar",
+        "ordem": [
+          "chuva",
+          "milho",
+          "galinha"
+        ],
+        "itens": [
+          {
+            "id": "chuva",
+            "palavra": "CHUVA",
+            "silabas": "CHU • VA",
+            "falta": "CH",
+            "posicao": 0,
+            "emoji": "🌧️",
+            "figura": "p10-fig-chuva.webp",
+            "opcoes": [
+              "CH",
+              "LH",
+              "NH"
+            ],
+            "dicas": {
+              "LH": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+              "NH": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!"
+            }
+          },
+          {
+            "id": "milho",
+            "palavra": "MILHO",
+            "silabas": "MI • LHO",
+            "falta": "LH",
+            "posicao": 2,
+            "emoji": "🌽",
+            "figura": "p10-fig-milho.webp",
+            "opcoes": [
+              "LH",
+              "NH",
+              "CH"
+            ],
+            "dicas": {
+              "NH": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+              "CH": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!"
+            }
+          },
+          {
+            "id": "galinha",
+            "palavra": "GALINHA",
+            "silabas": "GA • LI • NHA",
+            "falta": "NH",
+            "posicao": 4,
+            "emoji": "🐔",
+            "figura": "p10-fig-galinha.webp",
+            "opcoes": [
+              "NH",
+              "LH",
+              "CH"
+            ],
+            "dicas": {
+              "LH": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+              "CH": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "indice": 11,
+      "hash": "278f48a629",
+      "capitulo": "🔎 Capítulo 82 • Os Guardiões das Provas",
+      "titulo": "Quem Só Obedece à Verdade",
+      "texto": "Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem {{PROVAS|PRO • VAS|🔎}} reais! Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento.\n\nA Rainha Leonor cravou a regra de ouro diante de todos: os Guardiões das Provas não obedecem ao Xerife, nem ao Barão, nem mesmo à própria Rainha. Eles obedecem apenas às pistas e à {{VERDADE|VER • DA • DE|✨}}!\n\nO salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, com seu olhar atento desde Xervedo. E Grilo entrou como {{APRENDIZ|A • PREN • DIZ|📘}}: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de ir à escola e brincar.\n\nMestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo. O menino apontou a lente para a própria bota e caiu na risada: um grãozinho de farinha parecia uma pedra gigante! Agora a verdade tinha guardiões no reino inteiro."
+    },
+    {
+      "indice": 12,
+      "hash": "72f84c2fea",
+      "capitulo": "🏥 Capítulo 83 • O Reino que Cuida",
+      "titulo": "Para Onde Vai o Imposto Justo",
+      "texto": "Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas. A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de {{CUIDADO|CUI • DA • DO|❤️}} para todo mundo.\n\nEm cada vila, nasceu uma {{ESCOLA|ES • CO • LA|🏫}} de portas abertas, onde todas as crianças podiam aprender a ler, contar e fazer perguntas. Bem perto dali, abriu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse.\n\nAs aldeias cavaram poços de água fresquinha e limpa perto das casas e ergueram um grande {{CELEIRO|CE • LEI • RO|🌾}} comum no alto do morro, bem longe do rio. Se outra grande cheia viesse, o trigo ficaria sequinho, e ninguém mais precisaria pedir ouro emprestado ao Barão!\n\nEm mutirão alegre, consertaram estradas e pontes com tábuas firmes, ligando a Vila do Moinho, a Vila do Rio e todas as feiras. Mestre Tomé, João Pequeno e Dona Rosa sorriam vendo o reino ganhar vida: imposto justo é cuidado que volta para todos."
+    },
+    {
+      "indice": 13,
+      "hash": "202a186b5a",
+      "capitulo": "🏛️ Capítulo 84 • A Casa do Povo",
+      "titulo": "Até a Rainha Cumpre a Lei",
+      "texto": "Faltava a última regra do novo combinado: quem ia escrever as {{LEIS|LEIS|📜}} do reino? Em cada aldeia, o povo se juntou na praça e escolheu seus representantes levantando a {{MÃO|MÃO|✋}}. Na Vila do Rio, dezenas de braços subiram juntos, escolhendo Dona Rosa do Prado.\n\nOs representantes de todas as vilas passaram a se reunir num grande salão do palácio aberto, chamado Casa do Povo. Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente.\n\nEntão a Rainha Leonor fez a pergunta mais sábia do dia: — Não basta o reino ter sorte de encontrar uma rainha que escuta. E depois de mim? Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande {{LIVRO|LI • VRO|📖}} das Leis.\n\nO salão inteiro aplaudiu emocionado. A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo! De pé ao lado de Dona Rosa e dos representantes, Leonor sorriu feliz.",
+      "cartoes": {
+        "tipo": "ordem",
+        "ordem": [
+          "a",
+          "lei",
+          "vale",
+          "para",
+          "todos"
+        ],
+        "itens": [
+          {
+            "id": "lei",
+            "palavra": "LEI",
+            "emoji": "📜",
+            "dica": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!"
+          },
+          {
+            "id": "todos",
+            "palavra": "TODOS",
+            "emoji": "🤝",
+            "dica": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!"
+          },
+          {
+            "id": "a",
+            "palavra": "A",
+            "emoji": "✨"
+          },
+          {
+            "id": "poucos",
+            "palavra": "POUCOS",
+            "emoji": "👑",
+            "dica": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!"
+          },
+          {
+            "id": "para",
+            "palavra": "PARA",
+            "emoji": "➡️",
+            "dica": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos."
+          },
+          {
+            "id": "vale",
+            "palavra": "VALE",
+            "emoji": "⚖️",
+            "dica": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!"
+          }
+        ]
+      }
+    },
+    {
+      "indice": 14,
+      "hash": "1aae5703e5",
+      "capitulo": "🎉 Capítulo 85 • Para a Festa Acontecer, Alguém Tem que Trabalhar!",
+      "titulo": "Convidados de Honra e Bandejas na Mão",
+      "texto": "O pátio do palácio se abriu de par em par para a festa do povo! Robin soprou a corneta dourada: tuuu, tuuu, tuuu! Cauã abraçou seu {{ALAÚDE|A • LA • Ú • DE|🪕}} de volta, e os músicos puxaram uma melodia instrumental animada de sopros, tambores e pandeiros que fazia todo mundo balançar!\n\nHoje era dia de descanso para quem sempre trabalhou duro nos bastidores. Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra, ao lado de Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.\n\nQuer dizer… quase todos estavam sentados! Pelo combinado da reparação, os guardas que cumpriram ordens injustas cuidavam da limpeza do pátio. E o ex-Xerife cuidava dos banheiros da festa, de balde, escovão e {{ESPUMA|ES • PU • MA|🫧}} de sabão até o nariz, fazendo careta enquanto a música corria solta!\n\nJá o ex-Rei Ricardo e o Barão, sempre tão acostumados a serem servidos, corriam de um lado para o outro de {{BANDEJA|BAN • DE • JA|🍽️}} na mão, levando suco e pão sem parar! Todos riam com carinho: afinal de contas, para a festa acontecer, alguém tem que trabalhar!"
+    },
+    {
+      "indice": 15,
+      "hash": "b259a9f0d6",
+      "capitulo": "🎶 Capítulo 86 • A Grande Festa do Povo",
+      "titulo": "Quando Nenhum Muro Fica Fechado",
+      "texto": "O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado. Cauã dedilhou o alaúde recuperado, respirou fundo e soltou a voz numa {{CANÇÃO|CAN • ÇÃO|🎶}} nova e vibrante, celebrando o novo combinado. Logo o coro do povo inteiro cantava junto, batendo palmas e girando no compasso!\n\nNo meio da roda, toda a jornada se encontrava. Robin e Lady Mariana sorriam diante do portão aberto. Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé. João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma {{CIRANDA|CI • RAN • DA|💃}} animada.\n\nPerto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita. E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo.\n\nAs roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora brilhavam livres no coração de Nortigão. Quando o povo se une com coragem, escuta e {{JUSTIÇA|JUS • TI • ÇA|⚖️}}, nenhum muro fica fechado para sempre. E a canção do povo subiu livre até as nuvens!"
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Ao amanhecer na colina de Nortigão, a multidão plural com lanternas e panos verdes canta diante do portão do palácio enquanto uma figura misteriosa de capa simples e capuz desce pelos fundos",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧥 O Hóspede Encapuzado e as Novas Leis",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "No salão do palácio com janela aberta para a colina cheia de gente cantando, a Rainha Leonor interrompe o Xerife agitado enquanto o Rei Ricardo observa pensativo ao lado de um bolinho de mel caído no tapete",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🛡️ As Lanças Ficam de Pé Diante do Povo",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "No salão do palácio, o Rei Ricardo veste uma capa simples com capuz grande trazida por Tonho enquanto a Rainha Leonor segura a porta entreaberta barrando o Xerife no corredor",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧥 Sem Coroa e Sem Xerife",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+      "onde": [
+        "página 3: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍞 Um Visitante Misterioso Chega à Cela",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎵 Versinhos de boas-vindas na cela:",
+      "onde": [
+        "página 3: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "Na estrada de pedra subindo a colina de Nortigão no meio das famílias das aldeias, Dona Nina entrega pão quentinho e um pano verde ao visitante encapuzado que caminha com expressão cansada e atenta",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🥾 Pão Quentinho e Pano Verde na Subida da Colina",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Diante do portão de ferro do palácio se abrindo por dentro, o Rei Ricardo de pano verde no braço baixa o capuz sobre o caixote do pregoeiro enquanto o Xerife leva um susto no muro e Mariana abraça o bando que sobe da cadeia",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👑 O Capuz Cai e o Portão Se Abre por Dentro!",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+      "onde": [
+        "página 6: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No grande salão aberto do palácio, a Rainha Leonor preside o julgamento à mesa diante da multidão plural enquanto Lady Mariana abre a bolsinha de couro e o Xerife tenta parecer calmo em sua cadeira",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "⚖️ A Rainha Leonor Conduz o Julgamento",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📜 Provas na mesa do julgamento:",
+      "onde": [
+        "página 6: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "No salão lotado, o Xerife é descoberto atrás da cortina de veludo com sua capa roxa cheirando a cavalo molhado enquanto a Rainha Leonor ergue a mão pedindo silêncio para garantir o direito de defesa e Clara Escarlate rebate firme",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🐴 Todo Mundo Tem Direito à Defesa",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "No salão do palácio, Ricardo sem coroa a entrega à Rainha Leonor aclamada pelas famílias e caminha sério para ficar ao lado do Xerife boquiaberto",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👑 O Povo Aclama a Rainha Leonor",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "No centro do salão silenciado, Grilo em pé sobre um banco fala com firmeza diante do Barão e da multidão atenta, com Dona Rosa do Prado e Lady Mariana ao seu lado",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 Mais Importante que Punição É a Reparação",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+      "onde": [
+        "página 10: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌱 Boa Viagem, Barão — Mas a Terra Fica!",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🌱 Plano da nova plantação:",
+      "onde": [
+        "página 10: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "No salão claro do palácio, Mestra Helena entrega uma lupa brilhante a Lady Mariana e outra menor a Grilo, que ri olhando um grãozinho de farinha na própria bota enquanto a Rainha Leonor e o povo aplaudem",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔎 Os Guardiões das Provas Obedecem Só à Verdade",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Vista luminosa das aldeias de Nortigão em mutirão alegre com escola de portas abertas, casa de cura, poço de água limpa, grande celeiro comum no alto do morro e pontes novas ligando as vilas",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏥 Imposto Justo Que Volta em Cuidado para Todos",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+      "onde": [
+        "página 13: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na praça ensolarada da Vila do Rio, famílias plurais conversam em roda preparando-se para escolher quem vai representá-las na Casa do Povo",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏛️ A Vila do Rio Escolhe Sua Representante",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Primeira regra da Casa do Povo:",
+      "onde": [
+        "página 13: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "No pátio festivo do palácio aberto ao povo, trabalhadores do palácio e aldeões jantam felizes como convidados de honra enquanto o ex-Rei Ricardo e o Barão correm servindo bandejas e o ex-Xerife faz careta com balde, escovão e espuma de sabão",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "No pátio dourado do palácio aberto com bandeirinhas coloridas, Cauã canta com seu alaúde no centro da grande festa enquanto Robin, Mariana, Grilo, João Pequeno, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca e a Rainha Leonor dançam e cantam misturados ao povo",
+      "onde": [
+        "página 15: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎶 Quando Nenhum Muro Fica Fechado!",
+      "onde": [
+        "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "👑 A Coroa Abaixo do Livro das Leis!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "📖 Representantes das Vilas na Casa do Povo!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "✋ Mãos Levantadas Escolhendo Dona Rosa!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🏹 E assim o Bando Verde, a Rainha Leonor e todas as aldeias escreveram um novo combinado de justiça, cuidado e liberdade em Nortigão! Obrigado por acompanhar toda a jornada de Robin Hood, da Floresta de Xervedo até a Casa do Povo!",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "Voltar para a estante",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}

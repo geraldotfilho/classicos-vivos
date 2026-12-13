@@ -1,14 +1,14 @@
 # Caderno — Robin Hood, Parte 6: O Hóspede Encapuzado e as Novas Leis
 
-Arquivo (a criar): `robin-hood/parte-6.html` · Trecho de referência: Pyle 21 (*King Richard cometh to Sherwood*) · *Gest* fyttes 7–8 (o rei disfarçado como hóspede) · adaptação (pilar 3, justiça restaurativa e final institucional) · Nossos capítulos: **72 a 86** (Capa + 15 capítulos = 16 páginas)
+Arquivo: `robin-hood/parte-6.html` (`rascunho: true`) · Trecho de referência: Pyle 21 (*King Richard cometh to Sherwood*) · *Gest* fyttes 7–8 (o rei disfarçado como hóspede) · adaptação (pilar 3, justiça restaurativa e final institucional) · Nossos capítulos: **72 a 86** (Capa + 15 capítulos = 16 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.3 e §5.1, itens 16 e 17) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-5.md`](robin-hood-parte-5.md)
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ **aprovada pelo humano** (15 capítulos, 72–86 = 16 páginas) | 2026-12-13 | — | US$ 0,00 |
-| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ⬜ | — | — | — |
-| 1b Redação dos capítulos (Caps. 72–86) | ⬜ | — | — | — |
-| 2c Canção nova da P6 (hino em 2 partes em ritmo de frevo, Caps. 85–86; reservada para o humano pensar e refinar **após** a escrita dos textos) | ⬜ | — | — | — |
+| 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ **4 atividades aprovadas** (`escolha` rima, `silabas`, `completar` dígrafos, `ordem` + distratora) | 2026-12-13 | `feat/robin-hood-parte-6` | US$ 0,00 |
+| 1b Redação dos capítulos (Caps. 72–86) | ✅ **16 páginas redigidas, lapidadas, auditadas e montadas em `robin-hood/parte-6.html` (`rascunho: true`)** | 2026-12-13 | `feat/robin-hood-parte-6` | US$ 0,00 |
+| 2c Canção nova da P6 (hino em 2 partes em ritmo de frevo, Caps. 85–86; reservada para o humano pensar e refinar **após** a escrita dos textos) | ⬜ (reservada ao autor humano) | — | — | — |
 | 3–4b Ilustrações (Nano Banana 3), animações (capricho especial nos Caps. 85–86) e QA | ⬜ | — | — | — |
 | 5 Leitura em família + 6 Narração PT-BR e publicação | ⬜ | — | — | — |
 
@@ -96,10 +96,71 @@ Referência direta para o briefing de redação (4 parágrafos, ~185–195 palav
 
 ---
 
-## 2. Próximos passos (pendências da escaleta encerradas ✅)
+## 2. Atividades de alfabetização aprovadas (Fase 2 ✅)
 
-Todas as pendências da escaleta foram resolvidas com o humano em 2026-12-13. Próxima sequência de produção:
-1. **Fase 2 — Atividades de alfabetização**: acionar `@alfabetizacao` sobre a escaleta aprovada (Caps. 72–86) para desenhar as atividades progressivas com transformação real das gravuras.
-2. **Fase 1b — Redação literária**: escrever e lapidar os textos da Capa e dos Caps. 72–86 (`robin-hood/parte-6.html`, `rascunho: true`).
-3. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: parar com o humano após os textos prontos para pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86).
-4. **Fases 3–4b — Arte (Nano Banana 3), animações especiais dos Caps. 85–86 e QA**.
+Desenhadas por `@alfabetizacao`, auditadas por `@diversidade-compliance` e aprovadas por `@autor-opus` em 2026-12-13 — 100% com tipos já existentes no motor (zero código novo em `livro.js`):
+
+| # | Pág. (Cap.) | Habilidade (BNCC) | Tipo no motor | Conteúdo / Alvos |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | **Pág. 3 (Cap. 74)** *O Hóspede da Cela* | Rima (EF01LP09, EF12LP19) | `escolha` (`rima`) | `CANTINHO → SOZINHO` (`INHO`), `VERDADE → AMIZADE` (`ADE`), `VISITANTE → IMPORTANTE` (`ANTE`) — Cauã canta só na voz enquanto Seu Juca acompanha na gaita |
+| **2** | **Pág. 6 (Cap. 77)** *As Provas na Mesa* | Síntese silábica (EF01LP06, EF01LP08) | `silabas` | `CARIMBO` (`CA•RIM•BO`, distr. `PO`), `RASCUNHO` (`RAS•CU•NHO`, distr. `GU`), `RECIBO` (`RE•CI•BO`, distr. `LE` — mantido por continuidade com P3/P5) |
+| **3** | **Pág. 10 (Cap. 81)** *Imposto Justo e Terra para Plantar* | Dígrafos `CH`, `LH`, `NH` (EF01LP07, EF01LP08) | `completar` | `CHUVA` (`CH`), `MILHO` (`LH`, licença declarada em `pesquisa/ROBIN-HOOD.md`), `GALINHA` (`NH`) — dicas ancoradas em *chave*, *filho* e *moinho* |
+| **4** | **Pág. 13 (Cap. 84)** *A Casa do Povo* | Ordem de frase + compreensão (EF01LP12, EF12LP01, EF15LP03) | `ordem` + distratora | `A LEI VALE PARA TODOS` · distratora `POUCOS` · ação `celebrarCasaDoPovo` |
+
+- **Decisão consciente de rotação**: 4/4 habilidades trocadas frente à P5 (`rima → síntese silábica → dígrafos → ordem de frase + compreensão`), mantendo `escolha`, `completar` e `ordem` junto com `silabas` (ausente na P5) pela progressão ideal de encerramento sem exigir código novo no motor.
+
+---
+
+## 3. Fluxo de produção, revisão e registro técnico (Fase 1b ✅)
+
+- **Pipeline**: pesquisa factual na web (`@diversidade-compliance`, 5 notas registradas em `docs/pesquisa/ROBIN-HOOD.md`) → design e aprovação das 4 atividades (`@alfabetizacao`) → redação em 5 blocos (Capa + Caps. 72–86) → lapidação literária (`@revisor-literario`) → auditoria de diversidade, continuidade e proteção da infância (`@diversidade-compliance`) → aprovação final bloco a bloco por `@autor-opus` → montagem em `robin-hood/parte-6.html` (`rascunho: true`), build e QA Playwright (`@engenheiro-qa`).
+- **Nota operacional de modelos**: logo após a aprovação das atividades, `claude-opus-5-5-medium` e `claude-sonnet-5-5-medium` retornaram erro `429` (limite de capacidade); `@autor-opus` foi migrado para `gemini-4-neon-medium` com memória completa preservada e concluiu a revisão e aprovação rigorosa dos 5 blocos (aplicando os ajustes cirúrgicos de Bloco 1 e os ajustes finos dos Caps. 76, 80, 81 e 85).
+- **Canção em ritmo de frevo (Caps. 85–86)**: rigorosamente reservada ao autor humano (nenhum verso inventado e nenhuma menção anacrônica a "frevo" na narrativa).
+
+---
+
+## 4. Pedidos de arte para a futura Fase 4 (`robin-hood/imagens/parte-6/`, Nano Banana 3)
+
+Total previsto para a Parte 6: **16 gravuras base (`p0-real`..`p15-real`) + 12 etapas de atividade (`stage-1..3` nas págs. 3, 6, 10 e 13) + 3 figuras recortadas (`p10-fig-chuva/milho/galinha.webp`) = 31 WebPs** (além de eventuais sprites/quadros de animação para os Caps. 85–86 na Fase 4b):
+
+- **Pág. 0 (Capa)** `p0-real.webp`: amanhecer na colina de Nortigão, multidão plural com lanternas e panos verdes diante do portão fechado, figura encapuzada descendo pelos fundos.
+- **Pág. 1 (Cap. 72)** `p1-real.webp`: salão do palácio com janela para a colina cantando; Rainha Leonor firme corta o Xerife agitado; Rei Ricardo pensativo ao lado do bolinho de mel no tapete.
+- **Pág. 2 (Cap. 73)** `p2-real.webp`: Rei Ricardo vestindo a capa simples de capuz trazida por Tonho; Rainha Leonor segura a porta entreaberta barrando o Xerife.
+- **Pág. 3 (Cap. 74)** `p3-real.webp` + `p3-stage-1..3.webp`:
+  - `real`: cela clara (sem correntes, Cauã sem alaúde, Grilo 11–12 anos de verde), Bastião abrindo a grade para o visitante encapuzado;
+  - `stage-1`: bando abre roda e João Pequeno (alto e forte) oferece um banquinho ao hóspede;
+  - `stage-2`: Cauã cantando (sem alaúde) e Seu Juca tocando a gaita enquanto dividem pão e água com o visitante;
+  - `stage-3`: Robin contando a verdade sobre a Flecha de Ouro (gesto de arco no ar); sob o capuz, o rei arregala os olhos.
+- **Pág. 4 (Cap. 75)** `p4-real.webp`: estrada de pedra subindo a colina no meio das famílias; Dona Nina (trança grisalha, xale) entrega pão quentinho e pano verde ao encapuzado de passo cansado.
+- **Pág. 5 (Cap. 76)** `p5-real.webp`: portão de ferro abrindo por dentro; Rei Ricardo (pano verde no braço) abaixa o capuz no caixote do pregoeiro; Xerife assustado no muro; Mariana abraça os 7 amigos (Cauã sem alaúde) e Seu Juca.
+- **Pág. 6 (Cap. 77)** `p6-real.webp` + `p6-stage-1..3.webp`:
+  - `real`: salão do julgamento, Rainha Leonor à mesa vazia, Mariana abrindo a bolsinha, Xerife na cadeira, multidão plural;
+  - `stage-1`: carta da barreira com carimbo roxo cheio de tinta na mesa (sem texto legível), Xerife suando;
+  - `stage-2`: rascunho do cartaz ao lado da carta; guardas da fita e mordomo confirmando;
+  - `stage-3`: Mestra Helena pousa a Flecha de Ouro e o recibo lacrado na mesa com o juiz confirmando; **cadeira do Xerife vazia**.
+- **Pág. 7 (Cap. 78)** `p7-real.webp`: Xerife descoberto atrás da cortina de veludo com a capa roxa; Rainha Leonor ergue a mão garantindo direito à defesa; Clara Escarlate firme rebatendo.
+- **Pág. 8 (Cap. 79)** `p8-real.webp`: Ricardo sem coroa entrega o trono à Rainha Leonor aclamada pelo salão e fica sério ao lado do Xerife boquiaberto.
+- **Pág. 9 (Cap. 80)** `p9-real.webp`: Grilo em pé num banco falando firme diante do Barão e da multidão silenciosa, com Dona Rosa do Prado e Lady Mariana ao lado.
+- **Pág. 10 (Cap. 81)** `p10-real.webp` + `p10-stage-1..3.webp` + `p10-fig-{chuva,milho,galinha}.webp`:
+  - `real`: pátio aberto com vista para terras paradas ao fundo; Rainha firme, Dona Rosa apontando as terras, Barão emburrado com a mala;
+  - `stage-1`: chuva mansa regando a terra fértil com famílias plurais chegando com sementes (Dona Rosa à frente);
+  - `stage-2`: pés de milho altos com espigas douradas brotando em mutirão;
+  - `stage-3`: quintal alegre com cestos de milho e galinhas ciscando (crianças acompanhando alegres, sem trabalho pesado) e o Barão de braços cruzados ao cantinho.
+- **Pág. 11 (Cap. 82)** `p11-real.webp`: Mestra Helena entrega lupas a Lady Mariana e Grilo, que ri apontando a lupa para o grãozinho de farinha na bota.
+- **Pág. 12 (Cap. 83)** `p12-real.webp`: vista das aldeias em mutirão com escola, casa de cura, poço de água limpa, grande celeiro no alto do morro e pontes novas.
+- **Pág. 13 (Cap. 84)** `p13-real.webp` + `p13-stage-1..3.webp`:
+  - `real`: praça ensolarada da Vila do Rio, famílias plurais em roda conversando;
+  - `stage-1`: dezenas de mãos levantadas escolhendo Dona Rosa do Prado;
+  - `stage-2`: salão da Casa do Povo com representantes plurais à mesa e o Livro das Leis aberto (sem texto legível);
+  - `stage-3`: coroa dourada pousada numa almofada **abaixo** do Livro das Leis, com Rainha Leonor **de pé ao lado** de Dona Rosa e dos representantes enquanto todos aplaudem.
+- **Pág. 14 (Cap. 85)** `p14-real.webp` (+ animação caprichada na Fase 4b): festa no pátio aberto, Dona Celeste, Seu Dito, Tonho, Lu, Dona Filó, Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião sentados como convidados de honra; ex-Rei Ricardo e Barão servindo bandejas; ex-Xerife de balde, escovão e espuma de sabão até o nariz (zero sujeira gráfica).
+- **Pág. 15 (Cap. 86)** `p15-real.webp` (+ grande animação musical na Fase 4b): grande festa final no pátio dourado, Cauã cantando com o alaúde recuperado, roda com Robin, Mariana, Grilo (lupa no bolso), Mestre Tomé, João Pequeno, Clara Escarlate, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca na gaita e Rainha Leonor misturada ao povo no chão do pátio.
+
+---
+
+## 5. Próximos passos
+
+1. **Fase 3 — Leitura do rascunho de texto pelo autor humano** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
+2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano.
+3. **Fases 4–4b — Arte (Nano Banana 3), animações especiais dos Caps. 85–86 e QA**.
+4. **Fases 5–6 — Leitura em família, narração PT-BR e publicação final da saga de Robin Hood**.

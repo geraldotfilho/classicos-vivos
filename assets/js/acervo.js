@@ -18,6 +18,18 @@
    ===================================================================== */
 window.ACERVO_PRODUCAO = [
     {
+        id: 'robin-hood-parte-6',
+        obra: 'Robin Hood',
+        parte: 6,
+        titulo: 'Parte 6: O Hóspede Encapuzado e as Novas Leis',
+        nota: 'Rascunho só de texto e 4 atividades (Caps. 72–86). Ilustrações, canção em frevo e narração em breve.',
+        situacao: 'rascunho',
+        estante: null,
+        emoji: '🧥',
+        cor: 'from-emerald-500 to-teal-700',
+        href: './robin-hood/parte-6.html'
+    },
+    {
         id: 'viagem-ao-centro-da-terra',
         obra: 'Viagem ao Centro da Terra',
         parte: 1,
