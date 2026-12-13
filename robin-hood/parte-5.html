@@ -300,6 +300,141 @@
         .rh5-nota.n3 { left: 62%; animation-delay: -2.2s; animation-duration: 4.4s; }
         .rh5-nota.n4 { left: 80%; animation-delay: -3.1s; animation-duration: 5.0s; }
 
+        /* Cap. 60 (Pág. 1): cena panorâmica 2408×756 (Mariana no riacho → trilha de pegadas → Gisberto e sapo no brejo) */
+        #drop-zone-1 .scene-img { opacity: 0; }
+        .rh5-p1-palco {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 6;
+            pointer-events: none;
+            background: #13212f;
+            contain: strict;
+        }
+        .rh5-p1-mundo {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2408px;
+            height: 756px;
+            transform-origin: 0 0;
+            will-change: transform;
+        }
+        .rh5-p1-pano {
+            display: block;
+            width: 2408px;
+            height: 756px;
+            user-select: none;
+        }
+        .rh5-p1-lanterna-brilho {
+            position: absolute;
+            left: 2044px;
+            top: 315px;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 251, 220, 0.56) 0%, rgba(253, 211, 77, 0.24) 44%, rgba(245, 158, 11, 0) 74%);
+            animation: rh5LanternaRespira 3.2s ease-in-out infinite;
+        }
+        .rh5-p1-vagalume {
+            position: absolute;
+            left: 2292px;
+            top: 248px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(253, 230, 138, 0.58) 42%, rgba(245, 158, 11, 0) 76%);
+            animation: rh5Vagalume 4.8s ease-in-out infinite;
+        }
+        .rh5-p1-sapo-sombra {
+            position: absolute;
+            left: 2224px;
+            top: 493px;
+            width: 102px;
+            height: 20px;
+            border-radius: 50%;
+            background: radial-gradient(closest-side, rgba(20, 14, 6, 0.56), rgba(20, 14, 6, 0));
+            transition: transform 0.14s ease, opacity 0.14s ease;
+        }
+        .rh5-p1-sapo-sombra.pulando {
+            transform: scale(0.84);
+            opacity: 0.65;
+        }
+        .rh5-p1-sapo {
+            position: absolute;
+            left: 2212px;
+            top: 392px;
+            width: 126px;
+            height: 118px;
+            transform-origin: 50% 95%;
+            animation: rh5SapoRespira 3.2s ease-in-out infinite;
+            filter: drop-shadow(0 4px 5px rgba(18, 12, 5, 0.34));
+            will-change: transform;
+        }
+        .rh5-p1-sapo.animando {
+            animation: none;
+        }
+        .rh5-p1-sapo-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+            will-change: opacity;
+        }
+        .rh5-p1-sapo-img.meio,
+        .rh5-p1-sapo-img.coachando { opacity: 0; }
+        .rh5-p1-svg {
+            position: absolute;
+            inset: 0;
+            width: 2408px;
+            height: 756px;
+            overflow: visible;
+        }
+        .rh5-p1-onda {
+            fill: none;
+            stroke: #FEF9C3;
+            stroke-width: 6;
+            stroke-linecap: round;
+            opacity: 0;
+            transform-box: fill-box;
+            transform-origin: right center;
+        }
+        .rh5-p1-ondas.ativo .rh5-p1-onda {
+            animation: rh5OndaSapo 0.65s ease-out var(--d, 0s) forwards;
+        }
+        .rh5-p1-bolha {
+            opacity: 0;
+            transform-box: fill-box;
+            transform-origin: center bottom;
+        }
+        .rh5-p1-bolha.ativo {
+            animation: rh5BolhaCroac 1.55s cubic-bezier(0.22, 1.28, 0.36, 1) forwards;
+        }
+        @keyframes rh5SapoRespira {
+            0%, 100% { transform: scale(1, 1); }
+            50%      { transform: scale(1.025, 0.985); }
+        }
+        @keyframes rh5SapoCoacha {
+            0%   { transform: translate3d(0, 0, 0) scale(1, 1); }
+            22%  { transform: translate3d(0, 4px, 0) scale(1.08, 0.90); }
+            52%  { transform: translate3d(-2px, -11px, 0) scale(1.05, 1.09); }
+            78%  { transform: translate3d(0, 2px, 0) scale(1.03, 0.96); }
+            100% { transform: translate3d(0, 0, 0) scale(1, 1); }
+        }
+        @keyframes rh5OndaSapo {
+            0%   { opacity: 0; transform: translate3d(10px, 0, 0) scale(0.65); }
+            24%  { opacity: 0.95; }
+            100% { opacity: 0; transform: translate3d(-26px, -6px, 0) scale(1.22); }
+        }
+        @keyframes rh5BolhaCroac {
+            0%   { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.55); }
+            18%  { opacity: 1; transform: translate3d(-4px, -4px, 0) scale(1.06); }
+            32%  { opacity: 1; transform: translate3d(-6px, -8px, 0) scale(1); }
+            78%  { opacity: 1; transform: translate3d(-8px, -14px, 0) scale(1); }
+            100% { opacity: 0; transform: translate3d(-10px, -22px, 0) scale(0.92); }
+        }
+
         @keyframes rh5LanternaRespira {
             0%, 100% { opacity: 0.62; }
             50%      { opacity: 0.98; }
@@ -351,9 +486,11 @@
             .camada[data-camada="c-lanternas-p11"] .camada-arte::after,
             .camada[data-camada="c-lanternas-p12"] .camada-arte::before,
             .camada[data-camada="c-lanternas-p12"] .camada-arte::after,
-            .rh5-nota, .rh5-btn-cancao.tocando {
+            .rh5-nota, .rh5-btn-cancao.tocando,
+            .rh5-p1-lanterna-brilho, .rh5-p1-vagalume, .rh5-p1-sapo, .rh5-p1-onda, .rh5-p1-bolha {
                 animation: none !important;
             }
+            .rh5-p1-bolha.ativo { opacity: 1 !important; }
             .rh5-mapa-palco, .rh5-mapa-rota, .rh5-vila-verde, .rh5-mapa-faixa-fim {
                 transition: none !important;
             }
@@ -1194,6 +1331,526 @@
     })();
 
     /* =========================================================================
+       Cap. 60 (Pág. 1): cena panorâmica 2408×756 (Mariana no riacho → pegadas →
+       Gisberto e sapo coachando no brejo). Câmera controlada por u ∈ [0, 1].
+       ========================================================================= */
+    const RH5P1 = (() => {
+        const W = 2408, H = 756;
+        const LEGENDA_INICIO = '🌊 Mariana Foge pelas Pedras — Pegadas para o Lado Oposto';
+        const LEGENDA_CAMINHO = '👣 Seguindo as Pegadas no Barro até o Brejo...';
+        const LEGENDA_BREJO = '🐸 Croac! No Brejo, Só Lama e um Sapo Gordo!';
+        const st = { u: 0, quadro: 0, anim: null, sapoQuadro: 0, sapoAnim: null, audioCoacho: null, timers: [], observado: false };
+
+        const reduzido = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        const suave = (t) => t * t * (3 - 2 * t);
+        const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
+
+        function limparTimers() {
+            while (st.timers.length) clearTimeout(st.timers.pop());
+        }
+
+        function pararSapoAnim() {
+            if (st.sapoQuadro) { cancelAnimationFrame(st.sapoQuadro); st.sapoQuadro = 0; }
+            st.sapoAnim = null;
+        }
+
+        function pararAudioCoacho() {
+            if (st.audioCoacho) {
+                try { st.audioCoacho.pause(); st.audioCoacho.currentTime = 0; } catch (e) {}
+            }
+        }
+
+        function pararAnim() {
+            if (st.quadro) { cancelAnimationFrame(st.quadro); st.quadro = 0; }
+            st.anim = null;
+        }
+
+        function legenda(txt) {
+            const b = document.getElementById('lens-badge-1');
+            if (b && txt) b.textContent = txt;
+        }
+
+        function atualizarHotspots(s, tx, ty, bw, bh) {
+            const sec = document.getElementById('page-1');
+            if (!sec) return;
+            const hs = sec.querySelectorAll('.hotspot[data-hotspot]');
+            // Posições canônicas no mundo 2408×756: [PEDRA (esquerda), PEGADA (trilha), SAPO (brejo à direita)]
+            const caixas = [
+                { x: 64, y: 495, w: 400, h: 215 },     // PEDRA
+                { x: 460, y: 505, w: 1640, h: 120 },   // PEGADA (faixa contínua da trilha; recortada na janela visível)
+                { x: 2195, y: 378, w: 162, h: 156 }    // SAPO
+            ];
+            hs.forEach((el) => {
+                const idx = Number(el.dataset.hotspot);
+                const c = caixas[idx];
+                if (!c || !bw || !bh) return;
+                const x0 = Math.max(0, tx + c.x * s);
+                const y0 = Math.max(0, ty + c.y * s);
+                const x1 = Math.min(bw, tx + (c.x + c.w) * s);
+                const y1 = Math.min(bh, ty + (c.y + c.h) * s);
+                const visW = x1 - x0;
+                const visH = y1 - y0;
+                if (visW < 36 || visH < 24) {
+                    el.style.display = 'none';
+                } else {
+                    el.style.display = '';
+                    el.style.left = ((x0 / bw) * 100).toFixed(2) + '%';
+                    el.style.top = ((y0 / bh) * 100).toFixed(2) + '%';
+                    el.style.width = ((visW / bw) * 100).toFixed(2) + '%';
+                    el.style.height = ((visH / bh) * 100).toFixed(2) + '%';
+                }
+            });
+        }
+
+        function atualizarBotoes() {
+            const btnPan = document.getElementById('rh5-p1-btn-seguir');
+            if (btnPan) {
+                const noBrejo = st.u > 0.65;
+                btnPan.setAttribute('aria-pressed', String(noBrejo));
+                const ico = btnPan.querySelector('.rh5-nota-ico');
+                const txt = btnPan.querySelector('.rh5-btn-txt');
+                if (ico) ico.textContent = noBrejo ? '🌊' : '👣';
+                if (txt) txt.textContent = noBrejo ? 'Voltar para Mariana no riacho' : 'Seguir as pegadas até o brejo';
+                btnPan.setAttribute('aria-label', noBrejo ? 'Voltar para Mariana no riacho' : 'Seguir as pegadas até o brejo');
+            }
+        }
+
+        function aplicar() {
+            const palco = document.getElementById('rh5-p1-palco');
+            const mundo = document.getElementById('rh5-p1-mundo');
+            if (!palco || !mundo) return;
+            const bw = palco.clientWidth, bh = palco.clientHeight;
+            if (!bw || !bh) return;
+            const s = Math.max(bh / H, bw / W);
+            const maxDesl = Math.max(0, W * s - bw);
+            const tx = -limitar(st.u, 0, 1) * maxDesl;
+            const ty = (bh - H * s) / 2;
+            mundo.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) scale(${s.toFixed(5)})`;
+            atualizarHotspots(s, tx, ty, bw, bh);
+        }
+
+        function deslizarPara(alvoU, durMs, aoTerminar) {
+            pararAnim();
+            alvoU = limitar(alvoU, 0, 1);
+            if (reduzido() || !durMs || Math.abs(alvoU - st.u) < 0.005) {
+                st.u = alvoU;
+                aplicar();
+                atualizarBotoes();
+                if (aoTerminar) aoTerminar();
+                return;
+            }
+            const de = st.u;
+            const t0 = performance.now();
+            const token = {};
+            st.anim = token;
+            const passo = (agora) => {
+                if (st.anim !== token) return;
+                const t = Math.min(1, (agora - t0) / durMs);
+                st.u = de + (alvoU - de) * suave(t);
+                aplicar();
+                if (t < 1) {
+                    st.quadro = requestAnimationFrame(passo);
+                } else {
+                    st.quadro = 0;
+                    st.anim = null;
+                    st.u = alvoU;
+                    aplicar();
+                    atualizarBotoes();
+                    if (aoTerminar) aoTerminar();
+                }
+            };
+            st.quadro = requestAnimationFrame(passo);
+        }
+
+        // Efeito sonoro real em domínio público (Freesound CC0: `Frog.ogg` por egomassive, derivado de
+        // Craig Smith, 0,57 s, 10 KB — tocado 2× em sequência com sincronia orgânica nos 3 quadros do sapo),
+        // com reserva automática em Web Audio API caso o áudio não toque.
+        function tocarSomCoacho() {
+            if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+            try {
+                if (typeof Audio !== 'undefined') {
+                    if (!st.audioCoacho) {
+                        st.audioCoacho = new Audio('./audio/efeitos/p1-sapo-croac.mp3');
+                        st.audioCoacho.preload = 'auto';
+                    }
+                    st.audioCoacho.pause();
+                    st.audioCoacho.currentTime = 0;
+                    st.audioCoacho.volume = 0.92;
+                    const p = st.audioCoacho.play();
+                    if (p && typeof p.catch === 'function') p.catch(() => somCoacharReserva());
+                    return;
+                }
+            } catch (e) {}
+            somCoacharReserva();
+        }
+
+        // Reserva procedural em Web Audio API (um pulso "cro-ac!" grave e vibrante)
+        function somCoacharReserva() {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const osc = ctx.createOscillator();
+                const lfo = ctx.createOscillator();
+                const lfoG = ctx.createGain();
+                const filt = ctx.createBiquadFilter();
+                const gain = ctx.createGain();
+                const dur = 0.24;
+
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(125, t);
+                osc.frequency.exponentialRampToValueAtTime(240, t + dur * 0.42);
+                osc.frequency.exponentialRampToValueAtTime(148, t + dur);
+
+                lfo.type = 'sine';
+                lfo.frequency.setValueAtTime(31, t);
+                lfoG.gain.setValueAtTime(0.11, t);
+
+                filt.type = 'bandpass';
+                filt.Q.setValueAtTime(4.2, t);
+                filt.frequency.setValueAtTime(420, t);
+                filt.frequency.exponentialRampToValueAtTime(920, t + dur * 0.45);
+                filt.frequency.exponentialRampToValueAtTime(480, t + dur);
+
+                gain.gain.setValueAtTime(0.0001, t);
+                gain.gain.exponentialRampToValueAtTime(0.24, t + 0.03);
+                gain.gain.setValueAtTime(0.22, t + dur * 0.65);
+                gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+
+                lfo.connect(lfoG);
+                lfoG.connect(gain.gain);
+                osc.connect(filt);
+                filt.connect(gain);
+                gain.connect(ctx.destination);
+
+                osc.start(t); lfo.start(t);
+                osc.stop(t + dur + 0.04); lfo.stop(t + dur + 0.04);
+            } catch (e) {}
+        }
+
+        // Aplica morfismo contínuo entre os 3 quadros alinhados (repouso → meio → coachando) sem queda de opacidade
+        function aplicarPoseSapo(infla, dy, sx, sy, rot) {
+            const sapo = document.getElementById('rh5-p1-sapo');
+            const sombra = document.getElementById('rh5-p1-sapo-sombra');
+            const imRep = document.getElementById('rh5-p1-sapo-rep');
+            const imMeio = document.getElementById('rh5-p1-sapo-meio');
+            const imCoa = document.getElementById('rh5-p1-sapo-coa');
+            if (!sapo || !imRep || !imMeio || !imCoa) return;
+            const v = limitar(infla, 0, 1);
+            if (v <= 0.5) {
+                const k = suave(v * 2);
+                imRep.style.opacity = '1';
+                imMeio.style.opacity = k.toFixed(3);
+                imCoa.style.opacity = '0';
+            } else {
+                const k = suave((v - 0.5) * 2);
+                imRep.style.opacity = (1 - k).toFixed(3);
+                imMeio.style.opacity = '1';
+                imCoa.style.opacity = k.toFixed(3);
+            }
+            sapo.style.transform = `translate3d(0, ${dy.toFixed(2)}px, 0) rotate(${rot.toFixed(2)}deg) scale(${sx.toFixed(4)}, ${sy.toFixed(4)})`;
+            if (sombra) {
+                const sSombra = limitar(1 + dy * 0.016, 0.80, 1.06);
+                const opSombra = limitar(1 + dy * 0.032, 0.62, 1);
+                sombra.style.transform = `scale(${sSombra.toFixed(3)})`;
+                sombra.style.opacity = opSombra.toFixed(3);
+            }
+        }
+
+        function resetarPoseSapo() {
+            pararSapoAnim();
+            const sapo = document.getElementById('rh5-p1-sapo');
+            const sombra = document.getElementById('rh5-p1-sapo-sombra');
+            const imRep = document.getElementById('rh5-p1-sapo-rep');
+            const imMeio = document.getElementById('rh5-p1-sapo-meio');
+            const imCoa = document.getElementById('rh5-p1-sapo-coa');
+            if (sapo) {
+                sapo.classList.remove('animando');
+                sapo.style.transform = '';
+            }
+            if (sombra) {
+                sombra.style.transform = '';
+                sombra.style.opacity = '';
+            }
+            if (imRep) imRep.style.opacity = '1';
+            if (imMeio) imMeio.style.opacity = '0';
+            if (imCoa) imCoa.style.opacity = '0';
+        }
+
+        // Coreografia orgânica dupla (2×) sincronizada ao áudio real de 0,57 s:
+        // Coacho #1 (inspiração → estufar com tremor → esvaziar) + pausa natural de 120 ms + Coacho #2 (pulinho mais alto + pouso elástico)
+        function dispararCoachoVisual(comSom) {
+            const sapo = document.getElementById('rh5-p1-sapo');
+            const ondas = document.getElementById('rh5-p1-ondas');
+            const bolha = document.getElementById('rh5-p1-bolha');
+            if (!sapo) return;
+
+            limparTimers();
+            pararSapoAnim();
+            pararAudioCoacho();
+
+            const pulsarOndas = () => {
+                if (!ondas) return;
+                ondas.classList.remove('ativo');
+                void ondas.offsetWidth;
+                ondas.classList.add('ativo');
+            };
+            const mostrarBolha = () => {
+                if (!bolha) return;
+                bolha.classList.remove('ativo');
+                void bolha.offsetWidth;
+                bolha.classList.add('ativo');
+            };
+
+            if (reduzido()) {
+                sapo.classList.add('animando');
+                aplicarPoseSapo(1, 0, 1, 1, 0);
+                mostrarBolha();
+                if (comSom) {
+                    tocarSomCoacho();
+                    st.timers.push(setTimeout(() => tocarSomCoacho(), 690));
+                }
+                st.timers.push(setTimeout(() => {
+                    resetarPoseSapo();
+                    if (bolha) bolha.classList.remove('ativo');
+                }, 1450));
+                return;
+            }
+
+            const lerp = (a, b, t) => a + (b - a) * t;
+
+            function animarUmCoacho(segundo, aoFim) {
+                sapo.classList.add('animando');
+                if (comSom) tocarSomCoacho();
+                pulsarOndas();
+                if (!segundo) mostrarBolha();
+
+                const t0 = performance.now();
+                const tIn = 105;
+                const tPico = 415;
+                const tTot = segundo ? 740 : 620;
+                const salto = segundo ? -8.5 : -6.2;
+                const giro = segundo ? -3.6 : -2.8;
+                const token = {};
+                st.sapoAnim = token;
+
+                const passo = (agora) => {
+                    if (st.sapoAnim !== token) return;
+                    const ms = agora - t0;
+                    let infla = 0, dy = 0, sx = 1, sy = 1, rot = 0;
+
+                    if (ms < tIn) {
+                        // Inspiração: agacha de leve e começa a inflar o papo (repouso → meio)
+                        const e = suave(ms / tIn);
+                        infla = lerp(0, 0.45, e);
+                        dy = lerp(0, 3.2, e);
+                        sx = lerp(1, 1.045, e);
+                        sy = lerp(1, 0.945, e);
+                        rot = lerp(0, 1.6, e);
+                    } else if (ms < tPico) {
+                        // Estufar cheio (meio → coachando) + vibração acústica de garganta
+                        const u = (ms - tIn) / (tPico - tIn);
+                        const e = suave(Math.min(1, u / 0.36));
+                        const vib = Math.sin(ms * 0.18) * (segundo ? 0.020 : 0.017) * (1 - u * 0.2);
+                        infla = lerp(0.45, 1.0, e);
+                        dy = lerp(3.2, salto, e);
+                        sx = lerp(1.045, segundo ? 1.055 : 1.045, e) + vib;
+                        sy = lerp(0.945, segundo ? 1.072 : 1.058, e) - vib * 0.7;
+                        rot = lerp(1.6, giro, e);
+                    } else if (ms < tTot) {
+                        // Esvaziamento natural (coachando → meio → repouso) + amortecimento no pouso
+                        const u = (ms - tPico) / (tTot - tPico);
+                        const e = suave(u);
+                        const pouso = segundo ? Math.sin(u * Math.PI) * (1 - u) * 2.5 : 0;
+                        infla = lerp(1.0, segundo ? 0.0 : 0.12, e);
+                        dy = lerp(salto, 0, e) + pouso;
+                        sx = lerp(segundo ? 1.055 : 1.045, 1.0, e) + pouso * 0.012;
+                        sy = lerp(segundo ? 1.072 : 1.058, 1.0, e) - pouso * 0.014;
+                        rot = lerp(giro, 0, e);
+                    } else {
+                        st.sapoQuadro = 0;
+                        st.sapoAnim = null;
+                        if (aoFim) aoFim();
+                        return;
+                    }
+                    aplicarPoseSapo(infla, dy, sx, sy, rot);
+                    st.sapoQuadro = requestAnimationFrame(passo);
+                };
+                st.sapoQuadro = requestAnimationFrame(passo);
+            }
+
+            animarUmCoacho(false, () => {
+                st.timers.push(setTimeout(() => {
+                    animarUmCoacho(true, () => {
+                        resetarPoseSapo();
+                        if (ondas) ondas.classList.remove('ativo');
+                        if (bolha) bolha.classList.remove('ativo');
+                    });
+                }, 120));
+            });
+        }
+
+        function seguirPegadas(api, ctx) {
+            limparTimers();
+            if (ctx && ctx.instantaneo) {
+                pararAnim();
+                st.u = 1;
+                aplicar();
+                atualizarBotoes();
+                legenda(LEGENDA_BREJO);
+                return;
+            }
+            const ate = ctx && ctx.tempoAte ? ctx.tempoAte({ paragrafo: 4, palavra: 'BREJO' }) : null;
+            const dur = ate !== null && ate !== undefined
+                ? limitar(Math.round(ate * 1000), 2200, 5200)
+                : 3400;
+            legenda(LEGENDA_CAMINHO);
+            deslizarPara(1, dur, () => {
+                legenda(LEGENDA_BREJO);
+                // Quando acionado manualmente (fora da narração contínua), o sapo já coacha ao chegar no brejo
+                if (!(ctx && ctx.narracao)) {
+                    dispararCoachoVisual(true);
+                }
+            });
+        }
+
+        function voltarMariana() {
+            limparTimers();
+            legenda(LEGENDA_INICIO);
+            deslizarPara(0, 1800, () => {
+                legenda(LEGENDA_INICIO);
+            });
+        }
+
+        function coachar(api, ctx) {
+            limparTimers();
+            if (ctx && ctx.instantaneo) {
+                pararAnim();
+                st.u = 1;
+                aplicar();
+                atualizarBotoes();
+                legenda(LEGENDA_BREJO);
+                return;
+            }
+            if (st.u < 0.78) {
+                legenda(LEGENDA_CAMINHO);
+                deslizarPara(1, ctx && ctx.narracao ? 900 : 1800, () => {
+                    legenda(LEGENDA_BREJO);
+                    dispararCoachoVisual(true);
+                });
+            } else {
+                legenda(LEGENDA_BREJO);
+                dispararCoachoVisual(true);
+            }
+        }
+
+        function reiniciar() {
+            limparTimers();
+            pararAnim();
+            pararAudioCoacho();
+            resetarPoseSapo();
+            st.u = 0;
+            const ondas = document.getElementById('rh5-p1-ondas');
+            const bolha = document.getElementById('rh5-p1-bolha');
+            if (ondas) ondas.classList.remove('ativo');
+            if (bolha) bolha.classList.remove('ativo');
+            aplicar();
+            atualizarBotoes();
+            legenda(LEGENDA_INICIO);
+        }
+
+        function htmlPalco() {
+            return `<div id="rh5-p1-palco" class="rh5-p1-palco" aria-hidden="true">
+                <div id="rh5-p1-mundo" class="rh5-p1-mundo">
+                    <img class="rh5-p1-pano" src="./imagens/parte-5/p1-pano.webp" alt="" draggable="false" />
+                    <div class="rh5-p1-lanterna-brilho"></div>
+                    <div class="rh5-p1-vagalume"></div>
+                    <div id="rh5-p1-sapo-sombra" class="rh5-p1-sapo-sombra"></div>
+                    <div id="rh5-p1-sapo" class="rh5-p1-sapo">
+                        <img id="rh5-p1-sapo-rep" class="rh5-p1-sapo-img repouso" src="./imagens/parte-5/camadas/p1-sapo-repouso.webp" alt="" draggable="false" />
+                        <img id="rh5-p1-sapo-meio" class="rh5-p1-sapo-img meio" src="./imagens/parte-5/camadas/p1-sapo-meio.webp" alt="" draggable="false" />
+                        <img id="rh5-p1-sapo-coa" class="rh5-p1-sapo-img coachando" src="./imagens/parte-5/camadas/p1-sapo-coachando.webp" alt="" draggable="false" />
+                    </div>
+                    <svg class="rh5-p1-svg" viewBox="0 0 2408 756" xmlns="http://www.w3.org/2000/svg">
+                        <g id="rh5-p1-ondas" class="rh5-p1-ondas">
+                            <path class="rh5-p1-onda" style="--d:0s" d="M2202 414 Q2184 432 2202 452" />
+                            <path class="rh5-p1-onda" style="--d:0.09s" d="M2182 402 Q2158 432 2182 464" />
+                            <path class="rh5-p1-onda" style="--d:0.18s" d="M2160 390 Q2130 432 2160 476" />
+                        </g>
+                        <g transform="translate(2216 346)">
+                            <g id="rh5-p1-bolha" class="rh5-p1-bolha">
+                                <rect x="-74" y="-26" width="148" height="48" rx="24" fill="#FFFBEB" stroke="#15803D" stroke-width="4" />
+                                <polygon points="10,20 26,34 30,18" fill="#FFFBEB" stroke="#15803D" stroke-width="4" stroke-linejoin="round" />
+                                <polygon points="8,16 32,16 26,26" fill="#FFFBEB" />
+                                <text x="0" y="6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#166534">croac!</text>
+                            </g>
+                        </g>
+                    </svg>
+                </div>
+            </div>`;
+        }
+
+        function htmlControles() {
+            return `<div class="rh5-musica-barra">
+                <button type="button" id="rh5-p1-btn-seguir" class="rh5-btn-cancao" data-rh5-p1="seguir" aria-pressed="false" aria-label="Seguir as pegadas até o brejo">
+                    <span class="rh5-nota-ico" aria-hidden="true">👣</span>
+                    <span class="rh5-btn-txt">Seguir as pegadas até o brejo</span>
+                </button>
+                <button type="button" id="rh5-p1-btn-coachar" class="rh5-btn-cancao" data-rh5-p1="coachar" aria-label="Ouvir o sapo coachar">
+                    <span class="rh5-nota-ico" aria-hidden="true">🐸</span>
+                    <span class="rh5-btn-txt">Croac!</span>
+                </button>
+            </div>`;
+        }
+
+        function conectar() {
+            if (typeof document === 'undefined' || st.observado) return;
+            const palco = document.getElementById('rh5-p1-palco');
+            const sec = document.getElementById('page-1');
+            if (!palco || !sec) return;
+            st.observado = true;
+            aplicar();
+            atualizarBotoes();
+            if (typeof ResizeObserver !== 'undefined') {
+                new ResizeObserver(aplicar).observe(palco);
+            } else {
+                window.addEventListener('resize', aplicar);
+            }
+            if (typeof MutationObserver !== 'undefined') {
+                new MutationObserver(() => {
+                    if (!sec.classList.contains('page-hidden')) aplicar();
+                    else { pararAudioCoacho(); resetarPoseSapo(); }
+                }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+            }
+        }
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('DOMContentLoaded', () => setTimeout(conectar, 0));
+            document.addEventListener('click', (ev) => {
+                const btn = ev.target.closest && ev.target.closest('[data-rh5-p1]');
+                if (btn) {
+                    ev.stopPropagation();
+                    const tipo = btn.dataset.rh5P1;
+                    if (tipo === 'seguir') {
+                        if (st.u > 0.65) voltarMariana();
+                        else seguirPegadas(null, {});
+                    } else if (tipo === 'coachar') {
+                        coachar(null, {});
+                    }
+                    return;
+                }
+                const hs = ev.target.closest && ev.target.closest('#page-1 .hotspot[data-hotspot="2"]');
+                if (hs) {
+                    dispararCoachoVisual(true);
+                }
+            });
+        }
+
+        return { htmlPalco, htmlControles, seguirPegadas, voltarMariana, coachar, reiniciar, aplicar, conectar };
+    })();
+
+    /* =========================================================================
        ROBIN HOOD — PARTE 5: A FORÇA DA CANÇÃO
        ========================================================================= */
     window.LIVRO = {
@@ -1243,12 +1900,20 @@
                     Gisberto cruzou o riacho, achou as pegadas fresquinhas e sorriu, frio. Seguiu as marcas sem perder nenhuma. Elas terminavam no brejo, onde só havia lama e um {{SAPO|SA • PO|🐸}} gordo: croac! Gisberto era muito bom no que fazia. Mas, naquela noite, Mariana foi melhor. Ela já ia longe, rumo às terras do rio.`,
                 cena: {
                     real: 'p1-real.webp', emoji: "🌊",
-                    alt: "À noite, Lady Mariana sai molhada do Riacho Fundo na outra margem e pisa de pedra em pedra enquanto, ao longe, a lanterna de Gisberto procura a trilha",
-                    legendaReal: "🌊 Pegadas para o Lado Errado",
+                    alt: "Cena panorâmica à noite: à esquerda, Lady Mariana pula de pedra em pedra fugindo pelo riacho enquanto suas pegadas de bota na lama apontam para o lado oposto, seguindo pela mata até o brejo à direita, onde Gisberto ajoelhado de costas ilumina o fim do rastro diante de um sapo gordo",
+                    legendaReal: "🌊 Mariana Foge pelas Pedras — Pegadas para o Lado Oposto",
+                    precarregar: ['p1-pano.webp', 'camadas/p1-sapo-repouso.webp', 'camadas/p1-sapo-meio.webp', 'camadas/p1-sapo-coachando.webp'],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'SEGUIU' }, acao: 'p1SeguirPegadas', tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'CROAC' }, acao: 'p1Coachar', tocavel: true }
+                    ],
+                    extra: RH5P1.htmlPalco(),
+                    extraAbaixo: RH5P1.htmlControles(),
+                    aoReiniciar: () => RH5P1.reiniciar(),
                     hotspots: [
-                        { x: 20, y: 61, w: 13, h: 14, palavra: 'PEGADA', emoji: '👣' },
-                        { x: 34, y: 71, w: 38, h: 22, palavra: 'PEDRA', emoji: '🪨' },
-                        { x: 31, y: 55, w: 11, h: 15, palavra: 'SAPO', emoji: '🐸' }
+                        { x: 5, y: 66, w: 30, h: 28, palavra: 'PEDRA', emoji: '🪨' },
+                        { x: 35, y: 67, w: 60, h: 17, palavra: 'PEGADA', emoji: '👣' },
+                        { x: 84, y: 50, w: 13, h: 20, palavra: 'SAPO', emoji: '🐸' }
                     ]
                 }
             },
@@ -1697,6 +2362,8 @@
             }
         ],
         acoes: {
+            p1SeguirPegadas: (api, ctx) => RH5P1.seguirPegadas(api, ctx),
+            p1Coachar: (api, ctx) => RH5P1.coachar(api, ctx),
             animarMapaVerde: (api, ctx) => {
                 if (ctx && ctx.instantaneo) return;
                 RH5Mapa.iniciar();

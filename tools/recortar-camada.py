@@ -7,9 +7,12 @@ Uso:  python3 tools/recortar-camada.py entrada.png saida.png [--margem 6] [--sem
       --sem-rosa: o desenho não tem rosa nenhum (poeira, madeira): todo pixel rosado é tratado como mistura
                   com o magenta, não só os da borda
 
-O Nano-Banana não entrega transparência. Por isso as camadas são pedidas sobre magenta (chroma key), uma cor
-que não aparece nas aquarelas (tools/gerar-imagens.mjs). Lição das camadas da pousada (P-003/P-005): tirar um
-fundo BRANCO come as partes claras do personagem (o avental) e deixa "chão" claro em volta.
+O Nano Banana 3 pela API suporta PNG RGBA transparente nativo, mas a geração nativa do Antigravity salva `.jpg`
+(sem canal alfa) e lotes antigos no Nano Banana 2 também não entregavam transparência. Nesses casos, as camadas são
+pedidas sobre magenta puro (#FF00FF), uma cor ausente nas ilustrações (tools/gerar-imagens.mjs). Lição das camadas da
+pousada (P-003/P-005): tirar um fundo BRANCO come as partes claras do personagem (o avental) e deixa "chão" claro em volta.
+Atenção: para sprites multi-quadro de animação (ex.: sapo em 3 quadros), recorte todos pela mesma caixa delimitadora
+unificada (união) em vez de recortar cada quadro isoladamente, evitando deslocamento entre quadros.
 
 - Alfa pelo "excesso de magenta" de cada pixel: m = min(R, B) - G (255 no fundo, ~0 ou negativo no desenho).
 - Nas bordas semitransparentes, a cor é "desmisturada" do magenta (F = (C - (1 - a) K) / a), sem halo rosa.

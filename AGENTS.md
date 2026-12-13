@@ -29,7 +29,7 @@ O humano (responsável pelo projeto, que lê os livros com o filho) aprova as pa
 
 | Agente | Arte | Narração (vozes) |
 | :--- | :--- | :--- |
-| **Claude** (Claude Code) | **só pela API paga** (`npm run gerar:imagens`, Nano Banana 2 em Batch), sempre com autorização expressa do humano no prompt da sessão, porque custa dinheiro | pela API paga, com autorização (`npm run gravar:narracao`) |
+| **Claude** (Claude Code) | **só pela API paga** (`npm run gerar:imagens`, Nano Banana 3 em Batch), sempre com autorização expressa do humano no prompt da sessão, porque custa dinheiro | pela API paga, com autorização (`npm run gravar:narracao`) |
 | **Gemini** (Google Antigravity) | **direto no Antigravity**, enquanto a cota do plano Pro do humano permitir (sem custo extra); ou pela API paga, só quando o humano autorizar expressamente **e** fornecer a chave no ambiente dele | pela API paga, nas mesmas condições |
 | Outro agente (Codex, Cursor…) | pela API paga, nas mesmas condições do Gemini | idem |
 
@@ -264,7 +264,7 @@ A API é paga pelo humano, num projeto de hobby com **limite de R$ 30/mês** (er
 2. **Só com autorização explícita do humano no prompt inicial da sessão.** Sem ela, a API não é chamada (nem para "um teste rápido"). O `tools/gravar-narracao.mjs` recusa sem `--autorizado`; passe a opção só quando o humano tiver autorizado aquela produção.
 3. **Sempre do jeito mais econômico**: planeje com `--seco` (de graça), grave a página inteira num pedido só, não regrave o que já está bom (o `hash` evita), no máximo 2 tentativas, a conferência é **local e gratuita** (Whisper, `tools/transcrever.py`), e prefira o nível mais barato aprovado pelo humano (opções e preços em `docs/TODO-NARRACAO.md` §8.4).
 4. **Registre o gasto**: cada rodada vai para `docs/narracao/gastos.csv` (o script faz isso). Ao fim do trabalho, diga ao humano quanto foi gasto.
-5. **Imagens pela API só com autorização expressa do humano**, e só o que ele autorizou (§0.3): é o único caminho de arte do Claude, e o caminho alternativo do Gemini quando a cota do plano Pro acaba (com a chave fornecida pelo humano no ambiente dele). Sem custo extra, só a arte feita direto no Antigravity, dentro da cota. Pela API: `npm run gerar:imagens` (Nano Banana 2, **Batch**, ~US$ 0,038 por imagem aceita), com o gasto em `docs/arte/gastos.csv`. Método, preços e lições: `docs/ARTE-PELA-API.md` (§4.1: a **Lente da Imaginação transforma** personagens e cena, nunca só um detalhe).
+5. **Imagens pela API só com autorização expressa do humano**, e só o que ele autorizou (§0.3): é o único caminho de arte do Claude, e o caminho alternativo do Gemini quando a cota do plano Pro acaba (com a chave fornecida pelo humano no ambiente dele). Sem custo extra, só a arte feita direto no Antigravity, dentro da cota. Pela API: `npm run gerar:imagens` (**Nano Banana 3**, `gemini-nano-banana-3`, **Batch**, ~US$ 0,017–0,019 por imagem aceita — metade do antigo Nano Banana 2), com o gasto em `docs/arte/gastos.csv`. Método, preços e lições (inclusive edição cirúrgica, sprites multi-quadro, RGBA nativo na API vs. `#FF00FF` no Antigravity e panorâmicas por ponte): `docs/ARTE-PELA-API.md` (§4.1 e §4.4).
 
 ### 2.8 Idiomas (bandeirinhas no topo do livro)
 - O **português é o original** (`window.LIVRO` em `parte-N.html`). Cada tradução fica em `<livro>/traducoes/parte-N.<idioma>.js` (`en`, `fr`, `es`) e é carregada por `<script>` só quando o idioma é escolhido (funciona em `file://` e offline: o SW pré-baixa as traduções).
@@ -357,8 +357,9 @@ Atividades para quem **já lê sozinho** (~8 a 10 anos), opcionais e fora do cam
 
 ## 4. Pipeline de Ilustração: Nano-Banana, Desacoplamento e Banco de Referências
 
-### 4.1 Uso Obrigatório do Nano-Banana
-- **Regra Indiscutível**: Todas as ilustrações, cenários, personagens e adereços visuais do projeto devem ser produzidos **exclusivamente através do Nano-Banana** (`image-generator`).
+### 4.1 Uso Obrigatório do Nano-Banana (padrão: Nano Banana 3)
+- **Regra Indiscutível**: Todas as ilustrações, cenários, personagens e adereços visuais do projeto devem ser produzidos **exclusivamente através do Nano Banana 3** (`image-generator` nativo no Antigravity ou `gemini-nano-banana-3` via API Batch, `docs/ARTE-PELA-API.md` §4.4). Sempre ancore os prompts nas referências aprovadas da obra e reforce textura artesanal orgânica (aquarela/lápis de cor ou papel recortado fosco) para evitar acabamento liso/artificial.
+- **Edição Cirúrgica e Multi-Quadro**: o Nano Banana 3 permite editar objetos específicos sem deslocar câmera, luz ou `hotspots`, além de gerar quadros intermediários alinhados pixel a pixel para animações naturais (ex.: `repouso → meio → coachando`). No Antigravity nativo (que vai até `16:9` e salva `.jpg`), panorâmicas largas podem ser feitas sem emenda por **ponte de inpainting entre âncoras** (`docs/ARTE-PELA-API.md` §4.4).
 - **Proibição de Gambiarras Gráficas**: É terminantemente proibido tentar montar ilustrações por colagem vetorial SVG externa ou composições manuais quando o usuário pedir arte. O Nano-Banana possui sensibilidade única para aquarela infantil, guache caloroso e contornos suaves de lápis de cor.
 - **Camada ≠ colagem achatada.** A distinção é importante:
   - ✅ **Permitido e incentivado (§4.2)**: o Nano-Banana gera o cenário limpo e, separadamente, personagens e adereços com fundo transparente, que o **livro** sobrepõe no HTML. Cada camada continua independente, animável e reutilizável.
@@ -372,7 +373,7 @@ Para possibilitar ricas experiências interativas sem perder a fidelidade artís
 2. **Personagens e Adereços em Camadas (Transparent Sprites)**:
    - Produzidos com **fundo transparente (PNG com canal alfa)** ou fundo branco puro isolado para recorte de precisão.
    - Sobrepostos ao cenário através de posicionamento absoluto/relativo no DOM.
-   - **Fundo para recorte: magenta puro `#FF00FF`, nunca branco** (o branco come as partes claras e deixa "chão"; ver P-003/P-005). `tools/recortar-camada.py` tira o magenta, desmistura as bordas e corta justo.
+   - **Transparência e recorte**: pela **API (`gemini-nano-banana-3`)**, é possível pedir PNG RGBA com transparência nativa ou decomposição em camadas. No **Antigravity nativo** (que entrega `.jpg` sem alfa) ou quando precisar de recorte garantido, peça **fundo magenta puro `#FF00FF`, nunca branco** (o branco come as partes claras e deixa "chão"; ver P-003/P-005) e recorte com `tools/recortar-camada.py`. Para **sprites multi-quadro** (animação em 2–3 quadros), recorte todos os quadros pela **mesma caixa delimitadora unificada (união)** para não "pular" na troca.
    - Camadas que o livro carrega ficam em `<livro>/imagens/camadas/` (WebP com alfa, gerado por `npm run build:images`). No `parte-N.html`, o `src` da camada aponta para o **`.webp`** (o motor não troca a extensão; um `.png` no código não carrega e cai no emoji). Recortes usados só como referência de prompt ficam em `biblioteca/referencias/`.
    - **Quando usar camada × ilustração inteira** (modelo híbrido):
      | Use **camada** quando o elemento… | Use **ilustração inteira** quando… |

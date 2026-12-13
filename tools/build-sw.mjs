@@ -17,7 +17,8 @@ const files = [
     // Modo Desafio (segunda camada, docs/DESAFIOS.md): os dados de cada parte; o motor já entra por assets/
     ...globSync('*/desafios/*.js'),
     // imagens/acervo/: arte aposentada (ex.: a Parte 4 antiga), guardada só como registro: não vai para o tablet
-    ...globSync('*/imagens/**/*.{webp,svg,png}').filter(f => !/[\\/]acervo[\\/]/.test(f))
+    ...globSync('*/imagens/**/*.{webp,svg,png}').filter(f => !/[\\/]acervo[\\/]/.test(f)),
+    ...globSync('*/audio/efeitos/*.mp3')
 ].sort();
 
 const hash = createHash('sha256');
@@ -77,8 +78,8 @@ try {
         const n = (html.match(/parte-(\d+)\.html$/) || [])[1];
         const conteudo = readFileSync(html, 'utf8');
         if (!n || /rascunho:\s*true/.test(conteudo)) continue;
-        // Canções em cena referenciadas pelo HTML (ex.: Parte 4: ./audio/cancoes/*.mp3) entram no pacote offline da parte
-        const cancoes = [...new Set([...conteudo.matchAll(/audio\/cancoes\/[a-z0-9._-]+\.mp3/gi)].map(m => `robin-hood/${m[0]}`))]
+        // Canções e efeitos sonoros em cena referenciados pelo HTML entram no pacote offline da parte
+        const cancoes = [...new Set([...conteudo.matchAll(/audio\/(?:cancoes|efeitos)\/[a-z0-9._-]+\.mp3/gi)].map(m => `robin-hood/${m[0]}`))]
             .filter(f => existsSync(f)).sort();
         ordenado[`rh-${n}`] = [
             ...comuns,

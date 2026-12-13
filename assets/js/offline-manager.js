@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = 'b991fc93ea39';
+    const VERSAO_ATUAL = '16b59f591877';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -745,7 +745,11 @@
         "./assets/js/texto.js",
         "./assets/js/desafios.js",
         "./assets/css/desafios.css",
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-coachando.webp",
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-meio.webp",
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-repouso.webp",
         "./robin-hood/imagens/parte-5/p0-real.webp",
+        "./robin-hood/imagens/parte-5/p1-pano.webp",
         "./robin-hood/imagens/parte-5/p1-real.webp",
         "./robin-hood/imagens/parte-5/p10-real.webp",
         "./robin-hood/imagens/parte-5/p11-real.webp",
@@ -776,6 +780,7 @@
         "./robin-hood/imagens/parte-5/p9-real.webp",
         "./robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3",
         "./robin-hood/audio/cancoes/esperancar-p5.mp3",
+        "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
         "./robin-hood/parte-5.html"
     ]
 };

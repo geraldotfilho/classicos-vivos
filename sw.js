@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-b991fc93ea39';
+const CACHE = 'classicos-vivos-16b59f591877';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -105,7 +105,7 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "6283199b"
+        "fa8913c2"
     ],
     [
         "./assets/js/livro.js",
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "a02325cf"
+        "a630234a"
     ],
     [
         "./assets/js/texto.js",
@@ -1116,6 +1116,10 @@ const FILES = [
         "0a3da84b"
     ],
     [
+        "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
+        "c06857be"
+    ],
+    [
         "./robin-hood/imagens/parte-1/camadas/p0-passarinhos.webp",
         "41c33a3e"
     ],
@@ -1632,12 +1636,28 @@ const FILES = [
         "ae3a8166"
     ],
     [
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-coachando.webp",
+        "9f1d583a"
+    ],
+    [
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-meio.webp",
+        "95ad0832"
+    ],
+    [
+        "./robin-hood/imagens/parte-5/camadas/p1-sapo-repouso.webp",
+        "d1673d07"
+    ],
+    [
         "./robin-hood/imagens/parte-5/p0-real.webp",
         "0ed177c3"
     ],
     [
+        "./robin-hood/imagens/parte-5/p1-pano.webp",
+        "b5688e4f"
+    ],
+    [
         "./robin-hood/imagens/parte-5/p1-real.webp",
-        "44302a4e"
+        "d9287899"
     ],
     [
         "./robin-hood/imagens/parte-5/p10-real.webp",
@@ -1765,11 +1785,11 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-5.html",
-        "397d41b6"
+        "94b5c939"
     ],
     [
         "./sobre.html",
-        "1d950e07"
+        "2dc641b2"
     ]
 ];
 
