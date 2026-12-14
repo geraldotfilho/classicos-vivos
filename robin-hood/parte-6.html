@@ -14,6 +14,106 @@
     <link rel="stylesheet" href="../assets/css/livro.css">
     <link rel="manifest" href="../manifest.webmanifest">
     <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* =====================================================================
+           ROBIN HOOD — PARTE 6: O HÓSPEDE ENCAPUZADO E AS NOVAS LEIS
+           Animações orgânicas (véus CSS ::before/::after, ZERO mix-blend-mode)
+           e módulos locais (todo acesso a document protegido).
+           Lote 1 (Págs. 0–4) calibrado sobre os .webp reais.
+           ===================================================================== */
+
+        .camada[data-camada="c-amanhecer-p0"],
+        .camada[data-camada="c-sol-p1"],
+        .camada[data-camada="c-cela-p3"],
+        .camada[data-camada="c-musica-p3"] {
+            overflow: hidden;
+            contain: strict;
+        }
+        .camada[data-camada="c-amanhecer-p0"] .camada-arte,
+        .camada[data-camada="c-sol-p1"] .camada-arte,
+        .camada[data-camada="c-cela-p3"] .camada-arte,
+        .camada[data-camada="c-musica-p3"] .camada-arte {
+            position: relative;
+        }
+
+        /* Capa (Pág. 0): halo dourado do amanhecer + cintilação suave nas lanternas da multidão */
+        .camada[data-camada="c-amanhecer-p0"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='s0'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.62'/%3E%3Cstop offset='42%25' stop-color='%23FDE68A' stop-opacity='0.28'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3CradialGradient id='l0'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.82'/%3E%3Cstop offset='40%25' stop-color='%23FCD34D' stop-opacity='0.38'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='352' cy='238' r='210' fill='url(%23s0)'/%3E%3Ccircle cx='135' cy='342' r='34' fill='url(%23l0)'/%3E%3Ccircle cx='191' cy='392' r='36' fill='url(%23l0)'/%3E%3Ccircle cx='213' cy='396' r='34' fill='url(%23l0)'/%3E%3Ccircle cx='430' cy='503' r='52' fill='url(%23l0)'/%3E%3Ccircle cx='512' cy='518' r='46' fill='url(%23l0)'/%3E%3C/svg%3E");
+            animation: rh6LanternaRespira 3.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-amanhecer-p0"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d0'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='48%25' stop-color='%23FDE68A' stop-opacity='0.54'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='278' cy='296' r='8' fill='url(%23d0)'/%3E%3Ccircle cx='468' cy='272' r='7' fill='url(%23d0)'/%3E%3Ccircle cx='612' cy='410' r='8' fill='url(%23d0)'/%3E%3Ccircle cx='782' cy='460' r='7' fill='url(%23d0)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.4s ease-in-out infinite;
+        }
+
+        /* Cap. 72 (Pág. 1): luz solar matinal entrando pelas duas janelas góticas do salão */
+        .camada[data-camada="c-sol-p1"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0.3' y1='0.15' x2='0.65' y2='0.88'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.48'/%3E%3Cstop offset='50%25' stop-color='%23FDE68A' stop-opacity='0.18'/%3E%3Cstop offset='100%25' stop-color='%23FCD34D' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b1' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b1)'%3E%3Cpolygon points='292,155 446,155 590,635 230,635' fill='url(%23g1)'/%3E%3Cpolygon points='624,155 752,155 885,625 568,625' fill='url(%23g1)' opacity='0.78'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6SolRespira 5.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-sol-p1"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d1'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='50%25' stop-color='%23FDE047' stop-opacity='0.52'/%3E%3Cstop offset='100%25' stop-color='%23FDE047' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='355' cy='260' r='7' fill='url(%23d1)'/%3E%3Ccircle cx='430' cy='312' r='8' fill='url(%23d1)'/%3E%3Ccircle cx='675' cy='252' r='7' fill='url(%23d1)'/%3E%3Ccircle cx='715' cy='338' r='8' fill='url(%23d1)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.8s ease-in-out infinite;
+        }
+
+        /* Cap. 74 (Pág. 3): luz solar quente entrando pela janelinha gradeada da cela + poeira dourada */
+        .camada[data-camada="c-cela-p3"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='g3' x1='0.5' y1='0.14' x2='0.5' y2='0.82'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.56'/%3E%3Cstop offset='46%25' stop-color='%23FDE68A' stop-opacity='0.22'/%3E%3Cstop offset='100%25' stop-color='%23FCD34D' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b3' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b3)'%3E%3Cpolygon points='608,132 768,132 955,595 420,595' fill='url(%23g3)'/%3E%3Cpolygon points='648,132 728,132 825,565 550,565' fill='url(%23g3)' opacity='0.68'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6SolRespira 5.0s ease-in-out infinite;
+        }
+        .camada[data-camada="c-cela-p3"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d3'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.92'/%3E%3Cstop offset='48%25' stop-color='%23FDE047' stop-opacity='0.56'/%3E%3Cstop offset='100%25' stop-color='%23FDE047' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='638' cy='258' r='8' fill='url(%23d3)'/%3E%3Ccircle cx='712' cy='302' r='9' fill='url(%23d3)'/%3E%3Ccircle cx='672' cy='352' r='7' fill='url(%23d3)'/%3E%3Ccircle cx='748' cy='386' r='8' fill='url(%23d3)'/%3E%3Ccircle cx='598' cy='368' r='7' fill='url(%23d3)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.4s ease-in-out infinite;
+        }
+
+        /* Cap. 74 (Pág. 3 — stage-2): notas musicais sutis da gaita de Seu Juca e da voz de Cauã */
+        .camada[data-camada="c-musica-p3"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FEF08A' stroke='%2392400E' stroke-width='2.5' opacity='0.92'%3E%3Ctext x='565' y='345' font-family='Fredoka, sans-serif' font-size='34' font-weight='700'%3E♪%3C/text%3E%3Ctext x='642' y='295' font-family='Fredoka, sans-serif' font-size='38' font-weight='700'%3E♫%3C/text%3E%3Ctext x='842' y='268' font-family='Fredoka, sans-serif' font-size='34' font-weight='700'%3E♪%3C/text%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6NotasCela 3.8s ease-in-out infinite;
+        }
+
+        @keyframes rh6LanternaRespira {
+            0%, 100% { opacity: 0.66; }
+            50%      { opacity: 0.98; }
+        }
+        @keyframes rh6SolRespira {
+            0%, 100% { opacity: 0.54; }
+            50%      { opacity: 0.88; }
+        }
+        @keyframes rh6Poeira {
+            0%, 100% { opacity: 0.32; transform: translate3d(0, 6px, 0); }
+            50%      { opacity: 0.86; transform: translate3d(7px, -10px, 0); }
+        }
+        @keyframes rh6NotasCela {
+            0%, 100% { opacity: 0.35; transform: translate3d(0, 10px, 0); }
+            50%      { opacity: 0.92; transform: translate3d(6px, -14px, 0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .camada[data-camada="c-amanhecer-p0"] .camada-arte::before,
+            .camada[data-camada="c-amanhecer-p0"] .camada-arte::after,
+            .camada[data-camada="c-sol-p1"] .camada-arte::before,
+            .camada[data-camada="c-sol-p1"] .camada-arte::after,
+            .camada[data-camada="c-cela-p3"] .camada-arte::before,
+            .camada[data-camada="c-cela-p3"] .camada-arte::after,
+            .camada[data-camada="c-musica-p3"] .camada-arte::before {
+                animation: none !important;
+            }
+        }
+    </style>
 </head>
 <body class="p-1 sm:p-2.5 select-none">
     <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
@@ -21,9 +121,50 @@
     <script>
     /* =========================================================================
        ROBIN HOOD — PARTE 6: O HÓSPEDE ENCAPUZADO E AS NOVAS LEIS
-       Rascunho de texto e atividades (Fases 1b e 2).
-       Arte (Fase 4), canção em frevo (Fase 2c) e narração (Fase 6) virão a seguir.
+       Controlador local RH6 (efeitos sonoros Web Audio + futuras animações
+       de palco; todo acesso a document/window protegido para exportar-frases.mjs).
        ========================================================================= */
+    const RH6 = (() => {
+        function tocarSom(tipo) {
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
+                if (!ctx) return;
+                const t = ctx.currentTime;
+                const nota = (forma, f0, f1, dur, vol, atr) => {
+                    const o = ctx.createOscillator(), g = ctx.createGain();
+                    o.type = forma;
+                    o.frequency.setValueAtTime(f0, t + (atr || 0));
+                    o.frequency.exponentialRampToValueAtTime(f1, t + (atr || 0) + dur);
+                    g.gain.setValueAtTime(0.0001, t + (atr || 0));
+                    g.gain.exponentialRampToValueAtTime(vol, t + (atr || 0) + 0.014);
+                    g.gain.exponentialRampToValueAtTime(0.0001, t + (atr || 0) + dur);
+                    o.connect(g); g.connect(ctx.destination);
+                    o.start(t + (atr || 0)); o.stop(t + (atr || 0) + dur + 0.03);
+                };
+                if (tipo === 'passos') {
+                    // Passos apressados do Xerife na escada: tum, tum, tum!
+                    nota('sine', 165, 72, 0.14, 0.16, 0.00);
+                    nota('sine', 178, 76, 0.14, 0.16, 0.18);
+                    nota('sine', 192, 82, 0.16, 0.18, 0.36);
+                } else if (tipo === 'chave') {
+                    // Chave de latão de Bastião: tlim, tlim!
+                    nota('sine', 2480, 2260, 0.18, 0.09, 0.00);
+                    nota('triangle', 3720, 3440, 0.14, 0.05, 0.01);
+                    nota('sine', 2620, 2380, 0.22, 0.09, 0.22);
+                    nota('triangle', 3920, 3600, 0.16, 0.05, 0.23);
+                }
+            } catch (e) {}
+        }
+
+        function acaoSom(api, ctx) {
+            if (ctx && ctx.instantaneo) return;
+            if (ctx && ctx.som) tocarSom(ctx.som);
+        }
+
+        return { acaoSom, tocarSom };
+    })();
+
     window.LIVRO = {
         obra: 'Robin Hood',
         autor: 'Howard Pyle e lendas tradicionais',
@@ -49,7 +190,15 @@
                     real: 'p0-real.webp',
                     emoji: '🧥',
                     alt: 'Ao amanhecer na colina de Nortigão, a multidão plural com lanternas e panos verdes canta diante do portão do palácio enquanto uma figura misteriosa de capa simples e capuz desce pelos fundos',
-                    legendaReal: '🧥 O Hóspede Encapuzado e as Novas Leis'
+                    legendaReal: '🧥 O Hóspede Encapuzado e as Novas Leis',
+                    camadas: [
+                        { id: 'c-amanhecer-p0', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 64, y: 29, w: 16, h: 49, palavra: 'PORTÃO', emoji: '🚪' },
+                        { x: 19, y: 21, w: 14, h: 20, palavra: 'VERDADE', emoji: '✨' },
+                        { x: 12, y: 63, w: 10, h: 30, palavra: 'CAPUZ', emoji: '🧥' }
+                    ]
                 }
             },
             {
@@ -67,7 +216,18 @@
                     real: 'p1-real.webp',
                     emoji: '🛡️',
                     alt: 'No salão do palácio com janela aberta para a colina cheia de gente cantando, a Rainha Leonor interrompe o Xerife agitado enquanto o Rei Ricardo observa pensativo ao lado de um bolinho de mel caído no tapete',
-                    legendaReal: '🛡️ As Lanças Ficam de Pé Diante do Povo'
+                    legendaReal: '🛡️ As Lanças Ficam de Pé Diante do Povo',
+                    camadas: [
+                        { id: 'c-sol-p1', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 21, y: 49, w: 12, h: 16, palavra: 'MULTIDÃO', emoji: '👥' },
+                        { x: 44, y: 18, w: 11, h: 26, palavra: 'LANÇAS', emoji: '🛡️' },
+                        { x: 35, y: 31, w: 12, h: 48, palavra: 'REVOLTA', emoji: '📢' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p1-s6', palavra: 'tum' }, acao: 'rh6Som', som: 'passos', tocavel: 'tum, tum, tum' }
+                    ]
                 }
             },
             {
@@ -85,7 +245,12 @@
                     real: 'p2-real.webp',
                     emoji: '🧥',
                     alt: 'No salão do palácio, o Rei Ricardo veste uma capa simples com capuz grande trazida por Tonho enquanto a Rainha Leonor segura a porta entreaberta barrando o Xerife no corredor',
-                    legendaReal: '🧥 Sem Coroa e Sem Xerife'
+                    legendaReal: '🧥 Sem Coroa e Sem Xerife',
+                    hotspots: [
+                        { x: 61, y: 31, w: 18, h: 54, palavra: 'CONFISSÃO', emoji: '🗣️' },
+                        { x: 14, y: 65, w: 10, h: 14, palavra: 'COROA', emoji: '👑' },
+                        { x: 32, y: 31, w: 16, h: 52, palavra: 'CAPUZ', emoji: '🧥' }
+                    ]
                 }
             },
             {
@@ -106,6 +271,18 @@
                     alt: 'Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores',
                     legendaReal: '🍞 Um Visitante Misterioso Chega à Cela',
                     precarregar: ['p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-cela-p3', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 },
+                        { id: 'c-musica-p3', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 5, quando: (st) => st.usados.size === 2 }
+                    ],
+                    hotspots: [
+                        { x: 73, y: 38, w: 13, h: 50, palavra: 'VISITANTE', emoji: '🧥' },
+                        { x: 50, y: 47, w: 16, h: 36, palavra: 'HÓSPEDE', emoji: '🍞' },
+                        { x: 37, y: 46, w: 11, h: 34, palavra: 'GAITA', emoji: '🎶' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p3-s3', palavra: 'tlim' }, acao: 'rh6Som', som: 'chave', tocavel: 'tlim, tlim' }
+                    ],
                     narracaoEtapas: false,
                     realCena: (st) => {
                         const n = st.usados.size;
@@ -175,7 +352,12 @@
                     real: 'p4-real.webp',
                     emoji: '🥾',
                     alt: 'Na estrada de pedra subindo a colina de Nortigão no meio das famílias das aldeias, Dona Nina entrega pão quentinho e um pano verde ao visitante encapuzado que caminha com expressão cansada e atenta',
-                    legendaReal: '🥾 Pão Quentinho e Pano Verde na Subida da Colina'
+                    legendaReal: '🥾 Pão Quentinho e Pano Verde na Subida da Colina',
+                    hotspots: [
+                        { x: 54, y: 5, w: 40, h: 28, palavra: 'COLINA', emoji: '⛰️' },
+                        { x: 6, y: 41, w: 24, h: 32, palavra: 'ESTRADA', emoji: '🛤️' },
+                        { x: 47, y: 46, w: 14, h: 28, palavra: 'PANO', emoji: '💚' }
+                    ]
                 }
             },
             {
@@ -505,6 +687,7 @@
             }
         ],
         acoes: {
+            rh6Som: (api, ctx) => RH6.acaoSom(api, ctx),
             celebrarCasaDoPovo: (api) => {
                 const st = api && api.estado;
                 setTimeout(() => {
