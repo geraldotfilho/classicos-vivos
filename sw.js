@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-f172c1443d71';
+const CACHE = 'classicos-vivos-d1d65e97b6cb';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "1a92b059"
+        "1364a51d"
     ],
     [
         "./assets/js/texto.js",
@@ -1921,7 +1921,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "2d2b906f"
+        "4e75cb70"
     ],
     [
         "./sobre.html",
