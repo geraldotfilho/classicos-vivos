@@ -25,14 +25,30 @@
         .camada[data-camada="c-amanhecer-p0"],
         .camada[data-camada="c-sol-p1"],
         .camada[data-camada="c-cela-p3"],
-        .camada[data-camada="c-musica-p3"] {
+        .camada[data-camada="c-musica-p3"],
+        .camada[data-camada="c-sol-p5"],
+        .camada[data-camada="c-flecha-p6"],
+        .camada[data-camada="c-chuva-p10"],
+        .camada[data-camada="c-milho-p10"],
+        .camada[data-camada="c-quintal-p10"],
+        .camada[data-camada="c-lupa-p11"],
+        .camada[data-camada="c-vila-p12"],
+        .camada[data-camada="c-livro-p13"] {
             overflow: hidden;
             contain: strict;
         }
         .camada[data-camada="c-amanhecer-p0"] .camada-arte,
         .camada[data-camada="c-sol-p1"] .camada-arte,
         .camada[data-camada="c-cela-p3"] .camada-arte,
-        .camada[data-camada="c-musica-p3"] .camada-arte {
+        .camada[data-camada="c-musica-p3"] .camada-arte,
+        .camada[data-camada="c-sol-p5"] .camada-arte,
+        .camada[data-camada="c-flecha-p6"] .camada-arte,
+        .camada[data-camada="c-chuva-p10"] .camada-arte,
+        .camada[data-camada="c-milho-p10"] .camada-arte,
+        .camada[data-camada="c-quintal-p10"] .camada-arte,
+        .camada[data-camada="c-lupa-p11"] .camada-arte,
+        .camada[data-camada="c-vila-p12"] .camada-arte,
+        .camada[data-camada="c-livro-p13"] .camada-arte {
             position: relative;
         }
 
@@ -86,6 +102,118 @@
             animation: rh6NotasCela 3.8s ease-in-out infinite;
         }
 
+        /* Cap. 76 (Pág. 5): brilho solar de revelação entrando pelo portão aberto por dentro */
+        .camada[data-camada="c-sol-p5"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='s5'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.58'/%3E%3Cstop offset='46%25' stop-color='%23FDE68A' stop-opacity='0.22'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='845' cy='310' r='260' fill='url(%23s5)'/%3E%3C/svg%3E");
+            animation: rh6SolRespira 4.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-sol-p5"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d5'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='50%25' stop-color='%23FDE047' stop-opacity='0.52'/%3E%3Cstop offset='100%25' stop-color='%23FDE047' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='780' cy='250' r='8' fill='url(%23d5)'/%3E%3Ccircle cx='885' cy='295' r='9' fill='url(%23d5)'/%3E%3Ccircle cx='835' cy='390' r='7' fill='url(%23d5)'/%3E%3Ccircle cx='445' cy='320' r='8' fill='url(%23d5)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.4s ease-in-out infinite;
+        }
+
+        /* Cap. 77 (Pág. 6 — stage-3): brilho dourado discreto sobre a Flecha de Ouro na mesa */
+        .camada[data-camada="c-flecha-p6"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='f6'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.72'/%3E%3Cstop offset='40%25' stop-color='%23FDE047' stop-opacity='0.34'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cellipse cx='688' cy='485' rx='115' ry='56' fill='url(%23f6)'/%3E%3C/svg%3E");
+            animation: rh6LanternaRespira 2.8s ease-in-out infinite;
+        }
+        .camada[data-camada="c-flecha-p6"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M690 462 L693 475 L706 478 L693 481 L690 494 L687 481 L674 478 L687 475 Z' opacity='0.94'/%3E%3Cpath d='M636 474 L638 482 L646 484 L638 486 L636 494 L634 486 L626 484 L634 482 Z' opacity='0.86'/%3E%3Cpath d='M742 470 L744 477 L751 479 L744 481 L742 488 L740 481 L733 479 L740 477 Z' opacity='0.88'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Cintilar 2.4s ease-in-out infinite;
+        }
+
+        /* Cap. 81 (Pág. 10 — Ativ. 3 reativa): stage-1 chuva mansa, stage-2 sol nas espigas, stage-3 quintal farto */
+        .camada[data-camada="c-chuva-p10"] .camada-arte::before {
+            content: ''; position: absolute; inset: -12% 0 0 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg stroke='%23E0F2FE' stroke-width='3.5' stroke-linecap='round' opacity='0.72'%3E%3Cline x1='150' y1='80' x2='128' y2='148'/%3E%3Cline x1='310' y1='40' x2='288' y2='108'/%3E%3Cline x1='480' y1='110' x2='458' y2='178'/%3E%3Cline x1='660' y1='65' x2='638' y2='133'/%3E%3Cline x1='840' y1='95' x2='818' y2='163'/%3E%3Cline x1='1020' y1='50' x2='998' y2='118'/%3E%3Cline x1='1190' y1='105' x2='1168' y2='173'/%3E%3Cline x1='230' y1='290' x2='208' y2='358'/%3E%3Cline x1='410' y1='340' x2='388' y2='408'/%3E%3Cline x1='590' y1='270' x2='568' y2='338'/%3E%3Cline x1='770' y1='330' x2='748' y2='398'/%3E%3Cline x1='950' y1='280' x2='928' y2='348'/%3E%3Cline x1='1130' y1='320' x2='1108' y2='388'/%3E%3Cline x1='180' y1='520' x2='158' y2='588'/%3E%3Cline x1='520' y1='500' x2='498' y2='568'/%3E%3Cline x1='880' y1='530' x2='858' y2='598'/%3E%3Cline x1='1210' y1='510' x2='1188' y2='578'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Chuva 1.5s linear infinite;
+        }
+        .camada[data-camada="c-milho-p10"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='m10'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.54'/%3E%3Cstop offset='46%25' stop-color='%23FDE047' stop-opacity='0.22'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='688' cy='190' r='310' fill='url(%23m10)'/%3E%3C/svg%3E");
+            animation: rh6SolRespira 4.6s ease-in-out infinite;
+        }
+        .camada[data-camada="c-milho-p10"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M330 430 L333 442 L345 445 L333 448 L330 460 L327 448 L315 445 L327 442 Z' opacity='0.88'/%3E%3Cpath d='M690 385 L693 398 L706 401 L693 404 L690 417 L687 404 L674 401 L687 398 Z' opacity='0.92'/%3E%3Cpath d='M1040 420 L1043 432 L1055 435 L1043 438 L1040 450 L1037 438 L1025 435 L1037 432 Z' opacity='0.86'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Cintilar 2.6s ease-in-out infinite;
+        }
+        .camada[data-camada="c-quintal-p10"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='q10'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.88'/%3E%3Cstop offset='50%25' stop-color='%23FDE68A' stop-opacity='0.52'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='340' cy='280' r='8' fill='url(%23q10)'/%3E%3Ccircle cx='680' cy='230' r='9' fill='url(%23q10)'/%3E%3Ccircle cx='980' cy='290' r='8' fill='url(%23q10)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.2s ease-in-out infinite;
+        }
+
+        /* Cap. 82 (Pág. 11): brilho diagonal e cintilação exatos nas lupas de Mariana e Grilo */
+        .camada[data-camada="c-lupa-p11"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='lp11'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.82'/%3E%3Cstop offset='42%25' stop-color='%23BAE6FD' stop-opacity='0.36'/%3E%3Cstop offset='100%25' stop-color='%2338BDF8' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='548' cy='330' r='44' fill='url(%23lp11)'/%3E%3Ccircle cx='787' cy='424' r='36' fill='url(%23lp11)'/%3E%3C/svg%3E");
+            animation: rh6LanternaRespira 3.0s ease-in-out infinite;
+        }
+        .camada[data-camada="c-lupa-p11"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFFFF'%3E%3Cpath d='M534 304 L537 316 L549 319 L537 322 L534 334 L531 322 L519 319 L531 316 Z' opacity='0.96'/%3E%3Cpath d='M776 400 L778.5 410 L788.5 412.5 L778.5 415 L776 425 L773.5 415 L763.5 412.5 L773.5 410 Z' opacity='0.94'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Cintilar 2.5s ease-in-out infinite;
+        }
+
+        /* Cap. 83 (Pág. 12): luz solar aberta + brisa luminosa sobre a vila em mutirão */
+        .camada[data-camada="c-vila-p12"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='v12'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.44'/%3E%3Cstop offset='48%25' stop-color='%23FDE68A' stop-opacity='0.18'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='920' cy='190' r='260' fill='url(%23v12)'/%3E%3C/svg%3E");
+            animation: rh6SolRespira 5.4s ease-in-out infinite;
+        }
+        .camada[data-camada="c-vila-p12"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='d12'%3E%3Cstop offset='0%25' stop-color='%23FFFFFF' stop-opacity='0.90'/%3E%3Cstop offset='50%25' stop-color='%23FEF08A' stop-opacity='0.50'/%3E%3Cstop offset='100%25' stop-color='%23FEF08A' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='190' cy='310' r='7' fill='url(%23d12)'/%3E%3Ccircle cx='810' cy='265' r='8' fill='url(%23d12)'/%3E%3Ccircle cx='1060' cy='330' r='7' fill='url(%23d12)'/%3E%3C/svg%3E");
+            animation: rh6Poeira 5.8s ease-in-out infinite;
+        }
+
+        /* Cap. 84 (Pág. 13 — stage-3): véu dourado solene sobre o Livro das Leis acima da coroa */
+        .camada[data-camada="c-livro-p13"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3CradialGradient id='l13'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.64'/%3E%3Cstop offset='45%25' stop-color='%23FDE047' stop-opacity='0.26'/%3E%3Cstop offset='100%25' stop-color='%23F59E0B' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='688' cy='400' r='220' fill='url(%23l13)'/%3E%3C/svg%3E");
+            animation: rh6SolRespira 4.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-livro-p13"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M688 315 L691 329 L705 332 L691 335 L688 349 L685 335 L671 332 L685 329 Z' opacity='0.94'/%3E%3Cpath d='M612 372 L614.5 381 L623.5 383.5 L614.5 386 L612 395 L609.5 386 L600.5 383.5 L609.5 381 Z' opacity='0.88'/%3E%3Cpath d='M764 368 L766.5 377 L775.5 379.5 L766.5 382 L764 391 L761.5 382 L752.5 379.5 L761.5 377 Z' opacity='0.88'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Cintilar 2.6s ease-in-out infinite;
+        }
+
+        /* Caps. 85 e 86 (Págs. 14 e 15): palcos festivos em <canvas> único (≤1,5× DPR, ≤1,5 Mpx, contain: strict) */
+        .rh6-palco {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 5;
+            overflow: hidden;
+            contain: strict;
+        }
+        .rh6-canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            contain: strict;
+        }
+
         @keyframes rh6LanternaRespira {
             0%, 100% { opacity: 0.66; }
             50%      { opacity: 0.98; }
@@ -102,6 +230,15 @@
             0%, 100% { opacity: 0.35; transform: translate3d(0, 10px, 0); }
             50%      { opacity: 0.92; transform: translate3d(6px, -14px, 0); }
         }
+        @keyframes rh6Cintilar {
+            0%, 100% { opacity: 0.34; }
+            50%      { opacity: 1; }
+        }
+        @keyframes rh6Chuva {
+            0%   { opacity: 0.38; transform: translate3d(10px, -24px, 0); }
+            50%  { opacity: 0.80; }
+            100% { opacity: 0.38; transform: translate3d(-18px, 68px, 0); }
+        }
         @media (prefers-reduced-motion: reduce) {
             .camada[data-camada="c-amanhecer-p0"] .camada-arte::before,
             .camada[data-camada="c-amanhecer-p0"] .camada-arte::after,
@@ -109,7 +246,21 @@
             .camada[data-camada="c-sol-p1"] .camada-arte::after,
             .camada[data-camada="c-cela-p3"] .camada-arte::before,
             .camada[data-camada="c-cela-p3"] .camada-arte::after,
-            .camada[data-camada="c-musica-p3"] .camada-arte::before {
+            .camada[data-camada="c-musica-p3"] .camada-arte::before,
+            .camada[data-camada="c-sol-p5"] .camada-arte::before,
+            .camada[data-camada="c-sol-p5"] .camada-arte::after,
+            .camada[data-camada="c-flecha-p6"] .camada-arte::before,
+            .camada[data-camada="c-flecha-p6"] .camada-arte::after,
+            .camada[data-camada="c-chuva-p10"] .camada-arte::before,
+            .camada[data-camada="c-milho-p10"] .camada-arte::before,
+            .camada[data-camada="c-milho-p10"] .camada-arte::after,
+            .camada[data-camada="c-quintal-p10"] .camada-arte::before,
+            .camada[data-camada="c-lupa-p11"] .camada-arte::before,
+            .camada[data-camada="c-lupa-p11"] .camada-arte::after,
+            .camada[data-camada="c-vila-p12"] .camada-arte::before,
+            .camada[data-camada="c-vila-p12"] .camada-arte::after,
+            .camada[data-camada="c-livro-p13"] .camada-arte::before,
+            .camada[data-camada="c-livro-p13"] .camada-arte::after {
                 animation: none !important;
             }
         }
@@ -125,6 +276,16 @@
        de palco; todo acesso a document/window protegido para exportar-frases.mjs).
        ========================================================================= */
     const RH6 = (() => {
+        const CORES_FESTA = ['#10B981', '#F59E0B', '#EF4444', '#3B82F6', '#A855F7', '#FDE047'];
+        const palcos = { 14: null, 15: null };
+        let modoFrevo = { 14: false, 15: false };
+        let cornetaAte = 0;
+
+        function reduzido() {
+            return typeof window !== 'undefined' && window.matchMedia &&
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        }
+
         function tocarSom(tipo) {
             try {
                 if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
@@ -153,6 +314,20 @@
                     nota('triangle', 3720, 3440, 0.14, 0.05, 0.01);
                     nota('sine', 2620, 2380, 0.22, 0.09, 0.22);
                     nota('triangle', 3920, 3600, 0.16, 0.05, 0.23);
+                } else if (tipo === 'portao') {
+                    // Portão de ferro abrindo por dentro: rreeec!
+                    nota('sawtooth', 148, 96, 0.42, 0.07, 0.00);
+                    nota('triangle', 220, 152, 0.38, 0.06, 0.05);
+                } else if (tipo === 'mala') {
+                    // Mala pesada do Barão caindo no chão: pum!
+                    nota('sine', 160, 52, 0.22, 0.20, 0.00);
+                    nota('triangle', 110, 48, 0.16, 0.10, 0.02);
+                } else if (tipo === 'corneta') {
+                    // Corneta dourada de Robin: tuuu, tuuu, tuuu!
+                    nota('triangle', 523.25, 528, 0.18, 0.13, 0.00);
+                    nota('triangle', 659.25, 664, 0.18, 0.14, 0.21);
+                    nota('triangle', 783.99, 790, 0.36, 0.16, 0.42);
+                    cornetaAte = Date.now() + 900;
                 }
             } catch (e) {}
         }
@@ -162,7 +337,327 @@
             if (ctx && ctx.som) tocarSom(ctx.som);
         }
 
-        return { acaoSom, tocarSom };
+        /* ---- Palcos festivos em <canvas> único (Págs. 14 e 15) ---- */
+        function htmlPalco(pag) {
+            return `<div id="rh6-palco-${pag}" class="rh6-palco" aria-hidden="true"><canvas id="rh6-canvas-${pag}" class="rh6-canvas"></canvas></div>`;
+        }
+
+        function criarParticulas(pag) {
+            const confetes = [];
+            const nConf = pag === 15 ? 42 : 24;
+            for (let i = 0; i < nConf; i++) {
+                confetes.push({
+                    x: (i * 0.137 + 0.05) % 1,
+                    y: (i * 0.291) % 1,
+                    vx: ((i % 5) - 2) * 0.009,
+                    vy: 0.055 + (i % 7) * 0.012,
+                    tam: 5 + (i % 5) * 1.8,
+                    ang: (i * 1.1) % (Math.PI * 2),
+                    vang: ((i % 2 ? 1 : -1) * (1.2 + (i % 4) * 0.45)),
+                    cor: CORES_FESTA[i % CORES_FESTA.length],
+                    forma: i % 3
+                });
+            }
+            const bolhas = [];
+            if (pag === 14) {
+                for (let i = 0; i < 16; i++) {
+                    bolhas.push({
+                        x0: 0.815 + ((i * 0.031) % 0.14),
+                        y: 0.36 + ((i * 0.17) % 0.50),
+                        r: 4.5 + (i % 5) * 2.4,
+                        vy: 0.045 + (i % 4) * 0.015,
+                        fase: i * 0.9
+                    });
+                }
+            }
+            const notas = pag === 14
+                ? [
+                    { x0: 0.335, y: 0.40, fase: 0.0, sim: '♪' },
+                    { x0: 0.365, y: 0.32, fase: 1.7, sim: '♫' },
+                    { x0: 0.095, y: 0.52, fase: 3.1, sim: '♪' },
+                    { x0: 0.455, y: 0.54, fase: 4.5, sim: '♬' }
+                ]
+                : [
+                    { x0: 0.125, y: 0.48, fase: 0.0, sim: '♪' },
+                    { x0: 0.155, y: 0.38, fase: 1.8, sim: '♫' },
+                    { x0: 0.870, y: 0.44, fase: 3.2, sim: '♪' },
+                    { x0: 0.840, y: 0.34, fase: 4.8, sim: '♬' }
+                ];
+            const passaros = pag === 15
+                ? [
+                    { x: 0.32, y: 0.24, vx: 0.052, cor: '#38BDF8', asa: '#0284C7', fase: 0.0, esc: 1.0 },
+                    { x: 0.58, y: 0.18, vx: 0.044, cor: '#FBBF24', asa: '#D97706', fase: 2.1, esc: 0.88 },
+                    { x: 0.78, y: 0.26, vx: -0.048, cor: '#34D399', asa: '#059669', fase: 4.0, esc: 0.92 }
+                ]
+                : [];
+            return { confetes, bolhas, notas, passaros };
+        }
+
+        function medirPalco(p) {
+            if (!p || !p.el || !p.cv) return false;
+            const r = p.el.getBoundingClientRect();
+            const w = r.width, h = r.height;
+            if (!w || !h) return false;
+            const dpr = (typeof window !== 'undefined' && window.devicePixelRatio) || 1;
+            const k = Math.min(dpr, 1.5, Math.sqrt(1.5e6 / Math.max(1, w * h)));
+            const pw = Math.max(1, Math.round(w * k));
+            const ph = Math.max(1, Math.round(h * k));
+            if (pw !== p.w || ph !== p.h || !p.ctx) {
+                p.cv.width = pw;
+                p.cv.height = ph;
+                p.w = pw;
+                p.h = ph;
+                p.ctx = p.cv.getContext('2d', { alpha: true }) || p.cv.getContext('2d');
+            }
+            return !!p.ctx;
+        }
+
+        function paginaVisivel(pag) {
+            if (typeof document === 'undefined' || document.visibilityState === 'hidden') return false;
+            const sec = document.getElementById(`page-${pag}`);
+            return !!(sec && !sec.classList.contains('page-hidden'));
+        }
+
+        function desenharPassaro(ctx, x, y, esc, dir, batida, cor, asa) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.scale(dir * esc, esc);
+            // Sombra suave de papel recortado
+            ctx.fillStyle = 'rgba(15, 23, 42, 0.18)';
+            ctx.beginPath();
+            ctx.ellipse(2, 4, 11, 5.5, 0, 0, Math.PI * 2);
+            ctx.fill();
+            // Corpo de papel recortado
+            ctx.fillStyle = cor;
+            ctx.beginPath();
+            ctx.ellipse(0, 0, 11, 5.5, -0.08, 0, Math.PI * 2);
+            ctx.fill();
+            // Cauda
+            ctx.beginPath();
+            ctx.moveTo(-9, 0);
+            ctx.lineTo(-17, -4);
+            ctx.lineTo(-15, 3);
+            ctx.closePath();
+            ctx.fill();
+            // Biquinho dourado
+            ctx.fillStyle = '#F59E0B';
+            ctx.beginPath();
+            ctx.moveTo(10, -1);
+            ctx.lineTo(15, 1);
+            ctx.lineTo(10, 3);
+            ctx.closePath();
+            ctx.fill();
+            // Asa batendo
+            ctx.fillStyle = asa;
+            ctx.beginPath();
+            ctx.moveTo(-3, -1);
+            ctx.quadraticCurveTo(2, -14 * batida - 2, 7, -2);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
+        function desenharQuadro(p, dt, t) {
+            if (!medirPalco(p)) return;
+            const ctx = p.ctx, cw = p.w, ch = p.h;
+            const esc = cw / 1376;
+            const frevo = modoFrevo[p.pag] ? 1.55 : 1.0;
+            ctx.clearRect(0, 0, cw, ch);
+
+            // Pág. 15: raios suaves de sol dourado saindo do portão aberto (zero mix-blend-mode)
+            if (p.pag === 15) {
+                const pulso = 0.22 + 0.10 * Math.sin(t * (modoFrevo[15] ? 3.8 : 1.5));
+                const gx = cw * 0.50, gy = ch * 0.29;
+                const gr = ctx.createRadialGradient(gx, gy, cw * 0.02, gx, gy, cw * 0.42);
+                gr.addColorStop(0, `rgba(255, 251, 220, ${(pulso * 1.15).toFixed(3)})`);
+                gr.addColorStop(0.45, `rgba(253, 224, 110, ${(pulso * 0.42).toFixed(3)})`);
+                gr.addColorStop(1, 'rgba(251, 191, 36, 0)');
+                ctx.fillStyle = gr;
+                ctx.fillRect(0, 0, cw, ch);
+            }
+
+            // Pág. 14: brilho breve na boca da corneta dourada ao tocar em "tuuu, tuuu, tuuu"
+            if (p.pag === 14 && cornetaAte && Date.now() < cornetaAte) {
+                const gx = cw * 0.278, gy = ch * 0.295;
+                const gr = ctx.createRadialGradient(gx, gy, 2, gx, gy, cw * 0.09);
+                gr.addColorStop(0, 'rgba(255, 251, 215, 0.85)');
+                gr.addColorStop(0.45, 'rgba(253, 224, 71, 0.36)');
+                gr.addColorStop(1, 'rgba(253, 224, 71, 0)');
+                ctx.fillStyle = gr;
+                ctx.fillRect(0, 0, cw, ch);
+            }
+
+            // Confetes de papel recortado colorido
+            for (const c of p.dados.confetes) {
+                c.y += c.vy * dt * frevo;
+                c.x += (c.vx + Math.sin(t * 1.8 + c.ang) * 0.012) * dt;
+                c.ang += c.vang * dt * frevo;
+                if (c.y > 1.04) { c.y = -0.04; c.x = (c.x + 0.37) % 1; }
+                if (c.x < -0.04) c.x = 1.04;
+                if (c.x > 1.04) c.x = -0.04;
+
+                const px = c.x * cw, py = c.y * ch, s = c.tam * esc;
+                ctx.save();
+                ctx.translate(px, py);
+                ctx.rotate(c.ang);
+                ctx.fillStyle = c.cor;
+                ctx.globalAlpha = 0.84;
+                if (c.forma === 0) {
+                    ctx.fillRect(-s * 0.65, -s * 0.38, s * 1.3, s * 0.76);
+                } else if (c.forma === 1) {
+                    ctx.beginPath();
+                    ctx.moveTo(0, -s * 0.7);
+                    ctx.lineTo(s * 0.65, s * 0.55);
+                    ctx.lineTo(-s * 0.65, s * 0.55);
+                    ctx.closePath();
+                    ctx.fill();
+                } else {
+                    ctx.beginPath();
+                    ctx.arc(0, 0, s * 0.45, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+
+            // Pág. 14: bolhinhas de sabão subindo do balde/escovão do ex-Xerife
+            if (p.pag === 14) {
+                for (const b of p.dados.bolhas) {
+                    b.y -= b.vy * dt * frevo;
+                    if (b.y < 0.14) b.y = 0.84 + (b.fase % 0.06);
+                    const px = (b.x0 + Math.sin(t * 2.1 + b.fase) * 0.018) * cw;
+                    const py = b.y * ch;
+                    const rr = b.r * esc;
+                    const alfa = b.y < 0.22 ? Math.max(0, (b.y - 0.14) / 0.08) : 0.88;
+                    ctx.save();
+                    ctx.globalAlpha = alfa;
+                    ctx.beginPath();
+                    ctx.arc(px, py, rr, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(224, 242, 254, 0.36)';
+                    ctx.fill();
+                    ctx.lineWidth = Math.max(1.2, 1.8 * esc);
+                    ctx.strokeStyle = 'rgba(255, 255, 255, 0.86)';
+                    ctx.stroke();
+                    // Reflexo brilhante na bolha
+                    ctx.beginPath();
+                    ctx.arc(px - rr * 0.32, py - rr * 0.32, rr * 0.28, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(255, 255, 255, 0.90)';
+                    ctx.fill();
+                    ctx.restore();
+                }
+            }
+
+            // Pág. 15: passarinhos festivos de papel recortado sobrevoando o pátio
+            if (p.pag === 15) {
+                for (const b of p.dados.passaros) {
+                    b.x += b.vx * dt;
+                    if (b.vx > 0 && b.x > 1.08) b.x = -0.08;
+                    if (b.vx < 0 && b.x < -0.08) b.x = 1.08;
+                    const py = (b.y + Math.sin(t * 2.2 + b.fase) * 0.025) * ch;
+                    const batida = Math.sin(t * 7.5 + b.fase);
+                    desenharPassaro(ctx, b.x * cw, py, b.esc * esc * 1.15, b.vx >= 0 ? 1 : -1, batida, b.cor, b.asa);
+                }
+            }
+
+            // Notas musicais leves subindo dos instrumentos (Cauã, tambores, Seu Juca)
+            ctx.save();
+            ctx.font = `700 ${Math.round(28 * esc)}px Fredoka, sans-serif`;
+            ctx.textAlign = 'center';
+            for (const n of p.dados.notas) {
+                const u = ((t * 0.24 * frevo + n.fase) % 1);
+                const px = (n.x0 + Math.sin(u * Math.PI * 2) * 0.018) * cw;
+                const py = (n.y - u * 0.20) * ch;
+                const alfa = u < 0.2 ? u / 0.2 : (u > 0.75 ? (1 - u) / 0.25 : 1);
+                ctx.globalAlpha = alfa * 0.86;
+                ctx.lineWidth = Math.max(1.5, 2.8 * esc);
+                ctx.strokeStyle = 'rgba(120, 53, 15, 0.72)';
+                ctx.strokeText(n.sim, px, py);
+                ctx.fillStyle = '#FEF08A';
+                ctx.fillText(n.sim, px, py);
+            }
+            ctx.restore();
+        }
+
+        function iniciarLoop(p) {
+            if (!p || p.raf) return;
+            if (!paginaVisivel(p.pag)) return;
+            if (reduzido()) {
+                desenharQuadro(p, 0, 1.2);
+                return;
+            }
+            p.ultimo = performance.now();
+            const passo = (agora) => {
+                p.raf = 0;
+                if (!paginaVisivel(p.pag)) return;
+                const dt = Math.min(0.05, Math.max(0.001, (agora - p.ultimo) / 1000));
+                p.ultimo = agora;
+                p.t += dt;
+                desenharQuadro(p, dt, p.t);
+                p.raf = requestAnimationFrame(passo);
+            };
+            p.raf = requestAnimationFrame(passo);
+        }
+
+        function pararLoop(p) {
+            if (p && p.raf) {
+                cancelAnimationFrame(p.raf);
+                p.raf = 0;
+            }
+        }
+
+        function conectarPalco(pag) {
+            if (typeof document === 'undefined' || palcos[pag]) return;
+            const el = document.getElementById(`rh6-palco-${pag}`);
+            const cv = document.getElementById(`rh6-canvas-${pag}`);
+            const sec = document.getElementById(`page-${pag}`);
+            if (!el || !cv || !sec) return;
+            const p = { pag, el, cv, ctx: null, w: 0, h: 0, raf: 0, ultimo: 0, t: 0, dados: criarParticulas(pag) };
+            palcos[pag] = p;
+
+            if (typeof ResizeObserver !== 'undefined') {
+                const ro = new ResizeObserver(() => {
+                    if (paginaVisivel(pag)) desenharQuadro(p, 0, p.t);
+                });
+                ro.observe(el);
+            }
+            if (typeof MutationObserver !== 'undefined') {
+                const mo = new MutationObserver(() => {
+                    if (paginaVisivel(pag)) iniciarLoop(p);
+                    else pararLoop(p);
+                });
+                mo.observe(sec, { attributes: true, attributeFilter: ['class'] });
+            }
+            if (paginaVisivel(pag)) iniciarLoop(p);
+        }
+
+        function definirModoFesta(pag, ativo) {
+            modoFrevo[pag] = !!ativo;
+        }
+
+        function aoReiniciar(pag) {
+            cornetaAte = 0;
+            modoFrevo[pag] = false;
+            const p = palcos[pag];
+            if (p && paginaVisivel(pag)) desenharQuadro(p, 0, p.t);
+        }
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('DOMContentLoaded', () => {
+                setTimeout(() => {
+                    conectarPalco(14);
+                    conectarPalco(15);
+                }, 0);
+            });
+            document.addEventListener('visibilitychange', () => {
+                [14, 15].forEach((pag) => {
+                    const p = palcos[pag];
+                    if (!p) return;
+                    if (document.visibilityState === 'hidden') pararLoop(p);
+                    else if (paginaVisivel(pag)) iniciarLoop(p);
+                });
+            });
+        }
+
+        return { acaoSom, tocarSom, htmlPalco, definirModoFesta, aoReiniciar };
     })();
 
     window.LIVRO = {
@@ -375,7 +870,19 @@
                     real: 'p5-real.webp',
                     emoji: '👑',
                     alt: 'Diante do portão de ferro do palácio se abrindo por dentro, o Rei Ricardo de pano verde no braço baixa o capuz sobre o caixote do pregoeiro enquanto o Xerife leva um susto no muro e Mariana abraça o bando que sobe da cadeia',
-                    legendaReal: '👑 O Capuz Cai e o Portão Se Abre por Dentro!'
+                    legendaReal: '👑 O Capuz Cai e o Portão Se Abre por Dentro!',
+                    camadas: [
+                        { id: 'c-sol-p5', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 28, y: 6, w: 15, h: 24, palavra: 'MURO', emoji: '🧱' },
+                        { x: 24, y: 31, w: 15, h: 52, palavra: 'SILÊNCIO', emoji: '🤫' },
+                        { x: 56, y: 48, w: 17, h: 42, palavra: 'ABRAÇO', emoji: '🫂' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p5-s10', palavra: 'rreeec' }, acao: 'rh6Som', som: 'portao', tocavel: 'rreeec' },
+                        { em: { frase: 'p5-s12', palavra: 'tlim' }, acao: 'rh6Som', som: 'chave', tocavel: 'tlim, tlim' }
+                    ]
                 }
             },
             {
@@ -396,6 +903,14 @@
                     alt: 'No grande salão aberto do palácio, a Rainha Leonor preside o julgamento à mesa diante da multidão plural enquanto Lady Mariana abre a bolsinha de couro e o Xerife tenta parecer calmo em sua cadeira',
                     legendaReal: '⚖️ A Rainha Leonor Conduz o Julgamento',
                     precarregar: ['p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-flecha-p6', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size >= 3 }
+                    ],
+                    hotspots: [
+                        { x: 42, y: 36, w: 14, h: 25, palavra: 'JULGAMENTO', emoji: '⚖️' },
+                        { x: 39, y: 61, w: 30, h: 15, palavra: 'MESA', emoji: '🪵' },
+                        { x: 2, y: 45, w: 19, h: 38, palavra: 'TESTEMUNHAS', emoji: '🗣️' }
+                    ],
                     narracaoEtapas: false,
                     realCena: (st) => {
                         const n = st.usados.size;
@@ -524,6 +1039,19 @@
                     alt: 'No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres',
                     legendaReal: '🌱 Boa Viagem, Barão — Mas a Terra Fica!',
                     precarregar: ['p10-stage-1.webp', 'p10-stage-2.webp', 'p10-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-chuva-p10', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size === 1 },
+                        { id: 'c-milho-p10', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size === 2 },
+                        { id: 'c-quintal-p10', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size >= 3 }
+                    ],
+                    hotspots: [
+                        { x: 68, y: 28, w: 25, h: 62, palavra: 'IMPOSTO', emoji: '🪙' },
+                        { x: 4, y: 42, w: 18, h: 20, palavra: 'TERRA', emoji: '🌱' },
+                        { x: 39, y: 27, w: 28, h: 58, palavra: 'ACORDO', emoji: '🤝' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p10-s12', palavra: 'pum' }, acao: 'rh6Som', som: 'mala', tocavel: 'pum' }
+                    ],
                     narracaoEtapas: false,
                     realCena: (st) => {
                         const n = st.usados.size;
@@ -586,7 +1114,15 @@
                     real: 'p11-real.webp',
                     emoji: '🔎',
                     alt: 'No salão claro do palácio, Mestra Helena entrega uma lupa brilhante a Lady Mariana e outra menor a Grilo, que ri olhando um grãozinho de farinha na própria bota enquanto a Rainha Leonor e o povo aplaudem',
-                    legendaReal: '🔎 Os Guardiões das Provas Obedecem Só à Verdade'
+                    legendaReal: '🔎 Os Guardiões das Provas Obedecem Só à Verdade',
+                    camadas: [
+                        { id: 'c-lupa-p11', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 35, y: 37, w: 12, h: 16, palavra: 'PROVAS', emoji: '🔎' },
+                        { x: 72, y: 22, w: 16, h: 60, palavra: 'VERDADE', emoji: '✨' },
+                        { x: 55, y: 40, w: 16, h: 52, palavra: 'APRENDIZ', emoji: '📘' }
+                    ]
                 }
             },
             {
@@ -604,7 +1140,15 @@
                     real: 'p12-real.webp',
                     emoji: '🏥',
                     alt: 'Vista luminosa das aldeias de Nortigão em mutirão alegre com escola de portas abertas, casa de cura, poço de água limpa, grande celeiro comum no alto do morro e pontes novas ligando as vilas',
-                    legendaReal: '🏥 Imposto Justo Que Volta em Cuidado para Todos'
+                    legendaReal: '🏥 Imposto Justo Que Volta em Cuidado para Todos',
+                    camadas: [
+                        { id: 'c-vila-p12', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 55, y: 49, w: 16, h: 20, palavra: 'CUIDADO', emoji: '❤️' },
+                        { x: 3, y: 28, w: 16, h: 26, palavra: 'ESCOLA', emoji: '🏫' },
+                        { x: 61, y: 21, w: 15, h: 19, palavra: 'CELEIRO', emoji: '🌾' }
+                    ]
                 }
             },
             {
@@ -626,6 +1170,14 @@
                     alt: 'Na praça ensolarada da Vila do Rio, famílias plurais conversam em roda preparando-se para escolher quem vai representá-las na Casa do Povo',
                     legendaReal: '🏛️ A Vila do Rio Escolhe Sua Representante',
                     precarregar: ['p13-stage-1.webp', 'p13-stage-2.webp', 'p13-stage-3.webp'],
+                    camadas: [
+                        { id: 'c-livro-p13', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4, quando: (st) => st.usados.size >= 5 }
+                    ],
+                    hotspots: [
+                        { x: 49, y: 37, w: 13, h: 45, palavra: 'LEIS', emoji: '📜' },
+                        { x: 18, y: 39, w: 28, h: 44, palavra: 'MÃO', emoji: '✋' },
+                        { x: 62, y: 38, w: 18, h: 42, palavra: 'LIVRO', emoji: '📖' }
+                    ],
                     narracaoEtapas: false,
                     realCena: (st) => {
                         const n = st.usados.size;
@@ -664,7 +1216,17 @@
                     real: 'p14-real.webp',
                     emoji: '🎉',
                     alt: 'No pátio festivo do palácio aberto ao povo, trabalhadores do palácio e aldeões jantam felizes como convidados de honra enquanto o ex-Rei Ricardo e o Barão correm servindo bandejas e o ex-Xerife faz careta com balde, escovão e espuma de sabão',
-                    legendaReal: '🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!'
+                    legendaReal: '🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!',
+                    extra: RH6.htmlPalco(14),
+                    hotspots: [
+                        { x: 27, y: 26, w: 13, h: 30, palavra: 'ALAÚDE', emoji: '🪕' },
+                        { x: 80, y: 31, w: 18, h: 59, palavra: 'ESPUMA', emoji: '🫧' },
+                        { x: 55, y: 32, w: 25, h: 48, palavra: 'BANDEJA', emoji: '🍽️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p14-s2', palavra: 'tuuu' }, acao: 'rh6Som', som: 'corneta', tocavel: 'tuuu, tuuu, tuuu' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(14)
                 }
             },
             {
@@ -682,7 +1244,14 @@
                     real: 'p15-real.webp',
                     emoji: '🎶',
                     alt: 'No pátio dourado do palácio aberto com bandeirinhas coloridas, Cauã canta com seu alaúde no centro da grande festa enquanto Robin, Mariana, Grilo, João Pequeno, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca e a Rainha Leonor dançam e cantam misturados ao povo',
-                    legendaReal: '🎶 Quando Nenhum Muro Fica Fechado!'
+                    legendaReal: '🎶 Quando Nenhum Muro Fica Fechado!',
+                    extra: RH6.htmlPalco(15),
+                    hotspots: [
+                        { x: 5, y: 36, w: 14, h: 48, palavra: 'CANÇÃO', emoji: '🎶' },
+                        { x: 24, y: 31, w: 46, h: 58, palavra: 'CIRANDA', emoji: '💃' },
+                        { x: 84, y: 35, w: 15, h: 46, palavra: 'JUSTIÇA', emoji: '⚖️' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(15)
                 }
             }
         ],

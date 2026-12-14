@@ -236,7 +236,7 @@ Progressive Stage 3 (Baskets of Corn & Happy Chickens):
             destino: `${P6}/p10-fig-chuva.png`,
             camada: true,
             proporcao: '1:1',
-            tamanho: '512',
+            tamanho: '1K',
             prompt: `A single handcrafted 3D paper cut-out fluffy white-and-light-blue cloud with neat hanging blue paper raindrops beneath it, centered on solid flat #FF00FF magenta background.`
         },
         {
@@ -244,7 +244,7 @@ Progressive Stage 3 (Baskets of Corn & Happy Chickens):
             destino: `${P6}/p10-fig-milho.png`,
             camada: true,
             proporcao: '1:1',
-            tamanho: '512',
+            tamanho: '1K',
             prompt: `A single handcrafted 3D paper cut-out bright golden ear of corn partially husked in layered green paper leaves, centered on solid flat #FF00FF magenta background.`
         },
         {
@@ -252,7 +252,7 @@ Progressive Stage 3 (Baskets of Corn & Happy Chickens):
             destino: `${P6}/p10-fig-galinha.png`,
             camada: true,
             proporcao: '1:1',
-            tamanho: '512',
+            tamanho: '1K',
             prompt: `A single handcrafted 3D paper cut-out friendly warm-brown and cream farm hen standing cheerfully, centered on solid flat #FF00FF magenta background.`
         },
         {

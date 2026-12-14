@@ -321,7 +321,8 @@
     {
       "texto": "VERDADE",
       "onde": [
-        "página 0: dica ao passar o dedo na cena"
+        "página 0: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -470,6 +471,24 @@
       ]
     },
     {
+      "texto": "MURO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SILÊNCIO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ABRAÇO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
       "onde": [
         "página 6: instrução da atividade"
@@ -491,6 +510,24 @@
       "texto": "📜 Provas na mesa do julgamento:",
       "onde": [
         "página 6: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "JULGAMENTO",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MESA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TESTEMUNHAS",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -554,6 +591,24 @@
       ]
     },
     {
+      "texto": "IMPOSTO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TERRA",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ACORDO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "No salão claro do palácio, Mestra Helena entrega uma lupa brilhante a Lady Mariana e outra menor a Grilo, que ri olhando um grãozinho de farinha na própria bota enquanto a Rainha Leonor e o povo aplaudem",
       "onde": [
         "página 11: descrição da ilustração (leitor de tela)"
@@ -566,6 +621,18 @@
       ]
     },
     {
+      "texto": "PROVAS",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "APRENDIZ",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "Vista luminosa das aldeias de Nortigão em mutirão alegre com escola de portas abertas, casa de cura, poço de água limpa, grande celeiro comum no alto do morro e pontes novas ligando as vilas",
       "onde": [
         "página 12: descrição da ilustração (leitor de tela)"
@@ -575,6 +642,24 @@
       "texto": "🏥 Imposto Justo Que Volta em Cuidado para Todos",
       "onde": [
         "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CUIDADO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ESCOLA",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CELEIRO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -602,6 +687,24 @@
       ]
     },
     {
+      "texto": "LEIS",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÃO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LIVRO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "No pátio festivo do palácio aberto ao povo, trabalhadores do palácio e aldeões jantam felizes como convidados de honra enquanto o ex-Rei Ricardo e o Barão correm servindo bandejas e o ex-Xerife faz careta com balde, escovão e espuma de sabão",
       "onde": [
         "página 14: descrição da ilustração (leitor de tela)"
@@ -614,6 +717,24 @@
       ]
     },
     {
+      "texto": "ALAÚDE",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ESPUMA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDEJA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
       "texto": "No pátio dourado do palácio aberto com bandeirinhas coloridas, Cauã canta com seu alaúde no centro da grande festa enquanto Robin, Mariana, Grilo, João Pequeno, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca e a Rainha Leonor dançam e cantam misturados ao povo",
       "onde": [
         "página 15: descrição da ilustração (leitor de tela)"
@@ -623,6 +744,24 @@
       "texto": "🎶 Quando Nenhum Muro Fica Fechado!",
       "onde": [
         "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CANÇÃO",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CIRANDA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JUSTIÇA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
       ]
     },
     {
