@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-93e8a1017180';
+const CACHE = 'classicos-vivos-f172c1443d71';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "774406c8"
+        "1a92b059"
     ],
     [
         "./assets/js/texto.js",
@@ -1804,6 +1804,14 @@ const FILES = [
         "f40d46eb"
     ],
     [
+        "./robin-hood/imagens/parte-6/p10-stage-2.webp",
+        "9769327c"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p10-stage-3.webp",
+        "4149c45d"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p11-real.webp",
         "7c2b8266"
     ],
@@ -1872,12 +1880,24 @@ const FILES = [
         "5d3ca1ef"
     ],
     [
+        "./robin-hood/imagens/parte-6/p6-stage-2.webp",
+        "0058ee35"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p6-stage-3.webp",
+        "cf1f2ef9"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p7-real.webp",
         "4cc7458d"
     ],
     [
         "./robin-hood/imagens/parte-6/p8-real.webp",
         "e18b42ef"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p9-real.webp",
+        "b8f13f59"
     ],
     [
         "./robin-hood/parte-1.html",
@@ -1901,7 +1921,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "12bfe037"
+        "2d2b906f"
     ],
     [
         "./sobre.html",

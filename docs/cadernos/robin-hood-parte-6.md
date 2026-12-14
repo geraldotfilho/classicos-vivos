@@ -9,7 +9,7 @@ Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.3 e §5.1, itens 
 | 2 Atividades (`@alfabetizacao`, sobre a escaleta aprovada) | ✅ **4 atividades aprovadas** (`escolha` rima, `silabas`, `completar` dígrafos, `ordem` + distratora) | 2026-12-13 | `feat/robin-hood-parte-6` | US$ 0,00 |
 | 1b Redação dos capítulos (Caps. 72–86) | ✅ **16 páginas redigidas, lapidadas, auditadas e montadas em `robin-hood/parte-6.html` (`rascunho: true`)** | 2026-12-13 | `feat/robin-hood-parte-6` | US$ 0,00 |
 | 2c Canção nova da P6 (hino em 2 partes em ritmo de frevo, Caps. 85–86; reservada para o humano pensar e refinar **após** a escrita dos textos) | ⬜ (reservada ao autor humano) | — | — | — |
-| 3–4b Ilustrações (Nano Banana 3), animações (capricho especial nos Caps. 85–86) e QA | ⬜ | — | — | — |
+| 3–4b Ilustrações (Nano Banana 3), animações (capricho especial nos Caps. 85–86) e QA | ✅ **31/31 WebPs Estilo C (100% aprovadas na 1ª tentativa), 48/48 hotspots, animações + `<canvas>` P14–P15 e QA Playwright 0 erros** | 2026-12-14 | `feat/robin-hood-parte-6` → `main` | US$ 0,76 (`0,7575`) |
 | 5 Leitura em família + 6 Narração PT-BR e publicação | ⬜ | — | — | — |
 
 ---
@@ -119,9 +119,17 @@ Desenhadas por `@alfabetizacao`, auditadas por `@diversidade-compliance` e aprov
 
 ---
 
-## 4. Pedidos de arte para a futura Fase 4 (`robin-hood/imagens/parte-6/`, Nano Banana 3)
+## 4. Acervo visual, animações e hotspots concluídos (Fases 4–4b ✅)
 
-Total previsto para a Parte 6: **16 gravuras base (`p0-real`..`p15-real`) + 12 etapas de atividade (`stage-1..3` nas págs. 3, 6, 10 e 13) + 3 figuras recortadas (`p10-fig-chuva/milho/galinha.webp`) = 31 WebPs** (além de eventuais sprites/quadros de animação para os Caps. 85–86 na Fase 4b):
+- **31/31 ilustrações WebP em Estilo C (`robin-hood/imagens/parte-6/`, Nano Banana 3)**:
+  - **5 gravuras base no limite gratuito incluído do Antigravity** (`p0-real`..`p4-real.webp`, US$ 0,00);
+  - **26 gravuras pela API Batch `gemini-nano-banana-3`** em 4 rodadas (`docs/arte/gastos.csv`: US$ 0,3730 + US$ 0,2370 + US$ 0,0791 + US$ 0,0684 = **US$ 0,7575 ≈ US$ 0,76**);
+  - **100% aprovadas na 1ª tentativa** por `@diversidade-compliance` (zero retrabalho; 16 bases `p0-real`..`p15-real`, 12 etapas `stage-1..3` nas págs. 3, 6, 10 e 13, e 3 figuras recortadas transparentes `p10-fig-chuva/milho/galinha.webp`).
+- **48/48 hotspots calibrados** sobre os `.webp` reais (3 palavras-chave por página em todas as 16 páginas) e **animações locais** em `robin-hood/parte-6.html` (`RH6`, zero `mix-blend-mode`, zero edição em `livro.js`/`livro.css`):
+  - Véus atmosféricos e reativos (`c-amanhecer-p0`, `c-sol-p1`, `c-cela-p3`, `c-musica-p3`, `c-sol-p5`, `c-flecha-p6`, `c-cortina-p7`, `c-coroa-p8`, `c-chuva-p10`, `c-milho-p10`, `c-quintal-p10`, `c-lupa-p11`, `c-vila-p12`, `c-livro-p13`) + `narracaoAcoes` tocáveis em Web Audio (`tum, tum, tum`, `tlim, tlim`, `rreeec`, `tremeu sozinha`, `pum`, `tuuu, tuuu, tuuu`);
+  - **`<canvas>` únicos nos Caps. 85 e 86** (`rh6-canvas-14` com bolhinhas de sabão do balde do ex-Xerife, confetes e notas musicais; `rh6-canvas-15` com raios dourados, confetes, 3 passarinhos festivos de papel recortado e notas, prontos para sincronizar com o hino em frevo na Fase 2c).
+
+Detalhamento dos 31 itens produzidos:
 
 - **Pág. 0 (Capa)** `p0-real.webp`: amanhecer na colina de Nortigão, multidão plural com lanternas e panos verdes diante do portão fechado, figura encapuzada descendo pelos fundos.
 - **Pág. 1 (Cap. 72)** `p1-real.webp`: salão do palácio com janela para a colina cantando; Rainha Leonor firme corta o Xerife agitado; Rei Ricardo pensativo ao lado do bolinho de mel no tapete.
@@ -160,7 +168,6 @@ Total previsto para a Parte 6: **16 gravuras base (`p0-real`..`p15-real`) + 12 e
 
 ## 5. Próximos passos
 
-1. **Fase 3 — Leitura do rascunho de texto pelo autor humano** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
-2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano.
-3. **Fases 4–4b — Arte (Nano Banana 3), animações especiais dos Caps. 85–86 e QA**.
-4. **Fases 5–6 — Leitura em família, narração PT-BR e publicação final da saga de Robin Hood**.
+1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
+2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano e sincronizar nos `<canvas>` de P14 e P15.
+3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).

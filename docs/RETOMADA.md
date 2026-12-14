@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-13, noite: Robin Hood Parte 6 em rascunho de texto + 4 atividades)
+# 🔁 Retomada — onde o trabalho parou (2026-12-14: Robin Hood Parte 6 ilustrada e animada em rascunho — 31/31 WebPs Nano Banana 3)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,6 +10,12 @@
 
 ## 1. Estado atual
 
+- **2026-12-14 (Robin Hood Parte 6 ilustrada, animada e publicada como rascunho na `main` — Fases 4 e 4b concluídas)**:
+  - **31/31 gravuras WebP Estilo C (Nano Banana 3)** em `robin-hood/imagens/parte-6/`: **5 geradas no limite gratuito incluído do Antigravity** (`p0-real`..`p4-real.webp`, US$ 0,00) + **26 pela API Batch `gemini-nano-banana-3`** em 4 rodadas (**US$ 0,7575 ≈ US$ 0,76** em `docs/arte/gastos.csv`), **100% aprovadas na 1ª tentativa** por `@diversidade-compliance` (16 bases, 12 etapas `stage-1..3` nas págs. 3, 6, 10 e 13, e 3 figuras recortadas `p10-fig-chuva/milho/galinha.webp`).
+  - **48/48 hotspots calibrados** sobre os `.webp` reais (3 por página) + **animações locais** em [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) (`rascunho: true`, zero `mix-blend-mode`, zero edição em `livro.js`/`livro.css`), incluindo **`<canvas>` únicos nos Caps. 85 e 86** (`rh6-canvas-14` e `rh6-canvas-15`, prontos para sincronizar com o hino em frevo) e `narracaoAcoes` tocáveis em Web Audio.
+  - **QA Playwright (1280×800 e 800×1280)**: 16/16 páginas carregadas, 31/31 WebPs validadas, 4/4 atividades jogadas até o fim com erros propositais, 48/48 hotspots, `<canvas>` P14–P15 e **0 erros de JS/console**. Caderno atualizado: [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md).
+  - **Gasto total de arte da Parte 6**: **US$ 0,76** (`US$ 0,7575`).
+  - 🛑 **Próximo passo**: leitura do rascunho ilustrado e animado em família (`sobre.html` → Rascunhos), criação/refino da **canção em ritmo de frevo dos Caps. 85–86** com o humano (Fase 2c) e depois **narração PT-BR e publicação final** (Fase 6).
 - **2026-12-13 (noite — primeira versão de texto + 4 atividades da Robin Hood Parte 6 em rascunho)**:
   - **Robin Hood — Parte 6 (*O Hóspede Encapuzado e as Novas Leis*)** montada em [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) (`rascunho: true`, registrada em [`assets/js/acervo.js`](../assets/js/acervo.js) → `sobre.html` → Rascunhos), fechando **Fases 2 e 1b** ([`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md)).
   - **16 páginas (Capa + Caps. 72–86)**: 5 blocos redigidos, lapidados por `@revisor-literario`, auditados por `@diversidade-compliance` (5 notas factuais checadas na web registradas em [`pesquisa/ROBIN-HOOD.md`](pesquisa/ROBIN-HOOD.md): Magna Carta 1215, Parlamento de 1265, Lei 12.030/2009 Polícia Científica, Resolução CNJ 225/2016 Justiça Restaurativa e Frevo IPHAN/UNESCO + licença declarada de *milho*) e aprovados por `@autor-opus`.

@@ -28,6 +28,8 @@
         .camada[data-camada="c-musica-p3"],
         .camada[data-camada="c-sol-p5"],
         .camada[data-camada="c-flecha-p6"],
+        .camada[data-camada="c-cortina-p7"],
+        .camada[data-camada="c-coroa-p8"],
         .camada[data-camada="c-chuva-p10"],
         .camada[data-camada="c-milho-p10"],
         .camada[data-camada="c-quintal-p10"],
@@ -43,6 +45,8 @@
         .camada[data-camada="c-musica-p3"] .camada-arte,
         .camada[data-camada="c-sol-p5"] .camada-arte,
         .camada[data-camada="c-flecha-p6"] .camada-arte,
+        .camada[data-camada="c-cortina-p7"] .camada-arte,
+        .camada[data-camada="c-coroa-p8"] .camada-arte,
         .camada[data-camada="c-chuva-p10"] .camada-arte,
         .camada[data-camada="c-milho-p10"] .camada-arte,
         .camada[data-camada="c-quintal-p10"] .camada-arte,
@@ -128,6 +132,34 @@
             background-repeat: no-repeat; background-size: 100% 100%;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M690 462 L693 475 L706 478 L693 481 L690 494 L687 481 L674 478 L687 475 Z' opacity='0.94'/%3E%3Cpath d='M636 474 L638 482 L646 484 L638 486 L636 494 L634 486 L626 484 L634 482 Z' opacity='0.86'/%3E%3Cpath d='M742 470 L744 477 L751 479 L744 481 L742 488 L740 481 L733 479 L740 477 Z' opacity='0.88'/%3E%3C/g%3E%3C/svg%3E");
             animation: rh6Cintilar 2.4s ease-in-out infinite;
+        }
+
+        /* Cap. 78 (Pág. 7): balanço sutil na borda da cortina de veludo + ondas cômicas do cheiro de cavalo molhado */
+        .camada[data-camada="c-cortina-p7"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='b7' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='8'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b7)' opacity='0.24'%3E%3Cpath d='M425 0 C408 210 385 450 365 700 L420 700 C442 450 468 210 495 0 Z' fill='%23FFFBEB'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6CortinaBalanca 3.0s ease-in-out infinite;
+        }
+        .camada[data-camada="c-cortina-p7"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3Cfilter id='s7' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='4'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23s7)' fill='none' stroke='%23D9F99D' stroke-width='7' stroke-linecap='round' opacity='0.62'%3E%3Cpath d='M408 380 C392 342 424 312 405 272'/%3E%3Cpath d='M550 398 C568 358 534 326 554 286'/%3E%3Cpath d='M574 452 C590 420 562 392 578 356'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6CheiroSobe 3.6s ease-in-out infinite;
+        }
+
+        /* Cap. 79 (Pág. 8): luz solar solene pela janela central sobre a passagem da coroa para a Rainha Leonor */
+        .camada[data-camada="c-coroa-p8"] .camada-arte::before {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cdefs%3E%3ClinearGradient id='g8' x1='0.5' y1='0.16' x2='0.5' y2='0.82'%3E%3Cstop offset='0%25' stop-color='%23FFFBEB' stop-opacity='0.50'/%3E%3Cstop offset='48%25' stop-color='%23FDE68A' stop-opacity='0.18'/%3E%3Cstop offset='100%25' stop-color='%23FCD34D' stop-opacity='0'/%3E%3C/linearGradient%3E%3Cfilter id='b8' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='10'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b8)'%3E%3Cpolygon points='622,126 754,126 865,610 510,610' fill='url(%23g8)'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6SolRespira 5.2s ease-in-out infinite;
+        }
+        .camada[data-camada="c-coroa-p8"] .camada-arte::after {
+            content: ''; position: absolute; inset: 0;
+            background-repeat: no-repeat; background-size: 100% 100%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1376 768'%3E%3Cg fill='%23FFFBEB'%3E%3Cpath d='M688 272 L691 285 L704 288 L691 291 L688 304 L685 291 L672 288 L685 285 Z' opacity='0.92'/%3E%3C/g%3E%3C/svg%3E");
+            animation: rh6Cintilar 3.0s ease-in-out infinite;
         }
 
         /* Cap. 81 (Pág. 10 — Ativ. 3 reativa): stage-1 chuva mansa, stage-2 sol nas espigas, stage-3 quintal farto */
@@ -239,6 +271,14 @@
             50%  { opacity: 0.80; }
             100% { opacity: 0.38; transform: translate3d(-18px, 68px, 0); }
         }
+        @keyframes rh6CortinaBalanca {
+            0%, 100% { opacity: 0.38; transform: translate3d(-5px, 0, 0); }
+            50%      { opacity: 0.72; transform: translate3d(6px, 0, 0); }
+        }
+        @keyframes rh6CheiroSobe {
+            0%, 100% { opacity: 0.30; transform: translate3d(0, 10px, 0); }
+            50%      { opacity: 0.76; transform: translate3d(4px, -16px, 0); }
+        }
         @media (prefers-reduced-motion: reduce) {
             .camada[data-camada="c-amanhecer-p0"] .camada-arte::before,
             .camada[data-camada="c-amanhecer-p0"] .camada-arte::after,
@@ -251,6 +291,10 @@
             .camada[data-camada="c-sol-p5"] .camada-arte::after,
             .camada[data-camada="c-flecha-p6"] .camada-arte::before,
             .camada[data-camada="c-flecha-p6"] .camada-arte::after,
+            .camada[data-camada="c-cortina-p7"] .camada-arte::before,
+            .camada[data-camada="c-cortina-p7"] .camada-arte::after,
+            .camada[data-camada="c-coroa-p8"] .camada-arte::before,
+            .camada[data-camada="c-coroa-p8"] .camada-arte::after,
             .camada[data-camada="c-chuva-p10"] .camada-arte::before,
             .camada[data-camada="c-milho-p10"] .camada-arte::before,
             .camada[data-camada="c-milho-p10"] .camada-arte::after,
@@ -328,6 +372,11 @@
                     nota('triangle', 659.25, 664, 0.18, 0.14, 0.21);
                     nota('triangle', 783.99, 790, 0.36, 0.16, 0.42);
                     cornetaAte = Date.now() + 900;
+                } else if (tipo === 'cortina') {
+                    // Farfalhar suave da cortina de veludo tremendo
+                    nota('sine', 240, 170, 0.14, 0.08, 0.00);
+                    nota('triangle', 310, 210, 0.16, 0.06, 0.09);
+                    nota('sine', 220, 155, 0.18, 0.07, 0.18);
                 }
             } catch (e) {}
         }
@@ -980,7 +1029,18 @@
                     real: 'p7-real.webp',
                     emoji: '🐴',
                     alt: 'No salão lotado, o Xerife é descoberto atrás da cortina de veludo com sua capa roxa cheirando a cavalo molhado enquanto a Rainha Leonor ergue a mão pedindo silêncio para garantir o direito de defesa e Clara Escarlate rebate firme',
-                    legendaReal: '🐴 Todo Mundo Tem Direito à Defesa'
+                    legendaReal: '🐴 Todo Mundo Tem Direito à Defesa',
+                    camadas: [
+                        { id: 'c-cortina-p7', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 27, y: 37, w: 15, h: 55, palavra: 'CHEIRO', emoji: '🐴' },
+                        { x: 42, y: 36, w: 14, h: 46, palavra: 'DEFESA', emoji: '🛡️' },
+                        { x: 62, y: 38, w: 16, h: 55, palavra: 'CARGO', emoji: '⚖️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { frase: 'p7-s1', palavra: 'tremeu' }, acao: 'rh6Som', som: 'cortina', tocavel: 'tremeu sozinha' }
+                    ]
                 }
             },
             {
@@ -998,7 +1058,15 @@
                     real: 'p8-real.webp',
                     emoji: '👑',
                     alt: 'No salão do palácio, Ricardo sem coroa a entrega à Rainha Leonor aclamada pelas famílias e caminha sério para ficar ao lado do Xerife boquiaberto',
-                    legendaReal: '👑 O Povo Aclama a Rainha Leonor'
+                    legendaReal: '👑 O Povo Aclama a Rainha Leonor',
+                    camadas: [
+                        { id: 'c-coroa-p8', fundo: 'transparent', x: 50, y: 100, w: 100, h: 100, z: 4 }
+                    ],
+                    hotspots: [
+                        { x: 70, y: 33, w: 16, h: 60, palavra: 'ASSINATURA', emoji: '✍️' },
+                        { x: 42, y: 36, w: 15, h: 48, palavra: 'COROA', emoji: '👑' },
+                        { x: 54, y: 34, w: 15, h: 58, palavra: 'TRONO', emoji: '🏛️' }
+                    ]
                 }
             },
             {
@@ -1018,7 +1086,12 @@
                     real: 'p9-real.webp',
                     emoji: '🌾',
                     alt: 'No centro do salão silenciado, Grilo em pé sobre um banco fala com firmeza diante do Barão e da multidão atenta, com Dona Rosa do Prado e Lady Mariana ao seu lado',
-                    legendaReal: '🌾 Mais Importante que Punição É a Reparação'
+                    legendaReal: '🌾 Mais Importante que Punição É a Reparação',
+                    hotspots: [
+                        { x: 27, y: 36, w: 13, h: 48, palavra: 'FARINHA', emoji: '🌾' },
+                        { x: 40, y: 37, w: 9, h: 49, palavra: 'REPARAÇÃO', emoji: '🤝' },
+                        { x: 49, y: 37, w: 10, h: 50, palavra: 'COMBINADO', emoji: '📜' }
+                    ]
                 }
             },
             {
