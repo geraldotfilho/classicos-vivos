@@ -103,6 +103,7 @@ Todo agente deve receber **toda a informação necessária para não errar conti
    - Animações longas com ponto de chegada na fala usam **acerto de passo** (ação inicial + ação final que acelera ou segura a última etapa).
 5. **Isolamento do motor**: não editar `assets/js/livro.js` nem `assets/css/livro.css` para animação específica de um livro; usar `<style>`/`<script>` locais no `parte-N.html`, usar `cena.aoReiniciar(api)` para resetar e proteger qualquer acesso a `document` com `if (typeof document !== 'undefined')` (exigido pelo `exportar-frases.mjs`).
 6. **Coerência física**: animação precisa fazer sentido com a história (ex.: nunca vapor quente em tinta fria).
+7. **Proibição absoluta de sons robóticos em animações**: nunca sintetizar efeitos sonoros (`createOscillator`, ruído procedural etc.) para animações. Buscar sempre **áudios reais** em bancos públicos CC0 / domínio público (Freesound CC0, BigSoundBank, Wikimedia Commons), fazer corte limpo com fade suave (zero estalo), ouvir cada arquivo com `read_file` para validar qualidade e salvar em `<obra>/audio/efeitos/*.mp3` (sem fallback robótico).
 
 ### `@diretor-vozes`
 1. **Principais novos (e correspondência com voz cantada)**: gerar 4–5 amostras curtas (~US$ 0,009 total, com autorização) numa página HTML local (`ouvir.html`) contendo os trechos cantados de referência no topo quando o personagem já canta (como Cauã na P4 → `pt-br-advisor-10`). **Ouvir cada amostra com `read_file`** antes de apresentar ao humano para descartar falhas técnicas.
