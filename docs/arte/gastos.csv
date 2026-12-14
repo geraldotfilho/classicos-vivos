@@ -89,3 +89,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-14T06:46,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6.mjs --ids p6-stage-1,p7-real,p8-real,p10-stage-1,p10-fig-chuva,p10-fig-milho,p10-fig-galinha,p13-stage-1,p13-stage-3",9,9,14498,10080,19974,0.2370
 2026-12-14T06:50,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6.mjs --ids p6-stage-2,p9-real,p10-stage-2",3,3,10879,3360,5480,0.0791
 2026-12-14T06:53,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6.mjs --ids p6-stage-3,p10-stage-3",2,2,4554,2240,8382,0.0684
+2026-12-14T16:04,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6.mjs --ids p0-real,p8-antes,p9-antes,p10-mala,p11-antes,p12-real,p14-acao-2,p15-real",8,8,14963,8960,22607,0.2304
+2026-12-14T16:14,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6.mjs --ids p12-antes,p14-acao-3,p15-danca-2",3,3,6413,3360,5635,0.0763

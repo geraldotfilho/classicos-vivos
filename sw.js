@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-d1d65e97b6cb';
+const CACHE = 'classicos-vivos-953bdf698f69';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "1364a51d"
+        "1c2c08ad"
     ],
     [
         "./assets/js/texto.js",
@@ -1116,8 +1116,84 @@ const FILES = [
         "0a3da84b"
     ],
     [
+        "./robin-hood/audio/efeitos/p1-passos-escada.mp3",
+        "175e5446"
+    ],
+    [
         "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
         "c06857be"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p10-chuva-mansa.mp3",
+        "254346f7"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p10-galinhas.mp3",
+        "ab35a1fc"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p10-mala-chao.mp3",
+        "e0bf05a2"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p11-risada-lupa.mp3",
+        "fb268c8a"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p12-mutirao-vila.mp3",
+        "3516f25b"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p14-corneta-real.mp3",
+        "6cb09cd8"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p14-escovao-espuma.mp3",
+        "17d3df22"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p15-festa-ciranda.mp3",
+        "77f1c7ff"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p3-chave-grade.mp3",
+        "cce82335"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p3-gaita-acorde.mp3",
+        "7cceee1f"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p5-aplausos-povo.mp3",
+        "dddfdcf4"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p5-portao-ferro.mp3",
+        "c1451097"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p5-susto-multidao.mp3",
+        "6dc0b5d8"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p6-cadeira-fuga.mp3",
+        "608bbf7e"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p6-carimbo-papel.mp3",
+        "032029c0"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p7-cortina-cavalo.mp3",
+        "367ed580"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p8-queixo-cai.mp3",
+        "9359fcfb"
+    ],
+    [
+        "./robin-hood/audio/efeitos/p9-murmurio-salao.mp3",
+        "e9cd717a"
     ],
     [
         "./robin-hood/imagens/parte-1/camadas/p0-passarinhos.webp",
@@ -1777,7 +1853,7 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-6/p0-real.webp",
-        "951abdb5"
+        "6fed9d0a"
     ],
     [
         "./robin-hood/imagens/parte-6/p1-real.webp",
@@ -1796,6 +1872,10 @@ const FILES = [
         "cec77b57"
     ],
     [
+        "./robin-hood/imagens/parte-6/p10-mala.webp",
+        "3808cae1"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p10-real.webp",
         "ab223c6a"
     ],
@@ -1812,12 +1892,20 @@ const FILES = [
         "4149c45d"
     ],
     [
+        "./robin-hood/imagens/parte-6/p11-antes.webp",
+        "ac00b2fe"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p11-real.webp",
         "7c2b8266"
     ],
     [
+        "./robin-hood/imagens/parte-6/p12-antes.webp",
+        "64773b85"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p12-real.webp",
-        "687d3b14"
+        "49616d88"
     ],
     [
         "./robin-hood/imagens/parte-6/p13-real.webp",
@@ -1836,12 +1924,24 @@ const FILES = [
         "eaf0edfa"
     ],
     [
+        "./robin-hood/imagens/parte-6/p14-acao-2.webp",
+        "30f765da"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p14-acao-3.webp",
+        "67ce5385"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p14-real.webp",
         "ff722307"
     ],
     [
+        "./robin-hood/imagens/parte-6/p15-danca-2.webp",
+        "33e0651d"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p15-real.webp",
-        "c37908d3"
+        "731e8829"
     ],
     [
         "./robin-hood/imagens/parte-6/p2-real.webp",
@@ -1849,23 +1949,31 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-6/p3-real.webp",
-        "febb5e49"
+        "69a4476e"
     ],
     [
         "./robin-hood/imagens/parte-6/p3-stage-1.webp",
-        "5f379025"
+        "bc477317"
     ],
     [
         "./robin-hood/imagens/parte-6/p3-stage-2.webp",
-        "bde15215"
+        "3dd98c86"
     ],
     [
         "./robin-hood/imagens/parte-6/p3-stage-3.webp",
-        "4832dfb7"
+        "be2c8d57"
     ],
     [
         "./robin-hood/imagens/parte-6/p4-real.webp",
-        "0e52c2c2"
+        "6462de52"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p5-antes.webp",
+        "f66289ac"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p5-capuz.webp",
+        "ed947190"
     ],
     [
         "./robin-hood/imagens/parte-6/p5-real.webp",
@@ -1888,12 +1996,28 @@ const FILES = [
         "cf1f2ef9"
     ],
     [
+        "./robin-hood/imagens/parte-6/p7-antes.webp",
+        "fc0c4d25"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p7-real.webp",
         "4cc7458d"
     ],
     [
+        "./robin-hood/imagens/parte-6/p8-antes.webp",
+        "9af60e81"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p8-queixo.webp",
+        "1c421a24"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p8-real.webp",
         "e18b42ef"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p9-antes.webp",
+        "bd6518cd"
     ],
     [
         "./robin-hood/imagens/parte-6/p9-real.webp",
@@ -1921,7 +2045,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "4e75cb70"
+        "b3fc5dcb"
     ],
     [
         "./sobre.html",

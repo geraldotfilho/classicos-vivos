@@ -53,11 +53,11 @@ export default {
         {
             id: 'p0-real',
             destino: `${P6}/p0-real.png`,
-            refs: [`${P5}/p12-amanhecer.webp`],
-            prompt: `Children's book cover diorama at golden sunrise on Nottingham palace hill, matching the exact paper-craft setting of the reference image (full-bleed diorama, NO outer border).
-- Center-right: the grand wrought-iron palace gate is STILL CLOSED; behind the iron bars and on the stone palace walls, grey-armored guards hold their spears UPRIGHT POINTING TO THE SKY, looking thoughtfully at the people.
-- Outside the closed gate on the hillside road: [MARIANA_PANO_VERDE] and [ROSA] stand calmly side by side at a respectful distance, with a genuinely plural crowd of village families (Black, pardo/brown, Indigenous, white, Asian adults, elders, children safely on parents' shoulders) wearing small green cloth armbands and holding warm glowing CLOSED glass-and-metal lanterns (STRICTLY NO torches!).
-- Foreground/lower-left back path slipping quietly down from a small palace side postern door: a single mysterious hooded figure [REI_ENCAPUZADO] in a plain coarse brown traveler cloak with a deep hood pulled low hiding his face (NO crown visible), walking stealthily down toward the village.`
+            refs: [`${P6}/p0-real.webp`, `${P6}/p2-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama cover illustration (FIRST reference image).
+Keep 99% of the FIRST reference image IDENTICAL (golden sunrise, plural crowd with lanterns, Mariana and Dona Rosa, closed gate, upright-spear guards).
+Make ONLY ONE tiny surgical fix to the hooded figure walking down the path in the lower-left foreground:
+- Instead of an empty black void inside the hood, subtly show the tip of his nose and warm brown beard in the warm shadow under the deep brown hood (matching King Richard's brown beard in the SECOND reference image), keeping his identity mysterious yet warm and friendly for 6-year-old children.`
         },
         {
             id: 'p1-real',
@@ -179,12 +179,35 @@ Progressive Stage 3 (Golden Arrow, Sealed Receipt & Empty Sheriff's Chair):
 - Center: [RAINHA] (golden crown, deep-blue and gold gown) raises one firm calm hand guaranteeing everyone's right to defense, while [CLARA_VERDE] (leaf-green tunic + vivid scarlet-red neckerchief from SECOND reference) steps forward firmly with a hand raised, calmly refuting his excuses. [REI] watches gravely.`
         },
         {
+            id: 'p8-antes',
+            destino: `${P6}/p8-antes.png`,
+            refs: [`${P6}/p8-real.webp`, `${P6}/p6-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, sunlit palace judgment hall, Lady Mariana, Queen Eleanor at the table, and plural crowd.
+Make ONLY these Stage 1 changes (before Richard steps down):
+1. Center-right: [REI] is STILL WEARING his golden royal crown and royal velvet green-and-gold robes (matching the SECOND reference image), looking grave and thoughtful.
+2. On the right: [XERIFE] lifts his chin smugly with a cunning grin and points an accusing finger toward [REI], trying to blame the King's signature!
+3. The plural crowd around them holds its breath in tense suspense (NOT clapping yet).`
+        },
+        {
             id: 'p8-real',
             destino: `${P6}/p8-real.png`,
             refs: [`${P6}/p6-real.webp`, `${P4}/p11-real.webp`, `${P5}/p8-real.webp`],
             prompt: `Same grand sunlit stone palace judgment hall filled with a joyful applauding plural crowd (full-bleed diorama, NO outer border).
 - Center-left: [REI_SEM_COROA] (bareheaded, NO crown on his head!) has just handed over the golden crown, which now sits upon the head of [RAINHA] (deep-blue and gold gown), as the entire plural hall cheers and claps in acclamation.
 - Center-right: bareheaded [REI_SEM_COROA] stands gravely and with quiet dignity right beside [XERIFE], whose jaw drops wide open in utter comical astonishment.`
+        },
+        {
+            id: 'p9-antes',
+            destino: `${P6}/p9-antes.png`,
+            refs: [`${P6}/p9-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, sunlit palace judgment hall, Queen Eleanor, bareheaded Richard, and plural crowd.
+Make ONLY these Stage 1 changes (the noisy argument BEFORE Grilo climbs onto the bench):
+1. The wooden bench in the foreground is EMPTY (nobody is standing on it yet!).
+2. [GRILO_VERDE] (11–12yo pardo boy in leaf-green tunic) is standing on the stone floor near Lady Mariana, looking concerned.
+3. Center-right: [BARAO] stomps his foot angrily and points a finger demanding punishment, while [ROSA] steps forward firmly as an equal pointing back at him in righteous confrontation!
+4. The plural crowd behind them is agitated in commotion, raising hands and protesting loudly.`
         },
         {
             id: 'p9-real',
@@ -203,6 +226,15 @@ Progressive Stage 3 (Golden Arrow, Sealed Receipt & Empty Sheriff's Chair):
 - Left-center: [RAINHA] (golden crown, deep-blue and gold gown) standing firm and calm, while [ROSA] (ochre headscarf, clean mended farm clothes) stands beside her at center pointing toward the wide empty fields below.
 - Center-back: bareheaded [REI_SEM_COROA] bowing his head respectfully in agreement.
 - Right foreground: [BARAO] (burgundy gold-trimmed coat, feathered noble cap) huffing angrily and gripping a packed leather travel suitcase, ready to storm off.`
+        },
+        {
+            id: 'p10-mala',
+            destino: `${P6}/p10-mala.png`,
+            refs: [`${P6}/p10-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, sunlit palace stone terrace, wide rolling empty fields, Queen Eleanor smiling calmly, Dona Rosa, and bareheaded Richard.
+Make ONLY this comic change on the right foreground:
+- [BARAO] has just dropped his heavy brown leather travel suitcase onto the stone floor ("pum!") and stands right beside it with his arms crossed tightly, red-faced, frowning grumpy and tight-lipped.`
         },
         {
             id: 'p10-stage-1',
@@ -256,6 +288,15 @@ Progressive Stage 3 (Baskets of Corn & Happy Chickens):
             prompt: `A single handcrafted 3D paper cut-out friendly warm-brown and cream farm hen standing cheerfully, centered on solid flat #FF00FF magenta background.`
         },
         {
+            id: 'p11-antes',
+            destino: `${P6}/p11-antes.png`,
+            refs: [`${P6}/p11-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, sunlit stone palace room, wooden worktables, Mestra Helena, Lady Mariana, Queen Eleanor, and applauding crowd.
+Make ONLY this Stage 1 change to [GRILO_VERDE] (11–12yo pardo boy in leaf-green tunic):
+- Instead of bending down looking at his boot, [GRILO_VERDE] is standing upright beside Lady Mariana, receiving his smaller brass-rimmed magnifying glass from Mestra Helena with wide shining eyes and an excited smile (before inspecting the flour speck on his boot!).`
+        },
+        {
             id: 'p11-real',
             destino: `${P6}/p11-real.png`,
             refs: [`${P5}/p6-real.webp`, `${P5}/p7-real.webp`, `${P4}/p11-real.webp`],
@@ -265,12 +306,25 @@ Progressive Stage 3 (Baskets of Corn & Happy Chickens):
 - Background: [RAINHA] and a plural crowd applauding warmly.`
         },
         {
+            id: 'p12-antes',
+            destino: `${P6}/p12-antes.png`,
+            refs: [`${P6}/p12-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, rolling green hills, river, and the three foreground characters ([JOAO], [TOME], [ROSA]) IDENTICAL.
+Make ONLY these Stage 1 changes to show the villages BEFORE the community effort:
+1. On the left: the community schoolhouse has its wooden doors closed and NO festive paper bunting flags yet.
+2. High on the dry green hilltop above the river: NO large common grain barn has been built yet (just open grass hilltop).
+3. Across the river: the wooden bridges are old weathered planks needing repair.`
+        },
+        {
             id: 'p12-real',
             destino: `${P6}/p12-real.png`,
-            refs: [`${P4}/p7-real.webp`, `${P5}/p7-real.webp`],
-            prompt: `Joyful sunlit wide-angle countryside panorama of connected medieval villages flourishing together in a cooperative community effort (full-bleed diorama, NO outer border).
-- Across the rolling green hills: an open-door village school with diverse happy children walking in, a cozy healing house with herb bundles, a clean stone water well with buckets of clear water near cottages, a sturdy large common grain barn high up on a dry hilltop far above the river, and newly repaired wooden plank bridges connecting Vila do Moinho and Vila do Rio.
-- Foreground overlooking the thriving villages: [TOME], VERY TALL BROAD-SHOULDERED HEFTY [JOAO], and [ROSA] smiling warmly together.`
+            refs: [`${P6}/p12-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME camera angle, foreground trio ([JOAO], [TOME], [ROSA]), river, cottages, water well on the left, healing house with herb bundles, and paper-craft style.
+Fix ONLY these TWO critical visual errors in the background landscape:
+1. Left village building (the SCHOOL): remove the church steeple and remove the Christian cross! Replace it with a cheerful open-door community schoolhouse with colorful paper bunting flags and a small wooden sign showing ONLY a simple picture icon of an open book (STRICTLY NO church steeple, NO cross, STRICTLY ZERO letters or text!).
+2. Common grain barn (CELEIRO): place the large sturdy wooden grain barn HIGH UP ON A DRY GREEN HILLTOP FAR ABOVE AND AWAY FROM THE RIVER (STRICTLY NO waterwheel on the barn, NOT touching the river!), while down below over the river shine the newly repaired sturdy wooden plank bridges connecting the villages.`
         },
         {
             id: 'p13-real',
@@ -316,13 +370,48 @@ Progressive Stage 3 (Crown Placed BELOW the Book of Laws):
 - Far right beside neat wooden restroom doors: [XERIFE] (purple outfit) holding a clean wooden bucket of clear water and a long wooden scrub brush, covered up to his nose in fluffy pure-white soap bubbles and making a comical grimace (STRICTLY ZERO graphic dirt, mud, or mess — ONLY clean water, brush, and fluffy white soap foam!).`
         },
         {
+            id: 'p14-acao-2',
+            destino: `${P6}/p14-acao-2.png`,
+            refs: [`${P6}/p14-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image) PIXEL-ALIGNED for animation Frame 2.
+Keep the EXACT SAME camera angle, stone arches, bunting flags, banquet table, and every character's exact position.
+Animate ONLY these subtle natural pose shifts:
+1. On the far right: [XERIFE] bends forward leaning down to scrub the stone floor vigorously with his wooden brush, fresh white soap foam rising around the bucket and a funny round white soap bubble resting right on the tip of his nose as he grimaces!
+2. Right-center: [REI_SEM_COROA] and [BARAO] shift their walking stride forward carrying the bread and juice trays toward the table.
+3. Musicians: [ROBIN_SEM_ARCO] lifts the golden horn slightly higher blowing cheerfully, [CAUA_COM_ALAUDE] moves his strumming hand across the lute strings, drummers raise their drumsticks, and seated guests raise their cups smiling.`
+        },
+        {
+            id: 'p14-acao-3',
+            destino: `${P6}/p14-acao-3.png`,
+            refs: [`${P6}/p14-real.webp`, `${P6}/p14-acao-2.webp`],
+            prompt: `Edit the FIRST reference image PIXEL-ALIGNED for animation Frame 3 (mid-motion complement to the SECOND reference image).
+Keep the EXACT SAME camera angle, stone arches, bunting flags, banquet table, and every character's exact position.
+Shift poses naturally to complete a lively 3-frame loop:
+1. [XERIFE] pulls the scrub brush back up toward his chest with soapy water splashing gently in the bucket and bubbles floating around his hat.
+2. [REI_SEM_COROA] and [BARAO] lean slightly in the opposite stride serving the guests.
+3. [ROBIN_SEM_ARCO] tilts the horn, [CAUA_COM_ALAUDE] strums down, drummers tap the opposite hand, and guests clap cheerfully.`
+        },
+        {
             id: 'p15-real',
             destino: `${P6}/p15-real.png`,
-            refs: [`${P5}/p7-real.webp`, `${P4}/p7-real.webp`, `${P5}/p6-real.webp`, `${P4}/p11-real.webp`],
-            prompt: `Grand golden-hour finale celebration in the wide-open sunlit palace courtyard with the wrought-iron palace gate standing completely open behind them (full-bleed diorama, NO outer border).
-- Center-left: [CAUA_COM_ALAUDE] strumming his recovered wooden lute and singing joyfully, leading a vibrant dancing circle (ciranda) of the plural community clapping and spinning together.
-- In the dancing circle: [ROBIN_SEM_ARCO] and [MARIANA_PANO_VERDE] smiling side by side before the open gate; 11–12yo [GRILO_VERDE] (leaf-green tunic, small magnifying glass peeking from his pocket) dancing beside his father [TOME]; VERY TALL BROAD-SHOULDERED HEFTY [JOAO] lifting happy children safely on his shoulders; [CLARA_VERDE] (scarlet neckerchief) and [MARTA_VERDE] leading the circle dance.
-- Right near the festive table: [ROSA] chatting happily with [MESTRA_HELENA] and [SEU_JUCA] playing his silver harmonica, while [RAINHA] stands right down on the courtyard cobblestones mingled among the villagers as an equal, clapping and singing along in the golden sunlight.`
+            refs: [`${P6}/p15-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image).
+Keep the EXACT SAME sunlit courtyard, wide-open palace gate, Cauã with lute, Robin, Mariana, Grilo with magnifying glass, Mestre Tomé, João Pequeno lifting a child, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca with harmonica, and Queen Eleanor on the cobblestones.
+Make ONLY these visual upgrades:
+1. Make the overhead paper bunting flags bright, festive, and colorful (leaf-green, golden-yellow, crimson-red, and sky-blue paper triangles).
+2. Replace the boy in the foreground dancing circle who looks like a mini-Robin Hood clone with a joyful village child wearing ordinary festive village clothes (ochre/blue/cream tunic, NO red-feathered Robin hat!).
+3. Show [RAINHA] clapping happily right alongside the villagers.`
+        },
+        {
+            id: 'p15-danca-2',
+            destino: `${P6}/p15-danca-2.png`,
+            refs: [`${P6}/p15-real.webp`],
+            prompt: `Edit the existing 16:9 handcrafted 3D paper cut-out diorama illustration (FIRST reference image) PIXEL-ALIGNED for animation Frame 2.
+Keep the EXACT SAME camera angle, sunlit courtyard, open palace gate, bunting flags, and character positions.
+Animate ONLY these joyful dancing motion shifts:
+1. The central ciranda dancing circle steps sideways in rhythm with arms raised and swinging together cheerfully.
+2. [CAUA_COM_ALAUDE] shifts his strumming hand and taps one foot; [SEU_JUCA] sways playing his harmonica; [JOAO] bounces the laughing child slightly higher on his shoulders.
+3. [RAINHA], [ROSA], and [MESTRA_HELENA] clap their hands together in the beat.`
         }
     ]
 };

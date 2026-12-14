@@ -171,3 +171,22 @@ Detalhamento dos 31 itens produzidos:
 1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
 2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano e sincronizar nos `<canvas>` de P14 e P15.
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
+
+---
+
+## Revisão do autor (`#107`–`#120`), revisão págs. 10–15 e reconstrução das animações (2026-12-14)
+
+- **Remoção total das animações antigas**: eliminados todos os 14 overlays SVG estáticos (`c-*`), classes `.rh6-fx-*` e toda síntese sonora robótica (`createOscillator`) de [`robin-hood/parte-6.html`](../../robin-hood/parte-6.html). Regra permanente registrada em `AGENTS.md` (§2.1), `docs/RECEITA-CLASSICO-VIVO.md` (§6.2 e §8), `docs/DIRETRIZES_ROBIN_HOOD.md` (§11.1) e `docs/EQUIPE-SWARM.md` (§3): **proibido usar sons robóticos/sintetizados em animações** — todo efeito sonoro animado deve usar áudio real CC0/domínio público em `<livro>/audio/efeitos/*.mp3`.
+- **Issues `#107`–`#120` resolvidas**:
+  - `#107` (P3): Rei Ricardo passa a ter barba visível sob o capuz e troca olhar cúmplice com Bastião, sem fumaça/vapor nos copos de água fria (`p3-real.webp`, `p3-stage-1..3.webp`).
+  - `#108`, `#111`, `#113`, `#114`, `#116`, `#117`, `#119`: ajustes de texto, falas, coerência narrativa e continuidade nas págs. 0–9.
+  - `#109` (P4): Rei Ricardo encapuzado com barba e manto limpo (`p4-real.webp`).
+  - `#110` (P5): sequência em 3 atos com portão fechado (`p5-antes.webp`) → queda do capuz (`p5-capuz.webp`) → portão aberto (`p5-real.webp`).
+  - `#115` (P8): Rei Ricardo coroado com o Xerife apontando antes da queda do queixo (`p8-antes.webp`).
+  - `#118` (P8): queixo do Xerife caindo com chapéu voando e faixa elástica calibrada (`p8-queixo.webp`, `RH6.P8`).
+  - `#120` (P9): banco vazio diante do confronto entre Barão e Dona Rosa antes do discurso do Grilo (`p9-antes.webp`).
+- **Revisão das páginas 10–15**: texto, diálogos e cenas revisados na mesma linha das págs. 0–9, com correções visuais em `p0-real.webp` (barba visível na sombra do capuz), `p10-mala.webp` (mala no chão, Barão de braços cruzados), `p11-antes.webp` (Grilo em pé recebendo a lupa), `p12-antes.webp` e `p12-real.webp` (escolinha com livro aberto sem cruz/igreja/texto; celeiro seco no morro longe do rio), `p14-acao-2.webp` / `p14-acao-3.webp` e `p15-real.webp` / `p15-danca-2.webp` (bandeirinhas vivas, criança distinta de Robin, Rainha batendo palmas).
+- **Animações `RH6` (`P3`..`P15`) + 19 efeitos reais CC0 (Freesound)**:
+  - Quadros alinhados Nano Banana 3, lupas ópticas em `<canvas>` (`P11`), transição do mutirão em `<canvas>` (`P12`), `narracaoEtapas` com 5 slots e hotspot dinâmico `LIVRO` (`P13`), festa e faxina em 3 quadros em `<canvas>` com bolhas de sabão e ondas de corneta (`P14`), e ciranda em 2 quadros em `<canvas>` com passarinhos de papel (`P15`).
+  - 19 MP3s reais em `robin-hood/audio/efeitos/` (Freesound IDs: `51163`, `574101`, `846424`, `763876`, `456816`, `752709`, `448474`, `188204`, `538697`, `517633`, `453906`, `434781`, `501243`, `424076`, `616088`, `204946`, `413201`, `481860`, `242719`).
+- **Gasto de arte nesta revisão**: 9 imagens no limite gratuito do Antigravity (US$ 0,00) + 11 imagens na API Batch autorizada (**US$ 0,3067**: Rodada 1 US$ 0,2304 + Rodada 2 US$ 0,0763, registradas em `docs/arte/gastos.csv`). Partes publicadas/rascunho: `parte-6.html` mantida como `rascunho: true`.
