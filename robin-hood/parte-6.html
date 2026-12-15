@@ -1156,17 +1156,20 @@
 
         /* ---- Pág. 4 (Cap. 75): o rei encapuzado sobe a colina no meio do povo ---- */
         const P4 = (() => {
-            // Caminho dos pés do rei no mundo (x, y dos pés, altura h do sprite: encolhe colina acima)
+            // Caminho dos pés do rei no mundo (x, y dos pés, altura h do sprite: aumenta no primeiro plano e encolhe colina acima)
             const CAMINHO = [
-                { x: 640, y: 900, h: 420 },
-                { x: 1900, y: 900, h: 390 },
-                { x: 2780, y: 730, h: 330 },
-                { x: 3580, y: 440, h: 240 }
+                { x: 710, y: 865, h: 580 },
+                { x: 1320, y: 950, h: 650 },
+                { x: 2070, y: 850, h: 610 },
+                { x: 2440, y: 790, h: 510 },
+                { x: 2860, y: 655, h: 395 },
+                { x: 3240, y: 530, h: 280 },
+                { x: 3560, y: 425, h: 195 }
             ];
             const ANDAR = { ai: [0, 1 / 3, 6], escutou: [1 / 3, 2 / 3, 7], chegou: [2 / 3, 1, 6] }; // [de, até, segundos]
             const palco = criarPalcoPano({
                 pag: 4,
-                inicio: { cx: 600, cy: 640, z: 1.5 },
+                inicio: { cx: 720, cy: 560, z: 1.3 },
                 panos: { pano: 'p4-pano.webp' },
                 quadros: {
                     andar: ['camadas/p4-rei-q1.webp', 'camadas/p4-rei-q2.webp', 'camadas/p4-rei-q3.webp', 'camadas/p4-rei-q4.webp'],
@@ -1182,18 +1185,18 @@
                 ],
                 passos: {
                     ai: { som: 'p1-passos-escada', legenda: '🥾 Ai, Ai! Pedrinhas na Bota', ocupado: 6.2,
-                        trilha: [{ t: 1, cx: 800, cy: 680, z: 1.5 }, { t: 6, cx: 1850, cy: 620, z: 1.6 }] },
+                        trilha: [{ t: 3, cx: 1320, cy: 600, z: 1.25 }, { t: 6, cx: 1950, cy: 540, z: 1.3 }] },
                     quentinho: { legenda: '🍞 Pão Quentinho e Pano Verde', ocupado: 2.6,
-                        trilha: [{ t: 2, cx: 1860, cy: 560, z: 1.5 }] },
+                        trilha: [{ t: 2, cx: 1960, cy: 530, z: 1.32 }] },
                     escutou: { som: 'p9-murmurio-salao', legenda: '👂 O Rei Escuta o Povo', ocupado: 7.2,
-                        trilha: [{ t: 4, cx: 2400, cy: 580, z: 1.6 }, { t: 7, cx: 2800, cy: 520, z: 1.6 }] },
+                        trilha: [{ t: 3.5, cx: 2420, cy: 520, z: 1.35 }, { t: 7, cx: 2860, cy: 480, z: 1.45 }] },
                     chegou: { legenda: '🚪 Diante do Portão Fechado', ocupado: 6.2,
-                        trilha: [{ t: 6, cx: 3550, cy: 400, z: 1.6 }] }
+                        trilha: [{ t: 3, cx: 3260, cy: 430, z: 1.55 }, { t: 6, cx: 3550, cy: 380, z: 1.6 }] }
                 },
                 cena: (ctx, v, st) => {
                     desenharPanoVista(ctx, st.panos.pano, v, 1);
                     // onde o rei está: o último passo de caminhada marcado manda
-                    let u = 0, andando = false;
+                    let u = st.marcas.quentinho !== undefined ? 1 / 3 : 0, andando = false;
                     ['ai', 'escutou', 'chegou'].forEach((id) => {
                         if (st.marcas[id] === undefined) return;
                         const [de, ate, dur] = ANDAR[id];
@@ -1206,7 +1209,7 @@
                     const recebendo = temPao && st.relogio - st.marcas.quentinho < 2.5;
                     const lista = recebendo ? st.quadros.recebe : (temPao ? st.quadros.pao : st.quadros.andar);
                     const im = andando ? quadroDoCiclo(lista, st.relogio, 6) : quadroDoCiclo(lista, 0);
-                    desenharSprite(ctx, im, v, p.x, p.y, p.h);
+                    desenharSprite(ctx, im, v, p.x, p.y, p.h, 1, recebendo);
                 }
             });
             return {
