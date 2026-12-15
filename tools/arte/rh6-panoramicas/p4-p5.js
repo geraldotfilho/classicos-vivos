@@ -1,0 +1,115 @@
+        /* ---- Pág. 4 (Cap. 75): o rei encapuzado sobe a colina no meio do povo ---- */
+        const P4 = (() => {
+            // Caminho dos pés do rei no mundo (x, y dos pés, altura h do sprite: encolhe colina acima)
+            const CAMINHO = [
+                { x: 420, y: 960, h: 430 },
+                { x: 1450, y: 800, h: 380 },
+                { x: 2400, y: 640, h: 320 },
+                { x: 3500, y: 470, h: 260 }
+            ];
+            const ANDAR = { ai: [0, 1 / 3, 6], escutou: [1 / 3, 2 / 3, 7], chegou: [2 / 3, 1, 6] }; // [de, até, segundos]
+            const palco = criarPalcoPano({
+                pag: 4,
+                inicio: { cx: 600, cy: 640, z: 1.5 },
+                panos: { pano: 'p4-pano.webp' },
+                quadros: {
+                    andar: ['camadas/p4-rei-q1.webp', 'camadas/p4-rei-q2.webp', 'camadas/p4-rei-q3.webp', 'camadas/p4-rei-q4.webp'],
+                    recebe: ['camadas/p4-rei-recebe.webp'],
+                    pao: ['camadas/p4-rei-pao-q1.webp', 'camadas/p4-rei-pao-q2.webp', 'camadas/p4-rei-pao-q3.webp', 'camadas/p4-rei-pao-q4.webp']
+                },
+                reserva: 'p4-real.webp',
+                legendaInicial: '🥾 Pão Quentinho e Pano Verde na Subida da Colina',
+                caixas: [
+                    { x: 2900, y: 0, w: 1228, h: 520 },   // COLINA (o alto, com o portão)
+                    { x: 250, y: 700, w: 1300, h: 324 },  // ESTRADA (o começo da subida)
+                    { x: 1430, y: 520, w: 320, h: 440 }   // PANO (Dona Nina com o cesto)
+                ],
+                passos: {
+                    ai: { som: 'p1-passos-escada', legenda: '🥾 Ai, Ai! Pedrinhas na Bota', ocupado: 6.2,
+                        trilha: [{ t: 1, cx: 700, cy: 700, z: 1.6 }, { t: 6, cx: 1450, cy: 640, z: 1.6 }] },
+                    quentinho: { legenda: '🍞 Pão Quentinho e Pano Verde', ocupado: 2.6,
+                        trilha: [{ t: 2, cx: 1500, cy: 600, z: 2 }] },
+                    escutou: { som: 'p9-murmurio-salao', legenda: '👂 O Rei Escuta o Povo', ocupado: 7.2,
+                        trilha: [{ t: 4, cx: 2270, cy: 560, z: 1.7 }, { t: 7, cx: 2560, cy: 520, z: 1.7 }] },
+                    chegou: { legenda: '🚪 Diante do Portão Fechado', ocupado: 6.2,
+                        trilha: [{ t: 6, cx: 3550, cy: 420, z: 1.6 }] }
+                },
+                cena: (ctx, v, st) => {
+                    desenharPanoVista(ctx, st.panos.pano, v, 1);
+                    // onde o rei está: o último passo de caminhada marcado manda
+                    let u = 0, andando = false;
+                    ['ai', 'escutou', 'chegou'].forEach((id) => {
+                        if (st.marcas[id] === undefined) return;
+                        const [de, ate, dur] = ANDAR[id];
+                        const f = limitar((st.relogio - st.marcas[id]) / dur, 0, 1);
+                        u = de + (ate - de) * f;
+                        andando = f > 0 && f < 1;
+                    });
+                    const p = pontoNoCaminho(CAMINHO, u);
+                    const temPao = st.marcas.quentinho !== undefined;
+                    const recebendo = temPao && st.relogio - st.marcas.quentinho < 2.5;
+                    const lista = recebendo ? st.quadros.recebe : (temPao ? st.quadros.pao : st.quadros.andar);
+                    const im = andando ? quadroDoCiclo(lista, st.relogio, 6) : quadroDoCiclo(lista, 0);
+                    desenharSprite(ctx, im, v, p.x, p.y, p.h);
+                }
+            });
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p4" class="rh6-btn-acao" data-rh6-acao="p4-passear">🥾 Subir a colina com o povo</button></div>`,
+                passear: () => palco.passear(['ai', 'quentinho', 'escutou', 'chegou']),
+                acao: palco.acao,
+                reiniciar: palco.reiniciar,
+                conectar: palco.conectar
+            };
+        })();
+
+        /* ---- Pág. 5 (Cap. 76): três panorâmicas travadas; cada uma aparece por círculos que crescem ---- */
+        const P5 = (() => {
+            const palco = criarPalcoPano({
+                pag: 5,
+                inicio: { cx: 650, cy: 420, z: 1.6 },
+                panos: { antes: 'p5-pano-antes.webp', capuz: 'p5-pano-capuz.webp', fim: 'p5-pano.webp' },
+                reserva: 'p5-real.webp',
+                legendaInicial: '🧱 Portão Fechado: O Encapuzado Sobe no Caixote',
+                caixas: [
+                    { x: 420, y: 80, w: 480, h: 480 },    // MURO (o Xerife no muro)
+                    { x: 1280, y: 330, w: 360, h: 560 },  // SILÊNCIO (o rei no caixote)
+                    { x: 2780, y: 560, w: 520, h: 440 }   // ABRAÇO
+                ],
+                passos: {
+                    puxou: { som: 'p5-susto-multidao', legenda: '👑 O Capuz Cai: É o Rei Ricardo!', ocupado: 6.2,
+                        trilha: [{ t: 2.5, cx: 1450, cy: 560, z: 1.6 }, { t: 4, cx: 1450, cy: 560, z: 1.6 }, { t: 6, cx: 900, cy: 450, z: 1.3 }] },
+                    rreeec: { som: 'p5-portao-ferro', legenda: '🚪 O Portão Se Abre por Dentro!', ocupado: 3.5,
+                        trilha: [{ t: 2, cx: 2270, cy: 520, z: 1.4 }] },
+                    tlim: { som: 'p3-chave-grade', legenda: '🫂 O Bando Verde Está Livre!', ocupado: 7.2,
+                        trilha: [{ t: 3, cx: 3750, cy: 600, z: 1.6 }, { t: 4, cx: 3750, cy: 600, z: 1.6 }, { t: 7, cx: 3000, cy: 600, z: 1.5 }] }
+                },
+                cena: (ctx, v, st) => {
+                    desenharPanoVista(ctx, st.panos.antes, v, 1);
+                    revelarPano(ctx, st.buffer(), st.panos.capuz, v, [
+                        { x: 1450, y: 600, r: 380, u: progresso(st, 'puxou', 2.0, 1.4) },
+                        { x: 650, y: 300, r: 300, u: progresso(st, 'puxou', 4.5, 1.2) }
+                    ]);
+                    revelarPano(ctx, st.buffer(), st.panos.fim, v, [
+                        { x: 2270, y: 520, r: 600, u: progresso(st, 'rreeec', 1.5, 1.8) },
+                        { x: 3750, y: 650, r: 450, u: progresso(st, 'tlim', 3.0, 1.4) },
+                        { x: 3000, y: 700, r: 500, u: progresso(st, 'tlim', 5.0, 1.4) }
+                    ]);
+                }
+            });
+            const ordem = [['puxou'], ['rreeec', 'tlim']];
+            let proximo = 0;
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p5" class="rh6-btn-acao" data-rh6-acao="p5-avancar">👑 Tirar o capuz e abrir o portão</button></div>`,
+                avancar: () => {
+                    if (proximo >= ordem.length) { palco.reiniciar(); proximo = 0; return; }
+                    palco.passear(ordem[proximo]);
+                    proximo += 1;
+                },
+                acao: palco.acao,
+                reiniciar: () => { proximo = 0; palco.reiniciar(); },
+                conectar: palco.conectar
+            };
+        })();
+

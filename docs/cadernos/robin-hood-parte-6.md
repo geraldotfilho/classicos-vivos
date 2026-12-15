@@ -168,6 +168,7 @@ Detalhamento dos 31 itens produzidos:
 
 ## 5. Próximos passos
 
+0. **Panorâmicas animadas (próxima coisa a fazer, 2026-12-15)**: executar [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) (Caps. 72, 85–86, 75–76 e 83; código pronto em `tools/arte/rh6-panoramicas/`, 36 pedidos de arte em `tools/arte/robin-hood-parte-6-panoramicas.mjs`).
 1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
 2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano e sincronizar nos `<canvas>` de P14 e P15.
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).

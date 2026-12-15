@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-14: Robin Hood Parte 6 ilustrada e animada em rascunho — 31/31 WebPs Nano Banana 3)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: próximo passo = plano executivo das panorâmicas animadas da Parte 6 de Robin Hood)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,11 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-15 (Robin Hood Parte 6: plano executivo das panorâmicas animadas, Claude)**:
+  - A pedido do humano, o Claude escolheu as melhores ideias do estudo de animações da Parte 6 e escreveu um plano que um agente mais simples executa sem decidir desenho: [`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md). Seleção: Cap. 72 (pág. 1, custo zero, reaproveita a panorâmica da Parte 5), a Grande Festa dos Caps. 85–86 (págs. 14–15), a subida e o portão dos Caps. 75–76 (págs. 4–5) e as aldeias do Cap. 83 (pág. 12). Fora: Cap. 84 e as demais páginas.
+  - Já estão no repositório, prontos e testados no Node (sem navegador): os 36 pedidos de arte com prompts completos (`tools/arte/robin-hood-parte-6-panoramicas.mjs`, ≈ US$ 0,68 em Batch), o motor de câmera e os palcos (`tools/arte/rh6-panoramicas/`), o script que cola o código no livro etapa por etapa (`aplicar.py`, que se recusa a mexer no texto), o simulador de todos os passos (`simular.mjs`), as capturas de QA (`capturas.mjs`) e as ferramentas de calibração e recorte. **Nada foi gerado nem aplicado ao livro. Gasto: US$ 0,00.**
+  - 🛑 **Próximo passo**: executar o plano no Claude Code do humano, a partir do Passo 1 (Cap. 72, sem gastar). No Passo 2 o executor **para** e mostra a imagem-base da festa ao humano antes de gerar o resto. API só com autorização no prompt; teto do plano US$ 1,50.
 
 - **2026-12-15 (Robin Hood Parte 6: refino literário autônomo do texto, Claude)**:
   - A pedido do humano, o `@revisor-literario` escolheu sozinho entre as 49 sugestões (S1–S49) e aplicou o refino direto em [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) (`rascunho: true`), sem mudar enredo, arcos, imagens, animações, atividades nem o hino. Detalhes do que entrou e do que ficou de fora em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) (última seção). `sw.js` regenerado. **Gasto: US$ 0,00.**
@@ -128,6 +133,8 @@
 - **Gasto da API em outubro**: ~US$ 5,12 (≈ R$ 28) até 2026-10-26, mais o desta fila (centavos de dólar: o gargalo é o limite de pedidos por dia, não o dinheiro; ver `docs/narracao/gastos.csv`).
 
 ## 2. Próximas sessões (escolha do humano)
+
+> **2026-12-15 — próxima coisa a fazer: as panorâmicas animadas da Parte 6 de Robin Hood**. Siga [`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) passo a passo (Passo 1 sem custo; parada obrigatória para o humano aprovar a imagem-base da festa; ≈ US$ 0,68, teto US$ 1,50). Frase para colar no Claude Code: *"Leia docs/PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md e execute a partir do Passo 1; autorizo a API do Gemini (Batch) até US$ 1,50 para este plano."*
 
 > **2026-11-27 — Robin Hood, Partes 1 e 2 publicadas na prateleira principal e 100% narradas em português (`partes: [1, 2]` em `robin-hood/audio/vozes.js`)**: Parte 2 (*A Flecha de Ouro e o Resgate na Torre*, Capa + 13 caps., com a flechada cinematográfica interativa no Cap. 16 e estreia orgânica de **Clara Escarlate**) publicada na estante principal (`0f794fb`), animações de P1 e P2 elevadas ao novo padrão pelo `@diretor-animacao` (incluindo os passarinhos articulados na Capa da P1). Narração em português das **Partes 1 e 2** produzida pelo `@produtor-narracao` com o elenco oficial escolhido pelo humano (`@diretor-vozes`): **26/26 páginas + 68/68 palavras-chave + 34/34 falas de atividades**, conferidas no Whisper GPU local e **0/26 rajadas de ruído** (**gasto total de áudio: US$ 0,3322** + US$ 0,0202 das amostras; arte Batch P2: US$ 0,6901). 🛑 Pontos de escuta: [`narracao/qa-robin-hood-parte-1.md`](narracao/qa-robin-hood-parte-1.md) e [`narracao/qa-robin-hood-parte-2.md`](narracao/qa-robin-hood-parte-2.md). Próxima frente: **Robin Hood — Parte 3** (*O Açougueiro e a Cozinha do Castelo*).
 
