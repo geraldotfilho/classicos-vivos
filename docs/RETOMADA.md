@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: Robin Hood Parte 6 completa em rascunho com TODAS as panorâmicas animadas + hino *Quem Divide, Multiplica* com slides da saga — pronta para leitura em família!)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: Robin Hood — coleção completa! Parte 6 narrada em PT-BR e publicada na estante principal!)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,12 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-15 (noite — publicação final da Robin Hood Parte 6 na estante principal, Antigravity)**:
+  - **Ajuste de perspectiva na Pág. 4 (Cap. 75)**: calibrado o trajeto, a escala do rei (crescendo no primeiro plano até `h = 650`, proporcional a Dona Nina em `h = 610` com espelhamento ao receber o pão, e encolhendo colina acima até `h = 195` diante do portão) e o zoom da câmera em `robin-hood/parte-6.html` e `tools/arte/rh6-panoramicas/p4-p5.js` (commit `4da58a5`).
+  - **Narração PT-BR completa** (`gemini-3.8-flash-tts` Flex, API autorizada): roteiro de diálogos validado com 71 falas de personagem (`robin-hood/audio/narracao/parte-6/roteiro.json`, reaproveitando todo o elenco fixo da P1–P5), **16/16 páginas inteiras**, **35/35 palavras-chave novas**, **44/44 falas de atividade**, `minutagem.json` palavra a palavra (**98%–100% ouvidas**, **16/16 fins inteiros**, `páginas para ouvir: nenhuma`). **Gasto de narração**: **~US$ 0,26** (`US$ 0,2589`, registrado em `docs/narracao/gastos.csv`).
+  - **Estante e offline**: removido `rascunho: true` de `robin-hood/parte-6.html`, liberada capa fixa da Parte 6 em `index.html` (`Partes 1 a 6 · Disponíveis`), ponte da Parte 5 → Parte 6 em `robin-hood/parte-5.html`, descrição em `sobre.html` e `assets/js/i18n-site.js` (pt/en/fr/es), removida de `assets/js/acervo.js`, `robin-hood/audio/vozes.js` atualizado (`partes: [1,2,3,4,5,6]`, `minutagem: [2,3,4,5,6]`) e pacote offline `rh-6` gerado pelo `npm run build` (`sw.js`, `offline-manager.js`).
+  - 🛑 **Próximos passos**: coleção *Robin Hood* (Partes 1 a 6) 100% publicada em português na estante! Próxima obra na fila: ***Viagem ao Centro da Terra*** (Júlio Verne) ou traduções en/fr/es das partes de *Robin Hood*.
 
 - **2026-12-15 (Robin Hood Parte 6: panorâmicas 100% concluídas + hino *Quem Divide, Multiplica* integrado com slides da saga, Antigravity)**:
   - **Panorâmicas animadas — TODOS os 5 passos concluídos (`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`)**: ✅ Págs. 1 (Cap. 72), 4–5 (Caps. 75–76), 12 (Cap. 83) e 14–15 (Caps. 85–86) 100% calibradas, validadas no Playwright (paisagem, retrato e movimento reduzido, **0 erros no console**) e entregues em `robin-hood/parte-6.html` (`rascunho: true`, zero mudança em `texto`), com correção do `source-in` em panorâmicas 2 pedaços em `motor.js`. Gasto total de arte das panorâmicas: **US$ 1,6992** (`docs/arte/gastos.csv`).

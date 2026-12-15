@@ -1,0 +1,1429 @@
+{
+  "p2": {
+    "arquivo": "p2.mp3",
+    "hash": "f8dc481cf7",
+    "frases": [
+      {
+        "id": "p2-s0",
+        "ini": 0,
+        "fim": 6.05
+      },
+      {
+        "id": "p2-s1",
+        "ini": 6.05,
+        "fim": 9.33
+      },
+      {
+        "id": "p2-s2",
+        "ini": 9.33,
+        "fim": 21.78
+      },
+      {
+        "id": "p2-s3",
+        "ini": 21.78,
+        "fim": 27.85
+      },
+      {
+        "id": "p2-s4",
+        "ini": 27.85,
+        "fim": 36
+      },
+      {
+        "id": "p2-s5",
+        "ini": 36,
+        "fim": 42.69
+      },
+      {
+        "id": "p2-s6",
+        "ini": 42.69,
+        "fim": 49.91
+      },
+      {
+        "id": "p2-s7",
+        "ini": 49.91,
+        "fim": 57.77
+      },
+      {
+        "id": "p2-s8",
+        "ini": 57.77,
+        "fim": 61.78
+      },
+      {
+        "id": "p2-s9",
+        "ini": 61.78,
+        "fim": 68.59
+      },
+      {
+        "id": "p2-s10",
+        "ini": 68.59,
+        "fim": 76.19
+      },
+      {
+        "id": "p2-s11",
+        "ini": 76.19,
+        "fim": 83.72
+      },
+      {
+        "id": "p2-s12",
+        "ini": 83.72,
+        "fim": 85.14
+      },
+      {
+        "id": "p2-s13",
+        "ini": 85.14,
+        "fim": 92.31
+      }
+    ]
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "elenco": {
+    "NARRADORA": {
+      "voz": "pt-br-storyteller-9",
+      "estilo": "warm, gentle storyteller reading aloud to young children; calm, clear pace; expressive but not theatrical"
+    },
+    "ROBIN": {
+      "voz": "pt-br-storyteller-6",
+      "estilo": "brave, cheerful young archer speaking up with spirit and warmth; clear, lively and confident, never aggressive"
+    },
+    "MARIANA": {
+      "voz": "pt-br-tutor-11",
+      "estilo": "clever, warm and confident young woman of the forest, calm mentor voice, encouraging and alert"
+    },
+    "JOAO_PEQUENO": {
+      "voz": "pt-br-podcaster-3",
+      "estilo": "big, hearty gentle giant with a booming, warm voice and an easy laugh, friendly and jovial"
+    },
+    "GRILO": {
+      "voz": "pt-br-techagent-4",
+      "estilo": "lively, curious young boy speaking with excitement and affection, playful and bright"
+    },
+    "MESTRE_TOME": {
+      "voz": "pt-br-assistant-2",
+      "estilo": "gentle, honest older village miller, humble and calm, speaking with quiet dignity and love for his son"
+    },
+    "CLARA": {
+      "voz": "pt-br-csagent-12",
+      "estilo": "bright, spirited, creative young craftswoman, cheerful and clever with a playful sparkle"
+    },
+    "XERIFE": {
+      "voz": "pt-br-advisor-6",
+      "estilo": "pompous, grumpy, self-important medieval sheriff barking orders, comic villain, blustery and theatrical, never truly scary"
+    },
+    "REI_RICARDO": {
+      "voz": "pt-br-podcaster-1",
+      "estilo": "jolly, pampered, well-meaning but oblivious king clapping his hands cheerfully, grand and breezy"
+    },
+    "VIZINHOS": {
+      "voz": "pt-br-csagent-8",
+      "estilo": "villagers whispering in agreement together, lively and supportive"
+    },
+    "GUARDA_PRACA": {
+      "voz": "pt-br-tutor-7",
+      "estilo": "alert castle guard shouting an alarm in the square, startled and urgent"
+    },
+    "VIZINHA_FEIRANTE": {
+      "voz": "pt-br-tutor-5",
+      "estilo": "kind older market neighbor whispering worriedly about what she saw, warm and helpful"
+    },
+    "GUARDA_TORRE": {
+      "voz": "pt-br-training-1",
+      "estilo": "sleepy guard letting out a comical sneeze in his sleep"
+    },
+    "VOVO": {
+      "voz": "pt-br-training-11",
+      "estilo": "sweet, playful grandmother chuckling warmly as she peeks at a pile of blankets"
+    },
+    "MENININHO": {
+      "voz": "pt-br-training-7",
+      "estilo": "excited little boy shouting joyfully while pretending to be a hero"
+    },
+    "VIZINHO_VARANDA": {
+      "voz": "pt-br-csagent-9",
+      "estilo": "proud, grateful villager chatting warmly from the porch, cheerful and appreciative"
+    },
+    "JUIZ": {
+      "voz": "pt-br-podcaster-9",
+      "estilo": "cheerful tournament judge proudly announcing the winner after a drum roll, resonant and festive"
+    },
+    "PALAVRAS": {
+      "estilo": "literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
+    },
+    "BENTO": {
+      "voz": "pt-br-csagent-10",
+      "estilo": "cheerful, warm-hearted neighborhood butcher with a big laugh, generous and friendly, speaking with simple country warmth"
+    },
+    "MARTA": {
+      "voz": "pt-br-training-3",
+      "estilo": "strong, determined and warm head cook in her fifties, calm and confident, firm but kind, with a quiet sense of humor"
+    },
+    "FERREIRA": {
+      "voz": "pt-br-advisor-3",
+      "estilo": "strong, good-natured woman blacksmith laughing after a fair match, sporting and generous, clear and hearty"
+    },
+    "CAUA": {
+      "voz": "pt-br-advisor-10",
+      "estilo": "warm, gentle, heartfelt young Brazilian folk singer speaking sincerely with quiet hope and alertness; clear, melodic, approachable tone"
+    },
+    "BARAO": {
+      "voz": "pt-br-advisor-9",
+      "estilo": "arrogant, stingy wealthy baron speaking sharply with pompous pride or fake pitiful whining when scared, comic villain, never scary"
+    },
+    "RAINHA": {
+      "voz": "pt-br-concierge-5",
+      "estilo": "intelligent, dignified and curious queen speaking with grace, poise and sharp observation"
+    },
+    "DONA_ROSA": {
+      "voz": "pt-br-advisor-1",
+      "estilo": "warm, dignified, hardworking village farmer woman speaking with quiet courage, honesty and heartfelt gratitude"
+    },
+    "PREGOEIRO": {
+      "voz": "pt-br-storyteller-8",
+      "estilo": "pompous royal town crier proclaiming a sheriff's notice loudly in the town square, theatrical and comic"
+    },
+    "FEIRANTE": {
+      "voz": "pt-br-assistant-5",
+      "estilo": "amused market woman laughing in disbelief while teasing the town crier, cheerful and lively"
+    },
+    "RAPAZ": {
+      "voz": "pt-br-commercial-6",
+      "estilo": "cheerful young villager laughing and joking in the square, playful and bright"
+    },
+    "DONA_NINA": {
+      "voz": "pt-br-training-8",
+      "estilo": "warm, gentle yet firm village mother in her fifties speaking quietly and honestly with love to her son"
+    },
+    "DAVI": {
+      "voz": "pt-br-tutor-2",
+      "estilo": "young castle gate guard speaking defensively at first, flustered and earnest"
+    },
+    "MESTRA_HELENA": {
+      "voz": "pt-br-storyteller-7",
+      "estilo": "dignified, crisp and trustworthy older goldsmith in her sixties, clear and assured"
+    },
+    "GUARDAS_FITA": {
+      "voz": "pt-br-advisor-11",
+      "estilo": "sheepish, good-natured young guards chuckling awkwardly and speaking earnestly to make amends"
+    },
+    "SEU_JUCA": {
+      "voz": "pt-br-concierge-3",
+      "estilo": "cheerful, resonant older basket-weaver with a warm chuckle and calm courage"
+    },
+    "BASTIAO": {
+      "voz": "pt-br-concierge-9",
+      "estilo": "friendly, warm-hearted prison guard sharing lively news cheerfully"
+    },
+    "DONA_CELESTE": {
+      "voz": "pt-br-storyteller-1",
+      "estilo": "firm, sharp-witted head palace cook in her sixties, calm, confident and quietly amused"
+    },
+    "TAINA": {
+      "voz": "pt-br-storyteller-3",
+      "estilo": "serious, fair-minded young Indigenous guard speaking clearly and respectfully with quiet conviction"
+    },
+    "MAE_PRACA": {
+      "voz": "pt-br-assistant-6",
+      "estilo": "warm, loving mother in the town square speaking gently and firmly to a young guard"
+    }
+  },
+  "qa": "whisper-large-v3-turbo (local)",
+  "p0": {
+    "arquivo": "p0.mp3",
+    "hash": "117fbe03ee",
+    "frases": [
+      {
+        "id": "p0-s0",
+        "ini": 0,
+        "fim": 6.79
+      },
+      {
+        "id": "p0-s1",
+        "ini": 6.79,
+        "fim": 15.56
+      },
+      {
+        "id": "p0-s2",
+        "ini": 15.56,
+        "fim": 21.93
+      },
+      {
+        "id": "p0-s3",
+        "ini": 21.93,
+        "fim": 27.98
+      },
+      {
+        "id": "p0-s4",
+        "ini": 27.98,
+        "fim": 30.49
+      },
+      {
+        "id": "p0-s5",
+        "ini": 30.49,
+        "fim": 37.76
+      },
+      {
+        "id": "p0-s6",
+        "ini": 37.76,
+        "fim": 41.38
+      },
+      {
+        "id": "p0-s7",
+        "ini": 41.38,
+        "fim": 45.28
+      },
+      {
+        "id": "p0-s8",
+        "ini": 45.28,
+        "fim": 51.88
+      },
+      {
+        "id": "p0-s9",
+        "ini": 51.88,
+        "fim": 59.75
+      },
+      {
+        "id": "p0-s10",
+        "ini": 59.75,
+        "fim": 63.58
+      }
+    ]
+  },
+  "p1": {
+    "arquivo": "p1.mp3",
+    "hash": "7aff0e3381",
+    "frases": [
+      {
+        "id": "p1-s0",
+        "ini": 0,
+        "fim": 5.57
+      },
+      {
+        "id": "p1-s1",
+        "ini": 5.57,
+        "fim": 10.96
+      },
+      {
+        "id": "p1-s2",
+        "ini": 10.96,
+        "fim": 16.48
+      },
+      {
+        "id": "p1-s3",
+        "ini": 16.48,
+        "fim": 23.56
+      },
+      {
+        "id": "p1-s4",
+        "ini": 23.56,
+        "fim": 25.09
+      },
+      {
+        "id": "p1-s5",
+        "ini": 25.09,
+        "fim": 34.37
+      },
+      {
+        "id": "p1-s6",
+        "ini": 34.37,
+        "fim": 41.84
+      },
+      {
+        "id": "p1-s7",
+        "ini": 41.84,
+        "fim": 44.06
+      },
+      {
+        "id": "p1-s8",
+        "ini": 44.06,
+        "fim": 49.71
+      },
+      {
+        "id": "p1-s9",
+        "ini": 49.71,
+        "fim": 56.1
+      },
+      {
+        "id": "p1-s10",
+        "ini": 56.1,
+        "fim": 60.18
+      },
+      {
+        "id": "p1-s11",
+        "ini": 60.18,
+        "fim": 67.35
+      },
+      {
+        "id": "p1-s12",
+        "ini": 67.35,
+        "fim": 69.73
+      },
+      {
+        "id": "p1-s13",
+        "ini": 69.73,
+        "fim": 74.56
+      },
+      {
+        "id": "p1-s14",
+        "ini": 74.56,
+        "fim": 81.42
+      },
+      {
+        "id": "p1-s15",
+        "ini": 81.42,
+        "fim": 83.32
+      },
+      {
+        "id": "p1-s16",
+        "ini": 83.32,
+        "fim": 86.93
+      },
+      {
+        "id": "p1-s17",
+        "ini": 86.93,
+        "fim": 94.34
+      }
+    ]
+  },
+  "p3": {
+    "arquivo": "p3.mp3",
+    "hash": "e0b755f87c",
+    "frases": [
+      {
+        "id": "p3-s0",
+        "ini": 0,
+        "fim": 7.77
+      },
+      {
+        "id": "p3-s1",
+        "ini": 7.77,
+        "fim": 13.58
+      },
+      {
+        "id": "p3-s2",
+        "ini": 13.58,
+        "fim": 17.9
+      },
+      {
+        "id": "p3-s3",
+        "ini": 17.9,
+        "fim": 26.47
+      },
+      {
+        "id": "p3-s4",
+        "ini": 26.47,
+        "fim": 31.98
+      },
+      {
+        "id": "p3-s5",
+        "ini": 31.98,
+        "fim": 36.81
+      },
+      {
+        "id": "p3-s6",
+        "ini": 36.81,
+        "fim": 44.86
+      },
+      {
+        "id": "p3-s7",
+        "ini": 44.86,
+        "fim": 49.02
+      },
+      {
+        "id": "p3-s8",
+        "ini": 49.02,
+        "fim": 55.51
+      },
+      {
+        "id": "p3-s9",
+        "ini": 55.51,
+        "fim": 65.87
+      },
+      {
+        "id": "p3-s10",
+        "ini": 65.87,
+        "fim": 74.49
+      },
+      {
+        "id": "p3-s11",
+        "ini": 74.49,
+        "fim": 85.06
+      },
+      {
+        "id": "p3-s12",
+        "ini": 85.06,
+        "fim": 89.85
+      },
+      {
+        "id": "p3-s13",
+        "ini": 89.85,
+        "fim": 94.02
+      },
+      {
+        "id": "p3-s14",
+        "ini": 94.02,
+        "fim": 96.99
+      },
+      {
+        "id": "p3-s15",
+        "ini": 96.99,
+        "fim": 100.86
+      }
+    ]
+  },
+  "p4": {
+    "arquivo": "p4.mp3",
+    "hash": "c882dab52e",
+    "frases": [
+      {
+        "id": "p4-s0",
+        "ini": 0,
+        "fim": 6.82
+      },
+      {
+        "id": "p4-s1",
+        "ini": 6.82,
+        "fim": 12.34
+      },
+      {
+        "id": "p4-s2",
+        "ini": 12.34,
+        "fim": 18.53
+      },
+      {
+        "id": "p4-s3",
+        "ini": 18.53,
+        "fim": 28.07
+      },
+      {
+        "id": "p4-s4",
+        "ini": 28.07,
+        "fim": 33.6
+      },
+      {
+        "id": "p4-s5",
+        "ini": 33.6,
+        "fim": 38.86
+      },
+      {
+        "id": "p4-s6",
+        "ini": 38.86,
+        "fim": 47.93
+      },
+      {
+        "id": "p4-s7",
+        "ini": 47.93,
+        "fim": 53.86
+      },
+      {
+        "id": "p4-s8",
+        "ini": 53.86,
+        "fim": 58.47
+      },
+      {
+        "id": "p4-s9",
+        "ini": 58.47,
+        "fim": 62.82
+      },
+      {
+        "id": "p4-s10",
+        "ini": 62.82,
+        "fim": 69.18
+      },
+      {
+        "id": "p4-s11",
+        "ini": 69.18,
+        "fim": 71.13
+      },
+      {
+        "id": "p4-s12",
+        "ini": 71.13,
+        "fim": 75.33
+      },
+      {
+        "id": "p4-s13",
+        "ini": 75.33,
+        "fim": 82.37
+      },
+      {
+        "id": "p4-s14",
+        "ini": 82.37,
+        "fim": 89.29
+      }
+    ]
+  },
+  "p5": {
+    "arquivo": "p5.mp3",
+    "hash": "643159d647",
+    "frases": [
+      {
+        "id": "p5-s0",
+        "ini": 0,
+        "fim": 5.14
+      },
+      {
+        "id": "p5-s1",
+        "ini": 5.14,
+        "fim": 13.28
+      },
+      {
+        "id": "p5-s2",
+        "ini": 13.28,
+        "fim": 15.64
+      },
+      {
+        "id": "p5-s3",
+        "ini": 15.64,
+        "fim": 20.08
+      },
+      {
+        "id": "p5-s4",
+        "ini": 20.08,
+        "fim": 24.21
+      },
+      {
+        "id": "p5-s5",
+        "ini": 24.21,
+        "fim": 31.03
+      },
+      {
+        "id": "p5-s6",
+        "ini": 31.03,
+        "fim": 36.33
+      },
+      {
+        "id": "p5-s7",
+        "ini": 36.33,
+        "fim": 43.74
+      },
+      {
+        "id": "p5-s8",
+        "ini": 43.74,
+        "fim": 48.27
+      },
+      {
+        "id": "p5-s9",
+        "ini": 48.27,
+        "fim": 55.47
+      },
+      {
+        "id": "p5-s10",
+        "ini": 55.47,
+        "fim": 64.09
+      },
+      {
+        "id": "p5-s11",
+        "ini": 64.09,
+        "fim": 69.6
+      },
+      {
+        "id": "p5-s12",
+        "ini": 69.6,
+        "fim": 75.58
+      },
+      {
+        "id": "p5-s13",
+        "ini": 75.58,
+        "fim": 81.29
+      },
+      {
+        "id": "p5-s14",
+        "ini": 81.29,
+        "fim": 86.1
+      },
+      {
+        "id": "p5-s15",
+        "ini": 86.1,
+        "fim": 94.8
+      }
+    ]
+  },
+  "p6": {
+    "arquivo": "p6.mp3",
+    "hash": "7115bc8dac",
+    "frases": [
+      {
+        "id": "p6-s0",
+        "ini": 0,
+        "fim": 6.9
+      },
+      {
+        "id": "p6-s1",
+        "ini": 6.9,
+        "fim": 10.47
+      },
+      {
+        "id": "p6-s2",
+        "ini": 10.47,
+        "fim": 14.92
+      },
+      {
+        "id": "p6-s3",
+        "ini": 14.92,
+        "fim": 18.93
+      },
+      {
+        "id": "p6-s4",
+        "ini": 18.93,
+        "fim": 25.03
+      },
+      {
+        "id": "p6-s5",
+        "ini": 25.03,
+        "fim": 27.58
+      },
+      {
+        "id": "p6-s6",
+        "ini": 27.58,
+        "fim": 33.03
+      },
+      {
+        "id": "p6-s7",
+        "ini": 33.03,
+        "fim": 39.45
+      },
+      {
+        "id": "p6-s8",
+        "ini": 39.45,
+        "fim": 48.93
+      },
+      {
+        "id": "p6-s9",
+        "ini": 48.93,
+        "fim": 55.61
+      },
+      {
+        "id": "p6-s10",
+        "ini": 55.61,
+        "fim": 62.16
+      },
+      {
+        "id": "p6-s11",
+        "ini": 62.16,
+        "fim": 71.89
+      },
+      {
+        "id": "p6-s12",
+        "ini": 71.89,
+        "fim": 78.39
+      },
+      {
+        "id": "p6-s13",
+        "ini": 78.39,
+        "fim": 83.1
+      },
+      {
+        "id": "p6-s14",
+        "ini": 83.1,
+        "fim": 89.16
+      }
+    ]
+  },
+  "p7": {
+    "arquivo": "p7.mp3",
+    "hash": "73d33e00cd",
+    "frases": [
+      {
+        "id": "p7-s0",
+        "ini": 0,
+        "fim": 6.34
+      },
+      {
+        "id": "p7-s1",
+        "ini": 6.34,
+        "fim": 10.94
+      },
+      {
+        "id": "p7-s2",
+        "ini": 10.94,
+        "fim": 15.26
+      },
+      {
+        "id": "p7-s3",
+        "ini": 15.26,
+        "fim": 18.24
+      },
+      {
+        "id": "p7-s4",
+        "ini": 18.24,
+        "fim": 25.03
+      },
+      {
+        "id": "p7-s5",
+        "ini": 25.03,
+        "fim": 30.87
+      },
+      {
+        "id": "p7-s6",
+        "ini": 30.87,
+        "fim": 43.9
+      },
+      {
+        "id": "p7-s7",
+        "ini": 43.9,
+        "fim": 48.13
+      },
+      {
+        "id": "p7-s8",
+        "ini": 48.13,
+        "fim": 55.4
+      },
+      {
+        "id": "p7-s9",
+        "ini": 55.4,
+        "fim": 60.25
+      },
+      {
+        "id": "p7-s10",
+        "ini": 60.25,
+        "fim": 64.88
+      },
+      {
+        "id": "p7-s11",
+        "ini": 64.88,
+        "fim": 72.57
+      },
+      {
+        "id": "p7-s12",
+        "ini": 72.57,
+        "fim": 76.12
+      },
+      {
+        "id": "p7-s13",
+        "ini": 76.12,
+        "fim": 89.25
+      },
+      {
+        "id": "p7-s14",
+        "ini": 89.25,
+        "fim": 97.81
+      },
+      {
+        "id": "p7-s15",
+        "ini": 97.81,
+        "fim": 109.44
+      }
+    ]
+  },
+  "p8": {
+    "arquivo": "p8.mp3",
+    "hash": "5ad976d737",
+    "frases": [
+      {
+        "id": "p8-s0",
+        "ini": 0,
+        "fim": 7.17
+      },
+      {
+        "id": "p8-s1",
+        "ini": 7.17,
+        "fim": 17.46
+      },
+      {
+        "id": "p8-s2",
+        "ini": 17.46,
+        "fim": 18.65
+      },
+      {
+        "id": "p8-s3",
+        "ini": 18.65,
+        "fim": 22.02
+      },
+      {
+        "id": "p8-s4",
+        "ini": 22.02,
+        "fim": 27.13
+      },
+      {
+        "id": "p8-s5",
+        "ini": 27.13,
+        "fim": 33.32
+      },
+      {
+        "id": "p8-s6",
+        "ini": 33.32,
+        "fim": 40.92
+      },
+      {
+        "id": "p8-s7",
+        "ini": 40.92,
+        "fim": 49.05
+      },
+      {
+        "id": "p8-s8",
+        "ini": 49.05,
+        "fim": 54.36
+      },
+      {
+        "id": "p8-s9",
+        "ini": 54.36,
+        "fim": 56.64
+      },
+      {
+        "id": "p8-s10",
+        "ini": 56.64,
+        "fim": 69.51
+      },
+      {
+        "id": "p8-s11",
+        "ini": 69.51,
+        "fim": 75.83
+      },
+      {
+        "id": "p8-s12",
+        "ini": 75.83,
+        "fim": 87.12
+      },
+      {
+        "id": "p8-s13",
+        "ini": 87.12,
+        "fim": 91.81
+      },
+      {
+        "id": "p8-s14",
+        "ini": 91.81,
+        "fim": 94.71
+      }
+    ]
+  },
+  "p9": {
+    "arquivo": "p9.mp3",
+    "hash": "d51dc0eeaa",
+    "frases": [
+      {
+        "id": "p9-s0",
+        "ini": 0,
+        "fim": 5.67
+      },
+      {
+        "id": "p9-s1",
+        "ini": 5.67,
+        "fim": 15.59
+      },
+      {
+        "id": "p9-s2",
+        "ini": 15.59,
+        "fim": 18.98
+      },
+      {
+        "id": "p9-s3",
+        "ini": 18.98,
+        "fim": 22.48
+      },
+      {
+        "id": "p9-s4",
+        "ini": 22.48,
+        "fim": 34.26
+      },
+      {
+        "id": "p9-s5",
+        "ini": 34.26,
+        "fim": 37.47
+      },
+      {
+        "id": "p9-s6",
+        "ini": 37.47,
+        "fim": 44.85
+      },
+      {
+        "id": "p9-s7",
+        "ini": 44.85,
+        "fim": 51.73
+      },
+      {
+        "id": "p9-s8",
+        "ini": 51.73,
+        "fim": 54.89
+      },
+      {
+        "id": "p9-s9",
+        "ini": 54.89,
+        "fim": 63.25
+      },
+      {
+        "id": "p9-s10",
+        "ini": 63.25,
+        "fim": 69.61
+      },
+      {
+        "id": "p9-s11",
+        "ini": 69.61,
+        "fim": 79.61
+      },
+      {
+        "id": "p9-s12",
+        "ini": 79.61,
+        "fim": 81.88
+      },
+      {
+        "id": "p9-s13",
+        "ini": 81.88,
+        "fim": 86.29
+      },
+      {
+        "id": "p9-s14",
+        "ini": 86.29,
+        "fim": 89.41
+      },
+      {
+        "id": "p9-s15",
+        "ini": 89.41,
+        "fim": 95.18
+      },
+      {
+        "id": "p9-s16",
+        "ini": 95.18,
+        "fim": 100.95
+      },
+      {
+        "id": "p9-s17",
+        "ini": 100.95,
+        "fim": 106.26
+      },
+      {
+        "id": "p9-s18",
+        "ini": 106.26,
+        "fim": 108.86
+      },
+      {
+        "id": "p9-s19",
+        "ini": 108.86,
+        "fim": 114.69
+      },
+      {
+        "id": "p9-s20",
+        "ini": 114.69,
+        "fim": 120.87
+      },
+      {
+        "id": "p9-s21",
+        "ini": 120.87,
+        "fim": 127.6
+      }
+    ]
+  },
+  "p10": {
+    "arquivo": "p10.mp3",
+    "hash": "ea07a0cc77",
+    "frases": [
+      {
+        "id": "p10-s0",
+        "ini": 0,
+        "fim": 7.63
+      },
+      {
+        "id": "p10-s1",
+        "ini": 7.63,
+        "fim": 10.7
+      },
+      {
+        "id": "p10-s2",
+        "ini": 10.7,
+        "fim": 21.14
+      },
+      {
+        "id": "p10-s3",
+        "ini": 21.14,
+        "fim": 25.81
+      },
+      {
+        "id": "p10-s4",
+        "ini": 25.81,
+        "fim": 38.04
+      },
+      {
+        "id": "p10-s5",
+        "ini": 38.04,
+        "fim": 46.25
+      },
+      {
+        "id": "p10-s6",
+        "ini": 46.25,
+        "fim": 49.12
+      },
+      {
+        "id": "p10-s7",
+        "ini": 49.12,
+        "fim": 58.9
+      },
+      {
+        "id": "p10-s8",
+        "ini": 58.9,
+        "fim": 68.33
+      },
+      {
+        "id": "p10-s9",
+        "ini": 68.33,
+        "fim": 71.78
+      },
+      {
+        "id": "p10-s10",
+        "ini": 71.78,
+        "fim": 85.5
+      },
+      {
+        "id": "p10-s11",
+        "ini": 85.5,
+        "fim": 91.38
+      },
+      {
+        "id": "p10-s12",
+        "ini": 91.38,
+        "fim": 93.46
+      },
+      {
+        "id": "p10-s13",
+        "ini": 93.46,
+        "fim": 97.2
+      },
+      {
+        "id": "p10-s14",
+        "ini": 97.2,
+        "fim": 103.23
+      }
+    ]
+  },
+  "p11": {
+    "arquivo": "p11.mp3",
+    "hash": "b332a58fb2",
+    "frases": [
+      {
+        "id": "p11-s0",
+        "ini": 0,
+        "fim": 6.54
+      },
+      {
+        "id": "p11-s1",
+        "ini": 6.54,
+        "fim": 14.64
+      },
+      {
+        "id": "p11-s2",
+        "ini": 14.64,
+        "fim": 27.45
+      },
+      {
+        "id": "p11-s3",
+        "ini": 27.45,
+        "fim": 40.25
+      },
+      {
+        "id": "p11-s4",
+        "ini": 40.25,
+        "fim": 44.32
+      },
+      {
+        "id": "p11-s5",
+        "ini": 44.32,
+        "fim": 54.59
+      },
+      {
+        "id": "p11-s6",
+        "ini": 54.59,
+        "fim": 62.28
+      },
+      {
+        "id": "p11-s7",
+        "ini": 62.28,
+        "fim": 68.32
+      },
+      {
+        "id": "p11-s8",
+        "ini": 68.32,
+        "fim": 78.73
+      },
+      {
+        "id": "p11-s9",
+        "ini": 78.73,
+        "fim": 85.86
+      },
+      {
+        "id": "p11-s10",
+        "ini": 85.86,
+        "fim": 95.87
+      }
+    ]
+  },
+  "p12": {
+    "arquivo": "p12.mp3",
+    "hash": "7e953dab94",
+    "frases": [
+      {
+        "id": "p12-s0",
+        "ini": 0,
+        "fim": 6.7
+      },
+      {
+        "id": "p12-s1",
+        "ini": 6.7,
+        "fim": 16.54
+      },
+      {
+        "id": "p12-s2",
+        "ini": 16.54,
+        "fim": 24.6
+      },
+      {
+        "id": "p12-s3",
+        "ini": 24.6,
+        "fim": 36.77
+      },
+      {
+        "id": "p12-s4",
+        "ini": 36.77,
+        "fim": 44.45
+      },
+      {
+        "id": "p12-s5",
+        "ini": 44.45,
+        "fim": 54.54
+      },
+      {
+        "id": "p12-s6",
+        "ini": 54.54,
+        "fim": 66.89
+      },
+      {
+        "id": "p12-s7",
+        "ini": 66.89,
+        "fim": 81.93
+      },
+      {
+        "id": "p12-s8",
+        "ini": 81.93,
+        "fim": 86.79
+      },
+      {
+        "id": "p12-s9",
+        "ini": 86.79,
+        "fim": 88.64
+      },
+      {
+        "id": "p12-s10",
+        "ini": 88.64,
+        "fim": 98.67
+      }
+    ]
+  },
+  "p15": {
+    "arquivo": "p15.mp3",
+    "hash": "369c1c0303",
+    "frases": [
+      {
+        "id": "p15-s0",
+        "ini": 0,
+        "fim": 7.07
+      },
+      {
+        "id": "p15-s1",
+        "ini": 7.07,
+        "fim": 12.57
+      },
+      {
+        "id": "p15-s2",
+        "ini": 12.57,
+        "fim": 21.41
+      },
+      {
+        "id": "p15-s3",
+        "ini": 21.41,
+        "fim": 31.56
+      },
+      {
+        "id": "p15-s4",
+        "ini": 31.56,
+        "fim": 35.22
+      },
+      {
+        "id": "p15-s5",
+        "ini": 35.22,
+        "fim": 44.97
+      },
+      {
+        "id": "p15-s6",
+        "ini": 44.97,
+        "fim": 50.21
+      },
+      {
+        "id": "p15-s7",
+        "ini": 50.21,
+        "fim": 59.76
+      },
+      {
+        "id": "p15-s8",
+        "ini": 59.76,
+        "fim": 68.54
+      },
+      {
+        "id": "p15-s9",
+        "ini": 68.54,
+        "fim": 80.08
+      },
+      {
+        "id": "p15-s10",
+        "ini": 80.08,
+        "fim": 89.16
+      },
+      {
+        "id": "p15-s11",
+        "ini": 89.16,
+        "fim": 94.58
+      },
+      {
+        "id": "p15-s12",
+        "ini": 94.58,
+        "fim": 99.03
+      },
+      {
+        "id": "p15-s13",
+        "ini": 99.03,
+        "fim": 104.56
+      }
+    ]
+  },
+  "p13": {
+    "arquivo": "p13.mp3",
+    "hash": "3258ffc47c",
+    "frases": [
+      {
+        "id": "p13-s0",
+        "ini": 0,
+        "fim": 5.97
+      },
+      {
+        "id": "p13-s1",
+        "ini": 5.97,
+        "fim": 12.51
+      },
+      {
+        "id": "p13-s2",
+        "ini": 12.51,
+        "fim": 18.71
+      },
+      {
+        "id": "p13-s3",
+        "ini": 18.71,
+        "fim": 27
+      },
+      {
+        "id": "p13-s4",
+        "ini": 27,
+        "fim": 38.34
+      },
+      {
+        "id": "p13-s5",
+        "ini": 38.34,
+        "fim": 49.4
+      },
+      {
+        "id": "p13-s6",
+        "ini": 49.4,
+        "fim": 59.36
+      },
+      {
+        "id": "p13-s7",
+        "ini": 59.36,
+        "fim": 60.91
+      },
+      {
+        "id": "p13-s8",
+        "ini": 60.91,
+        "fim": 68.21
+      },
+      {
+        "id": "p13-s9",
+        "ini": 68.21,
+        "fim": 71.64
+      },
+      {
+        "id": "p13-s10",
+        "ini": 71.64,
+        "fim": 77.97
+      },
+      {
+        "id": "p13-s11",
+        "ini": 77.97,
+        "fim": 83.2
+      },
+      {
+        "id": "p13-s12",
+        "ini": 83.2,
+        "fim": 90.59
+      }
+    ]
+  },
+  "p14": {
+    "arquivo": "p14.mp3",
+    "hash": "81ce57e1ea",
+    "frases": [
+      {
+        "id": "p14-s0",
+        "ini": 0,
+        "fim": 7.75
+      },
+      {
+        "id": "p14-s1",
+        "ini": 7.75,
+        "fim": 12.53
+      },
+      {
+        "id": "p14-s2",
+        "ini": 12.53,
+        "fim": 15.92
+      },
+      {
+        "id": "p14-s3",
+        "ini": 15.92,
+        "fim": 23.3
+      },
+      {
+        "id": "p14-s4",
+        "ini": 23.3,
+        "fim": 36.11
+      },
+      {
+        "id": "p14-s5",
+        "ini": 36.11,
+        "fim": 44.87
+      },
+      {
+        "id": "p14-s6",
+        "ini": 44.87,
+        "fim": 51.65
+      },
+      {
+        "id": "p14-s7",
+        "ini": 51.65,
+        "fim": 58.31
+      },
+      {
+        "id": "p14-s8",
+        "ini": 58.31,
+        "fim": 62.18
+      },
+      {
+        "id": "p14-s9",
+        "ini": 62.18,
+        "fim": 71.26
+      },
+      {
+        "id": "p14-s10",
+        "ini": 71.26,
+        "fim": 88.3
+      },
+      {
+        "id": "p14-s11",
+        "ini": 88.3,
+        "fim": 97.05
+      },
+      {
+        "id": "p14-s12",
+        "ini": 97.05,
+        "fim": 103
+      },
+      {
+        "id": "p14-s13",
+        "ini": 103,
+        "fim": 108.53
+      }
+    ]
+  }
+}

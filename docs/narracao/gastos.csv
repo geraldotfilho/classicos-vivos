@@ -239,3 +239,11 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-15T20:54,"lyria lyria-3.5 --prefixo exp1b-baiao-4refroes --tomadas 2 --inicio 1 (Exp 1B — Baião balanço natural (7 estrofes + 4 refrões, 58 versos, intro curta)) --autorizado",2,0,0,0.1600
 2026-12-15T20:55,"lyria lyria-3.5 --prefixo exp2a-baiao-4e --tomadas 2 --inicio 1 (Exp 2A — Baião livre enxuto (4 estrofes + 4 refrões, 40 versos)) --autorizado",2,0,0,0.1600
 2026-12-15T20:56,"lyria lyria-3.5 --prefixo exp2b-baiao-5e --tomadas 1 --inicio 1 (Exp 2B — Baião livre enxuto 5 estrofes + 3 refrões; tomada 2 bloqueada por HTTP 429 spend cap) --autorizado",1,0,0,0.0800
+2026-12-15T22:41,"lyria lyria-3.5 --prefixo exp3-arrasta-pe --tomadas 1 --inicio 1 --autorizado",1,0,0,0.0800
+2026-12-15T22:46,"lyria lyria-3.5 --prefixo exp4-coco --tomadas 1 --inicio 1 --autorizado",1,0,0,0.0800
+2026-12-15T22:50,"lyria lyria-3.5 --prefixo exp5-forro-pe-de-serra --tomadas 1 --inicio 1 --autorizado",1,0,0,0.0800
+2026-12-15T23:32,"--livro robin-hood --voz palavras --parte 6 --autorizado",2,4323,0,0.0196
+2026-12-15T23:33,"--livro robin-hood --voz palavras --parte 6 --autorizado",1,495,0,0.0022
+2026-12-15T23:36,"--livro robin-hood --voz falas --parte 6 --autorizado",8,12578,0,0.0574
+2026-12-15T23:44,"--livro robin-hood --voz narracao --parte 6 --pagina-inteira --autorizado",36,39128,0,0.1788
+2026-12-15T23:44,"--livro robin-hood --voz palavras --parte 6 --agrupar 1 --autorizado",2,205,0,0.0009

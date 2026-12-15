@@ -1,0 +1,257 @@
+{
+  "_sobre": "Quem fala cada trecho das frases com fala de personagem (texto no formato do campo `fala`, sem mudar palavras). Frases fora daqui são da NARRADORA. Elenco em robin-hood/audio/narracao/elenco.json.",
+  "p1-s9": [
+    ["XERIFE", "Majestade, é uma revolta!"],
+    ["NARRADORA", "gritou, apontando para a janela."]
+  ],
+  "p1-s10": [
+    ["XERIFE", "Mande prender todo mundo agora mesmo!"]
+  ],
+  "p1-s11": [
+    ["NARRADORA", "A Rainha Leonor deu um passo à frente e o cortou, serena:"],
+    ["RAINHA", "Não é revolta, Xerife."]
+  ],
+  "p1-s12": [
+    ["RAINHA", "É gente querendo ser ouvida."]
+  ],
+  "p1-s13": [
+    ["RAINHA", "Olhe lá fora: ninguém está derrubando portão nem procurando briga."]
+  ],
+  "p2-s4": [
+    ["NARRADORA", "O Rei Ricardo arregalou os olhos:"],
+    ["REI_RICARDO", "O meu próprio Xerife fez uma coisa dessas?!"]
+  ],
+  "p2-s5": [
+    ["NARRADORA", "A Rainha segurou as mãos dele com carinho:"],
+    ["RAINHA", "Não precisa acreditar só em mim, Ricardo."]
+  ],
+  "p2-s6": [
+    ["RAINHA", "Desça lá fora e veja tudo com os próprios olhos, sem coroa e sem Xerife!"]
+  ],
+  "p2-s11": [
+    ["NARRADORA", "E barrou o Xerife com o sorriso mais calmo do mundo:"],
+    ["RAINHA", "O rei está descansando, Xerife."]
+  ],
+  "p2-s12": [
+    ["RAINHA", "Não incomode!"]
+  ],
+  "p3-s10": [
+    ["NARRADORA", "Entre um gole e outro, o visitante perguntou baixinho:"],
+    ["REI_RICARDO", "E aquela história da Flecha de Ouro, como foi?"]
+  ],
+  "p3-s12": [
+    ["REI_RICARDO", "E vocês têm como provar tudo isso?"],
+    ["NARRADORA", "perguntou o visitante."]
+  ],
+  "p3-s13": [
+    ["NARRADORA", "Robin sorriu:"],
+    ["ROBIN", "Quem tem as provas é Mariana."]
+  ],
+  "p3-s14": [
+    ["ROBIN", "Ela está lá fora, esperando o rei ouvir."]
+  ],
+  "p5-s1": [
+    ["NARRADORA", "Do alto do muro, o Xerife apareceu todo estufado e berrou:"],
+    ["XERIFE", "Guardas, parem de olhar para o céu!"]
+  ],
+  "p5-s2": [
+    ["XERIFE", "Prendam todos eles agora!"]
+  ],
+  "p5-s10": [
+    ["NARRADORA", "Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara:"],
+    ["RAINHA", "Abram o portão agora!"]
+  ],
+  "p6-s4": [
+    ["NARRADORA", "A Rainha bateu de leve com a mão na mesa e avisou:"],
+    ["RAINHA", "Canção bonita não é prova."]
+  ],
+  "p6-s5": [
+    ["RAINHA", "O que vocês têm para mostrar aqui?"]
+  ],
+  "p7-s6": [
+    ["NARRADORA", "Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando:"],
+    ["XERIFE", "Não me tranquem na cadeia, por favor!"]
+  ],
+  "p7-s8": [
+    ["NARRADORA", "Mas a Rainha Leonor ergueu a mão, com a voz forte e serena:"],
+    ["RAINHA", "Silêncio!"]
+  ],
+  "p7-s9": [
+    ["RAINHA", "Todo mundo tem direito à defesa, até mesmo o Xerife."]
+  ],
+  "p7-s10": [
+    ["RAINHA", "Sem ouvir o acusado, não existe justiça de verdade!"]
+  ],
+  "p7-s11": [
+    ["NARRADORA", "O Xerife engoliu seco e tentou se esgueirar:"],
+    ["XERIFE", "E se eu disser que foi tudo sem querer?"]
+  ],
+  "p7-s13": [
+    ["NARRADORA", "Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho:"],
+    ["CLARA", "Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!"]
+  ],
+  "p7-s14": [
+    ["NARRADORA", "Encostado na parede, o Xerife ainda arriscou outra desculpa:"],
+    ["XERIFE", "Então... então eu fiz tudo sem pensar!"]
+  ],
+  "p7-s15": [
+    ["NARRADORA", "A Rainha Leonor olhou bem nos olhos dele:"],
+    ["RAINHA", "Quem ocupa um cargo que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar."]
+  ],
+  "p8-s1": [
+    ["NARRADORA", "Encurralado, o Xerife ergueu o queixo e apontou o dedo para o Rei, certo de que ia melar o julgamento:"],
+    ["XERIFE", "Esperem aí!"]
+  ],
+  "p8-s2": [
+    ["XERIFE", "E o rei?!"]
+  ],
+  "p8-s3": [
+    ["XERIFE", "Tudo o que eu fiz tinha a assinatura dele!"]
+  ],
+  "p8-s7": [
+    ["NARRADORA", "Tirou a coroa devagar, pousou na mesa ao lado da Flecha de Ouro e falou:"],
+    ["REI_RICARDO", "É verdade."]
+  ],
+  "p8-s8": [
+    ["REI_RICARDO", "Eu governei de olhos fechados entre almofadas, sem enxergar ninguém."]
+  ],
+  "p8-s9": [
+    ["REI_RICARDO", "Não tenho cabeça para ser rei."]
+  ],
+  "p8-s12": [
+    ["NARRADORA", "Já sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife:"],
+    ["REI_RICARDO", "Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente."]
+  ],
+  "p9-s1": [
+    ["NARRADORA", "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo:"],
+    ["BARAO", "Então eu também quero justiça!"]
+  ],
+  "p9-s2": [
+    ["BARAO", "Esse Robin Hood roubou meu saco de moedas!"]
+  ],
+  "p9-s3": [
+    ["BARAO", "Guardas, uma cela bem trancada para ele!"]
+  ],
+  "p9-s4": [
+    ["NARRADORA", "Dona Rosa do Prado deu um passo à frente e rebateu na hora:"],
+    ["DONA_ROSA", "Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas?"]
+  ],
+  "p9-s5": [
+    ["DONA_ROSA", "Já voltou inteiro, com recibo assinado!"]
+  ],
+  "p9-s6": [
+    ["DONA_ROSA", "E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!"]
+  ],
+  "p9-s7": [
+    ["NARRADORA", "O Barão bateu o pé, vermelho de raiva:"],
+    ["BARAO", "Estava tudo escrito no papel da lei!"]
+  ],
+  "p9-s8": [
+    ["BARAO", "Quem não paga no dia perde a terra, e pronto!"]
+  ],
+  "p9-s11": [
+    ["NARRADORA", "Todos calaram para ouvir o filho do moleiro:"],
+    ["GRILO", "Se alguém derruba a farinha do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão?"]
+  ],
+  "p9-s12": [
+    ["GRILO", "Enche a barriga de quem ficou sem pão?"]
+  ],
+  "p9-s13": [
+    ["GRILO", "Vingança só deixa celas cheias e panelas vazias!"]
+  ],
+  "p9-s14": [
+    ["GRILO", "Mais importante que punição é a reparação!"]
+  ],
+  "p9-s15": [
+    ["NARRADORA", "E completou, olhando para o Barão:"],
+    ["GRILO", "Ninguém queria viver escondido na mata!"]
+  ],
+  "p9-s16": [
+    ["GRILO", "Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia."]
+  ],
+  "p9-s17": [
+    ["GRILO", "Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!"]
+  ],
+  "p9-s20": [
+    ["NARRADORA", "Lady Mariana ficou ao lado de Grilo:"],
+    ["MARIANA", "Quem causou o estrago vai consertar o que fez."]
+  ],
+  "p9-s21": [
+    ["MARIANA", "E, para ninguém mais precisar fugir para a mata, precisamos de um novo combinado: regras justas que todos sigam!"]
+  ],
+  "p10-s2": [
+    ["NARRADORA", "A Rainha Leonor anunciou a primeira regra do imposto justo:"],
+    ["RAINHA", "Quem tem muito contribui mais, quem tem pouco contribui pouquinho!"]
+  ],
+  "p10-s4": [
+    ["NARRADORA", "Então Dona Rosa do Prado deu um passo ao centro e exigiu terra para quem não tem onde plantar:"],
+    ["DONA_ROSA", "O ex-Rei e o Barão guardam campos enormes e parados!"]
+  ],
+  "p10-s5": [
+    ["DONA_ROSA", "Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!"]
+  ],
+  "p10-s8": [
+    ["NARRADORA", "Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o acordo:"],
+    ["REI_RICARDO", "É justo, Rainha."]
+  ],
+  "p10-s9": [
+    ["REI_RICARDO", "As terras são do povo que nelas trabalha!"]
+  ],
+  "p10-s10": [
+    ["NARRADORA", "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga:"],
+    ["BARAO", "Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino!"]
+  ],
+  "p10-s11": [
+    ["NARRADORA", "Desta vez, a Rainha respondeu com calma:"],
+    ["RAINHA", "Boa viagem, Barão."]
+  ],
+  "p10-s12": [
+    ["RAINHA", "Mas a terra fica!"]
+  ],
+  "p11-s3": [
+    ["NARRADORA", "A Rainha Leonor cravou a regra de ouro diante de todos:"],
+    ["RAINHA", "Os Guardiões das Provas não obedecem a nenhum poderoso, nem a guardas, nem a barões, nem mesmo à própria Rainha!"]
+  ],
+  "p11-s4": [
+    ["RAINHA", "Eles obedecem apenas às pistas e à verdade!"]
+  ],
+  "p11-s7": [
+    ["MARIANA", "Vamos examinar cada pista com calma e cuidado!"],
+    ["NARRADORA", "prometeu Mariana."]
+  ],
+  "p11-s10": [
+    ["NARRADORA", "O menino apontou a lente para a própria bota e caiu na risada:"],
+    ["GRILO", "Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!"]
+  ],
+  "p12-s6": [
+    ["NARRADORA", "Dona Rosa sorriu satisfeita:"],
+    ["DONA_ROSA", "Se outra cheia vier, o trigo fica sequinho lá em cima, e ninguém mais precisa pedir ouro emprestado ao Barão!"]
+  ],
+  "p12-s10": [
+    ["MESTRE_TOME", "Essa aguenta até gigante!"],
+    ["NARRADORA", "riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra."]
+  ],
+  "p13-s3": [
+    ["NARRADORA", "Na Vila do Rio, dezenas de braços subiram juntos:"],
+    ["VIZINHOS", "Vai Dona Rosa, que sempre defendeu nossa vila!"]
+  ],
+  "p13-s6": [
+    ["NARRADORA", "Então a Rainha Leonor fez a pergunta mais sábia do dia:"],
+    ["RAINHA", "Não basta o reino ter sorte de encontrar uma rainha que escuta."]
+  ],
+  "p13-s7": [
+    ["RAINHA", "E depois de mim?"]
+  ],
+  "p14-s7": [
+    ["DONA_CELESTE", "Que maravilha comer pão quentinho sem precisar correr na cozinha!"],
+    ["NARRADORA", "riu Dona Celeste."]
+  ],
+  "p14-s12": [
+    ["REI_RICARDO", "Cuidado para não derrubar o suco, Barão!"],
+    ["NARRADORA", "brincava Ricardo, equilibrando os pães."]
+  ],
+  "p15-s2": [
+    ["NARRADORA", "Cauã dedilhou o alaúde recuperado e chamou todo mundo:"],
+    ["CAUA", "Cheguem mais perto, que hoje a festa é nossa!"]
+  ]
+}
