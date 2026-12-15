@@ -277,9 +277,9 @@ Detalhamento dos 31 itens produzidos:
 
 ## 5. Próximos passos
 
-0. **Panorâmicas animadas (próxima coisa a fazer, 2026-12-15)**: executar [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) (Caps. 72, 85–86, 75–76 e 83; código pronto em `tools/arte/rh6-panoramicas/`, 36 pedidos de arte em `tools/arte/robin-hood-parte-6-panoramicas.mjs`).
+0. **Panorâmicas animadas (em andamento, 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passo 1 (Cap. 72) ✅ concluído e entregue** (US$ 0,00); **trio panorâmico travado da pág. 5 (`p5-pano-antes/capuz/pano.webp`) e sprite `p12-joao` ✅ aprovados e instalados**; paradas para o humano na **pág. 14 (`p14-pano`, 2 versões)**, **`p4-pano` (2 versões)** + teto do Passo 4, e **`p12-pano-antes`/`p12-mutirao-q1` (2 versões)**. Gasto até aqui: **US$ 0,5930**.
 1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
-2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada em 2026-12-15 (§1.4). Falta a ficha musical (estrofes em coco/baião, refrão em frevo; instrumental no Cap. 85, cantada no Cap. 86), a gravação no Lyria (com autorização do gasto), os recortes e a minutagem, e a sincronização nos `<canvas>` de P14 e P15.
+2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada em 2026-12-15 (§1.4) e **proposta de Ficha Musical pronta para revisão *in the loop*** em [`../narracao/ficha-musical-quem-divide-multiplica.md`](../narracao/ficha-musical-quem-divide-multiplica.md) (Sol Maior, coco/baião ~112 BPM + frevo ~132 BPM, ~2m56s master, 4 decisões em aberto). Faltam aprovação da ficha + gravação no Lyria (com autorização do gasto), recortes/minutagem e sincronização nos `<canvas>` de P14 e P15.
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
 
 ---

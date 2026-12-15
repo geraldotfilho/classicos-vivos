@@ -261,3 +261,12 @@ Depois, a entrega na `main` (push direto, como de costume). No fim de cada passo
 (Preencha a cada passo: data, o que foi feito, gasto da rodada, imagens refeitas e por quê, números que a calibração mudou, commit.)
 
 - 2026-12-15: plano escrito; nada executado ainda.
+- 2026-12-15 (execução autônoma com subagentes especialistas, branch `feat/rh6-panoramicas-e-hino` → `main`, gasto total **US$ 0,5930** / teto US$ 1,50):
+  - **Passo 1 (Cap. 72, pág. 1 — US$ 0,00)**: ✅ concluído e entregue! `aplicar.py motor` + `aplicar.py p1`, `simular.mjs` OK, `npm run build` OK, QA Playwright (paisagem, retrato e `prefers-reduced-motion`) com **0 erros no console** e nenhuma calibração necessária.
+  - **Passo 2 (`p14-pano` — US$ 0,0681 / teto US$ 0,10)**: 🛑 **PARADA DO PLANO** (2 tentativas geradas: `2026-12-15T17-09-53.png` e `2026-12-15T17-21-21.png`; grades em `.cache-arte/grade-p14-raw.png` e `grade-p14-v2.png`). Ambas recusadas pelo auditor visual (contorno escuro fora do Estilo C, faixas deslocadas para a direita e Dona Rosa repetida na v2). Passo 3 não iniciado.
+  - **Passo 4 (Caps. 75–76 — US$ 0,3659 / teto US$ 0,40)**:
+    - ✅ **Aprovadas e instaladas**: trio completo travado da pág. 5 (`p5-pano-antes.webp`, `p5-pano-capuz.webp` com desvio `4,9–8,3`, `p5-pano.webp` com desvio `1,2–1,8` na metade fixa!), mais referências `p4-rei-q1` (`rh6-pano-escolhidas`), `p4-rei-q3` e `p4-rei-pao-q1` (`rh6-pano-escolhidas`).
+    - 🛑 **Parada (regra 2.5 + teto)**: `p4-pano` recusada nas 2 tentativas (`17-13-08.png` e `17-25-10.png` — Dona Nina pisando na metade inferior da estrada); `p4-rei-q2` (expressão), `p4-rei-q4` (2 pedrinhas fáceis de limpar no magenta) e `p4-rei-recebe` (já segura pão / virado à esquerda) recusadas na 1ª tentativa; `p4-rei-pao-q2..q4` não geradas para respeitar o teto de US$ 0,40 do passo. Código `aplicar.py subida` ainda não aplicado.
+  - **Passo 5 (Cap. 83 — US$ 0,1590 / teto US$ 0,25)**:
+    - ✅ **Aprovadas e instaladas**: sprite completo do João (`camadas/p12-joao-q1.webp` e `camadas/p12-joao-q2.webp`, 0 pixels rosa).
+    - 🛑 **Parada (regra 2.5)**: `p12-pano-antes` (2 tentativas: `17-15-48.png` com 1 ponte inteira e `17-27-22.png` em excelente Estilo C mas com 2 pontes rústicas inteiras) e `p12-mutirao-q1` (2 tentativas: contorno escuro + chave de boca moderna no cesto) recusadas nas 2 tentativas. Rodada H restante (`p12-pano`, `p12-mutirao-q2..q3`) e `aplicar.py aldeias` aguardam decisão do autor.

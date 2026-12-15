@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: próximo passo = plano executivo das panorâmicas animadas da Parte 6 de Robin Hood; em paralelo, o hino final *Quem Divide, Multiplica*)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: Passo 1 panorâmicas entregue + trio pág. 5 e sprite João prontos + Ficha Musical do hino pronta; paradas aguardando o autor)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,14 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-15 (Robin Hood Parte 6: execução autônoma das panorâmicas + proposta de Ficha Musical, Antigravity)**:
+  - **Panorâmicas — Passo 1 (Cap. 72, pág. 1 — US$ 0,00)**: ✅ aplicado (`motor` + `p1`), validado em `simular.mjs`, `npm run build` e Playwright (paisagem, retrato e movimento reduzido, **0 erros no console**), já entregue no rascunho `robin-hood/parte-6.html` (`rascunho: true`, zero mudança em `texto`).
+  - **Panorâmicas — Ativos aprovados e instalados (Passos 4 e 5)**: trio completo travado da pág. 5 (`p5-pano-antes.webp`, `p5-pano-capuz.webp`, `p5-pano.webp`), sprite completo do João (`camadas/p12-joao-q1.webp` e `p12-joao-q2.webp`), e referências `p4-rei-q1`/`p4-rei-q3`/`p4-rei-pao-q1`. **Gasto total em Batch autorizado**: **US$ 0,5930** (Passo 2: US$ 0,0681; Passo 4: US$ 0,3659; Passo 5: US$ 0,1590 — tudo em `docs/arte/gastos.csv`, dentro de todos os tetos).
+  - **Hino *Quem Divide, Multiplica* — Ficha Musical (US$ 0,00)**: ✅ proposta pronta para decisão *in the loop* em [`narracao/ficha-musical-quem-divide-multiplica.md`](narracao/ficha-musical-quem-divide-multiplica.md) (Sol Maior, coco/baião ~112 BPM + frevo ~132 BPM, ~2m56s master, com 4 escolhas em aberto; nenhuma chamada ao Lyria).
+  - 🛑 **Próximos passos (dependem do humano)**:
+    1. Revisar as 4 paradas de arte da regra 2.5 em [`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) §10 (`p14-pano`, `p4-pano`, `p12-pano-antes`, `p12-mutirao-q1` — 2 versões de cada em `.cache-arte/`) para aprovar alguma v2 ou autorizar ajuste de prompt; autorizar o complemento do Passo 4 (teto US$ 0,40 quase atingido em US$ 0,3659).
+    2. Aprovar a Ficha Musical e responder às 4 escolhas *in the loop* para avançar para o `@prompt-lyria` (`--seco` → geração).
 
 - **2026-12-15 (Robin Hood Parte 6: letra do hino final aprovada, Claude)**:
   - O humano aprovou a letra do hino dos Caps. 85–86, ***Quem Divide, Multiplica***: redondilha maior com tônicas na 3ª e na 7ª, abertura falada, refrão em quadra, **quatro estrofes de história e três de lições** (sextilhas de cordel). Arranjo aprovado: **mistura nordestina**, estrofes num coco ou baião mais calmo para a criança acompanhar e **refrão explodindo em frevo**. Letra, arranjo e o que falta em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §1.4. Só registro: a letra não entrou no texto dos capítulos e nada de imagem ou animação mudou. **Gasto: US$ 0,00.**
