@@ -47,8 +47,14 @@
                 const x0 = Math.max(v.sx, p.x), x1 = Math.min(v.sx + v.vw, p.x + p.c.width);
                 if (x1 <= x0) return;
                 const dx = (x0 - v.sx) * v.s, dw = (x1 - x0) * v.s;
+                // clipa ao pedaço para que source-in (revelarPano) não apague a máscara do outro pedaço
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(Math.floor(dx), 0, Math.ceil(dw) + 1, v.vh * v.s);
+                ctx.clip();
                 // 1 px de sobra na emenda dos pedaços para não abrir uma linha fina
                 ctx.drawImage(p.c, x0 - p.x, v.sy, x1 - x0, v.vh, Math.floor(dx), 0, Math.ceil(dw) + 1, v.vh * v.s);
+                ctx.restore();
             });
             ctx.restore();
             return true;

@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: Passo 1 panorâmicas entregue + trio pág. 5 e sprite João prontos + Ficha Musical do hino pronta; paradas aguardando o autor)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: Passos 1, 4 e 5 das panorâmicas entregues + painel de audição Lyria 1A/1B pronto; aguardando escolha da música e sim na base da Festa)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,13 +10,12 @@
 
 ## 1. Estado atual
 
-- **2026-12-15 (Robin Hood Parte 6: execução autônoma das panorâmicas + proposta de Ficha Musical, Antigravity)**:
-  - **Panorâmicas — Passo 1 (Cap. 72, pág. 1 — US$ 0,00)**: ✅ aplicado (`motor` + `p1`), validado em `simular.mjs`, `npm run build` e Playwright (paisagem, retrato e movimento reduzido, **0 erros no console**), já entregue no rascunho `robin-hood/parte-6.html` (`rascunho: true`, zero mudança em `texto`).
-  - **Panorâmicas — Ativos aprovados e instalados (Passos 4 e 5)**: trio completo travado da pág. 5 (`p5-pano-antes.webp`, `p5-pano-capuz.webp`, `p5-pano.webp`), sprite completo do João (`camadas/p12-joao-q1.webp` e `p12-joao-q2.webp`), e referências `p4-rei-q1`/`p4-rei-q3`/`p4-rei-pao-q1`. **Gasto total em Batch autorizado**: **US$ 0,5930** (Passo 2: US$ 0,0681; Passo 4: US$ 0,3659; Passo 5: US$ 0,1590 — tudo em `docs/arte/gastos.csv`, dentro de todos os tetos).
-  - **Hino *Quem Divide, Multiplica* — Ficha Musical (US$ 0,00)**: ✅ proposta pronta para decisão *in the loop* em [`narracao/ficha-musical-quem-divide-multiplica.md`](narracao/ficha-musical-quem-divide-multiplica.md) (Sol Maior, coco/baião ~112 BPM + frevo ~132 BPM, ~2m56s master, com 4 escolhas em aberto; nenhuma chamada ao Lyria).
+- **2026-12-15 (Robin Hood Parte 6: Passos 1, 4 e 5 das panorâmicas entregues + painel Lyria 1A/1B de *Quem Divide, Multiplica*, Antigravity)**:
+  - **Panorâmicas — Passos 1 (Cap. 72), 4 (Caps. 75–76) e 5 (Cap. 83)**: ✅ **100% concluídos, calibrados, validados no Playwright (paisagem, retrato e movimento reduzido, 0 erros no console) e entregues em `robin-hood/parte-6.html`** (`rascunho: true`, zero mudança em `texto`), com correção no motor (`desenharPanoVista` clipando pedaços no `source-in`). Gasto acumulado das panorâmicas: **US$ 1,1456** (`docs/arte/gastos.csv`, abaixo do teto de US$ 1,50).
+  - **Hino *Quem Divide, Multiplica* — Painel de audição 1A vs 1B**: ✅ prompts criados em `tools/lyria/prompts/quem-divide-1a.txt` e `quem-divide-1b.txt` (frevo-canção clássico com metais leves, sem abertura falada), **4 tomadas geradas no `lyria-3.5` (US$ 0,32 em `docs/narracao/gastos.csv`)** e painel offline montado em `robin-hood/audio/cancoes/audicao-quem-divide/index.html` (as 2 tomadas da **1B** entregaram **7/7 estrofes + 6/6 refrões completos** dentro de ~2m52s–2m57s).
   - 🛑 **Próximos passos (dependem do humano)**:
-    1. Revisar as 4 paradas de arte da regra 2.5 em [`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) §10 (`p14-pano`, `p4-pano`, `p12-pano-antes`, `p12-mutirao-q1` — 2 versões de cada em `.cache-arte/`) para aprovar alguma v2 ou autorizar ajuste de prompt; autorizar o complemento do Passo 4 (teto US$ 0,40 quase atingido em US$ 0,3659).
-    2. Aprovar a Ficha Musical e responder às 4 escolhas *in the loop* para avançar para o `@prompt-lyria` (`--seco` → geração).
+    1. **Ouvir o painel** `robin-hood/audio/cancoes/audicao-quem-divide/index.html` e escolher a tomada vencedora (ou pedir ajustes / teste da Opção 2B acústica); depois, buscar a corneta CC0, recortar Parte 1 (Cap. 85) e Parte 2 (Cap. 86) e gerar minutagem.
+    2. **Aprovar `p14-pano` v3** (`.cache-arte/robin-hood-parte-6-panoramicas/p14-pano/2026-12-15T17-59-54.png` / grade `.cache-arte/grade-p14-v3.png`) ou pedir v4 → liberando o **Passo 3 (Festa, págs. 14–15)**, último passo do plano de panorâmicas.
 
 - **2026-12-15 (Robin Hood Parte 6: letra do hino final aprovada, Claude)**:
   - O humano aprovou a letra do hino dos Caps. 85–86, ***Quem Divide, Multiplica***: redondilha maior com tônicas na 3ª e na 7ª, abertura falada, refrão em quadra, **quatro estrofes de história e três de lições** (sextilhas de cordel). Arranjo aprovado: **mistura nordestina**, estrofes num coco ou baião mais calmo para a criança acompanhar e **refrão explodindo em frevo**. Letra, arranjo e o que falta em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §1.4. Só registro: a letra não entrou no texto dos capítulos e nada de imagem ou animação mudou. **Gasto: US$ 0,00.**

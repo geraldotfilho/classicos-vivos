@@ -32,15 +32,16 @@ export default {
             proporcao: '4:1',
             tamanho: '2K',
             prompt: `${PANO}
-A sunny festive open palace courtyard on Nottingham hill during the great people's feast (same courtyard, cobblestones, golden stone walls and colorful paper bunting flags as the reference images; bunting with ZERO letters). Warm late-afternoon sun, joyful and calm. From LEFT to RIGHT, in these exact horizontal bands:
-1. 0%–10% of the width: the grand wrought-iron palace gate standing WIDE OPEN inward, with plural villagers (Black, pardo, Indigenous, white and Asian families, elders, a person in a wheelchair pushed by a friend, a baby in arms) arriving through it, and [ROSA]'s gentle brown mule with its small patched wooden cart standing just inside.
-2. 10%–25%: a low wooden musicians' stage: [ROBIN_SEM_ARCO] blowing a shiny golden horn (NO bow, NO arrows!), [CAUA_COM_ALAUDE] strumming his lute, a drummer and a tambourine player beside them.
-3. 25%–47%: one long banquet table with warm bread, fruit and clay juice jugs; seated happily WITHOUT work aprons as honored guests: [DONA_CELESTE], [SEU_DITO], [TONHO], [LU], [DONA_FILO], [TOME], [SEU_JUCA], [DAVI] (no helmet, no spear), [DONA_NINA], and [BASTIAO] with [ZEZE] and their two children.
-4. 47%–68%: the central dance ground: a WIDE EMPTY CIRCLE of sunlit cobblestones in the middle (keep the circle completely EMPTY of people and objects), with plural villagers standing around its edge clapping and smiling.
-5. 68%–80%: a clear service lane: an arched kitchen doorway in the back wall and an EMPTY cobblestone lane in front of it (keep this lane completely EMPTY).
-6. 80%–88%: open sunny courtyard ground, completely EMPTY (nothing standing there).
-7. 88%–100%: two neat little wooden restroom huts with closed wooden doors and a small wooden bench, clean and tidy, with EMPTY ground in front of them.
-STRICTLY NOT in this image: the King or former King, the Baron, the Sheriff, any guard sweeping, any broom (they are added later as separate layers). NO weapons anywhere, NO torches (only closed glass lanterns if any), NO dirt or mess, NO caricature of anyone.`
+PURE LAYERED CUT-PAPER COLLAGE DIORAMA in matte textured paper (STRICTLY NO black outlines, NO dark ink lines, NO cartoon lineart; shapes defined only by cut-paper edges and gentle paper shadows, matching the exact paper-craft style of the reference images).
+A sunny festive open palace courtyard on Nottingham hill during the great people's feast (same courtyard, cobblestones, golden stone walls and colorful paper bunting flags as the reference images; bunting with ZERO letters). Warm late-afternoon sun, joyful and calm. Keep each zone tightly inside its exact horizontal band from LEFT to RIGHT (do NOT let left zones drift rightward):
+1. 0%–10% (far left edge): the grand wrought-iron palace gate standing WIDE OPEN inward (tight against the left edge), a few plural villagers arriving through it, and [ROSA]'s gentle brown mule with a small patched wooden cart parked right inside the gate (within 0%–10%).
+2. 10%–24%: a compact low wooden musicians' stage: [ROBIN_SEM_ARCO] blowing a shiny golden horn (NO bow, NO arrows!), [CAUA_COM_ALAUDE] strumming his lute, a drummer and a tambourine player beside them.
+3. 25%–46%: one long banquet table with warm bread, fruit and clay juice jugs; ALL honored guests are SEATED on benches, wearing casual festive clothes with STRICTLY NO work aprons and NO armor ([DONA_CELESTE], [SEU_DITO], [TONHO], [LU], [DONA_FILO], [TOME], [SEU_JUCA], [DAVI] in simple tunic, [DONA_NINA], and [BASTIAO] with [ZEZE] and their two children). Nobody standing at the table.
+4. 47%–67%: the central dance ground: a WIDE EMPTY CIRCLE of sunlit cobblestones in the middle (keep the circle completely EMPTY of people and objects), with plural villagers (different faces, NEVER repeating [ROSA] or anyone from the left) standing around its edge clapping and smiling.
+5. 68%–79%: a clear service lane: an arched kitchen doorway in the back wall and a completely EMPTY cobblestone lane in front of it (no people in this band).
+6. 80%–87%: open sunny courtyard cobblestones, completely EMPTY (nothing standing there).
+7. 88%–100% (far right edge): two neat little wooden restroom huts with closed wooden doors and a small wooden bench, clean and tidy, with EMPTY ground in front of them.
+STRICTLY NOT in this image: the King or former King, the Baron, the Sheriff, any guard sweeping, any broom, any apron, any armor, any weapon, any torch, any dirt or mess, any repeated character, any caricature.`
         },
 
         // =================================================================================================
@@ -139,14 +140,16 @@ Changes (the moment of the final song, Chapter 86):
             proporcao: '4:1',
             tamanho: '2K',
             prompt: `${PANO}
-Sunny morning on Nottingham hill. ONE rocky country road climbs DIAGONALLY from the LOWER-LEFT corner up to the UPPER-RIGHT: it starts at the bottom of the hill on the left and ends at the palace gate on the top right. From LEFT to RIGHT:
+Sunny morning on Nottingham hill. ONE wide rocky country road climbs DIAGONALLY from the LOWER-LEFT corner up to the UPPER-RIGHT: it starts at the bottom of the hill on the left and ends at the palace gate on the top right.
+CRITICAL LAYOUT RULE: EVERY SINGLE PERSON in this panorama (all walking families, Dona Nina, the vendor, the mill woman) MUST stand STRICTLY ON THE UPPER / FAR SIDE (above the centerline of the road, closer to the uphill grassy bank). The ENTIRE LOWER HALF (bottom/foreground lane) of the diagonal road from x=0% to x=100% MUST BE 100% EMPTY BARE DIRT — ZERO people, ZERO feet, ZERO baskets on the lower half of the road!
+From LEFT to RIGHT:
 1. 0%–15% of the width: at the bottom of the hill, the small stone jail with its barred door, and [BASTIAO] at the doorway with his brass key. The road begins here, wide, near the bottom edge.
-2. 15%–35%: plural village families (Black, pardo, Indigenous, white and Asian; elders with canes, children holding hands) walking uphill along the road, all on the FAR side of the road, leaving the near half of the road EMPTY.
-3. 35%–42%: standing beside the road on its far side, [DONA_NINA] with a basket of warm round bread, holding out one loaf and a green cloth armband toward the EMPTY road.
-4. 52%–58%: a market vendor (white man with a vegetable basket) talking calmly beside the road; 60%–65%: a parda woman from the mill village carrying a small flour sack, also talking calmly.
-5. 70%–85%: more families climbing near the top, carrying green cloth armbands and CLOSED glass lanterns (NO torches).
+2. 15%–34%: plural village families (Black, pardo, Indigenous, white and Asian; elders with canes, children holding hands) walking uphill strictly along the UPPER edge of the road, leaving the entire lower half of the road completely empty.
+3. 35%–42%: standing on the UPPER grassy edge ABOVE the road (never on the lower half), [DONA_NINA] with a basket of warm round bread, leaning slightly downward to hold out one loaf and a green cloth armband toward the EMPTY lower lane of the road.
+4. 52%–58%: a market vendor (white man with a vegetable basket) standing on the UPPER side of the road talking calmly; 60%–65%: a parda woman from the mill village carrying a small flour sack on the UPPER side of the road.
+5. 70%–85%: more families climbing along the UPPER side near the top, carrying green cloth armbands and CLOSED glass lanterns (NO torches).
 6. 85%–100%, high on the top right: the grand wrought-iron palace gate, CLOSED, seen from the people's side, with the palace stone wall around it.
-The near half of the road must stay completely EMPTY along its whole length (a hooded traveler will be added later as a separate layer). STRICTLY NO king, NO hooded traveler, NO weapons, NO caricature.`
+STRICTLY NO king, NO hooded traveler, NO weapons, NO caricature, NO person on the lower/foreground half of the road.`
         },
         {
             id: 'p5-pano-antes',
@@ -187,13 +190,13 @@ Changes (the hood falls):
 3. In the crowd: [DONA_NINA] covers her mouth with both hands; the people nearest the crate look up in amazed silence.`
         },
         { id: 'p4-rei-q2', destino: `${CAM}/p4-rei-q2.png`, refs: [`${ESC}/p4-rei-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO(2)} the legs are in the middle of the step (passing position), the body a little lower, a pained "ai!" face.` },
+            prompt: `${QUADRO(2)} the legs are in the middle of the step (passing position), the body a little lower; keep the EXACT SAME calm tired expression with eyes open as frame 1 (NOT crying, NOT squinting eyes shut).` },
         { id: 'p4-rei-q3', destino: `${CAM}/p4-rei-q3.png`, refs: [`${ESC}/p4-rei-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
             prompt: `${QUADRO(3)} now the RIGHT foot is forward touching the ground and the left foot behind.` },
         { id: 'p4-rei-q4', destino: `${CAM}/p4-rei-q4.png`, refs: [`${ESC}/p4-rei-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO(4)} he is lifting the LEFT foot from a pebble with a limp, standing on the right foot.` },
+            prompt: `${QUADRO(4)} he is lifting the LEFT foot slightly with a limp, standing on the right foot (STRICTLY NO pebble, NO ground, NO shadow on the magenta background).` },
         { id: 'p4-rei-recebe', destino: `${CAM}/p4-rei-recebe.png`, refs: [`${ESC}/p4-rei-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO('"receiving"')} he stands still with both feet on the ground, turned a little to the LEFT, both hands reaching forward to receive a warm round loaf of bread, a surprised and touched face.` },
+            prompt: `${QUADRO('"receiving"')} facing RIGHT (same direction as frame 1), he stands still with both feet on the ground, BOTH HANDS COMPLETELY EMPTY and reaching forward open-palmed ready to receive something (STRICTLY NO bread in his hands yet), with a surprised and touched gentle smile.` },
         { id: 'p4-rei-pao-q1', destino: `${CAM}/p4-rei-pao-q1.png`, refs: [`${ESC}/p4-rei-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
             prompt: `${QUADRO('1 (with bread)')} he now holds a round loaf of bread in his right hand and has a small green cloth armband tied on his left arm, and his face is calmer, listening.` },
 
@@ -213,12 +216,12 @@ Changes (the gate opens and the Green Band is freed):
 3. Band 65%–80%, just inside the open gate: [MARIANA_PANO_VERDE] (leather proof-pouch at her waist) shares a joyful group hug with [SEU_JUCA] and ALL SEVEN Green Band friends ([ROBIN_SEM_ARCO], [JOAO], [GRILO_VERDE], [TOME], [CLARA_VERDE], [MARTA_VERDE], [CAUA_SEM_ALAUDE] with NO lute).
 4. [ROSA], who was outside the gate, now stands smiling just behind the hug.`
         },
-        { id: 'p4-rei-pao-q2', destino: `${CAM}/p4-rei-pao-q2.png`, refs: [`${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO(2)} the legs are in the middle of the step (passing position).` },
-        { id: 'p4-rei-pao-q3', destino: `${CAM}/p4-rei-pao-q3.png`, refs: [`${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO(3)} now the RIGHT foot is forward touching the ground and the left foot behind.` },
-        { id: 'p4-rei-pao-q4', destino: `${CAM}/p4-rei-pao-q4.png`, refs: [`${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
-            prompt: `${QUADRO(4)} he is lifting the LEFT foot from a pebble with a small limp, standing on the right foot.` },
+        { id: 'p4-rei-pao-q2', destino: `${CAM}/p4-rei-pao-q2.png`, refs: [`${ESC}/p4-rei-q2.png`, `${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
+            prompt: `${QUADRO('2 (with bread)')} keep the EXACT SAME passing-step leg pose and body position from the FIRST reference image, and add ONLY the round loaf of bread in his right hand and the small green cloth armband tied on his left arm matching the SECOND reference image (calm listening face, eyes open).` },
+        { id: 'p4-rei-pao-q3', destino: `${CAM}/p4-rei-pao-q3.png`, refs: [`${ESC}/p4-rei-q3.png`, `${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
+            prompt: `${QUADRO('3 (with bread)')} keep the EXACT SAME opposite-stride leg pose (right foot forward) and body position from the FIRST reference image, and add ONLY the round loaf of bread in his right hand and the small green cloth armband tied on his left arm matching the SECOND reference image (calm listening face, eyes open).` },
+        { id: 'p4-rei-pao-q4', destino: `${CAM}/p4-rei-pao-q4.png`, refs: [`${ESC}/p4-rei-q4.png`, `${ESC}/p4-rei-pao-q1.png`], camada: true, tamanho: '1K', proporcao: '1:1',
+            prompt: `${QUADRO('4 (with bread)')} keep the EXACT SAME lifted-left-foot leg pose and body position from the FIRST reference image, and add ONLY the round loaf of bread in his right hand and the small green cloth armband tied on his left arm matching the SECOND reference image (calm listening face, eyes open; STRICTLY NO pebble, NO ground, NO shadow).` },
 
         // =================================================================================================
         // PASSO 5 — ALDEIAS (Cap. 83), RODADA G (antes + quadro 1 do mutirão e do João)
@@ -231,21 +234,21 @@ Changes (the gate opens and the Green Band is freed):
             tamanho: '2K',
             prompt: `${PANO}
 A wide sunny valley of green rolling hills with the villages of Nottingham BEFORE the community work. From LEFT to RIGHT:
-1. 0%–22% of the width: the Mill Village (Vila do Moinho) with a windmill and cottages; at about 12% of the width, a small wooden schoolhouse with its doors CLOSED and NO bunting.
+1. 0%–22% of the width: the Mill Village (Vila do Moinho) with a windmill and cottages; at about 12% of the width, a simple rectangular wooden cottage schoolhouse with square windows, plain pitched roof (NO bell, NO arched windows, NO round window), doors CLOSED and NO bunting.
 2. 22%–40%: a small closed wooden shed (the future healing house) and an old dry stone well with no rope.
 3. 40%–62%: a DRY GREEN HILLTOP rising high above the valley, with only open grass on its top (NO barn yet), far above and away from the river.
-4. 62%–85%: the river crossing the valley, with two OLD broken weathered plank bridges with missing planks (at about 72% and 80% of the width).
+4. 62%–85%: a winding blue river crossing the valley diagonally from top to bottom, with TWO SEPARATE, DISTINCT OLD BROKEN WOODEN BRIDGES crossing the river at two different spots (Bridge 1 further back at ~72% of the width, and Bridge 2 further forward at ~80% of the width): BOTH Bridge 1 AND Bridge 2 are clearly snapped in the middle with wide open gaps of blue water and broken planks fallen into the river (both impassable).
 5. 85%–100%: the River Village (Vila do Rio): cottages and small fields.
 Along the whole bottom of the image runs a wide EMPTY dirt path in the foreground (keep it completely EMPTY of people). Only a few small villagers far away. NO church, NO cross, NO text, NO letters.`
         },
         {
             id: 'p12-mutirao-q1',
             destino: `${CAM}/p12-mutirao-q1.png`,
-            refs: [`${P6}/p12-real.webp`],
+            refs: [`${ESC}/p12-joao-q1.png`, `${P6}/p12-real.webp`],
             camada: true,
             tamanho: '1K',
             proporcao: '16:9',
-            prompt: `Full body group, side view, walking together toward the RIGHT in a joyful community work party (mutirão): [TOME] carrying a long wooden plank on his shoulder with a parda young woman, [ROSA] carrying a basket of tools, a Black elder with a hammer, an Indigenous boy carrying a small bucket, a white woman carrying a coil of rope. Animation frame 1: everyone with the LEFT foot forward. The whole group fits inside the canvas with a margin, feet near the bottom.`
+            prompt: `Match the EXACT matte layered cut-paper collage style and flat pure magenta #FF00FF background of the FIRST reference image (STRICTLY NO black outlines, NO dark ink lines, NO ground, NO dirt, NO grass, NO pebbles, NO drop shadow under feet — ONLY floating cut-out figures on pure flat #FF00FF magenta). Full body group in strict RIGHT-FACING side profile, marching in a single-file procession from LEFT to RIGHT (CRITICAL: ALL SIX PEOPLE MUST have their noses, faces, chests, feet and strides pointing strictly toward the RIGHT edge ->, NOBODY facing left): from back to front (left to right), a white woman carrying a coil of rope, an Indigenous boy carrying a small wooden bucket, a Black elder with a wooden-handled hammer, [ROSA] carrying a woven wooden basket with medieval wooden carpenter tools (wooden mallet, simple hand saw, wooden pegs — NO modern metal wrenches), and at the front [TOME] together with a parda young woman carrying ONE continuous straight wooden plank resting across both of their shoulders. Animation frame 1: EVERY person facing RIGHT with the LEFT foot forward. The whole group fits inside the canvas with a margin, feet near the bottom.`
         },
         {
             id: 'p12-joao-q1',

@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-6683f1f1a053';
+const CACHE = 'classicos-vivos-d282db8c4ea1';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "63a0339e"
+        "d49484d8"
     ],
     [
         "./assets/js/texto.js",
@@ -1860,6 +1860,54 @@ const FILES = [
         "de0c193a"
     ],
     [
+        "./robin-hood/imagens/parte-6/camadas/p12-mutirao-q1.webp",
+        "bfe0e7b7"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p12-mutirao-q2.webp",
+        "284fa607"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p12-mutirao-q3.webp",
+        "bfe0e7b7"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-pao-q1.webp",
+        "cd170b99"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-pao-q2.webp",
+        "f3a60caa"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-pao-q3.webp",
+        "cd170b99"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-pao-q4.webp",
+        "f3a60caa"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-q1.webp",
+        "a7438c80"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-q2.webp",
+        "38f31121"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-q3.webp",
+        "3a9a2e16"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-q4.webp",
+        "70760a3d"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p4-rei-recebe.webp",
+        "92ccc7e2"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p0-real.webp",
         "6fed9d0a"
     ],
@@ -1920,6 +1968,14 @@ const FILES = [
         "64773b85"
     ],
     [
+        "./robin-hood/imagens/parte-6/p12-pano-antes.webp",
+        "31fbc4b0"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p12-pano.webp",
+        "615680d3"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p12-real.webp",
         "49616d88"
     ],
@@ -1978,6 +2034,10 @@ const FILES = [
     [
         "./robin-hood/imagens/parte-6/p3-stage-3.webp",
         "be2c8d57"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p4-pano.webp",
+        "f4db558b"
     ],
     [
         "./robin-hood/imagens/parte-6/p4-real.webp",
@@ -2073,7 +2133,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "6765227f"
+        "c2c936b4"
     ],
     [
         "./sobre.html",

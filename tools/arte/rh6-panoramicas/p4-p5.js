@@ -2,10 +2,10 @@
         const P4 = (() => {
             // Caminho dos pés do rei no mundo (x, y dos pés, altura h do sprite: encolhe colina acima)
             const CAMINHO = [
-                { x: 420, y: 960, h: 430 },
-                { x: 1450, y: 800, h: 380 },
-                { x: 2400, y: 640, h: 320 },
-                { x: 3500, y: 470, h: 260 }
+                { x: 640, y: 900, h: 420 },
+                { x: 1900, y: 900, h: 390 },
+                { x: 2780, y: 730, h: 330 },
+                { x: 3580, y: 440, h: 240 }
             ];
             const ANDAR = { ai: [0, 1 / 3, 6], escutou: [1 / 3, 2 / 3, 7], chegou: [2 / 3, 1, 6] }; // [de, até, segundos]
             const palco = criarPalcoPano({
@@ -22,17 +22,17 @@
                 caixas: [
                     { x: 2900, y: 0, w: 1228, h: 520 },   // COLINA (o alto, com o portão)
                     { x: 250, y: 700, w: 1300, h: 324 },  // ESTRADA (o começo da subida)
-                    { x: 1430, y: 520, w: 320, h: 440 }   // PANO (Dona Nina com o cesto)
+                    { x: 1650, y: 240, w: 390, h: 560 }   // PANO (Dona Nina com o cesto)
                 ],
                 passos: {
                     ai: { som: 'p1-passos-escada', legenda: '🥾 Ai, Ai! Pedrinhas na Bota', ocupado: 6.2,
-                        trilha: [{ t: 1, cx: 700, cy: 700, z: 1.6 }, { t: 6, cx: 1450, cy: 640, z: 1.6 }] },
+                        trilha: [{ t: 1, cx: 800, cy: 680, z: 1.5 }, { t: 6, cx: 1850, cy: 620, z: 1.6 }] },
                     quentinho: { legenda: '🍞 Pão Quentinho e Pano Verde', ocupado: 2.6,
-                        trilha: [{ t: 2, cx: 1500, cy: 600, z: 2 }] },
+                        trilha: [{ t: 2, cx: 1860, cy: 560, z: 1.5 }] },
                     escutou: { som: 'p9-murmurio-salao', legenda: '👂 O Rei Escuta o Povo', ocupado: 7.2,
-                        trilha: [{ t: 4, cx: 2270, cy: 560, z: 1.7 }, { t: 7, cx: 2560, cy: 520, z: 1.7 }] },
+                        trilha: [{ t: 4, cx: 2400, cy: 580, z: 1.6 }, { t: 7, cx: 2800, cy: 520, z: 1.6 }] },
                     chegou: { legenda: '🚪 Diante do Portão Fechado', ocupado: 6.2,
-                        trilha: [{ t: 6, cx: 3550, cy: 420, z: 1.6 }] }
+                        trilha: [{ t: 6, cx: 3550, cy: 400, z: 1.6 }] }
                 },
                 cena: (ctx, v, st) => {
                     desenharPanoVista(ctx, st.panos.pano, v, 1);
@@ -72,28 +72,28 @@
                 reserva: 'p5-real.webp',
                 legendaInicial: '🧱 Portão Fechado: O Encapuzado Sobe no Caixote',
                 caixas: [
-                    { x: 420, y: 80, w: 480, h: 480 },    // MURO (o Xerife no muro)
-                    { x: 1280, y: 330, w: 360, h: 560 },  // SILÊNCIO (o rei no caixote)
-                    { x: 2780, y: 560, w: 520, h: 440 }   // ABRAÇO
+                    { x: 380, y: 80, w: 440, h: 420 },    // MURO (o Xerife no muro)
+                    { x: 1480, y: 270, w: 340, h: 680 },  // SILÊNCIO (o rei no caixote)
+                    { x: 2260, y: 380, w: 780, h: 560 }   // ABRAÇO
                 ],
                 passos: {
                     puxou: { som: 'p5-susto-multidao', legenda: '👑 O Capuz Cai: É o Rei Ricardo!', ocupado: 6.2,
-                        trilha: [{ t: 2.5, cx: 1450, cy: 560, z: 1.6 }, { t: 4, cx: 1450, cy: 560, z: 1.6 }, { t: 6, cx: 900, cy: 450, z: 1.3 }] },
+                        trilha: [{ t: 2.5, cx: 1620, cy: 560, z: 1.6 }, { t: 4, cx: 1620, cy: 560, z: 1.6 }, { t: 6, cx: 800, cy: 360, z: 1.3 }] },
                     rreeec: { som: 'p5-portao-ferro', legenda: '🚪 O Portão Se Abre por Dentro!', ocupado: 3.5,
-                        trilha: [{ t: 2, cx: 2270, cy: 520, z: 1.4 }] },
+                        trilha: [{ t: 2, cx: 2340, cy: 480, z: 1.4 }] },
                     tlim: { som: 'p3-chave-grade', legenda: '🫂 O Bando Verde Está Livre!', ocupado: 7.2,
-                        trilha: [{ t: 3, cx: 3750, cy: 600, z: 1.6 }, { t: 4, cx: 3750, cy: 600, z: 1.6 }, { t: 7, cx: 3000, cy: 600, z: 1.5 }] }
+                        trilha: [{ t: 3, cx: 3600, cy: 560, z: 1.5 }, { t: 4, cx: 3600, cy: 560, z: 1.5 }, { t: 7, cx: 2660, cy: 520, z: 1.35 }] }
                 },
                 cena: (ctx, v, st) => {
                     desenharPanoVista(ctx, st.panos.antes, v, 1);
                     revelarPano(ctx, st.buffer(), st.panos.capuz, v, [
-                        { x: 1450, y: 600, r: 380, u: progresso(st, 'puxou', 2.0, 1.4) },
-                        { x: 650, y: 300, r: 300, u: progresso(st, 'puxou', 4.5, 1.2) }
+                        { x: 1580, y: 560, r: 520, u: progresso(st, 'puxou', 2.0, 1.4) },
+                        { x: 560, y: 220, r: 420, u: progresso(st, 'puxou', 4.5, 1.2) }
                     ]);
                     revelarPano(ctx, st.buffer(), st.panos.fim, v, [
-                        { x: 2270, y: 520, r: 600, u: progresso(st, 'rreeec', 1.5, 1.8) },
-                        { x: 3750, y: 650, r: 450, u: progresso(st, 'tlim', 3.0, 1.4) },
-                        { x: 3000, y: 700, r: 500, u: progresso(st, 'tlim', 5.0, 1.4) }
+                        { x: 2560, y: 520, r: 800, u: progresso(st, 'rreeec', 1.5, 1.8) },
+                        { x: 3580, y: 540, r: 960, u: progresso(st, 'tlim', 3.0, 1.4) },
+                        { x: 2640, y: 600, r: 820, u: progresso(st, 'tlim', 5.0, 1.4) }
                     ]);
                 }
             });

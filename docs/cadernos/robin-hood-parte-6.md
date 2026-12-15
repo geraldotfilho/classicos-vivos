@@ -277,9 +277,9 @@ Detalhamento dos 31 itens produzidos:
 
 ## 5. Próximos passos
 
-0. **Panorâmicas animadas (em andamento, 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passo 1 (Cap. 72) ✅ concluído e entregue** (US$ 0,00); **trio panorâmico travado da pág. 5 (`p5-pano-antes/capuz/pano.webp`) e sprite `p12-joao` ✅ aprovados e instalados**; paradas para o humano na **pág. 14 (`p14-pano`, 2 versões)**, **`p4-pano` (2 versões)** + teto do Passo 4, e **`p12-pano-antes`/`p12-mutirao-q1` (2 versões)**. Gasto até aqui: **US$ 0,5930**.
+0. **Panorâmicas animadas (em andamento, 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passos 1 (Cap. 72), 4 (Caps. 75–76) e 5 (Cap. 83) ✅ 100% concluídos, calibrados, validados no Playwright e entregues** (gasto acumulado: **US$ 1,1456**). Falta apenas o **Passo 3 (Festa, págs. 14–15)** após aprovação da `p14-pano` v3 pelo autor.
 1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
-2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada em 2026-12-15 (§1.4) e **proposta de Ficha Musical pronta para revisão *in the loop*** em [`../narracao/ficha-musical-quem-divide-multiplica.md`](../narracao/ficha-musical-quem-divide-multiplica.md) (Sol Maior, coco/baião ~112 BPM + frevo ~132 BPM, ~2m56s master, 4 decisões em aberto). Faltam aprovação da ficha + gravação no Lyria (com autorização do gasto), recortes/minutagem e sincronização nos `<canvas>` de P14 e P15.
+2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada (§1.4), ficha musical ✅ fechada ([`../narracao/ficha-musical-quem-divide-multiplica.md`](../narracao/ficha-musical-quem-divide-multiplica.md)), **4 tomadas 1A/1B geradas no `lyria-3.5` (US$ 0,32)** e painel de audição pronto em `robin-hood/audio/cancoes/audicao-quem-divide/index.html`. Aguardando escolha da tomada pelo autor para buscar corneta CC0, recortar Parte 1/Parte 2, gerar minutagem e sincronizar nos `<canvas>` de P14 e P15.
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
 
 ---
