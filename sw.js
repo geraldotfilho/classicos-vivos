@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-d282db8c4ea1';
+const CACHE = 'classicos-vivos-a6e7beb40ca6';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "d49484d8"
+        "c8fd224d"
     ],
     [
         "./assets/js/texto.js",
@@ -1872,6 +1872,62 @@ const FILES = [
         "bfe0e7b7"
     ],
     [
+        "./robin-hood/imagens/parte-6/camadas/p14-barao-q1.webp",
+        "d3c34c26"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-barao-q2.webp",
+        "c0a2575d"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-barao-q3.webp",
+        "d3c34c26"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-guardas-q1.webp",
+        "e24b7e25"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-guardas-q2.webp",
+        "1a15cb9f"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-rei-q1.webp",
+        "54357f69"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-rei-q2.webp",
+        "8bc2c792"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-rei-q3.webp",
+        "54357f69"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-xerife-q1.webp",
+        "04ca9282"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-xerife-q2.webp",
+        "04ca9282"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-xerife-q3.webp",
+        "ea1d7fc4"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p15-ciranda-q1.webp",
+        "124467a1"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p15-ciranda-q2.webp",
+        "17c7ba7b"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p15-ciranda-q3.webp",
+        "124467a1"
+    ],
+    [
         "./robin-hood/imagens/parte-6/camadas/p4-rei-pao-q1.webp",
         "cd170b99"
     ],
@@ -2004,12 +2060,20 @@ const FILES = [
         "67ce5385"
     ],
     [
+        "./robin-hood/imagens/parte-6/p14-pano.webp",
+        "2a0d76dd"
+    ],
+    [
         "./robin-hood/imagens/parte-6/p14-real.webp",
         "ff722307"
     ],
     [
         "./robin-hood/imagens/parte-6/p15-danca-2.webp",
         "33e0651d"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/p15-pano.webp",
+        "6ce47910"
     ],
     [
         "./robin-hood/imagens/parte-6/p15-real.webp",
@@ -2133,7 +2197,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "c2c936b4"
+        "37e6462f"
     ],
     [
         "./sobre.html",

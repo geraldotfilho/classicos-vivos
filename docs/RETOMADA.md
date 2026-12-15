@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: Passos 1, 4 e 5 das panorâmicas entregues + painel de audição Lyria 1A/1B pronto; aguardando escolha da música e sim na base da Festa)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: Robin Hood Parte 6 completa em rascunho com TODAS as panorâmicas animadas + hino *Quem Divide, Multiplica* com slides da saga — pronta para leitura em família!)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,12 +10,10 @@
 
 ## 1. Estado atual
 
-- **2026-12-15 (Robin Hood Parte 6: Passos 1, 4 e 5 das panorâmicas entregues + painel Lyria 1A/1B de *Quem Divide, Multiplica*, Antigravity)**:
-  - **Panorâmicas — Passos 1 (Cap. 72), 4 (Caps. 75–76) e 5 (Cap. 83)**: ✅ **100% concluídos, calibrados, validados no Playwright (paisagem, retrato e movimento reduzido, 0 erros no console) e entregues em `robin-hood/parte-6.html`** (`rascunho: true`, zero mudança em `texto`), com correção no motor (`desenharPanoVista` clipando pedaços no `source-in`). Gasto acumulado das panorâmicas: **US$ 1,1456** (`docs/arte/gastos.csv`, abaixo do teto de US$ 1,50).
-  - **Hino *Quem Divide, Multiplica* — Painel de audição 1A vs 1B**: ✅ prompts criados em `tools/lyria/prompts/quem-divide-1a.txt` e `quem-divide-1b.txt` (frevo-canção clássico com metais leves, sem abertura falada), **4 tomadas geradas no `lyria-3.5` (US$ 0,32 em `docs/narracao/gastos.csv`)** e painel offline montado em `robin-hood/audio/cancoes/audicao-quem-divide/index.html` (as 2 tomadas da **1B** entregaram **7/7 estrofes + 6/6 refrões completos** dentro de ~2m52s–2m57s).
-  - 🛑 **Próximos passos (dependem do humano)**:
-    1. **Ouvir o painel** `robin-hood/audio/cancoes/audicao-quem-divide/index.html` e escolher a tomada vencedora (ou pedir ajustes / teste da Opção 2B acústica); depois, buscar a corneta CC0, recortar Parte 1 (Cap. 85) e Parte 2 (Cap. 86) e gerar minutagem.
-    2. **Aprovar `p14-pano` v3** (`.cache-arte/robin-hood-parte-6-panoramicas/p14-pano/2026-12-15T17-59-54.png` / grade `.cache-arte/grade-p14-v3.png`) ou pedir v4 → liberando o **Passo 3 (Festa, págs. 14–15)**, último passo do plano de panorâmicas.
+- **2026-12-15 (Robin Hood Parte 6: panorâmicas 100% concluídas + hino *Quem Divide, Multiplica* integrado com slides da saga, Antigravity)**:
+  - **Panorâmicas animadas — TODOS os 5 passos concluídos (`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`)**: ✅ Págs. 1 (Cap. 72), 4–5 (Caps. 75–76), 12 (Cap. 83) e 14–15 (Caps. 85–86) 100% calibradas, validadas no Playwright (paisagem, retrato e movimento reduzido, **0 erros no console**) e entregues em `robin-hood/parte-6.html` (`rascunho: true`, zero mudança em `texto`), com correção do `source-in` em panorâmicas 2 pedaços em `motor.js`. Gasto total de arte das panorâmicas: **US$ 1,6992** (`docs/arte/gastos.csv`).
+  - **Hino *Quem Divide, Multiplica* integrado (Caps. 85–86)**: ✅ Pág. 14 com instrumental nordestino (`quem-divide-p14.mp3`, Tomada 2 escolhida) em `extraAbaixo`; Pág. 15 com Baião festivo (`quem-divide-p15.mp3`, Aberto 3 escolhido) + sing-along sincronizado verso a verso + alternância em *cross-fade* no `<canvas>` entre a **Grande Festa panorâmica animada** (refrões + confetes) e **9 slides reais das Partes 1–5** com *Ken Burns* suave nas estrofes de história. Gasto total Lyria (10 tomadas de audição): **US$ 0,8000** (`docs/narracao/gastos.csv`).
+  - 🛑 **Próximos passos**: **leitura completa do rascunho da Parte 6 em família** (`sobre.html` → Rascunhos), avaliar se mantém a tomada do Baião ou quer testar versão com as 7 estrofes + corneta CC0 na abertura; depois, **narração PT-BR (Flex) e publicação final na estante principal (Fase 6)** (e remoção das imagens antigas de P14/P15/P5/P12 só após aprovação final).
 
 - **2026-12-15 (Robin Hood Parte 6: letra do hino final aprovada, Claude)**:
   - O humano aprovou a letra do hino dos Caps. 85–86, ***Quem Divide, Multiplica***: redondilha maior com tônicas na 3ª e na 7ª, abertura falada, refrão em quadra, **quatro estrofes de história e três de lições** (sextilhas de cordel). Arranjo aprovado: **mistura nordestina**, estrofes num coco ou baião mais calmo para a criança acompanhar e **refrão explodindo em frevo**. Letra, arranjo e o que falta em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §1.4. Só registro: a letra não entrou no texto dos capítulos e nada de imagem ou animação mudou. **Gasto: US$ 0,00.**

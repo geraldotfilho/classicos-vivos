@@ -230,3 +230,8 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-06T23:43,"--livro robin-hood --voz palavras --parte 5 --agrupar 1 --ids pregoeiro,criancas,familia,multidao --forcar --autorizado",4,740,0,0.0034
 2026-12-15T18:01,"lyria lyria-3.5 --prefixo quem-divide-1a --tomadas 2 --inicio 1 (Opção 1A: Parte 1 instrumental ~34s (refrão + estrofe + cadência) + estrofes coco/baião ~112 BPM + refrões frevo-canção ~132 BPM (final 142)) --autorizado",2,0,0,0.1600
 2026-12-15T18:03,"lyria lyria-3.5 --prefixo quem-divide-1b --tomadas 2 --inicio 1 (Opção 1B: Parte 1 instrumental curta ~20s (só tema do refrão + ponte) + estrofes coco/baião calmas ~104 BPM + refrões frevo-canção ~130 BPM (final 140)) --autorizado",2,0,0,0.1600
+2026-12-15T19:49,"lyria lyria-3.5 --prefixo quem-divide-nordestina --tomadas 1 --inicio 1 (Aberto 1 — Música festiva nordestina (Lyria livre)) --autorizado",1,0,0,0.0800
+2026-12-15T19:50,"lyria lyria-3.5 --prefixo quem-divide-frevo --tomadas 1 --inicio 1 (Aberto 2 — Frevo festivo (Lyria livre)) --autorizado",1,0,0,0.0800
+2026-12-15T19:51,"lyria lyria-3.5 --prefixo quem-divide-baiao --tomadas 1 --inicio 1 (Aberto 3 — Baião festivo (Lyria livre)) --autorizado",1,0,0,0.0800
+2026-12-15T19:51,"lyria lyria-3.5 --prefixo quem-divide-capoeira --tomadas 1 --inicio 1 (Aberto 4 — Capoeira festiva (Lyria livre)) --autorizado",1,0,0,0.0800
+2026-12-15T20:04,"lyria lyria-3.5 --prefixo quem-divide-p14-inst --tomadas 2 --inicio 1 (Pág. 14 Instrumental — Baião festivo nordestino 100% instrumental (Lyria livre)) --autorizado",2,0,0,0.1600

@@ -277,9 +277,10 @@ Detalhamento dos 31 itens produzidos:
 
 ## 5. Próximos passos
 
-0. **Panorâmicas animadas (em andamento, 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passos 1 (Cap. 72), 4 (Caps. 75–76) e 5 (Cap. 83) ✅ 100% concluídos, calibrados, validados no Playwright e entregues** (gasto acumulado: **US$ 1,1456**). Falta apenas o **Passo 3 (Festa, págs. 14–15)** após aprovação da `p14-pano` v3 pelo autor.
-1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
-2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada (§1.4), ficha musical ✅ fechada ([`../narracao/ficha-musical-quem-divide-multiplica.md`](../narracao/ficha-musical-quem-divide-multiplica.md)), **4 tomadas 1A/1B geradas no `lyria-3.5` (US$ 0,32)** e painel de audição pronto em `robin-hood/audio/cancoes/audicao-quem-divide/index.html`. Aguardando escolha da tomada pelo autor para buscar corneta CC0, recortar Parte 1/Parte 2, gerar minutagem e sincronizar nos `<canvas>` de P14 e P15.
+0. **Panorâmicas animadas (✅ 100% concluídas em 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passos 1 (Cap. 72), 2–3 (Caps. 85–86), 4 (Caps. 75–76) e 5 (Cap. 83) ✅ concluídos, calibrados, validados no Playwright (0 erros) e entregues** (gasto total de arte das panorâmicas: **US$ 1,6992**).
+1. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86) (✅ integrado em rascunho em 2026-12-15)**: `quem-divide-p14.mp3` (Tomada 2 instrumental nordestina) na pág. 14 e `quem-divide-p15.mp3` (Aberto 3 — Baião festivo) na pág. 15 com sing-along sincronizado + **9 slides reais das Partes 1–5** alternando com a Grande Festa animada nos refrões (gasto Lyria: **US$ 0,80**).
+2. **Fase 3 / 5 — Leitura completa do rascunho em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*) para aprovação final (ou ajustes finos na música/arte).
+3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
 
 ---

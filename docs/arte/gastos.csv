@@ -105,3 +105,6 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-15T18:15,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p12-pano-antes,p12-mutirao-q1",2,2,5521,2800,3977,0.0611
 2026-12-15T18:20,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p12-pano,p12-mutirao-q1",2,2,5404,2800,4012,0.0611
 2026-12-15T18:24,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p12-mutirao-q2,p12-mutirao-q3",2,2,2590,2240,9956,0.0729
+2026-12-15T19:55,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p15-pano,p14-rei-q1,p14-barao-q1,p14-xerife-q1,p14-guardas-q1,p15-ciranda-q1",6,5,12616,6160,14222,0.1552
+2026-12-15T20:02,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p15-pano,p14-xerife-q1,p14-guardas-q1,p14-rei-q2,p14-rei-q3,p14-barao-q2,p14-barao-q3,p15-ciranda-q2,p15-ciranda-q3",9,9,15210,10640,37105,0.3102
+2026-12-15T20:06,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p14-xerife-q2,p14-xerife-q3,p14-guardas-q2",3,3,3898,3360,9288,0.0882

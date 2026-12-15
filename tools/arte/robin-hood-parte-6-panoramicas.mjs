@@ -56,7 +56,7 @@ STRICTLY NOT in this image: the King or former King, the Baron, the Sheriff, any
             prompt: `${EDITAR_PANO}
 Changes (the moment of the final song, Chapter 86):
 1. Band 0%–10%: beside the open gate, [ROBIN_SEM_ARCO] (no bow, no arrows) is hanging his golden horn on a bar of the open gate, and [MARIANA_PANO_VERDE] stands smiling beside him.
-2. Band 10%–25%: [ROBIN_SEM_ARCO] is no longer on the musicians' stage; [CAUA_COM_ALAUDE] now stands at the front edge of the stage singing joyfully with his lute.
+2. Band 10%–25%: [ROBIN_SEM_ARCO] is no longer on the musicians' stage (leave his spot EMPTY); ONLY ONE [CAUA_COM_ALAUDE] stands at the front edge of the stage singing joyfully with his lute (STRICTLY NEVER duplicate Cauã — only ONE lute player on stage, alongside the drummer and tambourine player).
 3. Band 25%–47%: the honored guests are now STANDING behind the table clapping; at the right end of the table [ROSA], [MESTRA_HELENA] and [SEU_JUCA] (playing his harmonica) talk happily.
 4. Band 47%–68%: the central circle stays COMPLETELY EMPTY. On its LEFT edge: [GRILO_VERDE] (magnifying glass in his pocket) dancing beside his father [TOME], and [RAINHA_SEM_COROA] (NO crown) standing among the villagers clapping and singing. On its RIGHT edge: [JOAO] (very tall, hefty) carrying two happy children on his shoulders.
 5. Bands 68%–100%: keep them exactly as they are (empty lane, empty ground, closed clean restroom huts), and add only two wooden brooms leaning neatly against the hut wall.
@@ -87,7 +87,7 @@ Changes (the moment of the final song, Chapter 86):
             camada: true,
             tamanho: '1K',
             proporcao: '1:1',
-            prompt: `Full body, three-quarter view facing LEFT: [XERIFE] (purple outfit, purple feathered hat) scrubbing with a long wooden scrub brush, a clean wooden bucket of clear water at his feet, fluffy pure-white soap foam on the brush and up to the tip of his nose, making a funny grimace. Animation frame 1: the brush is pushed to the LEFT. STRICTLY ZERO dirt or mess: only clean water, brush and white foam.`
+            prompt: `Full body, three-quarter view facing LEFT: [XERIFE] (purple outfit, purple feathered hat) playfully mopping with a long wooden-handled deck brush, a clean wooden bucket of sparkling clear water at his feet, fluffy white soap bubbles on the brush and a comical little puff of white soap bubbles on the tip of his nose, making a funny surprised expression. Animation frame 1: the wooden brush is pushed to the LEFT. Clean bright storybook scene on flat pure magenta #FF00FF.`
         },
         {
             id: 'p14-guardas-q1',
@@ -96,7 +96,7 @@ Changes (the moment of the final song, Chapter 86):
             camada: true,
             tamanho: '1K',
             proporcao: '1:1',
-            prompt: `Full body, side by side, two friendly palace guards in grey metal armor WITHOUT helmets and WITHOUT any spear or weapon (one white young man, one Black young woman), each sweeping the floor with a straw broom and humming happily. Animation frame 1: both brooms swept to the LEFT. A tiny puff of light dust at the broom tips.`
+            prompt: `Full body, side by side, two friendly palace guards in grey metal armor WITHOUT helmets and WITHOUT any spear or weapon (one white young man, one Black young woman), each sweeping cleanly with a straw broom and humming happily. Animation frame 1: both brooms swept to the LEFT. STRICTLY NO dust, NO sand, NO dirt, NO ground, NO shadow under the brooms or feet — ONLY floating cut-out figures on pure flat magenta #FF00FF.`
         },
         {
             id: 'p15-ciranda-q1',
