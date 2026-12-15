@@ -67,6 +67,7 @@ Referência direta para o briefing de redação (4 parágrafos, ~185–195 palav
 
 ### 1.2 Música e animação dos dois capítulos finais (Caps. 85 e 86)
 
+- **Letra aprovada em 2026-12-15**: *Quem Divide, Multiplica*, com arranjo em mistura nordestina (estrofes em coco/baião, refrão em frevo). Letra, arranjo e o que falta em §1.4.
 - **Reserva explícita do humano (decisão de 2026-12-13)**: **não gerar nem fechar a letra da canção antes da redação dos capítulos**. Primeiro escrever e refinar todo o texto da Parte 6; **só ao final** o humano vai pensar com calma e refinar a canção junto com a equipe, para que seja mais um hino bem pensado e emocionante.
 - **Estrutura musical já definida para a arquitetura da parte**:
   - Ritmo **mais animado, vibrante e festivo, como um frevo**;
@@ -93,6 +94,114 @@ Referência direta para o briefing de redação (4 parágrafos, ~185–195 palav
     - **Cap. 86**: totalmente dedicado à música (**Parte 2 com voz** do novo hino em ritmo tipo frevo) e grande animação rica em detalhes.
 11. **Gisberto fica fora da P6** (arco encerrado no brejo do sapo do Cap. 60).
 12. **O recibo de Tainá (P5, Cap. 68) fica fora da P6** (a P5 não muda); no Cap. 77, cuidar da redação ao mencionar o papel assinado por Mestra Helena (P3) para não confundir.
+
+### 1.4 O hino final: *Quem Divide, Multiplica* (letra aprovada pelo humano em 2026-12-15)
+
+> Fase 2c, passo 1 do fluxo das canções ([`../EQUIPE-SWARM.md`](../EQUIPE-SWARM.md) §5): **letra aprovada pelo humano**, escrita com ele no chat e copiada aqui sem mudar palavras (as tônicas estão em MAIÚSCULAS, como ele aprovou). Substitui os rascunhos que repetiam *Esperançar*: ele quis uma letra inédita, que resuma a saga e as lições, com métrica para musicar. **A letra ainda não entrou no texto dos capítulos** e nada de imagem ou animação mudou por causa dela.
+>
+> O pedido que deu forma à letra (humano, 2026-12-15): dividir em duas partes, mais ou menos metade (ou um pouco mais) contando a história e o resto para as mudanças e as lições, porque a versão anterior contava tudo muito corrido e ficava difícil para a criança acompanhar tanta referência rápida.
+
+**Métrica**: redondilha maior (7 sílabas) em todos os versos, com tônica fixa na 3ª e na 7ª sílaba, marcadas em MAIÚSCULAS. Estrofes em sextilha de cordel (rima nos versos pares) e refrão em quadra, tudo no mesmo compasso.
+
+**Forma**: abertura falada e refrão. Na primeira parte, quatro estrofes contam a história devagar, um momento em cada estrofe. Na segunda, três estrofes falam do que mudou e do que a gente aprendeu. O refrão volta a cada duas estrofes e fecha a canção.
+
+**Arranjo aprovado (humano, 2026-12-15): mistura nordestina.** As estrofes da história vão num **coco ou baião mais calmo**, para a criança acompanhar cada momento, e o **refrão explode em frevo**. Motivo: com tônicas fixas na 3ª e na 7ª, cada verso tem duas batidas fortes e encaixa em qualquer compasso binário. A marchinha e o frevo-canção são o encaixe mais natural do refrão (o povo canta junto), mas frevo rápido demais nas estrofes atropela a história; por isso a história fica no coco/baião e o frevo entra no refrão. Samba de roda e ijexá foram considerados e ficaram de fora (estrofes de seis versos longas demais para pergunta e resposta; ijexá lento e samba-reggae pede frases mais curtas). Andamento, tonalidade e mapa de tempos ficam para a ficha musical.
+
+#### Abertura (falada)
+
+> Corneta: tuuu, tuuu, tuuu!
+> Cauã: Cheguem mais perto, que hoje a festa é nossa!
+
+#### Refrão
+
+> Quem diVIde, multiPLIca!
+> Quem esCUta, faz a PAZ!
+> Bate o PÉ, que a mesa é GRANde,
+> e ninGUÉM fica pra TRÁS!
+
+#### Primeira parte: a história
+
+**1. O rei distante**
+
+> Lá no ALto, o rei coMIa
+> sem dar NAda à multiDÃO;
+> o XeRIfe foi coBRAR,
+> e ToMÉ foi pra priSÃO.
+> Robin CORre pra floRESta
+> com o GRIlo pela MÃO.
+
+**2. O Grande Carvalho**
+
+> Sob a SOMbra do CarVAlho
+> cada GAlho é um aBRIgo;
+> quem cheGAva sem riQUEza
+> ganha a FORça de um aMIgo.
+> DevolVER não é rouBAR,
+> e ToMÉ volta pro TRIgo.
+
+*Refrão*
+
+**3. A canção**
+
+> Um canTOR chegou na FEIra,
+> pôs o REIno pra canTAR;
+> proiBIram a canÇÃO,
+> mas quem POde prender o AR?
+> Mil lanTERnas na suBIda:
+> vila inTEIra a camiNHAR.
+
+**4. O visitante**
+
+> Sem coROa e sem XeRIfe,
+> foi alGUÉM ver gente PREsa;
+> diviDIram pão quenTInho,
+> e enconTROU ali noBREza.
+> Cai o PAno do caPUZ:
+> era o REI! Quanta surPREsa!
+
+*Refrão*
+
+#### Segunda parte: o que a gente aprendeu
+
+**5. O portão aberto**
+
+> O porTÃO se abriu por DENtro,
+> e o mais FORte diz: erREI!
+> Todo MUNdo tem deFEsa,
+> e a raInha segue a LEI.
+> DerruBOU? Junta a faRInha!
+> Grilo DISse, e eu guarDEI.
+
+**6. O novo combinado**
+
+> Quem tem MUIto paga MAIS:
+> vira esCOla de verDAde;
+> vai o OUro, fica a TERra
+> pra planTAR com liberDAde;
+> cada VOZ tem seu luGAR,
+> sem deGRAU de majesTAde.
+
+*Refrão*
+
+**7. A festa**
+
+> Quem serVIa hoje SENta;
+> quem manDAva, de banDEja!
+> O XeRIfe, de escoVÃO,
+> faz caREta: ninguém VEja!
+> E a raInha, lá no MEIo
+> dessa RODa que fesTEja.
+
+*Refrão duas vezes, a última mais rápida, com o povo inteiro cantando.*
+
+#### O que falta fazer com o hino (frente paralela às panorâmicas)
+
+1. **Ficha musical** (`@compositor-arranjador`, passo 2 do fluxo): tonalidade, andamento das estrofes em coco/baião e do refrão em frevo, a virada entre os dois, extensão vocal (Cauã + coro com crianças) e o **mapa de tempos**, já pensando nas duas partes da faixa master (§1.2): **Parte 1 instrumental no Cap. 85** (festa e reparação) e **Parte 2 com voz no Cap. 86**. Cuidado do arranjo: o frevo não pode atropelar as estrofes da história. → o humano aprova.
+2. **Lyria** (`@prompt-lyria`, passo 3): prompt com a letra literal (sem as MAIÚSCULAS de tônica, que são só guia de métrica), `--seco` com o custo, **autorização do humano para o gasto**, 3 ou 4 tomadas e página de audição para ele escolher.
+3. **Recortes, minutagem e integração** (passo 4): recortar as duas partes, gerar a minutagem dos versos e sincronizar com os `<canvas>` das págs. 14 e 15 (`rh6-canvas-14`, `rh6-canvas-15`), com o botão e o sing-along fora da gravura (`extraAbaixo`), como foi feito com *Esperançar* nos Caps. 59 e 71.
+4. **Colocar a letra no texto dos Caps. 85–86**, do jeito que o humano decidir na integração.
+
+Isto corre **em paralelo** com as panorâmicas animadas (§5, item 0): as duas frentes se encontram nas págs. 14 e 15, então quem chegar primeiro deixa espaço para a outra (a animação da festa deve aceitar a minutagem do hino depois).
 
 ---
 
@@ -170,7 +279,7 @@ Detalhamento dos 31 itens produzidos:
 
 0. **Panorâmicas animadas (próxima coisa a fazer, 2026-12-15)**: executar [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) (Caps. 72, 85–86, 75–76 e 83; código pronto em `tools/arte/rh6-panoramicas/`, 36 pedidos de arte em `tools/arte/robin-hood-parte-6-panoramicas.mjs`).
 1. **Fase 3 / 5 — Leitura do rascunho ilustrado e animado em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*).
-2. **Fase 2c — O novo hino em ritmo de frevo (Caps. 85–86)**: pensar, escrever e refinar a letra e a estrutura musical das duas partes (instrumental no Cap. 85, cantada no Cap. 86) junto com o humano e sincronizar nos `<canvas>` de P14 e P15.
+2. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86), em paralelo com o item 0**: letra ✅ aprovada em 2026-12-15 (§1.4). Falta a ficha musical (estrofes em coco/baião, refrão em frevo; instrumental no Cap. 85, cantada no Cap. 86), a gravação no Lyria (com autorização do gasto), os recortes e a minutagem, e a sincronização nos `<canvas>` de P14 e P15.
 3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
 
 ---

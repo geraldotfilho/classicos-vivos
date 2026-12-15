@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: próximo passo = plano executivo das panorâmicas animadas da Parte 6 de Robin Hood)
+# 🔁 Retomada — onde o trabalho parou (2026-12-15: próximo passo = plano executivo das panorâmicas animadas da Parte 6 de Robin Hood; em paralelo, o hino final *Quem Divide, Multiplica*)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,10 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-15 (Robin Hood Parte 6: letra do hino final aprovada, Claude)**:
+  - O humano aprovou a letra do hino dos Caps. 85–86, ***Quem Divide, Multiplica***: redondilha maior com tônicas na 3ª e na 7ª, abertura falada, refrão em quadra, **quatro estrofes de história e três de lições** (sextilhas de cordel). Arranjo aprovado: **mistura nordestina**, estrofes num coco ou baião mais calmo para a criança acompanhar e **refrão explodindo em frevo**. Letra, arranjo e o que falta em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §1.4. Só registro: a letra não entrou no texto dos capítulos e nada de imagem ou animação mudou. **Gasto: US$ 0,00.**
+  - 🛑 **Frente paralela às panorâmicas (que continuam sendo o próximo passo, logo abaixo)**: ficha musical (`@compositor-arranjador`, aprovada pelo humano) → gravação no Lyria com autorização do gasto (`@prompt-lyria`, Parte 1 instrumental no Cap. 85 e Parte 2 com voz no Cap. 86, numa faixa master) → recortes e minutagem → sincronizar com os `<canvas>` das págs. 14 e 15 e pôr a letra no texto, como foi feito com *Esperançar*. As duas frentes se encontram nas págs. 14–15: a animação da festa deve aceitar a minutagem do hino depois.
 
 - **2026-12-15 (Robin Hood Parte 6: plano executivo das panorâmicas animadas, Claude)**:
   - A pedido do humano, o Claude escolheu as melhores ideias do estudo de animações da Parte 6 e escreveu um plano que um agente mais simples executa sem decidir desenho: [`PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md). Seleção: Cap. 72 (pág. 1, custo zero, reaproveita a panorâmica da Parte 5), a Grande Festa dos Caps. 85–86 (págs. 14–15), a subida e o portão dos Caps. 75–76 (págs. 4–5) e as aldeias do Cap. 83 (pág. 12). Fora: Cap. 84 e as demais páginas.
