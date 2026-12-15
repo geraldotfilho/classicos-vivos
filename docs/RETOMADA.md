@@ -10,6 +10,9 @@
 
 ## 1. Estado atual
 
+- **2026-12-15 (Robin Hood Parte 6: refino literário autônomo do texto, Claude)**:
+  - A pedido do humano, o `@revisor-literario` escolheu sozinho entre as 49 sugestões (S1–S49) e aplicou o refino direto em [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) (`rascunho: true`), sem mudar enredo, arcos, imagens, animações, atividades nem o hino. Detalhes do que entrou e do que ficou de fora em [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) (última seção). `sw.js` regenerado. **Gasto: US$ 0,00.**
+  - 🛑 **Próximo passo**: o humano lê o texto refinado no rascunho (`sobre.html` → Rascunhos) e deixa observações pelo botão de anotar; depois, canção em frevo dos Caps. 85–86 (Fase 2c), narração PT-BR e publicação (Fase 6).
 - **2026-12-14 (noite — Robin Hood Parte 6: issues `#107`–`#120`, revisão págs. 10–15 e animações refeitas com Nano Banana 3 e áudios reais CC0)**:
   - **Proibido som robótico em animações**: regra permanente gravada em `AGENTS.md` (§2.1), `docs/RECEITA-CLASSICO-VIVO.md` (§6.2 e §8), `docs/DIRETRIZES_ROBIN_HOOD.md` (§11.1) e `docs/EQUIPE-SWARM.md` (§3); todos os `createOscillator` de animação foram removidos de [`robin-hood/parte-6.html`](../robin-hood/parte-6.html) e substituídos por **19 efeitos sonoros reais CC0 (Freesound)** em `robin-hood/audio/efeitos/*.mp3`.
   - **Remoção total das animações antigas + reconstrução `RH6`**: eliminados os 14 overlays SVG (`c-*`) e `.rh6-fx-*`; implementados controladores `RH6` (`P3`, `P5`, `P6`, `P7`, `P8` com queixo calibrado, `P9`, `P10`, `P11` lupa em `<canvas>`, `P12` mutirão em `<canvas>`, `P13` 5 etapas + hotspot `LIVRO`, `P14` 3 quadros em `<canvas>` + bolhas, `P15` 2 quadros em `<canvas>` + passarinhos).

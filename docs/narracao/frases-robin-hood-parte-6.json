@@ -81,9 +81,9 @@
       "id": "p0-s9",
       "pagina": 0,
       "paragrafo": 2,
-      "texto": "Logo as provas chegam à mesa, e o reino inteiro constrói um novo combinado de leis mais justas.",
-      "fala": "Logo as provas chegam à mesa, e o reino inteiro constrói um novo combinado de leis mais justas.",
-      "hash": "44a9050572"
+      "texto": "Logo as provas chegam à mesa, e o reino inteiro escreve junto um novo combinado de leis mais justas.",
+      "fala": "Logo as provas chegam à mesa, e o reino inteiro escreve junto um novo combinado de leis mais justas.",
+      "hash": "1b749772b6"
     },
     {
       "id": "p0-s10",
@@ -186,9 +186,9 @@
       "id": "p1-s11",
       "pagina": 1,
       "paragrafo": 2,
-      "texto": "A Rainha Leonor deu um passo à frente e o cortou, serena e firme: — Não é revolta, Xerife.",
-      "fala": "A Rainha Leonor deu um passo à frente e o cortou, serena e firme: Não é revolta, Xerife.",
-      "hash": "1c82c14115"
+      "texto": "A Rainha Leonor deu um passo à frente e o cortou, serena: — Não é revolta, Xerife.",
+      "fala": "A Rainha Leonor deu um passo à frente e o cortou, serena: Não é revolta, Xerife.",
+      "hash": "8dde7a43bb"
     },
     {
       "id": "p1-s12",
@@ -234,9 +234,9 @@
       "id": "p1-s17",
       "pagina": 1,
       "paragrafo": 3,
-      "texto": "Pela primeira vez, ficou calado, pensando de verdade.",
-      "fala": "Pela primeira vez, ficou calado, pensando de verdade.",
-      "hash": "aa83aaf473"
+      "texto": "E ficou calado, pensando de verdade, tão quieto que nem lembrou do bolinho de mel no tapete.",
+      "fala": "E ficou calado, pensando de verdade, tão quieto que nem lembrou do bolinho de mel no tapete.",
+      "hash": "3a05b789fa"
     },
     {
       "id": "p2-s0",
@@ -251,9 +251,9 @@
       "id": "p2-s1",
       "pagina": 2,
       "paragrafo": 0,
-      "texto": "A Rainha Leonor pediu ao Xerife que esperasse no corredor por um instante.",
-      "fala": "A Rainha Leonor pediu ao Xerife que esperasse no corredor por um instante.",
-      "hash": "7d44bcc69c"
+      "texto": "A Rainha Leonor mandou o Xerife esperar no corredor.",
+      "fala": "A Rainha Leonor mandou o Xerife esperar no corredor.",
+      "hash": "c47df1c822"
     },
     {
       "id": "p2-s2",
@@ -275,17 +275,17 @@
       "id": "p2-s4",
       "pagina": 2,
       "paragrafo": 1,
-      "texto": "O Rei Ricardo arregalou os olhos, sem acreditar: — O meu próprio Xerife fez uma coisa dessas?!",
-      "fala": "O Rei Ricardo arregalou os olhos, sem acreditar: O meu próprio Xerife fez uma coisa dessas?!",
-      "hash": "8e6755e05a"
+      "texto": "O Rei Ricardo arregalou os olhos: — O meu próprio Xerife fez uma coisa dessas?!",
+      "fala": "O Rei Ricardo arregalou os olhos: O meu próprio Xerife fez uma coisa dessas?!",
+      "hash": "2297f9d630"
     },
     {
       "id": "p2-s5",
       "pagina": 2,
       "paragrafo": 1,
-      "texto": "A Rainha segurou as mãos dele, firme e carinhosa: — Não precisa acreditar só em mim, Ricardo.",
-      "fala": "A Rainha segurou as mãos dele, firme e carinhosa: Não precisa acreditar só em mim, Ricardo.",
-      "hash": "45906c0613"
+      "texto": "A Rainha segurou as mãos dele com carinho: — Não precisa acreditar só em mim, Ricardo.",
+      "fala": "A Rainha segurou as mãos dele com carinho: Não precisa acreditar só em mim, Ricardo.",
+      "hash": "eb241f99cd"
     },
     {
       "id": "p2-s6",
@@ -299,25 +299,25 @@
       "id": "p2-s7",
       "pagina": 2,
       "paragrafo": 2,
-      "texto": "A um sinal da Rainha, Tonho chegou da lavanderia trazendo uma capa simples de viagem, com um CAPUZ bem fundo.",
-      "fala": "A um sinal da Rainha, Tonho chegou da lavanderia trazendo uma capa simples de viagem, com um capuz bem fundo.",
-      "hash": "b493acde5c"
+      "texto": "A um sinal da Rainha, Tonho chegou da lavanderia com uma capa simples de viagem e um CAPUZ bem fundo.",
+      "fala": "A um sinal da Rainha, Tonho chegou da lavanderia com uma capa simples de viagem e um capuz bem fundo.",
+      "hash": "aa774073ad"
     },
     {
       "id": "p2-s8",
       "pagina": 2,
       "paragrafo": 2,
-      "texto": "Pela primeira vez na vida, o rei largou o veludo fofo e vestiu aquele pano grosso.",
-      "fala": "Pela primeira vez na vida, o rei largou o veludo fofo e vestiu aquele pano grosso.",
-      "hash": "fbd90007d5"
+      "texto": "O rei nunca tinha vestido um pano tão grosso!",
+      "fala": "O rei nunca tinha vestido um pano tão grosso!",
+      "hash": "01e1da882e"
     },
     {
       "id": "p2-s9",
       "pagina": 2,
       "paragrafo": 2,
-      "texto": "Ficou todo desajeitado, puxando o capuz caído sobre o nariz!",
-      "fala": "Ficou todo desajeitado, puxando o capuz caído sobre o nariz!",
-      "hash": "953fcb4107"
+      "texto": "Largou o veludo fofo e ficou todo desajeitado, com o capuz caindo sobre o nariz.",
+      "fala": "Largou o veludo fofo e ficou todo desajeitado, com o capuz caindo sobre o nariz.",
+      "hash": "70fd223c89"
     },
     {
       "id": "p2-s10",
@@ -344,6 +344,14 @@
       "hash": "ed87aa5896"
     },
     {
+      "id": "p2-s13",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "E o Xerife ficou ali no corredor, vigiando a porta de um rei que nem estava mais lá.",
+      "fala": "E o Xerife ficou ali no corredor, vigiando a porta de um rei que nem estava mais lá.",
+      "hash": "a4cd9b595a"
+    },
+    {
       "id": "p3-s0",
       "pagina": 3,
       "paragrafo": -1,
@@ -364,36 +372,44 @@
       "id": "p3-s2",
       "pagina": 3,
       "paragrafo": 0,
-      "texto": "Antes de subir ao portão, ele passou primeiro pela cadeia para ver os prisioneiros de perto.",
-      "fala": "Antes de subir ao portão, ele passou primeiro pela cadeia para ver os prisioneiros de perto.",
-      "hash": "c3493aef9b"
+      "texto": "Antes de subir ao portão, ele quis ver os prisioneiros de perto.",
+      "fala": "Antes de subir ao portão, ele quis ver os prisioneiros de perto.",
+      "hash": "0d8957f7b2"
     },
     {
       "id": "p3-s3",
       "pagina": 3,
       "paragrafo": 0,
-      "texto": "Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião ver seu rosto e levou o dedo aos lábios pedindo segredo.",
-      "fala": "Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião ver seu rosto e levou o dedo aos lábios pedindo segredo.",
-      "hash": "d06281b552"
+      "texto": "Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião e levou o dedo aos lábios: psiu!",
+      "fala": "Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião e levou o dedo aos lábios: psiu!",
+      "hash": "4c322868a7"
     },
     {
       "id": "p3-s4",
       "pagina": 3,
       "paragrafo": 0,
-      "texto": "O carcereiro arregalou os olhos de espanto, assentiu baixinho, girou a chave de latão, tlim, tlim, e anunciou apenas que um VISITANTE queria conversar.",
-      "fala": "O carcereiro arregalou os olhos de espanto, assentiu baixinho, girou a chave de latão, tlim, tlim, e anunciou apenas que um visitante queria conversar.",
-      "hash": "a230af394d"
+      "texto": "O carcereiro arregalou os olhos e girou a chave de latão, tlim, tlim.",
+      "fala": "O carcereiro arregalou os olhos e girou a chave de latão, tlim, tlim.",
+      "hash": "59cff44f6a"
     },
     {
       "id": "p3-s5",
       "pagina": 3,
-      "paragrafo": 1,
-      "texto": "Mesmo presos na cela clara, os sete amigos e Seu Juca receberam o desconhecido como HÓSPEDE de honra!",
-      "fala": "Mesmo presos na cela clara, os sete amigos e Seu Juca receberam o desconhecido como hóspede de honra!",
-      "hash": "34c0496f56"
+      "paragrafo": 0,
+      "texto": "Para os presos, anunciou apenas que um VISITANTE queria conversar.",
+      "fala": "Para os presos, anunciou apenas que um visitante queria conversar.",
+      "hash": "7e005961ed"
     },
     {
       "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Mesmo presos na cela de pedra, os sete amigos e Seu Juca receberam o desconhecido como HÓSPEDE de honra!",
+      "fala": "Mesmo presos na cela de pedra, os sete amigos e Seu Juca receberam o desconhecido como hóspede de honra!",
+      "hash": "1e70c563a4"
+    },
+    {
+      "id": "p3-s7",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Partiram o pão fresco e serviram água fria na caneca.",
@@ -401,7 +417,7 @@
       "hash": "b8591ee245"
     },
     {
-      "id": "p3-s7",
+      "id": "p3-s8",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.",
@@ -409,15 +425,15 @@
       "hash": "77f2cb9e26"
     },
     {
-      "id": "p3-s8",
+      "id": "p3-s9",
       "pagina": 3,
       "paragrafo": 2,
-      "texto": "Seu Juca puxou a GAITA prateada, e Cauã, só na voz, improvisou versinhos rimados de boas-vindas enquanto o bando batia palmas no ritmo.",
-      "fala": "Seu Juca puxou a gaita prateada, e Cauã, só na voz, improvisou versinhos rimados de boas-vindas enquanto o bando batia palmas no ritmo.",
-      "hash": "84808352d3"
+      "texto": "Seu Juca puxou a GAITA prateada, e Cauã, só na voz, improvisou versinhos de boas-vindas enquanto o bando batia palmas no ritmo.",
+      "fala": "Seu Juca puxou a gaita prateada, e Cauã, só na voz, improvisou versinhos de boas-vindas enquanto o bando batia palmas no ritmo.",
+      "hash": "dd4e304f6d"
     },
     {
-      "id": "p3-s9",
+      "id": "p3-s10",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?",
@@ -425,7 +441,7 @@
       "hash": "2b8da3145e"
     },
     {
-      "id": "p3-s10",
+      "id": "p3-s11",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Robin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens.",
@@ -433,7 +449,7 @@
       "hash": "56473d3664"
     },
     {
-      "id": "p3-s11",
+      "id": "p3-s12",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "— E vocês têm como provar tudo isso? — perguntou o visitante.",
@@ -441,20 +457,28 @@
       "hash": "e3817e8709"
     },
     {
-      "id": "p3-s12",
+      "id": "p3-s13",
       "pagina": 3,
       "paragrafo": 3,
-      "texto": "Robin sorriu tranquilo: — Quem tem as provas é Mariana.",
-      "fala": "Robin sorriu tranquilo: Quem tem as provas é Mariana.",
-      "hash": "7861dd9034"
+      "texto": "Robin sorriu: — Quem tem as provas é Mariana.",
+      "fala": "Robin sorriu: Quem tem as provas é Mariana.",
+      "hash": "223aff26bd"
     },
     {
-      "id": "p3-s13",
+      "id": "p3-s14",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Ela está lá fora, esperando o rei ouvir.",
       "fala": "Ela está lá fora, esperando o rei ouvir.",
       "hash": "4455e4c096"
+    },
+    {
+      "id": "p3-s15",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Debaixo do capuz, alguém engoliu em seco.",
+      "fala": "Debaixo do capuz, alguém engoliu em seco.",
+      "hash": "a8cc9104f7"
     },
     {
       "id": "p4-s0",
@@ -469,9 +493,9 @@
       "id": "p4-s1",
       "pagina": 4,
       "paragrafo": 0,
-      "texto": "Saindo da cadeia, o visitante encapuzado começou a subir a COLINA bem atrás da multidão.",
-      "fala": "Saindo da cadeia, o visitante encapuzado começou a subir a colina bem atrás da multidão.",
-      "hash": "ebbfd82542"
+      "texto": "O visitante encapuzado começou a subir a COLINA bem atrás da multidão.",
+      "fala": "O visitante encapuzado começou a subir a colina bem atrás da multidão.",
+      "hash": "a9f010a3bf"
     },
     {
       "id": "p4-s2",
@@ -493,12 +517,20 @@
       "id": "p4-s4",
       "pagina": 4,
       "paragrafo": 1,
-      "texto": "Perto dali, Dona Nina, de xale nos ombros e trança grisalha, reparou no passo cansado dele.",
-      "fala": "Perto dali, Dona Nina, de xale nos ombros e trança grisalha, reparou no passo cansado dele.",
-      "hash": "472daae034"
+      "texto": "Perto dali, Dona Nina descia com um cesto de pão para quem chegava cansado.",
+      "fala": "Perto dali, Dona Nina descia com um cesto de pão para quem chegava cansado.",
+      "hash": "927a38bc55"
     },
     {
       "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "De xale nos ombros e trança grisalha, ela reparou no passo arrastado dele.",
+      "fala": "De xale nos ombros e trança grisalha, ela reparou no passo arrastado dele.",
+      "hash": "8bbc4f9245"
+    },
+    {
+      "id": "p4-s6",
       "pagina": 4,
       "paragrafo": 1,
       "texto": "Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um PANO verde para amarrar no braço.",
@@ -506,7 +538,7 @@
       "hash": "ac824d82a3"
     },
     {
-      "id": "p4-s6",
+      "id": "p4-s7",
       "pagina": 4,
       "paragrafo": 1,
       "texto": "O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.",
@@ -514,7 +546,7 @@
       "hash": "979cf5ce5e"
     },
     {
-      "id": "p4-s7",
+      "id": "p4-s8",
       "pagina": 4,
       "paragrafo": 2,
       "texto": "Subindo no meio das famílias, o rei escutou de verdade.",
@@ -522,7 +554,7 @@
       "hash": "e805d322a2"
     },
     {
-      "id": "p4-s8",
+      "id": "p4-s9",
       "pagina": 4,
       "paragrafo": 2,
       "texto": "Um feirante contou que o imposto dobrado esvaziava a mesa de casa.",
@@ -530,23 +562,31 @@
       "hash": "77652de0c6"
     },
     {
-      "id": "p4-s9",
-      "pagina": 4,
-      "paragrafo": 2,
-      "texto": "Uma lavradora falou de vizinhos trancados sem prova nem julgamento.",
-      "fala": "Uma lavradora falou de vizinhos trancados sem prova nem julgamento.",
-      "hash": "8332e81210"
-    },
-    {
       "id": "p4-s10",
       "pagina": 4,
       "paragrafo": 2,
-      "texto": "Ninguém gritava nem procurava briga: só diziam firme o que viviam todo dia.",
-      "fala": "Ninguém gritava nem procurava briga: só diziam firme o que viviam todo dia.",
-      "hash": "4611ee176a"
+      "texto": "Uma vizinha da Vila do Moinho lembrou do moleiro preso por uma farinha escondida que nem existia.",
+      "fala": "Uma vizinha da Vila do Moinho lembrou do moleiro preso por uma farinha escondida que nem existia.",
+      "hash": "788c9e5115"
     },
     {
       "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Ninguém gritava.",
+      "fala": "Ninguém gritava.",
+      "hash": "f7574de0c9"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Cada um só contava, com calma, o que vivia todo dia.",
+      "fala": "Cada um só contava, com calma, o que vivia todo dia.",
+      "hash": "54dbfc7770"
+    },
+    {
+      "id": "p4-s13",
       "pagina": 4,
       "paragrafo": 3,
       "texto": "Suado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina.",
@@ -554,7 +594,7 @@
       "hash": "c1cee5fcac"
     },
     {
-      "id": "p4-s12",
+      "id": "p4-s14",
       "pagina": 4,
       "paragrafo": 3,
       "texto": "Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora.",
@@ -637,29 +677,37 @@
     {
       "id": "p5-s9",
       "pagina": 5,
+      "paragrafo": 1,
+      "texto": "E lá atrás, Dona Nina tapou a boca com as duas mãos: tinha dado pão e pano verde para o rei!",
+      "fala": "E lá atrás, Dona Nina tapou a boca com as duas mãos: tinha dado pão e pano verde para o rei!",
+      "hash": "ec72e0128d"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
       "paragrafo": 2,
       "texto": "Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora!",
       "fala": "Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: Abram o portão agora!",
       "hash": "c4f8eda5a7"
     },
     {
-      "id": "p5-s10",
-      "pagina": 5,
-      "paragrafo": 2,
-      "texto": "As grandes folhas de ferro giraram por dentro, rangendo largo: rreeec!",
-      "fala": "As grandes folhas de ferro giraram por dentro, rangendo largo: rreeec!",
-      "hash": "e7827129c0"
-    },
-    {
       "id": "p5-s11",
       "pagina": 5,
       "paragrafo": 2,
-      "texto": "O rei olhou para o povo e mandou soltar na mesma hora o Bando Verde e Seu Juca da cadeia.",
-      "fala": "O rei olhou para o povo e mandou soltar na mesma hora o Bando Verde e Seu Juca da cadeia.",
-      "hash": "c192e3def4"
+      "texto": "Os dois lados do portão de ferro giraram por dentro, bem devagar: rreeec!",
+      "fala": "Os dois lados do portão de ferro giraram por dentro, bem devagar: rreeec!",
+      "hash": "972d3f8009"
     },
     {
       "id": "p5-s12",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "E o rei mandou soltar o Bando Verde e Seu Juca.",
+      "fala": "E o rei mandou soltar o Bando Verde e Seu Juca.",
+      "hash": "9f29574fe8"
+    },
+    {
+      "id": "p5-s13",
       "pagina": 5,
       "paragrafo": 3,
       "texto": "Bastião voou até a grade, e a chave de latão cantou, tlim, tlim!",
@@ -667,7 +715,7 @@
       "hash": "00bcd60e6e"
     },
     {
-      "id": "p5-s13",
+      "id": "p5-s14",
       "pagina": 5,
       "paragrafo": 3,
       "texto": "Os sete amigos e Seu Juca subiram a colina num pulo.",
@@ -675,7 +723,7 @@
       "hash": "c2eb1c7bc9"
     },
     {
-      "id": "p5-s14",
+      "id": "p5-s15",
       "pagina": 5,
       "paragrafo": 3,
       "texto": "Mariana correu ao encontro deles num ABRAÇO apertado, de olhos brilhando e a bolsinha das provas firme na mão.",
@@ -695,28 +743,36 @@
       "id": "p6-s1",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "O grande salão do palácio abriu as portas para o povo entrar.",
-      "fala": "O grande salão do palácio abriu as portas para o povo entrar.",
-      "hash": "2f70ea8cf2"
+      "texto": "O grande salão abriu as portas para o povo entrar.",
+      "fala": "O grande salão abriu as portas para o povo entrar.",
+      "hash": "f72a5e0b42"
     },
     {
       "id": "p6-s2",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "O rei pediu à Rainha Leonor que conduzisse o JULGAMENTO, porque ela sabia ouvir.",
-      "fala": "O rei pediu à Rainha Leonor que conduzisse o julgamento, porque ela sabia ouvir.",
-      "hash": "62111d00c0"
+      "texto": "O rei pôs de volta a coroa, mas deixou o pano verde no braço.",
+      "fala": "O rei pôs de volta a coroa, mas deixou o pano verde no braço.",
+      "hash": "6753ea7377"
     },
     {
       "id": "p6-s3",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "A Rainha bateu a palma na MESA e avisou firme: — Canção bonita não é prova.",
-      "fala": "A Rainha bateu a palma na mesa e avisou firme: Canção bonita não é prova.",
-      "hash": "2bd69c8804"
+      "texto": "E pediu à Rainha Leonor que conduzisse o JULGAMENTO.",
+      "fala": "E pediu à Rainha Leonor que conduzisse o julgamento.",
+      "hash": "59e38b5ba5"
     },
     {
       "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "A Rainha bateu de leve com a mão na MESA e avisou: — Canção bonita não é prova.",
+      "fala": "A Rainha bateu de leve com a mão na mesa e avisou: Canção bonita não é prova.",
+      "hash": "a5a4ebf68d"
+    },
+    {
+      "id": "p6-s5",
       "pagina": 6,
       "paragrafo": 0,
       "texto": "O que vocês têm para mostrar aqui?",
@@ -724,7 +780,7 @@
       "hash": "ceac01fe64"
     },
     {
-      "id": "p6-s5",
+      "id": "p6-s6",
       "pagina": 6,
       "paragrafo": 1,
       "texto": "Lady Mariana deu um passo à frente e abriu a bolsinha de couro.",
@@ -732,7 +788,7 @@
       "hash": "db3c9053a8"
     },
     {
-      "id": "p6-s6",
+      "id": "p6-s7",
       "pagina": 6,
       "paragrafo": 1,
       "texto": "Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira.",
@@ -740,7 +796,7 @@
       "hash": "bc0549c821"
     },
     {
-      "id": "p6-s7",
+      "id": "p6-s8",
       "pagina": 6,
       "paragrafo": 1,
       "texto": "Bem no pé da folha, o selo roxo cheio de tinta e a assinatura do Xerife provavam que os documentos eram reais!",
@@ -748,7 +804,7 @@
       "hash": "59a0eb4293"
     },
     {
-      "id": "p6-s8",
+      "id": "p6-s9",
       "pagina": 6,
       "paragrafo": 2,
       "texto": "Depois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou!",
@@ -756,15 +812,15 @@
       "hash": "32bea369b7"
     },
     {
-      "id": "p6-s9",
+      "id": "p6-s10",
       "pagina": 6,
       "paragrafo": 2,
-      "texto": "Na mesma hora, a própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
-      "fala": "Na mesma hora, a própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
-      "hash": "950c905598"
+      "texto": "A própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
+      "fala": "A própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
+      "hash": "87a3143102"
     },
     {
-      "id": "p6-s10",
+      "id": "p6-s11",
       "pagina": 6,
       "paragrafo": 2,
       "texto": "Logo atrás vieram as TESTEMUNHAS: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.",
@@ -772,15 +828,15 @@
       "hash": "6b1879db10"
     },
     {
-      "id": "p6-s11",
+      "id": "p6-s12",
       "pagina": 6,
       "paragrafo": 3,
-      "texto": "A mentira inteira desmoronou diante do salão lotado.",
-      "fala": "A mentira inteira desmoronou diante do salão lotado.",
-      "hash": "2a8abd3a1c"
+      "texto": "Diante do salão lotado, a mentira do Xerife se desmanchou feito pão molhado.",
+      "fala": "Diante do salão lotado, a mentira do Xerife se desmanchou feito pão molhado.",
+      "hash": "efab69d01b"
     },
     {
-      "id": "p6-s12",
+      "id": "p6-s13",
       "pagina": 6,
       "paragrafo": 3,
       "texto": "A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer.",
@@ -788,7 +844,7 @@
       "hash": "254305cbea"
     },
     {
-      "id": "p6-s13",
+      "id": "p6-s14",
       "pagina": 6,
       "paragrafo": 3,
       "texto": "Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!",
@@ -808,118 +864,118 @@
       "id": "p7-s1",
       "pagina": 7,
       "paragrafo": 0,
-      "texto": "De repente, a cortina de veludo tremeu sozinha — e um CHEIRO forte invadiu o salão inteiro.",
-      "fala": "De repente, a cortina de veludo tremeu sozinha, e um cheiro forte invadiu o salão inteiro.",
-      "hash": "8bcaca81c6"
+      "texto": "De repente, a cortina de veludo tremeu sozinha.",
+      "fala": "De repente, a cortina de veludo tremeu sozinha.",
+      "hash": "f37bfc89ca"
     },
     {
       "id": "p7-s2",
       "pagina": 7,
       "paragrafo": 0,
-      "texto": "Cheiro de cavalo molhado!",
-      "fala": "Cheiro de cavalo molhado!",
-      "hash": "7098dc7688"
+      "texto": "E um CHEIRO forte invadiu o salão: cheiro de cavalo molhado!",
+      "fala": "E um cheiro forte invadiu o salão: cheiro de cavalo molhado!",
+      "hash": "6f8a38d003"
     },
     {
       "id": "p7-s3",
       "pagina": 7,
       "paragrafo": 0,
-      "texto": "Os guardas franziram o nariz na hora: lá na véspera, naquela pegadinha da lavanderia, Tonho e Lu tinham lavado a capa roxa do Xerife bem junto das mantas dos cavalos!",
-      "fala": "Os guardas franziram o nariz na hora: lá na véspera, naquela pegadinha da lavanderia, Tonho e Lu tinham lavado a capa roxa do Xerife bem junto das mantas dos cavalos!",
-      "hash": "3b6c466765"
+      "texto": "Os guardas franziram o nariz e logo entenderam.",
+      "fala": "Os guardas franziram o nariz e logo entenderam.",
+      "hash": "13f22138f5"
     },
     {
       "id": "p7-s4",
       "pagina": 7,
-      "paragrafo": 1,
-      "texto": "Quando puxaram o pano grosso, lá estava ele, escondido e encolhido.",
-      "fala": "Quando puxaram o pano grosso, lá estava ele, escondido e encolhido.",
-      "hash": "5e0cbb1d00"
+      "paragrafo": 0,
+      "texto": "Era a capa roxa do Xerife, a mesma que Tonho e Lu tinham lavado junto com as mantas dos cavalos!",
+      "fala": "Era a capa roxa do Xerife, a mesma que Tonho e Lu tinham lavado junto com as mantas dos cavalos!",
+      "hash": "c808684d56"
     },
     {
       "id": "p7-s5",
       "pagina": 7,
-      "paragrafo": 1,
+      "paragrafo": 0,
+      "texto": "Quando puxaram a cortina, lá estava ele, escondido e encolhido.",
+      "fala": "Quando puxaram a cortina, lá estava ele, escondido e encolhido.",
+      "hash": "3a4479ae74"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 0,
       "texto": "Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando: — Não me tranquem na cadeia, por favor!",
       "fala": "Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando: Não me tranquem na cadeia, por favor!",
       "hash": "2c0a60d1d8"
     },
     {
-      "id": "p7-s6",
-      "pagina": 7,
-      "paragrafo": 2,
-      "texto": "Metade do salão gritou pedindo prisão na mesma hora.",
-      "fala": "Metade do salão gritou pedindo prisão na mesma hora.",
-      "hash": "7617ad4982"
-    },
-    {
       "id": "p7-s7",
       "pagina": 7,
-      "paragrafo": 2,
+      "paragrafo": 1,
+      "texto": "Metade do salão gritou pedindo prisão.",
+      "fala": "Metade do salão gritou pedindo prisão.",
+      "hash": "153f171cd3"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 1,
       "texto": "Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio!",
       "fala": "Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: Silêncio!",
       "hash": "3241965a6e"
     },
     {
-      "id": "p7-s8",
-      "pagina": 7,
-      "paragrafo": 2,
-      "texto": "Todo mundo tem direito à DEFESA, até mesmo o Xerife diante de tantas provas.",
-      "fala": "Todo mundo tem direito à defesa, até mesmo o Xerife diante de tantas provas.",
-      "hash": "72124470a6"
-    },
-    {
       "id": "p7-s9",
       "pagina": 7,
-      "paragrafo": 2,
+      "paragrafo": 1,
+      "texto": "Todo mundo tem direito à DEFESA, até mesmo o Xerife.",
+      "fala": "Todo mundo tem direito à defesa, até mesmo o Xerife.",
+      "hash": "61a7a4cd11"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 1,
       "texto": "Sem ouvir o acusado, não existe justiça de verdade!",
       "fala": "Sem ouvir o acusado, não existe justiça de verdade!",
       "hash": "f2c7460aaf"
     },
     {
-      "id": "p7-s10",
+      "id": "p7-s11",
       "pagina": 7,
-      "paragrafo": 3,
+      "paragrafo": 2,
       "texto": "O Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer?",
       "fala": "O Xerife engoliu seco e tentou se esgueirar: E se eu disser que foi tudo sem querer?",
       "hash": "c1bc36f2f8"
     },
     {
-      "id": "p7-s11",
+      "id": "p7-s12",
       "pagina": 7,
-      "paragrafo": 3,
+      "paragrafo": 2,
       "texto": "O salão inteiro bufou de revolta.",
       "fala": "O salão inteiro bufou de revolta.",
       "hash": "cb3701b59b"
     },
     {
-      "id": "p7-s12",
-      "pagina": 7,
-      "paragrafo": 3,
-      "texto": "Clara Escarlate deu um passo à frente, firme e clara: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e tranca gente inocente na torre sem querer!",
-      "fala": "Clara Escarlate deu um passo à frente, firme e clara: Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e tranca gente inocente na torre sem querer!",
-      "hash": "c001c7a8f5"
-    },
-    {
       "id": "p7-s13",
       "pagina": 7,
-      "paragrafo": 4,
+      "paragrafo": 2,
+      "texto": "Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!",
+      "fala": "Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho: Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!",
+      "hash": "d1b701fa3f"
+    },
+    {
+      "id": "p7-s14",
+      "pagina": 7,
+      "paragrafo": 3,
       "texto": "Encostado na parede, o Xerife ainda arriscou outra desculpa: — Então... então eu fiz tudo sem pensar!",
       "fala": "Encostado na parede, o Xerife ainda arriscou outra desculpa: Então... então eu fiz tudo sem pensar!",
       "hash": "9b9ff543cc"
     },
     {
-      "id": "p7-s14",
-      "pagina": 7,
-      "paragrafo": 4,
-      "texto": "Novo burburinho correu pelo salão.",
-      "fala": "Novo burburinho correu pelo salão.",
-      "hash": "5e35b1cfb9"
-    },
-    {
       "id": "p7-s15",
       "pagina": 7,
-      "paragrafo": 4,
+      "paragrafo": 3,
       "texto": "A Rainha Leonor olhou bem nos olhos dele: — Quem ocupa um CARGO que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar.",
       "fala": "A Rainha Leonor olhou bem nos olhos dele: Quem ocupa um cargo que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar.",
       "hash": "468ba7cb92"
@@ -977,17 +1033,17 @@
       "id": "p8-s6",
       "pagina": 8,
       "paragrafo": 1,
-      "texto": "O rosto dele trazia a calma de quem tinha aprendido muita coisa ouvindo o povo nas celas e nas ruas.",
-      "fala": "O rosto dele trazia a calma de quem tinha aprendido muita coisa ouvindo o povo nas celas e nas ruas.",
-      "hash": "02824024e3"
+      "texto": "O rosto dele tinha a calma de quem dividiu pão numa cela e subiu a colina com pedrinhas na bota.",
+      "fala": "O rosto dele tinha a calma de quem dividiu pão numa cela e subiu a colina com pedrinhas na bota.",
+      "hash": "194b1805fe"
     },
     {
       "id": "p8-s7",
       "pagina": 8,
       "paragrafo": 1,
-      "texto": "Tirou a COROA devagar, pousou-a sobre a mesa e falou firme: — É verdade.",
-      "fala": "Tirou a coroa devagar, pousou-a sobre a mesa e falou firme: É verdade.",
-      "hash": "aaf8acc849"
+      "texto": "Tirou a COROA devagar, pousou na mesa ao lado da Flecha de Ouro e falou: — É verdade.",
+      "fala": "Tirou a coroa devagar, pousou na mesa ao lado da Flecha de Ouro e falou: É verdade.",
+      "hash": "9741d6659b"
     },
     {
       "id": "p8-s8",
@@ -1033,9 +1089,9 @@
       "id": "p8-s13",
       "pagina": 8,
       "paragrafo": 3,
-      "texto": "E ficou firme ali, pronto até para ir para a prisão.",
-      "fala": "E ficou firme ali, pronto até para ir para a prisão.",
-      "hash": "aa2a91562f"
+      "texto": "E ficou ali, de cabeça erguida, pronto até para ir para a prisão.",
+      "fala": "E ficou ali, de cabeça erguida, pronto até para ir para a prisão.",
+      "hash": "9444545770"
     },
     {
       "id": "p8-s14",
@@ -1058,142 +1114,166 @@
       "id": "p9-s1",
       "pagina": 9,
       "paragrafo": 0,
-      "texto": "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo, falando alto: — Então eu também quero justiça!",
-      "fala": "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo, falando alto: Então eu também quero justiça!",
-      "hash": "861e0912d5"
+      "texto": "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo: — Então eu também quero justiça!",
+      "fala": "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo: Então eu também quero justiça!",
+      "hash": "1270317e77"
     },
     {
       "id": "p9-s2",
       "pagina": 9,
       "paragrafo": 0,
-      "texto": "Esse Robin Hood roubou meu saco de moedas na estrada!",
-      "fala": "Esse Robin Hood roubou meu saco de moedas na estrada!",
-      "hash": "2ca420f871"
+      "texto": "Esse Robin Hood roubou meu saco de moedas!",
+      "fala": "Esse Robin Hood roubou meu saco de moedas!",
+      "hash": "3bde0fc061"
     },
     {
       "id": "p9-s3",
       "pagina": 9,
       "paragrafo": 0,
-      "texto": "Guardas, reservem uma cela bem trancada para ele!",
-      "fala": "Guardas, reservem uma cela bem trancada para ele!",
-      "hash": "b3dd3553aa"
+      "texto": "Guardas, uma cela bem trancada para ele!",
+      "fala": "Guardas, uma cela bem trancada para ele!",
+      "hash": "6c63fd42f9"
     },
     {
       "id": "p9-s4",
       "pagina": 9,
-      "paragrafo": 1,
-      "texto": "Na mesma hora, Dona Rosa do Prado deu um passo firme à frente e rebateu olhando nos olhos dele: — O seu ouro já voltou inteiro e com recibo assinado!",
-      "fala": "Na mesma hora, Dona Rosa do Prado deu um passo firme à frente e rebateu olhando nos olhos dele: O seu ouro já voltou inteiro e com recibo assinado!",
-      "hash": "7d4c822055"
+      "paragrafo": 0,
+      "texto": "Dona Rosa do Prado deu um passo à frente e rebateu na hora: — Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas?",
+      "fala": "Dona Rosa do Prado deu um passo à frente e rebateu na hora: Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas?",
+      "hash": "3c16793cc2"
     },
     {
       "id": "p9-s5",
       "pagina": 9,
-      "paragrafo": 1,
+      "paragrafo": 0,
+      "texto": "Já voltou inteiro, com recibo assinado!",
+      "fala": "Já voltou inteiro, com recibo assinado!",
+      "hash": "9cde160e38"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 0,
       "texto": "E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!",
       "fala": "E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!",
       "hash": "0542ac2d8b"
     },
     {
-      "id": "p9-s6",
-      "pagina": 9,
-      "paragrafo": 2,
-      "texto": "O Barão bateu o pé no chão, vermelho de raiva: — Estava tudo escrito no papel da lei!",
-      "fala": "O Barão bateu o pé no chão, vermelho de raiva: Estava tudo escrito no papel da lei!",
-      "hash": "8d2e24b85a"
-    },
-    {
       "id": "p9-s7",
       "pagina": 9,
-      "paragrafo": 2,
+      "paragrafo": 1,
+      "texto": "O Barão bateu o pé, vermelho de raiva: — Estava tudo escrito no papel da lei!",
+      "fala": "O Barão bateu o pé, vermelho de raiva: Estava tudo escrito no papel da lei!",
+      "hash": "d3af888533"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 1,
       "texto": "Quem não paga no dia perde a terra, e pronto!",
       "fala": "Quem não paga no dia perde a terra, e pronto!",
       "hash": "e43aa0686a"
     },
     {
-      "id": "p9-s8",
-      "pagina": 9,
-      "paragrafo": 2,
-      "texto": "O povo protestou na hora dizendo que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.",
-      "fala": "O povo protestou na hora dizendo que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.",
-      "hash": "577458507c"
-    },
-    {
       "id": "p9-s9",
       "pagina": 9,
-      "paragrafo": 3,
-      "texto": "Então Grilo, sempre tão quietinho, subiu num banco de madeira e ergueu a voz.",
-      "fala": "Então Grilo, sempre tão quietinho, subiu num banco de madeira e ergueu a voz.",
-      "hash": "301a321511"
+      "paragrafo": 1,
+      "texto": "O povo protestou que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.",
+      "fala": "O povo protestou que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.",
+      "hash": "aa1c4605d3"
     },
     {
       "id": "p9-s10",
       "pagina": 9,
-      "paragrafo": 3,
+      "paragrafo": 2,
+      "texto": "Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz.",
+      "fala": "Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz.",
+      "hash": "8a993f33d8"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 2,
       "texto": "Todos calaram para ouvir o filho do moleiro: — Se alguém derruba a FARINHA do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão?",
       "fala": "Todos calaram para ouvir o filho do moleiro: Se alguém derruba a farinha do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão?",
       "hash": "b624ca7dd3"
     },
     {
-      "id": "p9-s11",
+      "id": "p9-s12",
       "pagina": 9,
-      "paragrafo": 3,
+      "paragrafo": 2,
       "texto": "Enche a barriga de quem ficou sem pão?",
       "fala": "Enche a barriga de quem ficou sem pão?",
       "hash": "56798084a6"
     },
     {
-      "id": "p9-s12",
+      "id": "p9-s13",
       "pagina": 9,
-      "paragrafo": 3,
+      "paragrafo": 2,
       "texto": "Vingança só deixa celas cheias e panelas vazias!",
       "fala": "Vingança só deixa celas cheias e panelas vazias!",
       "hash": "ad222f2ca2"
     },
     {
-      "id": "p9-s13",
+      "id": "p9-s14",
       "pagina": 9,
-      "paragrafo": 3,
+      "paragrafo": 2,
       "texto": "Mais importante que punição é a REPARAÇÃO!",
       "fala": "Mais importante que punição é a reparação!",
       "hash": "f3d95b9d13"
     },
     {
-      "id": "p9-s14",
-      "pagina": 9,
-      "paragrafo": 4,
-      "texto": "Firme diante do Barão, Grilo completou: — Ninguém queria viver escondido na mata parando carruagem!",
-      "fala": "Firme diante do Barão, Grilo completou: Ninguém queria viver escondido na mata parando carruagem!",
-      "hash": "7333786a36"
-    },
-    {
       "id": "p9-s15",
       "pagina": 9,
-      "paragrafo": 4,
-      "texto": "Mas é muito difícil não quebrar regras quando o sistema inteiro é injusto, toma a terra de quem perdeu tudo na cheia e obriga as pessoas a lutar pela vida e pela liberdade.",
-      "fala": "Mas é muito difícil não quebrar regras quando o sistema inteiro é injusto, toma a terra de quem perdeu tudo na cheia e obriga as pessoas a lutar pela vida e pela liberdade.",
-      "hash": "ff95474ec9"
+      "paragrafo": 2,
+      "texto": "E completou, olhando para o Barão: — Ninguém queria viver escondido na mata!",
+      "fala": "E completou, olhando para o Barão: Ninguém queria viver escondido na mata!",
+      "hash": "875d7602ab"
     },
     {
       "id": "p9-s16",
       "pagina": 9,
-      "paragrafo": 5,
-      "texto": "O salão respirou fundo, tocado pela sabedoria do menino.",
-      "fala": "O salão respirou fundo, tocado pela sabedoria do menino.",
-      "hash": "736948e996"
+      "paragrafo": 2,
+      "texto": "Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia.",
+      "fala": "Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia.",
+      "hash": "8f1f029a35"
     },
     {
       "id": "p9-s17",
       "pagina": 9,
-      "paragrafo": 5,
-      "texto": "Lady Mariana ficou ao lado de Grilo e apontou o caminho: — Quem causou o estrago vai consertar o que fez.",
-      "fala": "Lady Mariana ficou ao lado de Grilo e apontou o caminho: Quem causou o estrago vai consertar o que fez.",
-      "hash": "ad59066a17"
+      "paragrafo": 2,
+      "texto": "Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!",
+      "fala": "Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!",
+      "hash": "283bbcea62"
     },
     {
       "id": "p9-s18",
       "pagina": 9,
-      "paragrafo": 5,
+      "paragrafo": 3,
+      "texto": "O salão ficou em silêncio.",
+      "fala": "O salão ficou em silêncio.",
+      "hash": "9c5c910893"
+    },
+    {
+      "id": "p9-s19",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Lá no fundo, Mestre Tomé enxugou os olhos, orgulhoso do filho.",
+      "fala": "Lá no fundo, Mestre Tomé enxugou os olhos, orgulhoso do filho.",
+      "hash": "157ac4a169"
+    },
+    {
+      "id": "p9-s20",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez.",
+      "fala": "Lady Mariana ficou ao lado de Grilo: Quem causou o estrago vai consertar o que fez.",
+      "hash": "d3be2d06fd"
+    },
+    {
+      "id": "p9-s21",
+      "pagina": 9,
+      "paragrafo": 3,
       "texto": "E, para ninguém mais precisar fugir para a mata, precisamos de um novo COMBINADO: regras justas que todos sigam!",
       "fala": "E, para ninguém mais precisar fugir para a mata, precisamos de um novo combinado: regras justas que todos sigam!",
       "hash": "c01b44aa06"
@@ -1211,17 +1291,17 @@
       "id": "p10-s1",
       "pagina": 10,
       "paragrafo": 0,
-      "texto": "No mesmo instante começou o novo combinado.",
-      "fala": "No mesmo instante começou o novo combinado.",
-      "hash": "135e330e1c"
+      "texto": "Começou então o novo combinado.",
+      "fala": "Começou então o novo combinado.",
+      "hash": "bdcd336e2c"
     },
     {
       "id": "p10-s2",
       "pagina": 10,
       "paragrafo": 0,
-      "texto": "A Rainha Leonor anunciou firme a primeira regra do IMPOSTO justo: — Quem tem muito contribui mais, quem tem pouco contribui pouquinho!",
-      "fala": "A Rainha Leonor anunciou firme a primeira regra do imposto justo: Quem tem muito contribui mais, quem tem pouco contribui pouquinho!",
-      "hash": "f05ca2697d"
+      "texto": "A Rainha Leonor anunciou a primeira regra do IMPOSTO justo: — Quem tem muito contribui mais, quem tem pouco contribui pouquinho!",
+      "fala": "A Rainha Leonor anunciou a primeira regra do imposto justo: Quem tem muito contribui mais, quem tem pouco contribui pouquinho!",
+      "hash": "a9d777b33f"
     },
     {
       "id": "p10-s3",
@@ -1259,9 +1339,9 @@
       "id": "p10-s7",
       "pagina": 10,
       "paragrafo": 2,
-      "texto": "Como reparação pelo mal feito, a Coroa e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
-      "fala": "Como reparação pelo mal feito, a Coroa e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
-      "hash": "c50b58123f"
+      "texto": "Como reparação pelo mal feito, o ex-Rei e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
+      "fala": "Como reparação pelo mal feito, o ex-Rei e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
+      "hash": "be22ff29f1"
     },
     {
       "id": "p10-s8",
@@ -1283,20 +1363,28 @@
       "id": "p10-s10",
       "pagina": 10,
       "paragrafo": 3,
-      "texto": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, eu vou embora deste reino!",
-      "fala": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: Se for assim, eu vou embora deste reino!",
-      "hash": "271ff6ee91"
+      "texto": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino!",
+      "fala": "O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino!",
+      "hash": "07d02ada52"
     },
     {
       "id": "p10-s11",
       "pagina": 10,
       "paragrafo": 3,
-      "texto": "Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão — mas a terra fica!",
-      "fala": "Desta vez, a Rainha respondeu com calma: Boa viagem, Barão, mas a terra fica!",
-      "hash": "427007b912"
+      "texto": "Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão.",
+      "fala": "Desta vez, a Rainha respondeu com calma: Boa viagem, Barão.",
+      "hash": "39d83da8d6"
     },
     {
       "id": "p10-s12",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Mas a terra fica!",
+      "fala": "Mas a terra fica!",
+      "hash": "0887d480cc"
+    },
+    {
+      "id": "p10-s13",
       "pagina": 10,
       "paragrafo": 3,
       "texto": "O salão inteiro explodiu na gargalhada.",
@@ -1304,7 +1392,7 @@
       "hash": "c44ffdcb5f"
     },
     {
-      "id": "p10-s13",
+      "id": "p10-s14",
       "pagina": 10,
       "paragrafo": 3,
       "texto": "O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!",
@@ -1356,28 +1444,36 @@
       "id": "p11-s5",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, com seu olhar atento desde Xervedo.",
-      "fala": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, com seu olhar atento desde Xervedo.",
-      "hash": "15db0d7641"
+      "texto": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, ela que nunca deixava uma pista escapar.",
+      "fala": "O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, ela que nunca deixava uma pista escapar.",
+      "hash": "3c1647a48b"
     },
     {
       "id": "p11-s6",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "— Vamos ouvir cada pista com paciência e cuidado! — prometeu ela.",
-      "fala": "Vamos ouvir cada pista com paciência e cuidado! prometeu ela.",
-      "hash": "b6ba52919d"
+      "texto": "Mestre Tomé, que um dia foi preso sem prova nenhuma, aplaudiu mais alto que todo mundo.",
+      "fala": "Mestre Tomé, que um dia foi preso sem prova nenhuma, aplaudiu mais alto que todo mundo.",
+      "hash": "b0d949d836"
     },
     {
       "id": "p11-s7",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "E Grilo entrou como APRENDIZ: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de ir à escola e brincar.",
-      "fala": "E Grilo entrou como aprendiz: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de ir à escola e brincar.",
-      "hash": "9efbf1ab7f"
+      "texto": "— Vamos examinar cada pista com calma e cuidado! — prometeu Mariana.",
+      "fala": "Vamos examinar cada pista com calma e cuidado! prometeu Mariana.",
+      "hash": "8126389ef9"
     },
     {
       "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "E Grilo entrou como APRENDIZ: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de estudar e brincar.",
+      "fala": "E Grilo entrou como aprendiz: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de estudar e brincar.",
+      "hash": "db364d17a6"
+    },
+    {
+      "id": "p11-s9",
       "pagina": 11,
       "paragrafo": 3,
       "texto": "Mestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo.",
@@ -1385,20 +1481,12 @@
       "hash": "86aff4d2b0"
     },
     {
-      "id": "p11-s9",
+      "id": "p11-s10",
       "pagina": 11,
       "paragrafo": 3,
       "texto": "O menino apontou a lente para a própria bota e caiu na risada: — Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!",
       "fala": "O menino apontou a lente para a própria bota e caiu na risada: Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!",
       "hash": "24fad44229"
-    },
-    {
-      "id": "p11-s10",
-      "pagina": 11,
-      "paragrafo": 3,
-      "texto": "Agora a verdade tinha guardiões no reino inteiro.",
-      "fala": "Agora a verdade tinha guardiões no reino inteiro.",
-      "hash": "80ea3ef35c"
     },
     {
       "id": "p12-s0",
@@ -1429,9 +1517,9 @@
       "id": "p12-s3",
       "pagina": 12,
       "paragrafo": 1,
-      "texto": "Em cada vila, abriu uma ESCOLA de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas.",
-      "fala": "Em cada vila, abriu uma escola de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas.",
-      "hash": "66aef60253"
+      "texto": "Em cada vila nasceu uma ESCOLA de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas.",
+      "fala": "Em cada vila nasceu uma escola de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas.",
+      "hash": "1f7e39721d"
     },
     {
       "id": "p12-s4",
@@ -1461,17 +1549,33 @@
       "id": "p12-s7",
       "pagina": 12,
       "paragrafo": 3,
-      "texto": "Em mutirão alegre, João Pequeno e os vizinhos testaram as tábuas firmes das novas pontes ligando a Vila do Moinho, a Vila do Rio e todas as feiras.",
-      "fala": "Em mutirão alegre, João Pequeno e os vizinhos testaram as tábuas firmes das novas pontes ligando a Vila do Moinho, a Vila do Rio e todas as feiras.",
-      "hash": "0ab8bf286f"
+      "texto": "Em mutirão alegre, João Pequeno, que um dia perdeu as ferramentas para o imposto, martelava com os vizinhos as tábuas das novas pontes entre a Vila do Moinho, a Vila do Rio e todas as feiras.",
+      "fala": "Em mutirão alegre, João Pequeno, que um dia perdeu as ferramentas para o imposto, martelava com os vizinhos as tábuas das novas pontes entre a Vila do Moinho, a Vila do Rio e todas as feiras.",
+      "hash": "25d7a22b02"
     },
     {
       "id": "p12-s8",
       "pagina": 12,
       "paragrafo": 3,
-      "texto": "Mestre Tomé bateu no ombro do amigo, vendo as crianças correrem livres entre as aldeias.",
-      "fala": "Mestre Tomé bateu no ombro do amigo, vendo as crianças correrem livres entre as aldeias.",
-      "hash": "2e93f9d774"
+      "texto": "Grandão como era, deu três pulos no meio da ponte nova.",
+      "fala": "Grandão como era, deu três pulos no meio da ponte nova.",
+      "hash": "fa756e164b"
+    },
+    {
+      "id": "p12-s9",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Nem um rangido!",
+      "fala": "Nem um rangido!",
+      "hash": "271a17a9df"
+    },
+    {
+      "id": "p12-s10",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "— Essa aguenta até gigante! — riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra.",
+      "fala": "Essa aguenta até gigante! riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra.",
+      "hash": "a7bab7b742"
     },
     {
       "id": "p13-s0",
@@ -1510,9 +1614,9 @@
       "id": "p13-s4",
       "pagina": 13,
       "paragrafo": 1,
-      "texto": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio aberto, chamado Casa do Povo.",
-      "fala": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio aberto, chamado Casa do Povo.",
-      "hash": "c491cb7bc7"
+      "texto": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio, agora de portas abertas, chamado Casa do Povo.",
+      "fala": "Os representantes de todas as vilas passaram a se reunir num grande salão do palácio, agora de portas abertas, chamado Casa do Povo.",
+      "hash": "3fe0bb4044"
     },
     {
       "id": "p13-s5",
@@ -1566,9 +1670,17 @@
       "id": "p13-s11",
       "pagina": 13,
       "paragrafo": 3,
-      "texto": "De cabeça descoberta ao lado de Dona Rosa e dos representantes, Leonor bateu palmas feliz.",
-      "fala": "De cabeça descoberta ao lado de Dona Rosa e dos representantes, Leonor bateu palmas feliz.",
-      "hash": "6ef37e2a47"
+      "texto": "De cabeça descoberta, Leonor bateu palmas ao lado de Dona Rosa.",
+      "fala": "De cabeça descoberta, Leonor bateu palmas ao lado de Dona Rosa.",
+      "hash": "0ff992d426"
+    },
+    {
+      "id": "p13-s12",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "E até a velha almofada ganhou um trabalho importante: segurar a coroa, bem embaixo do Livro das Leis!",
+      "fala": "E até a velha almofada ganhou um trabalho importante: segurar a coroa, bem embaixo do Livro das Leis!",
+      "hash": "fc36e90809"
     },
     {
       "id": "p14-s0",
@@ -1599,28 +1711,36 @@
       "id": "p14-s3",
       "pagina": 14,
       "paragrafo": 0,
-      "texto": "Cauã abraçou seu ALAÚDE de volta, e os músicos puxaram uma melodia instrumental animada de sopros, tambores e pandeiros que fazia todo mundo balançar!",
-      "fala": "Cauã abraçou seu alaúde de volta, e os músicos puxaram uma melodia instrumental animada de sopros, tambores e pandeiros que fazia todo mundo balançar!",
-      "hash": "bfb5c1400a"
+      "texto": "Os mesmos três toques que antes pediam socorro na mata agora queriam dizer: venham festejar!",
+      "fala": "Os mesmos três toques que antes pediam socorro na mata agora queriam dizer: venham festejar!",
+      "hash": "ecefae17ae"
     },
     {
       "id": "p14-s4",
       "pagina": 14,
-      "paragrafo": 1,
-      "texto": "Hoje era dia de descanso para quem sempre trabalhou duro nos bastidores.",
-      "fala": "Hoje era dia de descanso para quem sempre trabalhou duro nos bastidores.",
-      "hash": "ae8ca9d9a2"
+      "paragrafo": 0,
+      "texto": "Cauã abraçou seu ALAÚDE, enfim devolvido pelos guardas, e os músicos puxaram uma música sem palavras, só de sopros, tambores e pandeiros, tão animada que ninguém conseguia ficar parado!",
+      "fala": "Cauã abraçou seu alaúde, enfim devolvido pelos guardas, e os músicos puxaram uma música sem palavras, só de sopros, tambores e pandeiros, tão animada que ninguém conseguia ficar parado!",
+      "hash": "b52a994377"
     },
     {
       "id": "p14-s5",
       "pagina": 14,
       "paragrafo": 1,
-      "texto": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra, ao lado de Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
-      "fala": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra, ao lado de Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
-      "hash": "414884c60c"
+      "texto": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra.",
+      "fala": "Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra.",
+      "hash": "bcd5117e73"
     },
     {
       "id": "p14-s6",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Ao lado deles estavam Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
+      "fala": "Ao lado deles estavam Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
+      "hash": "0c3538f5a4"
+    },
+    {
+      "id": "p14-s7",
       "pagina": 14,
       "paragrafo": 1,
       "texto": "— Que maravilha comer pão quentinho sem precisar correr na cozinha! — riu Dona Celeste.",
@@ -1628,7 +1748,7 @@
       "hash": "80ea078111"
     },
     {
-      "id": "p14-s7",
+      "id": "p14-s8",
       "pagina": 14,
       "paragrafo": 2,
       "texto": "Quer dizer… quase todos estavam sentados!",
@@ -1636,23 +1756,23 @@
       "hash": "461b942753"
     },
     {
-      "id": "p14-s8",
-      "pagina": 14,
-      "paragrafo": 2,
-      "texto": "Pelo combinado da reparação, os guardas que cumpriram ordens injustas cuidavam da limpeza do pátio.",
-      "fala": "Pelo combinado da reparação, os guardas que cumpriram ordens injustas cuidavam da limpeza do pátio.",
-      "hash": "27cb1d2dc2"
-    },
-    {
       "id": "p14-s9",
       "pagina": 14,
       "paragrafo": 2,
-      "texto": "E o ex-Xerife esfregava os banheiros da festa, de balde, escovão e ESPUMA de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no seu bigode!",
-      "fala": "E o ex-Xerife esfregava os banheiros da festa, de balde, escovão e espuma de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no seu bigode!",
-      "hash": "9166d1f264"
+      "texto": "Pelo combinado da reparação, os guardas que tinham obedecido às ordens injustas do Xerife varriam o pátio cantarolando.",
+      "fala": "Pelo combinado da reparação, os guardas que tinham obedecido às ordens injustas do Xerife varriam o pátio cantarolando.",
+      "hash": "497cee91b7"
     },
     {
       "id": "p14-s10",
+      "pagina": 14,
+      "paragrafo": 2,
+      "texto": "E o Xerife, que já não era Xerife de nada, esfregava os banheiros da festa, de balde, escovão e ESPUMA de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no meio da testa: plof!",
+      "fala": "E o Xerife, que já não era Xerife de nada, esfregava os banheiros da festa, de balde, escovão e espuma de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no meio da testa: plof!",
+      "hash": "a901bbeabe"
+    },
+    {
+      "id": "p14-s11",
       "pagina": 14,
       "paragrafo": 3,
       "texto": "Já o ex-Rei Ricardo e o Barão corriam de um lado para o outro de BANDEJA na mão, levando suco e pão sem parar!",
@@ -1660,7 +1780,7 @@
       "hash": "1256cf4a5d"
     },
     {
-      "id": "p14-s11",
+      "id": "p14-s12",
       "pagina": 14,
       "paragrafo": 3,
       "texto": "— Cuidado para não derrubar o suco, Barão! — brincava Ricardo, equilibrando os pães.",
@@ -1668,12 +1788,12 @@
       "hash": "8e6323cb03"
     },
     {
-      "id": "p14-s12",
+      "id": "p14-s13",
       "pagina": 14,
       "paragrafo": 3,
-      "texto": "Todos riam com carinho: afinal de contas, para a festa acontecer, alguém tem que trabalhar!",
-      "fala": "Todos riam com carinho: afinal de contas, para a festa acontecer, alguém tem que trabalhar!",
-      "hash": "3d60a171ac"
+      "texto": "Todo mundo ria: afinal, para a festa acontecer, alguém tem que trabalhar!",
+      "fala": "Todo mundo ria: afinal, para a festa acontecer, alguém tem que trabalhar!",
+      "hash": "c38e209a6a"
     },
     {
       "id": "p15-s0",
@@ -1704,9 +1824,9 @@
       "id": "p15-s3",
       "pagina": 15,
       "paragrafo": 0,
-      "texto": "Então soltou a voz numa CANÇÃO nova e vibrante, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!",
-      "fala": "Então soltou a voz numa canção nova e vibrante, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!",
-      "hash": "4bf531b0b7"
+      "texto": "Então soltou a voz numa CANÇÃO nova, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!",
+      "fala": "Então soltou a voz numa canção nova, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!",
+      "hash": "345925cd03"
     },
     {
       "id": "p15-s4",
@@ -1720,9 +1840,9 @@
       "id": "p15-s5",
       "pagina": 15,
       "paragrafo": 1,
-      "texto": "Robin e Lady Mariana sorriam diante do portão aberto.",
-      "fala": "Robin e Lady Mariana sorriam diante do portão aberto.",
-      "hash": "e8649d3679"
+      "texto": "Robin pendurou a corneta dourada no portão aberto, e Lady Mariana sorriu: ali ninguém mais ia precisar pedir socorro.",
+      "fala": "Robin pendurou a corneta dourada no portão aberto, e Lady Mariana sorriu: ali ninguém mais ia precisar pedir socorro.",
+      "hash": "172840aa14"
     },
     {
       "id": "p15-s6",
@@ -1760,25 +1880,33 @@
       "id": "p15-s10",
       "pagina": 15,
       "paragrafo": 3,
-      "texto": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora brilhavam livres no coração de Nortigão.",
-      "fala": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora brilhavam livres no coração de Nortigão.",
-      "hash": "0563c2cbab"
+      "texto": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora rodopiavam livres no coração de Nortigão.",
+      "fala": "As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora rodopiavam livres no coração de Nortigão.",
+      "hash": "e9d1950a1f"
     },
     {
       "id": "p15-s11",
       "pagina": 15,
       "paragrafo": 3,
-      "texto": "Quando o povo se une com coragem, escuta e JUSTIÇA, nenhum muro fica fechado para sempre.",
-      "fala": "Quando o povo se une com coragem, escuta e justiça, nenhum muro fica fechado para sempre.",
-      "hash": "199a471439"
+      "texto": "Robin olhou a mesa cheia, o portão aberto e os amigos dançando.",
+      "fala": "Robin olhou a mesa cheia, o portão aberto e os amigos dançando.",
+      "hash": "4be95be5e1"
     },
     {
       "id": "p15-s12",
       "pagina": 15,
       "paragrafo": 3,
-      "texto": "E a canção do povo subiu livre até as nuvens!",
-      "fala": "E a canção do povo subiu livre até as nuvens!",
-      "hash": "4ace840277"
+      "texto": "Aquilo tinha cheiro de pão quentinho e de JUSTIÇA.",
+      "fala": "Aquilo tinha cheiro de pão quentinho e de justiça.",
+      "hash": "073c1cbdb2"
+    },
+    {
+      "id": "p15-s13",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "E a canção do povo subiu, subiu, até as nuvens!",
+      "fala": "E a canção do povo subiu, subiu, até as nuvens!",
+      "hash": "28eec8744a"
     }
   ],
   "palavras": [
