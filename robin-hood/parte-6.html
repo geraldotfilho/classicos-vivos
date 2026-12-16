@@ -1342,6 +1342,79 @@
         })();
 
 
+        /* Controle de volume suave (fade-in/fade-out) compatível com iPad/iOS (GainNode) e file:// (audio.volume) */
+        function criarControleVolume(audio) {
+            let ctx = null, ganho = null, ligado = false, raf = 0, volAtual = 1;
+            function conectar() {
+                if (ligado || typeof window === 'undefined') return;
+                ligado = true;
+                if (window.location && window.location.protocol === 'file:') return;
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (!AC) return;
+                try {
+                    ctx = new AC();
+                    const src = ctx.createMediaElementSource(audio);
+                    ganho = ctx.createGain();
+                    src.connect(ganho);
+                    ganho.connect(ctx.destination);
+                } catch (e) {
+                    ctx = null;
+                    ganho = null;
+                }
+            }
+            function cancelar() {
+                if (raf) { cancelAnimationFrame(raf); raf = 0; }
+                if (ctx && ganho) {
+                    try {
+                        const now = ctx.currentTime;
+                        ganho.gain.cancelScheduledValues(now);
+                        ganho.gain.setValueAtTime(ganho.gain.value, now);
+                    } catch (e) {}
+                }
+            }
+            function definir(v) {
+                conectar();
+                cancelar();
+                volAtual = limitar(v, 0, 1);
+                if (ctx && ganho) {
+                    if (ctx.state === 'suspended') { try { ctx.resume(); } catch (e) {} }
+                    try { ganho.gain.setValueAtTime(volAtual, ctx.currentTime); } catch (e) {}
+                    try { audio.volume = 1; } catch (e) {}
+                } else {
+                    try { audio.volume = volAtual; } catch (e) {}
+                }
+            }
+            function rampa(alvo, durSeg) {
+                conectar();
+                cancelar();
+                const dest = limitar(alvo, 0, 1);
+                if (durSeg <= 0.01) { definir(dest); return Promise.resolve(); }
+                if (ctx && ganho) {
+                    if (ctx.state === 'suspended') { try { ctx.resume(); } catch (e) {} }
+                    const now = ctx.currentTime;
+                    try {
+                        ganho.gain.cancelScheduledValues(now);
+                        ganho.gain.setValueAtTime(volAtual, now);
+                        ganho.gain.linearRampToValueAtTime(dest, now + durSeg);
+                    } catch (e) {}
+                    volAtual = dest;
+                    return new Promise((res) => setTimeout(res, Math.round(durSeg * 1000)));
+                }
+                return new Promise((res) => {
+                    const de = volAtual, t0 = performance.now(), durMs = durSeg * 1000;
+                    const passo = (agora) => {
+                        const f = Math.min(1, (agora - t0) / durMs);
+                        volAtual = de + (dest - de) * f;
+                        try { audio.volume = volAtual; } catch (e) {}
+                        if (f < 1) raf = requestAnimationFrame(passo);
+                        else { raf = 0; res(); }
+                    };
+                    raf = requestAnimationFrame(passo);
+                });
+            }
+            return { definir, rampa, cancelar };
+        }
+
         /* ---- Pág. 14 (Cap. 85): a festa inteira numa panorâmica; quem trabalha anda em camadas por cima ---- */
         const FESTA = {
             corneta: { x: 1065, y: 295 },         // boca da corneta de Robin no palco
@@ -1356,7 +1429,23 @@
                 const c = (((t + atraso) / 6.5) % 1 + 1) % 1, ida = c < 0.5, f = ida ? c * 2 : 2 - c * 2;
                 return { x: 2220 + 660 * f, espelhar: !ida };
             }
-            let mus = null, musTocando = false, obsMus = false;
+            let mus = null, musCtrl = null, musTocando = false, modoFundo = false, obsMus = false, cancelarEspera = null;
+            function garantirMusica() {
+                if (!mus && typeof Audio !== 'undefined') {
+                    mus = new Audio('./audio/cancoes/quem-divide-p14.mp3');
+                    mus.preload = 'auto';
+                    mus.onended = () => { musTocando = false; modoFundo = false; atualizarBtnMusica(false); };
+                    musCtrl = criarControleVolume(mus);
+                }
+                return mus;
+            }
+            function esperar(ms, cancelado) {
+                return new Promise((res) => {
+                    if (cancelado && cancelado()) { res(); return; }
+                    const tid = setTimeout(() => { cancelarEspera = null; res(); }, ms);
+                    cancelarEspera = () => { clearTimeout(tid); cancelarEspera = null; res(); };
+                });
+            }
             function atualizarBtnMusica(tocando) {
                 if (typeof document === 'undefined') return;
                 const btn = document.getElementById('rh6-btn-p14-musica');
@@ -1366,7 +1455,10 @@
                 btn.textContent = tocando ? '⏸️ Pausar música da festa' : '🎵 Ouvir música da festa';
             }
             function pararMusica(resetar = true) {
+                if (cancelarEspera) cancelarEspera();
                 musTocando = false;
+                modoFundo = false;
+                if (musCtrl) musCtrl.cancelar();
                 if (mus) {
                     try { mus.pause(); if (resetar) mus.currentTime = 0; } catch (e) {}
                 }
@@ -1381,16 +1473,93 @@
                 try { if (typeof stopReadingPage === 'function') stopReadingPage(); } catch (e) {}
                 pararAudios();
                 if (typeof P15 !== 'undefined' && P15 && P15.pararMusica) P15.pararMusica(true);
-                if (!mus) {
-                    mus = new Audio('./audio/cancoes/quem-divide-p14.mp3');
-                    mus.preload = 'auto';
-                    mus.onended = () => { musTocando = false; atualizarBtnMusica(false); };
-                }
+                garantirMusica();
+                modoFundo = false;
                 musTocando = true;
                 atualizarBtnMusica(true);
+                if (musCtrl) musCtrl.definir(0.85);
                 const p = mus.play();
                 if (p && typeof p.catch === 'function') {
                     p.catch(() => { musTocando = false; atualizarBtnMusica(false); });
+                }
+            }
+            function aoIniciarLeitura() {
+                pararMusica(true);
+            }
+            async function entreParagrafos(p, { cancelado } = {}) {
+                if (typeof Audio === 'undefined') return;
+                const isCancel = () => (cancelado && cancelado()) || !paginaVisivel(14);
+                garantirMusica();
+                if (!mus) return;
+                if (p === 1) {
+                    pararAudios();
+                    if (typeof P15 !== 'undefined' && P15 && P15.pararMusica) P15.pararMusica(true);
+                    modoFundo = true;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    try { mus.currentTime = 0; } catch (e) {}
+                    musCtrl.definir(0);
+                    const playP = mus.play();
+                    if (playP && typeof playP.catch === 'function') {
+                        try { await playP; } catch (e) { pararMusica(true); return; }
+                    }
+                    if (isCancel()) { pararMusica(true); return; }
+                    await musCtrl.rampa(0.85, 1.0);
+                    if (isCancel()) return;
+                    await esperar(3400, isCancel);
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.11, 1.0);
+                } else if (p === 2 || p === 3) {
+                    if (!modoFundo || mus.paused) {
+                        modoFundo = true;
+                        musTocando = true;
+                        atualizarBtnMusica(true);
+                        musCtrl.definir(0);
+                        const playP = mus.play();
+                        if (playP && typeof playP.catch === 'function') {
+                            try { await playP; } catch (e) { pararMusica(true); return; }
+                        }
+                    }
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.76, 0.7);
+                    if (isCancel()) return;
+                    await esperar(1500, isCancel);
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.11, 0.7);
+                }
+            }
+            function aoTerminarLeitura() {
+                if (typeof Audio === 'undefined' || !paginaVisivel(14)) return;
+                garantirMusica();
+                if (!mus) return;
+                if (modoFundo && !mus.paused) {
+                    modoFundo = false;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    musCtrl.rampa(0.85, 1.0);
+                } else if (!musTocando || mus.paused) {
+                    modoFundo = false;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    musCtrl.definir(0);
+                    const playP = mus.play();
+                    if (playP && typeof playP.catch === 'function') {
+                        playP.then(() => { if (musTocando) musCtrl.rampa(0.85, 1.0); }).catch(() => { pararMusica(false); });
+                    } else {
+                        musCtrl.rampa(0.85, 1.0);
+                    }
+                }
+            }
+            function aoPararLeitura() {
+                if (cancelarEspera) cancelarEspera();
+                if (modoFundo && mus && !mus.paused) {
+                    modoFundo = false;
+                    musTocando = false;
+                    atualizarBtnMusica(false);
+                    const mRef = mus;
+                    musCtrl.rampa(0, 0.35).then(() => {
+                        if (!musTocando && mRef) { try { mRef.pause(); } catch (e) {} }
+                    });
                 }
             }
             const palco = criarPalcoPano({
@@ -1485,6 +1654,10 @@
                 alternar: () => palco.passear(todos),
                 alternarMusica,
                 pararMusica,
+                aoIniciarLeitura,
+                entreParagrafos,
+                aoTerminarLeitura,
+                aoPararLeitura,
                 acao: palco.acao,
                 reiniciar: () => { pararMusica(true); palco.reiniciar(); },
                 conectar: () => {
@@ -1568,7 +1741,19 @@
                 { t: 145, cx: 2350, cy: 512, z: 1 },
                 { t: 155, cx: 2350, cy: 310, z: 1.45 }
             ];
-            let mus = null, musAtiva = false, tempoForcado = null, slideImgs = null, obsMus = false;
+            let mus = null, musCtrl = null, musAtiva = false, tempoForcado = null, slideImgs = null, obsMus = false;
+            let emPrevRefrao = false, retomarEm = null, cancelarEspera = null;
+            const FIM_PRIMEIRO_REFRAO = 23.0;  // "e ninguém fica pra trás!" termina em 23.0s; 1ª estrofe começa em 24.0s
+            const RETOMADA_PRIMEIRA_ESTROFE = 23.2;
+            function garantirMusica() {
+                if (!mus && typeof Audio !== 'undefined') {
+                    mus = new Audio('./audio/cancoes/quem-divide-p15.mp3');
+                    mus.preload = 'auto';
+                    mus.onended = () => { retomarEm = null; pararMusica(true); };
+                    musCtrl = criarControleVolume(mus);
+                }
+                return mus;
+            }
             function tempoMusica() {
                 if (tempoForcado !== null) return tempoForcado;
                 return mus ? (mus.currentTime || 0) : 0;
@@ -1623,10 +1808,13 @@
                 btn.textContent = tocando ? '⏸️ Pausar: Quem Divide, Multiplica' : '🎵 Ouvir e dançar: Quem Divide, Multiplica';
             }
             function pararMusica(resetar = true) {
+                if (cancelarEspera) cancelarEspera();
                 musAtiva = false;
+                emPrevRefrao = false;
                 tempoForcado = null;
+                if (musCtrl) musCtrl.cancelar();
                 if (mus) {
-                    try { mus.pause(); if (resetar) mus.currentTime = 0; } catch (e) {}
+                    try { mus.pause(); if (resetar) { mus.currentTime = 0; retomarEm = null; } } catch (e) {}
                 }
                 atualizarBtnMusica(false);
                 atualizarVerso(0);
@@ -1642,19 +1830,104 @@
                 pararAudios();
                 if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
                 garantirSlides();
-                if (!mus) {
-                    mus = new Audio('./audio/cancoes/quem-divide-p15.mp3');
-                    mus.preload = 'auto';
-                    mus.onended = () => { pararMusica(true); };
-                }
+                garantirMusica();
                 tempoForcado = null;
+                emPrevRefrao = false;
                 musAtiva = true;
+                if (musCtrl) musCtrl.definir(0.9);
                 atualizarBtnMusica(true);
                 definirLegenda(15, '🎶 Quem Divide, Multiplica! A Canção da Grande Festa');
                 const p = mus.play();
                 if (palco) palco.desenhar();
                 if (p && typeof p.catch === 'function') {
                     p.catch(() => { pararMusica(false); });
+                }
+            }
+            function aoIniciarLeitura() {
+                pararMusica(true);
+                retomarEm = null;
+            }
+            async function entreParagrafos(p, { cancelado } = {}) {
+                if (p !== 1 || typeof Audio === 'undefined') return;
+                const isCancel = () => (cancelado && cancelado()) || !paginaVisivel(15) || !emPrevRefrao;
+                pararAudios();
+                if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
+                garantirSlides();
+                garantirMusica();
+                if (!mus) return;
+                tempoForcado = null;
+                emPrevRefrao = true;
+                musAtiva = true;
+                atualizarBtnMusica(true);
+                definirLegenda(15, '🎶 Quem Divide, Multiplica!');
+                try { mus.currentTime = 0; } catch (e) {}
+                musCtrl.definir(0);
+                const playP = mus.play();
+                if (palco) palco.desenhar();
+                if (playP && typeof playP.catch === 'function') {
+                    try { await playP; } catch (e) { pararMusica(true); return; }
+                }
+                if (isCancel()) { pararMusica(true); return; }
+                musCtrl.rampa(0.9, 0.9);
+                // Acompanha até o fim do 1º refrão ("e ninguém fica pra trás!" = 23.0s)
+                await new Promise((res) => {
+                    const iv = setInterval(() => {
+                        if (isCancel() || !mus || mus.ended || mus.currentTime >= FIM_PRIMEIRO_REFRAO) {
+                            clearInterval(iv);
+                            cancelarEspera = null;
+                            res();
+                        }
+                    }, 50);
+                    cancelarEspera = () => { clearInterval(iv); cancelarEspera = null; res(); };
+                });
+                if (isCancel()) return;
+                await musCtrl.rampa(0, 0.85);
+                if (isCancel()) return;
+                try { mus.pause(); } catch (e) {}
+                retomarEm = RETOMADA_PRIMEIRA_ESTROFE;
+                emPrevRefrao = false;
+                musAtiva = false;
+                atualizarBtnMusica(false);
+                atualizarVerso(0);
+                definirLegenda(15, '🎶 Quando Nenhum Muro Fica Fechado!');
+                if (palco) palco.desenhar();
+            }
+            function aoTerminarLeitura() {
+                if (typeof Audio === 'undefined' || !paginaVisivel(15)) return;
+                pararAudios();
+                if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
+                garantirSlides();
+                garantirMusica();
+                if (!mus) return;
+                const ponto = retomarEm !== null ? retomarEm : 0;
+                retomarEm = null;
+                tempoForcado = null;
+                emPrevRefrao = false;
+                musAtiva = true;
+                atualizarBtnMusica(true);
+                definirLegenda(15, '🎶 Quem Divide, Multiplica! A Canção da Grande Festa');
+                try { mus.currentTime = ponto; } catch (e) {}
+                musCtrl.definir(0);
+                const playP = mus.play();
+                if (palco) palco.desenhar();
+                if (playP && typeof playP.catch === 'function') {
+                    playP.then(() => { if (musAtiva) musCtrl.rampa(0.9, 0.85); }).catch(() => { pararMusica(false); });
+                } else {
+                    musCtrl.rampa(0.9, 0.85);
+                }
+            }
+            function aoPararLeitura() {
+                if (cancelarEspera) cancelarEspera();
+                if (emPrevRefrao && mus && !mus.paused) {
+                    emPrevRefrao = false;
+                    musAtiva = false;
+                    atualizarBtnMusica(false);
+                    atualizarVerso(0);
+                    if (palco) palco.desenhar();
+                    const mRef = mus;
+                    musCtrl.rampa(0, 0.35).then(() => {
+                        if (!musAtiva && mRef) { try { mRef.pause(); } catch (e) {} }
+                    });
                 }
             }
             function definirTempoMusica(t) {
@@ -1743,6 +2016,10 @@
                 alternarMusica,
                 pararMusica,
                 definirTempoMusica,
+                aoIniciarLeitura,
+                entreParagrafos,
+                aoTerminarLeitura,
+                aoPararLeitura,
                 acao: (api, ctx) => { if (musAtiva) pararMusica(true); palco.acao(api, ctx); },
                 reiniciar: () => { pararMusica(true); palco.reiniciar(); },
                 conectar: () => {
@@ -2423,6 +2700,10 @@
                         { em: { paragrafo: 3, palavra: 'plof' }, acao: 'rh6P14', passo: 'plof', tocavel: 'plof' },
                         { em: { paragrafo: 4, palavra: 'corriam' }, acao: 'rh6P14', passo: 'corriam', tocavel: 'corriam de um lado para o outro' }
                     ],
+                    aoIniciarLeitura: () => RH6.P14.aoIniciarLeitura(),
+                    entreParagrafos: (p, ctx) => RH6.P14.entreParagrafos(p, ctx),
+                    aoTerminarLeitura: () => RH6.P14.aoTerminarLeitura(),
+                    aoPararLeitura: () => RH6.P14.aoPararLeitura(),
                     aoReiniciar: () => RH6.aoReiniciar(14)
                 }
             },
@@ -2456,6 +2737,10 @@
                         { em: { paragrafo: 3, palavra: 'misturada' }, acao: 'rh6P15', passo: 'misturada', tocavel: 'misturada ao povo' },
                         { em: { paragrafo: 4, palavra: 'subiu' }, acao: 'rh6P15', passo: 'subiu', tocavel: 'subiu, subiu' }
                     ],
+                    aoIniciarLeitura: () => RH6.P15.aoIniciarLeitura(),
+                    entreParagrafos: (p, ctx) => RH6.P15.entreParagrafos(p, ctx),
+                    aoTerminarLeitura: () => RH6.P15.aoTerminarLeitura(),
+                    aoPararLeitura: () => RH6.P15.aoPararLeitura(),
                     aoReiniciar: () => RH6.aoReiniciar(15)
                 }
             }

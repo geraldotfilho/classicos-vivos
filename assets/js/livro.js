@@ -1550,11 +1550,18 @@ function sincronizarBotoesTitulo() {
 }
 
 function stopReadingPage() {
+    const estavaLendo = isReadingPage;
     readingSession++;
     falaEmCurso = null;
     calarTudo();
     clearSentenceHighlight();
     setReadingPageUI(false);
+    if (estavaLendo) {
+        const cena = cenaDe(currentPage);
+        if (cena && typeof cena.aoPararLeitura === 'function') {
+            try { cena.aoPararLeitura(apiDaPagina(currentPage)); } catch (e) {}
+        }
+    }
 }
 
 /* Botão "Ouvir Página": lê a página inteira (ou para a leitura em andamento) */
@@ -1581,6 +1588,17 @@ function frasesDaPaginaAtual() {
     return textEl ? Array.from(textEl.closest('.page-text-inner').querySelectorAll('.sentence')) : [];
 }
 
+// Índice 1-based do parágrafo de uma frase dentro de #page-text-N (0 para o título)
+function paragrafoDaFrase(el, pagina = currentPage) {
+    if (!el || !el.closest) return 0;
+    const p = el.closest('p');
+    if (!p) return 0;
+    const textEl = document.getElementById(`page-text-${pagina}`);
+    if (!textEl) return 0;
+    const idx = Array.from(textEl.querySelectorAll('p')).indexOf(p);
+    return idx >= 0 ? idx + 1 : 0;
+}
+
 /* Leitura guiada a partir da frase `inicio`: frase por frase, com a narração gravada quando houver
    e a voz do aparelho como reserva */
 function lerPagina(inicio = 0) {
@@ -1591,19 +1609,39 @@ function lerPagina(inicio = 0) {
     pausaDaLeitura = null;   // uma leitura nova desfaz a pausa guardada
     const session = ++readingSession;
     const voz = vozGravadaAtiva();
+    const paginaAtual = currentPage;
+    const cenaAtual = cenaDe(paginaAtual);
     falaEmCurso = null;
     setReadingPageUI(true);
+    if (cenaAtual && typeof cenaAtual.aoIniciarLeitura === 'function') {
+        try {
+            cenaAtual.aoIniciarLeitura(apiDaPagina(paginaAtual), {
+                inicio,
+                paragrafo: paragrafoDaFrase(sentences[inicio], paginaAtual)
+            });
+        } catch (e) {}
+    }
     // Páginas com gravuras sequenciais: a narração conduz a cena e a atividade espera (narracaoEtapas)
-    iniciarNarracaoDaCena(currentPage, sentences, inicio);
+    iniciarNarracaoDaCena(paginaAtual, sentences, inicio);
     if (voz && narracaoCena && temMinutagem(voz)) minutagemDaVoz(voz);   // já vai buscando o mapa fino das palavras (lerPaginaInteira)
 
     const falhou = () => { if (session === readingSession) stopReadingPage(); };
-    // Pequena pausa entre as frases para respeitar o ritmo da leitura
+    // Pequena pausa entre as frases para respeitar o ritmo da leitura (ou gancho entreParagrafos)
     const proxima = (i) => () => {
-        if (session === readingSession) {
-            pararGravacao();
-            setTimeout(() => speakSentence(i + 1), voz ? 150 : 250);
+        if (session !== readingSession) return;
+        pararGravacao();
+        const pAtual = paragrafoDaFrase(sentences[i], paginaAtual);
+        const pProx = sentences[i + 1] ? paragrafoDaFrase(sentences[i + 1], paginaAtual) : 0;
+        if (pAtual > 0 && pProx > pAtual && cenaAtual && typeof cenaAtual.entreParagrafos === 'function') {
+            Promise.resolve(cenaAtual.entreParagrafos(pAtual, {
+                api: apiDaPagina(paginaAtual),
+                cancelado: () => session !== readingSession
+            })).then(() => {
+                if (session === readingSession) speakSentence(i + 1);
+            });
+            return;
         }
+        setTimeout(() => speakSentence(i + 1), voz ? 150 : 250);
     };
 
     const speakSentence = (i) => {
@@ -1688,11 +1726,57 @@ function lerPaginaInteira(voz, gravada, sentences, session, inicio, reserva) {
             if (confere && falaEmCurso === fala) fala.minutagem = new Map(pm.frases.map(f => [f.id, f]));
         });
     }
+    const pagina = currentPage;
+    const cena = cenaDe(pagina);
+    const fronteiras = [];
+    if (cena && typeof cena.entreParagrafos === 'function') {
+        const marcasPorId = new Map(gravada.frases.map(f => [f.id, f]));
+        for (let k = 0; k < sentences.length - 1; k++) {
+            const pAtual = paragrafoDaFrase(sentences[k], pagina);
+            const pProx = paragrafoDaFrase(sentences[k + 1], pagina);
+            if (pAtual > 0 && pProx > pAtual) {
+                const mAtual = marcasPorId.get(sentences[k].dataset.frase);
+                const mProx = marcasPorId.get(sentences[k + 1].dataset.frase);
+                if (mAtual) {
+                    fronteiras.push({
+                        p: pAtual,
+                        fim: mAtual.fim,
+                        proxIni: mProx ? mProx.ini : mAtual.fim,
+                        feita: k < inicio
+                    });
+                }
+            }
+        }
+    }
     let atual = null;
     let quadro = 0;
+    let pausadoEntreParagrafos = false;
     const acompanhar = () => {
         if (session !== readingSession) return;
+        if (pausadoEntreParagrafos) return;
         const t = narrador.currentTime;
+        if (fronteiras.length && t >= desde - 0.05) {
+            const f = fronteiras.find(x => !x.feita && t >= x.fim - 0.04);
+            if (f) {
+                f.feita = true;
+                pausadoEntreParagrafos = true;
+                try { narrador.pause(); } catch (e) {}
+                Promise.resolve(cena.entreParagrafos(f.p, {
+                    api: apiDaPagina(pagina),
+                    cancelado: () => session !== readingSession
+                })).then(() => {
+                    pausadoEntreParagrafos = false;
+                    if (session !== readingSession) return;
+                    try {
+                        if (f.proxIni > narrador.currentTime + 0.05) narrador.currentTime = f.proxIni;
+                    } catch (e) {}
+                    const retomar = narrador.play();
+                    if (retomar && retomar.catch) retomar.catch(() => {});
+                    quadro = requestAnimationFrame(acompanhar);
+                });
+                return;
+            }
+        }
         // Antes de o salto acontecer, o áudio ainda marca 0 s: não destaca o título por engano
         const marca = t >= desde - 0.05 && gravada.frases.find(f => t >= f.ini && t < f.fim);
         const el = marca && porId.get(marca.id);
