@@ -1983,7 +1983,12 @@
                 pag: 15,
                 inicio: { cx: 2350, cy: 520, z: 1 },
                 panos: { pano: 'p15-pano.webp' },
-                quadros: { ciranda: ['camadas/p15-ciranda-q1.webp', 'camadas/p15-ciranda-q2.webp', 'camadas/p15-ciranda-q3.webp', 'camadas/p15-ciranda-q2.webp'] },
+                quadros: {
+                    ciranda: ['camadas/p15-ciranda-q1.webp', 'camadas/p15-ciranda-q2.webp', 'camadas/p15-ciranda-q3.webp', 'camadas/p15-ciranda-q2.webp'],
+                    sanfoneiro: ['camadas/p14-sanfoneiro-q1.webp', 'camadas/p14-sanfoneiro-q2.webp'],
+                    forro1: ['camadas/p14-forro-par1-q1.webp', 'camadas/p14-forro-par1-q2.webp'],
+                    forro2: ['camadas/p14-forro-par2-q1.webp']
+                },
                 reserva: 'p15-real.webp',
                 vivo: true,
                 legendaInicial: '🎶 Quando Nenhum Muro Fica Fechado!',
@@ -2011,6 +2016,16 @@
                     if (musAtiva) atualizarVerso(tm);
                     const vUso = musAtiva ? vistaDaCamera(cameraNoTempo(TRILHA_MUSICA, tm), cw, ch) : v;
                     desenharPanoVista(ctx, st.panos.pano, vUso, 1);
+                    // Sanfoneiro no palco tocando forró (no lugar deixado por Robin, entre o tambor e Cauã)
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.sanfoneiro, t, 3.6), vUso, 955, 616 - Math.abs(Math.sin(t * 3.6)) * 3, 295);
+                    // Pares felizes dançando forró dois a dois em frente ao portão e perto do palco (sem tampar Robin/Mariana)
+                    const f2x = 985 + Math.sin(t * 2.4 + 1.4) * 24;
+                    const f2y = 915 - Math.abs(Math.sin(t * 4.8 + 1.4)) * 9;
+                    const f2Esp = Math.cos(t * 1.2 + 0.7) < 0;
+                    desenharSprite(ctx, st.quadros.forro2[0], vUso, f2x, f2y, 325, 1, f2Esp);
+                    const f1x = 700 + Math.sin(t * 2.6) * 24;
+                    const f1y = 965 - Math.abs(Math.sin(t * 5.2)) * 10;
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.forro1, t, 3.6), vUso, f1x, f1y, 345);
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.ciranda, t, 4), vUso, 2470, 985, 580);
                     const mostrarConfete = !reduzido() && (musAtiva ? tm >= 128.0 : st.marcas.subiu !== undefined);
                     if (mostrarConfete) {
