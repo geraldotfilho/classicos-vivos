@@ -434,6 +434,40 @@
         @media (min-width: 640px) {
             .btn-idioma { width: 40px; height: 36px; }
         }
+
+        /* Botão discreto de compartilhar no canto superior esquerdo do boxset fechado (abaixo do selo) */
+        .btn-share-boxset {
+            position: absolute;
+            top: 52px;
+            left: 10px;
+            z-index: 25;
+            width: 44px;
+            height: 44px;
+            border-radius: 9999px;
+            border: 2px solid rgba(255, 255, 255, 0.85);
+            background: rgba(15, 23, 42, 0.72);
+            color: #FEF3C7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+            transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .btn-share-boxset:hover {
+            background: rgba(245, 158, 11, 0.95);
+            color: #451A03;
+            transform: scale(1.06);
+        }
+        .btn-share-boxset:active {
+            transform: scale(0.94);
+        }
+        .btn-share-boxset-robin:hover {
+            background: rgba(16, 185, 129, 0.95);
+            color: #022C22;
+        }
     </style>
 </head>
 <body data-pagina="index" class="flex flex-col items-center px-4 py-5 sm:py-8">
@@ -470,7 +504,10 @@
 
             <!-- Estado 1: Boxset unificado da coleção (fechada) -->
             <div id="container-boxset" class="w-full"><div id="fileira-volumes" class="flex flex-wrap items-end justify-center">
-                <div class="flex flex-col items-center justify-end">
+                <div class="relative flex flex-col items-center justify-end">
+                <button type="button" class="btn-share-boxset" data-compartilhar-obra="dom-quixote" aria-label="Compartilhar Dom Quixote (Vol. 1)" title="Compartilhar Dom Quixote (Vol. 1)" data-i18n-aria="compartilharQuixote1Aria" data-i18n-title="compartilharQuixote1Aria">
+                    <i class="ph-bold ph-share-network"></i>
+                </button>
                 <button id="boxset-quixote" type="button" class="boxset-card" aria-expanded="false" aria-label="Coleção Dom Quixote: Primeiro Volume (1605) com 4 partes. Toque para abrir." data-i18n-aria="boxsetAria">
                     <!-- Camadas simulando volumes empilhados em perspectiva -->
                     <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
@@ -501,7 +538,10 @@
                 </div>
 
                 <!-- Volume 2 (1615): coleção completa com as Partes 5 a 8 publicadas -->
-                <div class="flex flex-col items-center justify-end">
+                <div class="relative flex flex-col items-center justify-end">
+                    <button type="button" class="btn-share-boxset" data-compartilhar-obra="dom-quixote-2" aria-label="Compartilhar Dom Quixote (Vol. 2)" title="Compartilhar Dom Quixote (Vol. 2)" data-i18n-aria="compartilharQuixote2Aria" data-i18n-title="compartilharQuixote2Aria">
+                        <i class="ph-bold ph-share-network"></i>
+                    </button>
                     <button id="boxset-quixote-2" type="button" class="boxset-card boxset-noturno" aria-expanded="false" aria-label="Dom Quixote: Segundo Volume (1615). Coleção completa com as Partes 5 a 8. Toque para abrir." data-i18n-aria="boxsetAria2">
                         <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
                         <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
@@ -535,10 +575,16 @@
                             </h2>
                         </div>
                     </div>
-                    <button id="btn-fechar-colecao" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
-                        <i class="ph-bold ph-x text-base"></i>
-                        <span data-i18n="fecharColecao">Recolher</span>
-                    </button>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-amber-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-amber-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="dom-quixote" aria-label="Compartilhar Dom Quixote (Vol. 1)" title="Compartilhar Dom Quixote (Vol. 1)" data-i18n-aria="compartilharQuixote1Aria" data-i18n-title="compartilharQuixote1Aria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Prateleira com as 4 partes alinhadas lateralmente -->
@@ -615,10 +661,16 @@
                             </h2>
                         </div>
                     </div>
-                    <button id="btn-fechar-colecao-2" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
-                        <i class="ph-bold ph-x text-base"></i>
-                        <span data-i18n="fecharColecao">Recolher</span>
-                    </button>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-amber-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-amber-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="dom-quixote-2" aria-label="Compartilhar Dom Quixote (Vol. 2)" title="Compartilhar Dom Quixote (Vol. 2)" data-i18n-aria="compartilharQuixote2Aria" data-i18n-title="compartilharQuixote2Aria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao-2" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
                 </div>
 
                 <div id="quixote-parts-shelf-2" class="flex flex-nowrap overflow-x-auto sm:overflow-x-visible justify-start sm:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-4xl mx-auto px-2 pb-1">
@@ -688,7 +740,10 @@
         <!-- Prateleira 2: Robin Hood (Partes 1 a 6 publicadas) -->
         <section id="shelf-robin-hood" class="shelf" aria-label="Robin Hood" data-i18n-aria="shelfRobinHood">
             <div id="container-boxset-robin" class="w-full flex justify-center">
-                <div class="flex flex-col items-center justify-end">
+                <div class="relative flex flex-col items-center justify-end">
+                    <button type="button" class="btn-share-boxset btn-share-boxset-robin" data-compartilhar-obra="robin-hood" aria-label="Compartilhar Robin Hood" title="Compartilhar Robin Hood" data-i18n-aria="compartilharRobinAria" data-i18n-title="compartilharRobinAria">
+                        <i class="ph-bold ph-share-network"></i>
+                    </button>
                     <button id="boxset-robin-hood" type="button" class="boxset-card boxset-noturno boxset-robin" aria-expanded="false" aria-label="Coleção Robin Hood: Partes 1 a 6 disponíveis. Toque para abrir." data-i18n-aria="boxsetRobinAria">
                         <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
                         <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
@@ -720,10 +775,16 @@
                             </h2>
                         </div>
                     </div>
-                    <button id="btn-fechar-colecao-robin" type="button" class="btn-round bg-emerald-400 hover:bg-emerald-300 text-emerald-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-emerald-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
-                        <i class="ph-bold ph-x text-base"></i>
-                        <span data-i18n="fecharColecao">Recolher</span>
-                    </button>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-emerald-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-emerald-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="robin-hood" aria-label="Compartilhar Robin Hood" title="Compartilhar Robin Hood" data-i18n-aria="compartilharRobinAria" data-i18n-title="compartilharRobinAria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao-robin" type="button" class="btn-round bg-emerald-400 hover:bg-emerald-300 text-emerald-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-emerald-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
                 </div>
 
                 <div id="robin-parts-shelf" class="flex flex-nowrap overflow-x-auto lg:overflow-x-visible justify-start lg:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-5xl mx-auto px-2 pb-1">
@@ -941,6 +1002,20 @@
                     gain.connect(portalAudioCtx.destination);
                     osc.start(now);
                     osc.stop(now + 0.18);
+                } else if (type === 'share') {
+                    const notes = [587.33, 880];
+                    notes.forEach((freq, idx) => {
+                        const osc = portalAudioCtx.createOscillator();
+                        const gain = portalAudioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.055);
+                        gain.gain.setValueAtTime(0.07, now + idx * 0.055);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.055 + 0.18);
+                        osc.connect(gain);
+                        gain.connect(portalAudioCtx.destination);
+                        osc.start(now + idx * 0.055);
+                        osc.stop(now + idx * 0.055 + 0.18);
+                    });
                 }
             } catch (e) {}
         }
@@ -1147,11 +1222,133 @@
             if (parte && acao) acaoOffline(parte, acao);
         }));
 
+        /* Compartilhamento de cada obra com link dedicado (Open Graph + abertura automática da estante) */
+        const SITE_OFICIAL = 'https://geraldotfilho.github.io/classicos-vivos/';
+        const OBRAS_COMPARTILHAR = {
+            'dom-quixote': {
+                caminho: './dom-quixote/',
+                titulo: 'Dom Quixote (Vol. 1) — Clássicos Vivos',
+                texto: 'Leia Dom Quixote (Primeiro Volume) no Clássicos Vivos!',
+                nomePadrao: 'Dom Quixote (Vol. 1)',
+                chaveNome: 'compartilharNomeQuixote1'
+            },
+            'dom-quixote-2': {
+                caminho: './dom-quixote/volume-2/',
+                titulo: 'Dom Quixote (Vol. 2) — Clássicos Vivos',
+                texto: 'Leia Dom Quixote (Segundo Volume) no Clássicos Vivos!',
+                nomePadrao: 'Dom Quixote (Vol. 2)',
+                chaveNome: 'compartilharNomeQuixote2'
+            },
+            'robin-hood': {
+                caminho: './robin-hood/',
+                titulo: 'Robin Hood — Clássicos Vivos',
+                texto: 'Leia Robin Hood no Clássicos Vivos!',
+                nomePadrao: 'Robin Hood',
+                chaveNome: 'robinHood'
+            }
+        };
+
+        function linkDaObra(slug) {
+            const obra = OBRAS_COMPARTILHAR[slug];
+            if (!obra) return SITE_OFICIAL;
+            const base = window.location.protocol === 'file:' ? SITE_OFICIAL : window.location.href;
+            return new URL(obra.caminho, base).href;
+        }
+
+        async function copiarTexto(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                try {
+                    await navigator.clipboard.writeText(texto);
+                    return true;
+                } catch (e) {}
+            }
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = texto;
+                ta.setAttribute('readonly', '');
+                ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;';
+                document.body.appendChild(ta);
+                ta.select();
+                const ok = document.execCommand('copy');
+                ta.remove();
+                return ok;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        async function compartilharObra(slug) {
+            const obra = OBRAS_COMPARTILHAR[slug];
+            if (!obra) return;
+            const d = window.CV_I18N ? window.CV_I18N.getDicionario() : null;
+            const url = linkDaObra(slug);
+            const nomeObra = (d && d[obra.chaveNome]) || obra.nomePadrao;
+            const titulo = (d && d.compartilharTitulo) ? d.compartilharTitulo(nomeObra) : obra.titulo;
+            const texto = (d && d.compartilharTexto) ? d.compartilharTexto(nomeObra) : obra.texto;
+
+            playPortalSound('share');
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({ title: titulo, text: texto, url });
+                    return;
+                } catch (err) {
+                    if (err && err.name === 'AbortError') return;
+                }
+            }
+
+            const copiado = await copiarTexto(url);
+            if (copiado) {
+                const msg = (d && d.toastLinkCopiado)
+                    ? d.toastLinkCopiado(nomeObra)
+                    : `Link de ${nomeObra} copiado! 🔗`;
+                showToast(msg);
+            } else {
+                window.prompt(titulo, url);
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-compartilhar-obra]');
+            if (!btn) return;
+            e.preventDefault();
+            e.stopPropagation();
+            compartilharObra(btn.dataset.compartilharObra);
+        });
+
+        /* Abertura automática da estante quando o leitor chega por um link compartilhado (?obra=...) */
+        function abrirObraDaUrl() {
+            const params = new URLSearchParams(window.location.search);
+            const obra = (params.get('obra') || '').trim().toLowerCase();
+            if (!obra) return;
+
+            let alvo = null;
+            if (obra === 'robin-hood') {
+                setRobinExpandido(true, false);
+                alvo = document.getElementById('shelf-robin-hood');
+            } else if (obra === 'dom-quixote' || obra === 'dom-quixote-1') {
+                setColecaoExpandida(true, false, 1);
+                alvo = document.getElementById('shelf-quixote');
+            } else if (obra === 'dom-quixote-2') {
+                setColecaoExpandida(true, false, 2);
+                alvo = document.getElementById('shelf-quixote');
+            }
+
+            if (alvo) {
+                requestAnimationFrame(() => {
+                    alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                });
+            }
+        }
+
         if (window.CV_OFFLINE) {
             window.CV_OFFLINE.adicionarListener((parte) => renderControlesOffline(parte));
         }
         window.addEventListener('cv-idioma-mudou', () => renderTodosControlesOffline());
-        document.addEventListener('DOMContentLoaded', () => renderTodosControlesOffline());    </script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTodosControlesOffline();
+            abrirObraDaUrl();
+        });    </script>
         <script src="./assets/js/acervo.js"></script>
     <script src="./assets/js/i18n-site.js"></script>
 
