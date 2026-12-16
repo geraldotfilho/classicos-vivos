@@ -1412,7 +1412,30 @@
                     raf = requestAnimationFrame(passo);
                 });
             }
-            return { definir, rampa, cancelar };
+            function preparar() {
+                conectar();
+                if (ctx && ctx.state === 'suspended') {
+                    try { ctx.resume(); } catch (e) {}
+                }
+            }
+            return { definir, rampa, cancelar, preparar };
+        }
+
+        function destravarAudioNoGesto(audio, ctrl) {
+            if (!audio) return;
+            if (ctrl && ctrl.preparar) ctrl.preparar();
+            if (ctrl && ctrl.definir) ctrl.definir(0);
+            try {
+                const p = audio.play();
+                if (p && typeof p.then === 'function') {
+                    p.then(() => {
+                        try { audio.pause(); audio.currentTime = 0; } catch (e) {}
+                    }).catch(() => {});
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            } catch (e) {}
         }
 
         /* ---- Pág. 14 (Cap. 85): a festa inteira numa panorâmica; quem trabalha anda em camadas por cima ---- */
@@ -1485,6 +1508,8 @@
             }
             function aoIniciarLeitura() {
                 pararMusica(true);
+                garantirMusica();
+                destravarAudioNoGesto(mus, musCtrl);
             }
             async function entreParagrafos(p, { cancelado } = {}) {
                 if (typeof Audio === 'undefined') return;
@@ -1859,6 +1884,9 @@
             function aoIniciarLeitura() {
                 pararMusica(true);
                 retomarEm = null;
+                garantirSlides();
+                garantirMusica();
+                destravarAudioNoGesto(mus, musCtrl);
             }
             async function entreParagrafos(p, { cancelado } = {}) {
                 if (p !== 1 || typeof Audio === 'undefined') return;

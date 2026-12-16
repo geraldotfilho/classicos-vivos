@@ -1588,14 +1588,17 @@ function frasesDaPaginaAtual() {
     return textEl ? Array.from(textEl.closest('.page-text-inner').querySelectorAll('.sentence')) : [];
 }
 
-// Índice 1-based do parágrafo de uma frase dentro de #page-text-N (0 para o título)
+// Índice 1-based do parágrafo de uma frase dentro de #page-text-N (cada parágrafo começa num .btn-par-falar; título = 0)
 function paragrafoDaFrase(el, pagina = currentPage) {
-    if (!el || !el.closest) return 0;
-    const p = el.closest('p');
-    if (!p) return 0;
+    if (!el) return 0;
     const textEl = document.getElementById(`page-text-${pagina}`);
-    if (!textEl) return 0;
-    const idx = Array.from(textEl.querySelectorAll('p')).indexOf(p);
+    if (!textEl || !textEl.contains(el)) return 0;
+    const botoes = Array.from(textEl.querySelectorAll('.btn-par-falar'));
+    let btn = null;
+    for (let n = el.previousElementSibling; n; n = n.previousElementSibling) {
+        if (n.matches && n.matches('.btn-par-falar')) { btn = n; break; }
+    }
+    const idx = btn ? botoes.indexOf(btn) : -1;
     return idx >= 0 ? idx + 1 : 0;
 }
 
