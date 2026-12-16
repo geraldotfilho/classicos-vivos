@@ -1724,7 +1724,7 @@
             ];
             const CAIXAS = [
                 { x: 1000, y: 260, w: 260, h: 370 },  // CANÇÃO (Cauã cantando no palco)
-                { x: 2150, y: 550, w: 580, h: 420 },  // CIRANDA (roda no centro do pátio)
+                { x: 2050, y: 400, w: 840, h: 585 },  // CIRANDA (roda no centro do pátio)
                 { x: 1150, y: 440, w: 860, h: 480 }   // JUSTIÇA (mesa cheia e Rainha Leonor)
             ];
             const TRILHA_MUSICA = [
@@ -1970,7 +1970,7 @@
                     if (musAtiva) atualizarVerso(tm);
                     const vUso = musAtiva ? vistaDaCamera(cameraNoTempo(TRILHA_MUSICA, tm), cw, ch) : v;
                     desenharPanoVista(ctx, st.panos.pano, vUso, 1);
-                    desenharSprite(ctx, quadroDoCiclo(st.quadros.ciranda, t, 4), vUso, 2440, 955, 400);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.ciranda, t, 4), vUso, 2470, 985, 580);
                     const mostrarConfete = !reduzido() && (musAtiva ? tm >= 128.0 : st.marcas.subiu !== undefined);
                     if (mostrarConfete) {
                         const s = vUso.s, ts = musAtiva ? (tm - 128.0) : (st.relogio - st.marcas.subiu);
