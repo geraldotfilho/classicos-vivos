@@ -1750,7 +1750,7 @@
                 [144.5, 152.0, 'Quem divide, multiplica! Quem escuta, faz a paz!']
             ];
             const SLIDES = [
-                { ini: 23.0, fim: 31.5, src: './imagens/parte-1/p1-real.webp', pan: [0.025, -0.01] },
+                { ini: 23.6, fim: 31.5, src: './imagens/parte-1/p1-real.webp', pan: [0.025, -0.01] },
                 { ini: 31.5, fim: 39.5, src: './imagens/parte-1/p3-real.webp', pan: [-0.025, 0.01] },
                 { ini: 39.5, fim: 47.0, src: './imagens/parte-1/p4-real.webp', pan: [0.025, 0.01] },
                 { ini: 47.0, fim: 55.5, src: './imagens/parte-1/p8-real.webp', pan: [-0.02, -0.01] },
@@ -1993,7 +1993,7 @@
                 vivo: true,
                 legendaInicial: '🎶 Quando Nenhum Muro Fica Fechado!',
                 caixas: () => {
-                    if (musAtiva) {
+                    if (musAtiva && !emPrevRefrao) {
                         const tm = tempoMusica();
                         if (SLIDES.some((s) => tm >= s.ini && tm < s.fim)) return [null, null, null];
                     }
@@ -2042,7 +2042,7 @@
                             ctx.restore();
                         });
                     }
-                    if (musAtiva && slideImgs) {
+                    if (musAtiva && !emPrevRefrao && slideImgs) {
                         const XF = 0.6;
                         const idx = SLIDES.findIndex((s) => tm >= s.ini && tm < s.fim);
                         if (idx >= 0) {
