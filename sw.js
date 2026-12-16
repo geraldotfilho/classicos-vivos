@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-f393e563d96a';
+const CACHE = 'classicos-vivos-ea35d3f546b8';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "4575dea0"
+        "c29b496e"
     ],
     [
         "./assets/js/texto.js",
@@ -1884,6 +1884,18 @@ const FILES = [
         "d3c34c26"
     ],
     [
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par1-q1.webp",
+        "0703a7cb"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par1-q2.webp",
+        "b60b4c47"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par2-q1.webp",
+        "de53532e"
+    ],
+    [
         "./robin-hood/imagens/parte-6/camadas/p14-guardas-q1.webp",
         "e24b7e25"
     ],
@@ -1902,6 +1914,14 @@ const FILES = [
     [
         "./robin-hood/imagens/parte-6/camadas/p14-rei-q3.webp",
         "54357f69"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-sanfoneiro-q1.webp",
+        "ccbdc91c"
+    ],
+    [
+        "./robin-hood/imagens/parte-6/camadas/p14-sanfoneiro-q2.webp",
+        "0da96701"
     ],
     [
         "./robin-hood/imagens/parte-6/camadas/p14-xerife-q1.webp",
@@ -2197,7 +2217,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-6.html",
-        "60b9c29d"
+        "2a7c67a9"
     ],
     [
         "./sobre.html",

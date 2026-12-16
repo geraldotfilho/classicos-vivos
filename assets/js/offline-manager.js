@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = 'f393e563d96a';
+    const VERSAO_ATUAL = 'ea35d3f546b8';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -819,11 +819,16 @@
         "./robin-hood/imagens/parte-6/camadas/p14-barao-q1.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-barao-q2.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-barao-q3.webp",
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par1-q1.webp",
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par1-q2.webp",
+        "./robin-hood/imagens/parte-6/camadas/p14-forro-par2-q1.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-guardas-q1.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-guardas-q2.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-rei-q1.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-rei-q2.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-rei-q3.webp",
+        "./robin-hood/imagens/parte-6/camadas/p14-sanfoneiro-q1.webp",
+        "./robin-hood/imagens/parte-6/camadas/p14-sanfoneiro-q2.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-xerife-q1.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-xerife-q2.webp",
         "./robin-hood/imagens/parte-6/camadas/p14-xerife-q3.webp",

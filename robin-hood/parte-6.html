@@ -1570,7 +1570,10 @@
                     guardas: ['camadas/p14-guardas-q1.webp', 'camadas/p14-guardas-q2.webp'],
                     xerife: ['camadas/p14-xerife-q1.webp', 'camadas/p14-xerife-q2.webp', 'camadas/p14-xerife-q3.webp', 'camadas/p14-xerife-q2.webp'],
                     rei: ['camadas/p14-rei-q1.webp', 'camadas/p14-rei-q2.webp', 'camadas/p14-rei-q3.webp', 'camadas/p14-rei-q2.webp'],
-                    barao: ['camadas/p14-barao-q1.webp', 'camadas/p14-barao-q2.webp', 'camadas/p14-barao-q3.webp', 'camadas/p14-barao-q2.webp']
+                    barao: ['camadas/p14-barao-q1.webp', 'camadas/p14-barao-q2.webp', 'camadas/p14-barao-q3.webp', 'camadas/p14-barao-q2.webp'],
+                    sanfoneiro: ['camadas/p14-sanfoneiro-q1.webp', 'camadas/p14-sanfoneiro-q2.webp'],
+                    forro1: ['camadas/p14-forro-par1-q1.webp', 'camadas/p14-forro-par1-q2.webp'],
+                    forro2: ['camadas/p14-forro-par2-q1.webp']
                 },
                 reserva: 'p14-real.webp',
                 vivo: true,
@@ -1595,6 +1598,16 @@
                 cena: (ctx, v, st) => {
                     const t = reduzido() ? 0 : st.relogio;
                     desenharPanoVista(ctx, st.panos.pano, v, 1);
+                    // Sanfoneiro no palco tocando forró (fole abrindo e fechando)
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.sanfoneiro, t, 3.6), v, 755, 626 - Math.abs(Math.sin(t * 3.6)) * 3, 295);
+                    // Pares felizes dançando forró dois a dois em frente ao portão, perto do palco
+                    const f2x = 935 + Math.sin(t * 2.4 + 1.4) * 24;
+                    const f2y = 902 - Math.abs(Math.sin(t * 4.8 + 1.4)) * 9;
+                    const f2Esp = Math.cos(t * 1.2 + 0.7) < 0;
+                    desenharSprite(ctx, st.quadros.forro2[0], v, f2x, f2y, 330, 1, f2Esp);
+                    const f1x = 620 + Math.sin(t * 2.6) * 24;
+                    const f1y = 965 - Math.abs(Math.sin(t * 5.2)) * 10;
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.forro1, t, 3.6), v, f1x, f1y, 355);
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.guardas, t, 3), v, 3260, 855, 340);
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.xerife, t, 5), v, 3700, 910, 400);
                     const r = corredor(t, 0), b = corredor(t, 3.25);
