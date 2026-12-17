@@ -233,6 +233,17 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pisou na grama rindo / Que belo giro! Você venceu direitinho! | **stepped off onto the grass, laughing** / **“What a lovely spin! You won fair and square!”** | **P3 p09**; *laughing* é âncora da sincronia (s10, `"rindo": "laughing"` no dicionário único da Parte 3); a fala ecoa *What a lovely bath! You won fair and square!* (P1 p06): a ferreira diz a João o que Robin lhe disse |
 | encantado (com a força) / desceu todo bobo / Contratado na hora / portão adentro | **simply dazzled by how strong the giant was** / **came down, all giddy with delight** / **You’re hired on the spot** / **strolled on in through the gate** | **P3 p09**; *todo bobo* = encantado, não tolo: nunca *silly* nem *daft* (*daft* é das contas e do plano); *dazzled* devolve o *encantado* do português |
 | atividade `ordem` (ids `firma`, `gira`, `salta`, `cai`; `ordem` = firma, gira, salta) | **PLANTS** · **SPINS** · **JUMPS** · **FALLS** (pegadinha, não está no texto), emojis 🪵 como no português. Faixa **What does John do first?** Dicas: SPINS **Hold on! Before the spin, John had to plant his feet firmly on the plank.** · JUMPS **The jump came right at the very end! Before he jumped, John did some other things. Read it again!** · FALLS **Falls? Not at all! John nearly slipped, but he planted his feet and didn’t fall!** | **P3 p09**; verbos na terceira pessoa, decodificáveis (CCVCC/CVCC + *s*), achados no texto como *planted*, *SPIN/spin*, *jumped* (mesmo som); FALLS da família *-all*. STEADIES e LEAPS recusados (*ea* com dois sons, *y → ies*); perde-se o trocadilho *Steady on!* |
+| O Segredo no Salão (Cap. 36) / O Ponto Frágil do Xerife (título da p10) / selo da Lente | **The Secret in the Great Hall** / **The Sheriff’s Weak Spot** / **👂 The Sheriff’s Weak Spot Revealed!** | **P3 p10** |
+| ponto frágil (do Xerife) | **weak spot** | **P3 p10**, fixo para a Parte 3: **p15** *I’ve found the Sheriff’s weak spot at the castle*; título da **p16** **The Weak Spot and the Trail of Proof** (*proof*, nunca *evidence*). *weak point* (técnico) e *Achilles’ heel* (fora da idade) recusados |
+| despensa (do castelo) | **PANTRY** (palavra-chave, 🧺) | **P3 p10**; nunca *larder*, nem alternando, nas **p11–p13** (*locked the pantry*, *the spare pantry KEY*, *unlocked the pantry*). A *pantry* medieval era o depósito do pão do castelo. Dicionário único da Parte 3: `"DESPENSA": "PANTRY"` |
+| mordomo / o chefe dos empregados / de nariz empinado / em quem confiava de olhos fechados | **BUTLER** (palavra-chave, 🎩) / **the head of all the servants** / **a man with his nose in the air** / **and the Sheriff trusted him completely** | **P3 p10**; *steward* recusado (a criança não conhece; lê “comissário de bordo”); *with his eyes shut* em inglês é “com facilidade”, não confiança cega; *whom* evitado. Vale para p11 e p13 (*the stingy butler*, *the butler was snoring*). Dicionário único: `"MORDOMO": "BUTLER"` |
+| segredo (palavra-chave) / o maior segredo do castelo | **SECRET** (🤫) / **the biggest SECRET in the castle** | **P3 p10**, igual à P2 p09. Dicionário único da Parte 3: `"SEGREDO": "SECRET"` |
+| salão (do castelo) | **great hall** (minúscula na prosa e no alt-text: *the great hall*, *the castle’s great hall*; maiúsculas só em título: *The Secret in the Great Hall*) | **P3 p10**; distinto do **grand hall** do palácio (*the grand hall of the palace*, P1 p01, P3 p01). Na **p16**: *o que ouviu no salão* → *what he had heard in the great hall* |
+| emprego (do Xerife) / perco meu emprego na hora | **job** / **I’ll lose my job on the spot** | **P3 p10**; ecoa com ironia o *You’re hired on the spot* da p09; *job* também na **p16** (*afraid of losing his job*) |
+| contavam moedas (na feira) / sobrando dos impostos das vilas / abarrotada | **counting every penny** / **left over from the village taxes** / **crammed full** | **P3 p10**; *penny* como na P3 p03 |
+| espiou / de lá para cá / roendo as unhas / desabafava nervoso | **peeped in and saw** / **pacing up and down** / **biting his nails** / **was nervously pouring out his worries** | **P3 p10**; *nervously* fica (o português diz *nervoso*) |
+| parado feito estátua / apurou bem os ouvidos / apavorado / Ainda bem que | **as still as a statue** / **pricked up his ears** / **terrified** / **Thank goodness** | **P3 p10** |
+| olhos brilharam como lanternas / o jogo inteiro ia virar | **eyes lit up like lanterns** / **the tables would turn on the Sheriff** | **P3 p10**; *the whole game would turn around* soa traduzido |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -358,6 +369,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p09 | EQUILÍBRIO | BALANCE | BAL • ANCE |
 | P3 p09 | BASTÃO | STAFF | STAFF |
 | P3 p09 | GIRO | SPIN | SPIN |
+| P3 p10 | DESPENSA | PANTRY | PAN • TRY |
+| P3 p10 | MORDOMO | BUTLER | BUT • LER |
+| P3 p10 | SEGREDO | SECRET | SE • CRET |
 
 ## 5. Canções
 
