@@ -36,7 +36,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | os guardas | **the guards** | |
 | Clara Escarlate | **Clara Scarlet** | P2 |
 | Reinaldo da Folha | **Reynold Greenleaf** | P3, nome da lenda |
-| Mestra Marta | **Mistress Marta** | P3, a cozinheira; o site já usa |
+| Mestra Marta | **Mistress Marta** | P3, a cozinheira; o site já usa. P3 p11: *Mistress* + nome é o tratamento de época de uma mulher de ofício respeitada (par de *Master Thomas*); nunca *Mrs* (reservado para *Dona*) |
 | Cauã | **Cauã** | P4, menestrel indígena: nome próprio fica (pronúncia *cow-AH*, anotar no elenco da narração en) |
 | Gisberto | **Gisborne** | P4–P5, nome da lenda (*Guy of Gisborne*) |
 | Dona Rosa do Prado | **Mrs Rosa Meadows** | P4–P6 (*prado* = *meadow*) |
@@ -244,6 +244,18 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | espiou / de lá para cá / roendo as unhas / desabafava nervoso | **peeped in and saw** / **pacing up and down** / **biting his nails** / **was nervously pouring out his worries** | **P3 p10**; *nervously* fica (o português diz *nervoso*) |
 | parado feito estátua / apurou bem os ouvidos / apavorado / Ainda bem que | **as still as a statue** / **pricked up his ears** / **terrified** / **Thank goodness** | **P3 p10** |
 | olhos brilharam como lanternas / o jogo inteiro ia virar | **eyes lit up like lanterns** / **the tables would turn on the Sheriff** | **P3 p10**; *the whole game would turn around* soa traduzido |
+| O Duelo na Cozinha (Cap. 37) / Colher de Pau Contra Bastão! (título da p11) / selo da Lente | **The Duel in the Kitchen** / **Wooden Spoon Against Staff!** / **🍳 Clack, Cling, Clang! A Duel of Lids and Flour in the Kitchen** | **P3 p11** |
+| Clac, tlim, tlam! (tampas de panela no duelo) | **Clack, cling, clang!** (no selo: *Clack, Cling, Clang!*) | **P3 p11**; *Clack* ecoa os bastões (P3 p09 *Clack, clonk, clack!*) e *cling, clang* guarda a alternância i → a de *tlim, tlam*; *clang* é o som britânico de tampa de panela. Distinto de *clink* (brinde, P1 p11), *click* (chave/cela, P1 p09), *clank* (armadura, P2 p04), *ting* (balança, P3 p04) e do *jingle-jangle* das moedas no saco (P3 p05, outro *tlim, tlam*). *Clack, ding, dang!* dispensado |
+| cozinheira-chefe / de braços fortes de quem amassa pão todo dia | **the head cook** (minúscula na prosa) / **with arms made strong by kneading bread every single day** | **P3 p11**; *chef* (francês moderno) e *chief cook* (cargo oficial) recusados; *whose* evitado (difícil de ler junto aos 6–8, como o *whom* da p10). Sugestões do `@adaptacao-cultural-en` para as próximas: **p14** *a cozinheira-chefe de tantos anos* → *the head cook of so many years*; **p15** *avental branco de cozinheira* → *her white cook’s apron* (*apron* como AVENTAL = APRON, P3 p02) |
+| fogão apagado (na cozinha do castelo) | **the unlit fireplace** (texto e descrição da ilustração) | **P3 p11**; na cozinha medieval o *fogão* era a lareira grande onde se cozinhava. *unlit fire* (contraditório), *stove* (anacrônico, séc. XVIII–XIX) e *hearth* (*ear* = /ɑː/ trava a leitura) recusados |
+| mordomo pão-duro | **the stingy butler** | **P3 p11**, já previsto na p10; vale na **p13**. *mean* (a criança lê “malvado”), *tight-fisted* e *miserly* (fora da idade) recusados |
+| tampa de panela / tampa(s) depois da primeira menção / tampa-escudo (descrição da ilustração) | **pot lid** / **lid(s)** / **a pot lid for a shield**, **a lid-shield of his own** | **P3 p11**; *saucepan lid* recusado (*saucepan* é do séc. XVII e mais longo para ler) |
+| cada avanço (no duelo) / rodopiavam com destreza | **every swing** (*They blocked every swing with their lids*) / **spun round neatly** | **P3 p11**; *lunge* recusado (vocabulário de esgrima, fora da idade, *-nge* difícil); *swing* serve à colher e ao bastão |
+| invadir (a cozinha, em tom de comédia) / guarda novo de peruca laranja | **barge into** (*had come to barge into her KITCHEN*) / **the new guard in the orange wig** | **P3 p11**; *invade* (carga militar) recusado, *storm into* segunda opção; *orange wig* como na P3 p00 |
+| negando comida até aos trabalhadores / deu um empurrãozinho na porta | **so not even the workers could have a bite to eat** / **With one little push, John opened the door** | **P3 p11** |
+| duelo esperto de habilidade e equilíbrio / corredor largo / saco aberto de farinha: puf! | **a clever duel of skill and balance** / **the wide corridor** / **an open sack of flour: puff!** | **P3 p11**; *balance* como EQUILÍBRIO = BALANCE (P3 p09); *sack* é o da farinha (§3), *bag* o das moedas |
+| nuvem branquinha / Ofegantes / cheios de admiração / caíram na gargalhada | **A fluffy white cloud** / **Out of breath** / **really impressed** / **burst out laughing** | **P3 p11** |
+| colher de pau (palavra-chave) / escudo (palavra-chave) / cozinha (palavra-chave) | **wooden SPOON** (🥄, `SPOON`) / **SHIELD** (🛡️, `SHIELD`) / **KITCHEN** (🍳, `KITCH • EN`) | **P3 p11**; *spoon* minúsculo volta na fala de João (*handle a spoon like that*). KITCHEN igual à P3 p00. Dicionário único da Parte 3: `"COLHER": "SPOON"`, `"ESCUDO": "SHIELD"`, `"COZINHA": "KITCHEN"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -372,6 +384,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p10 | DESPENSA | PANTRY | PAN • TRY |
 | P3 p10 | MORDOMO | BUTLER | BUT • LER |
 | P3 p10 | SEGREDO | SECRET | SE • CRET |
+| P3 p11 | COZINHA | KITCHEN | KITCH • EN |
+| P3 p11 | COLHER | SPOON | SPOON |
+| P3 p11 | ESCUDO | SHIELD | SHIELD |
 
 ## 5. Canções
 
