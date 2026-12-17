@@ -122,7 +122,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | armadura cinza / clanc, clanc | **grey armour** / **clank, clank** | P2 p04 |
 | alvo de palha | **the straw target** | P2 p04 |
 | parado feito estátua | **as still as a statue** | P2 p04 |
-| fiuuu (som da flecha) | **whoosh** | P2 p05 (*let her arrow fly, whoosh,*); a p06 segue igual (*soltou: fiuuu!* → *whoosh!*). O *fiuuu* de assobio da Parte 3 (João Pequeno) é outro som: decidir lá |
+| fiuuu (som da flecha) | **whoosh** | P2 p05 (*let her arrow fly, whoosh,*); a p06 segue igual (*soltou: fiuuu!* → *whoosh!*). O *fiuuu* de assobio da Parte 3 (João Pequeno) é outro som: decidido na **P3 p15** = **fweeet!** |
 | corda do arco | **(bow)string** (*drew back the STRING of his bow*) | P2 p05; palavra-chave CORDA = STRING só quando é a corda do arco; **corda** sozinha segue **rope** (P1 p09, P2 p13). Ver a regra do dicionário único no fim desta seção |
 | disputa (do campeonato) / juiz do campeonato | **contest** / **the judge of the contest** | P2 p05; palavra-chave DISPUTA = CONTEST |
 | empate / desempate | **It’s a draw!** / **one more shot to settle it**; no título, **the deciding shot** (*O Desempate de Mais Longe* = *The Deciding Shot from Further Away*) | P2 p05–p06; não *tie-break* (de tênis, anacrônico) nem *round* (a criança lê “redondo”) |
@@ -291,6 +291,16 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | descrição da ilustração (p14) | **At the castle’s main gate, built of stone, Mistress Marta drives the cart full of covered baskets, while Little John, in his orange wig and teeny-tiny hat, salutes two smiling guards** | **P3 p14**; *the castle’s stone main gate* recusado (adjetivos empilhados, ruim no leitor de tela) |
 | selos da cena (p14) | **🍰 A Golden Cake Tucked Under the Cloths!** / **🍯 Pots of Shining Honey Safely Packed in the Cart!** / **✉️ The Letter with the Sheriff’s Seal in a Pocket, and the Main Gate Open!** | **P3 p14**; *carimbada* = *with the Sheriff’s Seal* (carimbo = *seal* na Parte 3, nunca *stamp*) |
 | bolo (palavra-chave) / mel (palavra-chave) / carta (palavra-chave) | **CAKE** (🍰, `CAKE`; *a golden CAKE*) / **HONEY** (🍯, `HON • EY`; *pots of HONEY*) / **LETTER** (✉️, `LET • TER`; *the Sheriff’s LETTER*) | **P3 p14**; HONEY com sílabas como se falam, /ˈhʌn.i/; ecoa *honey cakes* (P3 p01). LETTER igual à p13 (CARTA sem dica de cena nesta página). Dicionário único da Parte 3: `"BOLO": "CAKE"`, `"MEL": "HONEY"`, `"CARTA": "LETTER"` |
+| Verde com Avental de Cozinheira (Cap. 41) / Agora o Bando Tem Sete Amigos! (título da p15) / selo da Lente | **Green with a Cook’s Apron** / **Now There Are Seven Friends in the Band!** / **🍃 Mistress Marta Joins the Green Band!** | **P3 p15**; o capítulo repete o molde da P2 p15 (*Green with a Scarlet Scarf*), que é a graça do português; *cook* (nunca *chef*, p11). *Now the Band Has Seven Friends!* recusado (soa como se os amigos fossem de fora do bando); os sete são Robin, Marian, Little John, Master Thomas, Cricket, Clara e Marta. Selo no molde da P2 p15 (*Clara Scarlet Joins the Green Band!*) |
+| fiuuu (assobio de João Pequeno) | **fweeet!** | **P3 p15**; três *e*, como *creeeak* e *tooo*; distinto de *whoosh* (flecha, P2 p05) e *tooo* (corneta de socorro, P3 p06). *fweeeeeet!* (sete *e*: a criança não sabe quanto ler e a voz pode soletrar) e *fweee-ooo!* (o *-ooo* puxa a corneta) recusados |
+| levaram cada cesta farta de porta em porta / espalhando cheirinho bom e sorrisos nas janelas | **carried each full BASKET from door to door** / **spreading lovely smells and smiles at every window** | **P3 p15**; *full to the brim* recusado (aposto que parte a frase logo depois da palavra-chave); *carried* (concreto, = *levaram*) e não *took* |
+| avental branco querido / amarrou por cima / camisa verde da floresta | **her much-loved white apron** / **tied … on top of it** / **a green forest shirt** | **P3 p15**; *much-loved* é carinhoso e fiel a *querido*; *favourite* aceitável, *beloved* recusado (literário demais). *on over the top* recusado (tropeça na leitura e *over the top* = exagerado). *green forest shirt* como na P2 p15. Na descrição da ilustração, *avental branco de cozinheira* = **her white cook’s apron** |
+| festa de AMIZADE (com mesa, pão e canecas) | **a wonderful feast of FRIENDSHIP** | **P3 p15**; *festa* com mesa = **feast** (P1 p11, P2 p15); figurado e natural com *a* e minúscula |
+| bateram as canecas de madeira: tim, tim! | **tapped their wooden mugs together: clink, clink!** | **P3 p15**; **sem bebida inventada**: *mugs of apple juice* recusado (o português desta página não diz a bebida, §5.7); nunca *tankard* (puxa cerveja) |
+| quando a cantoria acalmou / tirou a peruca rindo / ficou bem sério | **when the singing died down** / **pulled off the orange wig with a laugh** / **grew very serious** | **P3 p15**; *quietened down* recusado (difícil de decodificar aos 6–8) |
+| pousou o rascunho e a carta carimbada do Xerife na mesa de tronco / descobri o ponto frágil do Xerife no castelo / provas escritas pela mão dele | **laid the draft and the letter with the Sheriff’s seal on the tree-trunk table** / **I’ve found the Sheriff’s weak spot at the castle** / **I’ve even brought written proof, in his own hand!** | **P3 p15**; aplica o que P3 p00, p01 e p10 fixaram: *written proof, in his own hand* (nunca *evidence* nem *handwriting*), nunca *sealed letter*; *draft* (britânico para rascunho; *draught* é corrente de ar) |
+| descrição da ilustração (p15) | **Beneath the sunlit Great Oak, Mistress Marta, wearing the green shirt with her white cook’s apron, clinks mugs with Robin, Marian, Little John holding the orange wig, Master Thomas, Cricket and Clara Scarlet** | **P3 p15** |
+| cesta (palavra-chave) / amizade (palavra-chave) / bando (palavra-chave) | **BASKET** (🧺, `BAS • KET`; *each full BASKET*) / **FRIENDSHIP** (🤝, `FRIEND • SHIP`; *a wonderful feast of FRIENDSHIP*) / **BAND** (🏹, `BAND`; *the Green BAND*) | **P3 p15**; BASKET com sílabas como se falam, /ˈbɑː.skɪt/, ecoa os *baskets* da p14; FRIENDSHIP e BAND iguais à P2 p15 (mesma cena de entrada no bando). Dicionário único da Parte 3: `"CESTA": "BASKET"` (chave nova na Parte), `"AMIZADE": "FRIENDSHIP"`, `"BANDO": "BAND"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -431,6 +441,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p14 | BOLO | CAKE | CAKE |
 | P3 p14 | MEL | HONEY | HON • EY |
 | P3 p14 | CARTA | LETTER | LET • TER |
+| P3 p15 | CESTA | BASKET | BAS • KET |
+| P3 p15 | AMIZADE | FRIENDSHIP | FRIEND • SHIP |
+| P3 p15 | BANDO | BAND | BAND |
 
 ## 5. Canções
 
