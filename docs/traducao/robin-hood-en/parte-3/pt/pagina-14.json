@@ -1,0 +1,207 @@
+{
+  "indice": 14,
+  "hash": "9eacacb171",
+  "capitulo": "🐴 Capítulo 40 • A Saída pelo Portão Grande",
+  "titulo": "Em Plena Luz do Dia!",
+  "texto": "No pátio do castelo, João Pequeno pôs de volta a peruca laranja, o bigode postiço e o chapeuzinho minúsculo. Ele e Mestra Marta encheram a carroça da cozinha com cestos cobertos de panos brancos: pães, queijos, frutas, um {{BOLO|BO • LO|🍰}} dourado e potes de {{MEL|MEL|🍯}} que sobravam dos impostos injustos, além da {{CARTA|CAR • TA|✉️}} do Xerife bem guardada no bolso!\n\nNo portão grande do castelo, dois guardas de armadura cinza deram um passo à frente e cruzaram as lanças: — Alto lá! O que levam nessa carroça?\n\nMestra Marta respondeu sem piscar, toda segura: — Ordens do Xerife! É a comida para o acampamento dele na estrada, e o guarda novo vai me escoltando! João fez cara séria, ajeitou o chapeuzinho minúsculo e bateu continência!\n\nOs guardas reconheceram a cozinheira-chefe de tantos anos, seguraram o riso ao ver o chapeuzinho do gigante e abriram o portão pesado: nhééé! Ainda deram tchau! A carroça saiu pela porta da frente em plena luz do dia, rumo à borda da Floresta de Xervedo!",
+  "frases": [
+    [
+      "s1: No pátio do castelo, João Pequeno pôs de volta a peruca laranja, o bigode postiço e o chapeuzinho minúsculo.",
+      "s2: Ele e Mestra Marta encheram a carroça da cozinha com cestos cobertos de panos brancos: pães, queijos, frutas, um BOLO dourado e potes de MEL que sobravam dos impostos injustos, além da CARTA do Xerife bem guardada no bolso!"
+    ],
+    [
+      "s3: No portão grande do castelo, dois guardas de armadura cinza deram um passo à frente e cruzaram as lanças: — Alto lá!",
+      "s4: O que levam nessa carroça?"
+    ],
+    [
+      "s5: Mestra Marta respondeu sem piscar, toda segura: — Ordens do Xerife!",
+      "s6: É a comida para o acampamento dele na estrada, e o guarda novo vai me escoltando!",
+      "s7: João fez cara séria, ajeitou o chapeuzinho minúsculo e bateu continência!"
+    ],
+    [
+      "s8: Os guardas reconheceram a cozinheira-chefe de tantos anos, seguraram o riso ao ver o chapeuzinho do gigante e abriram o portão pesado: nhééé!",
+      "s9: Ainda deram tchau!",
+      "s10: A carroça saiu pela porta da frente em plena luz do dia, rumo à borda da Floresta de Xervedo!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "bolo",
+        "frase": "O que tem no cesto?",
+        "opcoes": [
+          {
+            "texto": "TEM BOLO NO CESTO.",
+            "certa": true
+          },
+          {
+            "texto": "TEM BOLA NO CESTO.",
+            "dica": "Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!"
+          }
+        ],
+        "fala": "Isso! Tem bolo no cesto.",
+        "emoji": "🍰"
+      },
+      {
+        "id": "mel",
+        "frase": "E dentro do pote?",
+        "opcoes": [
+          {
+            "texto": "TEM MAR NO POTE.",
+            "dica": "Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!"
+          },
+          {
+            "texto": "TEM MEL NO POTE.",
+            "certa": true
+          }
+        ],
+        "fala": "Isso! Tem mel no pote.",
+        "emoji": "🍯"
+      },
+      {
+        "id": "carta",
+        "frase": "E a carta do Xerife?",
+        "opcoes": [
+          {
+            "texto": "A CARTA ESTÁ NO BOLO.",
+            "dica": "No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!"
+          },
+          {
+            "texto": "A CARTA ESTÁ NO BOLSO.",
+            "certa": true
+          }
+        ],
+        "fala": "Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!",
+        "emoji": "✉️"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "🧺 Conferindo a carroça:",
+    "itens": [
+      {
+        "id": "bolo",
+        "emoji": "🍰",
+        "frase": "O que tem no cesto?",
+        "fala": "Isso! Tem bolo no cesto.",
+        "opcoes": [
+          {
+            "texto": "TEM BOLO NO CESTO.",
+            "certa": true
+          },
+          {
+            "texto": "TEM BOLA NO CESTO.",
+            "dica": "Bola no cesto? Bola é para chutar, não para comer! Olhe o finalzinho: bolo termina com ó, e bola termina com á. Leia de novo!"
+          }
+        ]
+      },
+      {
+        "id": "mel",
+        "emoji": "🍯",
+        "frase": "E dentro do pote?",
+        "fala": "Isso! Tem mel no pote.",
+        "opcoes": [
+          {
+            "texto": "TEM MAR NO POTE.",
+            "dica": "Mar no pote? O mar é enorme, cheio de ondas e peixes! Não cabe num potinho. Leia de novo, devagarinho!"
+          },
+          {
+            "texto": "TEM MEL NO POTE.",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "carta",
+        "emoji": "✉️",
+        "frase": "E a carta do Xerife?",
+        "fala": "Isso! A carta está no bolso. Tudo conferido: pode abrir o portão!",
+        "opcoes": [
+          {
+            "texto": "A CARTA ESTÁ NO BOLO.",
+            "dica": "No bolo? A carta ia ficar toda melada de doce! Bolso tem um esse escondido no meio: bol... so. Leia de novo!"
+          },
+          {
+            "texto": "A CARTA ESTÁ NO BOLSO.",
+            "certa": true
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.",
+      "onde": [
+        "página 14: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No portão grande de pedra do castelo, Mestra Marta guia a carroça cheia de cestos cobertos enquanto João Pequeno de peruca laranja e chapeuzinho minúsculo bate continência para dois guardas sorridentes",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🐴 Saindo pela Porta da Frente em Plena Luz do Dia!",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🧺 Conferindo a carroça:",
+      "onde": [
+        "página 14: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "BOLO",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MEL",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🍰 Bolo Dourado Ajeitado Debaixo dos Panos!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🍯 Potes de Mel Brilhante Bem Guardados na Carroça!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "✉️ Carta Carimbada no Bolso e Portão Grande Aberto!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p14-s2",
+        "palavra": "BOLO"
+      },
+      {
+        "frase": "p14-s5",
+        "palavra": "Ordens"
+      },
+      {
+        "frase": "p14-s8",
+        "palavra": "portão"
+      }
+    ]
+  }
+}

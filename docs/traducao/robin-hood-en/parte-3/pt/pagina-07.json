@@ -1,0 +1,60 @@
+{
+  "indice": 7,
+  "hash": "22ed573eab",
+  "capitulo": "🍲 Capítulo 33 • A Conta do Banquete",
+  "titulo": "O Almoço Mais Caro de Nortigão",
+  "texto": "Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal. Mas ninguém encostou um dedinho nele! Robin fez uma reverência caprichada e ofereceu um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e {{SOPA|SO • PA|🍲}} cheirosa.\n\nSentado num toco de madeira, de cara amarrada, o Xerife tomou a sopa bem devagarinho enquanto o bando ria e conversava. Estava tão gostosa que ele quase raspou o fundo da tigela! Só que as orelhas dele queimavam de vergonha por ter caído na própria ganância.\n\nQuando o Xerife levantou para ir embora, Robin estendeu a mão, rindo: — Alto lá, Xerife! Acha mesmo que pode comer num restaurante chique desses no meio da mata e sair sem pagar a {{CONTA|CON • TA|🧾}}? O preço é certinho esse saco de moedas do imposto injusto dos feirantes!\n\nSem saída e sem guardas, o Xerife largou o saco bufando e voltou a pé para Nortigão, batendo o chapéu na perna: paf, paf, paf! Antes do anoitecer, Mestre Bento recebeu a carroça de volta rindo à toa, e o bando devolveu cada moeda aos feirantes, num final {{JUSTO|JUS • TO|⚖️}} que fez a cidade inteira cair na risada!",
+  "frases": [
+    [
+      "s1: Na clareira aberta, o Xerife tremia feito gelatina, achando que ia se dar mal.",
+      "s2: Mas ninguém encostou um dedinho nele!",
+      "s3: Robin fez uma reverência caprichada e ofereceu um banquete alegre debaixo das árvores, com pão quentinho, frutas doces e SOPA cheirosa."
+    ],
+    [
+      "s4: Sentado num toco de madeira, de cara amarrada, o Xerife tomou a sopa bem devagarinho enquanto o bando ria e conversava.",
+      "s5: Estava tão gostosa que ele quase raspou o fundo da tigela!",
+      "s6: Só que as orelhas dele queimavam de vergonha por ter caído na própria ganância."
+    ],
+    [
+      "s7: Quando o Xerife levantou para ir embora, Robin estendeu a mão, rindo: — Alto lá, Xerife!",
+      "s8: Acha mesmo que pode comer num restaurante chique desses no meio da mata e sair sem pagar a CONTA?",
+      "s9: O preço é certinho esse saco de moedas do imposto injusto dos feirantes!"
+    ],
+    [
+      "s10: Sem saída e sem guardas, o Xerife largou o saco bufando e voltou a pé para Nortigão, batendo o chapéu na perna: paf, paf, paf!",
+      "s11: Antes do anoitecer, Mestre Bento recebeu a carroça de volta rindo à toa, e o bando devolveu cada moeda aos feirantes, num final JUSTO que fez a cidade inteira cair na risada!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na clareira aberta da floresta, o Xerife de cara amarrada segura uma tigela de sopa diante do banquete simples enquanto Robin e o Bando Verde sorriem ao redor",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍲 A Conta do Banquete Volta para os Feirantes",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "SOPA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CONTA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JUSTO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

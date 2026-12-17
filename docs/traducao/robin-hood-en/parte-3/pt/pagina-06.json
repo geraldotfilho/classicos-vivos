@@ -1,0 +1,91 @@
+{
+  "indice": 6,
+  "hash": "fa6839ea6d",
+  "capitulo": "🦌 Capítulo 32 • O Rebanho que Ninguém Compra",
+  "titulo": "Três Sopros na Borda da Mata",
+  "texto": "A carroça parou na borda da Floresta de Xervedo, bem longe do esconderijo secreto do bando. O Xerife pulou do banco bufando de pressa, abraçado ao saco de moedas: — Onde está o meu rebanho? Mostre logo!\n\nRobin apontou sorrindo para uma {{CLAREIRA|CLA • REI • RA|🌿}}, um espaço aberto e ensolarado no meio das árvores. Ali pastavam animais altos, de galhadas bonitas. Cada {{CERVO|CER • VO|🦌}} ergueu as orelhas, espiou curioso e saiu saltitando livre pela grama! — Olhe ali o seu rebanho! — brincou Robin.\n\nO queixo do Xerife caiu até o joelho! Ficou vermelho feito pimentão e berrou: — Mas isso são cervos selvagens da floresta! Ninguém pode comprar nem vender animais livres!\n\nNessa hora, Robin desamarrou o avental branco, puxou a {{CORNETA|COR • NE • TA|📯}} dourada debaixo da camisa e soprou três vezes: tuuu, tuuu, tuuu! De trás dos troncos e arbustos surgiram Lady Mariana, João Pequeno, Clara Escarlate de lenço vermelho curtinho, Grilo e Mestre Tomé, todos de verde e sorrindo! O Xerife engoliu seco e agarrou o saco de moedas: estava sozinho, sem nenhum guarda por perto, bem no meio do Bando Verde!",
+  "frases": [
+    [
+      "s1: A carroça parou na borda da Floresta de Xervedo, bem longe do esconderijo secreto do bando.",
+      "s2: O Xerife pulou do banco bufando de pressa, abraçado ao saco de moedas: — Onde está o meu rebanho?",
+      "s3: Mostre logo!"
+    ],
+    [
+      "s4: Robin apontou sorrindo para uma CLAREIRA, um espaço aberto e ensolarado no meio das árvores.",
+      "s5: Ali pastavam animais altos, de galhadas bonitas.",
+      "s6: Cada CERVO ergueu as orelhas, espiou curioso e saiu saltitando livre pela grama!",
+      "s7: — Olhe ali o seu rebanho! — brincou Robin."
+    ],
+    [
+      "s8: O queixo do Xerife caiu até o joelho!",
+      "s9: Ficou vermelho feito pimentão e berrou: — Mas isso são cervos selvagens da floresta!",
+      "s10: Ninguém pode comprar nem vender animais livres!"
+    ],
+    [
+      "s11: Nessa hora, Robin desamarrou o avental branco, puxou a CORNETA dourada debaixo da camisa e soprou três vezes: tuuu, tuuu, tuuu!",
+      "s12: De trás dos troncos e arbustos surgiram Lady Mariana, João Pequeno, Clara Escarlate de lenço vermelho curtinho, Grilo e Mestre Tomé, todos de verde e sorrindo!",
+      "s13: O Xerife engoliu seco e agarrou o saco de moedas: estava sozinho, sem nenhum guarda por perto, bem no meio do Bando Verde!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Numa clareira aberta na borda de Xervedo, Robin de avental aponta para cervos livres que saltam ao fundo enquanto o Xerife, abraçado ao saco de moedas, fica de queixo caído até o joelho; depois Robin sopra a corneta e o Bando Verde surge sorrindo",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🦌 Olhe Ali o Seu Rebanho!",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CLAREIRA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CERVO",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CORNETA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false,
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "QUEIXO"
+        },
+        "acao": "queixoCai",
+        "tocavel": "O QUEIXO DO XERIFE CAIU"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "TUUU"
+        },
+        "acao": "corneta",
+        "tocavel": "TUUU, TUUU, TUUU"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "SURGIRAM"
+        },
+        "acao": "bandoSurge",
+        "tocavel": "SURGIRAM"
+      }
+    ]
+  }
+}

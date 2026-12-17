@@ -1,0 +1,55 @@
+{
+  "indice": 16,
+  "hash": "914b09371c",
+  "capitulo": "🔎 Capítulo 42 • O Ponto Frágil e o Caminho das Provas",
+  "titulo": "Quando a Verdade Precisa Ser Mostrada",
+  "texto": "Ao redor da mesa, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo, o Xerife tinha pego sem pedir e morria de medo de perder o emprego! O rascunho e a carta da barreira provavam que o bando nunca invadiu o castelo: foi o Xerife quem armou o torneio e a trapaça!\n\nClara Escarlate bateu palmas, com os olhos brilhando: quando trocaram a Flecha de Ouro por moedas para os cobertores, Mestra Helena, a ourives que trabalha com ouro, entregou um {{RECIBO|RE • CI • BO|🧾}} assinado e guardou a flecha rara no cofre dela!\n\nLady Mariana juntou todos os papéis e guardou na bolsinha de couro que nunca saía da cintura dela: — Com essas provas e com cada {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, o rei vai enxergar a {{VERDADE|VER • DA • DE|✨}}!\n\nGrilo deu um pulo, todo animado: ouviu falar de um músico que anda de feira em feira cantando as histórias do Bando Verde! Robin sorriu, cheio de esperança: se até as canções já falavam deles, a verdade ia achar um caminho até o rei.",
+  "frases": [
+    [
+      "s1: Ao redor da mesa, João Pequeno contou o que ouviu no salão: a Flecha de Ouro era do Rei Ricardo, o Xerife tinha pego sem pedir e morria de medo de perder o emprego!",
+      "s2: O rascunho e a carta da barreira provavam que o bando nunca invadiu o castelo: foi o Xerife quem armou o torneio e a trapaça!"
+    ],
+    [
+      "s3: Clara Escarlate bateu palmas, com os olhos brilhando: quando trocaram a Flecha de Ouro por moedas para os cobertores, Mestra Helena, a ourives que trabalha com ouro, entregou um RECIBO assinado e guardou a flecha rara no cofre dela!"
+    ],
+    [
+      "s4: Lady Mariana juntou todos os papéis e guardou na bolsinha de couro que nunca saía da cintura dela: — Com essas provas e com cada TESTEMUNHA, quem viu tudo de perto, como o juiz, os feirantes e Mestra Helena, o rei vai enxergar a VERDADE!"
+    ],
+    [
+      "s5: Grilo deu um pulo, todo animado: ouviu falar de um músico que anda de feira em feira cantando as histórias do Bando Verde!",
+      "s6: Robin sorriu, cheio de esperança: se até as canções já falavam deles, a verdade ia achar um caminho até o rei."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Ao redor da mesa de tronco do Grande Carvalho, os sete amigos do Bando Verde observam a carta carimbada do Xerife, o rascunho do cartaz e o recibo assinado enquanto planejam juntar provas e testemunhas",
+      "onde": [
+        "página 16: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔎 Cartas, Recibo e o Caminho das Provas!",
+      "onde": [
+        "página 16: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "RECIBO",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TESTEMUNHA",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDADE",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

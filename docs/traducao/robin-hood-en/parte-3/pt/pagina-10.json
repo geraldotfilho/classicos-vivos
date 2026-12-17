@@ -1,0 +1,60 @@
+{
+  "indice": 10,
+  "hash": "181e3f44c8",
+  "capitulo": "👂 Capítulo 36 • O Segredo no Salão",
+  "titulo": "O Ponto Frágil do Xerife",
+  "texto": "Nos primeiros dias de trabalho, João Pequeno levou um susto. Enquanto as famílias contavam moedas na feira, a {{DESPENSA|DES • PEN • SA|🧺}} do castelo vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!\n\nCerta manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas. Ele desabafava nervoso com o {{MORDOMO|MOR • DO • MO|🎩}}, o chefe dos empregados, de nariz empinado, em quem confiava de olhos fechados.\n\nJoão ficou parado feito estátua e apurou bem os ouvidos. — Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido, inventei um torneio e perdi mesmo com a barreira, perco meu emprego na hora! — sussurrou o Xerife, apavorado. — Ainda bem que ele acreditou que o bando invadiu o castelo!\n\nAtrás da porta, os olhos de João brilharam como lanternas! Ele tinha descoberto o maior {{SEGREDO|SE • GRE • DO|🤫}} do castelo: o ponto frágil do Xerife! Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar! Precisava contar tudo a Robin o quanto antes!",
+  "frases": [
+    [
+      "s1: Nos primeiros dias de trabalho, João Pequeno levou um susto.",
+      "s2: Enquanto as famílias contavam moedas na feira, a DESPENSA do castelo vivia abarrotada de pães, queijos, frutas e tortas sobrando dos impostos das vilas!"
+    ],
+    [
+      "s3: Certa manhã, arrumando cestos perto da porta entreaberta do salão, João espiou o Xerife andando de lá para cá, roendo as unhas.",
+      "s4: Ele desabafava nervoso com o MORDOMO, o chefe dos empregados, de nariz empinado, em quem confiava de olhos fechados."
+    ],
+    [
+      "s5: João ficou parado feito estátua e apurou bem os ouvidos.",
+      "s6: — Se o Rei Ricardo descobrir que eu peguei a Flecha de Ouro escondido, inventei um torneio e perdi mesmo com a barreira, perco meu emprego na hora! — sussurrou o Xerife, apavorado.",
+      "s7: — Ainda bem que ele acreditou que o bando invadiu o castelo!"
+    ],
+    [
+      "s8: Atrás da porta, os olhos de João brilharam como lanternas!",
+      "s9: Ele tinha descoberto o maior SEGREDO do castelo: o ponto frágil do Xerife!",
+      "s10: Se o bando mostrasse a verdade ao rei, o jogo inteiro ia virar!",
+      "s11: Precisava contar tudo a Robin o quanto antes!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Perto da porta entreaberta do salão do castelo, João Pequeno de túnica vermelha e peruca laranja segura cestos e ouve o Xerife nervoso desabafar com o mordomo de nariz empinado",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👂 O Ponto Frágil do Xerife Revelado!",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "DESPENSA",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MORDOMO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SEGREDO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

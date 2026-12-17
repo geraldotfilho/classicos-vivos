@@ -1,0 +1,178 @@
+{
+  "indice": 9,
+  "hash": "eed2a44b38",
+  "capitulo": "🏆 Capítulo 35 • O Gigante na Feira de Jogos",
+  "titulo": "Equilíbrio de Bastão na Praça",
+  "texto": "Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum! Homens e mulheres subiam num palco de madeira para o jogo de {{EQUILÍBRIO|E • QUI • LÍ • BRI • O|⚖️}} com {{BASTÃO|BAS • TÃO|🦯}}. Quem brilhava primeiro era uma ferreira forte e habilidosa, vencendo um adversário atrás do outro, sob muitas palmas!\n\nNa final, subiu o gigante de túnica vermelha, peruca de cachinhos laranja e chapeuzinho minúsculo. Ele estufou o peito: — Pode me chamar de Reinaldo da Folha! No palanque, o Xerife era tão distraído que nem reparou no nome: só ficou encantado com a força dele!\n\nToc, tac, toc! Os bastões se cruzavam num jogo limpo. Quando quase escorregou, João firmou os pés na tábua, deu um {{GIRO|GI • RO|🌀}} rápido de artista, pegou o chapeuzinho no ar com uma mão só e saltou leve para o outro lado! A ferreira pisou na grama rindo: — Que belo giro! Você venceu direitinho!\n\nA praça caiu na risada e explodiu em palmas! O Xerife desceu todo bobo: — Contratado na hora, Reinaldo da Folha! Com você aqui, Robin Hood nunca chega perto do castelo! João escondeu um sorrisinho no bigode postiço e seguiu portão adentro.",
+  "frases": [
+    [
+      "s1: Na praça festiva de Nortigão, o tambor rufou: tum, tum, tum!",
+      "s2: Homens e mulheres subiam num palco de madeira para o jogo de EQUILÍBRIO com BASTÃO.",
+      "s3: Quem brilhava primeiro era uma ferreira forte e habilidosa, vencendo um adversário atrás do outro, sob muitas palmas!"
+    ],
+    [
+      "s4: Na final, subiu o gigante de túnica vermelha, peruca de cachinhos laranja e chapeuzinho minúsculo.",
+      "s5: Ele estufou o peito: — Pode me chamar de Reinaldo da Folha!",
+      "s6: No palanque, o Xerife era tão distraído que nem reparou no nome: só ficou encantado com a força dele!"
+    ],
+    [
+      "s7: Toc, tac, toc!",
+      "s8: Os bastões se cruzavam num jogo limpo.",
+      "s9: Quando quase escorregou, João firmou os pés na tábua, deu um GIRO rápido de artista, pegou o chapeuzinho no ar com uma mão só e saltou leve para o outro lado!",
+      "s10: A ferreira pisou na grama rindo: — Que belo giro!",
+      "s11: Você venceu direitinho!"
+    ],
+    [
+      "s12: A praça caiu na risada e explodiu em palmas!",
+      "s13: O Xerife desceu todo bobo: — Contratado na hora, Reinaldo da Folha!",
+      "s14: Com você aqui, Robin Hood nunca chega perto do castelo!",
+      "s15: João escondeu um sorrisinho no bigode postiço e seguiu portão adentro."
+    ]
+  ],
+  "comandoAtividade": "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "firma",
+      "gira",
+      "salta"
+    ],
+    "itens": [
+      {
+        "id": "salta",
+        "palavra": "SALTA",
+        "emoji": "🪵",
+        "dica": "O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!"
+      },
+      {
+        "id": "cai",
+        "palavra": "CAI",
+        "emoji": "🪵",
+        "dica": "Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!"
+      },
+      {
+        "id": "firma",
+        "palavra": "FIRMA",
+        "emoji": "🪵"
+      },
+      {
+        "id": "gira",
+        "palavra": "GIRA",
+        "emoji": "🪵",
+        "dica": "Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua."
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "O que João faz primeiro?",
+    "ordem": [
+      "firma",
+      "gira",
+      "salta"
+    ],
+    "itens": [
+      {
+        "id": "salta",
+        "palavra": "SALTA",
+        "emoji": "🪵",
+        "dica": "O salto foi no finalzinho! Antes de saltar, João fez outras coisas. Leia de novo!"
+      },
+      {
+        "id": "cai",
+        "palavra": "CAI",
+        "emoji": "🪵",
+        "dica": "Cai? Nada disso! João quase escorregou, mas firmou os pés e não caiu!"
+      },
+      {
+        "id": "firma",
+        "palavra": "FIRMA",
+        "emoji": "🪵"
+      },
+      {
+        "id": "gira",
+        "palavra": "GIRA",
+        "emoji": "🪵",
+        "dica": "Calma! Antes do giro, João precisou deixar os pés bem firmes na tábua."
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!",
+      "onde": [
+        "página 9: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na praça festiva de Nortigão, João Pequeno de túnica vermelha, peruca laranja e chapeuzinho minúsculo disputa o equilíbrio com bastões contra uma ferreira habilidosa diante de uma plateia plural e do Xerife",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏆 Jogo de Equilíbrio na Praça de Nortigão!",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "O que João faz primeiro?",
+      "onde": [
+        "página 9: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "EQUILÍBRIO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BASTÃO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GIRO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🪵 Pés Bem Firmes na Tábua de Madeira!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌀 Giro de Artista Pegando o Chapeuzinho no Ar!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🏆 Salto Leve, Palmas na Praça e Vitória!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p9-s8",
+        "palavra": "bastões"
+      },
+      {
+        "frase": "p9-s9",
+        "palavra": "GIRO"
+      },
+      {
+        "frase": "p9-s10",
+        "palavra": "rindo"
+      }
+    ]
+  }
+}
