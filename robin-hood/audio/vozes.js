@@ -15,5 +15,13 @@ window.VOZES_GRAVADAS = [
         descricao: 'Narração gravada, com voz calorosa',
         partes: [1, 2, 3, 4, 5, 6],
         minutagem: [2, 3, 4, 5, 6]
+    },
+    // Narrações das traduções (AGENTS.md §2.8): elenco em narracao-<idioma>/elenco.json
+    {
+        id: 'narracao-en',
+        idioma: 'en',
+        nome: 'Storyteller',
+        descricao: 'Recorded narration, with a warm British voice',
+        partes: [1]
     }
 ];

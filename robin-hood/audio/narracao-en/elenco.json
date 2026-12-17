@@ -1,0 +1,46 @@
+{
+  "codigoVoz": "en-GB",
+  "amostra": "Hello! I'm going to read this story with you. Turn the page whenever you like!",
+  "nomes": "Robin Hood, Robin, Maid Marian, Marian, Little John, Cricket, Master Thomas, Sheriff of Nottingham, King Richard, Queen Eleanor, Sherwood, Sherwood Forest, Nottingham, Nottingham Hill, Mill Village, River Village, Deep Stream, Great Oak, Green Band, Clara Scarlet, Reynold Greenleaf, Mistress Marta, Gisborne, Cauã, Mrs Rosa Meadows, Mistress Helena, Master Bento, Bastian, Tainá, tooo, psst, stomp",
+  "elenco": {
+    "NARRADORA": {
+      "voz": "en-gb-tutor-11",
+      "estilo": "warm, gentle storyteller reading aloud to young children in British English; calm, clear pace; expressive but not theatrical"
+    },
+    "ROBIN": {
+      "voz": "en-gb-commercial-7",
+      "estilo": "brave, cheerful young archer speaking up with spirit and warmth in British English; clear, lively and confident, never aggressive"
+    },
+    "MARIANA": {
+      "voz": "en-gb-tutor-13",
+      "estilo": "clever, warm and confident young woman of the forest in British English, calm mentor voice, encouraging and alert"
+    },
+    "JOAO_PEQUENO": {
+      "voz": "en-gb-advisor-9",
+      "estilo": "big, hearty gentle giant with a booming, warm voice and an easy laugh in British English, friendly and jovial"
+    },
+    "GRILO": {
+      "voz": "en-gb-training-3",
+      "estilo": "lively, curious young boy of about eleven speaking with excitement and affection in British English, playful and bright"
+    },
+    "MESTRE_TOME": {
+      "voz": "en-gb-concierge-10",
+      "estilo": "gentle, honest older village miller in British English, humble and calm, speaking with quiet dignity and love for his son"
+    },
+    "XERIFE": {
+      "voz": "en-gb-advisor-8",
+      "estilo": "pompous, grumpy, self-important medieval sheriff barking orders in British English, comic villain, blustery and theatrical, never truly scary"
+    },
+    "REI_RICARDO": {
+      "voz": "en-gb-assistant-10",
+      "estilo": "jolly, pampered, well-meaning but oblivious king clapping his hands cheerfully in British English, grand and breezy"
+    },
+    "VIZINHOS": {
+      "voz": "en-gb-csagent-10",
+      "estilo": "villagers whispering in agreement together in British English, lively and supportive"
+    },
+    "PALAVRAS": {
+      "estilo": "British English literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
+    }
+  }
+}

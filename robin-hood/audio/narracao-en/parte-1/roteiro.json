@@ -1,0 +1,451 @@
+{
+  "_sobre": "Who speaks each part of the sentences with character dialogue (text in the format of the `fala` field, words unchanged). Sentences not listed here belong to the NARRADORA. Cast in robin-hood/audio/narracao-en/elenco.json.",
+  "p1-s12": [
+    [
+      "NARRADORA",
+      "He clapped his hands and said,"
+    ],
+    [
+      "REI_RICARDO",
+      "Two sacks for everyone?"
+    ]
+  ],
+  "p1-s13": [
+    [
+      "REI_RICARDO",
+      "What a simple sum!"
+    ]
+  ],
+  "p1-s14": [
+    [
+      "REI_RICARDO",
+      "Off you go and collect it, Sheriff!"
+    ]
+  ],
+  "p2-s9": [
+    [
+      "XERIFE",
+      "Two sacks of flour from every family!"
+    ],
+    [
+      "NARRADORA",
+      "he shouted."
+    ]
+  ],
+  "p3-s1": [
+    [
+      "NARRADORA",
+      "Master Thomas pointed at the mill and said in a gentle voice,"
+    ],
+    [
+      "MESTRE_TOME",
+      "I’ve only got three sacks."
+    ]
+  ],
+  "p3-s2": [
+    [
+      "MESTRE_TOME",
+      "If I hand over two, there’ll be just one left to feed Cricket for the whole month."
+    ]
+  ],
+  "p3-s3": [
+    [
+      "NARRADORA",
+      "The Sheriff frowned and stamped his foot on the ground:"
+    ],
+    [
+      "XERIFE",
+      "The king’s law has no time for tears!"
+    ]
+  ],
+  "p3-s4": [
+    [
+      "XERIFE",
+      "Pay up at once!"
+    ]
+  ],
+  "p3-s5": [
+    [
+      "NARRADORA",
+      "Full of courage, Robin spoke up loudly, so the whole village could hear:"
+    ],
+    [
+      "ROBIN",
+      "That sum isn’t fair, Sheriff!"
+    ]
+  ],
+  "p3-s6": [
+    [
+      "ROBIN",
+      "Taking two sacks out of fifty is no loss at all."
+    ]
+  ],
+  "p3-s7": [
+    [
+      "ROBIN",
+      "But taking two out of three leaves a child hungry!"
+    ]
+  ],
+  "p3-s8": [
+    [
+      "NARRADORA",
+      "The neighbours whispered to each other,"
+    ],
+    [
+      "VIZINHOS",
+      "It’s true!"
+    ]
+  ],
+  "p3-s10": [
+    [
+      "NARRADORA",
+      "Furious, the Sheriff made up a lie on the spot:"
+    ],
+    [
+      "XERIFE",
+      "You’re hiding flour in the cellar!"
+    ]
+  ],
+  "p3-s11": [
+    [
+      "NARRADORA",
+      "Master Thomas opened his arms wide:"
+    ],
+    [
+      "MESTRE_TOME",
+      "Come in and have a look!"
+    ]
+  ],
+  "p3-s12": [
+    [
+      "MESTRE_TOME",
+      "I haven’t hidden a thing!"
+    ]
+  ],
+  "p3-s13": [
+    [
+      "NARRADORA",
+      "But the Sheriff shouted even louder,"
+    ],
+    [
+      "XERIFE",
+      "I am the Sheriff of Nottingham!"
+    ]
+  ],
+  "p3-s14": [
+    [
+      "XERIFE",
+      "I don’t need any proof at all!"
+    ]
+  ],
+  "p3-s15": [
+    [
+      "XERIFE",
+      "Guards, arrest the miller and this cheeky young lad!"
+    ]
+  ],
+  "p3-s17": [
+    [
+      "NARRADORA",
+      "Even with the guards holding him, the miller stepped forward and shouted,"
+    ],
+    [
+      "MESTRE_TOME",
+      "Run to the forest, boys!"
+    ]
+  ],
+  "p4-s7": [
+    [
+      "MARIANA",
+      "In those pale clothes, the guards will spot you in no time!"
+    ],
+    [
+      "NARRADORA",
+      "she whispered, unwrapping a bundle."
+    ]
+  ],
+  "p4-s9": [
+    [
+      "MARIANA",
+      "Whoever wears the colour of the forest becomes part of it!"
+    ],
+    [
+      "NARRADORA",
+      "explained Marian."
+    ]
+  ],
+  "p4-s10": [
+    [
+      "MARIANA",
+      "The woods are big, and it’s easy to get lost."
+    ]
+  ],
+  "p4-s11": [
+    [
+      "MARIANA",
+      "If anyone is ever in danger, blow three times: tooo, tooo, tooo!"
+    ]
+  ],
+  "p4-s12": [
+    [
+      "MARIANA",
+      "That means: come and help me!"
+    ]
+  ],
+  "p5-s13": [
+    [
+      "JOAO_PEQUENO",
+      "Make way, little lad in green!"
+    ],
+    [
+      "NARRADORA",
+      "thundered the giant, his eyes twinkling."
+    ]
+  ],
+  "p5-s14": [
+    [
+      "JOAO_PEQUENO",
+      "I set foot on it first!"
+    ]
+  ],
+  "p5-s18": [
+    [
+      "ROBIN",
+      "I’m in a hurry, and you’re in a stubborn mood!"
+    ],
+    [
+      "NARRADORA",
+      "he said, laughing."
+    ]
+  ],
+  "p5-s19": [
+    [
+      "ROBIN",
+      "Let’s play a quick balancing game, with my stick and your staff."
+    ]
+  ],
+  "p5-s20": [
+    [
+      "ROBIN",
+      "Whoever falls in the water lets the other one cross!"
+    ]
+  ],
+  "p6-s12": [
+    [
+      "ROBIN",
+      "What a lovely bath!"
+    ]
+  ],
+  "p6-s13": [
+    [
+      "ROBIN",
+      "You won fair and square!"
+    ]
+  ],
+  "p6-s18": [
+    [
+      "JOAO_PEQUENO",
+      "You know how to lose with a smile, lad in green!"
+    ],
+    [
+      "NARRADORA",
+      "said the giant, helping Robin wring out his shirt."
+    ]
+  ],
+  "p6-s19": [
+    [
+      "JOAO_PEQUENO",
+      "Anyone who can laugh at their own tumble has already won a friend!"
+    ]
+  ],
+  "p7-s7": [
+    [
+      "GRILO",
+      "That’s just what happened to my dad!"
+    ]
+  ],
+  "p7-s8": [
+    [
+      "GRILO",
+      "The Sheriff took the flour from the village and locked up Master Thomas, without a scrap of proof!"
+    ]
+  ],
+  "p7-s10": [
+    [
+      "JOAO_PEQUENO",
+      "This Sheriff has gone much too far!"
+    ]
+  ],
+  "p7-s12": [
+    [
+      "NARRADORA",
+      "Then he patted the giant’s knee and said, laughing,"
+    ],
+    [
+      "GRILO",
+      "A great big friend like you deserves a topsy-turvy nickname."
+    ]
+  ],
+  "p7-s13": [
+    [
+      "GRILO",
+      "From this day on, you are Little John!"
+    ]
+  ],
+  "p7-s16": [
+    [
+      "ROBIN",
+      "Let’s go to the Great Oak and think of a way to set Master Thomas free."
+    ]
+  ],
+  "p7-s17": [
+    [
+      "ROBIN",
+      "Will you come with us?"
+    ]
+  ],
+  "p7-s18": [
+    [
+      "NARRADORA",
+      "Little John raised his staff:"
+    ],
+    [
+      "JOAO_PEQUENO",
+      "I will!"
+    ]
+  ],
+  "p7-s19": [
+    [
+      "JOAO_PEQUENO",
+      "Together, we’ll make a band like nothing the Sheriff has ever seen!"
+    ]
+  ],
+  "p8-s12": [
+    [
+      "MARIANA",
+      "The Sheriff has locked Master Thomas up in the stone jail,"
+    ],
+    [
+      "NARRADORA",
+      "she said."
+    ]
+  ],
+  "p8-s13": [
+    [
+      "MARIANA",
+      "Right next to it is the storehouse, with the flour from all the families."
+    ]
+  ],
+  "p8-s14": [
+    [
+      "MARIANA",
+      "And two guards are watching the gate."
+    ]
+  ],
+  "p9-s10": [
+    [
+      "GRILO",
+      "Psst, Dad!"
+    ]
+  ],
+  "p9-s11": [
+    [
+      "GRILO",
+      "I’ve come to get you out of here!"
+    ]
+  ],
+  "p10-s9": [
+    [
+      "NARRADORA",
+      "So he pointed his finger and bellowed,"
+    ],
+    [
+      "XERIFE",
+      "Catch those thieves!"
+    ]
+  ],
+  "p10-s10": [
+    [
+      "XERIFE",
+      "Robin Hood’s band has stolen the king’s flour!"
+    ]
+  ],
+  "p10-s11": [
+    [
+      "NARRADORA",
+      "Robin stopped at the edge of the woods and spoke up, loud and clear, so the whole village could hear the truth:"
+    ],
+    [
+      "ROBIN",
+      "We are not thieves!"
+    ]
+  ],
+  "p10-s12": [
+    [
+      "ROBIN",
+      "Giving back isn’t stealing!"
+    ]
+  ],
+  "p10-s13": [
+    [
+      "ROBIN",
+      "This flour belongs to the families, and you took it by force."
+    ]
+  ],
+  "p10-s14": [
+    [
+      "ROBIN",
+      "And Master Thomas is an honest man, locked up without a scrap of proof!"
+    ]
+  ],
+  "p11-s6": [
+    [
+      "ROBIN",
+      "As long as the king won’t look after his people, and the Sheriff makes them pay what isn’t fair, we will be right here!"
+    ]
+  ],
+  "p11-s7": [
+    [
+      "ROBIN",
+      "We are the Green Band of the Great Oak!"
+    ]
+  ],
+  "p11-s13": [
+    [
+      "MARIANA",
+      "It’s a trap!"
+    ],
+    [
+      "NARRADORA",
+      "warned Marian."
+    ]
+  ],
+  "p11-s14": [
+    [
+      "MARIANA",
+      "The Sheriff knows that nobody can shoot like Robin."
+    ]
+  ],
+  "p11-s15": [
+    [
+      "MARIANA",
+      "The square will be full of guards, waiting for those green clothes to turn up!"
+    ]
+  ],
+  "p11-s18": [
+    [
+      "NARRADORA",
+      "He winked at his friends:"
+    ],
+    [
+      "ROBIN",
+      "We’re going to the contest."
+    ]
+  ],
+  "p11-s19": [
+    [
+      "ROBIN",
+      "But we’ll do it the cleverest way in all the world!"
+    ]
+  ]
+}
