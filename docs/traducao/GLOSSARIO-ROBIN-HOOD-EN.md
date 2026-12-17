@@ -143,6 +143,9 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | jogar lenha na fogueira | **like tossing logs onto a bonfire** | P2 p08 |
 | só faltou o laço (pacote de presente) | **All they needed now was a gift tag!** | P2 p08; laço nunca *bow* (lido /baʊ/ ou puxa o arco) |
 | âncoras da sincronia P2 p08 (`textos`) | LOUCURA **WILD**, FOI À LOUCURA **WENT WILD**, JOGOU PARA O ALTO **HIGH INTO THE AIR**, ASSOPROU **BLEW**, PUF **PUFF**, CADÊ ROBIN **WHERE WAS ROBIN** | valem para a Parte 2 inteira (dicionário único) |
+| pof, pof, pof (bater a farinha da roupa) / toc, toc, toc (passos dos guardas) | **puff, puff, puff** / **clomp, clomp, clomp** | P2 p09; *puff* ecoa o *PUFF!* da p08; não *tramp* (sentido de “vagabundo”) |
+| direito de se defender | **the right to speak up for themselves** | P2 p09; *defend* puxa briga física; tema de justiça, volta se Clara for ouvida |
+| oficina das cores / viva feito brasa | **the workshop of colours** / **as bright as a glowing ember** | P2 p01 (Cap. 13) e p09; *ember* fica: eco da p02 (o lenço de Clara) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -217,6 +220,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p08 | FITA | RIBBON | RIB • BON |
 | P2 p08 | FARINHA | FLOUR | FLOUR |
 | P2 p08 | FUGA | ESCAPE | ES • CAPE |
+| P2 p09 | COR | COLOUR | COL • OUR |
+| P2 p09 | SEGREDO | SECRET | SE • CRET |
+| P2 p09 | TORRE | TOWER | TOW • ER |
 
 ## 5. Canções
 
