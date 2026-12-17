@@ -256,6 +256,15 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | duelo esperto de habilidade e equilíbrio / corredor largo / saco aberto de farinha: puf! | **a clever duel of skill and balance** / **the wide corridor** / **an open sack of flour: puff!** | **P3 p11**; *balance* como EQUILÍBRIO = BALANCE (P3 p09); *sack* é o da farinha (§3), *bag* o das moedas |
 | nuvem branquinha / Ofegantes / cheios de admiração / caíram na gargalhada | **A fluffy white cloud** / **Out of breath** / **really impressed** / **burst out laughing** | **P3 p11** |
 | colher de pau (palavra-chave) / escudo (palavra-chave) / cozinha (palavra-chave) | **wooden SPOON** (🥄, `SPOON`) / **SHIELD** (🛡️, `SHIELD`) / **KITCHEN** (🍳, `KITCH • EN`) | **P3 p11**; *spoon* minúsculo volta na fala de João (*handle a spoon like that*). KITCHEN igual à P3 p00. Dicionário único da Parte 3: `"COLHER": "SPOON"`, `"ESCUDO": "SHIELD"`, `"COZINHA": "KITCHEN"` |
+| Cúmplices de Avental (Cap. 38) / Um Aperto de Mão Enfarinhado (título da p12) / selo da Lente | **Partners in Aprons** / **A Floury Handshake** / **🤝 The Spare Key and the Delivery Cart Plan** | **P3 p12**; *Partners* ecoa *partners in crime* (a piada é do adulto, a criança lê o sentido literal), como *cúmplices* em chave de comédia; *Accomplices in Aprons* e *Apron Allies* recusados (fora da idade). *floury* é britânico corrente e ecoa FARINHA = FLOUR (P1 p02); vale para a descrição da ilustração (*the floury castle kitchen*) |
+| paf! (aperto de mão enfarinhado) | **slap!** (*shook on the deal with a floury handshake: slap!*) | **P3 p12**; **nunca *smack*** (no Reino Unido é a palmada de castigo em criança); *slap* é o *paf* da Parte 3 (P3 p07 *slap, slap, slap!*) |
+| fecharam o combinado (aperto de mão) | **shook on the deal** | **P3 p12**; evitar *sealed the deal*: *seal* é reservado na Parte 3 ao carimbo (P3 p01; palavra-chave SEAL na p13). Por isso, em s1, *sacudindo a farinha* = **brushed the flour off** (não repetir *shook*) |
+| finge que está me escoltando a mando do Xerife | **pretend you’re my guard on the Sheriff’s orders** | **P3 p12**; *guarding me* recusado (lê como se Marta fosse prisioneira), *escorting* fora da idade; João já é guarda contratado (p09) |
+| portão grande (do castelo) / saímos pela porta da frente | **the main gate** / **walk straight out through the gate** | **P3 p12**; o *gate* é o mesmo da p09; *front door* recusado (castelo não tem porta da frente; a criança imagina uma casa) |
+| pátio (do castelo) / carroça de entregas da cozinha | **courtyard** / **the kitchen’s delivery cart** | **P3 p12**, texto e descrição da ilustração; *yard* recusado (lê quintal, ou americano) |
+| comida de impostos / as famílias passam aperto | **food taken in taxes** / **families go hungry** | **P3 p12**; na época o imposto se pagava em comida; *food from the taxes* soava traduzido; *have hardly enough to eat* trocado por *go hungry* (mais curto, e *aperto* aqui é falta de comida). Fala da s5: *“I can’t bear it either, all this food taken in taxes going to waste in here while families go hungry!”* |
+| hoje mesmo / sorriso esperto / chave reserva da despensa | **this very day** / **cheeky grin** / **the spare pantry KEY** | **P3 p12**; *today* recusado (perde a ênfase de *hoje mesmo*); *cheeky grin* como na P2 p02; *pantry* como na P3 p10 |
+| confiança (palavra-chave) / chave (palavra-chave) / plano (palavra-chave) | **TRUST** (🤝, `TRUST`; verbo: *felt he could really TRUST Mistress Marta*) / **KEY** (🗝️, `KEY`) / **PLAN** (🗺️, `PLAN`) | **P3 p12**; *trust* como verbo é natural e mais fácil que *trust in*; KEY igual à P1 p09, PLAN igual à P1 p08. Dicionário único da Parte 3: `"CONFIANÇA": "TRUST"`, `"CHAVE": "KEY"`, `"PLANO": "PLAN"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -387,6 +396,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p11 | COZINHA | KITCHEN | KITCH • EN |
 | P3 p11 | COLHER | SPOON | SPOON |
 | P3 p11 | ESCUDO | SHIELD | SHIELD |
+| P3 p12 | CONFIANÇA | TRUST | TRUST |
+| P3 p12 | CHAVE | KEY | KEY |
+| P3 p12 | PLANO | PLAN | PLAN |
 
 ## 5. Canções
 
