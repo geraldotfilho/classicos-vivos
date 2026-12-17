@@ -72,6 +72,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Mentora da Mata (Lady Mariana, título do Cap. 4) | **the Guide of the Greenwood** | P1 p04; *greenwood* é a palavra da lenda |
 | mochila | **bag** | P1 p04; não *knapsack* (k mudo, trava a leitura) nem *backpack* (americano) |
 | tranças | **plaits** | P1 p04; britânico (*braids* é americano) |
+| bastão (do gigante, de madeira) | **staff** | P1 p05; a lenda diz *quarterstaff*, mas *staff* é a palavra da idade e volta na luta da ponte |
+| galho (de Robin, para se apoiar) | **stick** | P1 p05; o par *my stick and your staff* |
+| grandalhão (o gigante da ponte) | **the big fellow** | P1 p05; britânico, bem-humorado |
+| rapaz / rapazinho (de verde), dito a Robin | **lad / little lad** (*lad in green*) | P1 p05–p06; britânico e da época |
 | cadeia / cela | **jail** / **cell** | britânico aceita *jail* (mais decodificável que *gaol*) |
 | prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
 | devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
@@ -99,6 +103,12 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p04 | VERDE | GREEN | GREEN |
 | P1 p04 | CAPUZ | HOOD | HOOD |
 | P1 p04 | CORNETA | HORN | HORN |
+| P1 p05 | RIACHO | STREAM | STREAM |
+| P1 p05 | PONTE | BRIDGE | BRIDGE |
+| P1 p05 | BASTÃO | STAFF | STAFF |
+| P1 p06 | TOMBO | TUMBLE | TUM • BLE |
+| P1 p06 | RISADA | LAUGH | LAUGH |
+| P1 p06 | AMIGO | FRIEND | FRIEND |
 
 ## 5. Canções
 
