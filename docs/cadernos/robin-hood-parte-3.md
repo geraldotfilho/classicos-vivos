@@ -108,3 +108,18 @@ Na trilha das Partes 4 a 6 aprovada com o humano ([plano §2 e §5](../PLANO-ROB
 
 🛑 **A narração gravada da pág. 16 (`p16.mp3`) ainda diz as frases antigas** (o frade e as duas acima). Regravar só essa página (e a fala da mensagem final, se houver) precisa de autorização da API (centavos de dólar): `docs/BACKLOG.md` A-16.
 
+
+## 6. Traduções
+
+### Inglês (en-GB) — 2026-12-17, publicado
+
+- **Arquivo:** [`robin-hood/traducoes/parte-3.en.js`](../../robin-hood/traducoes/parte-3.en.js) (17 páginas, 116 textos), montado de [`docs/traducao/robin-hood-en/parte-3/en/`](../traducao/robin-hood-en/parte-3/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 3 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.
+- **Como foi feito:** a equipe de [`EQUIPE-TRADUCAO-INGLES.md`](../EQUIPE-TRADUCAO-INGLES.md), uma página por vez, da capa ao Cap. 42: tradutor literário → alfabetização e adaptação cultural (em paralelo, só notas) → revisor literário → revisor final. Decisões de cada página em `docs/traducao/robin-hood-en/parte-3/mural/pagina-NN.md`; termos novos no [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-EN.md) com prefixo "P3".
+- **Escolhas que valem para as próximas partes:** *prova* = **proof** (provas escritas = *written proof, in his own hand*; *evidence* fica para as provas na mesa, P5–P6); *carimbo* = **seal** e *carta carimbada* = **the letter with the Sheriff’s seal** (nunca *sealed letter*); *ponto frágil* = **weak spot**; *cozinheira-chefe* = **head cook**; *despensa* = **pantry** (nunca *larder*); *mordomo* = **butler**; *torneio* = **contest**; *Feira de Jogos* = **the Festival of Games**; *Reinaldo da Folha* = **Reynold Greenleaf**; *ourives* = **goldsmith** (Mistress Helena aparece já na p16); *cofre* = **strongbox**; *cantor de feira* = **market singer**; *Bando Verde* no plural britânico (*the Green Band have*). Parte 4 = **Cauã’s Song** (botão "Read Part 4: Cauã’s Song").
+- **Atividades em inglês:** p04 (escolha) com rimas de feirante inglesas (RIBS/FIBS, ROAST/TOAST, HOT/LOT); p08 (completar) com TUNIC, WIG, MOUSTACHE (`MOU • STACHE`) e HAT; p09 (ordem) com PLANTS, SPINS, JUMPS e a pegadinha FALLS, e o texto usa essas formas (*planted*, *SPIN*, *jumped*); p14 (escolha) com pares mínimos ingleses CAKE/LAKE, HONEY/MONKEY e POCKET/ROCKET (MONEY foi recusado: dinheiro num pote faz sentido, e nesta Parte o mel vem dos impostos).
+- **Motor (único código mexido):** MOUSTACHE tem 9 letras e não cabia na faixa do `completar` num celular em pé (no português a maior palavra era GALINHA, 7). `mostrarCompletar` (`assets/js/livro.js`) passou a pôr `--len` em `.completar-letras`, e `assets/css/livro.css`, em retrato, encolhe as caixas pelo tamanho da palavra. Palavras de até ~7 letras ficam como antes.
+- **Português:** nenhuma mudança no texto em português foi necessária nesta Parte.
+- **Sem canção:** a Parte 3 não tem faixa gravada nem verso citado (conferido nas 17 páginas); nenhum Claude Doc de letras.
+- **Não conferido no navegador:** esta sessão não tinha navegador do site; a conferência foi pelo `conferir` (frases por parágrafo, âncoras da sincronia, palavras-chave, dicas, cartões). Vale abrir em English no tablet: a pág. 8 (MOUSTACHE num celular em pé de 360 px), a pág. 9 (ordem com a pegadinha) e a pág. 14 (pares mínimos e sincronia).
+
+**Pendente (depende do sim do humano ao gasto):** narração inglesa da Parte 3. O roteiro já está em `docs/narracao/frases-robin-hood-parte-3-en.json` (201 frases, 51 palavras-chave, 39 falas de atividade). Até lá o site lê em inglês com a voz do aparelho.

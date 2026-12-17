@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '4cd5fbfab600';
+    const VERSAO_ATUAL = '45552a938e7c';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -651,7 +651,8 @@
         "./robin-hood/imagens/parte-3/p9-stage-1.webp",
         "./robin-hood/imagens/parte-3/p9-stage-2.webp",
         "./robin-hood/imagens/parte-3/p9-stage-3.webp",
-        "./robin-hood/parte-3.html"
+        "./robin-hood/parte-3.html",
+        "./robin-hood/traducoes/parte-3.en.js"
     ],
     "rh-4": [
         "./assets/icones/icone-192.png",

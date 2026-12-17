@@ -20,6 +20,8 @@ Enquanto a canção inglesa não existir, a página em inglês **toca a canção
 
 **Livro 2 (Parte 2)**: traduzido em 2026-12-17 sem canção nem citação de verso (conferido na tradução das 16 páginas).
 
+**Livro 3 (Parte 3)**: traduzido em 2026-12-17 sem canção nem citação de verso (conferido na tradução das 17 páginas). O assobio de João (*fiuuu*, p15) e o cantor de feira da p16 (*a singer… from market to market*) só anunciam Cauã; a primeira canção a traduzir é a da Parte 4.
+
 ## Citações de versos na prosa (conferir quando a letra inglesa for aprovada)
 
 | Parte, página | Verso em português | Como ficou na prosa inglesa |
