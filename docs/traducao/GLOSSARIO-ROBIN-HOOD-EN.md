@@ -122,8 +122,17 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | armadura cinza / clanc, clanc | **grey armour** / **clank, clank** | P2 p04 |
 | alvo de palha | **the straw target** | P2 p04 |
 | parado feito estátua | **as still as a statue** | P2 p04 |
+| fiuuu (som da flecha) | **whoosh** | P2 p05 (*let her arrow fly, whoosh,*); a p06 segue igual (*soltou: fiuuu!* → *whoosh!*). O *fiuuu* de assobio da Parte 3 (João Pequeno) é outro som: decidir lá |
+| corda do arco | **(bow)string** (*drew back the STRING of his bow*) | P2 p05; palavra-chave CORDA = STRING só quando é a corda do arco; **corda** sozinha segue **rope** (P1 p09, P2 p13). Ver a regra do dicionário único no fim desta seção |
+| disputa (do campeonato) / juiz do campeonato | **contest** / **the judge of the contest** | P2 p05; palavra-chave DISPUTA = CONTEST |
+| empate / desempate | **It’s a draw!** / **one more shot to settle it** | P2 p05; não *tie-break* (de tênis, anacrônico) nem *round* (a criança lê “redondo”) |
+| rufou o tambor (o juiz) | **beat the drum, rum-tum-tum** | P2 p05; quando o tambor é o sujeito, segue *the drum rolled: rum-tum-tum!* (p04) |
+| cair o queixo (tiro de) | **jaw-dropping (shot)** | P2 p05, título |
+| estufou o peito feito um pombo | **puffed out his chest like a pigeon** | P2 p05 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
+
+**Regra do dicionário único (vale para todas as Partes):** o dicionário `textos` é um só por Parte, então a mesma palavra portuguesa não pode ter duas traduções na mesma Parte. Quando a mesma palavra precisa de duas traduções, a dica da cena muda no HTML para desambiguar (ex.: P2 p05, a dica da corda do arco virou "CORDA DO ARCO" = STRING, e "CORDA" = ROPE na p13). Palavras-âncora da sincronia (ex.: FIUUU) podem ser traduzidas no `textos` (o `conferir:traducoes` aceita).
 
 ## 4. Palavras-chave (`{{WORD|SYL • LA • BLES|emoji}}`)
 
@@ -182,6 +191,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p04 | PRAÇA | SQUARE | SQUARE |
 | P2 p04 | BANDEIRA | FLAG | FLAG |
 | P2 p04 | ALVO | TARGET | TAR • GET |
+| P2 p05 | DISPUTA | CONTEST | CON • TEST |
+| P2 p05 | CORDA (do arco; dica "CORDA DO ARCO") | STRING | STRING |
+| P2 p05 | PALMAS | CLAPPING | CLAP • PING |
 
 ## 5. Canções
 
