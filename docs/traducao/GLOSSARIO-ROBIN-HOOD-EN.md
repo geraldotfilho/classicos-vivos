@@ -179,12 +179,22 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | poc, poc, poc (cascos da égua) / cascos na terra | **clip-clop, clip-clop!** / **hooves on the ground** | P3 p02→p03 (**P3 p03**); *on the dirt* é americano e a criança lê “sujeira”. Vale para os outros cascos da Parte (carroça nas p05–p07, p12, p14) |
 | carroça / égua mansa / rédeas | **cart** (palavra-chave, 🛒 como no português) / **gentle mare** / **reins** | P3 p03; volta nas p04–p07, p12, p14–p15: dicionário único `"CARROÇA": "CART"` |
 | balança (de dois pratos) / pratos da balança | **(a set of) scales** / **two dishes** | P3 p03, palavra-chave BALANÇA = **SCALES** (`SCALES`, ⚖️); *pans* evitado (a criança lê “panela”). Na p04, *balançavam* (verbo, balançar) não é a balança: *swung*/*swayed*, nunca *scales* |
-| presunto / linguiças temperadas / costelinhas / assados dourados | **HAM** / **herby sausages** / **pork ribs** / **golden roasts** | P3 p03; aviso para a **P3 p04** (palavras-chave LINGUIÇA, COSTELA, ASSADO): seguir **SAUSAGE** (`SAU • SAGE`), **RIB** ou **RIBS** (`RIB`), **ROAST** (`ROAST`), coerentes com a p03; na legenda, *ribs* sem *pork* basta |
+| presunto / linguiças temperadas / costelinhas / assados dourados | **HAM** / **herby sausages** / **pork ribs** / **golden roasts** | P3 p03; aviso para a **P3 p04** (palavras-chave LINGUIÇA, COSTELA, ASSADO): seguir **SAUSAGE** (`SAUS • AGE`, corrigido na P3 p04: sílabas como se falam, /sɒs • ɪdʒ/), **RIBS** (`RIBS`), **ROAST** (`ROAST`), coerentes com a p03; na legenda, *ribs* sem *pork* basta |
 | pesar as compras | **for weighing what people bought** | P3 p03; *the shopping* é supermercado moderno |
 | preço justo por tudo / recusou o dobro na hora | **the fair price for the lot** / **He wouldn’t take double, not for a moment** | P3 p03; *fair* = justo, como na p02 |
 | moeda certinha (pagar) / de coração aberto | **to the very last penny** / **with all my heart** | P3 p03; o *penny* de prata é a moeda da Inglaterra medieval |
 | açougueiro risonho / avental bem limpinho / seguiu animado | **jolly butcher** / **as clean as a whistle** / **set off cheerfully** | P3 p03; *in high spirits* evitado (a criança lê *spirits* como fantasmas) |
 | Um Fã de Carroça Cheia / Um Aperto de Mão e Uma Carroça Cheia | **A Fan by the Cartload** / **A Handshake and a Full Cart** | P3 p03; *fã* = **fan** (o português também é moderno) |
+| A Barraca Mais Animada da Feira (Cap. 30) / Três Vezes Mais Barato! | **The Liveliest Stall in the Market** / **Three Times Cheaper!** | P3 p04 |
+| Carne boa pelo preço justo (pregão de Robin e selo) | **Good meat for a fair price** (selo: *Good Meat for a Fair Price at the Market!*) | P3 p04; *for*, nunca *at a fair price … at the Market* |
+| fila de mães, pais, avós e crianças / se formou ali | **a cheerful queue of mums, dads, grannies, grandads and children** / **formed right there** | P3 p04; *grannies and grandads* como na P2 p14 |
+| (balança) subia e descia: tlim, tlim! | **(the scales) went up and down: ting, ting!** | P3 p04 |
+| pedacinho a mais em cada embrulho | **an extra little piece into every parcel** | P3 p04 |
+| açougueiro tão maluco com as contas / bobo perfeito para passar a perna | **this butcher, so daft with his sums** / **the perfect fool to trick** | P3 p04; *daft* e *sum* como no resto da saga |
+| frango assado (selo) / linguiça cheirosa (texto) | **roast chicken** / **a SAUSAGE that smelt so good** | P3 p04 |
+| âncoras da sincronia P3 p04 (`textos`) | COSTELA **RIBS** (s6), balança **scales** (s7), embrulho **parcel** (s8) | P3 p04, dicionário único da Parte 3: *balança* (minúscula) = **scales**, como BALANÇA = SCALES (p03); *embrulho* = **parcel** na Parte toda |
+| versinho(s) (do açougueiro, pregão da feira) / rimou! | **(the butcher’s) rhyme(s)** / **they rhyme!** | P3 p04, atividade `escolha` (primeira em inglês) |
+| versinhos da `escolha` (ids `costela`, `assado`, `linguica`) | *Tender RIBS, and I tell no* **FIBS** (pegadinhas LIES, TALES; rima IBS) · *Here’s the ROAST, as warm as* **TOAST** (FIRE, SUNSHINE; rima OAST) · *Sausages, piping HOT, come and buy the* **LOT** (CART, STALL; rima OT) | P3 p04. Pregão de feirante britânico; a certa termina com as letras da `rima` (rima que se ouve e se vê, *synthetic phonics*), as pegadinhas fazem sentido na frase e não rimam. O motor pinta a rima na **primeira palavra em MAIÚSCULAS** da `frase`: por isso *Sausages* fica em minúsculas e a palavra-alvo é HOT (SAUSAGE não tem rima de criança). *Buy the lot* ecoa *the fair price for the lot* (p03). Dicas no padrão “… ends with the sound ibs/oast/ot. Look for the word that ends with … too!” |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -292,6 +302,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p03 | CARROÇA | CART | CART |
 | P3 p03 | PRESUNTO | HAM | HAM |
 | P3 p03 | BALANÇA | SCALES | SCALES |
+| P3 p04 | COSTELA | RIBS | RIBS |
+| P3 p04 | ASSADO | ROAST | ROAST |
+| P3 p04 | LINGUIÇA | SAUSAGE | SAUS • AGE |
 
 ## 5. Canções
 

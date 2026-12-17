@@ -1,0 +1,88 @@
+{
+  "hash": "1eeff66058",
+  "capitulo": "🧺 Chapter 30 • The Liveliest Stall in the Market",
+  "titulo": "Three Times Cheaper!",
+  "texto": "In Nottingham’s market square, the stalls were quiet and sad because of the Sheriff’s new tax. Families looked at the high prices, shook their heads and went home without buying a thing. Just then, Robin stopped Master Bento’s cart, straightened his white apron and hung up the scales with their two dishes.\n\nRobin clapped his hands and called out merrily: “Good meat for a fair price, three times cheaper!” In the blink of an eye, a cheerful queue of mums, dads, grannies, grandads and children formed right there. Everyone wanted ham, tender {{RIBS|RIBS|🥩}}, a golden {{ROAST|ROAST|🍗}} and a {{SAUSAGE|SAUS • AGE|🌭}} that smelt so good!\n\nThe scales went up and down: ting, ting! Robin even popped an extra little piece into every parcel, and he never stopped smiling. The stallholders whispered to each other, open-mouthed, and two guards in grey armour scratched their helmets: who was this butcher, so daft with his sums?\n\nAt the far end of the square, in a purple cloak, the Sheriff was watching everything, wide-eyed. He never guessed that the man under that white apron was Robin Hood! Instead, he rubbed his hands together with a greedy grin: he thought he had found the perfect fool to trick!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "costela",
+        "frase": "Tender RIBS, and I tell no ___!",
+        "opcoes": [
+          {
+            "texto": "LIES",
+            "dica": "I tell no lies? That makes sense, but it doesn’t rhyme! Ribs ends with the sound ibs. Look for the word that ends with ibs too!"
+          },
+          {
+            "texto": "FIBS",
+            "certa": true
+          },
+          {
+            "texto": "TALES",
+            "dica": "I tell no tales? That works too, but it doesn’t rhyme! Ribs ends with the sound ibs. Look for the word that ends with ibs too!"
+          }
+        ],
+        "rima": "IBS",
+        "fala": "Tender ribs, and I tell no fibs! Ribs, fibs: they rhyme!",
+        "emoji": "🥩"
+      },
+      {
+        "id": "assado",
+        "frase": "Here’s the ROAST, as warm as ___!",
+        "opcoes": [
+          {
+            "texto": "FIRE",
+            "dica": "As warm as fire? Ooh, that’s hot, but it doesn’t rhyme! Roast ends with the sound oast. Look for the word that ends with oast too!"
+          },
+          {
+            "texto": "SUNSHINE",
+            "dica": "As warm as sunshine? How lovely, but it doesn’t rhyme! Roast ends with the sound oast. Look for the word that ends with oast too!"
+          },
+          {
+            "texto": "TOAST",
+            "certa": true
+          }
+        ],
+        "rima": "OAST",
+        "fala": "Here’s the roast, as warm as toast! Roast, toast: they rhyme!",
+        "emoji": "🍗"
+      },
+      {
+        "id": "linguica",
+        "frase": "Sausages, piping HOT, come and buy the ___!",
+        "opcoes": [
+          {
+            "texto": "LOT",
+            "certa": true
+          },
+          {
+            "texto": "CART",
+            "dica": "Buy the cart? Then how would Robin carry the meat? And it doesn’t rhyme! Hot ends with the sound ot. Look for the word that ends with ot too!"
+          },
+          {
+            "texto": "STALL",
+            "dica": "Buy the stall? Then Robin would have nowhere left to sell! And it doesn’t rhyme! Hot ends with the sound ot. Look for the word that ends with ot too!"
+          }
+        ],
+        "rima": "OT",
+        "fala": "Sausages, piping hot, come and buy the lot! Hot, lot: they rhyme!",
+        "emoji": "🌭"
+      }
+    ]
+  },
+  "textos": {
+    "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.": "At the market, sellers call to the shoppers with little rhymes! Help Robin: listen to the rhyme and tap the word that rhymes.",
+    "Na feira de Nortigão, Robin de avental branco atende uma fila animada de famílias diversas com presuntos, costelas, assados e linguiças na carroça de açougueiro enquanto o Xerife espia ao fundo": "At the market in Nottingham, Robin in a white apron serves a cheerful queue of all sorts of families, with hams, ribs, roasts and sausages on the butcher’s cart, while the Sheriff peeps from the back",
+    "🧺 Carne Boa pelo Preço Justo na Feira!": "🧺 Good Meat for a Fair Price at the Market!",
+    "📣 Versinho do açougueiro:": "📣 The butcher’s rhyme:",
+    "COSTELA": "RIBS",
+    "ASSADO": "ROAST",
+    "LINGUIÇA": "SAUSAGE",
+    "🥩 Costela Macia Embrulhada para a Família!": "🥩 Tender Ribs Wrapped Up for the Family!",
+    "🍗 Frango Assado Dourado no Balcão!": "🍗 Golden Roast Chicken on the Counter!",
+    "🌭 Linguiça Cheirosa e Fila Inteira Sorrindo!": "🌭 Tasty Sausages and a Whole Queue Smiling!",
+    "balança": "scales",
+    "embrulho": "parcel"
+  }
+}
