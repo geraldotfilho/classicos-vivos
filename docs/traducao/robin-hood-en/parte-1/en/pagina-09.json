@@ -1,0 +1,29 @@
+{
+  "hash": "19cdc0c911",
+  "capitulo": "🗝️ Chapter 9 • The High Window and the Key",
+  "titulo": "Not a Sound at the Jail",
+  "texto": "Late in the afternoon, the sky turned orange. Without a sound, the Green Band crept up close to the stone {{JAIL|JAIL|🔒}}. In front of the gate, Maid Marian dropped a basket of apples, on purpose. The guards ran after the apples, all the way down the hill. The back wall was clear!\n\nLittle John leaned against the wall and lifted Cricket onto his shoulders, as if he weighed nothing at all. The boy reached the little window high up and slipped inside. He didn’t make a peep, not even a chirp! Behind the bars, there sat his father. “Psst, Dad! I’ve come to get you out of here!”\n\nOn a nail in the wall hung the iron {{KEY|KEY|🗝️}}. Cricket stood on tiptoe, took the key and unlocked the cell: click! Father and son hugged each other, ever so quietly. Meanwhile, Robin hopped in through the storehouse window. Inside, he tied a strong {{ROPE|ROPE|🪢}} around the first sack of flour.\n\nThe sacks went down on the rope, one by one. Down below, Little John caught each one in his arms, like pillows. Now there was just the last sack to go, and the back gate to open! And the Sheriff could turn up at any moment on his afternoon rounds.",
+  "cartoes": {
+    "pedidos": ["key", "rope", "flour"],
+    "itens": [
+      { "id": "knee", "palavra": "KNEE", "emoji": "🦵", "pegadinha": "Knee? Your knee helps you bend your leg, but it can’t open a lock! Let’s choose again!" },
+      { "id": "key", "palavra": "KEY", "emoji": "🗝️" },
+      { "id": "rope", "palavra": "ROPE", "emoji": "🪢" },
+      { "id": "rose", "palavra": "ROSE", "emoji": "🌹", "pegadinha": "Rose? A rose smells lovely, but it can’t tie up a heavy sack! Let’s try again!" },
+      { "id": "floor", "palavra": "FLOOR", "emoji": "🧹", "pegadinha": "Floor? We walk on the floor, but you can’t bake bread with it! Let’s find the right word!" },
+      { "id": "flour", "palavra": "FLOUR", "emoji": "🌾" }
+    ]
+  },
+  "textos": {
+    "Ajude no resgate silencioso! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!": "Help with the silent rescue! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!",
+    "Nos fundos da cadeia de pedra ao entardecer, João Pequeno ergue Grilo até a janela alta para pegar a chave enquanto Robin desce os sacos de farinha por uma corda": "Behind the stone jail at dusk, Little John lifts Cricket up to the high window to fetch the key while Robin lowers the sacks of flour on a rope",
+    "🗝️ Um Resgate Sem Fazer Barulho!": "🗝️ A Rescue Without a Sound!",
+    "🗝️ Para o resgate silencioso:": "🗝️ For the silent rescue:",
+    "CADEIA": "JAIL",
+    "CHAVE": "KEY",
+    "CORDA": "ROPE",
+    "🗝️ Clac! A Cela Abriu e Mestre Tomé Está Livre!": "🗝️ Click! The Cell Is Open and Master Thomas Is Free!",
+    "🪢 Corda Firme Amarrada no Saco de Farinha!": "🪢 A Strong Rope Tied to the Sack of Flour!",
+    "🌾 Farinha Resgatada Sem Fazer Nenhum Barulho!": "🌾 The Flour Rescued Without a Single Sound!"
+  }
+}

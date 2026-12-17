@@ -82,6 +82,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pai (de Grilo, na fala dele) | **dad** | P1 p07; na narração, *father* (p02) |
 | cadeia / cela | **jail** / **cell** | britânico aceita *jail* (mais decodificável que *gaol*) |
 | depósito (da farinha, ao lado da cadeia) | **storehouse** | P1 p08 |
+| cri-cri (Grilo não fez barulho) | **not even a chirp** (*He didn’t make a peep, not even a chirp!*) | P1 p09; guarda o trocadilho com *Cricket* |
+| clac! (chave abrindo a cela) | **click!** (*unlocked the cell: click!*) | P1 p09 |
+| ronda (do Xerife) | **rounds** (*turn up … on his afternoon rounds*) | P1 p09 |
+| pegadinhas do pedido (CHUVA, COROA, VARINHA) | **KNEE** (~KEY), **ROSE** (~ROPE), **FLOOR** (~FLOUR) | P1 p09, `cartoes` próprio em inglês (ids `key`, `rope`, `flour`; pegadinhas `knee`, `rose`, `floor`). Pegadinha parecida com a resposta **em inglês**; nunca um homófono (FLOWER/FLOUR vira teste de ortografia) |
 | Esconderijo do Grande Carvalho (selo) | **the Hideout in the Great Oak** | P1 p08; esconderijo = *hideout* |
 | prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
 | devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
@@ -121,6 +125,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p08 | CARVALHO | OAK | OAK |
 | P1 p08 | ESCONDERIJO | HIDEOUT | HIDE • OUT |
 | P1 p08 | PLANO | PLAN | PLAN |
+| P1 p09 | CADEIA | JAIL | JAIL |
+| P1 p09 | CHAVE | KEY | KEY |
+| P1 p09 | CORDA | ROPE | ROPE |
 
 ## 5. Canções
 
