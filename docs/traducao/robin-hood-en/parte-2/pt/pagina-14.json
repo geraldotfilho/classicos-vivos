@@ -1,0 +1,61 @@
+{
+  "indice": 14,
+  "hash": "5a08e9b9b8",
+  "capitulo": "🛏️ Capítulo 25 • O Ouro que Virou Cobertor",
+  "titulo": "Ninguém Passa Frio na Vila",
+  "texto": "Na manhã seguinte, a Vila do Moinho acordou com cheiro de pão e barulho de risada. A Flecha de Ouro tinha sido trocada por moedas na cidade, e cada moedinha virou comida fresca e agasalho quentinho para quem mais precisava. O plano do Grande Carvalho tinha dado certo!\n\nRobin, Mariana, João Pequeno, Grilo, Clara e Mestre Tomé passaram de porta em porta com cestas enormes. Levavam {{PÃO|PÃO|🍞}} saído do forno, frutas doces e um {{COBERTOR|CO • BER • TOR|🛏️}} macio para cada casa. Grilo carregava tantos cobertores que só dava para ver dois pezinhos andando sozinhos! Uma vovó espiou a pilha e perguntou: — Tem alguém aí dentro?\n\nFamílias inteiras — mães, pais, avós e crianças — saíam às portas, abraçadas aos agasalhos novos, com o rosto cheio de {{ALEGRIA|A • LE • GRI • A|😊}}. Um menininho enrolou o cobertor na cabeça, feito capuz, e gritou: — Agora eu sou Robin Hood! Naquele inverno, ninguém na Vila do Moinho ia passar frio nem fome!\n\nNas varandas, os vizinhos comentavam, orgulhosos: — O Bando Verde nunca esquece ninguém da vila! E as crianças já corriam pela rua, enroladas nos cobertores feito pasteizinhos, rindo à toa.",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, a Vila do Moinho acordou com cheiro de pão e barulho de risada.",
+      "s2: A Flecha de Ouro tinha sido trocada por moedas na cidade, e cada moedinha virou comida fresca e agasalho quentinho para quem mais precisava.",
+      "s3: O plano do Grande Carvalho tinha dado certo!"
+    ],
+    [
+      "s4: Robin, Mariana, João Pequeno, Grilo, Clara e Mestre Tomé passaram de porta em porta com cestas enormes.",
+      "s5: Levavam PÃO saído do forno, frutas doces e um COBERTOR macio para cada casa.",
+      "s6: Grilo carregava tantos cobertores que só dava para ver dois pezinhos andando sozinhos!",
+      "s7: Uma vovó espiou a pilha e perguntou: — Tem alguém aí dentro?"
+    ],
+    [
+      "s8: Famílias inteiras — mães, pais, avós e crianças — saíam às portas, abraçadas aos agasalhos novos, com o rosto cheio de ALEGRIA.",
+      "s9: Um menininho enrolou o cobertor na cabeça, feito capuz, e gritou: — Agora eu sou Robin Hood!",
+      "s10: Naquele inverno, ninguém na Vila do Moinho ia passar frio nem fome!"
+    ],
+    [
+      "s11: Nas varandas, os vizinhos comentavam, orgulhosos: — O Bando Verde nunca esquece ninguém da vila!",
+      "s12: E as crianças já corriam pela rua, enroladas nos cobertores feito pasteizinhos, rindo à toa."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na manhã ensolarada da Vila do Moinho, o bando de Robin Hood entrega cestas de pães, frutas e pilhas de cobertores coloridos para famílias diversas e crianças sorridentes",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🛏️ Pão Quentinho e Cobertores para Toda a Vila!",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PÃO",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COBERTOR",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ALEGRIA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

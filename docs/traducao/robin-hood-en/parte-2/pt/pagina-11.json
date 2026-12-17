@@ -1,0 +1,156 @@
+{
+  "indice": 11,
+  "hash": "7286f2ad70",
+  "capitulo": "🔎 Capítulo 22 • Os Sinais no Caminho",
+  "titulo": "O Olhar de Quem Investiga",
+  "texto": "Mariana e Grilo se agacharam perto da tinta derramada, de olhos bem abertos. Bem na porta, nas pedras da ruela, havia uma {{PEGADA|PE • GA • DA|👣}} enorme de bota de guarda, carimbada de tinta vermelha. Grilo pôs o pé do lado, e a pegada era duas vezes maior! Depois dela vinha outra, e mais outra.\n\nOs dois seguiram as marcas vermelhas, pulando de pedra em pedra, até o portão da cidade. Ali, Grilo arregalou os olhos e apontou para uma cerca de madeira: — Olhe, Mariana! Um {{FIO|FI • O|🧶}} vermelho! Mais adiante, um retalhinho da mesma cor balançava, preso num arbusto.\n\nMariana sorriu, cheia de orgulho da amiga. — Foi a Clara! Ela soltou pedacinhos do próprio lenço pelo caminho, de propósito, para deixar uma trilha para nós! E os guardas, marchando de nariz empinado, nem repararam naqueles pontinhos vermelhos.\n\nA trilha de retalhos subia, subia, até uma curva alta da estrada. Lá no topo do morro, cercada de nuvens douradas, apareceu a {{TORRE|TOR • RE|🗼}} Velha de pedra, alta e cinzenta. Grilo apertou a mão de Mariana: tinham achado o esconderijo de Clara!",
+  "frases": [
+    [
+      "s1: Mariana e Grilo se agacharam perto da tinta derramada, de olhos bem abertos.",
+      "s2: Bem na porta, nas pedras da ruela, havia uma PEGADA enorme de bota de guarda, carimbada de tinta vermelha.",
+      "s3: Grilo pôs o pé do lado, e a pegada era duas vezes maior!",
+      "s4: Depois dela vinha outra, e mais outra."
+    ],
+    [
+      "s5: Os dois seguiram as marcas vermelhas, pulando de pedra em pedra, até o portão da cidade.",
+      "s6: Ali, Grilo arregalou os olhos e apontou para uma cerca de madeira: — Olhe, Mariana!",
+      "s7: Um FIO vermelho!",
+      "s8: Mais adiante, um retalhinho da mesma cor balançava, preso num arbusto."
+    ],
+    [
+      "s9: Mariana sorriu, cheia de orgulho da amiga.",
+      "s10: — Foi a Clara!",
+      "s11: Ela soltou pedacinhos do próprio lenço pelo caminho, de propósito, para deixar uma trilha para nós!",
+      "s12: E os guardas, marchando de nariz empinado, nem repararam naqueles pontinhos vermelhos."
+    ],
+    [
+      "s13: A trilha de retalhos subia, subia, até uma curva alta da estrada.",
+      "s14: Lá no topo do morro, cercada de nuvens douradas, apareceu a TORRE Velha de pedra, alta e cinzenta.",
+      "s15: Grilo apertou a mão de Mariana: tinham achado o esconderijo de Clara!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Mariana e Grilo a seguir as pistas! Toque nas palavras na mesma ordem em que as pistas aparecem no texto. A cada acerto, o bando chega mais perto de Clara.",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "pegada",
+      "fio",
+      "torre"
+    ],
+    "itens": [
+      {
+        "id": "torre",
+        "palavra": "TORRE",
+        "emoji": "🔎"
+      },
+      {
+        "id": "pegada",
+        "palavra": "PEGADA",
+        "emoji": "🔎"
+      },
+      {
+        "id": "fio",
+        "palavra": "FIO",
+        "emoji": "🔎"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "Qual pista Mariana e Grilo acharam primeiro?",
+    "ordem": [
+      "pegada",
+      "fio",
+      "torre"
+    ],
+    "itens": [
+      {
+        "id": "torre",
+        "palavra": "TORRE",
+        "emoji": "🔎"
+      },
+      {
+        "id": "pegada",
+        "palavra": "PEGADA",
+        "emoji": "🔎"
+      },
+      {
+        "id": "fio",
+        "palavra": "FIO",
+        "emoji": "🔎"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Mariana e Grilo a seguir as pistas! Toque nas palavras na mesma ordem em que as pistas aparecem no texto. A cada acerto, o bando chega mais perto de Clara.",
+      "onde": [
+        "página 11: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Lady Mariana e Grilo agachados na ruela de pedra de Nortigão investigando as pistas deixadas por Clara Escarlate até localizar a Torre Velha",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔎 Seguindo as Pistas Até a Torre Velha!",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Qual pista Mariana e Grilo acharam primeiro?",
+      "onde": [
+        "página 11: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "PEGADA",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FIO",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "👣 Pegadas Vermelhas na Ruela! Por aqui passaram os guardas!",
+      "onde": [
+        "página 11 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧶 Fios Escarlates na Cerca! Clara deixou rastro de propósito!",
+      "onde": [
+        "página 11 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🗼 A Torre Velha no Topo do Morro! Achamos onde Clara está!",
+      "onde": [
+        "página 11 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p11-s2",
+        "palavra": "PEGADA"
+      },
+      {
+        "frase": "p11-s6",
+        "palavra": "CERCA"
+      },
+      {
+        "frase": "p11-s14",
+        "palavra": "APARECEU"
+      }
+    ]
+  }
+}

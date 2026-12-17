@@ -1,0 +1,197 @@
+{
+  "indice": 3,
+  "hash": "907a7b9476",
+  "capitulo": "🎭 Capítulo 14 • Um Viajante Sem Nada de Verde",
+  "titulo": "Nem o Espelho Vai Reconhecer!",
+  "texto": "Na oficina de Clara, Robin tirou o capuz verde de pena vermelha e deixou em cima da mesa. Para entrar na praça sem virar alvo dos guardas, não podia sobrar nem um fiozinho verde à vista!\n\nClara abriu um baú de madeira, nhééé, e tirou três peças de viajante das estradas. Primeiro, um {{CHAPÉU|CHA • PÉU|🤠}} de aba larga, para fazer sombra no rosto. Depois, um {{MANTO|MAN • TO|🧥}} marrom comprido, que tampava a camisa todinha. Por fim, uma {{BARBA|BAR • BA|🧔}} de fios de lã, macia feito nuvem!\n\nQuando Robin vestiu tudo, Grilo caiu na gargalhada: — Nem parece o arqueiro de Xervedo! Mariana conferiu o arco de Robin e avisou que ela, Grilo e João Pequeno também iam à feira, misturados no meio do povo. Clara escondeu numa cesta uns rolos de fita vermelha e um saquinho de farinha. — É para o caso de precisarmos sumir depressa! — cochichou.\n\nRobin se olhou no espelho de mão e arregalou os olhos. Quem era aquele viajante de barba fofa? Ele ajeitou o chapéu largo e piscou para os amigos. E lá longe, a praça de Nortigão já chamava para o campeonato!",
+  "frases": [
+    [
+      "s1: Na oficina de Clara, Robin tirou o capuz verde de pena vermelha e deixou em cima da mesa.",
+      "s2: Para entrar na praça sem virar alvo dos guardas, não podia sobrar nem um fiozinho verde à vista!"
+    ],
+    [
+      "s3: Clara abriu um baú de madeira, nhééé, e tirou três peças de viajante das estradas.",
+      "s4: Primeiro, um CHAPÉU de aba larga, para fazer sombra no rosto.",
+      "s5: Depois, um MANTO marrom comprido, que tampava a camisa todinha.",
+      "s6: Por fim, uma BARBA de fios de lã, macia feito nuvem!"
+    ],
+    [
+      "s7: Quando Robin vestiu tudo, Grilo caiu na gargalhada: — Nem parece o arqueiro de Xervedo!",
+      "s8: Mariana conferiu o arco de Robin e avisou que ela, Grilo e João Pequeno também iam à feira, misturados no meio do povo.",
+      "s9: Clara escondeu numa cesta uns rolos de fita vermelha e um saquinho de farinha.",
+      "s10: — É para o caso de precisarmos sumir depressa! — cochichou."
+    ],
+    [
+      "s11: Robin se olhou no espelho de mão e arregalou os olhos.",
+      "s12: Quem era aquele viajante de barba fofa?",
+      "s13: Ele ajeitou o chapéu largo e piscou para os amigos.",
+      "s14: E lá longe, a praça de Nortigão já chamava para o campeonato!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Clara a montar o disfarce de Robin! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!",
+  "cartoes": {
+    "tipo": "pedido",
+    "pedidos": [
+      "chapeu",
+      "manto",
+      "barba"
+    ],
+    "itens": [
+      {
+        "id": "papel",
+        "palavra": "PAPEL",
+        "emoji": "📄",
+        "pegadinha": "Papel? Papel serve para desenhar, não faz sombra no rosto! Vamos escolher de novo!"
+      },
+      {
+        "id": "chapeu",
+        "palavra": "CHAPÉU",
+        "emoji": "🤠"
+      },
+      {
+        "id": "mato",
+        "palavra": "MATO",
+        "emoji": "🌿",
+        "pegadinha": "Mato? Mato é verde e os guardas iam achar o Robin na hora! Vamos tentar de novo!"
+      },
+      {
+        "id": "manto",
+        "palavra": "MANTO",
+        "emoji": "🧥"
+      },
+      {
+        "id": "barco",
+        "palavra": "BARCO",
+        "emoji": "⛵",
+        "pegadinha": "Barco? Barco navega no rio, não cabe no queixo do Robin! Vamos escolher a palavra certa!"
+      },
+      {
+        "id": "barba",
+        "palavra": "BARBA",
+        "emoji": "🧔"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "pedido",
+    "rotulo": "🎭 Para o disfarce de viajante:",
+    "pedidos": [
+      "chapeu",
+      "manto",
+      "barba"
+    ],
+    "itens": [
+      {
+        "id": "papel",
+        "palavra": "PAPEL",
+        "emoji": "📄",
+        "pegadinha": "Papel? Papel serve para desenhar, não faz sombra no rosto! Vamos escolher de novo!"
+      },
+      {
+        "id": "chapeu",
+        "palavra": "CHAPÉU",
+        "emoji": "🤠"
+      },
+      {
+        "id": "mato",
+        "palavra": "MATO",
+        "emoji": "🌿",
+        "pegadinha": "Mato? Mato é verde e os guardas iam achar o Robin na hora! Vamos tentar de novo!"
+      },
+      {
+        "id": "manto",
+        "palavra": "MANTO",
+        "emoji": "🧥"
+      },
+      {
+        "id": "barco",
+        "palavra": "BARCO",
+        "emoji": "⛵",
+        "pegadinha": "Barco? Barco navega no rio, não cabe no queixo do Robin! Vamos escolher a palavra certa!"
+      },
+      {
+        "id": "barba",
+        "palavra": "BARBA",
+        "emoji": "🧔"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Clara a montar o disfarce de Robin! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!",
+      "onde": [
+        "página 3: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na oficina de Clara Escarlate, Robin Hood experimenta o disfarce de viajante com chapéu largo, manto marrom e barba de lã enquanto Clara, Mariana e Grilo ajudam",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎭 Hora de Montar o Disfarce de Viajante!",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎭 Para o disfarce de viajante:",
+      "onde": [
+        "página 3: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CHAPÉU",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MANTO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BARBA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🤠 Chapéu Largo no Lugar! Agora falta o manto...",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧥 Manto Marrom Vestido! Só falta a barba de lã!",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧔 Disfarce Completo! Nem o Xerife Vai Reconhecer!",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p3-s4",
+        "palavra": "CHAPÉU"
+      },
+      {
+        "frase": "p3-s5",
+        "palavra": "MANTO"
+      },
+      {
+        "frase": "p3-s6",
+        "palavra": "BARBA"
+      }
+    ]
+  }
+}

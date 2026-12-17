@@ -1,0 +1,111 @@
+{
+  "indice": 5,
+  "hash": "9bb53e5952",
+  "capitulo": "🎯 Capítulo 16 • A Flecha que Partiu a Flecha",
+  "titulo": "Um Tiro de Cair o Queixo",
+  "texto": "A {{DISPUTA|DIS • PU • TA|🏆}} começou! Uma arqueira da vila soltou a flecha, fiuuu, e acertou pertinho do centro. Depois, o capitão dos guardas acertou no meio do alvo. Lá no palanque, o Xerife estufou o peito feito um pombo. Ninguém ia vencer o guarda dele!\n\nChegou a vez do viajante de manto marrom. Robin puxou a {{CORDA|COR • DA|🪢}} do arco. Nessa hora, a barba de lã fez cócegas no nariz dele! — Aaa… aaa… A barba fofa subia e descia. Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar. Ufa! O espirro voltou para dentro. Ele respirou fundo e mirou firme.\n\nZUP! A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio! Depois, fincou no coração do alvo. Por um segundinho, a praça ficou muda. Então explodiu em {{PALMAS|PAL • MAS|👏}}, assobios e gritos de espanto!\n\nO juiz do campeonato correu até o alvo e olhou bem de perto. Uma flecha dentro da outra, as duas bem no meio! Ele rufou o tambor, tum, tum, tum, e anunciou: — Empate! Vai ter desempate, e de mais longe ainda! E os guardas foram carregando o alvo de palha até o fim da praça.",
+  "frases": [
+    [
+      "s1: A DISPUTA começou!",
+      "s2: Uma arqueira da vila soltou a flecha, fiuuu, e acertou pertinho do centro.",
+      "s3: Depois, o capitão dos guardas acertou no meio do alvo.",
+      "s4: Lá no palanque, o Xerife estufou o peito feito um pombo.",
+      "s5: Ninguém ia vencer o guarda dele!"
+    ],
+    [
+      "s6: Chegou a vez do viajante de manto marrom.",
+      "s7: Robin puxou a CORDA do arco.",
+      "s8: Nessa hora, a barba de lã fez cócegas no nariz dele!",
+      "s9: — Aaa… aaa…",
+      "s10: A barba fofa subia e descia.",
+      "s11: Robin torceu o nariz para um lado, depois para o outro, e prendeu o ar.",
+      "s12: Ufa!",
+      "s13: O espirro voltou para dentro.",
+      "s14: Ele respirou fundo e mirou firme."
+    ],
+    [
+      "s15: ZUP!",
+      "s16: A flecha voou reta e, CRAC, partiu a flecha do capitão bem ao meio!",
+      "s17: Depois, fincou no coração do alvo.",
+      "s18: Por um segundinho, a praça ficou muda.",
+      "s19: Então explodiu em PALMAS, assobios e gritos de espanto!"
+    ],
+    [
+      "s20: O juiz do campeonato correu até o alvo e olhou bem de perto.",
+      "s21: Uma flecha dentro da outra, as duas bem no meio!",
+      "s22: Ele rufou o tambor, tum, tum, tum, e anunciou: — Empate!",
+      "s23: Vai ter desempate, e de mais longe ainda!",
+      "s24: E os guardas foram carregando o alvo de palha até o fim da praça."
+    ]
+  ],
+  "comandoAtividade": "Ajude Robin a fazer o tiro mais difícil do campeonato! Toque no cartão para soltar a flecha!",
+  "atividadeCompleta": {
+    "tipo": "acao",
+    "itens": [
+      {
+        "id": "atirar",
+        "palavra": "ATIRAR",
+        "emoji": "🏹",
+        "acao": "atirarFlecha"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Robin a fazer o tiro mais difícil do campeonato! Toque no cartão para soltar a flecha!",
+      "onde": [
+        "página 5: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na praça panorâmica de Nortigão, Robin disfarçado mira à esquerda enquanto a plateia diversa e o Xerife acompanham o voo da flecha até partir a flecha do capitão no centro do alvo de palha à direita",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎯 Robin Mira no Alvo... Toque em ATIRAR!",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "ATIRAR",
+      "onde": [
+        "página 5: cartão (MAIÚSCULAS, curto)"
+      ]
+    },
+    {
+      "texto": "CORDA",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena",
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DISPUTA",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PALMAS",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "ZUP"
+        },
+        "acao": "atirarFlecha",
+        "item": "atirar",
+        "tocavel": true
+      }
+    ]
+  }
+}

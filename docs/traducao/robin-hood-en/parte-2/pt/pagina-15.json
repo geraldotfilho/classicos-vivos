@@ -1,0 +1,67 @@
+{
+  "indice": 15,
+  "hash": "98a98bf052",
+  "capitulo": "🍃 Capítulo 26 • Verde com Lenço Escarlate",
+  "titulo": "Uma Nova Companheira e Uma Ideia Maluca",
+  "texto": "De volta ao Grande Carvalho, Clara Escarlate vestiu pela primeira vez a camisa verde da floresta. E o lenço vermelho? Continuou amarradinho no pescoço, mesmo curtinho. Daquela cor ela não abria mão de jeito nenhum! Clara deu uma voltinha para os amigos verem: — E então? Fiquei com cara de floresta?\n\nMestre Tomé trouxe pão quentinho do forno de barro, e os seis amigos ergueram as canecas de madeira: tim, tim! Era a festa da nova {{AMIZADE|A • MI • ZA • DE|🤝}}. João Pequeno bateu a caneca com tanta força que espirrou suco de maçã no nariz dele! Agora, Clara também fazia parte do {{BANDO|BAN • DO|🏹}} Verde!\n\nNo fim da tarde, Grilo voltou correndo da {{FEIRA|FEI • RA|🧺}} de Nortigão, aonde tinha ido comprar sal. Chegou bufando: — Pessoal! O Xerife ficou furioso e mandou cobrar caro demais pela comida! As famílias mal conseguem comprar um queijo!\n\nRobin coçou o queixo, e os olhos dele brilharam. — Tive uma ideia maluca! E se eu fosse à feira vestido de açougueiro, de avental e tudo, só para deixar o Xerife zonzo? João Pequeno deu uma gargalhada tão grande que até os passarinhos voaram do Grande Carvalho!",
+  "frases": [
+    [
+      "s1: De volta ao Grande Carvalho, Clara Escarlate vestiu pela primeira vez a camisa verde da floresta.",
+      "s2: E o lenço vermelho?",
+      "s3: Continuou amarradinho no pescoço, mesmo curtinho.",
+      "s4: Daquela cor ela não abria mão de jeito nenhum!",
+      "s5: Clara deu uma voltinha para os amigos verem: — E então?",
+      "s6: Fiquei com cara de floresta?"
+    ],
+    [
+      "s7: Mestre Tomé trouxe pão quentinho do forno de barro, e os seis amigos ergueram as canecas de madeira: tim, tim!",
+      "s8: Era a festa da nova AMIZADE.",
+      "s9: João Pequeno bateu a caneca com tanta força que espirrou suco de maçã no nariz dele!",
+      "s10: Agora, Clara também fazia parte do BANDO Verde!"
+    ],
+    [
+      "s11: No fim da tarde, Grilo voltou correndo da FEIRA de Nortigão, aonde tinha ido comprar sal.",
+      "s12: Chegou bufando: — Pessoal!",
+      "s13: O Xerife ficou furioso e mandou cobrar caro demais pela comida!",
+      "s14: As famílias mal conseguem comprar um queijo!"
+    ],
+    [
+      "s15: Robin coçou o queixo, e os olhos dele brilharam.",
+      "s16: — Tive uma ideia maluca!",
+      "s17: E se eu fosse à feira vestido de açougueiro, de avental e tudo, só para deixar o Xerife zonzo?",
+      "s18: João Pequeno deu uma gargalhada tão grande que até os passarinhos voaram do Grande Carvalho!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho banhado de sol, Clara Escarlate de camisa verde e lenço vermelho-escarlate brinda canecas de madeira com Robin, Mariana, João Pequeno, Grilo e Mestre Tomé",
+      "onde": [
+        "página 15: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍃 Clara Escarlate Entra para o Bando Verde!",
+      "onde": [
+        "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "AMIZADE",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDO",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FEIRA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

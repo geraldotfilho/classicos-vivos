@@ -1,0 +1,193 @@
+{
+  "indice": 13,
+  "hash": "0b3d2e7e34",
+  "capitulo": "🪢 Capítulo 24 • Corda, Vento e Liberdade",
+  "titulo": "Um Resgate de Ponta de Pé",
+  "texto": "Quando a lua redonda subiu no céu, o guarda da portinha começou a roncar: rrronc, pfff! Uma folha seca caiu rodopiando, bem na ponta do nariz dele. O nariz tremeu, tremeu… — Atchinf! — fez o guarda, dormindo. A folha voou longe, e ele roncou ainda mais alto! Sem fazer barulho, o bando correu para os fundos da Torre Velha.\n\nJoão Pequeno girou o braço forte, uma, duas, três vezes, e jogou uma {{CORDA|COR • DA|🪢}} comprida lá para o alto. Clara pegou a ponta e deu um nó bem firme na pedra da janela. Depois, desceu devagarinho, segurando forte e apoiando os pés no muro, até pisar na grama fofinha.\n\nNa mesma hora, Lady Mariana jogou uma {{CAPA|CA • PA|🧥}} verde sobre os ombros da amiga. Clara ajeitou a capa e puxou para fora o que tinha sobrado do lenço vermelho. Aquela cor era a marca dela!\n\nOs cinco amigos deram as mãos e saíram na ponta dos pés: um passinho, outro passinho. Em poucos segundos, sumiram juntos no escuro da {{FLORESTA|FLO • RES • TA|🌳}} de Xervedo. E o guarda? Continuava lá no banco, roncando feito um urso no inverno.",
+  "frases": [
+    [
+      "s1: Quando a lua redonda subiu no céu, o guarda da portinha começou a roncar: rrronc, pfff!",
+      "s2: Uma folha seca caiu rodopiando, bem na ponta do nariz dele.",
+      "s3: O nariz tremeu, tremeu…",
+      "s4: — Atchinf! — fez o guarda, dormindo.",
+      "s5: A folha voou longe, e ele roncou ainda mais alto!",
+      "s6: Sem fazer barulho, o bando correu para os fundos da Torre Velha."
+    ],
+    [
+      "s7: João Pequeno girou o braço forte, uma, duas, três vezes, e jogou uma CORDA comprida lá para o alto.",
+      "s8: Clara pegou a ponta e deu um nó bem firme na pedra da janela.",
+      "s9: Depois, desceu devagarinho, segurando forte e apoiando os pés no muro, até pisar na grama fofinha."
+    ],
+    [
+      "s10: Na mesma hora, Lady Mariana jogou uma CAPA verde sobre os ombros da amiga.",
+      "s11: Clara ajeitou a capa e puxou para fora o que tinha sobrado do lenço vermelho.",
+      "s12: Aquela cor era a marca dela!"
+    ],
+    [
+      "s13: Os cinco amigos deram as mãos e saíram na ponta dos pés: um passinho, outro passinho.",
+      "s14: Em poucos segundos, sumiram juntos no escuro da FLORESTA de Xervedo.",
+      "s15: E o guarda?",
+      "s16: Continuava lá no banco, roncando feito um urso no inverno."
+    ]
+  ],
+  "comandoAtividade": "Ajude no resgate silencioso na Torre Velha! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+  "cartoes": {
+    "tipo": "pedido",
+    "pedidos": [
+      "corda",
+      "capa",
+      "floresta"
+    ],
+    "itens": [
+      {
+        "id": "porta",
+        "palavra": "PORTA",
+        "emoji": "🚪",
+        "pegadinha": "Porta? Na porta o guarda está roncando — se abrir, ele acorda! Vamos tentar de novo!"
+      },
+      {
+        "id": "corda",
+        "palavra": "CORDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "copa",
+        "palavra": "COPA",
+        "emoji": "🏆",
+        "pegadinha": "Copa? Copa brilha na estante, não esconde ninguém no meio das árvores! Vamos escolher de novo!"
+      },
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥"
+      },
+      {
+        "id": "festa",
+        "palavra": "FESTA",
+        "emoji": "🎉",
+        "pegadinha": "Festa? Festa faz barulho demais perto da torre — primeiro precisamos escapar! Vamos tentar de novo!"
+      },
+      {
+        "id": "floresta",
+        "palavra": "FLORESTA",
+        "emoji": "🌳"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "pedido",
+    "rotulo": "🪢 Para o resgate na Torre Velha:",
+    "pedidos": [
+      "corda",
+      "capa",
+      "floresta"
+    ],
+    "itens": [
+      {
+        "id": "porta",
+        "palavra": "PORTA",
+        "emoji": "🚪",
+        "pegadinha": "Porta? Na porta o guarda está roncando — se abrir, ele acorda! Vamos tentar de novo!"
+      },
+      {
+        "id": "corda",
+        "palavra": "CORDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "copa",
+        "palavra": "COPA",
+        "emoji": "🏆",
+        "pegadinha": "Copa? Copa brilha na estante, não esconde ninguém no meio das árvores! Vamos escolher de novo!"
+      },
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥"
+      },
+      {
+        "id": "festa",
+        "palavra": "FESTA",
+        "emoji": "🎉",
+        "pegadinha": "Festa? Festa faz barulho demais perto da torre — primeiro precisamos escapar! Vamos tentar de novo!"
+      },
+      {
+        "id": "floresta",
+        "palavra": "FLORESTA",
+        "emoji": "🌳"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude no resgate silencioso na Torre Velha! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!",
+      "onde": [
+        "página 13: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "À noite nos fundos da Torre Velha, o bando lança uma corda para Clara descer em segurança, entrega-lhe uma capa verde e foge silenciosamente para a Floresta de Xervedo",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🪢 Resgate Silencioso Sob a Lua Cheia!",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🪢 Para o resgate na Torre Velha:",
+      "onde": [
+        "página 13: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CAPA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FLORESTA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🪢 Corda Firme na Janela! Clara Já Pode Descer!",
+      "onde": [
+        "página 13 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧥 Clara Livre no Chão, de Capa Verde e Lenço Escarlate!",
+      "onde": [
+        "página 13 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌳 Os Cinco Amigos Somem na Floresta Enquanto o Guarda Ronca!",
+      "onde": [
+        "página 13 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p13-s7",
+        "palavra": "CORDA"
+      },
+      {
+        "frase": "p13-s10",
+        "palavra": "CAPA"
+      },
+      {
+        "frase": "p13-s13",
+        "palavra": "SAÍRAM"
+      }
+    ]
+  }
+}

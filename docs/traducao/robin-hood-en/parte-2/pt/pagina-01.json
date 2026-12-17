@@ -1,0 +1,60 @@
+{
+  "indice": 1,
+  "hash": "6be3917be7",
+  "capitulo": "🏹 Capítulo 12 • O Cartaz da Flecha de Ouro",
+  "titulo": "Uma Armadilha que Pode Ajudar a Vila",
+  "texto": "Na manhã seguinte, os passarinhos acordaram Xervedo: piu, piu, piu! Debaixo do Grande Carvalho, os cinco amigos rodeavam a mesa de tronco. No meio dela, preso com pedrinhas, estava o cartaz da {{FLECHA|FLE • CHA|🏹}} de Ouro.\n\nJoão Pequeno coçou a barba. — Desde que tiramos Mestre Tomé da cadeia e devolvemos a farinha, o Xerife procura roupa verde em todo canto! A praça vai estar cheia de guardas. Mestre Tomé esfregou as mãos geladas. — O frio vem chegando, e muitas famílias da Vila do Moinho não têm cobertor nem comida guardada. Com esse {{OURO|OU • RO|✨}}, dava para encher as panelas e agasalhar todo mundo!\n\nRobin olhou a própria camisa, verdinha feito folha nova, e franziu a testa. — Se eu aparecer assim em Nortigão, os guardas me pegam num piscar de olhos! Ele precisava de um {{DISFARCE|DIS • FAR • CE|🎭}}: uma roupa de outra cor, longe do verde da mata, para ninguém descobrir quem estava dentro.\n\nLady Mariana bateu palmas. — Conheço a pessoa certa! Minha amiga Clara Escarlate é tintureira: mergulha os panos em tachos de tinta, e eles saem de todas as cores. E costura como ninguém! Ficou combinado: antes do meio-dia, o bando ia bater na porta da oficina dela.",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, os passarinhos acordaram Xervedo: piu, piu, piu!",
+      "s2: Debaixo do Grande Carvalho, os cinco amigos rodeavam a mesa de tronco.",
+      "s3: No meio dela, preso com pedrinhas, estava o cartaz da FLECHA de Ouro."
+    ],
+    [
+      "s4: João Pequeno coçou a barba.",
+      "s5: — Desde que tiramos Mestre Tomé da cadeia e devolvemos a farinha, o Xerife procura roupa verde em todo canto!",
+      "s6: A praça vai estar cheia de guardas.",
+      "s7: Mestre Tomé esfregou as mãos geladas.",
+      "s8: — O frio vem chegando, e muitas famílias da Vila do Moinho não têm cobertor nem comida guardada.",
+      "s9: Com esse OURO, dava para encher as panelas e agasalhar todo mundo!"
+    ],
+    [
+      "s10: Robin olhou a própria camisa, verdinha feito folha nova, e franziu a testa.",
+      "s11: — Se eu aparecer assim em Nortigão, os guardas me pegam num piscar de olhos!",
+      "s12: Ele precisava de um DISFARCE: uma roupa de outra cor, longe do verde da mata, para ninguém descobrir quem estava dentro."
+    ],
+    [
+      "s13: Lady Mariana bateu palmas.",
+      "s14: — Conheço a pessoa certa!",
+      "s15: Minha amiga Clara Escarlate é tintureira: mergulha os panos em tachos de tinta, e eles saem de todas as cores.",
+      "s16: E costura como ninguém!",
+      "s17: Ficou combinado: antes do meio-dia, o bando ia bater na porta da oficina dela."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho, Robin Hood, Lady Mariana, Mestre Tomé, Grilo e João Pequeno cercam a mesa de tronco com o cartaz da Flecha de Ouro preso por pedrinhas",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏹 O Cartaz da Flecha de Ouro no Grande Carvalho",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "OURO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DISFARCE",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

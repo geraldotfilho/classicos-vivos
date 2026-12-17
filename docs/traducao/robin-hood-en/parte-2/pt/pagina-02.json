@@ -1,0 +1,62 @@
+{
+  "indice": 2,
+  "hash": "b33bb9d14c",
+  "capitulo": "🎨 Capítulo 13 • A Oficina das Cores",
+  "titulo": "Quem É Clara Escarlate?",
+  "texto": "Antes do meio-dia, Lady Mariana levou Robin e Grilo por uma ruela calma de Nortigão. Para esconder o verde, os três usavam capas marrons por cima da roupa. No fim da ruela, panos azuis, amarelos e cor-de-rosa dançavam nos varais de uma casinha. Era a {{OFICINA|O • FI • CI • NA|🧵}} de Clara Escarlate.\n\nClara abriu a porta toda animada, de avental pintadinho de respingos. Lá dentro, tachos enormes guardavam {{TINTA|TIN • TA|🎨}} feita de cascas, flores e raízes, e tudo cheirava a chá. Mas a cor mais famosa de Clara, que ninguém mais sabia fazer, era um {{VERMELHO|VER • ME • LHO|🧣}} vivo feito brasa, como o lenço no pescoço dela!\n\nEnquanto servia água fresquinha, Clara contou que os guardas do Xerife também cobravam impostos injustos das costureiras e das feirantes da cidade. Quando ouviu como o bando tinha ajudado as famílias da Vila do Moinho, os olhos dela brilharam. — Até que enfim alguém teve coragem!\n\nMariana abriu o cartaz da Flecha de Ouro na mesa. Clara deu um sorriso esperto, pegou a fita de medir e olhou Robin da ponta do capuz até o bico das botas. — Vou transformar você num viajante tão comum que nem o Xerife vai reconhecer!",
+  "frases": [
+    [
+      "s1: Antes do meio-dia, Lady Mariana levou Robin e Grilo por uma ruela calma de Nortigão.",
+      "s2: Para esconder o verde, os três usavam capas marrons por cima da roupa.",
+      "s3: No fim da ruela, panos azuis, amarelos e cor-de-rosa dançavam nos varais de uma casinha.",
+      "s4: Era a OFICINA de Clara Escarlate."
+    ],
+    [
+      "s5: Clara abriu a porta toda animada, de avental pintadinho de respingos.",
+      "s6: Lá dentro, tachos enormes guardavam TINTA feita de cascas, flores e raízes, e tudo cheirava a chá.",
+      "s7: Mas a cor mais famosa de Clara, que ninguém mais sabia fazer, era um VERMELHO vivo feito brasa, como o lenço no pescoço dela!"
+    ],
+    [
+      "s8: Enquanto servia água fresquinha, Clara contou que os guardas do Xerife também cobravam impostos injustos das costureiras e das feirantes da cidade.",
+      "s9: Quando ouviu como o bando tinha ajudado as famílias da Vila do Moinho, os olhos dela brilharam.",
+      "s10: — Até que enfim alguém teve coragem!"
+    ],
+    [
+      "s11: Mariana abriu o cartaz da Flecha de Ouro na mesa.",
+      "s12: Clara deu um sorriso esperto, pegou a fita de medir e olhou Robin da ponta do capuz até o bico das botas.",
+      "s13: — Vou transformar você num viajante tão comum que nem o Xerife vai reconhecer!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na oficina colorida de tinturaria, Clara Escarlate de lenço vermelho-escarlate e avental respingado recebe Lady Mariana, Robin e Grilo com um grande tacho de tinta escarlate à frente",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎨 A Oficina de Clara Escarlate em Nortigão",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "OFICINA",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TINTA",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERMELHO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "indice": 6,
+  "hash": "bc1e07ecc4",
+  "capitulo": "🏹 Capítulo 17 • O Desempate de Mais Longe",
+  "titulo": "Uma Trapaça no Meio da Praça",
+  "texto": "Lá no fim da praça, os guardas fincaram o alvo no chão. Era tão longe que a bolinha amarela do meio parecia um botãozinho de camisa! Que {{DISTÂNCIA|DIS • TÂN • CI • A|📏}}! As crianças subiram nos ombros dos pais para enxergar, e as bandeirinhas dançavam lá no alto.\n\nNo palanque, o Xerife roía as unhas. O campeonato era uma armadilha para pegar Robin Hood, e nada de aparecer roupa verde! E tinha mais: a Flecha de Ouro nem era dele. Era do Rei Ricardo! O Xerife tinha pegado a flecha emprestada no palácio, sem avisar ninguém. Se ela se perdesse, o rei ia ficar uma fera, e ele podia até deixar de ser xerife. Por isso, resolveu fazer uma {{TRAPAÇA|TRA • PA • ÇA|🤥}}, que é roubar no jogo. Aquele viajante de barba fofa não ia ganhar de jeito nenhum!\n\nO capitão atirou primeiro. Molhou a ponta do dedo e ergueu no ar, para sentir o vento. Puxou a corda e soltou: fiuuu! A flecha atravessou a praça inteira e cravou na beiradinha do amarelo, a um dedinho do meio. O Xerife bateu palmas lá de cima: — Daquela distância, é impossível fazer melhor!\n\nChegou a vez do viajante. Mas o Xerife, só para garantir, ergueu a mão: — Esperem! O sol está forte demais. O coitadinho do alvo precisa de uma sombrinha! Os guardas vieram bufando com uma {{BARREIRA|BAR • REI • RA|🚧}} de tábuas, mais alta que João Pequeno. BUM! Fincaram a barreira no meio da praça, e o alvo sumiu atrás dela. O povo cochichou: que desculpa mais esfarrapada! Robin olhou para a barreira. Depois, bem devagarinho, olhou para o céu.",
+  "frases": [
+    [
+      "s1: Lá no fim da praça, os guardas fincaram o alvo no chão.",
+      "s2: Era tão longe que a bolinha amarela do meio parecia um botãozinho de camisa!",
+      "s3: Que DISTÂNCIA!",
+      "s4: As crianças subiram nos ombros dos pais para enxergar, e as bandeirinhas dançavam lá no alto."
+    ],
+    [
+      "s5: No palanque, o Xerife roía as unhas.",
+      "s6: O campeonato era uma armadilha para pegar Robin Hood, e nada de aparecer roupa verde!",
+      "s7: E tinha mais: a Flecha de Ouro nem era dele.",
+      "s8: Era do Rei Ricardo!",
+      "s9: O Xerife tinha pegado a flecha emprestada no palácio, sem avisar ninguém.",
+      "s10: Se ela se perdesse, o rei ia ficar uma fera, e ele podia até deixar de ser xerife.",
+      "s11: Por isso, resolveu fazer uma TRAPAÇA, que é roubar no jogo.",
+      "s12: Aquele viajante de barba fofa não ia ganhar de jeito nenhum!"
+    ],
+    [
+      "s13: O capitão atirou primeiro.",
+      "s14: Molhou a ponta do dedo e ergueu no ar, para sentir o vento.",
+      "s15: Puxou a corda e soltou: fiuuu!",
+      "s16: A flecha atravessou a praça inteira e cravou na beiradinha do amarelo, a um dedinho do meio.",
+      "s17: O Xerife bateu palmas lá de cima: — Daquela distância, é impossível fazer melhor!"
+    ],
+    [
+      "s18: Chegou a vez do viajante.",
+      "s19: Mas o Xerife, só para garantir, ergueu a mão: — Esperem!",
+      "s20: O sol está forte demais.",
+      "s21: O coitadinho do alvo precisa de uma sombrinha!",
+      "s22: Os guardas vieram bufando com uma BARREIRA de tábuas, mais alta que João Pequeno.",
+      "s23: BUM!",
+      "s24: Fincaram a barreira no meio da praça, e o alvo sumiu atrás dela.",
+      "s25: O povo cochichou: que desculpa mais esfarrapada!",
+      "s26: Robin olhou para a barreira.",
+      "s27: Depois, bem devagarinho, olhou para o céu."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Numa praça de Nortigão bem comprida, Robin disfarçado de viajante de chapéu largo, manto marrom e barba de lã espera na fila dos arqueiros ao lado do capitão dos guardas de armadura cinza, o Xerife de manto roxo rói as unhas no palanque segurando a Flecha de Ouro, e o povo olha para o alvo de palha lá longe, no fim da praça",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏹 O Desempate de Mais Longe!",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "DISTÂNCIA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TRAPAÇA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BARREIRA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false,
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "FIUUU"
+        },
+        "acao": "tiroGuarda",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "BARREIRA"
+        },
+        "acao": "ergueBarreira",
+        "tocavel": "BUM"
+      }
+    ]
+  }
+}
