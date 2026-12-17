@@ -112,6 +112,16 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | espelho de mão | **hand mirror** | P2 p03 (de metal polido na época: não é anacronismo) |
 | sumir depressa | **vanish in a hurry** | P2 p03 |
 | pegadinhas do pedido (PAPEL, MATO, BARCO) | **CAT** (~HAT), **CLOCK** (~CLOAK), **BEAR** (~BEARD) | P2 p03, `cartoes` próprio em inglês (ids `hat`, `cloak`, `beard`; pegadinhas `cat`, `clock`, `bear`); a cena conta `st.usados.size`, não depende dos ids |
+| Praça das Bandeiras (título do Cap. 15) | **the Square of Flags** | P2 p04; bandeira = **flag**, flâmula = **pennant** |
+| palanque (do Xerife, de madeira) | **(wooden) platform** | P2 p04; volta na Parte 2 (*estufou o peito lá no palanque*, *desceu do palanque*); não *stand* nem *grandstand* |
+| tambor rufou: tum, tum, tum | **the drum rolled: rum-tum-tum!** | P2 p04; vale para os outros rufos desta Parte (empate, juiz, festa) |
+| fila (de arqueiros) | **queue** | P2 p04; *line* é americano |
+| arqueiros e arqueiras | **archers, men and women** | P2 p04 |
+| olhos de águia | **eagle eyes** (*with eagle eyes*) | P2 p04, título *Eagle Eyes in the Contest Queue* |
+| barraquinha(s) (de frutas, pães, flores) | **(little) stall(s)** / **the fruit stall** | P2 p04 |
+| armadura cinza / clanc, clanc | **grey armour** / **clank, clank** | P2 p04 |
+| alvo de palha | **the straw target** | P2 p04 |
+| parado feito estátua | **as still as a statue** | P2 p04 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -169,6 +179,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p03 | CHAPÉU | HAT | HAT |
 | P2 p03 | MANTO | CLOAK | CLOAK |
 | P2 p03 | BARBA | BEARD | BEARD |
+| P2 p04 | PRAÇA | SQUARE | SQUARE |
+| P2 p04 | BANDEIRA | FLAG | FLAG |
+| P2 p04 | ALVO | TARGET | TAR • GET |
 
 ## 5. Canções
 
