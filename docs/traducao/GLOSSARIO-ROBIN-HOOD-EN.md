@@ -153,6 +153,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pegadinhas do pedido (PORTA, COPA, FESTA) / âncora SAÍRAM | **ROSE** (~ROPE), **CLOCK** (~CLOAK), **FEAST** (~FOREST) / **SLIPPED** | P2 p13, `cartoes` próprio (ids `rope`, `cloak`, `forest`); a cena conta `st.usados.size` |
 | (feito) pasteizinhos / varandas (vila medieval) / vovó, avós / agasalho | **(like little) pasties** / **doorsteps** / **granny, grannies and grandads** / **warm clothes** | P2 p14; *pasties* é britânico e de época; não *dumplings*, *porch*, *woollies* |
 | ideia / plano maluco (de Robin) / deixar zonzo / açougueiro | **daft idea / daft plan** / **make (his) head spin** / **butcher** | P2 p15 e fim da Parte 2; nunca *crazy/mad*; volta na Parte 3 |
+| morrendo de medo / se safar / preços lá nas alturas | **scared stiff** / **wriggle out of trouble** / **prices shoot up sky-high** | P3 p00 (capa); voltam na p01 (*Para se safar* → *To wriggle out of trouble*) |
+| açougueiro (título da Parte 3) / avental branco / jogo de equilíbrio | **butcher** (*The Butcher and the Castle Kitchen*) / **white apron** / **balancing game** | P3 p00 |
+| peruca laranja / chapeuzinho minúsculo / colher de pau | **orange wig** / **teeny-tiny hat** / **wooden spoon** | P3 p00 (legenda da capa); voltam com o disfarce de João Pequeno e com Mestra Marta |
+| Bando Verde como sujeito (concordância) | coletivo britânico no **plural**: *the Green Band **uncover**… And **they** realise* | P3 p00; vale para as próximas páginas |
+| segredo gigante / nova companheira cheia de coragem | **a giant secret** / **a brave new friend** | P3 p00; *gigantic* e *companion* fora da idade; o feminino de *companheira* fica para o capítulo de Mestra Marta |
+| cada prova vai fazer diferença | **every bit of proof will help them** (*every piece of proof* soa duro em voz alta) | P3 p00; PROVA = **PROOF** no dicionário da Parte 3 inteira (*the proof that is missing*): p01 *nem pediu prova nenhuma* → *didn’t ask for any proof*; p13 *uma prova de verdade* → *real proof* |
+| provas escritas pela mão dele | **written proof, in his own hand** (nunca *evidence*) | P3 p00, aviso do `@revisor-literario-en`/`@adaptacao-cultural-en` para a **P3 p15**: *evidence* fica guardado para as provas na mesa (P5–P6) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -248,6 +255,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p15 | AMIZADE | FRIENDSHIP | FRIEND • SHIP |
 | P2 p15 | BANDO | BAND | BAND |
 | P2 p15 | FEIRA | MARKET | MAR • KET |
+| P3 p00 | FEIRA | MARKET | MAR • KET |
+| P3 p00 | COZINHA | KITCHEN | KITCH • EN |
+| P3 p00 | PROVA | PROOF | PROOF |
 
 ## 5. Canções
 
