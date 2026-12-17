@@ -18,6 +18,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Riacho Fundo | **Deep Stream** | palavra-chave RIACHO = STREAM |
 | Grande Carvalho | **the Great Oak** | esconderijo do bando |
 | Morro Seco | **Dry Hill** | P6 |
+| Torre Velha | **the Old Tower** | P2 p00 (legenda da capa), volta nas p11–p13; *torre alta* = *a tall tower* |
 
 ## 2. Personagens
 
@@ -94,6 +95,9 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | tim, tim! (brinde) | **clink, clink!** (*Everyone tapped their mugs together: clink, clink!*) | P1 p11; volta nas Partes 2 e 3 |
 | vaga-lumes | **glow-worms** | P1 p11; *firefly* soa americano; volta na Parte 5 |
 | banquete | **banquet** (palavra-chave); *festa* segue **feast** | P1 p11 |
+| campeonato de arco e flecha (do Xerife) | **archery contest** | P2 p00; disputa = *contest* |
+| pista(s) | **clue(s)** | P2 p00; palavra-chave PISTA = CLUE, volta na p11 |
+| praça (primeira menção numa Parte) | **the market square**, depois **the square** | P2 p00 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -139,6 +143,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p11 | BANQUETE | BANQUET | BAN • QUET |
 | P1 p11 | FLECHA | ARROW | AR • ROW |
 | P1 p11 | ARMADILHA | TRAP | TRAP |
+| P2 p00 | FLECHA | ARROW | AR • ROW |
+| P2 p00 | PISTA | CLUE | CLUE |
+| P2 p00 | CORAGEM | COURAGE | COUR • AGE |
 
 ## 5. Canções
 
