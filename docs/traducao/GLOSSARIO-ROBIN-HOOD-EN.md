@@ -40,7 +40,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Cauã | **Cauã** | P4, menestrel indígena: nome próprio fica (pronúncia *cow-AH*, anotar no elenco da narração en) |
 | Gisberto | **Gisborne** | P4–P5, nome da lenda (*Guy of Gisborne*) |
 | Dona Rosa do Prado | **Mrs Rosa Meadows** | P4–P6 (*prado* = *meadow*) |
-| Mestra Helena | **Mistress Helena** | P5–P6 |
+| Mestra Helena | **Mistress Helena** | **P3 p16**, P5–P6. A ourives: na P3 p16 *Mestra Helena, a ourives que trabalha com ouro* → **Mistress Helena the goldsmith, who makes things out of gold** (*the goldsmith* como epíteto; *a goldsmith who works with gold* recusado, tautologia). **ourives = goldsmith** (P6: *a própria ourives* → *the goldsmith herself*) |
 | Mestre Bento | **Master Bento** | |
 | Dona Nina, Dona Celeste, Dona Filó | **Mrs Nina, Mrs Celeste, Mrs Filó** | P5–P6 |
 | Seu Juca, Seu Dito | **Mr Juca, Mr Dito** | P5–P6 |
@@ -301,6 +301,14 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pousou o rascunho e a carta carimbada do Xerife na mesa de tronco / descobri o ponto frágil do Xerife no castelo / provas escritas pela mão dele | **laid the draft and the letter with the Sheriff’s seal on the tree-trunk table** / **I’ve found the Sheriff’s weak spot at the castle** / **I’ve even brought written proof, in his own hand!** | **P3 p15**; aplica o que P3 p00, p01 e p10 fixaram: *written proof, in his own hand* (nunca *evidence* nem *handwriting*), nunca *sealed letter*; *draft* (britânico para rascunho; *draught* é corrente de ar) |
 | descrição da ilustração (p15) | **Beneath the sunlit Great Oak, Mistress Marta, wearing the green shirt with her white cook’s apron, clinks mugs with Robin, Marian, Little John holding the orange wig, Master Thomas, Cricket and Clara Scarlet** | **P3 p15** |
 | cesta (palavra-chave) / amizade (palavra-chave) / bando (palavra-chave) | **BASKET** (🧺, `BAS • KET`; *each full BASKET*) / **FRIENDSHIP** (🤝, `FRIEND • SHIP`; *a wonderful feast of FRIENDSHIP*) / **BAND** (🏹, `BAND`; *the Green BAND*) | **P3 p15**; BASKET com sílabas como se falam, /ˈbɑː.skɪt/, ecoa os *baskets* da p14; FRIENDSHIP e BAND iguais à P2 p15 (mesma cena de entrada no bando). Dicionário único da Parte 3: `"CESTA": "BASKET"` (chave nova na Parte), `"AMIZADE": "FRIENDSHIP"`, `"BANDO": "BAND"` |
+| O Ponto Frágil e o Caminho das Provas (Cap. 42) / Quando a Verdade Precisa Ser Mostrada (título da p16) / selo da Lente | **The Weak Spot and the Trail of Proof** / **When the Truth Has to Be Shown** / **🔎 Letters, a Receipt and the Trail of Proof!** | **P3 p16**; *caminho* = **trail** no título e no selo; *weak spot* como na P3 p10 |
+| provas (de Lady Mariana: papéis, recibo, testemunhas) | **all this proof** (*With all this proof and every WITNESS, …*) | **P3 p16**; PROVA = PROOF na Parte 3 inteira; **evidence só nas P5–P6** (as provas na mesa). Na descrição da ilustração: *planejam juntar provas e testemunhas* → **as they plan to gather proof and witnesses** |
+| cofre (da ourives) | **strongbox** (*kept the rare arrow safe in her strongbox*) | **P3 p16**; cofre de época com fechadura; *safe* (cofre de aço moderno, e já é adjetivo na frase), *chest* (baú, P2 p03) e *coffer* recusados. Volta na P5 como palavra-chave (sugestão **STRONGBOX** `STRONG • BOX` 🔐) e na P6 (*abriu o cofre* → *opened the strongbox*) |
+| bolsinha de couro que nunca saía da cintura dela | **the little leather pouch she always wore at her waist** | **P3 p16**; **bolsinha = pouch** (bolsa medieval de cinto); *purse* (carteira moderna no britânico) e *bag* (reservado ao saco de moedas, P3 p05) recusados |
+| músico que anda de feira em feira / cantor de feira | **a singer who went from market to market with songs telling the stories of the Green Band** / **market singer** | **P3 p16** e mensagem de fim da Parte 3; *músico* vira **singer** porque a P4 fixa CANTOR (Cauã); *musician* fica para os outros músicos da P4; *minstrel* recusado; *fair* nunca (FEIRA = MARKET). Volta na P4: *Pura invenção de cantor de feira* → *a market singer’s tall tale* |
+| armou o torneio e a trapaça / carta da barreira / juiz, feirantes | **set up the contest and all the cheating** / **the letter about the barrier** / **the judge, the stallholders** | **P3 p16**; *cheating* ecoa TRAPAÇA = CHEAT (P2 p06); *the whole trick* recusado. *the letter about the barrier* como na P3 p13 |
+| recibo (palavra-chave) / testemunha (palavra-chave) / verdade (palavra-chave) | **RECEIPT** (🧾, `RE • CEIPT`; *a signed RECEIPT*) / **WITNESS** (🗣️, `WIT • NESS`; *every WITNESS, anyone who saw it all up close*) / **TRUTH** (✨, `TRUTH`; *the king will see the TRUTH*) | **P3 p16**; RECEIPT é a *tricky word* da página (*p* mudo), sem par mais simples (*note* colide com NOTICE); TRUTH igual à P1 p10. Dicas da cena iguais às palavras. Dicionário único da Parte 3: `"RECIBO": "RECEIPT"`, `"TESTEMUNHA": "WITNESS"`, `"VERDADE": "TRUTH"` |
+| mensagem de fim da Parte 3 / botão da próxima Parte | **🏹 The Green Band now have seven friends, and they’ve got the letter with the Sheriff’s seal and the receipt for the Golden Arrow safe in their hands! In the next part, a market singer will carry the story of the Green Band all across the kingdom.** / **Read Part 4: Cauã’s Song** | **P3 p16** (`en/geral.json`); coletivo no plural (P3 p00); `fim.mensagem` igual ao valor em `textos`. O português diz *Ir para a Parte 4*, mas o botão inglês segue o molde *Read Part N: …* das P1–P2; *Cauã’s Song* igual ao título curto do site (`rh4TituloCurto`) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -444,6 +452,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p15 | CESTA | BASKET | BAS • KET |
 | P3 p15 | AMIZADE | FRIENDSHIP | FRIEND • SHIP |
 | P3 p15 | BANDO | BAND | BAND |
+| P3 p16 | RECIBO | RECEIPT | RE • CEIPT |
+| P3 p16 | TESTEMUNHA | WITNESS | WIT • NESS |
+| P3 p16 | VERDADE | TRUTH | TRUTH |
 
 ## 5. Canções
 
