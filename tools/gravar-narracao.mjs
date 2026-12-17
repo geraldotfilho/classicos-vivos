@@ -60,7 +60,10 @@ import { setGlobalDispatcher, EnvHttpProxyAgent } from 'undici';
 setGlobalDispatcher(new EnvHttpProxyAgent({ headersTimeout: 20 * 60e3, bodyTimeout: 20 * 60e3 }));
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
-const API = 'https://generativelanguage.googleapis.com/v1beta';
+// GEMINI_API_BASE (opcional): manda os pedidos a um repasse em vez da API direta (ex.: uma função do Supabase do humano
+// que guarda a chave e só aceita pedidos de voz). Com ele, GEMINI_PROXY_TOKEN vai em x-proxy-token e GEMINI_PROXY_AUTH em
+// Authorization: Bearer. Sem essas variáveis, nada muda. Nenhuma delas é impressa.
+const API = (process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com/v1beta').replace(/\/+$/, '');
 const MODELO_TTS = 'gemini-3.8-flash-tts';
 // Conferência: sempre LOCAL e gratuita (Whisper, tools/transcrever.py). A API paga só produz as vozes
 // (decisão do humano, 2026-10-24). `--sem-qa` desliga a conferência.
@@ -208,7 +211,8 @@ const dolares = () => ((gasto.tts - gasto.ttsStandard) * (flex ? 0.5 : 1) + gast
 // chave principal (a do proxy do ambiente, ou GEMINI_API_KEY) acaba, ou sempre com --chave-reserva. Nunca é impressa.
 const CHAVE_RESERVA = process.env.GEMINI_API_KEY_RESERVA || process.env.GEMINI_API_KEY_ANTIGRAVITY || '';
 let usandoReserva = !!(o['chave-reserva'] && CHAVE_RESERVA);
-const cabecalhos = () => ({ 'Content-Type': 'application/json', ...(usandoReserva ? { 'x-goog-api-key': CHAVE_RESERVA } : process.env.GEMINI_API_KEY ? { 'x-goog-api-key': process.env.GEMINI_API_KEY } : {}) });
+const cabecalhosRepasse = () => ({ ...(process.env.GEMINI_PROXY_TOKEN ? { 'x-proxy-token': process.env.GEMINI_PROXY_TOKEN } : {}), ...(process.env.GEMINI_PROXY_AUTH ? { Authorization: `Bearer ${process.env.GEMINI_PROXY_AUTH}` } : {}) });
+const cabecalhos = () => ({ 'Content-Type': 'application/json', ...cabecalhosRepasse(), ...(usandoReserva ? { 'x-goog-api-key': CHAVE_RESERVA } : process.env.GEMINI_API_KEY ? { 'x-goog-api-key': process.env.GEMINI_API_KEY } : {}) });
 const espera = (ms) => new Promise(r => setTimeout(r, ms));
 
 /* POST com novas tentativas: 429 respeita o retryDelay; 5xx e falha de rede, até 4 vezes com recuo */
@@ -1048,6 +1052,12 @@ async function criarVoz() {
    fica no meio da primeira pausa depois dela. Conferência: cada trecho tem a sua palavra e nenhuma das outras.
    Item sem âncora não é salvo (fica pendente para a próxima rodada), exceto o último, que vai até o fim. */
 async function cortarPalavras(grupo, amostras) {
+    // Sem a conferência (--sem-qa, por exemplo sem o modelo do Whisper no ambiente): só grava uma palavra por pedido
+    // (--agrupar 1), e o áudio inteiro é a palavra; com mais de uma, não há como cortar sem o Whisper
+    if (o['sem-qa']) {
+        if (grupo.length === 1) return { marcas: [{ id: grupo[0].id, ini: 0, fim: amostras.length / TAXA }], avisos: [] };
+        return { marcas: [], avisos: [`grupo ${grupo[0].id}…: sem a conferência, use --agrupar 1; nada salvo`] };
+    }
     const r = await transcrever(wavDe(amostras), true);
     const tokens = r.palavras.flatMap(([w, ini, fim]) => normalizar(w).split(' ').filter(Boolean).map(t => ({ t, ini, fim })));
     const casa = (j, alvo) => {

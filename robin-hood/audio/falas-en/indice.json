@@ -1,0 +1,41 @@
+{
+  "frases": {
+    "help-robin-and-cricket-vanish-am-0e8d69": "a90075a702",
+    "read-the-cards-and-tap-them-in-t-7bed09": "2e001508c4",
+    "help-with-the-silent-rescue-look-b70c22": "c7dc133c5e",
+    "knee-your-knee-helps-you-bend-yo-f41ce4": "506cd8fa67",
+    "rose-a-rose-smells-lovely-but-it-f2b3ee": "12c9e3fee4",
+    "floor-we-walk-on-the-floor-but-y-e41340": "94717e0114",
+    "green-bc74f4": "129fb65057",
+    "horn-bd6ad7": "22b3eafa44",
+    "key-a62f22": "4205a95b7a",
+    "friend-e69867": "60759a0908",
+    "rope-039769": "794285e371",
+    "tumble-d97b68": "984d7fbc27",
+    "laugh-dea455": "c8b433bbf8",
+    "bridge-2fa198": "c9d11e50ed",
+    "hood-1006ba": "ecf63fe03a",
+    "flour-3bcfa7": "f60bc8efcf"
+  },
+  "textos": {
+    "Help Robin and Cricket vanish among the leaves! Tap the cards in the right order: GREEN, HOOD and HORN, before the guards arrive.": "help-robin-and-cricket-vanish-am-0e8d69",
+    "Read the cards and tap them in the order things happened at the stream: BRIDGE, TUMBLE, LAUGH and FRIEND. With every tap, the story takes a step forward!": "read-the-cards-and-tap-them-in-t-7bed09",
+    "Help with the silent rescue! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!": "help-with-the-silent-rescue-look-b70c22",
+    "Knee? Your knee helps you bend your leg, but it can’t open a lock! Let’s choose again!": "knee-your-knee-helps-you-bend-yo-f41ce4",
+    "Rose? A rose smells lovely, but it can’t tie up a heavy sack! Let’s try again!": "rose-a-rose-smells-lovely-but-it-f2b3ee",
+    "Floor? We walk on the floor, but you can’t bake bread with it! Let’s find the right word!": "floor-we-walk-on-the-floor-but-y-e41340",
+    "green": "green-bc74f4",
+    "horn": "horn-bd6ad7",
+    "key": "key-a62f22",
+    "friend": "friend-e69867",
+    "rope": "rope-039769",
+    "tumble": "tumble-d97b68",
+    "laugh": "laugh-dea455",
+    "bridge": "bridge-2fa198",
+    "hood": "hood-1006ba",
+    "flour": "flour-3bcfa7"
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "en-gb-tutor-11",
+  "qa": "sem"
+}
