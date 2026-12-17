@@ -1,0 +1,52 @@
+{
+  "hash": "eed2a44b38",
+  "capitulo": "🏆 Chapter 35 • The Giant at the Festival of Games",
+  "titulo": "Staff Balancing in the Square",
+  "texto": "In Nottingham’s festive square, the drum rolled: rum-tum-tum! Men and women were climbing up onto a wooden stage to play the game of {{BALANCE|BAL • ANCE|⚖️}} with a {{STAFF|STAFF|🦯}}. The first to shine was a strong, skilful blacksmith, and she beat one challenger after another while everyone clapped and clapped!\n\nIn the final, up stepped the giant in a red tunic, a wig of orange curls and a teeny-tiny hat. He puffed out his chest: “You can call me Reynold Greenleaf!” Up on the platform, the Sheriff was so dozy that he didn’t even notice the name: he was simply dazzled by how strong the giant was!\n\nClack, clonk, clack! The staffs crossed in a good clean game. When John nearly slipped, he planted his feet on the plank, did a quick acrobat’s {{SPIN|SPIN|🌀}}, caught the teeny-tiny hat in mid-air with just one hand and jumped lightly across to the other side! The blacksmith stepped off onto the grass, laughing: “What a lovely spin! You won fair and square!”\n\nThe whole square burst out laughing and exploded into clapping! The Sheriff came down, all giddy with delight: “You’re hired on the spot, Reynold Greenleaf! With you here, Robin Hood will never get anywhere near the castle!” John hid a little smile under his false moustache and strolled on in through the gate.",
+  "cartoes": {
+    "ordem": [
+      "firma",
+      "gira",
+      "salta"
+    ],
+    "itens": [
+      {
+        "id": "salta",
+        "palavra": "JUMPS",
+        "emoji": "🪵",
+        "dica": "The jump came right at the very end! Before he jumped, John did some other things. Read it again!"
+      },
+      {
+        "id": "cai",
+        "palavra": "FALLS",
+        "emoji": "🪵",
+        "dica": "Falls? Not at all! John nearly slipped, but he planted his feet and didn’t fall!"
+      },
+      {
+        "id": "firma",
+        "palavra": "PLANTS",
+        "emoji": "🪵"
+      },
+      {
+        "id": "gira",
+        "palavra": "SPINS",
+        "emoji": "🪵",
+        "dica": "Hold on! Before the spin, John had to plant his feet firmly on the plank."
+      }
+    ]
+  },
+  "textos": {
+    "Ajude João Pequeno a vencer o jogo de equilíbrio! Leia os cartões e toque nos movimentos dele na ordem da história. Cuidado: um deles João não fez!": "Help Little John win the balancing game! Read the cards and tap his moves in the order of the story. Careful: there’s one that John didn’t do!",
+    "Na praça festiva de Nortigão, João Pequeno de túnica vermelha, peruca laranja e chapeuzinho minúsculo disputa o equilíbrio com bastões contra uma ferreira habilidosa diante de uma plateia plural e do Xerife": "In Nottingham’s festive square, Little John, in a red tunic, an orange wig and a teeny-tiny hat, takes on a skilful woman blacksmith in the staff-balancing game, in front of a crowd of all sorts of people and the Sheriff",
+    "🏆 Jogo de Equilíbrio na Praça de Nortigão!": "🏆 The Balancing Game in Nottingham Square!",
+    "O que João faz primeiro?": "What does John do first?",
+    "EQUILÍBRIO": "BALANCE",
+    "BASTÃO": "STAFF",
+    "GIRO": "SPIN",
+    "bastões": "staffs",
+    "rindo": "laughing",
+    "🪵 Pés Bem Firmes na Tábua de Madeira!": "🪵 Feet Planted Firmly on the Wooden Plank!",
+    "🌀 Giro de Artista Pegando o Chapeuzinho no Ar!": "🌀 An Acrobat’s Spin, Catching the Teeny-Tiny Hat in Mid-Air!",
+    "🏆 Salto Leve, Palmas na Praça e Vitória!": "🏆 A Light Jump, Clapping in the Square, and Victory!"
+  }
+}
