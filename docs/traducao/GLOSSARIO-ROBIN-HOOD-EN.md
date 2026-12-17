@@ -208,6 +208,14 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | clareira (explicada no texto) / cervos / galhadas / animais livres | **clearing** / **deer** (plural irregular, nunca *deers*) / **antlers** / **animals that run free** | P3 p06; não acrescentar a lei da floresta (*the King’s deer*): o português diz só “animais livres” |
 | o queixo caiu até o joelho / berrou | **jaw dropped all the way down to his knees** / **roared** | P3 p06; ecoa *jaw-dropping* (P2 p05); *bellowed* evitado (*ow* lido /əʊ/ confunde com *cow*) |
 | âncoras e tocáveis da sincronia P3 p06 (`textos`) | QUEIXO **JAW** e O QUEIXO DO XERIFE CAIU **THE SHERIFF’S JAW DROPPED** (parágrafo 3, s8; apóstrofo curvo igual ao do texto) · TUUU **TOOO** e TUUU, TUUU, TUUU **TOOO, TOOO, TOOO** (parágrafo 4, s11; como a corneta da P1) · SURGIRAM **POPPED** (parágrafo 4, s12: *out popped Maid Marian…*; nunca *appeared*/*sprang out*, que perdem a âncora) | P3 p06, dicionário único da Parte 3: essas chaves não podem ter outra tradução na Parte |
+| A Conta do Banquete (Cap. 33) / O Almoço Mais Caro de Nortigão / A Conta do Banquete Volta para os Feirantes (selo) | **The Bill for the Banquet** / **The Priciest Lunch in Nottingham** / **The Banquet Money Goes Back to the Stallholders** | P3 p07; *lunch* (não *dinner*, regional); *Priciest* ecoa *the Pricey Market* (p02) |
+| conta (do restaurante, a pagar) | **BILL** (palavra-chave, 🧾) | **P3 p07**; britânico, nunca *check*. Distinta da *conta* que não fecha (cálculo) = **SUM** da P1 p02–p03 e de *daft with his sums* (P3 p04): conta a pagar = *bill*, conta de somar = *sum*. Dicionário único da Parte 3: `"CONTA": "BILL"` |
+| restaurante chique desses (piada de Robin) | **a posh restaurant like this** | **P3 p07**; anacronismo intencional do português, só em fala (Robin brincando de dono de restaurante fino); não vale para a narração. *posh*, nunca *fancy* (americano); *inn*/*tavern* apagariam a piada |
+| tremia feito gelatina / achando que ia se dar mal / ninguém encostou um dedinho | **shaking like a jelly** / **sure he was in big trouble** / **nobody laid so much as a little finger on him** | P3 p07; *jelly* britânico; *in for it* evitado (opaco aos 6–8 anos) |
+| de cara amarrada | **with a face like thunder** (alt-text: **scowling**) | P3 p07 |
+| orelhas queimavam de vergonha / caído na própria ganância | **his ears turned bright red with shame** / **his own greed had caught him out** | P3 p07; *ears burning* em inglês é “estão falando de mim” |
+| Alto lá! / bufando (largou o saco) / paf, paf, paf (chapéu na perna) | **Hold on there!** / **with a huff** / **slap, slap, slap!** | P3 p07 |
+| rindo à toa / fez a cidade inteira cair na risada | **grinning from ear to ear** / **set the whole town laughing** | P3 p07 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -324,6 +332,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p06 | CLAREIRA | CLEARING | CLEAR • ING |
 | P3 p06 | CERVO | DEER | DEER |
 | P3 p06 | CORNETA | HORN | HORN |
+| P3 p07 | SOPA | SOUP | SOUP |
+| P3 p07 | CONTA | BILL | BILL |
+| P3 p07 | JUSTO | FAIR | FAIR |
 
 ## 5. Canções
 
