@@ -146,6 +146,8 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pof, pof, pof (bater a farinha da roupa) / toc, toc, toc (passos dos guardas) | **puff, puff, puff** / **clomp, clomp, clomp** | P2 p09; *puff* ecoa o *PUFF!* da p08; não *tramp* (sentido de “vagabundo”) |
 | direito de se defender | **the right to speak up for themselves** | P2 p09; *defend* puxa briga física; tema de justiça, volta se Clara for ouvida |
 | oficina das cores / viva feito brasa | **the workshop of colours** / **as bright as a glowing ember** | P2 p01 (Cap. 13) e p09; *ember* fica: eco da p02 (o lenço de Clara) |
+| varais (da oficina de Clara) | **washing lines** | P2 p02 e p10; a p10 ecoa a p02 (os panos dançavam, agora nem se mexem): manter a mesma palavra |
+| tintim por tintim / feito pião / correr sem rumo | **down to the very last detail** / **like a spinning top** / **running round in circles** | P2 p10; pião de madeira existia na Inglaterra medieval |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -223,6 +225,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p09 | COR | COLOUR | COL • OUR |
 | P2 p09 | SEGREDO | SECRET | SE • CRET |
 | P2 p09 | TORRE | TOWER | TOW • ER |
+| P2 p10 | PORTA | DOOR | DOOR |
+| P2 p10 | SILÊNCIO | SILENCE | SI • LENCE |
+| P2 p10 | SUMIÇO | VANISHED | VAN • ISHED |
 
 ## 5. Canções
 
