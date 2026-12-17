@@ -441,10 +441,9 @@
       ]
     },
     {
-      "texto": "CORDA",
+      "texto": "CORDA DO ARCO",
       "onde": [
-        "página 5: dica ao passar o dedo na cena",
-        "página 13: dica ao passar o dedo na cena"
+        "página 5: dica ao passar o dedo na cena"
       ]
     },
     {
@@ -710,6 +709,12 @@
       "texto": "🪢 Para o resgate na Torre Velha:",
       "onde": [
         "página 13: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CORDA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
       ]
     },
     {
