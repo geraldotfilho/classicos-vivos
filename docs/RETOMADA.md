@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-17: Robin Hood em inglês — Livro 1 traduzido e publicado; próximo: Livro 2)
+# 🔁 Retomada — onde o trabalho parou (2026-12-17: Robin Hood em inglês — Livros 1 e 2 traduzidos e publicados; próximo: Livro 3)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,13 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-17 (Robin Hood em inglês: Livro 2 publicado, Claude)**:
+  - **Livro 2 (Parte 2, *The Golden Arrow*, capa + Caps. 12–26) em inglês britânico publicado**: [`robin-hood/traducoes/parte-2.en.js`](../robin-hood/traducoes/parte-2.en.js) (16 páginas, 119 textos), montado de `docs/traducao/robin-hood-en/parte-2/en/`, cada página pela equipe inteira (decisões em `.../parte-2/mural/`). `conferir:traducoes` com 0 erro e 0 aviso; `sw.js` e `offline-manager.js` regenerados; roteiro de narração em `docs/narracao/frases-robin-hood-parte-2-en.json`. Escolhas no caderno [`cadernos/robin-hood-parte-2.md`](cadernos/robin-hood-parte-2.md) §8.
+  - **Regra nova**: o dicionário `textos` é um só por Parte (a mesma chave portuguesa não pode ter duas traduções). Na P2, a dica da corda do arco virou "CORDA DO ARCO" em `robin-hood/parte-2.html` para separar STRING de ROPE. `tools/traducoes.mjs` aceita âncoras e tocáveis da sincronia traduzidas no dicionário.
+  - **`npm run build` aqui**: sem `node_modules` nesta sessão, rodaram só `exportar:frases`, `exportar:traducoes` e `build:sw` (fontes, ícones e CSS não mudaram).
+  - **Gasto: US$ 0,00** (nenhuma chamada de API).
+  - 🛑 **Próximo passo — Livro 3 (Parte 3, *The Butcher*, 17 páginas), numa tarefa nova**: ler `EQUIPE-TRADUCAO-INGLES.md` §7, o glossário, `CANCOES.md` (a Parte 3 não tem faixa gravada) e o caderno da Parte 2 §8; `npm run exportar:traducoes` e `node tools/traducao-capitulos.mjs preparar robin-hood 3 en`; página por página com a equipe. A Parte 3 tem atividades `escolha` (págs. 4 e 14), `completar` (pág. 8, a letra que falta tem de fazer sentido em inglês) e `ordem` (pág. 9, `cartoes` em inglês com os mesmos `id`). Antes de traduzir cada página, conferir se alguma chave portuguesa repete com outro sentido em outra página da mesma Parte (dicionário único). Depois: montar, conferir, `rh3Desc` em inglês em `i18n-site.js` (hoje diz "in Portuguese for now"), build e entrega na main.
 
 - **2026-12-17 (Robin Hood em inglês: equipe de tradução + Livro 1 publicado, Claude)**:
   - A pedido do humano, a tradução inglesa de *Robin Hood* é feita **por uma equipe de especialistas, capítulo a capítulo, um livro (Parte) por tarefa**, para o contexto não crescer demais. Equipe, fluxo e prompts de cada papel: [`EQUIPE-TRADUCAO-INGLES.md`](EQUIPE-TRADUCAO-INGLES.md). Nomes e termos fixos: [`traducao/GLOSSARIO-ROBIN-HOOD-EN.md`](traducao/GLOSSARIO-ROBIN-HOOD-EN.md). Inventário das canções das Partes 4–6: [`traducao/robin-hood-en/CANCOES.md`](traducao/robin-hood-en/CANCOES.md).

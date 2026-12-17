@@ -99,7 +99,7 @@ Antes de `preparar`, rode `npm run exportar:traducoes` para a fonte `docs/traduc
 ## 5. Regras técnicas (o revisor final confere todas)
 
 1. **Mesmo número de parágrafos** que o português (linha em branco entre eles). Nas páginas com `sincronia` no `pt/pagina-NN.json`, também **o mesmo número de frases em cada parágrafo**: a animação da cena dispara pela frase `pN-sK` (número da frase na página) e um desalinhamento faz a cena acontecer na frase errada. O `conferir` acusa.
-2. Âncoras `{frase, palavra}` da sincronia: a palavra (traduzida pelo dicionário `textos` da página) tem de aparecer **naquela frase** em inglês.
+2. Âncoras `{frase, palavra}` da sincronia: a palavra (traduzida pelo dicionário `textos`, que é **um só por Parte**: a mesma chave portuguesa não pode ter duas traduções na Parte inteira; ver a regra do dicionário único no glossário) tem de aparecer **naquela frase** em inglês. Uma `tocavel` (trecho que a criança toca na sincronia) também passa pelo dicionário e é procurada como palavras inteiras no parágrafo.
 3. Palavras-chave `{{WORD|SY • LLA • BLES|emoji}}`: mesma quantidade e mesma ordem do português; palavra em MAIÚSCULAS; as sílabas, juntas, formam a palavra; a mesma palavra aparece nas dicas da cena (`hotspot`) do dicionário `textos`.
 4. Diálogo com aspas curvas “ ”; fala interrompida pela narração continua com aspas (“Run!” said Robin. “Now!”).
 5. Atividades: `ordem` e `pedido` traduzem os `rotulo` dos cartões; os `id` ficam. Pegadinhas de um pedido continuam parecidas com a resposta certa **em inglês** (pela forma ou pelo som), e isso pode trocar a palavra: decisão do `@alfabetizacao-en`, registrada no mural.

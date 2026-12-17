@@ -277,3 +277,17 @@ Págs. 3, 11 e 13 (gravuras sequenciais): o controle sem som são os cartões; s
 - Se cada momento cai na palavra (sobretudo o voo da pág. 7, que agora é bem mais lento: é câmera lenta de propósito, para encher os 23,6 s; se parecer lento demais, dá para baixar o passo escondido na nuvem e subir o da subida).
 - A festa da pág. 7 agora espera a "gritaria de alegria" (o TUC fica só com o estouro e o tremor, no "silêncio de boca aberta").
 - As palavras de ação: se o sublinhado vermelho e o ▶ ficam discretos e se a criança entende que dá para tocar; tocar "cadê Robin?" sem ouvir a página monta a praça depois da farinha e só anima a procura.
+
+## 8. Traduções
+
+### Inglês (en-GB) — 2026-12-17, publicado
+
+- **Arquivo:** [`robin-hood/traducoes/parte-2.en.js`](../../robin-hood/traducoes/parte-2.en.js) (16 páginas, 119 textos), montado de [`docs/traducao/robin-hood-en/parte-2/en/`](../traducao/robin-hood-en/parte-2/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 2 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.
+- **Como foi feito:** a mesma equipe da Parte 1 ([`EQUIPE-TRADUCAO-INGLES.md`](../EQUIPE-TRADUCAO-INGLES.md)), uma página por vez, da capa ao Cap. 26: tradutor literário → alfabetização e adaptação cultural (em paralelo, só notas) → revisor literário → revisor final. Decisões de cada página em `docs/traducao/robin-hood-en/parte-2/mural/pagina-NN.md`; termos novos no [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-EN.md) com prefixo "P2".
+- **Escolhas que valem para as próximas partes:** *Clara Escarlate* = **Clara Scarlet**; *feira* = **market** (nunca *fair*, que na saga é "justo"); *Torre Velha* = **the Old Tower**; *lenço* = **scarf**; *varais* = **washing lines**; *festa* com mesa = **feast** (festa em geral = *party*); *ideia maluca* = **a daft idea**; Parte 3 = **The Butcher** (botão "Read Part 3: The Butcher").
+- **Dicionário único por Parte:** o `textos` da tradução é um só para a Parte inteira, então a mesma palavra portuguesa não pode ter duas traduções. A corda do arco (p05) e a corda da torre (p13) colidiam: a dica da cena da p05 passou a se chamar **"CORDA DO ARCO"** em `robin-hood/parte-2.html` (= STRING), e "CORDA" ficou **ROPE**. Só o rótulo da dica mudou em português.
+- **Sincronia da cena:** as âncoras e as palavras de ação tocáveis também passam pelo dicionário (FIUUU = WHOOSH, BUM = BOOM, FOI À LOUCURA = WENT WILD, CADÊ ROBIN = WHERE WAS ROBIN etc.). O `conferir` do `tools/traducoes.mjs` passou a aceitar essas chaves sem acusar "texto que o original não usa".
+- **Atividades em inglês:** p3 e p13 (pedido) com pegadinhas que se parecem com a resposta **em inglês** (CAT/CLOCK/BEAR; ROSE~ROPE, CLOCK~CLOAK, FEAST~FOREST); p7 e p11 (ordem) com `cartoes` em inglês e os mesmos `id`.
+- **Não conferido no navegador:** esta sessão não tinha navegador; a conferência foi pelo `conferir` (frases por parágrafo, âncoras, palavras-chave, dicas) e pela leitura do `parte-2.en.js`. Vale abrir a pág. 7 (voo da flecha) e a pág. 8 (fuga na festa) em English no tablet.
+
+**Pendente (depende do sim do humano ao gasto):** narração inglesa da Parte 2. O roteiro já está em `docs/narracao/frases-robin-hood-parte-2-en.json` (298 frases, 45 palavras-chave, 22 falas de atividade). Até lá o site lê em inglês com a voz do aparelho.

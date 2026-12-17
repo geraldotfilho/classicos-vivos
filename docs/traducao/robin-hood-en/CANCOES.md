@@ -18,6 +18,8 @@ Enquanto a canção inglesa não existir, a página em inglês **toca a canção
 
 **Livro 1 (Parte 1)**: não tem canção. As Partes 2 e 3 também não têm faixa gravada (só cantoria narrada na prosa, traduzida com o texto).
 
+**Livro 2 (Parte 2)**: traduzido em 2026-12-17 sem canção nem citação de verso (conferido na tradução das 16 páginas).
+
 ## Citações de versos na prosa (conferir quando a letra inglesa for aprovada)
 
 | Parte, página | Verso em português | Como ficou na prosa inglesa |
