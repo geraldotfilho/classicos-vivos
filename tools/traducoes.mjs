@@ -208,11 +208,12 @@ function conferir() {
             const dic = t.textos || {};
             const faltam = textos.filter(x => !(x in dic));
             if (faltam.length) erro(`faltam ${faltam.length} textos soltos: ${faltam.slice(0, 5).map(x => JSON.stringify(x)).join(', ')}${faltam.length > 5 ? '…' : ''}`);
-            // Palavras-âncora da sincronia (narracaoEtapas/narracaoAcoes) podem ser traduzidas pelo dicionário
+            // Palavras-âncora da sincronia (narracaoEtapas/narracaoAcoes, inclusive o `tocavel` em texto) podem ser traduzidas pelo dicionário
             // mesmo sem serem texto solto (ex.: onomatopeia FIUUU → WHOOSH, Robin Hood P2): não contam como sobra
             const ancoras = new Set(livro.paginas.flatMap(pg => {
                 const c = pg.cena || {};
-                return [...(Array.isArray(c.narracaoEtapas) ? c.narracaoEtapas : []), ...((c.narracaoAcoes || []).map(a => a.em || {}))].map(a => a && a.palavra).filter(Boolean);
+                return [...(Array.isArray(c.narracaoEtapas) ? c.narracaoEtapas : []), ...((c.narracaoAcoes || []).map(a => a.em || {}))].map(a => a && a.palavra)
+                    .concat((c.narracaoAcoes || []).map(a => typeof a.tocavel === 'string' ? a.tocavel : null)).filter(Boolean);
             }));
             const sobram = Object.keys(dic).filter(x => !textos.includes(x) && !ancoras.has(x));
             if (sobram.length) aviso(`${sobram.length} textos que o original não usa mais: ${sobram.slice(0, 3).map(x => JSON.stringify(x)).join(', ')}${sobram.length > 3 ? '…' : ''}`);
