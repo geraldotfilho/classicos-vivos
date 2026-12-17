@@ -195,6 +195,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | âncoras da sincronia P3 p04 (`textos`) | COSTELA **RIBS** (s6), balança **scales** (s7), embrulho **parcel** (s8) | P3 p04, dicionário único da Parte 3: *balança* (minúscula) = **scales**, como BALANÇA = SCALES (p03); *embrulho* = **parcel** na Parte toda |
 | versinho(s) (do açougueiro, pregão da feira) / rimou! | **(the butcher’s) rhyme(s)** / **they rhyme!** | P3 p04, atividade `escolha` (primeira em inglês) |
 | versinhos da `escolha` (ids `costela`, `assado`, `linguica`) | *Tender RIBS, and I tell no* **FIBS** (pegadinhas LIES, TALES; rima IBS) · *Here’s the ROAST, as warm as* **TOAST** (FIRE, SUNSHINE; rima OAST) · *Sausages, piping HOT, come and buy the* **LOT** (CART, STALL; rima OT) | P3 p04. Pregão de feirante britânico; a certa termina com as letras da `rima` (rima que se ouve e se vê, *synthetic phonics*), as pegadinhas fazem sentido na frase e não rimam. O motor pinta a rima na **primeira palavra em MAIÚSCULAS** da `frase`: por isso *Sausages* fica em minúsculas e a palavra-alvo é HOT (SAUSAGE não tem rima de criança). *Buy the lot* ecoa *the fair price for the lot* (p03). Dicas no padrão “… ends with the sound ibs/oast/ot. Look for the word that ends with … too!” |
+| O Negócio do Século (Cap. 31) / mercadoria baratinha / Meu rapaz | **The Bargain of the Century** / **bargains** (*any more bargains like these*) / **My dear lad** | P3 p05; *lad* como na P1 p05–p06 |
+| rebanho / ganância (explicada no texto) / quase nada | **herd** / **greed** (*which means wanting far too much, all for yourself*) / **next to nothing** | P3 p05; título *Eyes Glinting with Greed*, selo *The Sheriff Falls for His Own Greed* (*fall for* = cair no truque) |
+| fingindo cara de bobo | **pretending to be as daft as a brush** | P3 p05; nunca *simple* (dito de pessoa é capacitista) nem *silly face* (careta); ecoa *daft* da p04 |
+| mesa da cobrança | **the tax table** | P3 p05; *collecting table* não diz o que se recolhe; liga ao *unfair tax* |
+| lucro (do Xerife) | **money** (*keep all the money for himself*) | P3 p05; *profit* fora da idade |
+| saco (de moedas) / tlim, tlam (moedas no saco) | **bag (of coins)** / **jingle-jangle** | P3 p05; *saco* volta nas p06, p07, p11 (*bag*, não *sack*, que é da farinha); *jingle-jangle* ≠ *ting, ting* da balança (p04). Dicionário único: `"MOEDAS": "COINS"` |
+| bem perto da mata de Xervedo / borda da Floresta de Xervedo | **right by the woods of Sherwood** / **the edge of Sherwood Forest** | P3 p05 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -305,6 +312,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p04 | COSTELA | RIBS | RIBS |
 | P3 p04 | ASSADO | ROAST | ROAST |
 | P3 p04 | LINGUIÇA | SAUSAGE | SAUS • AGE |
+| P3 p05 | REBANHO | HERD | HERD |
+| P3 p05 | GANÂNCIA | GREED | GREED |
+| P3 p05 | MOEDAS | COINS | COINS |
 
 ## 5. Canções
 
