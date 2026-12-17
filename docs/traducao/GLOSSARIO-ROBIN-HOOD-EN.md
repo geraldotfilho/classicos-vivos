@@ -105,6 +105,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | costureiras e feirantes | **dressmakers and market women** | P2 p02 |
 | sorriso esperto (maroto) | **cheeky grin** | P2 p02 |
 | fita de medir | **tape measure** | P2 p02 |
+| feira (da praça de Nortigão) / feirante | **market** / **market woman**, **stallholder** | P2 p03; nunca *fair* (na saga *fair* é “justo”: *unfair tax*; e *fair* puxa *funfair*). Vale para p08 (*um feirante* → *a stallholder*), p10 (*vizinha feirante* → *a market woman from next door*) e **p15: palavra-chave FEIRA = MARKET** (`MAR • KET`, 🧺) |
+| viajante (das estradas) / disfarce de viajante | **traveller (of the open road)** / **the traveller’s disguise** | P2 p03 |
+| baú (de madeira) / nhééé | **(wooden) chest** / **creeeak** | P2 p03 |
+| chapéu de aba larga / manto marrom / barba de lã (fofa) | **a hat with a wide brim** (*wide hat*) / **a long brown cloak** / **a beard made of wool** (*woolly beard*, *fluffy beard*) | P2 p03; *manto* = **cloak**, como *capas* na p02 |
+| espelho de mão | **hand mirror** | P2 p03 (de metal polido na época: não é anacronismo) |
+| sumir depressa | **vanish in a hurry** | P2 p03 |
+| pegadinhas do pedido (PAPEL, MATO, BARCO) | **CAT** (~HAT), **CLOCK** (~CLOAK), **BEAR** (~BEARD) | P2 p03, `cartoes` próprio em inglês (ids `hat`, `cloak`, `beard`; pegadinhas `cat`, `clock`, `bear`); a cena conta `st.usados.size`, não depende dos ids |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -159,6 +166,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p02 | OFICINA | WORKSHOP | WORK • SHOP |
 | P2 p02 | TINTA | DYE | DYE |
 | P2 p02 | VERMELHO | RED | RED |
+| P2 p03 | CHAPÉU | HAT | HAT |
+| P2 p03 | MANTO | CLOAK | CLOAK |
+| P2 p03 | BARBA | BEARD | BEARD |
 
 ## 5. Canções
 

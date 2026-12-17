@@ -1,0 +1,29 @@
+{
+  "hash": "907a7b9476",
+  "capitulo": "🎭 Chapter 14 • A Traveller Without a Scrap of Green",
+  "titulo": "Not Even the Mirror Will Recognise Him!",
+  "texto": "In Clara’s workshop, Robin took off his green hood with the red feather and left it on the table. To get into the square without the guards spotting him, not even the tiniest green thread could show!\n\nClara opened a wooden chest, creeeak, and took out three things for a traveller of the open road. First, a {{HAT|HAT|🤠}} with a wide brim, to keep his face in shadow. Next, a long brown {{CLOAK|CLOAK|🧥}} that covered every bit of his shirt. Last of all, a {{BEARD|BEARD|🧔}} made of wool, as soft as a cloud!\n\nWhen Robin had put everything on, Cricket burst out laughing: “You don’t look a bit like the archer of Sherwood!” Marian checked Robin’s bow and told him that she, Cricket and Little John were going to the market as well, hidden among the crowd. Clara tucked a few rolls of red ribbon and a little bag of flour into a basket. “Just in case we need to vanish in a hurry!” she whispered.\n\nRobin looked at himself in a hand mirror, and his eyes went wide. Who was that traveller with the fluffy beard? He straightened his wide hat and winked at his friends. And far away, the square in Nottingham was already calling them to the contest!",
+  "cartoes": {
+    "pedidos": ["hat", "cloak", "beard"],
+    "itens": [
+      { "id": "cat", "palavra": "CAT", "emoji": "🐈", "pegadinha": "Cat? A cat says miaow, but it can’t keep Robin’s face in shadow! Let’s choose again!" },
+      { "id": "hat", "palavra": "HAT", "emoji": "🤠" },
+      { "id": "clock", "palavra": "CLOCK", "emoji": "🕰️", "pegadinha": "Clock? A clock tells the time, but it can’t hide Robin’s green shirt from the guards! Let’s try again!" },
+      { "id": "cloak", "palavra": "CLOAK", "emoji": "🧥" },
+      { "id": "bear", "palavra": "BEAR", "emoji": "🐻", "pegadinha": "Bear? A bear is big and furry, and it won’t fit on Robin’s chin! Let’s choose the right word!" },
+      { "id": "beard", "palavra": "BEARD", "emoji": "🧔" }
+    ]
+  },
+  "textos": {
+    "Ajude Clara a montar o disfarce de Robin! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!": "Help Clara put together Robin’s disguise! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!",
+    "Na oficina de Clara Escarlate, Robin Hood experimenta o disfarce de viajante com chapéu largo, manto marrom e barba de lã enquanto Clara, Mariana e Grilo ajudam": "In Clara Scarlet’s workshop, Robin Hood tries on his traveller’s disguise, with a wide hat, a brown cloak and a woolly beard, while Clara, Marian and Cricket help",
+    "🎭 Hora de Montar o Disfarce de Viajante!": "🎭 Time to Put Together the Traveller’s Disguise!",
+    "🎭 Para o disfarce de viajante:": "🎭 For the traveller’s disguise:",
+    "CHAPÉU": "HAT",
+    "MANTO": "CLOAK",
+    "BARBA": "BEARD",
+    "🤠 Chapéu Largo no Lugar! Agora falta o manto...": "🤠 The Wide Hat Is On! Now for the cloak...",
+    "🧥 Manto Marrom Vestido! Só falta a barba de lã!": "🧥 The Brown Cloak Is On! Just the woolly beard to go!",
+    "🧔 Disfarce Completo! Nem o Xerife Vai Reconhecer!": "🧔 Disguise Complete! Not Even the Sheriff Will Recognise Him!"
+  }
+}
