@@ -202,6 +202,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | lucro (do Xerife) | **money** (*keep all the money for himself*) | P3 p05; *profit* fora da idade |
 | saco (de moedas) / tlim, tlam (moedas no saco) | **bag (of coins)** / **jingle-jangle** | P3 p05; *saco* volta nas p06, p07, p11 (*bag*, não *sack*, que é da farinha); *jingle-jangle* ≠ *ting, ting* da balança (p04). Dicionário único: `"MOEDAS": "COINS"` |
 | bem perto da mata de Xervedo / borda da Floresta de Xervedo | **right by the woods of Sherwood** / **the edge of Sherwood Forest** | P3 p05 |
+| O Rebanho que Ninguém Compra (Cap. 32) / Três Sopros na Borda da Mata / Olhe ali o seu rebanho! (selo e fala) | **The Herd Nobody Can Buy** / **Three Horn Blasts at the Edge of the Woods** / **Look, there’s your herd!** | P3 p06 |
+| vermelho feito pimentão | **as red as a beetroot** | P3 p06; mesmo par de *vermelho feito tomate* (P1 p03): o pimentão também veio das Américas e é anacrônico na Inglaterra medieval |
+| bem longe (do esconderijo) / bufando de pressa / engoliu seco / sem nenhum guarda por perto | **a long, long way from** / **in a huffing, puffing hurry** / **gulped** / **without a single guard nearby** | P3 p06; *far, far away* evitado (fórmula de conto de fadas; aqui o sentido é distância); *huffing, puffing* ecoa P2 p08 |
+| clareira (explicada no texto) / cervos / galhadas / animais livres | **clearing** / **deer** (plural irregular, nunca *deers*) / **antlers** / **animals that run free** | P3 p06; não acrescentar a lei da floresta (*the King’s deer*): o português diz só “animais livres” |
+| o queixo caiu até o joelho / berrou | **jaw dropped all the way down to his knees** / **roared** | P3 p06; ecoa *jaw-dropping* (P2 p05); *bellowed* evitado (*ow* lido /əʊ/ confunde com *cow*) |
+| âncoras e tocáveis da sincronia P3 p06 (`textos`) | QUEIXO **JAW** e O QUEIXO DO XERIFE CAIU **THE SHERIFF’S JAW DROPPED** (parágrafo 3, s8; apóstrofo curvo igual ao do texto) · TUUU **TOOO** e TUUU, TUUU, TUUU **TOOO, TOOO, TOOO** (parágrafo 4, s11; como a corneta da P1) · SURGIRAM **POPPED** (parágrafo 4, s12: *out popped Maid Marian…*; nunca *appeared*/*sprang out*, que perdem a âncora) | P3 p06, dicionário único da Parte 3: essas chaves não podem ter outra tradução na Parte |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -315,6 +321,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p05 | REBANHO | HERD | HERD |
 | P3 p05 | GANÂNCIA | GREED | GREED |
 | P3 p05 | MOEDAS | COINS | COINS |
+| P3 p06 | CLAREIRA | CLEARING | CLEAR • ING |
+| P3 p06 | CERVO | DEER | DEER |
+| P3 p06 | CORNETA | HORN | HORN |
 
 ## 5. Canções
 
