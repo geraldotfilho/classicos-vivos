@@ -170,6 +170,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | compensar o tesouro real | **so the king’s treasure chest would get back what (the lost arrow) was worth** | P3 p01; sem *treasury* (abstrato para a idade) |
 | plac, plac (carimbo) / desceu marchando: tum, tum, tum | **thump, thump!** / **marched off down the hill: stomp, stomp, stomp!** | P3 p01; *stomp* (Xerife zangado) ≠ *clomp* (guardas, P2 p09) ≠ *rum-tum-tum* (tambor, P2 p04) |
 | Majestade / bolinhos de mel / cortinas de veludo / sorriso azedo | **Your Majesty** / **honey cakes** / **velvet curtains** / **sour smile** | P3 p01 |
+| Flecha do Rei (nome que o cartaz do Xerife dá à Flecha de Ouro) | **the King’s Arrow** (nome próprio, inicial maiúscula, não MAIÚSCULAS) | P3 p02 (*stealing the King’s Arrow*); volta nas p08, p12 e p13. *Flecha de Ouro* segue **the Golden Arrow** |
+| Feira Cara (título do Cap. 28) / preço (palavra-chave) / valor justo | **the Pricey Market** (*The Notice and the Pricey Market*) / **PRICE** / **a fair price** | P3 p02; *fair* aqui é “justo” (par de *unfair tax*), nunca “feira”; *o preço subiu tanto* → *the PRICE of everything had shot up so high* (eco de *prices shoot up sky-high*, capa) |
+| tinha pego (a flecha) escondido | **had sneaked off with (the arrow)** | P3 p02; *sneaked* (britânico), não *snuck* (americano) |
+| esperar prontinho (na borda da mata) / pôr o plano de pé | **be ready and waiting (at the edge of the woods)** / **get the plan going** | P3 p02; *all ready* evitado (a criança lê *already*); *put into action* evitado (*-tion*) |
+| sem um fiozinho verde / lenço vermelho curtinho (de Clara) | **with not a single green thread on them** / **a short little red scarf** | P3 p02; *thread* ecoa FIO = THREAD (P2 p11) |
+| de olho brilhando / bem cedinho | **with a twinkle in his eye** / **first thing in the morning** | P3 p02 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -271,6 +277,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p01 | MENTIRA | LIE | LIE |
 | P3 p01 | CARTAZ | NOTICE | NO • TICE |
 | P3 p01 | IMPOSTO | TAX | TAX |
+| P3 p02 | FEIRA | MARKET | MAR • KET |
+| P3 p02 | PREÇO | PRICE | PRICE |
+| P3 p02 | AVENTAL | APRON | A • PRON |
 
 ## 5. Canções
 
