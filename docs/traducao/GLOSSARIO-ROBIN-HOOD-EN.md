@@ -98,6 +98,8 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | campeonato de arco e flecha (do Xerife) | **archery contest** | P2 p00; disputa = *contest* |
 | pista(s) | **clue(s)** | P2 p00; palavra-chave PISTA = CLUE, volta na p11 |
 | praça (primeira menção numa Parte) | **the market square**, depois **the square** | P2 p00 |
+| tintureira (Clara Escarlate) / tachos de tinta / oficina | **dyer** / **big pots of dye** / **workshop** | P2 p01; não *vats* (a criança não lê) |
+| mesa de tronco (no Grande Carvalho) | **the tree-trunk table** | P2 p01 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -146,6 +148,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p00 | FLECHA | ARROW | AR • ROW |
 | P2 p00 | PISTA | CLUE | CLUE |
 | P2 p00 | CORAGEM | COURAGE | COUR • AGE |
+| P2 p01 | FLECHA | ARROW | AR • ROW |
+| P2 p01 | OURO | GOLD | GOLD |
+| P2 p01 | DISFARCE | DISGUISE | DIS • GUISE |
 
 ## 5. Canções
 
