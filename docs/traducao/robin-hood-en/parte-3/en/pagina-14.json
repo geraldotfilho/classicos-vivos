@@ -1,0 +1,72 @@
+{
+  "hash": "9eacacb171",
+  "capitulo": "🐴 Chapter 40 • Out Through the Main Gate",
+  "titulo": "In Broad Daylight!",
+  "texto": "In the castle courtyard, Little John put the orange wig, the false moustache and the teeny-tiny hat back on. He and Mistress Marta filled the kitchen cart with baskets covered in white cloths: loaves, cheeses, fruit, a golden {{CAKE|CAKE|🍰}} and pots of {{HONEY|HON • EY|🍯}} left over from the unfair taxes, and the Sheriff’s {{LETTER|LET • TER|✉️}} was tucked safely away in a pocket!\n\nAt the castle’s main gate, two guards in grey armour stepped forward and crossed their spears: “Halt! What have you got in that cart?”\n\nMistress Marta answered without batting an eyelid, as cool as a cucumber: “Sheriff’s orders! It’s food for his camp out on the road, and the new guard here is keeping me safe on the way!” John put on a very serious face, straightened his teeny-tiny hat and saluted!\n\nThe guards recognised the head cook they had known for years and years, tried hard not to giggle at the giant’s teeny-tiny hat and opened the heavy gate: creeeak! They even waved goodbye! The cart rolled straight out through the gate in broad daylight, off towards the edge of Sherwood Forest!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "bolo",
+        "frase": "What’s in the basket?",
+        "opcoes": [
+          {
+            "texto": "THERE IS A CAKE IN THE BASKET.",
+            "certa": true
+          },
+          {
+            "texto": "THERE IS A LAKE IN THE BASKET.",
+            "dica": "A lake in the basket? A lake is full of water, fish and ducks! It would splash out everywhere. Look at the very first letter: cake starts with c, and lake starts with l. Read it again!"
+          }
+        ],
+        "fala": "Yes! There’s a cake in the basket.",
+        "emoji": "🍰"
+      },
+      {
+        "id": "mel",
+        "frase": "And inside the pot?",
+        "opcoes": [
+          {
+            "texto": "THERE IS A MONKEY IN THE POT.",
+            "dica": "A monkey in the pot? A monkey is far too big and wriggly to squeeze into a little pot! Look closely: honey starts with h, and monkey starts with m and has a k hiding in the middle: mon… key. Read it again, nice and slowly!"
+          },
+          {
+            "texto": "THERE IS HONEY IN THE POT.",
+            "certa": true
+          }
+        ],
+        "fala": "Yes! There’s honey in the pot.",
+        "emoji": "🍯"
+      },
+      {
+        "id": "carta",
+        "frase": "And the Sheriff’s letter?",
+        "opcoes": [
+          {
+            "texto": "THE LETTER IS IN THE ROCKET.",
+            "dica": "In a rocket? A letter can’t zoom off to the moon! Look at the very first letter: pocket starts with p, and rocket starts with r. Read it again!"
+          },
+          {
+            "texto": "THE LETTER IS IN THE POCKET.",
+            "certa": true
+          }
+        ],
+        "fala": "Yes! The letter is in the pocket. All checked! You can open the gate!",
+        "emoji": "✉️"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.": "Help Mistress Marta and John check the cart before they reach the gate! Read the two sentences and tap the one that gets the story just right.",
+    "No portão grande de pedra do castelo, Mestra Marta guia a carroça cheia de cestos cobertos enquanto João Pequeno de peruca laranja e chapeuzinho minúsculo bate continência para dois guardas sorridentes": "At the castle’s main gate, built of stone, Mistress Marta drives the cart full of covered baskets, while Little John, in his orange wig and teeny-tiny hat, salutes two smiling guards",
+    "🐴 Saindo pela Porta da Frente em Plena Luz do Dia!": "🐴 Out Through the Main Gate in Broad Daylight!",
+    "🧺 Conferindo a carroça:": "🧺 Checking the cart:",
+    "BOLO": "CAKE",
+    "MEL": "HONEY",
+    "🍰 Bolo Dourado Ajeitado Debaixo dos Panos!": "🍰 A Golden Cake Tucked Under the Cloths!",
+    "🍯 Potes de Mel Brilhante Bem Guardados na Carroça!": "🍯 Pots of Shining Honey Safely Packed in the Cart!",
+    "✉️ Carta Carimbada no Bolso e Portão Grande Aberto!": "✉️ The Letter with the Sheriff’s Seal in a Pocket, and the Main Gate Open!",
+    "Ordens": "orders",
+    "portão": "gate"
+  }
+}
