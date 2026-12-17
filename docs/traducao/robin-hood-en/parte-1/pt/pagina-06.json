@@ -1,0 +1,152 @@
+{
+  "indice": 6,
+  "hash": "3090f45edb",
+  "capitulo": "😂 Capítulo 6 • O Banho de Risadas",
+  "titulo": "Quem Caiu no Riacho?",
+  "texto": "Toc, tac, toc! O galho de Robin e o bastão do gigante se cruzavam no ar. Os dois balançavam no tronco feito artistas de circo. Robin pulou para um lado, desviou para o outro e quase venceu. Mas a bota dele pisou num musgo molhado e escorregou!\n\nPlof! Robin levou um {{TOMBO|TOM • BO|💦}} daqueles e caiu sentado no meio do riacho. A água espirrou para todo lado e molhou até a pena vermelha do capuz! Atrás da samambaia, Grilo tapou a boca com as duas mãos. Será que ia começar uma briga feia?\n\nSó que Robin olhou para as botas cheias d'água e soltou uma {{RISADA|RI • SA • DA|😂}} gostosa. — Que banho bonito! Você venceu direitinho! O gigante abriu um sorriso do tamanho do mundo. E riu tão alto que os passarinhos voaram assustados dos galhos.\n\nDepois, estendeu a mão imensa e, com um puxão só, tirou Robin da água. Parecia que o rapaz era leve feito uma folha! — Você sabe perder com alegria, rapaz de verde! — disse o gigante, ajudando Robin a torcer a camisa. — Quem sabe rir do próprio tombo já ganhou um {{AMIGO|A • MI • GO|🤝}}!",
+  "frases": [
+    [
+      "s1: Toc, tac, toc!",
+      "s2: O galho de Robin e o bastão do gigante se cruzavam no ar.",
+      "s3: Os dois balançavam no tronco feito artistas de circo.",
+      "s4: Robin pulou para um lado, desviou para o outro e quase venceu.",
+      "s5: Mas a bota dele pisou num musgo molhado e escorregou!"
+    ],
+    [
+      "s6: Plof!",
+      "s7: Robin levou um TOMBO daqueles e caiu sentado no meio do riacho.",
+      "s8: A água espirrou para todo lado e molhou até a pena vermelha do capuz!",
+      "s9: Atrás da samambaia, Grilo tapou a boca com as duas mãos.",
+      "s10: Será que ia começar uma briga feia?"
+    ],
+    [
+      "s11: Só que Robin olhou para as botas cheias d'água e soltou uma RISADA gostosa.",
+      "s12: — Que banho bonito!",
+      "s13: Você venceu direitinho!",
+      "s14: O gigante abriu um sorriso do tamanho do mundo.",
+      "s15: E riu tão alto que os passarinhos voaram assustados dos galhos."
+    ],
+    [
+      "s16: Depois, estendeu a mão imensa e, com um puxão só, tirou Robin da água.",
+      "s17: Parecia que o rapaz era leve feito uma folha!",
+      "s18: — Você sabe perder com alegria, rapaz de verde! — disse o gigante, ajudando Robin a torcer a camisa.",
+      "s19: — Quem sabe rir do próprio tombo já ganhou um AMIGO!"
+    ]
+  ],
+  "comandoAtividade": "Leia os cartões e toque na ordem do que aconteceu no riacho: PONTE, TOMBO, RISADA e AMIGO. A cada toque, a história anda um passo!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "ponte",
+      "tombo",
+      "risada",
+      "amigo"
+    ],
+    "itens": [
+      {
+        "id": "risada",
+        "palavra": "RISADA",
+        "emoji": "💧"
+      },
+      {
+        "id": "amigo",
+        "palavra": "AMIGO",
+        "emoji": "💧"
+      },
+      {
+        "id": "ponte",
+        "palavra": "PONTE",
+        "emoji": "💧"
+      },
+      {
+        "id": "tombo",
+        "palavra": "TOMBO",
+        "emoji": "💧"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "O que aconteceu primeiro no riacho?",
+    "ordem": [
+      "ponte",
+      "tombo",
+      "risada",
+      "amigo"
+    ],
+    "itens": [
+      {
+        "id": "risada",
+        "palavra": "RISADA",
+        "emoji": "💧"
+      },
+      {
+        "id": "amigo",
+        "palavra": "AMIGO",
+        "emoji": "💧"
+      },
+      {
+        "id": "ponte",
+        "palavra": "PONTE",
+        "emoji": "💧"
+      },
+      {
+        "id": "tombo",
+        "palavra": "TOMBO",
+        "emoji": "💧"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Leia os cartões e toque na ordem do que aconteceu no riacho: PONTE, TOMBO, RISADA e AMIGO. A cada toque, a história anda um passo!",
+      "onde": [
+        "página 6: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Robin Hood sentado dentro da água rasa do riacho rindo muito, enquanto o gigante estende a mão sorrindo da ponte e Grilo (de roupa verde) espia alegre da margem",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "😂 Um Banho que Virou Amizade",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "O que aconteceu primeiro no riacho?",
+      "onde": [
+        "página 6: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "TOMBO",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RISADA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "AMIGO",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      "p6-s5",
+      "p6-s6",
+      "p6-s11",
+      "p6-s16"
+    ]
+  }
+}

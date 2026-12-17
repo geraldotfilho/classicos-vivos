@@ -1,0 +1,69 @@
+{
+  "indice": 7,
+  "hash": "e206fe5423",
+  "capitulo": "🤝 Capítulo 7 • O Gigante Chamado Pequeno",
+  "titulo": "Um Apelido ao Contrário",
+  "texto": "Robin sentou na margem e esvaziou as botas: saiu um riachinho de cada uma! O gigante contou que se chamava João. Ele era lenhador e ferreiro, com uma {{FORÇA|FOR • ÇA|💪}} de urso. Mas os guardas do Xerife cobraram um imposto impossível e levaram as ferramentas dele. Por isso, João fugiu para a floresta.\n\nGrilo saiu de trás da samambaia, com os olhos brilhando de lágrimas. — Com meu pai foi igualzinho! O Xerife levou a farinha da vila e prendeu Mestre Tomé, sem prova nenhuma! João fechou a cara e bateu o bastão no chão: toc! — Esse Xerife passou de todos os limites!\n\nGrilo esticou o pescoço para olhar o gigante lá em cima. Depois deu um tapinha no joelho dele, rindo: — Um amigo tão grandão merece um {{APELIDO|A • PE • LI • DO|😄}} ao contrário. De hoje em diante, você é o João Pequeno! O gigante soltou uma gargalhada que sacudiu as folhas.\n\nRobin pôs a mão no ombro largo de João. — Vamos para o Grande Carvalho pensar num jeito de soltar Mestre Tomé. Vem com a gente? João Pequeno ergueu o bastão: — Vou! Juntos, vamos formar um {{BANDO|BAN • DO|🏹}} que o Xerife nunca viu! E os três atravessaram a ponte juntos.",
+  "frases": [
+    [
+      "s1: Robin sentou na margem e esvaziou as botas: saiu um riachinho de cada uma!",
+      "s2: O gigante contou que se chamava João.",
+      "s3: Ele era lenhador e ferreiro, com uma FORÇA de urso.",
+      "s4: Mas os guardas do Xerife cobraram um imposto impossível e levaram as ferramentas dele.",
+      "s5: Por isso, João fugiu para a floresta."
+    ],
+    [
+      "s6: Grilo saiu de trás da samambaia, com os olhos brilhando de lágrimas.",
+      "s7: — Com meu pai foi igualzinho!",
+      "s8: O Xerife levou a farinha da vila e prendeu Mestre Tomé, sem prova nenhuma!",
+      "s9: João fechou a cara e bateu o bastão no chão: toc!",
+      "s10: — Esse Xerife passou de todos os limites!"
+    ],
+    [
+      "s11: Grilo esticou o pescoço para olhar o gigante lá em cima.",
+      "s12: Depois deu um tapinha no joelho dele, rindo: — Um amigo tão grandão merece um APELIDO ao contrário.",
+      "s13: De hoje em diante, você é o João Pequeno!",
+      "s14: O gigante soltou uma gargalhada que sacudiu as folhas."
+    ],
+    [
+      "s15: Robin pôs a mão no ombro largo de João.",
+      "s16: — Vamos para o Grande Carvalho pensar num jeito de soltar Mestre Tomé.",
+      "s17: Vem com a gente?",
+      "s18: João Pequeno ergueu o bastão: — Vou!",
+      "s19: Juntos, vamos formar um BANDO que o Xerife nunca viu!",
+      "s20: E os três atravessaram a ponte juntos."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na margem do Riacho Fundo, João Pequeno conversa com Robin Hood e Grilo (ambos de roupa verde) e ergue o bastão decidindo entrar para o bando",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🤝 O Nascimento de João Pequeno",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FORÇA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "APELIDO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

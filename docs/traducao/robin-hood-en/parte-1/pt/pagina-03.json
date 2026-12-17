@@ -1,0 +1,68 @@
+{
+  "indice": 3,
+  "hash": "816b771bc0",
+  "capitulo": "⚖️ Capítulo 3 • Quem Desafia o Xerife?",
+  "titulo": "Uma Mentira sem Prova Nenhuma",
+  "texto": "Mestre Tomé apontou para o moinho e disse com voz mansa: — Só tenho três sacos. Se eu entregar dois, sobra um só para o Grilo comer o mês inteiro. O Xerife franziu a testa e bateu o pé na terra: — Lei do rei não aceita choro! Pague logo!\n\nCheio de {{CORAGEM|CO • RA • GEM|💪}}, Robin falou alto, para a vila ouvir: — Essa {{CONTA|CON • TA|🧮}} não é justa, Xerife! Tirar dois sacos de cinquenta não faz falta. Mas tirar dois de três deixa uma criança com fome! Os vizinhos cochicharam: — É verdade! E o Xerife ficou vermelho feito tomate.\n\nFurioso, o Xerife inventou uma mentira na hora: — Vocês estão escondendo farinha no porão! Mestre Tomé abriu os braços: — Pode entrar e procurar! Não escondi nada! Mas o Xerife gritou mais alto: — Eu sou o Xerife de Nortigão! Não preciso de {{PROVA|PRO • VA|🔎}} nenhuma! Guardas, prendam o moleiro e esse rapaz atrevido!\n\nOs guardas agarraram Mestre Tomé e levaram a farinha dos vizinhos pobres. Mesmo preso, o moleiro se pôs na frente e gritou: — Corram para a floresta, meninos! Com o coração aos pulos, Robin segurou a mão de Grilo. Pulou a cerca e mergulhou com ele no verde das árvores.",
+  "frases": [
+    [
+      "s1: Mestre Tomé apontou para o moinho e disse com voz mansa: — Só tenho três sacos.",
+      "s2: Se eu entregar dois, sobra um só para o Grilo comer o mês inteiro.",
+      "s3: O Xerife franziu a testa e bateu o pé na terra: — Lei do rei não aceita choro!",
+      "s4: Pague logo!"
+    ],
+    [
+      "s5: Cheio de CORAGEM, Robin falou alto, para a vila ouvir: — Essa CONTA não é justa, Xerife!",
+      "s6: Tirar dois sacos de cinquenta não faz falta.",
+      "s7: Mas tirar dois de três deixa uma criança com fome!",
+      "s8: Os vizinhos cochicharam: — É verdade!",
+      "s9: E o Xerife ficou vermelho feito tomate."
+    ],
+    [
+      "s10: Furioso, o Xerife inventou uma mentira na hora: — Vocês estão escondendo farinha no porão!",
+      "s11: Mestre Tomé abriu os braços: — Pode entrar e procurar!",
+      "s12: Não escondi nada!",
+      "s13: Mas o Xerife gritou mais alto: — Eu sou o Xerife de Nortigão!",
+      "s14: Não preciso de PROVA nenhuma!",
+      "s15: Guardas, prendam o moleiro e esse rapaz atrevido!"
+    ],
+    [
+      "s16: Os guardas agarraram Mestre Tomé e levaram a farinha dos vizinhos pobres.",
+      "s17: Mesmo preso, o moleiro se pôs na frente e gritou: — Corram para a floresta, meninos!",
+      "s18: Com o coração aos pulos, Robin segurou a mão de Grilo.",
+      "s19: Pulou a cerca e mergulhou com ele no verde das árvores."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Diante do moinho, Robin e Mestre Tomé argumentam com o Xerife furioso; os guardas prendem Mestre Tomé enquanto Robin e Grilo fogem para a floresta",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "⚖️ Um Desafio Corajoso e uma Prisão sem Provas",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CORAGEM",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CONTA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PROVA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

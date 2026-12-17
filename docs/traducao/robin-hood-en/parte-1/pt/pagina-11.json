@@ -1,0 +1,68 @@
+{
+  "indice": 11,
+  "hash": "7a93b9eae0",
+  "capitulo": "🍞 Capítulo 11 • Pão Quentinho e uma Nova Armadilha",
+  "titulo": "Ouro que Esconde o Perigo",
+  "texto": "Naquela noite, o Grande Carvalho se encheu de lanternas, penduradas nos galhos feito vaga-lumes. Livre e feliz, Mestre Tomé preparou um {{BANQUETE|BAN • QUE • TE|🍞}}: pão quentinho do forno de barro, maçãs doces e queijo. O cheiro de pão chegava até as estrelas. E Grilo não largava o abraço do pai por nada!\n\nRobin ergueu a caneca, e os amigos ergueram as deles. — Enquanto o rei não olhar para o povo, e o Xerife cobrar o que não é justo, nós vamos estar aqui! Somos o Bando Verde do Grande Carvalho! Todos bateram as canecas: tim, tim!\n\nNisso, Lady Mariana chegou correndo de Nortigão, com um cartaz na mão. O Xerife tinha pregado aquele papel na praça. Ele anunciava um campeonato de arco e flecha. E o prêmio era uma {{FLECHA|FLE • CHA|🏹}} inteirinha de ouro!\n\n— É uma {{ARMADILHA|AR • MA • DI • LHA|🕸️}}! — avisou Mariana. — O Xerife sabe que ninguém atira como Robin. A praça vai estar cheia de guardas, esperando a roupa verde aparecer! Robin olhou a flecha desenhada no papel. Com aquele ouro, dava para comprar comida e cobertores para a vila inteira. Ele piscou para os amigos: — Nós vamos ao campeonato. Mas do jeito mais esperto do mundo!",
+  "frases": [
+    [
+      "s1: Naquela noite, o Grande Carvalho se encheu de lanternas, penduradas nos galhos feito vaga-lumes.",
+      "s2: Livre e feliz, Mestre Tomé preparou um BANQUETE: pão quentinho do forno de barro, maçãs doces e queijo.",
+      "s3: O cheiro de pão chegava até as estrelas.",
+      "s4: E Grilo não largava o abraço do pai por nada!"
+    ],
+    [
+      "s5: Robin ergueu a caneca, e os amigos ergueram as deles.",
+      "s6: — Enquanto o rei não olhar para o povo, e o Xerife cobrar o que não é justo, nós vamos estar aqui!",
+      "s7: Somos o Bando Verde do Grande Carvalho!",
+      "s8: Todos bateram as canecas: tim, tim!"
+    ],
+    [
+      "s9: Nisso, Lady Mariana chegou correndo de Nortigão, com um cartaz na mão.",
+      "s10: O Xerife tinha pregado aquele papel na praça.",
+      "s11: Ele anunciava um campeonato de arco e flecha.",
+      "s12: E o prêmio era uma FLECHA inteirinha de ouro!"
+    ],
+    [
+      "s13: — É uma ARMADILHA! — avisou Mariana.",
+      "s14: — O Xerife sabe que ninguém atira como Robin.",
+      "s15: A praça vai estar cheia de guardas, esperando a roupa verde aparecer!",
+      "s16: Robin olhou a flecha desenhada no papel.",
+      "s17: Com aquele ouro, dava para comprar comida e cobertores para a vila inteira.",
+      "s18: Ele piscou para os amigos: — Nós vamos ao campeonato.",
+      "s19: Mas do jeito mais esperto do mundo!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho iluminado por lanternas, Mestre Tomé abraça Grilo diante do banquete de pães enquanto Lady Mariana mostra a Robin e João Pequeno o cartaz da Flecha de Ouro",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍞 Festa no Grande Carvalho e o Cartaz da Flecha de Ouro",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "BANQUETE",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FLECHA",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ARMADILHA",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "indice": 2,
+  "hash": "7aa95b23c2",
+  "capitulo": "🌾 Capítulo 2 • O Moinho de Mestre Tomé",
+  "titulo": "Três Sacos e uma Conta que Não Fecha",
+  "texto": "Pertinho da Floresta de Xervedo ficava a Vila do Moinho. Lá, toda manhã começava com uma música: chuá, chuá, chuá. Era a roda d'água do {{MOINHO|MO • I • NHO|⚙️}} girando para amassar o trigo.\n\nQuem cuidava de tudo era Mestre Tomé, o {{MOLEIRO|MO • LEI • RO|🌾}}. Ele transformava o trigo dourado em {{FARINHA|FA • RI • NHA|🍞}} branquinha, macia como talco. O filho dele, Grilo, vivia com uma nuvenzinha branca na ponta do nariz. E sempre aparecia o vizinho Robin Hood, rapaz de riso fácil e flecha certeira.\n\nDe repente, o Xerife chegou à estrada com o papel do rei. — Dois sacos de farinha por família! — gritou. Logo passou a carroça do barão, o homem mais rico da região, carregadinha com cinquenta sacos. Ele riu, jogou dois para os guardas e seguiu assobiando. Para ele, era só uma migalha.\n\nEntão os guardas pararam na porta de Mestre Tomé. Tudo ficou em silêncio, e até a roda parecia girar mais devagar. Lá dentro havia só três sacos para a família comer o mês inteiro! Grilo apertou a mão do pai, e Robin ficou firme ao lado deles. Mestre Tomé limpou as mãos no avental e deu um passo à frente. Ia mostrar que aquela conta não fechava.",
+  "frases": [
+    [
+      "s1: Pertinho da Floresta de Xervedo ficava a Vila do Moinho.",
+      "s2: Lá, toda manhã começava com uma música: chuá, chuá, chuá.",
+      "s3: Era a roda d'água do MOINHO girando para amassar o trigo."
+    ],
+    [
+      "s4: Quem cuidava de tudo era Mestre Tomé, o MOLEIRO.",
+      "s5: Ele transformava o trigo dourado em FARINHA branquinha, macia como talco.",
+      "s6: O filho dele, Grilo, vivia com uma nuvenzinha branca na ponta do nariz.",
+      "s7: E sempre aparecia o vizinho Robin Hood, rapaz de riso fácil e flecha certeira."
+    ],
+    [
+      "s8: De repente, o Xerife chegou à estrada com o papel do rei.",
+      "s9: — Dois sacos de farinha por família! — gritou.",
+      "s10: Logo passou a carroça do barão, o homem mais rico da região, carregadinha com cinquenta sacos.",
+      "s11: Ele riu, jogou dois para os guardas e seguiu assobiando.",
+      "s12: Para ele, era só uma migalha."
+    ],
+    [
+      "s13: Então os guardas pararam na porta de Mestre Tomé.",
+      "s14: Tudo ficou em silêncio, e até a roda parecia girar mais devagar.",
+      "s15: Lá dentro havia só três sacos para a família comer o mês inteiro!",
+      "s16: Grilo apertou a mão do pai, e Robin ficou firme ao lado deles.",
+      "s17: Mestre Tomé limpou as mãos no avental e deu um passo à frente.",
+      "s18: Ia mostrar que aquela conta não fechava."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na estrada do moinho d'água, o barão passa em carroça com cinquenta sacos enquanto os guardas do Xerife param diante da porta do moleiro Mestre Tomé, Grilo e Robin",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 Cinquenta Sacos do Barão e Só Três no Moinho",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "MOINHO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MOLEIRO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FARINHA",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena",
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Canções de *Robin Hood* em inglês — inventário e situação
+
+O Lyria não refaz a mesma música: cada canção em inglês será **uma música nova**, com **letra inglesa adaptada** (mesmo sentido, imagens e lições; rima e métrica cantáveis em inglês), não traduzida palavra por palavra. Quem escreve: `@letrista-en` (ver [`../../EQUIPE-TRADUCAO-INGLES.md`](../../EQUIPE-TRADUCAO-INGLES.md) §4). As letras vão para o humano aprovar num Claude Doc; **nada é gerado no Lyria sem a aprovação da letra e a autorização do gasto**.
+
+Enquanto a canção inglesa não existir, a página em inglês **toca a canção em português com a letra em português** no acompanhamento (o controlador da página não passa pelo dicionário de traduções). Isso é o esperado até a gravação.
+
+| Canção (português) | Onde entra | Arquivos atuais | Letra en | Ficha musical en | Gravação en |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| *A Canção do Bando Verde* | P4, Cap. 45 (pág. 3) | `audio/cancoes/bonus-1-bando-verde.*` | ⬜ (tarefa do Livro 4) | ⬜ | ⬜ |
+| *A Flecha de Ouro* | P4, Cap. 52 (pág. 10) | `bonus-2-flecha-ouro.*` | ⬜ | ⬜ | ⬜ |
+| *A Flecha de Ouro* (Rainha Leonor, a capela) | P4, Cap. 53 (pág. 11) | `bonus-2-rainha.*` | ⬜ | ⬜ | ⬜ |
+| trecho da censura (Cap. 54) | P4, pág. 12 | `bonus-2-censura.mp3` | ⬜ | ⬜ | ⬜ |
+| *Esperançar*, Parte 1 | P4, Cap. 59 (pág. 17) | `esperancar-master.*`, `esperancar-p4.*` | ⬜ | ⬜ | ⬜ |
+| *O Blues da Gaita* | P5, Cap. 66 (pág. 7) | `bonus-3-blues-gaita.*` | ⬜ | ⬜ | ⬜ |
+| *Esperançar*, Parte 2 | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | ⬜ | ⬜ | ⬜ |
+| *Quem Divide, Multiplica* (instrumental) | P6, Cap. 85 (pág. 14) | `quem-divide-p14.mp3` | — (sem letra; pode reaproveitar o instrumental) | ⬜ | ⬜ |
+| *Quem Divide, Multiplica* (com voz) | P6, Cap. 86 (pág. 15) | `quem-divide-p15.mp3` | ⬜ | ⬜ | ⬜ |
+
+**Livro 1 (Parte 1)**: não tem canção. As Partes 2 e 3 também não têm faixa gravada (só cantoria narrada na prosa, traduzida com o texto).
+
+## Citações de versos na prosa (conferir quando a letra inglesa for aprovada)
+
+| Parte, página | Verso em português | Como ficou na prosa inglesa |
+| :--- | :--- | :--- |
+| *(preencher a partir da P4)* | | |

@@ -1,0 +1,89 @@
+# Glossário comum — *Robin Hood* em inglês (en-GB)
+
+Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de *Robin Hood* (um livro/Parte por tarefa). Equipe e fluxo em [`../EQUIPE-TRADUCAO-INGLES.md`](../EQUIPE-TRADUCAO-INGLES.md).
+
+**Regras de uso**
+- Toda tarefa **lê este arquivo antes** do primeiro capítulo e **acrescenta** aqui o que decidir de novo (nome, termo recorrente, palavra-chave). Não troque uma escolha já usada numa Parte publicada sem refazer as Partes anteriores na mesma entrega.
+- Variante: **inglês britânico** (ver o porquê em `EQUIPE-TRADUCAO-INGLES.md` §2). Ortografia: *colour, grey, neighbour, favourite, Mum, travelling*; títulos sem ponto: *Mr, Mrs* (o segmentador de frases cortaria no ponto). Apóstrofo curvo (’) nas contrações e no possessivo (*It’s, That’s, Robin’s*), como no *Dom Quixote* em inglês.
+- Princípio dos nomes: **apelido com significado é traduzido** (como *Little John*), **nome próprio fica** (Marta, Cauã, Nina), **lugares e figuras da lenda inglesa voltam ao nome inglês** (Sherwood, Nottingham, Gisborne), porque a criança inglesa conhece a lenda por eles.
+
+## 1. Lugares
+
+| Português | Inglês | Nota |
+| :--- | :--- | :--- |
+| Floresta de Xervedo / Xervedo | **Sherwood Forest** / Sherwood | nome da lenda |
+| Nortigão (colina, palácio) | **Nottingham** (Nottingham Hill, the palace of Nottingham) | o português diz *palácio*: manter *palace* |
+| Vila do Moinho | **Mill Village** | simples, como no português |
+| Vila do Rio | **River Village** | P5–P6 |
+| Riacho Fundo | **Deep Stream** | palavra-chave RIACHO = STREAM |
+| Grande Carvalho | **the Great Oak** | esconderijo do bando |
+| Morro Seco | **Dry Hill** | P6 |
+
+## 2. Personagens
+
+| Português | Inglês | Nota |
+| :--- | :--- | :--- |
+| Robin Hood | **Robin Hood** / Robin | |
+| Lady Mariana / Mariana | **Maid Marian** / **Marian** | nome da lenda; o site já usa |
+| Grilo | **Cricket** | apelido com significado (grilo = *cricket*); menino de ~11–12 anos, filho do moleiro (o *Much* da lenda). Decisão da adaptação cultural, 2026-12-17: *Grilo* não diz nada a uma criança inglesa e o TTS lê mal |
+| Mestre Tomé | **Master Thomas** | o moleiro; o site já usa |
+| João Pequeno | **Little John** | |
+| Xerife de Nortigão / o Xerife | **the Sheriff of Nottingham** / **the Sheriff** | |
+| Rei Ricardo | **King Richard** | |
+| Rainha Leonor | **Queen Eleanor** | |
+| o Barão | **the Baron** | |
+| os guardas | **the guards** | |
+| Clara Escarlate | **Clara Scarlet** | P2 |
+| Reinaldo da Folha | **Reynold Greenleaf** | P3, nome da lenda |
+| Mestra Marta | **Mistress Marta** | P3, a cozinheira; o site já usa |
+| Cauã | **Cauã** | P4, menestrel indígena: nome próprio fica (pronúncia *cow-AH*, anotar no elenco da narração en) |
+| Gisberto | **Gisborne** | P4–P5, nome da lenda (*Guy of Gisborne*) |
+| Dona Rosa do Prado | **Mrs Rosa Meadows** | P4–P6 (*prado* = *meadow*) |
+| Mestra Helena | **Mistress Helena** | P5–P6 |
+| Mestre Bento | **Master Bento** | |
+| Dona Nina, Dona Celeste, Dona Filó | **Mrs Nina, Mrs Celeste, Mrs Filó** | P5–P6 |
+| Seu Juca, Seu Dito | **Mr Juca, Mr Dito** | P5–P6 |
+| Bastião | **Bastian** | P5–P6 (o *-ão* final o TTS inglês não lê) |
+| Davi, Tonho, Lu, Tainá | **Davi, Tonho, Lu, Tainá** | P5–P6 |
+
+> **Pendente para as próximas tarefas** (decidir e registrar aqui quando aparecer): demais figurantes das Partes 2–6.
+
+## 3. Termos recorrentes
+
+| Português | Inglês | Nota |
+| :--- | :--- | :--- |
+| Bando Verde | **the Green Band** | o site já usa |
+| Bando do Grande Carvalho (selo da capa) | **the Band of the Great Oak** | P1 |
+| cobrança injusta (do Xerife) | **unfair tax** | P1 capa |
+| moleza | **easy-peasy** | registro infantil britânico |
+| Flecha de Ouro | **the Golden Arrow** | |
+| imposto | **tax** | explicar como no português: *the share each family hands over to whoever rules* |
+| moleiro | **miller** | |
+| moinho (d'água) | **(water)mill** | |
+| farinha | **flour** | |
+| saco de farinha | **sack of flour** | |
+| corneta (três sopros: *tuuu, tuuu, tuuu*) | **horn** (*toot, toot, toot* → usamos **“tooo, tooo, tooo”**) | sinal do bando: *Come and help me!* |
+| roupas verdes / verde da floresta | **green clothes / forest green** | |
+| capuz | **hood** | rima de nome com *Robin Hood*: a criança gosta |
+| cadeia / cela | **jail** / **cell** | britânico aceita *jail* (mais decodificável que *gaol*) |
+| prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
+| devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
+| Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
+| *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
+
+## 4. Palavras-chave (`{{WORD|SYL • LA • BLES|emoji}}`)
+
+Mesmo número de palavras-chave por página que o português; mesma palavra em MAIÚSCULAS na dica da cena (`hotspot`) e no texto. Sílabas como se falam (divisão oral do dicionário, adaptada para a criança), separadas por ` • `; palavra de uma sílaba fica inteira (`{{KEY|KEY|🗝️}}`).
+
+| Parte | Português | Inglês | Sílabas |
+| :--- | :--- | :--- | :--- |
+| P1 p00 | FLORESTA | FOREST | FOR • EST |
+| P1 p00 | AMIGOS | FRIENDS | FRIENDS |
+| P1 p00 | JUSTIÇA | JUSTICE | JUS • TICE |
+| P1 p01 | PALÁCIO | PALACE | PAL • ACE |
+| P1 p01 | FESTA | FEAST | FEAST |
+| P1 p01 | IMPOSTO | TAX | TAX |
+
+## 5. Canções
+
+Lista e situação em [`robin-hood-en/CANCOES.md`](robin-hood-en/CANCOES.md). Versos citados na prosa (*"esperançar, esperançar…"*, *"devolver não é roubar!"*, *"Flecha de Ouro do rei…"*) usam **exatamente** a letra inglesa aprovada pelo humano; enquanto ela não existir, a tarefa daquela Parte escreve a citação com o `@letrista-en` e marca em `CANCOES.md` para conferir depois.

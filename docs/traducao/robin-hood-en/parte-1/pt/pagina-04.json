@@ -1,0 +1,141 @@
+{
+  "indice": 4,
+  "hash": "c34e49c4ad",
+  "capitulo": "🍃 Capítulo 4 • A Mentora da Mata",
+  "titulo": "Como Sumir no Meio das Folhas",
+  "texto": "Robin e Grilo se esconderam atrás de um tronco, na beira da floresta. Ufa, tinham deixado os guardas para trás! Só que a camisa clara de Robin e o avental de Grilo brilhavam no mato feito lanterna!\n\nDe repente, um galho balançou sem barulho. Dele desceu Lady Mariana, de tranças compridas, olhos vivos e arco nas costas. Ela era amiga de Robin e conhecia cada trilha de Xervedo. — Com essas roupas claras, os guardas acham vocês num instante! — cochichou, abrindo um embrulho.\n\nLá dentro havia roupas tingidas de {{VERDE|VER • DE|🍃}}, um {{CAPUZ|CA • PUZ|🧢}} com pena vermelha e uma {{CORNETA|COR • NE • TA|📯}} dourada. — Quem veste a cor da floresta vira parte dela! — ensinou Mariana. — A mata é grande, e é fácil se perder. Se alguém estiver em perigo, sopre três vezes: tuuu, tuuu, tuuu! Quer dizer: venham me ajudar!\n\nRapidinho, os dois se vestiram de verde, e Grilo escondeu o avental na mochila. Os guardas voltaram pela trilha, devagar, cutucando as moitas com as lanças. Robin e Grilo ficaram parados feito estátuas. Os guardas olharam bem e só viram folhas! Mariana apontou o caminho: o Grande Carvalho, depois do Riacho Fundo. Lá estariam seguros para pensar em como ajudar Mestre Tomé.",
+  "frases": [
+    [
+      "s1: Robin e Grilo se esconderam atrás de um tronco, na beira da floresta.",
+      "s2: Ufa, tinham deixado os guardas para trás!",
+      "s3: Só que a camisa clara de Robin e o avental de Grilo brilhavam no mato feito lanterna!"
+    ],
+    [
+      "s4: De repente, um galho balançou sem barulho.",
+      "s5: Dele desceu Lady Mariana, de tranças compridas, olhos vivos e arco nas costas.",
+      "s6: Ela era amiga de Robin e conhecia cada trilha de Xervedo.",
+      "s7: — Com essas roupas claras, os guardas acham vocês num instante! — cochichou, abrindo um embrulho."
+    ],
+    [
+      "s8: Lá dentro havia roupas tingidas de VERDE, um CAPUZ com pena vermelha e uma CORNETA dourada.",
+      "s9: — Quem veste a cor da floresta vira parte dela! — ensinou Mariana.",
+      "s10: — A mata é grande, e é fácil se perder.",
+      "s11: Se alguém estiver em perigo, sopre três vezes: tuuu, tuuu, tuuu!",
+      "s12: Quer dizer: venham me ajudar!"
+    ],
+    [
+      "s13: Rapidinho, os dois se vestiram de verde, e Grilo escondeu o avental na mochila.",
+      "s14: Os guardas voltaram pela trilha, devagar, cutucando as moitas com as lanças.",
+      "s15: Robin e Grilo ficaram parados feito estátuas.",
+      "s16: Os guardas olharam bem e só viram folhas!",
+      "s17: Mariana apontou o caminho: o Grande Carvalho, depois do Riacho Fundo.",
+      "s18: Lá estariam seguros para pensar em como ajudar Mestre Tomé."
+    ]
+  ],
+  "comandoAtividade": "Ajude Robin e Grilo a sumir no meio das folhas! Toque nos cartões na ordem certa: VERDE, CAPUZ e CORNETA, antes que os guardas cheguem.",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "verde",
+      "capuz",
+      "corneta"
+    ],
+    "itens": [
+      {
+        "id": "corneta",
+        "palavra": "CORNETA",
+        "emoji": "🍃"
+      },
+      {
+        "id": "verde",
+        "palavra": "VERDE",
+        "emoji": "🍃"
+      },
+      {
+        "id": "capuz",
+        "palavra": "CAPUZ",
+        "emoji": "🍃"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "O que Mariana entregou para o grupo?",
+    "ordem": [
+      "verde",
+      "capuz",
+      "corneta"
+    ],
+    "itens": [
+      {
+        "id": "corneta",
+        "palavra": "CORNETA",
+        "emoji": "🍃"
+      },
+      {
+        "id": "verde",
+        "palavra": "VERDE",
+        "emoji": "🍃"
+      },
+      {
+        "id": "capuz",
+        "palavra": "CAPUZ",
+        "emoji": "🍃"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Robin e Grilo a sumir no meio das folhas! Toque nos cartões na ordem certa: VERDE, CAPUZ e CORNETA, antes que os guardas cheguem.",
+      "onde": [
+        "página 4: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na borda da Floresta de Xervedo, Lady Mariana entrega roupas verde-folha, um capuz com pena vermelha e uma corneta dourada a Robin e Grilo",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍃 As Roupas Verdes e a Corneta de Três Sopros",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "O que Mariana entregou para o grupo?",
+      "onde": [
+        "página 4: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "VERDE",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAPUZ",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CORNETA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p4-s8",
+        "palavra": "VERDE"
+      },
+      "p4-s10",
+      "p4-s14"
+    ]
+  }
+}

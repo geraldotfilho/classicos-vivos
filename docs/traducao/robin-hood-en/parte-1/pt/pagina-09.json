@@ -1,0 +1,176 @@
+{
+  "indice": 9,
+  "hash": "19cdc0c911",
+  "capitulo": "🗝️ Capítulo 9 • A Janela Alta e a Chave",
+  "titulo": "Silêncio na Cadeia",
+  "texto": "No fim da tarde, o céu ficou cor de laranja. Em silêncio, o bando verde chegou perto da {{CADEIA|CA • DEI • A|🔒}} de pedra. Na frente do portão, Lady Mariana deixou cair, de propósito, uma cesta de maçãs. Os guardas correram atrás das maçãs, ladeira abaixo. O muro dos fundos ficou livre!\n\nJoão Pequeno encostou no muro e ergueu Grilo nos ombros, como se ele não pesasse nada. O menino alcançou a janelinha alta e escorregou para dentro. Não fez nem cri-cri! Atrás das grades, lá estava o pai. — Psiu, pai! Vim tirar o senhor daqui!\n\nNum prego da parede estava pendurada a {{CHAVE|CHA • VE|🗝️}} de ferro. Grilo ficou na ponta dos pés, pegou a chave e abriu a cela: clac! Pai e filho se abraçaram, bem baixinho. Enquanto isso, Robin pulou a janela do depósito. Lá dentro, amarrou uma {{CORDA|COR • DA|🪢}} firme no primeiro saco de farinha.\n\nOs sacos desciam pela corda, um por um. Lá embaixo, João Pequeno aparava cada um nos braços, feito travesseiros. Só faltava o último saco e abrir o portão dos fundos! E o Xerife podia chegar a qualquer momento para a ronda da tarde.",
+  "frases": [
+    [
+      "s1: No fim da tarde, o céu ficou cor de laranja.",
+      "s2: Em silêncio, o bando verde chegou perto da CADEIA de pedra.",
+      "s3: Na frente do portão, Lady Mariana deixou cair, de propósito, uma cesta de maçãs.",
+      "s4: Os guardas correram atrás das maçãs, ladeira abaixo.",
+      "s5: O muro dos fundos ficou livre!"
+    ],
+    [
+      "s6: João Pequeno encostou no muro e ergueu Grilo nos ombros, como se ele não pesasse nada.",
+      "s7: O menino alcançou a janelinha alta e escorregou para dentro.",
+      "s8: Não fez nem cri-cri!",
+      "s9: Atrás das grades, lá estava o pai.",
+      "s10: — Psiu, pai!",
+      "s11: Vim tirar o senhor daqui!"
+    ],
+    [
+      "s12: Num prego da parede estava pendurada a CHAVE de ferro.",
+      "s13: Grilo ficou na ponta dos pés, pegou a chave e abriu a cela: clac!",
+      "s14: Pai e filho se abraçaram, bem baixinho.",
+      "s15: Enquanto isso, Robin pulou a janela do depósito.",
+      "s16: Lá dentro, amarrou uma CORDA firme no primeiro saco de farinha."
+    ],
+    [
+      "s17: Os sacos desciam pela corda, um por um.",
+      "s18: Lá embaixo, João Pequeno aparava cada um nos braços, feito travesseiros.",
+      "s19: Só faltava o último saco e abrir o portão dos fundos!",
+      "s20: E o Xerife podia chegar a qualquer momento para a ronda da tarde."
+    ]
+  ],
+  "comandoAtividade": "Ajude no resgate silencioso! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!",
+  "cartoes": {
+    "tipo": "pedido",
+    "pedidos": [
+      "chave",
+      "corda",
+      "farinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "CHUVA",
+        "emoji": "🌧️",
+        "pegadinha": "Chuva? Chuva só molha o chão e não abre cadeado! Vamos escolher de novo!"
+      },
+      {
+        "id": "chave",
+        "palavra": "CHAVE",
+        "emoji": "🗝️"
+      },
+      {
+        "id": "corda",
+        "palavra": "CORDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "coroa",
+        "palavra": "COROA",
+        "emoji": "👑",
+        "pegadinha": "Coroa? Coroa fica na cabeça do rei e não amarra saco pesado! Vamos tentar de novo!"
+      },
+      {
+        "id": "varinha",
+        "palavra": "VARINHA",
+        "emoji": "🪄",
+        "pegadinha": "Varinha? Não precisa de mágica para fazer justiça! Vamos escolher a palavra certa!"
+      },
+      {
+        "id": "farinha",
+        "palavra": "FARINHA",
+        "emoji": "🌾"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "pedido",
+    "rotulo": "🗝️ Para o resgate silencioso:",
+    "pedidos": [
+      "chave",
+      "corda",
+      "farinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "CHUVA",
+        "emoji": "🌧️",
+        "pegadinha": "Chuva? Chuva só molha o chão e não abre cadeado! Vamos escolher de novo!"
+      },
+      {
+        "id": "chave",
+        "palavra": "CHAVE",
+        "emoji": "🗝️"
+      },
+      {
+        "id": "corda",
+        "palavra": "CORDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "coroa",
+        "palavra": "COROA",
+        "emoji": "👑",
+        "pegadinha": "Coroa? Coroa fica na cabeça do rei e não amarra saco pesado! Vamos tentar de novo!"
+      },
+      {
+        "id": "varinha",
+        "palavra": "VARINHA",
+        "emoji": "🪄",
+        "pegadinha": "Varinha? Não precisa de mágica para fazer justiça! Vamos escolher a palavra certa!"
+      },
+      {
+        "id": "farinha",
+        "palavra": "FARINHA",
+        "emoji": "🌾"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude no resgate silencioso! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!",
+      "onde": [
+        "página 9: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Nos fundos da cadeia de pedra ao entardecer, João Pequeno ergue Grilo até a janela alta para pegar a chave enquanto Robin desce os sacos de farinha por uma corda",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🗝️ Um Resgate Sem Fazer Barulho!",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🗝️ Para o resgate silencioso:",
+      "onde": [
+        "página 9: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CADEIA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CHAVE",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CORDA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      "p9-s13",
+      "p9-s16",
+      "p9-s17"
+    ]
+  }
+}

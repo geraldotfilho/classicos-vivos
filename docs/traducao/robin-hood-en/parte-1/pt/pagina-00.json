@@ -1,0 +1,55 @@
+{
+  "indice": 0,
+  "hash": "1693942885",
+  "capa": true,
+  "titulo": "Parte 1: O Segredo da Floresta de Xervedo",
+  "texto": "Bem pertinho da grande {{FLORESTA|FLO • RES • TA|🌳}} de Xervedo existe uma vila onde o riacho canta e o vento cheira a pão quente. É a Vila do Moinho. Lá, os vizinhos se chamam pelo nome e dividem o que têm.\n\nMas um dia o Xerife de Nortigão chega com uma cobrança injusta. Para quem tem muito, pagar é moleza. Para quem tem pouquinho, pode faltar pão na mesa!\n\nÉ aí que Robin Hood, Lady Mariana e seus {{AMIGOS|A • MI • GOS|🤝}} corajosos se encontram debaixo do Grande Carvalho. Com esperteza e bom coração, eles vão descobrir um jeito de defender a {{JUSTIÇA|JUS • TI • ÇA|⚖️}}!",
+  "frases": [
+    [
+      "s1: Bem pertinho da grande FLORESTA de Xervedo existe uma vila onde o riacho canta e o vento cheira a pão quente.",
+      "s2: É a Vila do Moinho.",
+      "s3: Lá, os vizinhos se chamam pelo nome e dividem o que têm."
+    ],
+    [
+      "s4: Mas um dia o Xerife de Nortigão chega com uma cobrança injusta.",
+      "s5: Para quem tem muito, pagar é moleza.",
+      "s6: Para quem tem pouquinho, pode faltar pão na mesa!"
+    ],
+    [
+      "s7: É aí que Robin Hood, Lady Mariana e seus AMIGOS corajosos se encontram debaixo do Grande Carvalho.",
+      "s8: Com esperteza e bom coração, eles vão descobrir um jeito de defender a JUSTIÇA!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na clareira ensolarada do Grande Carvalho em Xervedo, Robin Hood, Lady Mariana, João Pequeno e Grilo partilham pães e maçãs",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌳 O Bando do Grande Carvalho",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FLORESTA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "AMIGOS",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JUSTIÇA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

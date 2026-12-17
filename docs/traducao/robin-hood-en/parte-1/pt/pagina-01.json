@@ -1,0 +1,66 @@
+{
+  "indice": 1,
+  "hash": "b01cee907b",
+  "capitulo": "👑 Capítulo 1 • O Banquete do Rei Distante",
+  "titulo": "Muito Pão para Uma Mesa Só",
+  "texto": "Lá no alto da colina de Nortigão brilhava o {{PALÁCIO|PA • LÁ • CIO|🏰}} do Rei Ricardo. O rei se achava o mais bondoso do mundo. Só que vivia afundado em almofadas macias, atrás de cortinas de veludo. Nem via o povo das vilas trabalhando duro lá embaixo.\n\nCerta manhã, o rei acordou querendo dar uma {{FESTA|FES • TA|🎉}} gigante para os nobres e barões. Sonhou com montanhas de pães doces, tortas e biscoitos. Chamou o Xerife de Nortigão, de manto roxo e sorriso esperto, e pediu farinha da boa.\n\nO Xerife esfregou as mãos e sugeriu um {{IMPOSTO|IM • POS • TO|🪙}} extra. Imposto é a parte que cada família entrega a quem governa. Dois sacos de farinha por casa, igualzinho para todo mundo! O rei nem pensou que dois sacos pesam muito para quem tem pouco. Bateu palmas e disse: — Dois sacos para todos? Que conta simples! Pode cobrar, Xerife!\n\nCom o papel carimbado, o Xerife trocou o sorriso manso por uma cara azeda. Chamou os guardas e desceu a estrada: tum, tum, tum. Na Vila do Moinho, ninguém imaginava que a vida ia virar de cabeça para baixo.",
+  "frases": [
+    [
+      "s1: Lá no alto da colina de Nortigão brilhava o PALÁCIO do Rei Ricardo.",
+      "s2: O rei se achava o mais bondoso do mundo.",
+      "s3: Só que vivia afundado em almofadas macias, atrás de cortinas de veludo.",
+      "s4: Nem via o povo das vilas trabalhando duro lá embaixo."
+    ],
+    [
+      "s5: Certa manhã, o rei acordou querendo dar uma FESTA gigante para os nobres e barões.",
+      "s6: Sonhou com montanhas de pães doces, tortas e biscoitos.",
+      "s7: Chamou o Xerife de Nortigão, de manto roxo e sorriso esperto, e pediu farinha da boa."
+    ],
+    [
+      "s8: O Xerife esfregou as mãos e sugeriu um IMPOSTO extra.",
+      "s9: Imposto é a parte que cada família entrega a quem governa.",
+      "s10: Dois sacos de farinha por casa, igualzinho para todo mundo!",
+      "s11: O rei nem pensou que dois sacos pesam muito para quem tem pouco.",
+      "s12: Bateu palmas e disse: — Dois sacos para todos?",
+      "s13: Que conta simples!",
+      "s14: Pode cobrar, Xerife!"
+    ],
+    [
+      "s15: Com o papel carimbado, o Xerife trocou o sorriso manso por uma cara azeda.",
+      "s16: Chamou os guardas e desceu a estrada: tum, tum, tum.",
+      "s17: Na Vila do Moinho, ninguém imaginava que a vida ia virar de cabeça para baixo."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão luxuoso do palácio de Nortigão, o Rei Ricardo entre almofadas aprova o papel do imposto apresentado pelo Xerife de manto roxo",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👑 Um Banquete Real e uma Conta Simples Demais",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "IMPOSTO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FESTA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PALÁCIO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}
