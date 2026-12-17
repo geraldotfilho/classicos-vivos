@@ -151,6 +151,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | ruela de pedra / lenço (de Clara) / retalho(s) / nariz empinado / investigador | **the cobbles of the little lane** / **scarf** / **(tiny) scrap(s)** / **noses in the air** / **investigator** (nunca *detective*, séc. XIX); âncoras CERCA **FENCE**, APARECEU **APPEARED** | P2 p11; *scarf* como na p02 |
 | rrronc, pfff (ronco do guarda) / recado entendido | **snorrrk, fwooo** / **message received** | P2 p12; *throwing up* (corda) evitado: lê “vomitar” |
 | pegadinhas do pedido (PORTA, COPA, FESTA) / âncora SAÍRAM | **ROSE** (~ROPE), **CLOCK** (~CLOAK), **FEAST** (~FOREST) / **SLIPPED** | P2 p13, `cartoes` próprio (ids `rope`, `cloak`, `forest`); a cena conta `st.usados.size` |
+| (feito) pasteizinhos / varandas (vila medieval) / vovó, avós / agasalho | **(like little) pasties** / **doorsteps** / **granny, grannies and grandads** / **warm clothes** | P2 p14; *pasties* é britânico e de época; não *dumplings*, *porch*, *woollies* |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -240,6 +241,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p13 | CORDA | ROPE | ROPE |
 | P2 p13 | CAPA | CLOAK | CLOAK |
 | P2 p13 | FLORESTA | FOREST | FOR • EST |
+| P2 p14 | PÃO | BREAD | BREAD |
+| P2 p14 | COBERTOR | BLANKET | BLAN • KET |
+| P2 p14 | ALEGRIA | JOY | JOY |
 
 ## 5. Canções
 
