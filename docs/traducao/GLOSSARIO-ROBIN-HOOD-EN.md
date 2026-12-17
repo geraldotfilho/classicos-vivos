@@ -136,6 +136,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | ficar uma fera (o rei) | **hopping mad** | P2 p06 |
 | a um dedinho (do meio) | **just a whisker (from the middle)** | P2 p06 |
 | vieram bufando | **came huffing and puffing** | P2 p06 |
+| ZUP! / TUC! / plim (flecha) | **ZUP!** (fica) / **THUNK!** / **ping** | P2 p05–p07 |
+| cara de quem chupou limão | **a face as sour as a crab apple** | P2 p07; limão é raro na Inglaterra medieval (como *tomate → beetroot*) |
+| reverência (exagerada) | **bent down low, ever so grandly** | P2 p07; nunca *bow* (homógrafo do arco, a criança e o TTS leem “arco”) |
+| âncoras da sincronia P2 p07 (`textos`) | PUXOU **PULLED**, MIROU **AIMED**, ENTROU **INTO**, CADÊ **WHERE**, REPENTE **SUDDENLY**, DESCEU **DOWN**, TUC **THUNK**, GRITARIA **SHOUT**, CHAPÉUS **HATS** | valem para a Parte 2 inteira: a âncora CADÊ da p08 (§4, *cadê Robin?*) pede **where** naquela frase em inglês |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -204,6 +208,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p06 | DISTÂNCIA | DISTANCE | DIS • TANCE |
 | P2 p06 | TRAPAÇA | CHEAT | CHEAT |
 | P2 p06 | BARREIRA | BARRIER | BAR • RI • ER |
+| P2 p07 | CÉU | SKY | SKY |
+| P2 p07 | NUVEM | CLOUD | CLOUD |
+| P2 p07 | CENTRO | CENTRE | CEN • TRE |
 
 ## 5. Canções
 

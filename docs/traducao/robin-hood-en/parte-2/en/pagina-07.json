@@ -1,0 +1,33 @@
+{
+  "hash": "8fa536de85",
+  "capitulo": "☁️ Chapter 18 • The Arrow That Flew to the Clouds",
+  "titulo": "Higher Than the Barrier",
+  "texto": "Robin smiled beneath his woolly beard. He pulled the string back to his ear, nice and slow. But instead of aiming at the target, he aimed at the {{SKY|SKY|🌤️}}! The Sheriff gave a little snigger up on the platform: “That traveller has gone bonkers! Is he trying to hit a cloud?” Robin took no notice. He waited for the wind to settle, held his breath and let go of the string.\n\nZUP! The arrow went up, up, up… It flew past the flags, past the rooftops and right into a fluffy white {{CLOUD|CLOUD|☁️}}, close to the sun. Where had the arrow gone? Suddenly, here it came again, shining bright! Down, down, down it came, over the top of the barrier and… THUNK! It stuck right in the {{CENTRE|CEN • TRE|🎯}} of the target, in the very middle of the middle!\n\nFirst, everyone went quiet, mouths wide open. Then came a great shout of joy! The people jumped up and down and threw their hats high into the air. The judge peeped behind the barrier and beat the drum, rum-tum-tum: “Right in the middle! The traveller is the champion!” The Sheriff, though, was in a cold sweat. The king’s arrow! But with the whole square watching, there was nothing he could do.\n\nWith a face as sour as a crab apple, the Sheriff came down from the platform and held out the Golden Arrow to the traveller. And he clung on tight to the tip, not wanting to let go! Robin gave it a little tug and, ping: the arrow was his. Then he bent down low, ever so grandly, until his beard nearly swept the ground. But as he did so, the brim of his hat lifted, just a tiny bit. And a guard close by stared, wide-eyed!",
+  "cartoes": {
+    "ordem": ["puxa", "mira-ceu", "solta"],
+    "itens": [
+      { "id": "mira-alvo", "palavra": "AIM AT THE TARGET", "emoji": "🏹" },
+      { "id": "solta", "palavra": "LET GO", "emoji": "🏹" },
+      { "id": "mira-ceu", "palavra": "AIM AT THE SKY", "emoji": "🏹" },
+      { "id": "puxa", "palavra": "PULL", "emoji": "🏹" }
+    ]
+  },
+  "textos": {
+    "Ajude Robin a fazer o tiro por cima da barreira! Toque nas palavras na mesma ordem em que Robin fez. Cuidado: tem um cartão querendo enganar você!": "Help Robin shoot right over the barrier! Tap the words in the same order Robin did them. Careful: one card is trying to trick you!",
+    "Na praça de Nortigão, uma barreira alta de tábuas esconde o alvo de palha; Robin, disfarçado de viajante de chapéu largo e barba de lã, segura o arco na fila dos arqueiros, e o Xerife de manto roxo ri no palanque, debaixo de um céu azul com nuvens de papel e o sol": "In the market square in Nottingham, a tall barrier made of planks hides the straw target; Robin, disguised as a traveller with a wide hat and a woolly beard, holds his bow in the queue of archers, and the Sheriff in a purple cloak laughs on the platform, under a blue sky with paper clouds and the sun",
+    "☁️ Para Onde Robin Vai Mirar?": "☁️ Where Will Robin Aim?",
+    "O que Robin faz primeiro?": "What does Robin do first?",
+    "CÉU": "SKY",
+    "NUVEM": "CLOUD",
+    "CENTRO": "CENTRE",
+    "PUXOU": "PULLED",
+    "MIROU": "AIMED",
+    "ENTROU": "INTO",
+    "CADÊ": "WHERE",
+    "REPENTE": "SUDDENLY",
+    "DESCEU": "DOWN",
+    "TUC": "THUNK",
+    "GRITARIA": "SHOUT",
+    "CHAPÉUS": "HATS"
+  }
+}
