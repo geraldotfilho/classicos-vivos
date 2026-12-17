@@ -176,6 +176,15 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | esperar prontinho (na borda da mata) / pôr o plano de pé | **be ready and waiting (at the edge of the woods)** / **get the plan going** | P3 p02; *all ready* evitado (a criança lê *already*); *put into action* evitado (*-tion*) |
 | sem um fiozinho verde / lenço vermelho curtinho (de Clara) | **with not a single green thread on them** / **a short little red scarf** | P3 p02; *thread* ecoa FIO = THREAD (P2 p11) |
 | de olho brilhando / bem cedinho | **with a twinkle in his eye** / **first thing in the morning** | P3 p02 |
+| poc, poc, poc (cascos da égua) / cascos na terra | **clip-clop, clip-clop!** / **hooves on the ground** | P3 p02→p03 (**P3 p03**); *on the dirt* é americano e a criança lê “sujeira”. Vale para os outros cascos da Parte (carroça nas p05–p07, p12, p14) |
+| carroça / égua mansa / rédeas | **cart** (palavra-chave, 🛒 como no português) / **gentle mare** / **reins** | P3 p03; volta nas p04–p07, p12, p14–p15: dicionário único `"CARROÇA": "CART"` |
+| balança (de dois pratos) / pratos da balança | **(a set of) scales** / **two dishes** | P3 p03, palavra-chave BALANÇA = **SCALES** (`SCALES`, ⚖️); *pans* evitado (a criança lê “panela”). Na p04, *balançavam* (verbo, balançar) não é a balança: *swung*/*swayed*, nunca *scales* |
+| presunto / linguiças temperadas / costelinhas / assados dourados | **HAM** / **herby sausages** / **pork ribs** / **golden roasts** | P3 p03; aviso para a **P3 p04** (palavras-chave LINGUIÇA, COSTELA, ASSADO): seguir **SAUSAGE** (`SAU • SAGE`), **RIB** ou **RIBS** (`RIB`), **ROAST** (`ROAST`), coerentes com a p03; na legenda, *ribs* sem *pork* basta |
+| pesar as compras | **for weighing what people bought** | P3 p03; *the shopping* é supermercado moderno |
+| preço justo por tudo / recusou o dobro na hora | **the fair price for the lot** / **He wouldn’t take double, not for a moment** | P3 p03; *fair* = justo, como na p02 |
+| moeda certinha (pagar) / de coração aberto | **to the very last penny** / **with all my heart** | P3 p03; o *penny* de prata é a moeda da Inglaterra medieval |
+| açougueiro risonho / avental bem limpinho / seguiu animado | **jolly butcher** / **as clean as a whistle** / **set off cheerfully** | P3 p03; *in high spirits* evitado (a criança lê *spirits* como fantasmas) |
+| Um Fã de Carroça Cheia / Um Aperto de Mão e Uma Carroça Cheia | **A Fan by the Cartload** / **A Handshake and a Full Cart** | P3 p03; *fã* = **fan** (o português também é moderno) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -280,6 +289,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p02 | FEIRA | MARKET | MAR • KET |
 | P3 p02 | PREÇO | PRICE | PRICE |
 | P3 p02 | AVENTAL | APRON | A • PRON |
+| P3 p03 | CARROÇA | CART | CART |
+| P3 p03 | PRESUNTO | HAM | HAM |
+| P3 p03 | BALANÇA | SCALES | SCALES |
 
 ## 5. Canções
 
