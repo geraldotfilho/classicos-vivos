@@ -1,0 +1,2263 @@
+{
+  "obra": "Robin Hood",
+  "parte": 1,
+  "idioma": "en",
+  "audio": "robin-hood/audio/<voz>-en/parte-1/<id>.mp3",
+  "audioPalavras": "robin-hood/audio/palavras-en/<slug>.mp3",
+  "frases": [
+    {
+      "id": "p0-s0",
+      "pagina": 0,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Robin Hood. Part 1: The Secret of Sherwood Forest",
+      "fala": "Robin Hood. Part 1: The Secret of Sherwood Forest",
+      "hash": "ada91a41c6"
+    },
+    {
+      "id": "p0-s1",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Right next to the great FOREST of Sherwood there is a village where the stream sings and the wind smells of warm bread.",
+      "fala": "Right next to the great forest of Sherwood there is a village where the stream sings and the wind smells of warm bread.",
+      "hash": "af52f5dc4d"
+    },
+    {
+      "id": "p0-s2",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "It’s called Mill Village.",
+      "fala": "It’s called Mill Village.",
+      "hash": "148c0788e0"
+    },
+    {
+      "id": "p0-s3",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "There, neighbours call each other by name and share whatever they have.",
+      "fala": "There, neighbours call each other by name and share whatever they have.",
+      "hash": "367944d36d"
+    },
+    {
+      "id": "p0-s4",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "But one day the Sheriff of Nottingham arrives with an unfair tax.",
+      "fala": "But one day the Sheriff of Nottingham arrives with an unfair tax.",
+      "hash": "ae0321cea4"
+    },
+    {
+      "id": "p0-s5",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "For those who have plenty, paying is easy-peasy.",
+      "fala": "For those who have plenty, paying is easy-peasy.",
+      "hash": "a670a4b3c9"
+    },
+    {
+      "id": "p0-s6",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "For those who have only a little, there might not be enough bread on the table!",
+      "fala": "For those who have only a little, there might not be enough bread on the table!",
+      "hash": "2c3aa51fe9"
+    },
+    {
+      "id": "p0-s7",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "That’s when Robin Hood, Maid Marian and their brave FRIENDS meet beneath the Great Oak.",
+      "fala": "That’s when Robin Hood, Maid Marian and their brave friends meet beneath the Great Oak.",
+      "hash": "14a3bb926a"
+    },
+    {
+      "id": "p0-s8",
+      "pagina": 0,
+      "paragrafo": 2,
+      "texto": "With quick wits and kind hearts, they will find a way to stand up for JUSTICE!",
+      "fala": "With quick wits and kind hearts, they will find a way to stand up for justice!",
+      "hash": "4f6a9f1723"
+    },
+    {
+      "id": "p1-s0",
+      "pagina": 1,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 1. The Distant King’s Banquet. So Much Bread for Just One Table",
+      "fala": "Chapter 1. The Distant King’s Banquet. So Much Bread for Just One Table",
+      "hash": "36e118f1bb"
+    },
+    {
+      "id": "p1-s1",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "High up on Nottingham Hill shone the PALACE of King Richard.",
+      "fala": "High up on Nottingham Hill shone the palace of King Richard.",
+      "hash": "66fc70ef60"
+    },
+    {
+      "id": "p1-s2",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "The king thought he was the kindest man in the whole world.",
+      "fala": "The king thought he was the kindest man in the whole world.",
+      "hash": "92a46d53fe"
+    },
+    {
+      "id": "p1-s3",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "But he spent his days sunk deep in soft cushions, behind velvet curtains.",
+      "fala": "But he spent his days sunk deep in soft cushions, behind velvet curtains.",
+      "hash": "71736fcefa"
+    },
+    {
+      "id": "p1-s4",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "He never even saw the village folk working hard down below.",
+      "fala": "He never even saw the village folk working hard down below.",
+      "hash": "88e3fb3818"
+    },
+    {
+      "id": "p1-s5",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "One morning, the king woke up wanting to hold a great big FEAST for the nobles and barons.",
+      "fala": "One morning, the king woke up wanting to hold a great big feast for the nobles and barons.",
+      "hash": "af110e454c"
+    },
+    {
+      "id": "p1-s6",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "He dreamed of mountains of sweet buns, pies and biscuits.",
+      "fala": "He dreamed of mountains of sweet buns, pies and biscuits.",
+      "hash": "039ac266d0"
+    },
+    {
+      "id": "p1-s7",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "He sent for the Sheriff of Nottingham, with his purple cloak and his crafty smile, and asked for the finest flour.",
+      "fala": "He sent for the Sheriff of Nottingham, with his purple cloak and his crafty smile, and asked for the finest flour.",
+      "hash": "e2b28df51c"
+    },
+    {
+      "id": "p1-s8",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "The Sheriff rubbed his hands together and suggested an extra TAX.",
+      "fala": "The Sheriff rubbed his hands together and suggested an extra tax.",
+      "hash": "2049c308da"
+    },
+    {
+      "id": "p1-s9",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "A tax is the share each family hands over to whoever rules.",
+      "fala": "A tax is the share each family hands over to whoever rules.",
+      "hash": "67398b4329"
+    },
+    {
+      "id": "p1-s10",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Two sacks of flour from every house, exactly the same for everyone!",
+      "fala": "Two sacks of flour from every house, exactly the same for everyone!",
+      "hash": "86f049b858"
+    },
+    {
+      "id": "p1-s11",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "The king never stopped to think that two sacks weigh a lot for people who have very little.",
+      "fala": "The king never stopped to think that two sacks weigh a lot for people who have very little.",
+      "hash": "5daea6d0f8"
+    },
+    {
+      "id": "p1-s12",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "He clapped his hands and said, “Two sacks for everyone?",
+      "fala": "He clapped his hands and said, Two sacks for everyone?",
+      "hash": "d0b7763c85"
+    },
+    {
+      "id": "p1-s13",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "What a simple sum!",
+      "fala": "What a simple sum!",
+      "hash": "3ecb206c8f"
+    },
+    {
+      "id": "p1-s14",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Off you go and collect it, Sheriff!”",
+      "fala": "Off you go and collect it, Sheriff!",
+      "hash": "0f314d4366"
+    },
+    {
+      "id": "p1-s15",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "With the royal seal on the paper, the Sheriff swapped his gentle smile for a sour face.",
+      "fala": "With the royal seal on the paper, the Sheriff swapped his gentle smile for a sour face.",
+      "hash": "d7373d5973"
+    },
+    {
+      "id": "p1-s16",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "He called the guards and marched down the road: stomp, stomp, stomp.",
+      "fala": "He called the guards and marched down the road: stomp, stomp, stomp.",
+      "hash": "9d13d945b2"
+    },
+    {
+      "id": "p1-s17",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "In Mill Village, nobody imagined that life was about to turn upside down.",
+      "fala": "In Mill Village, nobody imagined that life was about to turn upside down.",
+      "hash": "b4f3de5bd9"
+    },
+    {
+      "id": "p2-s0",
+      "pagina": 2,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 2. Master Thomas’s Mill. Three Sacks and a Sum That Doesn’t Add Up",
+      "fala": "Chapter 2. Master Thomas’s Mill. Three Sacks and a Sum That Doesn’t Add Up",
+      "hash": "5a9cce70b9"
+    },
+    {
+      "id": "p2-s1",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Mill Village sat very close to Sherwood Forest.",
+      "fala": "Mill Village sat very close to Sherwood Forest.",
+      "hash": "95590d5124"
+    },
+    {
+      "id": "p2-s2",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "There, every morning began with a song: splish, splash, splosh.",
+      "fala": "There, every morning began with a song: splish, splash, splosh.",
+      "hash": "53b59188d0"
+    },
+    {
+      "id": "p2-s3",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "It was the water wheel of the MILL, turning round and round to grind the wheat.",
+      "fala": "It was the water wheel of the mill, turning round and round to grind the wheat.",
+      "hash": "d54a37835d"
+    },
+    {
+      "id": "p2-s4",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "The one who looked after it all was Master Thomas, the MILLER.",
+      "fala": "The one who looked after it all was Master Thomas, the miller.",
+      "hash": "b2011eab2b"
+    },
+    {
+      "id": "p2-s5",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "He turned the golden wheat into snowy-white FLOUR, as soft as talcum powder.",
+      "fala": "He turned the golden wheat into snowy-white flour, as soft as talcum powder.",
+      "hash": "37a46bbb98"
+    },
+    {
+      "id": "p2-s6",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "His son, Cricket, always had a little white cloud on the tip of his nose.",
+      "fala": "His son, Cricket, always had a little white cloud on the tip of his nose.",
+      "hash": "fba1dfdb5a"
+    },
+    {
+      "id": "p2-s7",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "And their neighbour Robin Hood was always popping in, a lad with an easy laugh and an arrow that never missed.",
+      "fala": "And their neighbour Robin Hood was always popping in, a lad with an easy laugh and an arrow that never missed.",
+      "hash": "cf67a278d7"
+    },
+    {
+      "id": "p2-s8",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "All of a sudden, the Sheriff appeared on the road with the king’s tax paper.",
+      "fala": "All of a sudden, the Sheriff appeared on the road with the king’s tax paper.",
+      "hash": "51235256f9"
+    },
+    {
+      "id": "p2-s9",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "“Two sacks of flour from every family!” he shouted.",
+      "fala": "Two sacks of flour from every family! he shouted.",
+      "hash": "07cecd421b"
+    },
+    {
+      "id": "p2-s10",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Soon the Baron, the richest man for miles around, rolled past in a cart piled high with fifty sacks.",
+      "fala": "Soon the Baron, the richest man for miles around, rolled past in a cart piled high with fifty sacks.",
+      "hash": "809cf0edc0"
+    },
+    {
+      "id": "p2-s11",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "He laughed, tossed two to the guards and went on his way, whistling.",
+      "fala": "He laughed, tossed two to the guards and went on his way, whistling.",
+      "hash": "27182eaffc"
+    },
+    {
+      "id": "p2-s12",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "To him, it was just a crumb.",
+      "fala": "To him, it was just a crumb.",
+      "hash": "207b0eb890"
+    },
+    {
+      "id": "p2-s13",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Then the guards stopped at Master Thomas’s door.",
+      "fala": "Then the guards stopped at Master Thomas’s door.",
+      "hash": "5b89aaedf0"
+    },
+    {
+      "id": "p2-s14",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Everything went quiet, and even the wheel seemed to turn more slowly.",
+      "fala": "Everything went quiet, and even the wheel seemed to turn more slowly.",
+      "hash": "f16c9b1fb6"
+    },
+    {
+      "id": "p2-s15",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Inside there were only three sacks to feed the family for the whole month!",
+      "fala": "Inside there were only three sacks to feed the family for the whole month!",
+      "hash": "85b477416c"
+    },
+    {
+      "id": "p2-s16",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Cricket squeezed his father’s hand, and Robin stood firm beside them.",
+      "fala": "Cricket squeezed his father’s hand, and Robin stood firm beside them.",
+      "hash": "7992b35e84"
+    },
+    {
+      "id": "p2-s17",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Master Thomas wiped his hands on his apron and took a step forward.",
+      "fala": "Master Thomas wiped his hands on his apron and took a step forward.",
+      "hash": "995aaf5391"
+    },
+    {
+      "id": "p2-s18",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "He was going to show them that this sum just didn’t add up.",
+      "fala": "He was going to show them that this sum just didn’t add up.",
+      "hash": "5ba7e06575"
+    },
+    {
+      "id": "p3-s0",
+      "pagina": 3,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 3. Who Stands Up to the Sheriff? A Lie Without a Scrap of Proof",
+      "fala": "Chapter 3. Who Stands Up to the Sheriff? A Lie Without a Scrap of Proof",
+      "hash": "42bf7b7e75"
+    },
+    {
+      "id": "p3-s1",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Master Thomas pointed at the mill and said in a gentle voice, “I’ve only got three sacks.",
+      "fala": "Master Thomas pointed at the mill and said in a gentle voice, I’ve only got three sacks.",
+      "hash": "c8e060feaf"
+    },
+    {
+      "id": "p3-s2",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "If I hand over two, there’ll be just one left to feed Cricket for the whole month.”",
+      "fala": "If I hand over two, there’ll be just one left to feed Cricket for the whole month.",
+      "hash": "55c9375fa1"
+    },
+    {
+      "id": "p3-s3",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "The Sheriff frowned and stamped his foot on the ground: “The king’s law has no time for tears!",
+      "fala": "The Sheriff frowned and stamped his foot on the ground: The king’s law has no time for tears!",
+      "hash": "838ada5e01"
+    },
+    {
+      "id": "p3-s4",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Pay up at once!”",
+      "fala": "Pay up at once!",
+      "hash": "bf28384e4c"
+    },
+    {
+      "id": "p3-s5",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Full of COURAGE, Robin spoke up loudly, so the whole village could hear: “That SUM isn’t fair, Sheriff!",
+      "fala": "Full of courage, Robin spoke up loudly, so the whole village could hear: That sum isn’t fair, Sheriff!",
+      "hash": "80a9d8b701"
+    },
+    {
+      "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Taking two sacks out of fifty is no loss at all.",
+      "fala": "Taking two sacks out of fifty is no loss at all.",
+      "hash": "090380393a"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "But taking two out of three leaves a child hungry!”",
+      "fala": "But taking two out of three leaves a child hungry!",
+      "hash": "35c8f91c87"
+    },
+    {
+      "id": "p3-s8",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "The neighbours whispered to each other, “It’s true!”",
+      "fala": "The neighbours whispered to each other, It’s true!",
+      "hash": "f6bee15353"
+    },
+    {
+      "id": "p3-s9",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "And the Sheriff turned as red as a beetroot.",
+      "fala": "And the Sheriff turned as red as a beetroot.",
+      "hash": "064db397ab"
+    },
+    {
+      "id": "p3-s10",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Furious, the Sheriff made up a lie on the spot: “You’re hiding flour in the cellar!”",
+      "fala": "Furious, the Sheriff made up a lie on the spot: You’re hiding flour in the cellar!",
+      "hash": "859727b09e"
+    },
+    {
+      "id": "p3-s11",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Master Thomas opened his arms wide: “Come in and have a look!",
+      "fala": "Master Thomas opened his arms wide: Come in and have a look!",
+      "hash": "367f3b4506"
+    },
+    {
+      "id": "p3-s12",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "I haven’t hidden a thing!”",
+      "fala": "I haven’t hidden a thing!",
+      "hash": "194d31be42"
+    },
+    {
+      "id": "p3-s13",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "But the Sheriff shouted even louder, “I am the Sheriff of Nottingham!",
+      "fala": "But the Sheriff shouted even louder, I am the Sheriff of Nottingham!",
+      "hash": "4b4d441d1b"
+    },
+    {
+      "id": "p3-s14",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "I don’t need any PROOF at all!",
+      "fala": "I don’t need any proof at all!",
+      "hash": "ad134619ef"
+    },
+    {
+      "id": "p3-s15",
+      "pagina": 3,
+      "paragrafo": 2,
+      "texto": "Guards, arrest the miller and this cheeky young lad!”",
+      "fala": "Guards, arrest the miller and this cheeky young lad!",
+      "hash": "2b245d462f"
+    },
+    {
+      "id": "p3-s16",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "The guards seized Master Thomas and carried off the poor neighbours’ flour.",
+      "fala": "The guards seized Master Thomas and carried off the poor neighbours’ flour.",
+      "hash": "3d0c5a425b"
+    },
+    {
+      "id": "p3-s17",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "Even with the guards holding him, the miller stepped forward and shouted, “Run to the forest, boys!”",
+      "fala": "Even with the guards holding him, the miller stepped forward and shouted, Run to the forest, boys!",
+      "hash": "f89f9dcded"
+    },
+    {
+      "id": "p3-s18",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "With his heart pounding, Robin took hold of Cricket’s hand.",
+      "fala": "With his heart pounding, Robin took hold of Cricket’s hand.",
+      "hash": "e923679b80"
+    },
+    {
+      "id": "p3-s19",
+      "pagina": 3,
+      "paragrafo": 3,
+      "texto": "He leapt over the fence and dived with him into the green of the trees.",
+      "fala": "He leapt over the fence and dived with him into the green of the trees.",
+      "hash": "db90291a6c"
+    },
+    {
+      "id": "p4-s0",
+      "pagina": 4,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 4. The Guide of the Greenwood. How to Vanish Among the Leaves",
+      "fala": "Chapter 4. The Guide of the Greenwood. How to Vanish Among the Leaves",
+      "hash": "f3f0071040"
+    },
+    {
+      "id": "p4-s1",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Robin and Cricket hid behind a tree trunk at the edge of the forest.",
+      "fala": "Robin and Cricket hid behind a tree trunk at the edge of the forest.",
+      "hash": "61f837b29f"
+    },
+    {
+      "id": "p4-s2",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Phew, they had left the guards behind!",
+      "fala": "Phew, they had left the guards behind!",
+      "hash": "b032cba93e"
+    },
+    {
+      "id": "p4-s3",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "But Robin’s pale shirt and Cricket’s apron shone out among the bushes like lanterns!",
+      "fala": "But Robin’s pale shirt and Cricket’s apron shone out among the bushes like lanterns!",
+      "hash": "9e8c6c06c8"
+    },
+    {
+      "id": "p4-s4",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Suddenly, a branch swayed without a sound.",
+      "fala": "Suddenly, a branch swayed without a sound.",
+      "hash": "dfcb49b4cf"
+    },
+    {
+      "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Down climbed Maid Marian, with long plaits, bright eyes and a bow on her back.",
+      "fala": "Down climbed Maid Marian, with long plaits, bright eyes and a bow on her back.",
+      "hash": "1027e32977"
+    },
+    {
+      "id": "p4-s6",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "She was Robin’s friend and knew every path in Sherwood.",
+      "fala": "She was Robin’s friend and knew every path in Sherwood.",
+      "hash": "41410e2ef6"
+    },
+    {
+      "id": "p4-s7",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "“In those pale clothes, the guards will spot you in no time!” she whispered, unwrapping a bundle.",
+      "fala": "In those pale clothes, the guards will spot you in no time! she whispered, unwrapping a bundle.",
+      "hash": "c8db92fe86"
+    },
+    {
+      "id": "p4-s8",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Inside were clothes dyed GREEN, a HOOD with a red feather and a golden HORN.",
+      "fala": "Inside were clothes dyed green, a hood with a red feather and a golden horn.",
+      "hash": "475db4069c"
+    },
+    {
+      "id": "p4-s9",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "“Whoever wears the colour of the forest becomes part of it!” explained Marian.",
+      "fala": "Whoever wears the colour of the forest becomes part of it! explained Marian.",
+      "hash": "5c8399c424"
+    },
+    {
+      "id": "p4-s10",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "“The woods are big, and it’s easy to get lost.",
+      "fala": "The woods are big, and it’s easy to get lost.",
+      "hash": "b83a8efa26"
+    },
+    {
+      "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "If anyone is ever in danger, blow three times: tooo, tooo, tooo!",
+      "fala": "If anyone is ever in danger, blow three times: tooo, tooo, tooo!",
+      "hash": "eb1a8660df"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "That means: come and help me!”",
+      "fala": "That means: come and help me!",
+      "hash": "cb00dae18d"
+    },
+    {
+      "id": "p4-s13",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Quick as a flash, the two of them dressed in green, and Cricket hid his apron in his bag.",
+      "fala": "Quick as a flash, the two of them dressed in green, and Cricket hid his apron in his bag.",
+      "hash": "b9fefc9e79"
+    },
+    {
+      "id": "p4-s14",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "The guards came slowly back along the path, poking the bushes with their spears.",
+      "fala": "The guards came slowly back along the path, poking the bushes with their spears.",
+      "hash": "fecdec0bee"
+    },
+    {
+      "id": "p4-s15",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Robin and Cricket stood as still as statues.",
+      "fala": "Robin and Cricket stood as still as statues.",
+      "hash": "9020984b97"
+    },
+    {
+      "id": "p4-s16",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "The guards looked hard and saw nothing but leaves!",
+      "fala": "The guards looked hard and saw nothing but leaves!",
+      "hash": "7705e183a0"
+    },
+    {
+      "id": "p4-s17",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Marian pointed the way: to the Great Oak, just past Deep Stream.",
+      "fala": "Marian pointed the way: to the Great Oak, just past Deep Stream.",
+      "hash": "5800c025d4"
+    },
+    {
+      "id": "p4-s18",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "There they would be safe, and could work out how to help Master Thomas.",
+      "fala": "There they would be safe, and could work out how to help Master Thomas.",
+      "hash": "2ccc292e02"
+    },
+    {
+      "id": "p5-s0",
+      "pagina": 5,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 5. The Bridge over Deep Stream. In a Hurry at One End, Stubborn at the Other",
+      "fala": "Chapter 5. The Bridge over Deep Stream. In a Hurry at One End, Stubborn at the Other",
+      "hash": "fa69883f3b"
+    },
+    {
+      "id": "p5-s1",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Dressed in green, Robin and Cricket set off alone down the path.",
+      "fala": "Dressed in green, Robin and Cricket set off alone down the path.",
+      "hash": "acabe691f8"
+    },
+    {
+      "id": "p5-s2",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Marian stayed further back, keeping watch on the way.",
+      "fala": "Marian stayed further back, keeping watch on the way.",
+      "hash": "2cff91cd6a"
+    },
+    {
+      "id": "p5-s3",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Soon they heard a cool little gurgle: it was Deep STREAM, skipping between the stones.",
+      "fala": "Soon they heard a cool little gurgle: it was Deep stream, skipping between the stones.",
+      "hash": "cad7faaaa5"
+    },
+    {
+      "id": "p5-s4",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "On the other side was the thick greenwood of the Great Oak.",
+      "fala": "On the other side was the thick greenwood of the Great Oak.",
+      "hash": "f134af63b0"
+    },
+    {
+      "id": "p5-s5",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Across the water there was only one BRIDGE: a fallen tree trunk, narrow and slippery.",
+      "fala": "Across the water there was only one bridge: a fallen tree trunk, narrow and slippery.",
+      "hash": "fcd9488dab"
+    },
+    {
+      "id": "p5-s6",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Robin picked up a straight stick from the ground to lean on.",
+      "fala": "Robin picked up a straight stick from the ground to lean on.",
+      "hash": "751774c983"
+    },
+    {
+      "id": "p5-s7",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "But just as he stepped onto one end, an enormous man stepped onto the other!",
+      "fala": "But just as he stepped onto one end, an enormous man stepped onto the other!",
+      "hash": "e0ceaeed8f"
+    },
+    {
+      "id": "p5-s8",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "He was so tall that his head almost bumped the branches.",
+      "fala": "He was so tall that his head almost bumped the branches.",
+      "hash": "49a9f6e74c"
+    },
+    {
+      "id": "p5-s9",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "He wore brown leather and held a long wooden STAFF.",
+      "fala": "He wore brown leather and held a long wooden staff.",
+      "hash": "0b2e578143"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Cricket’s eyes went wide, and he hid behind a fern.",
+      "fala": "Cricket’s eyes went wide, and he hid behind a fern.",
+      "hash": "8f1af823f8"
+    },
+    {
+      "id": "p5-s11",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Step by step, the two of them reached the middle of the trunk.",
+      "fala": "Step by step, the two of them reached the middle of the trunk.",
+      "hash": "4d4c90a712"
+    },
+    {
+      "id": "p5-s12",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Robin’s nose only came up to the big fellow’s chest!",
+      "fala": "Robin’s nose only came up to the big fellow’s chest!",
+      "hash": "7d7348b7a7"
+    },
+    {
+      "id": "p5-s13",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "“Make way, little lad in green!” thundered the giant, his eyes twinkling.",
+      "fala": "Make way, little lad in green! thundered the giant, his eyes twinkling.",
+      "hash": "4b2e3b415c"
+    },
+    {
+      "id": "p5-s14",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "“I set foot on it first!”",
+      "fala": "I set foot on it first!",
+      "hash": "8148e433de"
+    },
+    {
+      "id": "p5-s15",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Robin looked down at the cold water below.",
+      "fala": "Robin looked down at the cold water below.",
+      "hash": "9177c79f90"
+    },
+    {
+      "id": "p5-s16",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Then he looked at the big fellow, who wouldn’t budge and was still smiling.",
+      "fala": "Then he looked at the big fellow, who wouldn’t budge and was still smiling.",
+      "hash": "1211d8a0bf"
+    },
+    {
+      "id": "p5-s17",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Robin saw the funny side.",
+      "fala": "Robin saw the funny side.",
+      "hash": "5a324a5f37"
+    },
+    {
+      "id": "p5-s18",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "“I’m in a hurry, and you’re in a stubborn mood!” he said, laughing.",
+      "fala": "I’m in a hurry, and you’re in a stubborn mood! he said, laughing.",
+      "hash": "a26603d622"
+    },
+    {
+      "id": "p5-s19",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "“Let’s play a quick balancing game, with my stick and your staff.",
+      "fala": "Let’s play a quick balancing game, with my stick and your staff.",
+      "hash": "2e4f5eb7eb"
+    },
+    {
+      "id": "p5-s20",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Whoever falls in the water lets the other one cross!”",
+      "fala": "Whoever falls in the water lets the other one cross!",
+      "hash": "fb0aa9fe8e"
+    },
+    {
+      "id": "p6-s0",
+      "pagina": 6,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 6. A Splash of Laughter. Who Fell in the Stream?",
+      "fala": "Chapter 6. A Splash of Laughter. Who Fell in the Stream?",
+      "hash": "60bc36120b"
+    },
+    {
+      "id": "p6-s1",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Clack, clonk, clack!",
+      "fala": "Clack, clonk, clack!",
+      "hash": "55f8f3a134"
+    },
+    {
+      "id": "p6-s2",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Robin’s stick and the giant’s staff crossed in the air.",
+      "fala": "Robin’s stick and the giant’s staff crossed in the air.",
+      "hash": "1491b0bca5"
+    },
+    {
+      "id": "p6-s3",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "The two of them swayed on the trunk like circus acrobats.",
+      "fala": "The two of them swayed on the trunk like circus acrobats.",
+      "hash": "dacab8455f"
+    },
+    {
+      "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Robin jumped one way, dodged the other and very nearly won.",
+      "fala": "Robin jumped one way, dodged the other and very nearly won.",
+      "hash": "35873915a9"
+    },
+    {
+      "id": "p6-s5",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "But his boot stepped on some wet moss and slipped!",
+      "fala": "But his boot stepped on some wet moss and slipped!",
+      "hash": "a569816eb5"
+    },
+    {
+      "id": "p6-s6",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Splosh!",
+      "fala": "Splosh!",
+      "hash": "5f29fc64ed"
+    },
+    {
+      "id": "p6-s7",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Robin took a proper TUMBLE and landed on his bottom in the middle of the stream.",
+      "fala": "Robin took a proper tumble and landed on his bottom in the middle of the stream.",
+      "hash": "15b4d9e4bb"
+    },
+    {
+      "id": "p6-s8",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Water splashed everywhere and soaked even the red feather on his hood!",
+      "fala": "Water splashed everywhere and soaked even the red feather on his hood!",
+      "hash": "b232cd8093"
+    },
+    {
+      "id": "p6-s9",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Behind the fern, Cricket clapped both hands over his mouth.",
+      "fala": "Behind the fern, Cricket clapped both hands over his mouth.",
+      "hash": "1f0e7c5f1c"
+    },
+    {
+      "id": "p6-s10",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Was a nasty fight about to break out?",
+      "fala": "Was a nasty fight about to break out?",
+      "hash": "84717adfec"
+    },
+    {
+      "id": "p6-s11",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "But Robin looked at his boots full of water and let out a hearty LAUGH.",
+      "fala": "But Robin looked at his boots full of water and let out a hearty laugh.",
+      "hash": "ba10c22b33"
+    },
+    {
+      "id": "p6-s12",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "“What a lovely bath!",
+      "fala": "What a lovely bath!",
+      "hash": "9cdc0f91ec"
+    },
+    {
+      "id": "p6-s13",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "You won fair and square!”",
+      "fala": "You won fair and square!",
+      "hash": "29b09f5a8e"
+    },
+    {
+      "id": "p6-s14",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "The giant gave a smile as wide as the world.",
+      "fala": "The giant gave a smile as wide as the world.",
+      "hash": "dc8af20ce8"
+    },
+    {
+      "id": "p6-s15",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "And he laughed so loudly that the little birds flew out of the branches in fright.",
+      "fala": "And he laughed so loudly that the little birds flew out of the branches in fright.",
+      "hash": "0da8c3cf8f"
+    },
+    {
+      "id": "p6-s16",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Then he held out his enormous hand and, with a single tug, pulled Robin out of the water.",
+      "fala": "Then he held out his enormous hand and, with a single tug, pulled Robin out of the water.",
+      "hash": "411278f82d"
+    },
+    {
+      "id": "p6-s17",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "The lad seemed as light as a leaf!",
+      "fala": "The lad seemed as light as a leaf!",
+      "hash": "f829cdec0a"
+    },
+    {
+      "id": "p6-s18",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "“You know how to lose with a smile, lad in green!” said the giant, helping Robin wring out his shirt.",
+      "fala": "You know how to lose with a smile, lad in green! said the giant, helping Robin wring out his shirt.",
+      "hash": "5b9dee569d"
+    },
+    {
+      "id": "p6-s19",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "“Anyone who can laugh at their own tumble has already won a FRIEND!”",
+      "fala": "Anyone who can laugh at their own tumble has already won a friend!",
+      "hash": "a6ab29bd1e"
+    },
+    {
+      "id": "p7-s0",
+      "pagina": 7,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 7. The Giant Called Little. A Topsy-Turvy Nickname",
+      "fala": "Chapter 7. The Giant Called Little. A Topsy-Turvy Nickname",
+      "hash": "e175c0d937"
+    },
+    {
+      "id": "p7-s1",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Robin sat down on the bank and emptied out his boots: a little stream poured out of each one!",
+      "fala": "Robin sat down on the bank and emptied out his boots: a little stream poured out of each one!",
+      "hash": "1439a1a588"
+    },
+    {
+      "id": "p7-s2",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "The giant told them that his name was John.",
+      "fala": "The giant told them that his name was John.",
+      "hash": "5ea566a660"
+    },
+    {
+      "id": "p7-s3",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "He was a woodcutter and a blacksmith, with the STRENGTH of a bear.",
+      "fala": "He was a woodcutter and a blacksmith, with the strength of a bear.",
+      "hash": "9a29d08cdf"
+    },
+    {
+      "id": "p7-s4",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "But the Sheriff’s guards had demanded a tax that no one could ever pay, and taken away his tools.",
+      "fala": "But the Sheriff’s guards had demanded a tax that no one could ever pay, and taken away his tools.",
+      "hash": "3c0324b8a6"
+    },
+    {
+      "id": "p7-s5",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "So John had run off to the forest.",
+      "fala": "So John had run off to the forest.",
+      "hash": "4ea4cda7a9"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Cricket came out from behind the fern, his eyes shining with tears.",
+      "fala": "Cricket came out from behind the fern, his eyes shining with tears.",
+      "hash": "1d5905a1a7"
+    },
+    {
+      "id": "p7-s7",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "“That’s just what happened to my dad!",
+      "fala": "That’s just what happened to my dad!",
+      "hash": "5cc78483e0"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "The Sheriff took the flour from the village and locked up Master Thomas, without a scrap of proof!”",
+      "fala": "The Sheriff took the flour from the village and locked up Master Thomas, without a scrap of proof!",
+      "hash": "9f44d2a908"
+    },
+    {
+      "id": "p7-s9",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "John frowned and thumped his staff on the ground: thud!",
+      "fala": "John frowned and thumped his staff on the ground: thud!",
+      "hash": "b550570d0b"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "“This Sheriff has gone much too far!”",
+      "fala": "This Sheriff has gone much too far!",
+      "hash": "bb47d6e7f2"
+    },
+    {
+      "id": "p7-s11",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Cricket stretched his neck to look up at the giant, high above.",
+      "fala": "Cricket stretched his neck to look up at the giant, high above.",
+      "hash": "5117696762"
+    },
+    {
+      "id": "p7-s12",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Then he patted the giant’s knee and said, laughing, “A great big friend like you deserves a topsy-turvy NICKNAME.",
+      "fala": "Then he patted the giant’s knee and said, laughing, A great big friend like you deserves a topsy-turvy nickname.",
+      "hash": "a32d893a58"
+    },
+    {
+      "id": "p7-s13",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "From this day on, you are Little John!”",
+      "fala": "From this day on, you are Little John!",
+      "hash": "fcbb8bd6f7"
+    },
+    {
+      "id": "p7-s14",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "The giant let out a booming laugh that made the leaves shake.",
+      "fala": "The giant let out a booming laugh that made the leaves shake.",
+      "hash": "2c4c4258d6"
+    },
+    {
+      "id": "p7-s15",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Robin put his hand on John’s broad shoulder.",
+      "fala": "Robin put his hand on John’s broad shoulder.",
+      "hash": "d09d3db487"
+    },
+    {
+      "id": "p7-s16",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "“Let’s go to the Great Oak and think of a way to set Master Thomas free.",
+      "fala": "Let’s go to the Great Oak and think of a way to set Master Thomas free.",
+      "hash": "c48271ff1c"
+    },
+    {
+      "id": "p7-s17",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Will you come with us?”",
+      "fala": "Will you come with us?",
+      "hash": "b7575b8102"
+    },
+    {
+      "id": "p7-s18",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Little John raised his staff: “I will!",
+      "fala": "Little John raised his staff: I will!",
+      "hash": "93fda3a2f0"
+    },
+    {
+      "id": "p7-s19",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Together, we’ll make a BAND like nothing the Sheriff has ever seen!”",
+      "fala": "Together, we’ll make a band like nothing the Sheriff has ever seen!",
+      "hash": "6a6d7f8c1c"
+    },
+    {
+      "id": "p7-s20",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "And the three of them crossed the bridge side by side.",
+      "fala": "And the three of them crossed the bridge side by side.",
+      "hash": "07ae66fdb0"
+    },
+    {
+      "id": "p8-s0",
+      "pagina": 8,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 8. The Secret of the Great Oak. A Plan Beneath the Leaves",
+      "fala": "Chapter 8. The Secret of the Great Oak. A Plan Beneath the Leaves",
+      "hash": "4a0cff11ae"
+    },
+    {
+      "id": "p8-s1",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "On the other side of Deep Stream, the trees grew taller and taller.",
+      "fala": "On the other side of Deep Stream, the trees grew taller and taller.",
+      "hash": "1b6843c11c"
+    },
+    {
+      "id": "p8-s2",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "At last the woods opened into a clearing full of golden rays of sunshine.",
+      "fala": "At last the woods opened into a clearing full of golden rays of sunshine.",
+      "hash": "add8472334"
+    },
+    {
+      "id": "p8-s3",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Right in the middle grew an enormous old OAK.",
+      "fala": "Right in the middle grew an enormous old oak.",
+      "hash": "280515b536"
+    },
+    {
+      "id": "p8-s4",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Not even twenty children holding hands could have hugged its trunk!",
+      "fala": "Not even twenty children holding hands could have hugged its trunk!",
+      "hash": "b5a7815c30"
+    },
+    {
+      "id": "p8-s5",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Maid Marian was already waiting there.",
+      "fala": "Maid Marian was already waiting there.",
+      "hash": "6d26619059"
+    },
+    {
+      "id": "p8-s6",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "She had got there first, by a shortcut!",
+      "fala": "She had got there first, by a shortcut!",
+      "hash": "b48af39301"
+    },
+    {
+      "id": "p8-s7",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Behind her, a hidden door in the hollow trunk led to a secret HIDEOUT.",
+      "fala": "Behind her, a hidden door in the hollow trunk led to a secret hideout.",
+      "hash": "2bae11da41"
+    },
+    {
+      "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "For Little John, she fetched the biggest green shirt she had.",
+      "fala": "For Little John, she fetched the biggest green shirt she had.",
+      "hash": "e7a3008daa"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "It fitted him just right!",
+      "fala": "It fitted him just right!",
+      "hash": "768a03155e"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Now the four friends were all dressed in forest green.",
+      "fala": "Now the four friends were all dressed in forest green.",
+      "hash": "c6040574f8"
+    },
+    {
+      "id": "p8-s11",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "Marian had been spying on the village from the top of a tree.",
+      "fala": "Marian had been spying on the village from the top of a tree.",
+      "hash": "47237755e8"
+    },
+    {
+      "id": "p8-s12",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "“The Sheriff has locked Master Thomas up in the stone jail,” she said.",
+      "fala": "The Sheriff has locked Master Thomas up in the stone jail, she said.",
+      "hash": "fa4da11a62"
+    },
+    {
+      "id": "p8-s13",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "“Right next to it is the storehouse, with the flour from all the families.",
+      "fala": "Right next to it is the storehouse, with the flour from all the families.",
+      "hash": "ed1f24cb34"
+    },
+    {
+      "id": "p8-s14",
+      "pagina": 8,
+      "paragrafo": 2,
+      "texto": "And two guards are watching the gate.”",
+      "fala": "And two guards are watching the gate.",
+      "hash": "b9bd63bd28"
+    },
+    {
+      "id": "p8-s15",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Sitting on the roots of the oak, Robin picked up a twig and scratched a clever PLAN in the earth.",
+      "fala": "Sitting on the roots of the oak, Robin picked up a twig and scratched a clever plan in the earth.",
+      "hash": "393d57bb46"
+    },
+    {
+      "id": "p8-s16",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "They would do it towards evening, with no fighting and no one getting hurt.",
+      "fala": "They would do it towards evening, with no fighting and no one getting hurt.",
+      "hash": "cd945fa7af"
+    },
+    {
+      "id": "p8-s17",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Marian would distract the guards.",
+      "fala": "Marian would distract the guards.",
+      "hash": "e04f7bba86"
+    },
+    {
+      "id": "p8-s18",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "Little John would lift Cricket up to the little window of the jail.",
+      "fala": "Little John would lift Cricket up to the little window of the jail.",
+      "hash": "28646c0c2f"
+    },
+    {
+      "id": "p8-s19",
+      "pagina": 8,
+      "paragrafo": 3,
+      "texto": "And Robin would open the storehouse, so the flour could go back to the families before nightfall!",
+      "fala": "And Robin would open the storehouse, so the flour could go back to the families before nightfall!",
+      "hash": "d9723fe6fe"
+    },
+    {
+      "id": "p9-s0",
+      "pagina": 9,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 9. The High Window and the Key. Not a Sound at the Jail",
+      "fala": "Chapter 9. The High Window and the Key. Not a Sound at the Jail",
+      "hash": "570631a6bb"
+    },
+    {
+      "id": "p9-s1",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Late in the afternoon, the sky turned orange.",
+      "fala": "Late in the afternoon, the sky turned orange.",
+      "hash": "67df7d119f"
+    },
+    {
+      "id": "p9-s2",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Without a sound, the Green Band crept up close to the stone JAIL.",
+      "fala": "Without a sound, the Green Band crept up close to the stone jail.",
+      "hash": "80e3dd369a"
+    },
+    {
+      "id": "p9-s3",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "In front of the gate, Maid Marian dropped a basket of apples, on purpose.",
+      "fala": "In front of the gate, Maid Marian dropped a basket of apples, on purpose.",
+      "hash": "6bbb8ceab4"
+    },
+    {
+      "id": "p9-s4",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "The guards ran after the apples, all the way down the hill.",
+      "fala": "The guards ran after the apples, all the way down the hill.",
+      "hash": "dea6b92141"
+    },
+    {
+      "id": "p9-s5",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "The back wall was clear!",
+      "fala": "The back wall was clear!",
+      "hash": "59baaaf0dc"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Little John leaned against the wall and lifted Cricket onto his shoulders, as if he weighed nothing at all.",
+      "fala": "Little John leaned against the wall and lifted Cricket onto his shoulders, as if he weighed nothing at all.",
+      "hash": "74d469165d"
+    },
+    {
+      "id": "p9-s7",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "The boy reached the little window high up and slipped inside.",
+      "fala": "The boy reached the little window high up and slipped inside.",
+      "hash": "122a6ec244"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "He didn’t make a peep, not even a chirp!",
+      "fala": "He didn’t make a peep, not even a chirp!",
+      "hash": "cf9b4e30c2"
+    },
+    {
+      "id": "p9-s9",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Behind the bars, there sat his father.",
+      "fala": "Behind the bars, there sat his father.",
+      "hash": "1cd9a46205"
+    },
+    {
+      "id": "p9-s10",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "“Psst, Dad!",
+      "fala": "Psst, Dad!",
+      "hash": "8cd1a989dd"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "I’ve come to get you out of here!”",
+      "fala": "I’ve come to get you out of here!",
+      "hash": "9f5f541672"
+    },
+    {
+      "id": "p9-s12",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "On a nail in the wall hung the iron KEY.",
+      "fala": "On a nail in the wall hung the iron key.",
+      "hash": "49f28510ac"
+    },
+    {
+      "id": "p9-s13",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Cricket stood on tiptoe, took the key and unlocked the cell: click!",
+      "fala": "Cricket stood on tiptoe, took the key and unlocked the cell: click!",
+      "hash": "4566bb3cc6"
+    },
+    {
+      "id": "p9-s14",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Father and son hugged each other, ever so quietly.",
+      "fala": "Father and son hugged each other, ever so quietly.",
+      "hash": "0d6eee8714"
+    },
+    {
+      "id": "p9-s15",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Meanwhile, Robin hopped in through the storehouse window.",
+      "fala": "Meanwhile, Robin hopped in through the storehouse window.",
+      "hash": "05c15ceb34"
+    },
+    {
+      "id": "p9-s16",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Inside, he tied a strong ROPE around the first sack of flour.",
+      "fala": "Inside, he tied a strong rope around the first sack of flour.",
+      "hash": "f7cdb413c8"
+    },
+    {
+      "id": "p9-s17",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "The sacks went down on the rope, one by one.",
+      "fala": "The sacks went down on the rope, one by one.",
+      "hash": "cd722da5f6"
+    },
+    {
+      "id": "p9-s18",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Down below, Little John caught each one in his arms, like pillows.",
+      "fala": "Down below, Little John caught each one in his arms, like pillows.",
+      "hash": "4a884a5f05"
+    },
+    {
+      "id": "p9-s19",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Now there was just the last sack to go, and the back gate to open!",
+      "fala": "Now there was just the last sack to go, and the back gate to open!",
+      "hash": "661c5130b2"
+    },
+    {
+      "id": "p9-s20",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "And the Sheriff could turn up at any moment on his afternoon rounds.",
+      "fala": "And the Sheriff could turn up at any moment on his afternoon rounds.",
+      "hash": "da8f6cac19"
+    },
+    {
+      "id": "p10-s0",
+      "pagina": 10,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 10. Thieves or Heroes? Giving Back Isn’t Stealing!",
+      "fala": "Chapter 10. Thieves or Heroes? Giving Back Isn’t Stealing!",
+      "hash": "c12b2ef56c"
+    },
+    {
+      "id": "p10-s1",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Master Thomas walked out through the back gate, a free man.",
+      "fala": "Master Thomas walked out through the back gate, a free man.",
+      "hash": "58e656e1c9"
+    },
+    {
+      "id": "p10-s2",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "At that very moment, Little John slung three sacks of FLOUR over each shoulder.",
+      "fala": "At that very moment, Little John slung three sacks of flour over each shoulder.",
+      "hash": "2fc107e098"
+    },
+    {
+      "id": "p10-s3",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "The group ran off down the road, from cottage to cottage.",
+      "fala": "The group ran off down the road, from cottage to cottage.",
+      "hash": "82e3db82bd"
+    },
+    {
+      "id": "p10-s4",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "At every door, they left the two sacks that the guards had taken that morning.",
+      "fala": "At every door, they left the two sacks that the guards had taken that morning.",
+      "hash": "6c33c7fe34"
+    },
+    {
+      "id": "p10-s5",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Just then, the SHERIFF came round the corner with his guards.",
+      "fala": "Just then, the sheriff came round the corner with his guards.",
+      "hash": "de785b70b7"
+    },
+    {
+      "id": "p10-s6",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "He saw the open cell, the empty storehouse and a group in green near the trees.",
+      "fala": "He saw the open cell, the empty storehouse and a group in green near the trees.",
+      "hash": "de71bf3803"
+    },
+    {
+      "id": "p10-s7",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "He turned as purple as his own cloak!",
+      "fala": "He turned as purple as his own cloak!",
+      "hash": "4618da0716"
+    },
+    {
+      "id": "p10-s8",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "He didn’t want to admit that he had locked up a man without proof.",
+      "fala": "He didn’t want to admit that he had locked up a man without proof.",
+      "hash": "bf7f77821d"
+    },
+    {
+      "id": "p10-s9",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "So he pointed his finger and bellowed, “Catch those thieves!",
+      "fala": "So he pointed his finger and bellowed, Catch those thieves!",
+      "hash": "8c2a93b707"
+    },
+    {
+      "id": "p10-s10",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Robin Hood’s band has stolen the king’s flour!”",
+      "fala": "Robin Hood’s band has stolen the king’s flour!",
+      "hash": "552b3abf2e"
+    },
+    {
+      "id": "p10-s11",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Robin stopped at the edge of the woods and spoke up, loud and clear, so the whole village could hear the TRUTH: “We are not thieves!",
+      "fala": "Robin stopped at the edge of the woods and spoke up, loud and clear, so the whole village could hear the truth: We are not thieves!",
+      "hash": "4e8ffcfbeb"
+    },
+    {
+      "id": "p10-s12",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Giving back isn’t stealing!",
+      "fala": "Giving back isn’t stealing!",
+      "hash": "e9ea63d2a3"
+    },
+    {
+      "id": "p10-s13",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "This flour belongs to the families, and you took it by force.",
+      "fala": "This flour belongs to the families, and you took it by force.",
+      "hash": "69527702fb"
+    },
+    {
+      "id": "p10-s14",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "And Master Thomas is an honest man, locked up without a scrap of proof!”",
+      "fala": "And Master Thomas is an honest man, locked up without a scrap of proof!",
+      "hash": "7ee6625e31"
+    },
+    {
+      "id": "p10-s15",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "At the windows, the villagers smiled, hugging their flour tight.",
+      "fala": "At the windows, the villagers smiled, hugging their flour tight.",
+      "hash": "c07c16a02b"
+    },
+    {
+      "id": "p10-s16",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "The Sheriff was so furious that he kept whacking his hat on the ground.",
+      "fala": "The Sheriff was so furious that he kept whacking his hat on the ground.",
+      "hash": "d2c4c8d746"
+    },
+    {
+      "id": "p10-s17",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "But when the guards reached the trees, they found no one at all.",
+      "fala": "But when the guards reached the trees, they found no one at all.",
+      "hash": "d9cd08c28b"
+    },
+    {
+      "id": "p10-s18",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "The five friends had already vanished into the leaves of Sherwood.",
+      "fala": "The five friends had already vanished into the leaves of Sherwood.",
+      "hash": "55b7e97c41"
+    },
+    {
+      "id": "p11-s0",
+      "pagina": 11,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Chapter 11. Warm Bread and a New Trap. Gold That Hides Danger",
+      "fala": "Chapter 11. Warm Bread and a New Trap. Gold That Hides Danger",
+      "hash": "922b890524"
+    },
+    {
+      "id": "p11-s1",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "That night, the Great Oak filled up with lanterns, hanging from its branches like glow-worms.",
+      "fala": "That night, the Great Oak filled up with lanterns, hanging from its branches like glow-worms.",
+      "hash": "86b555d129"
+    },
+    {
+      "id": "p11-s2",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Free and happy at last, Master Thomas made a BANQUET: warm bread from the clay oven, sweet apples and cheese.",
+      "fala": "Free and happy at last, Master Thomas made a banquet: warm bread from the clay oven, sweet apples and cheese.",
+      "hash": "4885861554"
+    },
+    {
+      "id": "p11-s3",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "The smell of bread drifted all the way up to the stars.",
+      "fala": "The smell of bread drifted all the way up to the stars.",
+      "hash": "4a6c5441d9"
+    },
+    {
+      "id": "p11-s4",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "And Cricket hugged his father tight and wouldn’t let go for anything!",
+      "fala": "And Cricket hugged his father tight and wouldn’t let go for anything!",
+      "hash": "077950c248"
+    },
+    {
+      "id": "p11-s5",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Robin raised his mug, and his friends raised theirs.",
+      "fala": "Robin raised his mug, and his friends raised theirs.",
+      "hash": "8a835efdcb"
+    },
+    {
+      "id": "p11-s6",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "“As long as the king won’t look after his people, and the Sheriff makes them pay what isn’t fair, we will be right here!",
+      "fala": "As long as the king won’t look after his people, and the Sheriff makes them pay what isn’t fair, we will be right here!",
+      "hash": "914b070d85"
+    },
+    {
+      "id": "p11-s7",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "We are the Green Band of the Great Oak!”",
+      "fala": "We are the Green Band of the Great Oak!",
+      "hash": "657ee6692c"
+    },
+    {
+      "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Everyone tapped their mugs together: clink, clink!",
+      "fala": "Everyone tapped their mugs together: clink, clink!",
+      "hash": "ff6c13a840"
+    },
+    {
+      "id": "p11-s9",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Just then, Maid Marian came running from Nottingham with a notice in her hand.",
+      "fala": "Just then, Maid Marian came running from Nottingham with a notice in her hand.",
+      "hash": "2d71313a53"
+    },
+    {
+      "id": "p11-s10",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "The Sheriff had nailed it up in the market square.",
+      "fala": "The Sheriff had nailed it up in the market square.",
+      "hash": "d1801246ec"
+    },
+    {
+      "id": "p11-s11",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "It announced a great archery contest.",
+      "fala": "It announced a great archery contest.",
+      "hash": "7563eb5747"
+    },
+    {
+      "id": "p11-s12",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "And the prize was an ARROW made of solid gold!",
+      "fala": "And the prize was an arrow made of solid gold!",
+      "hash": "e0b1b21d29"
+    },
+    {
+      "id": "p11-s13",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "“It’s a TRAP!” warned Marian.",
+      "fala": "It’s a trap! warned Marian.",
+      "hash": "d17d0009cd"
+    },
+    {
+      "id": "p11-s14",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "“The Sheriff knows that nobody can shoot like Robin.",
+      "fala": "The Sheriff knows that nobody can shoot like Robin.",
+      "hash": "40e32c83b3"
+    },
+    {
+      "id": "p11-s15",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "The square will be full of guards, waiting for those green clothes to turn up!”",
+      "fala": "The square will be full of guards, waiting for those green clothes to turn up!",
+      "hash": "71c9476926"
+    },
+    {
+      "id": "p11-s16",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Robin looked at the arrow drawn on the notice.",
+      "fala": "Robin looked at the arrow drawn on the notice.",
+      "hash": "16be303caa"
+    },
+    {
+      "id": "p11-s17",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "With that gold, he could buy food and blankets for the whole village.",
+      "fala": "With that gold, he could buy food and blankets for the whole village.",
+      "hash": "1830260f22"
+    },
+    {
+      "id": "p11-s18",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "He winked at his friends: “We’re going to the contest.",
+      "fala": "He winked at his friends: We’re going to the contest.",
+      "hash": "2512163c93"
+    },
+    {
+      "id": "p11-s19",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "But we’ll do it the cleverest way in all the world!”",
+      "fala": "But we’ll do it the cleverest way in all the world!",
+      "hash": "471317e658"
+    }
+  ],
+  "palavras": [
+    {
+      "slug": "forest",
+      "palavra": "FOREST",
+      "silabas": "FOR • EST",
+      "fala": "for... est... forest!",
+      "hash": "3396a6be31"
+    },
+    {
+      "slug": "friends",
+      "palavra": "FRIENDS",
+      "silabas": "FRIENDS",
+      "fala": "friends... friends!",
+      "hash": "8d119a1f64"
+    },
+    {
+      "slug": "justice",
+      "palavra": "JUSTICE",
+      "silabas": "JUS • TICE",
+      "fala": "jus... tice... justice!",
+      "hash": "565d8fb744"
+    },
+    {
+      "slug": "palace",
+      "palavra": "PALACE",
+      "silabas": "PAL • ACE",
+      "fala": "pal... ace... palace!",
+      "hash": "562998f983"
+    },
+    {
+      "slug": "feast",
+      "palavra": "FEAST",
+      "silabas": "FEAST",
+      "fala": "feast... feast!",
+      "hash": "a058a5d31b"
+    },
+    {
+      "slug": "tax",
+      "palavra": "TAX",
+      "silabas": "TAX",
+      "fala": "tax... tax!",
+      "hash": "b4e07be61e"
+    },
+    {
+      "slug": "mill",
+      "palavra": "MILL",
+      "silabas": "MILL",
+      "fala": "mill... mill!",
+      "hash": "f16fb99b4b"
+    },
+    {
+      "slug": "miller",
+      "palavra": "MILLER",
+      "silabas": "MILL • ER",
+      "fala": "mill... er... miller!",
+      "hash": "3f6ecc19b4"
+    },
+    {
+      "slug": "flour",
+      "palavra": "FLOUR",
+      "silabas": "FLOUR",
+      "fala": "flour... flour!",
+      "hash": "9695a0962a"
+    },
+    {
+      "slug": "courage",
+      "palavra": "COURAGE",
+      "silabas": "COUR • AGE",
+      "fala": "cour... age... courage!",
+      "hash": "23e1860de7"
+    },
+    {
+      "slug": "sum",
+      "palavra": "SUM",
+      "silabas": "SUM",
+      "fala": "sum... sum!",
+      "hash": "a8b6c54353"
+    },
+    {
+      "slug": "proof",
+      "palavra": "PROOF",
+      "silabas": "PROOF",
+      "fala": "proof... proof!",
+      "hash": "8840b7afb9"
+    },
+    {
+      "slug": "green",
+      "palavra": "GREEN",
+      "silabas": "GREEN",
+      "fala": "green... green!",
+      "hash": "8eb5dce13d"
+    },
+    {
+      "slug": "hood",
+      "palavra": "HOOD",
+      "silabas": "HOOD",
+      "fala": "hood... hood!",
+      "hash": "c46a6efdc2"
+    },
+    {
+      "slug": "horn",
+      "palavra": "HORN",
+      "silabas": "HORN",
+      "fala": "horn... horn!",
+      "hash": "fc7bab0c6e"
+    },
+    {
+      "slug": "stream",
+      "palavra": "STREAM",
+      "silabas": "STREAM",
+      "fala": "stream... stream!",
+      "hash": "29fb16942c"
+    },
+    {
+      "slug": "bridge",
+      "palavra": "BRIDGE",
+      "silabas": "BRIDGE",
+      "fala": "bridge... bridge!",
+      "hash": "e808bb1d14"
+    },
+    {
+      "slug": "staff",
+      "palavra": "STAFF",
+      "silabas": "STAFF",
+      "fala": "staff... staff!",
+      "hash": "461b0d945d"
+    },
+    {
+      "slug": "tumble",
+      "palavra": "TUMBLE",
+      "silabas": "TUM • BLE",
+      "fala": "tum... ble... tumble!",
+      "hash": "262f368438"
+    },
+    {
+      "slug": "laugh",
+      "palavra": "LAUGH",
+      "silabas": "LAUGH",
+      "fala": "laugh... laugh!",
+      "hash": "9b372cdd91"
+    },
+    {
+      "slug": "friend",
+      "palavra": "FRIEND",
+      "silabas": "FRIEND",
+      "fala": "friend... friend!",
+      "hash": "5ce38c3393"
+    },
+    {
+      "slug": "strength",
+      "palavra": "STRENGTH",
+      "silabas": "STRENGTH",
+      "fala": "strength... strength!",
+      "hash": "a7dc582a86"
+    },
+    {
+      "slug": "nickname",
+      "palavra": "NICKNAME",
+      "silabas": "NICK • NAME",
+      "fala": "nick... name... nickname!",
+      "hash": "a25a5e1df0"
+    },
+    {
+      "slug": "band",
+      "palavra": "BAND",
+      "silabas": "BAND",
+      "fala": "band... band!",
+      "hash": "6e8e0228ec"
+    },
+    {
+      "slug": "oak",
+      "palavra": "OAK",
+      "silabas": "OAK",
+      "fala": "oak... oak!",
+      "hash": "6c8442829c"
+    },
+    {
+      "slug": "hideout",
+      "palavra": "HIDEOUT",
+      "silabas": "HIDE • OUT",
+      "fala": "hide... out... hideout!",
+      "hash": "71a8f8f08b"
+    },
+    {
+      "slug": "plan",
+      "palavra": "PLAN",
+      "silabas": "PLAN",
+      "fala": "plan... plan!",
+      "hash": "c6b981731c"
+    },
+    {
+      "slug": "jail",
+      "palavra": "JAIL",
+      "silabas": "JAIL",
+      "fala": "jail... jail!",
+      "hash": "1dcfc9a13e"
+    },
+    {
+      "slug": "key",
+      "palavra": "KEY",
+      "silabas": "KEY",
+      "fala": "key... key!",
+      "hash": "b965697741"
+    },
+    {
+      "slug": "rope",
+      "palavra": "ROPE",
+      "silabas": "ROPE",
+      "fala": "rope... rope!",
+      "hash": "b95c4b61bf"
+    },
+    {
+      "slug": "sheriff",
+      "palavra": "SHERIFF",
+      "silabas": "SHER • IFF",
+      "fala": "sher... iff... sheriff!",
+      "hash": "de039f8f67"
+    },
+    {
+      "slug": "truth",
+      "palavra": "TRUTH",
+      "silabas": "TRUTH",
+      "fala": "truth... truth!",
+      "hash": "90ca003830"
+    },
+    {
+      "slug": "banquet",
+      "palavra": "BANQUET",
+      "silabas": "BAN • QUET",
+      "fala": "ban... quet... banquet!",
+      "hash": "07fa968c08"
+    },
+    {
+      "slug": "arrow",
+      "palavra": "ARROW",
+      "silabas": "AR • ROW",
+      "fala": "ar... row... arrow!",
+      "hash": "1384fcd0c7"
+    },
+    {
+      "slug": "trap",
+      "palavra": "TRAP",
+      "silabas": "TRAP",
+      "fala": "trap... trap!",
+      "hash": "d269b8f5e5"
+    }
+  ],
+  "audioFalas": "robin-hood/audio/falas-en/<id>.mp3",
+  "falas": [
+    {
+      "id": "help-robin-and-cricket-vanish-am-0e8d69",
+      "tipo": "comando",
+      "chave": "Help Robin and Cricket vanish among the leaves! Tap the cards in the right order: GREEN, HOOD and HORN, before the guards arrive.",
+      "texto": "Help Robin and Cricket vanish among the leaves! Tap the cards in the right order: GREEN, HOOD and HORN, before the guards arrive.",
+      "fala": "Help Robin and Cricket vanish among the leaves! Tap the cards in the right order: GREEN, HOOD and HORN, before the guards arrive.",
+      "hash": "a90075a702",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "green-bc74f4",
+      "tipo": "cartao",
+      "chave": "green",
+      "texto": "green",
+      "fala": "green",
+      "hash": "129fb65057",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "hood-1006ba",
+      "tipo": "cartao",
+      "chave": "hood",
+      "texto": "hood",
+      "fala": "hood",
+      "hash": "ecf63fe03a",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "horn-bd6ad7",
+      "tipo": "cartao",
+      "chave": "horn",
+      "texto": "horn",
+      "fala": "horn",
+      "hash": "22b3eafa44",
+      "paginas": [
+        4
+      ]
+    },
+    {
+      "id": "read-the-cards-and-tap-them-in-t-7bed09",
+      "tipo": "comando",
+      "chave": "Read the cards and tap them in the order things happened at the stream: BRIDGE, TUMBLE, LAUGH and FRIEND. With every tap, the story takes a step forward!",
+      "texto": "Read the cards and tap them in the order things happened at the stream: BRIDGE, TUMBLE, LAUGH and FRIEND. With every tap, the story takes a step forward!",
+      "fala": "Read the cards and tap them in the order things happened at the stream: BRIDGE, TUMBLE, LAUGH and FRIEND. With every tap, the story takes a step forward!",
+      "hash": "2e001508c4",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "bridge-2fa198",
+      "tipo": "cartao",
+      "chave": "bridge",
+      "texto": "bridge",
+      "fala": "bridge",
+      "hash": "c9d11e50ed",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "tumble-d97b68",
+      "tipo": "cartao",
+      "chave": "tumble",
+      "texto": "tumble",
+      "fala": "tumble",
+      "hash": "984d7fbc27",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "laugh-dea455",
+      "tipo": "cartao",
+      "chave": "laugh",
+      "texto": "laugh",
+      "fala": "laugh",
+      "hash": "c8b433bbf8",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "friend-e69867",
+      "tipo": "cartao",
+      "chave": "friend",
+      "texto": "friend",
+      "fala": "friend",
+      "hash": "60759a0908",
+      "paginas": [
+        6
+      ]
+    },
+    {
+      "id": "help-with-the-silent-rescue-look-b70c22",
+      "tipo": "comando",
+      "chave": "Help with the silent rescue! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!",
+      "texto": "Help with the silent rescue! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!",
+      "fala": "Help with the silent rescue! Look at the picture up above and tap the right word. Careful: some look-alike words want to trick you!",
+      "hash": "c7dc133c5e",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "key-a62f22",
+      "tipo": "cartao",
+      "chave": "key",
+      "texto": "key",
+      "fala": "key",
+      "hash": "4205a95b7a",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "rope-039769",
+      "tipo": "cartao",
+      "chave": "rope",
+      "texto": "rope",
+      "fala": "rope",
+      "hash": "794285e371",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "flour-3bcfa7",
+      "tipo": "cartao",
+      "chave": "flour",
+      "texto": "flour",
+      "fala": "flour",
+      "hash": "f60bc8efcf",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "knee-your-knee-helps-you-bend-yo-f41ce4",
+      "tipo": "pegadinha",
+      "chave": "Knee? Your knee helps you bend your leg, but it can’t open a lock! Let’s choose again!",
+      "texto": "Knee? Your knee helps you bend your leg, but it can’t open a lock! Let’s choose again!",
+      "fala": "Knee? Your knee helps you bend your leg, but it can’t open a lock! Let’s choose again!",
+      "hash": "506cd8fa67",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "rose-a-rose-smells-lovely-but-it-f2b3ee",
+      "tipo": "pegadinha",
+      "chave": "Rose? A rose smells lovely, but it can’t tie up a heavy sack! Let’s try again!",
+      "texto": "Rose? A rose smells lovely, but it can’t tie up a heavy sack! Let’s try again!",
+      "fala": "Rose? A rose smells lovely, but it can’t tie up a heavy sack! Let’s try again!",
+      "hash": "12c9e3fee4",
+      "paginas": [
+        9
+      ]
+    },
+    {
+      "id": "floor-we-walk-on-the-floor-but-y-e41340",
+      "tipo": "pegadinha",
+      "chave": "Floor? We walk on the floor, but you can’t bake bread with it! Let’s find the right word!",
+      "texto": "Floor? We walk on the floor, but you can’t bake bread with it! Let’s find the right word!",
+      "fala": "Floor? We walk on the floor, but you can’t bake bread with it! Let’s find the right word!",
+      "hash": "94717e0114",
+      "paginas": [
+        9
+      ]
+    }
+  ]
+}

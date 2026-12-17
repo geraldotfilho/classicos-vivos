@@ -3,6 +3,36 @@
   "capitulo": "😂 Chapter 6 • A Splash of Laughter",
   "titulo": "Who Fell in the Stream?",
   "texto": "Clack, clonk, clack! Robin’s stick and the giant’s staff crossed in the air. The two of them swayed on the trunk like circus acrobats. Robin jumped one way, dodged the other and very nearly won. But his boot stepped on some wet moss and slipped!\n\nSplosh! Robin took a proper {{TUMBLE|TUM • BLE|💦}} and landed on his bottom in the middle of the stream. Water splashed everywhere and soaked even the red feather on his hood! Behind the fern, Cricket clapped both hands over his mouth. Was a nasty fight about to break out?\n\nBut Robin looked at his boots full of water and let out a hearty {{LAUGH|LAUGH|😂}}. “What a lovely bath! You won fair and square!” The giant gave a smile as wide as the world. And he laughed so loudly that the little birds flew out of the branches in fright.\n\nThen he held out his enormous hand and, with a single tug, pulled Robin out of the water. The lad seemed as light as a leaf! “You know how to lose with a smile, lad in green!” said the giant, helping Robin wring out his shirt. “Anyone who can laugh at their own tumble has already won a {{FRIEND|FRIEND|🤝}}!”",
+  "cartoes": {
+    "ordem": [
+      "ponte",
+      "tombo",
+      "risada",
+      "amigo"
+    ],
+    "itens": [
+      {
+        "id": "risada",
+        "palavra": "LAUGH",
+        "emoji": "💧"
+      },
+      {
+        "id": "amigo",
+        "palavra": "FRIEND",
+        "emoji": "💧"
+      },
+      {
+        "id": "ponte",
+        "palavra": "BRIDGE",
+        "emoji": "💧"
+      },
+      {
+        "id": "tombo",
+        "palavra": "TUMBLE",
+        "emoji": "💧"
+      }
+    ]
+  },
   "textos": {
     "Leia os cartões e toque na ordem do que aconteceu no riacho: PONTE, TOMBO, RISADA e AMIGO. A cada toque, a história anda um passo!": "Read the cards and tap them in the order things happened at the stream: BRIDGE, TUMBLE, LAUGH and FRIEND. With every tap, the story takes a step forward!",
     "Robin Hood sentado dentro da água rasa do riacho rindo muito, enquanto o gigante estende a mão sorrindo da ponte e Grilo (de roupa verde) espia alegre da margem": "Robin Hood sitting in the shallow water of the stream, laughing hard, while the giant smiles and reaches out a hand from the bridge and Cricket (dressed in green) peeks out happily from the bank",

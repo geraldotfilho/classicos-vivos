@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-15: Robin Hood — coleção completa! Parte 6 narrada em PT-BR e publicada na estante principal!)
+# 🔁 Retomada — onde o trabalho parou (2026-12-17: Robin Hood em inglês — Livro 1 traduzido e publicado; próximo: Livro 2)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,17 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-17 (Robin Hood em inglês: equipe de tradução + Livro 1 publicado, Claude)**:
+  - A pedido do humano, a tradução inglesa de *Robin Hood* é feita **por uma equipe de especialistas, capítulo a capítulo, um livro (Parte) por tarefa**, para o contexto não crescer demais. Equipe, fluxo e prompts de cada papel: [`EQUIPE-TRADUCAO-INGLES.md`](EQUIPE-TRADUCAO-INGLES.md). Nomes e termos fixos: [`traducao/GLOSSARIO-ROBIN-HOOD-EN.md`](traducao/GLOSSARIO-ROBIN-HOOD-EN.md). Inventário das canções das Partes 4–6: [`traducao/robin-hood-en/CANCOES.md`](traducao/robin-hood-en/CANCOES.md).
+  - **Livro 1 (Parte 1, capa + Caps. 1–11) em inglês britânico publicado**: [`robin-hood/traducoes/parte-1.en.js`](../robin-hood/traducoes/parte-1.en.js), montado das páginas em `docs/traducao/robin-hood-en/parte-1/en/` (decisões de cada página em `.../mural/`). `conferir:traducoes` com 0 erro e 0 aviso; descrição da estante em inglês (`i18n-site.js`) e `sw.js` atualizados. Escolhas e pendências no caderno [`cadernos/robin-hood-parte-1.md`](cadernos/robin-hood-parte-1.md) §8.
+  - **Ferramentas**: `tools/traducao-capitulos.mjs` (`preparar | montar | conferir <livro> <parte> <idioma> [NN]`) e o exportador `tools/traducoes.mjs` passou a pegar as legendas em lista dentro de `realCena` (as `fonte-robin-hood-parte-N.json` foram regeneradas).
+  - **Gasto: US$ 0,00** (nenhuma chamada de API).
+  - 🛑 **Próximo passo — Livro 2 (Parte 2, *The Golden Arrow*), numa tarefa nova**: ler `EQUIPE-TRADUCAO-INGLES.md` §7, o glossário, `CANCOES.md` e o caderno da Parte 1 §8; rodar `npm run exportar:traducoes` e `node tools/traducao-capitulos.mjs preparar robin-hood 2 en`; seguir página por página com a equipe; montar, conferir, atualizar `rh2Desc` em `i18n-site.js`, `npm run build` e entregar na main. Um livro por tarefa; as canções entram a partir do Livro 4 (`@letrista-en`, letra nova com sentido parecido, aprovada pelo humano antes de qualquer Lyria). Ainda falta corrigir os nomes da descrição inglesa das Partes 4–5 em `i18n-site.js` (“Dona Rosa do Prado”) quando chegar a vez delas.
+  - 💰 **Depende do sim do humano ao gasto (rodar no Claude Code dele, onde está a chave)**:
+    - **Narração inglesa por parte**: escolher a voz inglesa em `robin-hood/audio/vozes.js` (`idioma: 'en'`) e o elenco, depois `npm run gravar:narracao` no modo Flex. O roteiro da Parte 1 já está em `docs/narracao/frases-robin-hood-parte-1-en.json`. Estimativa: **cerca de US$ 0,15 a 0,25 por parte** (a narração portuguesa da Parte 1 custou US$ 0,12, mais palavras-chave e falas); as seis partes, cerca de US$ 1,00 a 1,50.
+    - **Canções em inglês (Partes 4–6)**: depois que o humano aprovar as letras, gravar no Lyria (cerca de US$ 0,08 por tomada; conte 3 a 5 tomadas por canção).
+    - Até lá, o site lê o inglês com a voz do próprio aparelho.
 
 - **2026-12-15 (noite — publicação final da Robin Hood Parte 6 na estante principal, Antigravity)**:
   - **Ajuste de perspectiva na Pág. 4 (Cap. 75)**: calibrado o trajeto, a escala do rei (crescendo no primeiro plano até `h = 650`, proporcional a Dona Nina em `h = 610` com espelhamento ao receber o pão, e encolhendo colina acima até `h = 195` diante do portão) e o zoom da câmera em `robin-hood/parte-6.html` e `tools/arte/rh6-panoramicas/p4-p5.js` (commit `4da58a5`).

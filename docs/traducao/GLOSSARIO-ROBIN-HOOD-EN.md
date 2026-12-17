@@ -88,7 +88,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | pegadinhas do pedido (CHUVA, COROA, VARINHA) | **KNEE** (~KEY), **ROSE** (~ROPE), **FLOOR** (~FLOUR) | P1 p09, `cartoes` próprio em inglês (ids `key`, `rope`, `flour`; pegadinhas `knee`, `rose`, `floor`). Pegadinha parecida com a resposta **em inglês**; nunca um homófono (FLOWER/FLOUR vira teste de ortografia) |
 | Esconderijo do Grande Carvalho (selo) | **the Hideout in the Great Oak** | P1 p08; esconderijo = *hideout* |
 | prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
-| devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
+| devolver não é roubar | **giving back isn't stealing** | lema do bando; P1 p10 (fala de Robin, título *Giving Back Isn’t Stealing!*, selo *Giving Back the Bread They Took Isn’t Stealing!*); refrão na P4: o `@letrista-en` confere quando chegar lá (citação marcada em `CANCOES.md`) |
+| cartaz (do Xerife, da Flecha de Ouro) | **notice** | P1 p11; *poster* é anacrônico; volta na Parte 2 |
+| praça (de Nortigão) | **market square** / **the square** | P1 p11 |
+| tim, tim! (brinde) | **clink, clink!** (*Everyone tapped their mugs together: clink, clink!*) | P1 p11; volta nas Partes 2 e 3 |
+| vaga-lumes | **glow-worms** | P1 p11; *firefly* soa americano; volta na Parte 5 |
+| banquete | **banquet** (palavra-chave); *festa* segue **feast** | P1 p11 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -128,6 +133,12 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p09 | CADEIA | JAIL | JAIL |
 | P1 p09 | CHAVE | KEY | KEY |
 | P1 p09 | CORDA | ROPE | ROPE |
+| P1 p10 | FARINHA | FLOUR | FLOUR |
+| P1 p10 | XERIFE | SHERIFF | SHER • IFF |
+| P1 p10 | VERDADE | TRUTH | TRUTH |
+| P1 p11 | BANQUETE | BANQUET | BAN • QUET |
+| P1 p11 | FLECHA | ARROW | AR • ROW |
+| P1 p11 | ARMADILHA | TRAP | TRAP |
 
 ## 5. Canções
 

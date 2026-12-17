@@ -111,6 +111,8 @@ function conferirPagina(i, livro, tr, avisar, errar) {
     const cena = original.cena || {};
     const ptPar = Texto.frasesDaPagina(original.texto || '', i);
     const trPar = Texto.frasesDaPagina(tr.texto || '', i);
+    // Cartões em ordem: AGENTS.md §2.8 pede `cartoes: { ordem, itens }` no idioma (o conferir:traducoes também acusa)
+    if (cena.cartoes && cena.cartoes.tipo === 'ordem' && !(tr.cartoes && tr.cartoes.ordem && tr.cartoes.itens)) errar(`página ${i}: atividade em ordem precisa de "cartoes": { "ordem", "itens" } com as palavras no idioma`);
     const sincronizada = cena.narracaoEtapas !== undefined || cena.narracaoAcoes !== undefined;
     if (ptPar.length !== trPar.length) (sincronizada ? errar : avisar)(`página ${i}: ${trPar.length} parágrafos, o original tem ${ptPar.length}`);
     if (sincronizada) {
@@ -152,7 +154,7 @@ function conferir(apenas) {
         if (p.hash !== original.hash) avisar(`página ${i}: hash ${p.hash} ≠ ${original.hash} (o português mudou?)`);
         const faltam = original.textos.map(t => t.texto).filter(t => !(t in (p.textos || {})));
         if (faltam.length) errar(`página ${i}: faltam ${faltam.length} textos soltos: ${faltam.slice(0, 3).map(x => JSON.stringify(x)).join(', ')}`);
-        conferirPagina(i, livro, { texto: p.texto, _textos: p.textos }, avisar, errar);
+        conferirPagina(i, livro, { texto: p.texto, cartoes: p.cartoes, _textos: p.textos }, avisar, errar);
     }
     console.log(`${erros} erro(s), ${avisos} aviso(s)`);
     return erros;

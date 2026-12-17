@@ -3,6 +3,30 @@
   "capitulo": "🍃 Chapter 4 • The Guide of the Greenwood",
   "titulo": "How to Vanish Among the Leaves",
   "texto": "Robin and Cricket hid behind a tree trunk at the edge of the forest. Phew, they had left the guards behind! But Robin’s pale shirt and Cricket’s apron shone out among the bushes like lanterns!\n\nSuddenly, a branch swayed without a sound. Down climbed Maid Marian, with long plaits, bright eyes and a bow on her back. She was Robin’s friend and knew every path in Sherwood. “In those pale clothes, the guards will spot you in no time!” she whispered, unwrapping a bundle.\n\nInside were clothes dyed {{GREEN|GREEN|🍃}}, a {{HOOD|HOOD|🧢}} with a red feather and a golden {{HORN|HORN|📯}}. “Whoever wears the colour of the forest becomes part of it!” explained Marian. “The woods are big, and it’s easy to get lost. If anyone is ever in danger, blow three times: tooo, tooo, tooo! That means: come and help me!”\n\nQuick as a flash, the two of them dressed in green, and Cricket hid his apron in his bag. The guards came slowly back along the path, poking the bushes with their spears. Robin and Cricket stood as still as statues. The guards looked hard and saw nothing but leaves! Marian pointed the way: to the Great Oak, just past Deep Stream. There they would be safe, and could work out how to help Master Thomas.",
+  "cartoes": {
+    "ordem": [
+      "verde",
+      "capuz",
+      "corneta"
+    ],
+    "itens": [
+      {
+        "id": "corneta",
+        "palavra": "HORN",
+        "emoji": "🍃"
+      },
+      {
+        "id": "verde",
+        "palavra": "GREEN",
+        "emoji": "🍃"
+      },
+      {
+        "id": "capuz",
+        "palavra": "HOOD",
+        "emoji": "🍃"
+      }
+    ]
+  },
   "textos": {
     "Ajude Robin e Grilo a sumir no meio das folhas! Toque nos cartões na ordem certa: VERDE, CAPUZ e CORNETA, antes que os guardas cheguem.": "Help Robin and Cricket vanish among the leaves! Tap the cards in the right order: GREEN, HOOD and HORN, before the guards arrive.",
     "Na borda da Floresta de Xervedo, Lady Mariana entrega roupas verde-folha, um capuz com pena vermelha e uma corneta dourada a Robin e Grilo": "At the edge of Sherwood Forest, Maid Marian hands Robin and Cricket leaf-green clothes, a hood with a red feather and a golden horn",

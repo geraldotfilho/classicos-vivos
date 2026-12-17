@@ -22,4 +22,5 @@ Enquanto a canção inglesa não existir, a página em inglês **toca a canção
 
 | Parte, página | Verso em português | Como ficou na prosa inglesa |
 | :--- | :--- | :--- |
+| P1, pág. 10 (Cap. 10): fala de Robin (s12), título da página e selo da Lente | *Devolver não é roubar!* (lema; último verso do refrão de *A Canção do Bando Verde*, P4) | *Giving back isn’t stealing!* (título: *Giving Back Isn’t Stealing!*; selo: *Giving Back the Bread They Took Isn’t Stealing!*). Se a letra aprovada mudar o verso do refrão, conferir esta página. |
 | *(preencher a partir da P4)* | | |
