@@ -1,0 +1,30 @@
+{
+  "hash": "0b3d2e7e34",
+  "capitulo": "🪢 Chapter 24 • Rope, Wind and Freedom",
+  "titulo": "A Rescue on Tiptoe",
+  "texto": "When the round moon rose up into the sky, the guard at the little door began to snore: snorrrk, fwooo! A dry leaf came twirling down and landed right on the tip of his nose. His nose twitched, and twitched… “Atishoo!” went the guard, still fast asleep. The leaf flew far away, and he snored even louder! Without a sound, the band hurried off to the back of the Old Tower.\n\nLittle John swung his strong arm round, once, twice, three times, and sent a long {{ROPE|ROPE|🪢}} flying high into the air. Clara caught the end and tied a good, tight knot round the stone ledge of the window. Then she climbed down ever so slowly, holding on tight and pressing her feet against the wall, until she stepped onto the soft, springy grass.\n\nAt that very moment, Maid Marian threw a green {{CLOAK|CLOAK|🧥}} over her friend’s shoulders. Clara straightened the cloak and pulled out what was left of her red scarf. That colour was her very own mark!\n\nThe five friends held hands and slipped away on tiptoe: one little step, then another little step. In just a few seconds, they vanished together into the darkness of Sherwood {{FOREST|FOR • EST|🌳}}. And the guard? He was still there on his bench, snoring like a bear asleep for the winter.",
+  "cartoes": {
+    "pedidos": ["rope", "cloak", "forest"],
+    "itens": [
+      { "id": "rose", "palavra": "ROSE", "emoji": "🌹", "pegadinha": "Rose? A rose smells lovely, but nobody can climb down a flower! Let’s try again!" },
+      { "id": "rope", "palavra": "ROPE", "emoji": "🪢" },
+      { "id": "clock", "palavra": "CLOCK", "emoji": "🕰️", "pegadinha": "Clock? A clock goes tick-tock, but it can’t keep Clara’s shoulders warm! Let’s choose again!" },
+      { "id": "cloak", "palavra": "CLOAK", "emoji": "🧥" },
+      { "id": "feast", "palavra": "FEAST", "emoji": "🍗", "pegadinha": "Feast? A feast is far too noisy next to the tower — first we have to escape! Let’s try again!" },
+      { "id": "forest", "palavra": "FOREST", "emoji": "🌳" }
+    ]
+  },
+  "textos": {
+    "Ajude no resgate silencioso na Torre Velha! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!": "Help with the silent rescue at the Old Tower! Look at the picture up above and tap the right word. Watch out for the trick words!",
+    "À noite nos fundos da Torre Velha, o bando lança uma corda para Clara descer em segurança, entrega-lhe uma capa verde e foge silenciosamente para a Floresta de Xervedo": "At night, at the back of the Old Tower, the band throws a rope so that Clara can climb down safely, hands her a green cloak and slips quietly away into Sherwood Forest",
+    "🪢 Resgate Silencioso Sob a Lua Cheia!": "🪢 A Silent Rescue Under the Full Moon!",
+    "🪢 Para o resgate na Torre Velha:": "🪢 For the rescue at the Old Tower:",
+    "CORDA": "ROPE",
+    "CAPA": "CLOAK",
+    "FLORESTA": "FOREST",
+    "SAÍRAM": "SLIPPED",
+    "🪢 Corda Firme na Janela! Clara Já Pode Descer!": "🪢 The Rope Is Tied Tight at the Window! Clara Can Climb Down!",
+    "🧥 Clara Livre no Chão, de Capa Verde e Lenço Escarlate!": "🧥 Clara Is Free on the Ground, in a Green Cloak and a Scarlet Scarf!",
+    "🌳 Os Cinco Amigos Somem na Floresta Enquanto o Guarda Ronca!": "🌳 The Five Friends Vanish into the Forest While the Guard Snores!"
+  }
+}
