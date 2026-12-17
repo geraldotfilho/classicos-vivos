@@ -1,0 +1,43 @@
+{
+  "hash": "7286f2ad70",
+  "capitulo": "🔎 Chapter 22 • The Signs Along the Way",
+  "titulo": "The Eyes of an Investigator",
+  "texto": "Marian and Cricket crouched down beside the spilt dye, with their eyes wide open. Right by the door, on the cobbles of the little lane, there was an enormous {{FOOTPRINT|FOOT • PRINT|👣}} from a guard’s boot, stamped in red dye. Cricket put his foot next to it, and the footprint was twice as big! After it came another, and then another.\n\nThe two of them followed the red marks, hopping from stone to stone, all the way to the town gate. There, Cricket’s eyes grew big and round, and he pointed at a wooden fence: “Look, Marian! A red {{THREAD|THREAD|🧶}}!” A little further on, a tiny scrap of the same colour was fluttering, caught on a bush.\n\nMarian smiled, ever so proud of her friend. “It was Clara! She dropped little bits of her own scarf along the way, on purpose, to leave a trail for us!” And the guards, marching along with their noses in the air, never even noticed those little red specks.\n\nThe trail of scraps went up and up, to a high bend in the road. There at the top of the hill, wrapped in golden clouds, the Old {{TOWER|TOW • ER|🗼}} appeared, tall and grey and made of stone. Cricket squeezed Marian’s hand: they had found where Clara was!",
+  "cartoes": {
+    "ordem": [
+      "pegada",
+      "fio",
+      "torre"
+    ],
+    "itens": [
+      {
+        "id": "torre",
+        "palavra": "TOWER",
+        "emoji": "🔎"
+      },
+      {
+        "id": "pegada",
+        "palavra": "FOOTPRINT",
+        "emoji": "🔎"
+      },
+      {
+        "id": "fio",
+        "palavra": "THREAD",
+        "emoji": "🔎"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Mariana e Grilo a seguir as pistas! Toque nas palavras na mesma ordem em que as pistas aparecem no texto. A cada acerto, o bando chega mais perto de Clara.": "Help Marian and Cricket follow the clues! Tap the words in the same order the clues appear in the story. With every right answer, the band gets closer to Clara.",
+    "Lady Mariana e Grilo agachados na ruela de pedra de Nortigão investigando as pistas deixadas por Clara Escarlate até localizar a Torre Velha": "Maid Marian and Cricket crouching in a stone lane in Nottingham, investigating the clues left by Clara Scarlet, all the way to the Old Tower",
+    "🔎 Seguindo as Pistas Até a Torre Velha!": "🔎 Following the Clues to the Old Tower!",
+    "Qual pista Mariana e Grilo acharam primeiro?": "Which clue did Marian and Cricket find first?",
+    "PEGADA": "FOOTPRINT",
+    "FIO": "THREAD",
+    "CERCA": "FENCE",
+    "APARECEU": "APPEARED",
+    "👣 Pegadas Vermelhas na Ruela! Por aqui passaram os guardas!": "👣 Red Footprints in the Lane! The guards came this way!",
+    "🧶 Fios Escarlates na Cerca! Clara deixou rastro de propósito!": "🧶 Scarlet Threads on the Fence! Clara left a trail on purpose!",
+    "🗼 A Torre Velha no Topo do Morro! Achamos onde Clara está!": "🗼 The Old Tower at the Top of the Hill! We’ve found where Clara is!"
+  }
+}
