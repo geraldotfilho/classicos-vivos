@@ -160,6 +160,16 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | segredo gigante / nova companheira cheia de coragem | **a giant secret** / **a brave new friend** | P3 p00; *gigantic* e *companion* fora da idade; o feminino de *companheira* fica para o capítulo de Mestra Marta |
 | cada prova vai fazer diferença | **every bit of proof will help them** (*every piece of proof* soa duro em voz alta) | P3 p00; PROVA = **PROOF** no dicionário da Parte 3 inteira (*the proof that is missing*): p01 *nem pediu prova nenhuma* → *didn’t ask for any proof*; p13 *uma prova de verdade* → *real proof* |
 | provas escritas pela mão dele | **written proof, in his own hand** (nunca *evidence*) | P3 p00, aviso do `@revisor-literario-en`/`@adaptacao-cultural-en` para a **P3 p15**: *evidence* fica guardado para as provas na mesa (P5–P6) |
+| carimbo / carimbar / bater o carimbo | **seal** / **seal (papers)** / **bring the (royal) seal down** (*brought his royal seal down on two papers: thump, thump!*) | P3 p01, **vale para a Parte 3 inteira**: nunca *stamp* (carimbo de borracha é do séc. XIX e colide com *stamped his foot*, P1 p03); coerente com P1 p02 (*With the royal seal on the paper*). Do rei: *royal seal*; do Xerife (p13): *the Sheriff’s purple SEAL*, palavra-chave **CARIMBO = SEAL** (`SEAL`, 🔏); dicionário único: `"CARIMBO": "SEAL"` na Parte toda |
+| carta carimbada (do Xerife) / rascunho carimbado de roxo | **the letter with the Sheriff’s seal** (em título ou selo curto: *the Sheriff’s seal*) / **the draft with the purple seal** | P3 p01, decidido para p13–p16; nunca *sealed letter* (lê “carta fechada”, e a prova é o selo que se vê) |
+| cartaz de Procura-se | **Wanted notice** (*He had a Wanted NOTICE nailed up on every street corner*) | P3 p01; *Wanted* só com inicial maiúscula (MAIÚSCULAS = palavra-chave) e sem aspas (o segmentador lê aspas como fala); volta na p02 e na legenda da p14 |
+| torneio (do Xerife) | **contest** | P3 p01; o mesmo de *campeonato*/*disputa* (P2); volta nas p10, p13, p16 |
+| fez cara de coitado / mentira enorme / choramingou | **pulled a poor-me face** / **a great big lie** / **whimpered** | P3 p01; *pitiful* e *enormous* fora da idade |
+| suando frio e amassando o chapéu | **in a cold sweat and twisting his hat in his hands** | P3 p01; *scrunching* soa moderno |
+| (torneio) que ele mesmo tinha inventado / escondeu direitinho | **(the contest) he had dreamt up himself** / **didn’t breathe a word about** | P3 p01; *dreamt* britânico, evita repetir *made up* |
+| compensar o tesouro real | **so the king’s treasure chest would get back what (the lost arrow) was worth** | P3 p01; sem *treasury* (abstrato para a idade) |
+| plac, plac (carimbo) / desceu marchando: tum, tum, tum | **thump, thump!** / **marched off down the hill: stomp, stomp, stomp!** | P3 p01; *stomp* (Xerife zangado) ≠ *clomp* (guardas, P2 p09) ≠ *rum-tum-tum* (tambor, P2 p04) |
+| Majestade / bolinhos de mel / cortinas de veludo / sorriso azedo | **Your Majesty** / **honey cakes** / **velvet curtains** / **sour smile** | P3 p01 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -258,6 +268,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p00 | FEIRA | MARKET | MAR • KET |
 | P3 p00 | COZINHA | KITCHEN | KITCH • EN |
 | P3 p00 | PROVA | PROOF | PROOF |
+| P3 p01 | MENTIRA | LIE | LIE |
+| P3 p01 | CARTAZ | NOTICE | NO • TICE |
+| P3 p01 | IMPOSTO | TAX | TAX |
 
 ## 5. Canções
 
