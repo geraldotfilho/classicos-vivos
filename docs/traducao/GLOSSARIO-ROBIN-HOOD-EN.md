@@ -94,7 +94,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | praça (de Nortigão) | **market square** / **the square** | P1 p11 |
 | tim, tim! (brinde) | **clink, clink!** (*Everyone tapped their mugs together: clink, clink!*) | P1 p11; volta nas Partes 2 e 3 |
 | vaga-lumes | **glow-worms** | P1 p11; *firefly* soa americano; volta na Parte 5 |
-| banquete | **banquet** (palavra-chave); *festa* segue **feast** | P1 p11 |
+| banquete | **banquet** (palavra-chave); *festa* com mesa segue **feast**; *festa* sem mesa (celebração na praça) = **party** | P1 p11; *party* desde P2 p08 (*Vanished in the Middle of the Party!*) |
 | campeonato de arco e flecha (do Xerife) | **archery contest** | P2 p00; disputa = *contest* |
 | pista(s) | **clue(s)** | P2 p00; palavra-chave PISTA = CLUE, volta na p11 |
 | praça (primeira menção numa Parte) | **the market square**, depois **the square** | P2 p00 |
@@ -140,6 +140,9 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | cara de quem chupou limão | **a face as sour as a crab apple** | P2 p07; limão é raro na Inglaterra medieval (como *tomate → beetroot*) |
 | reverência (exagerada) | **bent down low, ever so grandly** | P2 p07; nunca *bow* (homógrafo do arco, a criança e o TTS leem “arco”) |
 | âncoras da sincronia P2 p07 (`textos`) | PUXOU **PULLED**, MIROU **AIMED**, ENTROU **INTO**, CADÊ **WHERE**, REPENTE **SUDDENLY**, DESCEU **DOWN**, TUC **THUNK**, GRITARIA **SHOUT**, CHAPÉUS **HATS** | valem para a Parte 2 inteira: a âncora CADÊ da p08 (§4, *cadê Robin?*) pede **where** naquela frase em inglês |
+| jogar lenha na fogueira | **like tossing logs onto a bonfire** | P2 p08 |
+| só faltou o laço (pacote de presente) | **All they needed now was a gift tag!** | P2 p08; laço nunca *bow* (lido /baʊ/ ou puxa o arco) |
+| âncoras da sincronia P2 p08 (`textos`) | LOUCURA **WILD**, FOI À LOUCURA **WENT WILD**, JOGOU PARA O ALTO **HIGH INTO THE AIR**, ASSOPROU **BLEW**, PUF **PUFF**, CADÊ ROBIN **WHERE WAS ROBIN** | valem para a Parte 2 inteira (dicionário único) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -211,6 +214,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p07 | CÉU | SKY | SKY |
 | P2 p07 | NUVEM | CLOUD | CLOUD |
 | P2 p07 | CENTRO | CENTRE | CEN • TRE |
+| P2 p08 | FITA | RIBBON | RIB • BON |
+| P2 p08 | FARINHA | FLOUR | FLOUR |
+| P2 p08 | FUGA | ESCAPE | ES • CAPE |
 
 ## 5. Canções
 
