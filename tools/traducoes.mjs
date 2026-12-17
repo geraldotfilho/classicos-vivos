@@ -64,6 +64,10 @@ function textosDoLivro(livro, fonte) {
     for (const lista of fonte.matchAll(/legenda:\s*\[([^\]]*)\]/g)) {
         for (const m of lista[1].matchAll(/(['"])((?:(?!\1).)*)\1/g)) add(m[2], 'selo da cena (calculado pelo estado)');
     }
+    // Legendas numa lista dentro de realCena (`const legendas = [null, '🍃 ...', ...]`, Robin Hood Parte 1 cap. 4)
+    for (const lista of fonte.matchAll(/legendas\s*=\s*\[([^\]]*)\]/g)) {
+        for (const m of lista[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) add(m[2], 'selo da cena (calculado pelo estado)');
+    }
     add(livro.fim?.mensagem, 'mensagem do fim da parte');
     add(livro.fim?.proximaRotulo, 'botão para a próxima parte');
     return [...textos].map(([texto, onde]) => ({ texto, onde: [...onde] }));

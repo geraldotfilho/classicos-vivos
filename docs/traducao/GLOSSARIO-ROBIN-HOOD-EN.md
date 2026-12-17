@@ -62,9 +62,16 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | moinho (d'água) | **(water)mill** | |
 | farinha | **flour** | |
 | saco de farinha | **sack of flour** | |
+| papel (do rei, do imposto) | **the (king’s) tax paper** | P1 p01–p02; *the king’s paper* sozinho soa a jornal |
+| da região (o mais rico) | **for miles around** | P1 p02; local, não o reino |
+| conta (injusta, que não fecha) | **sum** (*this sum just didn’t add up*, *That SUM isn’t fair*) | P1 p02–p03 |
+| vermelho feito tomate | **as red as a beetroot** | P1 p03; comparação britânica natural, e o tomate é anacrônico na Inglaterra medieval |
 | corneta (três sopros: *tuuu, tuuu, tuuu*) | **horn** (*toot, toot, toot* → usamos **“tooo, tooo, tooo”**) | sinal do bando: *Come and help me!* |
 | roupas verdes / verde da floresta | **green clothes / forest green** | |
 | capuz | **hood** | rima de nome com *Robin Hood*: a criança gosta |
+| Mentora da Mata (Lady Mariana, título do Cap. 4) | **the Guide of the Greenwood** | P1 p04; *greenwood* é a palavra da lenda |
+| mochila | **bag** | P1 p04; não *knapsack* (k mudo, trava a leitura) nem *backpack* (americano) |
+| tranças | **plaits** | P1 p04; britânico (*braids* é americano) |
 | cadeia / cela | **jail** / **cell** | britânico aceita *jail* (mais decodificável que *gaol*) |
 | prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
 | devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
@@ -83,6 +90,15 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p01 | PALÁCIO | PALACE | PAL • ACE |
 | P1 p01 | FESTA | FEAST | FEAST |
 | P1 p01 | IMPOSTO | TAX | TAX |
+| P1 p02 | MOINHO | MILL | MILL |
+| P1 p02 | MOLEIRO | MILLER | MILL • ER |
+| P1 p02 | FARINHA | FLOUR | FLOUR |
+| P1 p03 | CORAGEM | COURAGE | COUR • AGE |
+| P1 p03 | CONTA | SUM | SUM |
+| P1 p03 | PROVA | PROOF | PROOF |
+| P1 p04 | VERDE | GREEN | GREEN |
+| P1 p04 | CAPUZ | HOOD | HOOD |
+| P1 p04 | CORNETA | HORN | HORN |
 
 ## 5. Canções
 
