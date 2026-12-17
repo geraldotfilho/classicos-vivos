@@ -76,7 +76,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | galho (de Robin, para se apoiar) | **stick** | P1 p05; o par *my stick and your staff* |
 | grandalhão (o gigante da ponte) | **the big fellow** | P1 p05; britânico, bem-humorado |
 | rapaz / rapazinho (de verde), dito a Robin | **lad / little lad** (*lad in green*) | P1 p05–p06; britânico e da época |
+| apelido ao contrário (João Pequeno) | **topsy-turvy nickname** | P1 p07; guarda a ironia de *Little John* |
+| bando (o grupo de Robin) | **band** | P1 p07; par de *the Green Band* |
+| lenhador e ferreiro (João Pequeno) | **woodcutter and blacksmith** | P1 p07 |
+| pai (de Grilo, na fala dele) | **dad** | P1 p07; na narração, *father* (p02) |
 | cadeia / cela | **jail** / **cell** | britânico aceita *jail* (mais decodificável que *gaol*) |
+| depósito (da farinha, ao lado da cadeia) | **storehouse** | P1 p08 |
+| Esconderijo do Grande Carvalho (selo) | **the Hideout in the Great Oak** | P1 p08; esconderijo = *hideout* |
 | prova(s) | **proof** (a prova que falta) / **evidence** (as provas na mesa, P5–P6) | |
 | devolver não é roubar | **giving back isn't stealing** | lema do bando; refrão na P4: o `@letrista-en` confere quando chegar lá |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
@@ -109,6 +115,12 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P1 p06 | TOMBO | TUMBLE | TUM • BLE |
 | P1 p06 | RISADA | LAUGH | LAUGH |
 | P1 p06 | AMIGO | FRIEND | FRIEND |
+| P1 p07 | FORÇA | STRENGTH | STRENGTH |
+| P1 p07 | APELIDO | NICKNAME | NICK • NAME |
+| P1 p07 | BANDO | BAND | BAND |
+| P1 p08 | CARVALHO | OAK | OAK |
+| P1 p08 | ESCONDERIJO | HIDEOUT | HIDE • OUT |
+| P1 p08 | PLANO | PLAN | PLAN |
 
 ## 5. Canções
 
