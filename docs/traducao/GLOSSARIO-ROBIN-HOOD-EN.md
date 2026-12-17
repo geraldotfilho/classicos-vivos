@@ -100,6 +100,11 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | praça (primeira menção numa Parte) | **the market square**, depois **the square** | P2 p00 |
 | tintureira (Clara Escarlate) / tachos de tinta / oficina | **dyer** / **big pots of dye** / **workshop** | P2 p01; não *vats* (a criança não lê) |
 | mesa de tronco (no Grande Carvalho) | **the tree-trunk table** | P2 p01 |
+| cheirava a chá (tachos de tinta) | **smelt of warm herbs** | P2 p02; *tea* é anacrônico (chá preto só no séc. XVII), como *tomate → beetroot* |
+| capas marrons (disfarce para esconder o verde) | **brown cloaks** | P2 p02 |
+| costureiras e feirantes | **dressmakers and market women** | P2 p02 |
+| sorriso esperto (maroto) | **cheeky grin** | P2 p02 |
+| fita de medir | **tape measure** | P2 p02 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -151,6 +156,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p01 | FLECHA | ARROW | AR • ROW |
 | P2 p01 | OURO | GOLD | GOLD |
 | P2 p01 | DISFARCE | DISGUISE | DIS • GUISE |
+| P2 p02 | OFICINA | WORKSHOP | WORK • SHOP |
+| P2 p02 | TINTA | DYE | DYE |
+| P2 p02 | VERMELHO | RED | RED |
 
 ## 5. Canções
 
