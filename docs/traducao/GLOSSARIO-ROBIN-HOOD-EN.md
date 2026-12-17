@@ -125,10 +125,17 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | fiuuu (som da flecha) | **whoosh** | P2 p05 (*let her arrow fly, whoosh,*); a p06 segue igual (*soltou: fiuuu!* → *whoosh!*). O *fiuuu* de assobio da Parte 3 (João Pequeno) é outro som: decidir lá |
 | corda do arco | **(bow)string** (*drew back the STRING of his bow*) | P2 p05; palavra-chave CORDA = STRING só quando é a corda do arco; **corda** sozinha segue **rope** (P1 p09, P2 p13). Ver a regra do dicionário único no fim desta seção |
 | disputa (do campeonato) / juiz do campeonato | **contest** / **the judge of the contest** | P2 p05; palavra-chave DISPUTA = CONTEST |
-| empate / desempate | **It’s a draw!** / **one more shot to settle it** | P2 p05; não *tie-break* (de tênis, anacrônico) nem *round* (a criança lê “redondo”) |
+| empate / desempate | **It’s a draw!** / **one more shot to settle it**; no título, **the deciding shot** (*O Desempate de Mais Longe* = *The Deciding Shot from Further Away*) | P2 p05–p06; não *tie-break* (de tênis, anacrônico) nem *round* (a criança lê “redondo”) |
 | rufou o tambor (o juiz) | **beat the drum, rum-tum-tum** | P2 p05; quando o tambor é o sujeito, segue *the drum rolled: rum-tum-tum!* (p04) |
 | cair o queixo (tiro de) | **jaw-dropping (shot)** | P2 p05, título |
 | estufou o peito feito um pombo | **puffed out his chest like a pigeon** | P2 p05 |
+| trapaça (roubar no jogo) / trapacear | **cheat** (verbo: *decided to CHEAT, which means breaking the rules to win*) | P2 p06; título *Cheating in the Square? That’s Not Fair!* (rima *Square/Fair* no lugar de *Trapaça/Praça*; *fair* = justo) |
+| barreira (de tábuas) / sombrinha (para o alvo) | **barrier (made of planks)** / **sunshade** | P2 p06; não *parasol* (soa a praia moderna) |
+| BUM! (barreira fincada) | **BOOM!** | P2 p06, âncora `tocavel` da sincronia (`"BUM": "BOOM"` no `textos`) |
+| desculpa esfarrapada | **flimsy excuse** | P2 p06; não *lame excuse* (americano e capacitista) |
+| ficar uma fera (o rei) | **hopping mad** | P2 p06 |
+| a um dedinho (do meio) | **just a whisker (from the middle)** | P2 p06 |
+| vieram bufando | **came huffing and puffing** | P2 p06 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -194,6 +201,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P2 p05 | DISPUTA | CONTEST | CON • TEST |
 | P2 p05 | CORDA (do arco; dica "CORDA DO ARCO") | STRING | STRING |
 | P2 p05 | PALMAS | CLAPPING | CLAP • PING |
+| P2 p06 | DISTÂNCIA | DISTANCE | DIS • TANCE |
+| P2 p06 | TRAPAÇA | CHEAT | CHEAT |
+| P2 p06 | BARREIRA | BARRIER | BAR • RI • ER |
 
 ## 5. Canções
 
