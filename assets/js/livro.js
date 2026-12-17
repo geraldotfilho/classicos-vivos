@@ -3133,7 +3133,7 @@ function mostrarCompletar(pageIdx) {
     faixa.innerHTML = `<div class="completar-topo">${rotulo}<span class="completar-passos" aria-hidden="true">${passos}</span></div>
         <div class="completar-palavra" role="img" aria-label="${escapeHtml(legivel)}">
             <span class="completar-figura" aria-hidden="true">${figuraDoItem(item)}</span>
-            <span class="completar-letras" aria-hidden="true">${caixas}</span>
+            <span class="completar-letras" aria-hidden="true" style="--len:${letras.length}">${caixas}</span>
         </div>`;
 
     bandeja.innerHTML = opcoesNaBandeja(item).map(o => `

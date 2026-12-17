@@ -1,0 +1,98 @@
+{
+  "hash": "060efc4505",
+  "capitulo": "🪵 Chapter 34 • The Notice for the Games of Strength",
+  "titulo": "A Giant with a New Name",
+  "texto": "After the butcher’s trick, the whole town was quietly chuckling at the Sheriff! Red with rage, he locked the gates of Nottingham {{CASTLE|CAS • TLE|🏰}} and put up notices all over town for a Festival of Games of Strength and Balance: whoever won would get a job as a guard inside!\n\nThe next day, under the Great Oak, the friends read the notice together. Maid Marian said the Sheriff had been far too jumpy about the King’s Arrow. Little John leapt up, all excited: “I’ll enter the games in disguise, win, and work inside the castle to find out what he’s hiding!”\n\nBut how could they hide such a tall giant? Clara Scarlet smiled and opened her dyer’s bag: she dressed John in a red tunic without a single green thread on it, a giant {{WIG|WIG|🧡}} of carrot-orange curls, a great big false moustache with twirly ends and a teeny-tiny hat balanced right on the very top!\n\nWhen John did a little spin, Cricket rolled about on the grass, laughing his head off! All that was missing was a new {{NICKNAME|NICK • NAME|😄}}. “How about Reynold Greenleaf?” said Cricket. John burst out laughing: the Sheriff was so dozy that he’d never even notice the name!",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "tunica",
+      "peruca",
+      "bigode",
+      "chapeu"
+    ],
+    "itens": [
+      {
+        "id": "tunica",
+        "palavra": "TUNIC",
+        "silabas": "TU • NIC",
+        "falta": "N",
+        "posicao": 2,
+        "emoji": "👕",
+        "opcoes": [
+          "N",
+          "M",
+          "L"
+        ],
+        "dicas": {
+          "M": "With the letter M, it says tumic! That sounds like a tummy with the hiccups! Listen again: tu... nic... tunic!",
+          "L": "With the letter L, it says tulic! Tulic is a made-up word! Listen again: tu... nic... tunic!"
+        }
+      },
+      {
+        "id": "peruca",
+        "palavra": "WIG",
+        "silabas": "WIG",
+        "falta": "I",
+        "posicao": 1,
+        "emoji": "👨‍🦰",
+        "opcoes": [
+          "I",
+          "E",
+          "A"
+        ],
+        "dicas": {
+          "E": "With the letter E, it says weg! Weg isn’t a word, not even in Silly Land! Listen again: wig!",
+          "A": "With the letter A, it says wag! That’s what a happy dog does with its tail! Listen again: wig!"
+        }
+      },
+      {
+        "id": "bigode",
+        "palavra": "MOUSTACHE",
+        "silabas": "MOU • STACHE",
+        "falta": "M",
+        "posicao": 0,
+        "emoji": "🥸",
+        "opcoes": [
+          "M",
+          "N",
+          "B"
+        ],
+        "dicas": {
+          "N": "With the letter N, it says noustache! That sounds like no moustache at all, and John needs a great big one! Listen again: mou... stache... moustache!",
+          "B": "With the letter B, it says boustache! Boo! That sounds like a ghost’s moustache! Listen again: mou... stache... moustache!"
+        }
+      },
+      {
+        "id": "chapeu",
+        "palavra": "HAT",
+        "silabas": "HAT",
+        "falta": "H",
+        "posicao": 0,
+        "emoji": "🎩",
+        "opcoes": [
+          "H",
+          "C",
+          "B"
+        ],
+        "dicas": {
+          "C": "With the letter C, it says cat! A cat on John’s head? Miaow! Listen again: hat!",
+          "B": "With the letter B, it says bat! A bat would flap off into the night! Listen again: hat!"
+        }
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.": "Help Clara dress Little John in his disguise! Each word is missing a letter. Say the word ever so slowly and tap the letter that’s missing.",
+    "Debaixo do Grande Carvalho, Clara Escarlate chega com uma túnica vermelha nas mãos para João Pequeno, um gigante bem mais alto que todos, ainda todo vestido de verde, enquanto os amigos olham o cartaz dos jogos": "Under the Great Oak, Clara Scarlet arrives with a red tunic in her hands for Little John, a giant much taller than everyone else, still dressed all in green, while the friends look at the notice for the games",
+    "🪵 Clara Chega com a Túnica Vermelha para o Gigante": "🪵 Clara Brings the Red Tunic for the Giant",
+    "🎭 Complete a palavra e vista o disfarce:": "🎭 Fill in the missing letter and put on the disguise:",
+    "CASTELO": "CASTLE",
+    "PERUCA": "WIG",
+    "APELIDO": "NICKNAME",
+    "👕 A Túnica Vermelha Vestida!": "👕 The Red Tunic Is On!",
+    "🧡 Uma Peruca de Cachinhos Laranja!": "🧡 A Wig of Orange Curls!",
+    "🥸 Um Bigodão de Pontas Enroladas!": "🥸 A Great Big Moustache with Twirly Ends!",
+    "🎩 E o Chapeuzinho Minúsculo lá no Alto!": "🎩 And the Teeny-Tiny Hat Right on Top!"
+  }
+}

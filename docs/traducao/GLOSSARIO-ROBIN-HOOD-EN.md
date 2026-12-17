@@ -216,6 +216,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | orelhas queimavam de vergonha / caído na própria ganância | **his ears turned bright red with shame** / **his own greed had caught him out** | P3 p07; *ears burning* em inglês é “estão falando de mim” |
 | Alto lá! / bufando (largou o saco) / paf, paf, paf (chapéu na perna) | **Hold on there!** / **with a huff** / **slap, slap, slap!** | P3 p07 |
 | rindo à toa / fez a cidade inteira cair na risada | **grinning from ear to ear** / **set the whole town laughing** | P3 p07 |
+| Feira de Jogos de Força e Equilíbrio / forma curta (Feira de Jogos) | **a Festival of Games of Strength and Balance** / **the Festival of Games** | **P3 p08**; a forma curta vale na p09 (título do Cap. 35: **The Giant at the Festival of Games**). Nunca *fair* (= justo, par de *unfair tax*), *market* (FEIRA = MARKET é a feira de comida), *tournament* (cavaleiros; o *torneio* do Xerife é *contest*), *Highland Games*, *sports day* ou *feast* (FESTA = FEAST). O *jogo de equilíbrio* da capa (P3 p00) segue **balancing game** |
+| O Cartaz dos Jogos de Força (Cap. 34) / Um Gigante com Nome Novo / selos do disfarce | **The Notice for the Games of Strength** / **A Giant with a New Name** / **The Red Tunic Is On!**, **A Wig of Orange Curls!**, **A Great Big Moustache with Twirly Ends!**, **And the Teeny-Tiny Hat Right on Top!** | P3 p08; *cartaz* = *notice* (P1 p11) |
+| castelo (de Nortigão) | **CASTLE** (palavra-chave, 🏰; *Nottingham CASTLE*) / **inside the castle** (*lá dentro*, s5) | **P3 p08**; quando o português diz *castelo* (Nottingham Castle real, como em *the Castle Kitchen*, P3 p00); *palácio* segue **palace** (§1). Dicionário único da Parte 3: `"CASTELO": "CASTLE"` |
+| túnica vermelha sem nada de verde / peruca de cachinhos laranja-cenoura / bigode postiço de pontas enroladas / chapeuzinho minúsculo | **a red tunic without a single green thread on it** / **a giant WIG of carrot-orange curls** / **a great big false moustache with twirly ends** / **a teeny-tiny hat** | P3 p08; *thread* ecoa a p02 e FIO = THREAD; *carrot-orange* fica (comparação de cor, não comida); **moustache** sempre na grafia britânica, nunca *mustache* |
+| apelido novo / Reinaldo da Folha / distraído | **a new NICKNAME** / **Reynold Greenleaf** (*Greenleaf* faz a piada do disfarce sem verde) / **dozy** | P3 p08; NICKNAME como na P1 p07; *dozy* britânico e leve, nunca *dumb* |
+| riu baixinho / vermelho de raiva / nervoso demais / deu um pulo / rolou na grama de tanto rir / caiu na gargalhada | **quietly chuckling** / **Red with rage** / **far too jumpy** / **leapt up** / **rolled about on the grass, laughing his head off** / **burst out laughing** | P3 p08; *leapt* britânico (e evita o eco *jumpy… jumped*) |
+| atividade `completar` (primeira em inglês; ids `tunica`, `peruca`, `bigode`, `chapeu`) | **TUNIC** `TU • NIC` (falta N; pegadinhas M, L) · **WIG** `WIG` (falta I; E, A) · **MOUSTACHE** `MOU • STACHE` (falta M; N, B) · **HAT** `HAT` (falta H; C, B). Rótulo **🎭 Fill in the missing letter and put on the disguise:** | **P3 p08**. A letra que falta é um som limpo de *synthetic phonics*; `posicao` = primeira ocorrência da letra (base 0). Dicas sempre **With the letter X, it says …! … Listen again: …!** (nunca *With A,*: a voz lê como artigo). Sílabas `MOU • STACHE` (com `MOUS` a voz lê *mouse*). Palavra longa (9 letras) encolhe no motor em retrato (`--len`, coordenação) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -335,6 +342,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p07 | SOPA | SOUP | SOUP |
 | P3 p07 | CONTA | BILL | BILL |
 | P3 p07 | JUSTO | FAIR | FAIR |
+| P3 p08 | CASTELO | CASTLE | CAS • TLE |
+| P3 p08 | PERUCA | WIG | WIG |
+| P3 p08 | APELIDO | NICKNAME | NICK • NAME |
 
 ## 5. Canções
 

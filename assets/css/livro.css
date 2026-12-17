@@ -1281,6 +1281,8 @@ h1, h2, h3, h4, .font-display {
 .completar-pronta-fig img { width: 22px; height: 22px; object-fit: contain; }
 @media (orientation: portrait) {
     .letra-caixa { font-size: clamp(1.5rem, 4vw, 2.1rem); }
+    /* Palavras longas (ex.: MOUSTACHE, 9 letras, na tradução inglesa) encolhem para caber em celular em pé. */
+    .completar-letras .letra-caixa { font-size: min(clamp(1.5rem, 4vw, 2.1rem), calc((100cqi - 90px) / (var(--len, 6) * 1.45))); }
 }
 @media (prefers-reduced-motion: reduce) {
     .letra-lacuna, .letra-lacuna.lacuna-cheia, .letra-lacuna.lacuna-errada, .completar-pronta { animation: none; }
