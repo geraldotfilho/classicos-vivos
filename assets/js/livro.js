@@ -38,10 +38,26 @@ function cenaDe(i) {
 
 /* Cartões da página; uma tradução pode trocar as palavras de um cartão do tipo 'ordem' (a assinatura
    tem outra quantidade de palavras em cada idioma) ou 'pedido' (as pegadinhas mudam com o idioma) */
+/* Campos de texto de um cartão: cada idioma traz os seus. Os demais (ação da cena, figura...) são do
+   original e valem em todos os idiomas, mesmo quando a tradução não os repete (2026-12-22: a tradução
+   inglesa trazia `itens` sem `acao`, e as animações dos cartões não disparavam em inglês). */
+const CAMPOS_DE_TEXTO_DO_CARTAO = new Set(['palavra', 'dica', 'frase', 'opcoes', 'pista', 'fala', 'dicas', 'silabas', 'falta', 'posicao', 'pegadinha', 'rima', 'inicio', 'distratoras', 'dicaOrdem', 'rotulo']);
+
 function cartoesDe(i) {
     const c = cenaDe(i).cartoes || null;
     const p = c && traducaoDaPagina(i);
-    return p && p.cartoes ? { ...c, ...p.cartoes } : c;
+    if (!(p && p.cartoes)) return c;
+    const juntos = { ...c, ...p.cartoes };
+    if (Array.isArray(p.cartoes.itens) && Array.isArray(c.itens)) {
+        juntos.itens = p.cartoes.itens.map(item => {
+            const original = c.itens.find(o => o && item && o.id === item.id);
+            if (!original) return item;
+            const herdado = {};
+            for (const [k, v] of Object.entries(original)) if (!CAMPOS_DE_TEXTO_DO_CARTAO.has(k) && !(k in item)) herdado[k] = v;
+            return { ...herdado, ...item };
+        });
+    }
+    return juntos;
 }
 
 function escapeHtml(text) {
