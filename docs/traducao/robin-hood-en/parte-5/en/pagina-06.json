@@ -1,0 +1,79 @@
+{
+  "hash": "31046c4d52",
+  "capitulo": "🔎 Chapter 65 • The Witnesses",
+  "titulo": "One Name After Another on the List",
+  "texto": "The papers needed witnesses: people who had seen it all with their own eyes and could tell the king the truth. With paper and quill, Marian and Mrs Rosa went off to find them. First, Mistress Helena turned the key in her {{STRONGBOX|STRONG • BOX|🔐}}: click! Inside, the Golden Arrow gleamed. “I’m the one who signed that receipt!” Marian wrote down the first name.\n\nNext, Mrs Rosa sent word, and along came the two {{RIBBON|RIB • BON|🎀}} guards, with strips of green cloth in their pockets. They gave a sheepish laugh: “We got all wrapped up like a present!” Then they lowered their voices, their ears going red: “We carried the barrier because the Sheriff ordered us to. We want to put it right!” Marian wrote down two more names.\n\nLast of all, they found the judge of the contest, with his {{DRUM|DRUM|🥁}} under his arm. He puffed out his chest: “Even with the barrier, the traveller’s arrow landed in the very middle of the middle. I saw it!” Marian wrote his name in lovely round letters.\n\nEvery one of them made the same promise: “When the people go to the palace, I’m going too!” The judge beat his drum, rum-tum-tum. By candlelight, Marian read through the list again: three pieces of proof in the little pouch and four witnesses on the paper.",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "cofre",
+      "fita",
+      "tambor"
+    ],
+    "itens": [
+      {
+        "id": "cofre",
+        "palavra": "STRONGBOX",
+        "silabas": "STRONG • BOX",
+        "falta": "BOX",
+        "posicao": 6,
+        "emoji": "🔐",
+        "opcoes": [
+          "BOX",
+          "FOX",
+          "BOB"
+        ],
+        "dicas": {
+          "FOX": "With fox, it says strongfox! A fox can’t keep the Golden Arrow safe: it would run off with it! Listen again: strong... box... strongbox! Box starts like ball.",
+          "BOB": "With bob, it says strongbob! Bob is somebody’s name, and nobody keeps gold inside Bob! Listen to the very end: strong... box... strongbox! Box ends just like six."
+        }
+      },
+      {
+        "id": "fita",
+        "palavra": "RIBBON",
+        "silabas": "RIB • BON",
+        "falta": "RIB",
+        "posicao": 0,
+        "emoji": "🎀",
+        "opcoes": [
+          "RIB",
+          "WIB",
+          "ROB"
+        ],
+        "dicas": {
+          "WIB": "With wib, it says wibbon! Wibbon isn’t a word! Listen again: rrrib... bon... ribbon! It starts with a growly rrr, like a lion.",
+          "ROB": "With rob, it says robbon! That sounds a bit like Robin, but Robin isn’t made of ribbon! Listen to the middle sound: riiib... bon... ribbon! Rib has the same middle sound as pig and wig."
+        }
+      },
+      {
+        "id": "tambor",
+        "palavra": "DRUM",
+        "silabas": "DRUM",
+        "falta": "DR",
+        "posicao": 0,
+        "emoji": "🥁",
+        "opcoes": [
+          "DR",
+          "TR",
+          "D"
+        ],
+        "dicas": {
+          "TR": "That piece says trum! Trum isn’t a word, not even in Silly Land! Listen again: drum! It starts just like dragon.",
+          "D": "That piece says dum! Dum, dum is the sound of Mrs Celeste’s wooden spoon, not a drum! The growly rrr is missing: drrrum... drum!"
+        }
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.": "Help Marian write the list of witnesses! Say the word ever so slowly and tap the little piece that’s missing.",
+    "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor": "Marian writes down the list of witnesses: Mistress Helena with her magnifying glass in front of the strongbox, the two ribbon guards and the judge of the contest with his drum",
+    "📝 Quem Viu de Perto Vai Contar": "📝 They Saw It Up Close, and They’ll Tell",
+    "📝 A lista das testemunhas:": "📝 The list of witnesses:",
+    "COFRE": "STRONGBOX",
+    "FITA": "RIBBON",
+    "TAMBOR": "DRUM",
+    "🔐 Mestra Helena e a Flecha no Cofre": "🔐 Mistress Helena and the Arrow in the Strongbox",
+    "🎀 Os Guardas da Fita Contam Tudo": "🎀 The Ribbon Guards Tell All",
+    "🥁 O Juiz Rufa o Tambor e Vai Junto": "🥁 The Judge Beats His Drum and Comes Too"
+  }
+}
