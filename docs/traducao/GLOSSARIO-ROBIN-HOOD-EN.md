@@ -309,6 +309,16 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | armou o torneio e a trapaça / carta da barreira / juiz, feirantes | **set up the contest and all the cheating** / **the letter about the barrier** / **the judge, the stallholders** | **P3 p16**; *cheating* ecoa TRAPAÇA = CHEAT (P2 p06); *the whole trick* recusado. *the letter about the barrier* como na P3 p13 |
 | recibo (palavra-chave) / testemunha (palavra-chave) / verdade (palavra-chave) | **RECEIPT** (🧾, `RE • CEIPT`; *a signed RECEIPT*) / **WITNESS** (🗣️, `WIT • NESS`; *every WITNESS, anyone who saw it all up close*) / **TRUTH** (✨, `TRUTH`; *the king will see the TRUTH*) | **P3 p16**; RECEIPT é a *tricky word* da página (*p* mudo), sem par mais simples (*note* colide com NOTICE); TRUTH igual à P1 p10. Dicas da cena iguais às palavras. Dicionário único da Parte 3: `"RECIBO": "RECEIPT"`, `"TESTEMUNHA": "WITNESS"`, `"VERDADE": "TRUTH"` |
 | mensagem de fim da Parte 3 / botão da próxima Parte | **🏹 The Green Band now have seven friends, and they’ve got the letter with the Sheriff’s seal and the receipt for the Golden Arrow safe in their hands! In the next part, a market singer will carry the story of the Green Band all across the kingdom.** / **Read Part 4: Cauã’s Song** | **P3 p16** (`en/geral.json`); coletivo no plural (P3 p00); `fim.mensagem` igual ao valor em `textos`. O português diz *Ir para a Parte 4*, mas o botão inglês segue o molde *Read Part N: …* das P1–P2; *Cauã’s Song* igual ao título curto do site (`rh4TituloCurto`) |
+| cantor (Cauã) / canção (palavras-chave) | **SINGER** (🎵, `SING • ER`) / **SONG** (🎶, `SONG`) | **P4 p00**, voltam na p03 (dicas da cena). `SING • ER` mantém o dígrafo *ng* e a base *sing*. Dicionário único da Parte 4: `"CANTOR": "SINGER"`, `"CANÇÃO": "SONG"`, `"VERDADE": "TRUTH"` (volta na p06); *musician* fica para os outros músicos (P3 p16); *minstrel* recusado |
+| alaúde (de Cauã) | **lute** | **P4 p00**, vale para a Parte 4 inteira; o emoji do português (🪕) fica nos selos. Instrumento medieval que a criança britânica reconhece em ilustração; *guitar* (anacrônico) e *mandolin* recusados |
+| lavrador(a) / os lavradores, gente que planta na roça | **farmer** / **the farmers, people who grow crops in the fields** | **P4 p00** (*uma lavradora honesta* → *an honest farmer*); serve à p04. *farm woman* (soa traduzido e datado) e *a farmer’s wife* (ela trabalha a terra por conta própria) recusados; que é mulher aparece na p07 (*Mrs Rosa Meadows*) |
+| Barão esperto (irônico) | **a crafty Baron** | **P4 p00**; nas p05–p06 o Barão engana o rei, finge pobreza e esconde ouro: *clever* o deixaria admirável. *esperto* elogioso segue **clever** (P3 p11) ou **cheeky** (sorriso, P2 p02) |
+| portão (do palácio) trancado para o povo / manda procurar (um gigante de peruca laranja) | **the palace gate is locked against the people** / **orders a hunt for (a giant in an orange wig)** | **P4 p00**; *locked to the people* não é idiomático; *orange wig* como na P3 p00 e p08 |
+| longe dali / banquinho de feira | **a long way off** / **a little stool at the market** | **P4 p00**; *far away* evitado (fórmula de conto, P3 p06); *market stool* lê como peça da barraca; FEIRA = MARKET (P2 p03) |
+| ouro escondido / perguntas difíceis (da Rainha) | **hidden gold** / **some very tricky questions** | **P4 p00** |
+| calar a música / jeito criativo de não esquecer (a canção) / prender uma boa história | **silence the music** / **a clever way to remember (the SONG)** / **lock up a good story** | **P4 p00**; *creative* (latina, três sílabas) e *never to forget* (trava a leitura em voz alta) recusados; *lock up* ecoa *jail* (P1 p08) |
+| feira plural (descrição da ilustração da capa da P4) | **the bustling market full of all sorts of people** | **P4 p00**; descrição partida em duas frases (*… beside Robin Hood and Maid Marian. Behind them we see …*) |
+| Cauã, o Cantor que Espalha a Verdade pelo Reino (selo da Lente) | **🪕 Cauã, the Singer Who Spreads the Truth Across the Kingdom** | **P4 p00** |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -455,6 +465,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P3 p16 | RECIBO | RECEIPT | RE • CEIPT |
 | P3 p16 | TESTEMUNHA | WITNESS | WIT • NESS |
 | P3 p16 | VERDADE | TRUTH | TRUTH |
+| P4 p00 | CANTOR | SINGER | SING • ER |
+| P4 p00 | VERDADE | TRUTH | TRUTH |
+| P4 p00 | CANÇÃO | SONG | SONG |
 
 ## 5. Canções
 
