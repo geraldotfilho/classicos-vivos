@@ -11,6 +11,7 @@
 | 2 | 16/16 | 45/45 | 22/22 | 0,23 |
 | 3 | 17/17 | 51/51 | 39/39 | 0,23 |
 | 4 | 18/18 | 51/51 | 48/48 | 0,27 |
+| 5 | 13/13 | 37/37 | 60/60 | 0,24 |
 
 ## Parte 1
 - As marcas das frases foram refeitas em 2026-12-22, e os títulos dos Caps. 4, 6 e 9, que estavam cortados entre duas páginas, foram juntados (sem regravar).
@@ -30,3 +31,9 @@
 - Duas falas de uma frase só tinham saído na voz da narradora e foram refeitas: a ameaça do Barão (pág. 5, *If you make me pay more…*) e o agradecimento de Mrs Rosa (fim da pág. 9).
 - Ouvir: pág. 5 e fim da pág. 9 (falas refeitas); pág. 14 e pág. 17, a voz de Cauã, sobretudo como a voz diz o nome *Cauã*; pág. 10, o pregoeiro e a feirante.
 - As canções das págs. 3, 11 e 17 são as faixas do Lyria; a narração só lê os versos citados na prosa.
+
+## Parte 5
+- A resposta do rei à Rainha na pág. 9 (*After the feast, my dear.*) tinha saído na voz da narradora e foi refeita.
+- A promessa dos vizinhos no fim da pág. 6 (*When the people go to the palace, I’m going too!*) saiu com palavras engolidas e foi refeita.
+- Ouvir: pág. 5, a conversa de Mrs Nina com o filho Davi, a cena mais longa entre dois personagens; pág. 7, Mr Juca; pág. 6 (fim) e pág. 9 (as falas refeitas); os nomes *Juca, Dito, Tonho, Filó* e *Tainá*, que a voz britânica lê do jeito dela.
+- As canções das págs. 7 e 12 são as faixas do Lyria; a narração só lê os versos citados na prosa.

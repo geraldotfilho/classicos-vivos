@@ -160,6 +160,8 @@ Regras gerais: a multidão é plural em etnia (negros, pardos, indígenas, branc
 - **Português:** nenhuma mudança no texto em português.
 - **Não conferido no navegador:** sem navegador do site nesta sessão. Vale abrir em English no tablet: pág. 3 (`escolha`), pág. 6 (`completar`), pág. 8 (sincronia das três etapas, legendas, `ordem` e a fala final), pág. 11 (`separar`, primeira em inglês) e os botões das canções das págs. 7 e 12.
 
-**Pendente (depende do sim do humano):** aprovar as letras inglesas (Livros 4 e 5); depois, com o sim ao gasto, gravar *The Harmonica Blues* no Lyria, recortar a Parte 2 do hino inglês e preencher `IDIOMAS_CANCAO.en`; e a narração inglesa da Parte 5 (roteiro em `docs/narracao/frases-robin-hood-parte-5-en.json`: 221 frases, 37 palavras-chave, 60 falas de atividade). Até lá o site lê em inglês com a voz do aparelho.
+**Canções inglesas:** gravadas em 2026-12-22 (ver [`CANCOES.md`](../traducao/robin-hood-en/CANCOES.md)).
+
+**Narração inglesa (2026-12-22, autorizada pelo humano):** 13/13 páginas inteiras (`robin-hood/audio/narracao-en/parte-5/`), 37/37 palavras-chave e 60/60 falas das atividades, em lote (Batch), pelo repasse do Supabase. Gasto: US$ 0,24. Vozes novas em [`narracao-en/elenco.json`](../../robin-hood/audio/narracao-en/elenco.json): Mrs Nina, Davi, a ourives Mistress Helena, os guardas da fita, Mr Juca, Bastian, Mrs Celeste, Tainá e a mãe da praça. Conferência com `tools/alinhar.py` e pontos de escuta em [`qa-robin-hood-en.md`](../narracao/qa-robin-hood-en.md).
 
 **Canções inglesas gravadas (2026-12-22).** *The Harmonica Blues* (p7) e a Parte 2 de *Hope Is a Doing Word* (p12, recorte da mesma faixa do Livro 4, começando nos tambores). `IDIOMAS_CANCAO.en` preenchido em `parte-5.html`; na p12, `mapaPalco` converte o tempo da faixa inglesa no tempo do palco. Não conferido de ouvido nem no navegador.
