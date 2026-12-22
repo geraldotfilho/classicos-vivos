@@ -319,6 +319,17 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | calar a música / jeito criativo de não esquecer (a canção) / prender uma boa história | **silence the music** / **a clever way to remember (the SONG)** / **lock up a good story** | **P4 p00**; *creative* (latina, três sílabas) e *never to forget* (trava a leitura em voz alta) recusados; *lock up* ecoa *jail* (P1 p08) |
 | feira plural (descrição da ilustração da capa da P4) | **the bustling market full of all sorts of people** | **P4 p00**; descrição partida em duas frases (*… beside Robin Hood and Maid Marian. Behind them we see …*) |
 | Cauã, o Cantor que Espalha a Verdade pelo Reino (selo da Lente) | **🪕 Cauã, the Singer Who Spreads the Truth Across the Kingdom** | **P4 p00** |
+| O Chapeuzinho na Gaveta Vazia (Cap. 43) / Sumiu Tudo — Menos Uma Lembrancinha! (título da p01) / selo da Lente | **The Little Hat and the Empty Drawer** / **Everything’s Gone — Except One Little Keepsake!** / **🎩 The Empty Drawer and a Little Hat Left as a Keepsake!** | **P4 p01**; *and* em vez de *in* no título do capítulo (no texto o chapéu fica ao lado da gaveta); **lembrancinha (irônica) = keepsake**, *souvenir* recusado (soa a férias) |
+| despensa / gaveta (de segredos) / gigante (palavras-chave) | **PANTRY** (🧺, `PAN • TRY`, igual à P3 p10) / **DRAWER** (🗄️, `DRAWER`: uma sílaba na fala britânica, /drɔː/; *his DRAWER of secrets*) / **GIANT** (🥾, `GI • ANT`) | **P4 p01**; dicas da cena iguais às palavras. Dicionário único da Parte 4: `"DESPENSA": "PANTRY"`, `"GAVETA": "DRAWER"`, `"GIGANTE": "GIANT"` |
+| chapeuzinho minúsculo de papel dobrado / equilibrado de brincadeira ao lado | **a teeny-tiny hat made of folded paper** (depois *the little paper hat*) / **perched cheekily beside the drawer, all on its own** | **P4 p01**; *teeny-tiny hat* como na P3 p00/p08; *all on its own* guarda o *só* |
+| tremeram feito gelatina (as pernas do Xerife) | **shook like a jelly** | **P4 p01**; eco de *shaking like a jelly* (P3 p07); *turned to jelly* recusado (perde o *tremer*) e *wobbled* trocado pelo eco |
+| provas escritas pela própria letra dele (sujeito *Alguém*) | **Somebody had got hold of written proof, in the Sheriff’s very own hand!** | **P4 p01**; fórmula da P3 p00/p15 com o dono da letra explícito (com *his* a criança lia a mão de quem segura); *handwriting* segue vetado |
+| coçaram o capacete, sem jeito / deram tchau para a carroça | **scratched their helmets, looking sheepish** / **waved goodbye to the cart** | **P4 p01**; *sheepishly* recusado (difícil de decodificar); *waved goodbye* ecoa a P3 p14; *sem jeito* = **sheepish** também na descrição da ilustração |
+| barriga roncando / Desconfiado (correu ao escritório) / revirou os livros de contas | **his tummy rumbling** / **Growing suspicious, … hurried to his study** / **turned over the account books** | **P4 p01**; *study* e *account books* como na P3 p13; *rummaged* recusado (difícil de decodificar) |
+| rascunho do cartaz com carimbo roxo / carta da barreira | **the rough draft of the notice with the purple seal** / **the letter about the barrier** | **P4 p01**; junta P3 p01 e P3 p13 |
+| adeus emprego e manto roxo / o tal Reinaldo / Roxo de raiva | **goodbye to his job and his purple cloak** / **this Reynold fellow** / **Purple with rage** | **P4 p01**; manto = **cloak** (P2 p03); o *roxo* repetido do português fica *purple* |
+| bateu (o chapeuzinho) na mesa, paf, e berrou | **slammed (the little paper hat) down on the desk, slap, and roared** | **P4 p01**; *slap* = *paf* (P3 p07/p12, nunca *smack*); **berrou = roared** (P3 p06): *bellowed* do rascunho trocado pelo revisor final |
+| Revirem a cidade inteira! / bigode enrolado / Sem entender nada / saíram marchando, tum, tum, tum (guardas) / o castelo virou correria | **Turn the whole town upside down!** / **a twirly moustache** / **Not knowing what was going on** / **marched off, clomp, clomp, clomp** / **the whole castle was rushing this way and that** | **P4 p01**; *twirly* como na P3 p08; *clomp* dos guardas (P2 p09), *stomp* fica para o Xerife; *hurry-scurry* (datado) e *mad* (lê “zangado”) recusados |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -468,6 +479,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P4 p00 | CANTOR | SINGER | SING • ER |
 | P4 p00 | VERDADE | TRUTH | TRUTH |
 | P4 p00 | CANÇÃO | SONG | SONG |
+| P4 p01 | DESPENSA | PANTRY | PAN • TRY |
+| P4 p01 | GAVETA | DRAWER | DRAWER |
+| P4 p01 | GIGANTE | GIANT | GI • ANT |
 
 ## 5. Canções
 
