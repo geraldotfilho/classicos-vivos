@@ -499,6 +499,8 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | tum, tum, tum (Xerife subindo a escada) | **thump, thump, thump** (âncora `"tum": "thump"`, tocável `"tum, tum, tum": "thump, thump, thump"`) | **P6 p01**, dicionário único da Parte 6 (*tum* só nesta página; *tumulto* da p09 é outra chave). Distinto do *stomp* do Xerife marchando (P3 p01) e do *rum, tum, tum* do tambor (P2 p04, P5 p12) |
 | Bufando / esbaforido / suando frio / o cortou, serena / revolta / Mande prender todo mundo agora mesmo! / procurando briga | **Huffing and puffing** / **completely out of breath** / **in a cold sweat** / **calmly cut him short** / **revolt** / **Have them all locked up this very minute!** / **picking a fight** | **P6 p01**; *huffing and puffing* (P2 p06), *in a cold sweat* (P3 p01), *grand hall* do palácio (P1 p01, P3 p01) |
 | piscava assustado / ficou calado, pensando de verdade, tão quieto | **blinking with fright** / **kept quiet, thinking hard, so quiet that** | **P6 p01**; *in alarm* recusado (abstrato para 6–8); *really thinking* recusado (soa traduzido no meio da frase) |
+| mandado erguer a barreira (ordem do Xerife) | **ordered the barrier to be put up** | **P6 p02**; deixa explícito quem mandou (*had the barrier put up* recusado, causativo difícil para 6–8). Vale nas **p06** (*a carta mandando erguer a barreira* → *the letter ordering the barrier to be put up*) e **p07** (*manda erguer barreira* → *orders a barrier to be put up*) |
+| sem coroa (Ricardo disfarçado) / Sem Coroa e Sem Xerife (título da p02) | **with no CROWN** / **No Crown and No Sheriff** | **P6 p02**; vale nas **p08** e **p10** (*Sem coroa e sem reclamar*: começa por *With no crown*). Dicionário único da Parte 6: `"COROA": "CROWN"` (dica da cena também na p08), `"CONFISSÃO": "CONFESSION"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -744,6 +746,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P6 p01 | MULTIDÃO | CROWD | CROWD |
 | P6 p01 | LANÇAS | SPEARS | SPEARS |
 | P6 p01 | REVOLTA | REVOLT | RE • VOLT |
+| P6 p02 | CONFISSÃO | CONFESSION | CON • FES • SION |
+| P6 p02 | COROA | CROWN | CROWN |
+| P6 p02 | CAPUZ | HOOD | HOOD |
 
 ## 5. Canções
 
