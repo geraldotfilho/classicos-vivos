@@ -522,7 +522,48 @@
             }
         };
 
+        /* Canções em outro idioma (tradução inglesa, 2026-12-22, mesmo molde da Parte 4). Cada canção pode ganhar,
+           por idioma, `IDIOMAS_CANCAO[idioma][pagina] = { rotulo, src, versos }`. Enquanto a música nova daquele
+           idioma não existir (o Lyria não repete a mesma música: a letra inglesa é nova e espera o sim do humano
+           ao gasto; ver docs/traducao/robin-hood-en/CANCOES.md), só o rótulo muda e a página toca a gravação em
+           português com os versos em português. Quando a gravação chegar, preencha `src` e `versos`; no hino da
+           pág. 12 o palco <canvas> anda pelo tempo da faixa portuguesa (desenharP12), então a nova minutagem
+           também pede o mapa de tempos do palco. */
+        const IDIOMAS_CANCAO = {
+            en: {
+                ui: { pausar: 'Pause the Song' },
+                7: { rotulo: 'Listen to the Harmonica Blues (in Portuguese)' },
+                12: { rotulo: 'Listen to the Hope Song (in Portuguese)' }
+            }
+        };
+
+        function idiomaDaPagina() {
+            if (typeof document === 'undefined') return 'pt';
+            return String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+        }
+
+        /* Configuração da canção no idioma atual: o rótulo é traduzido; áudio e versos só trocam juntos,
+           quando a gravação daquele idioma existe */
+        function cancao(pagina) {
+            const base = CANCOES[pagina];
+            if (!base) return null;
+            const doIdioma = (IDIOMAS_CANCAO[idiomaDaPagina()] || {})[pagina];
+            if (!doIdioma) return base;
+            const gravada = Boolean(doIdioma.src && doIdioma.versos);
+            return {
+                ...base,
+                rotulo: doIdioma.rotulo || base.rotulo,
+                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos } : {})
+            };
+        }
+
+        function rotuloPausar() {
+            const ui = (IDIOMAS_CANCAO[idiomaDaPagina()] || {}).ui || {};
+            return ui.pausar || 'Pausar Canção';
+        }
+
         let audio = null;
+        let srcAtivo = '';
         let paginaAtiva = null;
         let quadroRaf = 0;
         let iniciando = false;
@@ -761,7 +802,7 @@
 
         /* Controles fora da gravura (cena.extraAbaixo), como na P4 depois da Issue #95 */
         function htmlBarraMusica(pagina) {
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return '';
             return `<div class="rh5-musica-barra">
                     <button type="button" id="rh5-btn-${pagina}" class="rh5-btn-cancao" data-rh5-cancao="${pagina}" aria-pressed="false" aria-label="${cfg.rotulo}">
@@ -774,7 +815,7 @@
 
         function atualizarUI(pagina, tocando) {
             if (typeof document === 'undefined') return;
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return;
             const btn = document.getElementById(`rh5-btn-${pagina}`);
             const notas = document.getElementById(`rh5-notas-${pagina}`);
@@ -782,7 +823,7 @@
             if (btn) {
                 btn.classList.toggle('tocando', tocando);
                 btn.setAttribute('aria-pressed', String(tocando));
-                const rotulo = tocando ? 'Pausar Canção' : cfg.rotulo;
+                const rotulo = tocando ? rotuloPausar() : cfg.rotulo;
                 btn.setAttribute('aria-label', rotulo);
                 const ico = btn.querySelector('.rh5-nota-ico');
                 const txt = btn.querySelector('.rh5-btn-txt');
@@ -800,7 +841,7 @@
             quadroRaf = 0;
             if (!audio || paginaAtiva === null || audio.paused) return;
             if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return;
-            const cfg = CANCOES[paginaAtiva];
+            const cfg = cancao(paginaAtiva);
             const t = audio.currentTime || 0;
             const pill = document.getElementById(`rh5-verso-${paginaAtiva}`);
             if (pill && cfg.versos) {
@@ -837,7 +878,7 @@
 
         function tocar(pagina, { alternar = false } = {}) {
             if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return;
             if (alternar && paginaAtiva === pagina && audio && !audio.paused) {
                 parar(false);
@@ -850,8 +891,9 @@
             } catch (e) {}
             iniciando = false;
             if (!audio) audio = new Audio();
-            if (paginaAtiva !== pagina) {
+            if (paginaAtiva !== pagina || srcAtivo !== cfg.src) {
                 audio.src = cfg.src;
+                srcAtivo = cfg.src;
                 audio.currentTime = 0;
                 if (cfg.hino) desenharP12(0);
             }
@@ -927,6 +969,16 @@
                     }, 780);
                 }
             }
+        }
+
+        if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+            // O motor troca o idioma sem recarregar (muda <html lang>): os botões das canções acompanham
+            new MutationObserver(() => {
+                Object.keys(CANCOES).forEach(p => {
+                    const pg = Number(p);
+                    atualizarUI(pg, paginaAtiva === pg && Boolean(audio) && !audio.paused);
+                });
+            }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
         }
 
         if (typeof document !== 'undefined') {

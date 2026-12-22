@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '915f73149fb8';
+    const VERSAO_ATUAL = '0d0174a824cb';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -787,7 +787,8 @@
         "./robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3",
         "./robin-hood/audio/cancoes/esperancar-p5.mp3",
         "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
-        "./robin-hood/parte-5.html"
+        "./robin-hood/parte-5.html",
+        "./robin-hood/traducoes/parte-5.en.js"
     ],
     "rh-6": [
         "./assets/icones/icone-192.png",
