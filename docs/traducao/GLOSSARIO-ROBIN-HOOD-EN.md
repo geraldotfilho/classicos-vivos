@@ -336,6 +336,11 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | empinou o queixo e barrou o caminho (guarda) / nem desconfiava / pediu com voz calma e firme… assunto importante das vilas | **stuck his chin out and blocked her way** / **had no idea** / **in a calm, steady voice… something very important to the villages** | **P4 p02**; *chin in the air* recusado (a fixa é *nose in the air*, P3 p10; aqui é desafio); *hadn’t the faintest idea* recusado (fora da idade, como na P4 p01); *important for* soa traduzido |
 | trocaram um olhar firme / não adiantava forçar a entrada / esperar a hora certa de o rei abrir aquele portão | **gave each other a steady look** / **there was no point trying to force their way in** / **wait until the time was right for the king to open that gate** | **P4 p02**; *steady* ecoa *calm, steady voice* (o *firme* repetido do português); *determined* recusado (difícil de decodificar); *wait for the right moment, when…* recusado (*would… would* pesado) |
 | palácio / portão / bolsa de couro da cintura (palavras-chave) | **PALACE** (🏰, `PAL • ACE`, igual à P1 p01) / **GATE** (🚪, `GATE`; *the enormous iron GATE*) / **POUCH** (👜, `POUCH`; *the leather POUCH at her waist*) | **P4 p02**; POUCH segue *bolsinha = pouch* (P3 p16; *purse* e *bag* recusados). Dicas da cena iguais às palavras. Dicionário único da Parte 4: `"PALÁCIO": "PALACE"`, `"PORTÃO": "GATE"`, `"BOLSA": "POUCH"`; *portão* minúsculo, se vier como âncora, = **gate** |
+| O Cantor da Feira (Cap. 45) / Uma Música que Corre de Boca em Boca (título da p03) / selo da Lente | **The Market Singer** / **A Song That Travels from Voice to Voice** / **🎵 Cauã Sings the Story of the Green Band at the Market!** | **P4 p03**; *de boca em boca* = **from voice to voice** (também na s12): *by word of mouth* é para notícia e *mouth to mouth* lembra respiração boca a boca; *The Market Singer* como na P3 p16 |
+| bem longe dali (feira) / banquinho de madeira / roupas simples | **a long, long way from there** / **a little wooden stool** (*climbed onto*, sem *up*) / **simple clothes** | **P4 p03**; *bem longe* = *a long, long way from* (P3 p06), com a oração principal primeiro (*a long way off a colourful market* lia *off a market*); *longe dali* sem *bem* segue *a long way off* (P4 p00). *plain clothes* recusado (policial à paisana) |
+| dlim, dlim, dlim (alaúde) / falatório da praça / de mansinho / roda alegre / curiosos com a novidade | **Plink, plink, plink!** / **all the chatter in the market square** / **on tiptoe** (*came over on tiptoe*) / **a cheerful circle** / **curious about the news** | **P4 p03**; *mães, pais, avós* = *Mums, dads, grannies and grandads* (P3 p04) |
+| puxou a canção / refrão / bateu palmas no ritmo / a cantiga | **struck up the SONG** / **the chorus** / **clapped in time** / **the little tune** | **P4 p03**; a s8 ecoa a letra de *The Green Band Song* (*unfair tax*, *Master Thomas locked away*, *no proof at all*, *dressing in green in Sherwood*, *standing up for those with little*); *people who have less* recusado porque *those with little* é verso do refrão (`parte-4/cancoes-en.md`): se a letra mudar na aprovação, a s8 acompanha |
+| citação do refrão na prosa (s9) | **When he reached the chorus — “Giving back isn’t stealing!” — the whole square…** | **P4 p03**; travessões em vez de *chorus, “…!”, the* (pontuação dupla). Conferido no `texto.js`: o travessão seguido de minúscula não corta a frase (s9 continua uma só) e a fala sai *the chorus, Giving back isn’t stealing! the whole square…*, igual à versão com vírgulas. Citação igual ao refrão (`CANCOES.md`) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -491,6 +496,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P4 p02 | PALÁCIO | PALACE | PAL • ACE |
 | P4 p02 | PORTÃO | GATE | GATE |
 | P4 p02 | BOLSA | POUCH | POUCH |
+| P4 p03 | CANTOR | SINGER | SING • ER |
+| P4 p03 | ALAÚDE | LUTE | LUTE |
+| P4 p03 | CANÇÃO | SONG | SONG |
 
 ## 5. Canções
 
