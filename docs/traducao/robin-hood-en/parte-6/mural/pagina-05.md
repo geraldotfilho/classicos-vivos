@@ -41,3 +41,8 @@
 - Registrado no glossário: linha P6 p05 (§3) e palavras-chave (§4). `conferir`: 0 erro, 0 aviso. Sem correções no `en/`.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- *Tirar o capuz e abrir o portão* → **Pull Back the Hood and Open the Gate**: mesmo verbo do texto (*pulled back his hood*) e do selo *The Hood Comes Down*.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

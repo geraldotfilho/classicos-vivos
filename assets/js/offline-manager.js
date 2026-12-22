@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '0d0174a824cb';
+    const VERSAO_ATUAL = 'ef39bd5585ba';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -904,7 +904,8 @@
         "./robin-hood/imagens/parte-6/p9-real.webp",
         "./robin-hood/audio/cancoes/quem-divide-p14.mp3",
         "./robin-hood/audio/cancoes/quem-divide-p15.mp3",
-        "./robin-hood/parte-6.html"
+        "./robin-hood/parte-6.html",
+        "./robin-hood/traducoes/parte-6.en.js"
     ]
 };
 

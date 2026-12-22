@@ -287,11 +287,49 @@
             const sec = document.getElementById(`page-${pag}`);
             return !!(sec && !sec.classList.contains('page-hidden'));
         };
+        /* Idioma da página (o motor troca <html lang> sem recarregar) e dicionário da tradução carregada
+           (robin-hood/traducoes/parte-6.<idioma>.js): os selos e botões que este controlador escreve direto na
+           tela passam por ele; sem tradução, fica o português. Tradução inglesa, 2026-12-22. */
+        const idiomaDaPagina = () => (typeof document === 'undefined' ? 'pt'
+            : String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase());
+        const tr = (txt) => {
+            const d = (typeof window !== 'undefined' && window.TRADUCOES) ? window.TRADUCOES[idiomaDaPagina()] : null;
+            return (d && d.textos && typeof txt === 'string' && d.textos[txt]) || txt;
+        };
         const definirLegenda = (pag, txt) => {
             if (typeof document === 'undefined' || !txt) return;
             const b = document.getElementById(`lens-badge-${pag}`);
-            if (b) b.textContent = txt;
+            if (b) b.textContent = tr(txt);
         };
+        /* Rótulo de botão: guarda o português (chave do dicionário) e mostra no idioma atual */
+        const rotular = (btn, pt) => {
+            if (!btn) return;
+            btn.dataset.rh6Pt = pt;
+            const txt = tr(pt);
+            if (btn.textContent !== txt) btn.textContent = txt;
+        };
+        const traduzirBotoes = () => {
+            if (typeof document === 'undefined') return;
+            document.querySelectorAll('.rh6-btn-acao').forEach((btn) => {
+                if (!btn.dataset.rh6Pt) btn.dataset.rh6Pt = btn.textContent.trim();
+                rotular(btn, btn.dataset.rh6Pt);
+            });
+        };
+        if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+            // Troca de idioma e barras de ação recém-desenhadas (cena.extraAbaixo): os botões acompanham
+            let pendente = 0;
+            const agendar = () => {
+                if (pendente) return;
+                pendente = requestAnimationFrame(() => { pendente = 0; traduzirBotoes(); });
+            };
+            new MutationObserver(agendar).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+            const ligarCorpo = () => new MutationObserver((muts) => {
+                if (muts.some((m) => [...m.addedNodes].some((n) => n.nodeType === 1 &&
+                    (n.matches?.('.rh6-btn-acao, .rh6-barra-acao') || n.querySelector?.('.rh6-btn-acao'))))) agendar();
+            }).observe(document.body, { childList: true, subtree: true });
+            if (document.body) ligarCorpo(); else document.addEventListener('DOMContentLoaded', ligarCorpo);
+            if (typeof window !== 'undefined') window.addEventListener('load', agendar);
+        }
 
         /* ---- Gerenciador de Áudio Real CC0 (ZERO sons robóticos) ---- */
         const audios = {};
@@ -441,7 +479,7 @@
                     : '🛡️ O Xerife É Descoberto — Todo Mundo Tem Direito à Defesa!');
                 if (typeof document !== 'undefined') {
                     const btn = document.getElementById('rh6-btn-p7');
-                    if (btn) btn.textContent = fase === 'antes' ? '🎭 Puxar a cortina!' : '🔄 Fechar a cortina de novo';
+                    if (btn) rotular(btn, fase === 'antes' ? '🎭 Puxar a cortina!' : '🔄 Fechar a cortina de novo');
                 }
                 if (ctx && ctx.instantaneo) return;
                 if (fase === 'antes') {
@@ -553,7 +591,7 @@
                     const palco = document.getElementById('rh6-palco-9');
                     if (palco) palco.dataset.fase = fase;
                     const btn = document.getElementById('rh6-btn-p9');
-                    if (btn) btn.textContent = fase === 'antes' ? '🌾 Ouvir Grilo no banco!' : '🔄 Voltar ao debate';
+                    if (btn) rotular(btn, fase === 'antes' ? '🌾 Ouvir Grilo no banco!' : '🔄 Voltar ao debate');
                 }
                 definirLegenda(9, fase === 'antes'
                     ? '📢 Tumulto no Salão: Barão e Dona Rosa Frente a Frente!'
@@ -736,7 +774,7 @@
                 const palco = typeof document !== 'undefined' && document.getElementById('rh6-palco-11');
                 if (palco) palco.classList.add('interativo');
                 const btn = typeof document !== 'undefined' && document.getElementById('rh6-btn-p11');
-                if (btn) btn.textContent = '🔄 Voltar à entrega das lupas';
+                if (btn) rotular(btn, '🔄 Voltar à entrega das lupas');
                 definirLegenda(11, '🔎 Olhe na Lupa: O Grãozinho de Farinha Virou Pedra Gigante!');
                 if (!(ctx && ctx.instantaneo)) tocarEfeito('p11-risada-lupa');
                 animarAteAlvo();
@@ -747,7 +785,7 @@
                 const palco = typeof document !== 'undefined' && document.getElementById('rh6-palco-11');
                 if (palco) palco.classList.remove('interativo');
                 const btn = typeof document !== 'undefined' && document.getElementById('rh6-btn-p11');
-                if (btn) btn.textContent = '🔎 Espiar pela lupa de Grilo!';
+                if (btn) rotular(btn, '🔎 Espiar pela lupa de Grilo!');
                 definirLegenda(11, '🔎 Os Guardiões das Provas Recebem Suas Lupas');
                 desenhar();
             }
@@ -1475,7 +1513,7 @@
                 if (!btn) return;
                 btn.classList.toggle('tocando', tocando);
                 if (btn.setAttribute) btn.setAttribute('aria-pressed', String(tocando));
-                btn.textContent = tocando ? '⏸️ Pausar música da festa' : '🎵 Ouvir música da festa';
+                rotular(btn, tocando ? '⏸️ Pausar música da festa' : '🎵 Ouvir música da festa');
             }
             function pararMusica(resetar = true) {
                 if (cancelarEspera) cancelarEspera();
@@ -1843,7 +1881,7 @@
                 if (!btn) return;
                 btn.classList.toggle('tocando', tocando);
                 if (btn.setAttribute) btn.setAttribute('aria-pressed', String(tocando));
-                btn.textContent = tocando ? '⏸️ Pausar: Quem Divide, Multiplica' : '🎵 Ouvir e dançar: Quem Divide, Multiplica';
+                rotular(btn, tocando ? '⏸️ Pausar: Quem Divide, Multiplica' : '🎵 Ouvir e dançar: Quem Divide, Multiplica');
             }
             function pararMusica(resetar = true) {
                 if (cancelarEspera) cancelarEspera();

@@ -36,3 +36,8 @@ Nomes e tratamentos conferem com o glossário (*Maid Marian*, *Cricket*, *Master
 - §5: 4 parágrafos / 13 frases; âncoras *clapping*, *hung*, *middle*, *climbed* na frase certa; aspas e apóstrofos curvos; *Mrs*/*Mr* sem ponto; *colourful*, *smelt*. Glossário atualizado (§3 linha P6 p15, §4 palavras-chave). `conferir` da página e da Parte 6 inteira: 0 erro, 0 aviso. Nenhuma correção no `en/`.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- Selos *When We Share, It Multiplies! The Song of the Great Feast* e *When We Share, It Multiplies!*: título do `cancoes-en.md`. *Stroll Around the Feast* igual à p14. *Listen and Dance: When We Share, It Multiplies (in Portuguese)* até a faixa inglesa existir; a pausa sem a marca, como *Pause the Song* da P4.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

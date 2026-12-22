@@ -33,3 +33,8 @@ Nomes e tratamentos conferem com o glossário (*Mrs Celeste, Mr Dito, Mrs Filó,
 - Glossário: linha P6 p14 no §3 (bordão, *loos*, plof = *pop*, *repair everyone had agreed on*, FOAM) e palavras-chave no §4. Sem correções no `en/`. `conferir`: 0 erros, 0 avisos.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- *Passear pela festa* → **Stroll Around the Feast** (festa com mesa = *feast*, título do Cap. 85). *Listen to the Party Music / Pause the Party Music*: instrumental, sem *(in Portuguese)*, como pede o `cancoes-en.md` §5.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

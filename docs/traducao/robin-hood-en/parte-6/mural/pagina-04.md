@@ -38,3 +38,8 @@
 - `conferir robin-hood 6 en 04`: 0 erro(s), 0 aviso(s). Sem correção no `en/`.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- *Subir a colina com o povo* → **Climb the Hill with the People**: fiel e coerente com *walking uphill* / *the top of the hill*.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

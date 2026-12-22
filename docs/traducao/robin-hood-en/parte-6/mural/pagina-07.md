@@ -33,3 +33,8 @@ A página já soa natural para uma criança britânica (*knew straight away*, *t
 - `conferir`: 0 erros, 0 avisos.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- Selo *O Xerife É Descoberto — Todo Mundo Tem Direito à Defesa!* → **The Sheriff Is Found Out — Everyone Has the Right to Speak Up!**: segue o título fechado da página e a fala de Eleanor (*speak up in their own DEFENCE*). Botão alternado *Pull Back the Curtain! / Close the Curtain Again*: ok.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

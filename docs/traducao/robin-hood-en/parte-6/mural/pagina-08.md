@@ -35,3 +35,8 @@ A página já soa natural para uma criança britânica (*stuck his chin out* com
 - `conferir robin-hood 6 en 08`: 0 erro(s), 0 aviso(s).
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- Selos *The People Cheer for Queen Eleanor!* e *The Sheriff’s Jaw Dropped All the Way to the Floor!*, botões *Cheer for Queen Eleanor* e *Watch the Sheriff’s Jaw Drop!*: aclamar = *cheer for*, coerente com *clapping and cheering* e com a chave *caiu até o chão*.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

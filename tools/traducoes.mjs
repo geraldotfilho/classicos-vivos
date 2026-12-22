@@ -72,6 +72,17 @@ function textosDoLivro(livro, fonte) {
     // Falas de comemoração ditas pelo controlador da página (`api.falar('...')`, Robin Hood Partes 4 a 6);
     // o motor passa a fala pelo dicionário antes de falar
     for (const m of fonte.matchAll(/api\.falar\(\s*(['"])((?:(?!\1).)+)\1\s*\)/g)) add(m[2], 'fala de comemoração ao completar a atividade');
+    // Selos e botões que o controlador escreve direto na página (Robin Hood Parte 6, `RH6`): `definirLegenda(n, '...')`,
+    // `btn.textContent = '...'` e os botões `.rh6-btn-acao` das barras de ação. Só textos que começam por emoji
+    // (assim ficam de fora comparações como `fase === 'antes'`); o controlador passa cada um pelo dicionário do idioma.
+    const comEmoji = (s) => /^\P{L}/u.test(s) && !/^\s/.test(s);
+    for (const m of fonte.matchAll(/definirLegenda\(\s*\d+\s*,([^;]*?)\);/gs)) {
+        for (const q of m[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) if (comEmoji(q[2])) add(q[2], 'selo da cena (escrito pelo controlador)');
+    }
+    for (const m of fonte.matchAll(/(?:\bbtn\.textContent\s*=|\brotular\(\s*btn\s*,)([^;]*);/g)) {
+        for (const q of m[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) if (comEmoji(q[2])) add(q[2], 'botão da barra de ação');
+    }
+    for (const m of fonte.matchAll(/class="rh6-btn-acao"[^>]*>([^<]+)<\/button>/g)) if (comEmoji(m[1].trim())) add(m[1].trim(), 'botão da barra de ação');
     add(livro.fim?.mensagem, 'mensagem do fim da parte');
     add(livro.fim?.proximaRotulo, 'botão para a próxima parte');
     return [...textos].map(([texto, onde]) => ({ texto, onde: [...onde] }));

@@ -540,7 +540,8 @@
     {
       "texto": "🐴 Que Cheiro de Cavalo Molhado Vem da Cortina?!",
       "onde": [
-        "página 7: selo da Lente da Realidade"
+        "página 7: selo da Lente da Realidade",
+        "selo da cena (escrito pelo controlador)"
       ]
     },
     {
@@ -570,7 +571,8 @@
     {
       "texto": "✍️ O Xerife Aponta para a Assinatura do Rei!",
       "onde": [
-        "página 8: selo da Lente da Realidade"
+        "página 8: selo da Lente da Realidade",
+        "selo da cena (escrito pelo controlador)"
       ]
     },
     {
@@ -594,7 +596,8 @@
     {
       "texto": "📢 Tumulto no Salão: Barão e Dona Rosa Frente a Frente!",
       "onde": [
-        "página 9: selo da Lente da Realidade"
+        "página 9: selo da Lente da Realidade",
+        "selo da cena (escrito pelo controlador)"
       ]
     },
     {
@@ -666,7 +669,8 @@
     {
       "texto": "🔎 Os Guardiões das Provas Recebem Suas Lupas",
       "onde": [
-        "página 11: selo da Lente da Realidade"
+        "página 11: selo da Lente da Realidade",
+        "selo da cena (escrito pelo controlador)"
       ]
     },
     {
@@ -792,7 +796,8 @@
     {
       "texto": "🎶 Quando Nenhum Muro Fica Fechado!",
       "onde": [
-        "página 15: selo da Lente da Realidade"
+        "página 15: selo da Lente da Realidade",
+        "selo da cena (escrito pelo controlador)"
       ]
     },
     {
@@ -967,6 +972,150 @@
       "texto": "A lei vale para todos! Até a Rainha colocou a coroa abaixo do Livro das Leis!",
       "onde": [
         "fala de comemoração ao completar a atividade"
+      ]
+    },
+    {
+      "texto": "🛡️ O Xerife É Descoberto — Todo Mundo Tem Direito à Defesa!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "👑 O Povo Aclama a Rainha Leonor!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "😮 O Queixo do Xerife Caiu até o Chão!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "🌾 Silêncio no Salão: Mais Importante que Punição É a Reparação!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "🔎 Olhe na Lupa: O Grãozinho de Farinha Virou Pedra Gigante!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "🎶 Quem Divide, Multiplica! A Canção da Grande Festa",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "🎶 Quem Divide, Multiplica!",
+      "onde": [
+        "selo da cena (escrito pelo controlador)"
+      ]
+    },
+    {
+      "texto": "🎭 Puxar a cortina!",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🔄 Fechar a cortina de novo",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🌾 Ouvir Grilo no banco!",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🔄 Voltar ao debate",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🔄 Voltar à entrega das lupas",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🔎 Espiar pela lupa de Grilo!",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "⏸️ Pausar música da festa",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🎵 Ouvir música da festa",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "⏸️ Pausar: Quem Divide, Multiplica",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🎵 Ouvir e dançar: Quem Divide, Multiplica",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "👑 Aclamar Rainha Leonor",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "😮 Ver o queixo do Xerife cair!",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🥾 Subir a colina com o povo",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "👑 Tirar o capuz e abrir o portão",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🏗️ Ver o mutirão das aldeias",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "🎉 Passear pela festa",
+      "onde": [
+        "botão da barra de ação"
+      ]
+    },
+    {
+      "texto": "💃 Passear pela festa",
+      "onde": [
+        "botão da barra de ação"
       ]
     },
     {

@@ -31,3 +31,8 @@ A página soa natural para uma criança britânica: *Queen Eleanor*, *Mrs Rosa M
 - Glossário: nova linha P6 p12 (*mutirão = pitching in*, vale para o `geral.json`) e as três palavras-chave no §4.
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- *Ver o mutirão das aldeias* → **See the Villages Pitching In**: mutirão = *pitching in* (glossário P6 p12).
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

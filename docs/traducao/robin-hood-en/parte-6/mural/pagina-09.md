@@ -32,3 +32,8 @@ A página soa natural para uma criança britânica (*Mrs Rosa Meadows*, *Master 
 - `conferir robin-hood 6 en 09`: 0 erro(s), 0 aviso(s).
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- Selo *Silence in the Hall: Repair Matters More Than Punishment!*: segue a fala de Cricket. Botão *Hear Cricket on the Bench! / Back to the Uproar*: *debate* vira *Uproar* para ecoar *the whole hall was in an uproar* (s4); sem perda de sentido.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.

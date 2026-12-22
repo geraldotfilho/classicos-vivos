@@ -31,3 +31,8 @@ A página soa natural para uma criança britânica (*Queen Eleanor*, *Master Tho
 - `conferir robin-hood 6 en` (Parte inteira): 0 erro(s), 0 aviso(s).
 
 FECHADA
+
+## @revisor-final-en (selos e botões)
+
+- Selo *Look Through the Magnifying Glass: A Tiny Speck of Flour Has Turned into a Giant Rock!*: igual à fala de Cricket. Botões *Peek Through Cricket’s Magnifying Glass! / Back to Handing Out the Magnifying Glasses*: fiéis; o segundo é longo, mas *glasses* sozinho soaria a óculos, então fica.
+- Sem correção no `en/`; ortografia britânica e aspas curvas ok. Linha *P6 selos e botões do RH6* no glossário §3.
