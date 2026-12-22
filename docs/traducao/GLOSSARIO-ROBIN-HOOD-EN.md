@@ -330,6 +330,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | adeus emprego e manto roxo / o tal Reinaldo / Roxo de raiva | **goodbye to his job and his purple cloak** / **this Reynold fellow** / **Purple with rage** | **P4 p01**; manto = **cloak** (P2 p03); o *roxo* repetido do português fica *purple* |
 | bateu (o chapeuzinho) na mesa, paf, e berrou | **slammed (the little paper hat) down on the desk, slap, and roared** | **P4 p01**; *slap* = *paf* (P3 p07/p12, nunca *smack*); **berrou = roared** (P3 p06): *bellowed* do rascunho trocado pelo revisor final |
 | Revirem a cidade inteira! / bigode enrolado / Sem entender nada / saíram marchando, tum, tum, tum (guardas) / o castelo virou correria | **Turn the whole town upside down!** / **a twirly moustache** / **Not knowing what was going on** / **marched off, clomp, clomp, clomp** / **the whole castle was rushing this way and that** | **P4 p01**; *twirly* como na P3 p08; *clomp* dos guardas (P2 p09), *stomp* fica para o Xerife; *hurry-scurry* (datado) e *mad* (lê “zangado”) recusados |
+| O Portão que Não Abre (Cap. 44) / O Rei Não Recebe Gente da Vila (título da p02) / selo da Lente | **The Gate That Won’t Open** / **The King Won’t See Village Folk** / **🚪 The Locked Gate at the Top of the Hill** | **P4 p02**; *gente da vila* = **village folk** (P1 p01; de época, melhor que *villagers* na boca do guarda); *the palace of Nottingham* e *Nottingham Hill* (§1) |
+| as três provas (o rascunho, a carta da barreira e o recibo da Flecha de Ouro) / os papéis | **the three pieces of proof** (*the rough draft, the letter about the barrier and the receipt for the Golden Arrow*) / **the papers** | **P4 p02**; contável só quando o português conta as provas (s3 e s10); fora disso **proof** incontável (P3 p00). *all three papers* na s10 recusado (repetiria *papers* da s12, que traduz *os papéis*) |
+| o castelo fervia / para não arriscar / subiu sozinha / capa comum, sem nada de verde | **was in an uproar** / **to be on the safe side** / **all by herself** / **a plain cloak with no green on it at all** (ilustração: *a plain brown cloak*) | **P4 p02**; *plain cloak* como na P2 p02/p03 |
+| empinou o queixo e barrou o caminho (guarda) / nem desconfiava / pediu com voz calma e firme… assunto importante das vilas | **stuck his chin out and blocked her way** / **had no idea** / **in a calm, steady voice… something very important to the villages** | **P4 p02**; *chin in the air* recusado (a fixa é *nose in the air*, P3 p10; aqui é desafio); *hadn’t the faintest idea* recusado (fora da idade, como na P4 p01); *important for* soa traduzido |
+| trocaram um olhar firme / não adiantava forçar a entrada / esperar a hora certa de o rei abrir aquele portão | **gave each other a steady look** / **there was no point trying to force their way in** / **wait until the time was right for the king to open that gate** | **P4 p02**; *steady* ecoa *calm, steady voice* (o *firme* repetido do português); *determined* recusado (difícil de decodificar); *wait for the right moment, when…* recusado (*would… would* pesado) |
+| palácio / portão / bolsa de couro da cintura (palavras-chave) | **PALACE** (🏰, `PAL • ACE`, igual à P1 p01) / **GATE** (🚪, `GATE`; *the enormous iron GATE*) / **POUCH** (👜, `POUCH`; *the leather POUCH at her waist*) | **P4 p02**; POUCH segue *bolsinha = pouch* (P3 p16; *purse* e *bag* recusados). Dicas da cena iguais às palavras. Dicionário único da Parte 4: `"PALÁCIO": "PALACE"`, `"PORTÃO": "GATE"`, `"BOLSA": "POUCH"`; *portão* minúsculo, se vier como âncora, = **gate** |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -482,6 +488,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P4 p01 | DESPENSA | PANTRY | PAN • TRY |
 | P4 p01 | GAVETA | DRAWER | DRAWER |
 | P4 p01 | GIGANTE | GIANT | GI • ANT |
+| P4 p02 | PALÁCIO | PALACE | PAL • ACE |
+| P4 p02 | PORTÃO | GATE | GATE |
+| P4 p02 | BOLSA | POUCH | POUCH |
 
 ## 5. Canções
 
