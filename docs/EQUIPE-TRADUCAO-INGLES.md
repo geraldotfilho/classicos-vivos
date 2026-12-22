@@ -123,8 +123,9 @@ Antes de `preparar`, rode `npm run exportar:traducoes` para a fonte `docs/traduc
 7. Conferir no navegador local uma página com atividade e uma com sincronia, em English.
 8. Caderno (§8 Traduções) e RETOMADA; commit no ramo da tarefa e merge na `main` (AGENTS.md §0.4/§6).
 
-## 8. Narração e músicas em inglês (pendente de autorização)
+## 8. Narração e músicas em inglês (Robin Hood: feitas em 2026-12-22)
 
+- **Robin Hood:** os 6 livros estão narrados em inglês; elenco em `robin-hood/audio/narracao-en/elenco.json`, conferência e pontos de escuta em `docs/narracao/qa-robin-hood-en.md`, método sem Whisper em `docs/TODO-NARRACAO.md` §13. Para outro livro, vale o que segue.
 - **Narração inglesa** por Parte: `npm run gravar:narracao` no Claude Code do humano, com a chave; referência de custo em `docs/narracao/gastos.csv` e RECEITA §6.7 (cerca de US$ 0,08 a 0,26 por Parte por idioma). Precisa de elenco de vozes em inglês (nomes como *Cauã* com pronúncia anotada).
 - **Canções** (Partes 4 a 6): música nova no Lyria **só depois** de o humano aprovar a letra inglesa e autorizar o gasto. Integração: os controladores das páginas com canção (objeto `CANCOES` no HTML) escolhem o arquivo e os versos pelo idioma: na Parte 4, `IDIOMAS_CANCAO` em `robin-hood/parte-4.html`, e na Parte 5, o mesmo molde em `robin-hood/parte-5.html` (ambos feitos em 2026-12-22; ver `CANCOES.md`).
 - **Parte 6 (2026-12-22):** o hino *When We Share, It Multiplies* tem letra proposta; os botões e selos do controlador `RH6` já passam pelo dicionário, mas `P14`/`P15` tocam mp3 com caminho fixo: quando a faixa inglesa existir, escolher arquivo, versos e mapa de tempos pelo idioma.

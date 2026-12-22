@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês com os 6 livros traduzidos e as canções inglesas gravadas e no ar, uma tomada de cada; Livro 1 narrado; narração inglesa dos Livros 1 a 5 no ar, o 6 em produção)
+# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês com os 6 livros traduzidos e as canções inglesas gravadas e no ar, uma tomada de cada; narração inglesa dos 6 livros no ar, esperando a escuta do humano)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,10 +10,12 @@
 
 ## 1. Estado atual
 
-- **2026-12-22 (Robin Hood em inglês: narração dos Livros 2 a 6, em produção, Claude)**:
-  - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 a 5.**
+- **2026-12-22 (Robin Hood em inglês: narração dos Livros 2 a 6 gravada e no ar, Claude)**:
+  - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 a 6, a saga inteira narrada em inglês,** Gasto dos Livros 2 a 6: US$ 1,23.
   - Conferência nova, sem Whisper: `tools/alinhar.py` e `--alinhador sphinx` no `gravar-narracao.mjs` ([`TODO-NARRACAO.md`](TODO-NARRACAO.md) §13). Com ela, o Livro 1 teve as marcas das frases e os títulos cortados corrigidos, sem regravar, e as Partes narradas em inglês têm `minutagem`.
   - Gastos por parte e pontos de escuta: [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md).
+  - **Não conferido**: ninguém ouviu ainda, e a sessão não tinha navegador do site. Pronúncia, entonação e palavra trocada só de ouvido.
+  - 🛑 **Próximo passo (do humano)**: ouvir os pontos do QA. Frase que ele não aprovar se refaz sozinha com `--refazer` (`TODO-NARRACAO.md` §13), com o sim dele ao gasto; sem o `.cache-narracao/` desta sessão, o script pede a página de novo.
 
 - **2026-12-22 (Robin Hood em inglês: canções gravadas e no ar, Claude)**:
   - O humano aprovou todas as letras inglesas e autorizou **uma tomada de cada, pela API**; só se não gostar de alguma ele pede outra. Antes, trocou o refrão de *The Golden Arrow* (*What a fib, it won’t get by!* no lugar de *it’s got a hole in*).
@@ -21,7 +23,7 @@
   - As páginas em inglês tocam a gravação inglesa com os versos ingleses; o português não mudou. A música da P6 p14 é instrumental e serve às duas línguas. Trocar de idioma com a canção tocando agora a para.
   - **Para o humano ouvir primeiro**: *When We Share* (P6 p15), onde a última estrofe parece encurtada, entre 2:07 e 2:17.
   - **Não conferido**: de ouvido e no navegador (tempos dos versos, etapas da P4 p17, palco da P5 p12, slides da P6 p15).
-  - 🛑 **Próximo passo (só quando o humano pedir)**: nova tomada da canção que ele não aprovar; narração inglesa dos Livros 2 a 6, com o sim ao gasto.
+  - 🛑 **Próximo passo (só quando o humano pedir)**: nova tomada da canção que ele não aprovar. (A narração inglesa dos Livros 2 a 6 foi feita em 2026-12-22, ver acima.)
 
 - **2026-12-22 (Robin Hood em inglês: Livro 6 publicado, saga completa em inglês, Claude)**:
   - **Livro 6 (Parte 6, *The Hooded Guest and the New Laws*, capa + Caps. 72–86) em inglês britânico publicado**: [`robin-hood/traducoes/parte-6.en.js`](../robin-hood/traducoes/parte-6.en.js) (16 páginas, 198 textos), montado de `docs/traducao/robin-hood-en/parte-6/en/`, cada página pela equipe inteira (decisões em `.../parte-6/mural/`). `conferir:traducoes` com 0 erro e 0 aviso; `sw.js` e `offline-manager.js` regenerados; `rh6Desc` inglês refeito; roteiro de narração em `docs/narracao/frases-robin-hood-parte-6-en.json`. Escolhas no caderno [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §Traduções (*the new agreement*, *evidence*, REPAIR, *the People’s House*, sempre *Maid Marian*).

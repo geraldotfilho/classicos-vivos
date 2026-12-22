@@ -12,6 +12,9 @@
 | 3 | 17/17 | 51/51 | 39/39 | 0,23 |
 | 4 | 18/18 | 51/51 | 48/48 | 0,27 |
 | 5 | 13/13 | 37/37 | 60/60 | 0,24 |
+| 6 | 16/16 | 47/47 | 44/44 | 0,26 |
+
+Total das Partes 2 a 6: US$ 1,23.
 
 ## Parte 1
 - As marcas das frases foram refeitas em 2026-12-22, e os títulos dos Caps. 4, 6 e 9, que estavam cortados entre duas páginas, foram juntados (sem regravar).
@@ -36,4 +39,11 @@
 - A resposta do rei à Rainha na pág. 9 (*After the feast, my dear.*) tinha saído na voz da narradora e foi refeita.
 - A promessa dos vizinhos no fim da pág. 6 (*When the people go to the palace, I’m going too!*) saiu com palavras engolidas e foi refeita.
 - Ouvir: pág. 5, a conversa de Mrs Nina com o filho Davi, a cena mais longa entre dois personagens; pág. 7, Mr Juca; pág. 6 (fim) e pág. 9 (as falas refeitas); os nomes *Juca, Dito, Tonho, Filó* e *Tainá*, que a voz britânica lê do jeito dela.
+- A frase dos guardas *We carried the barrier because the Sheriff ordered us to* (pág. 6) foi pedida duas vezes e o timbre continua perto do da narradora; pode ser só o tom de voz baixo que o texto pede.
 - As canções das págs. 7 e 12 são as faixas do Lyria; a narração só lê os versos citados na prosa.
+
+## Parte 6
+- Todas as páginas saíram inteiras na primeira rodada, e nenhuma fala de personagem saiu na voz da narradora.
+- Na pág. 5, a marca da frase depois do portão (*creeeak!*) foi acertada à mão: a voz estica o rangido por uns 2 segundos.
+- Ouvir: págs. 7 a 9, o julgamento, onde falam o Xerife, a Rainha, Richard, o Barão, Mrs Rosa e Cricket; a **Rainha Eleanor**, cuja voz é a mais parecida com a da narradora no elenco todo e que fala muito neste livro; pág. 5, o rangido do portão.
+- A canção das págs. 14 e 15 é a faixa do Lyria; a narração só lê a prosa.
