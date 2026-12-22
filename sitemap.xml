@@ -1,12 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- GERADO por tools/build-enderecos.mjs: não edite à mão. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/volume-2/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-1.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-2.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-3.html</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-4.html</loc><lastmod>2026-10-26</lastmod></url>
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/</loc><lastmod>2026-12-22</lastmod></url> <!-- 14a6b9ad04 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/index.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 802ea08b88 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 12d8637590 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- c9c43d4088 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-1.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 3a14055403 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-1.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 66511807f1 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-2.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 3e93f60189 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-2.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- ad3eae86e8 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-3.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 1e2b2a6959 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-3.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 98704e0357 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-4.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 4782d9b309 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-4.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- d60d93840c -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-5.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 6818d14e21 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-5.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 70b0f8ccb3 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-6.html</loc><lastmod>2026-12-22</lastmod></url> <!-- e87e5cda50 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-6.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 4afe7c4897 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-7.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 22796195a7 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-7.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 2134f8791a -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-8.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 0dbef67480 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-8.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- c58d177321 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-1.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 729b6ea9f3 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-1.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 2716725a0e -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-2.html</loc><lastmod>2026-12-22</lastmod></url> <!-- f328a2b0df -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-2.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- a2a70a67e0 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-3.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 1d355f3bb8 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-3.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 6c2590ba1c -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-4.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 82a017eea1 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-4.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 9a935c3708 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-5.html</loc><lastmod>2026-12-22</lastmod></url> <!-- f199970ad9 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-5.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 5709a30970 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 932e89fbce -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.en.html</loc><lastmod>2026-12-22</lastmod></url> <!-- 74f9dbe252 -->
 </urlset>

@@ -1,0 +1,3050 @@
+<!DOCTYPE html>
+<!-- GERADO por tools/build-enderecos.mjs a partir de parte-6.html: não edite este arquivo, edite o original e rode npm run build. -->
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#065F46">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
+    <title>Robin Hood, Part 6: The Hooded Guest and the New Laws — Living Classics</title>
+    <meta name="description" content="Robin Hood for children: the hooded guest, the evidence on the table, fairer laws and a great party for everyone. A free, narrated interactive book, with a final song.">
+    <link rel="canonical" href="https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.en.html">
+    <link rel="alternate" hreflang="pt" href="https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.html">
+    <link rel="alternate" hreflang="en" href="https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.en.html">
+    <!-- Prévia do link no WhatsApp, redes sociais etc. (Open Graph); a imagem precisa de endereço absoluto -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Living Classics">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.en.html">
+    <meta property="og:title" content="Robin Hood, Part 6: The Hooded Guest and the New Laws — Living Classics">
+    <meta property="og:description" content="Robin Hood for children: the hooded guest, the evidence on the table, fairer laws and a great party for everyone. A free, narrated interactive book, with a final song.">
+    <meta property="og:image" content="https://geraldotfilho.github.io/classicos-vivos/assets/icones/compartilhar/robin-hood-parte-6.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="At dawn on Nottingham Hill, a crowd of all sorts of people, with lanterns and strips of green cloth, sings in front of the palace gate, while a mysterious figure in a plain cloak and hood slips down the back way">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- enderecos:fim -->
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* =====================================================================
+           ROBIN HOOD — PARTE 6: O HÓSPEDE ENCAPUZADO E AS NOVAS LEIS
+           Animações cinematográficas locais, quadros Nano Banana 3 alinhados,
+           palcos <canvas> únicos (contain: strict, ≤1,5× DPR) e efeitos reais CC0.
+           ZERO sons robóticos (Web Audio), ZERO véus estáticos antigos.
+           ===================================================================== */
+
+        /* Barra de ação fora da gravura (cena.extraAbaixo) */
+        .rh6-barra-acao {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px 10px;
+            width: 100%;
+            margin-top: 4px;
+            padding: 6px 10px;
+            border-radius: 16px;
+            background: rgba(255, 251, 235, 0.96);
+            border: 2px solid #F59E0B;
+            box-shadow: 0 2px 6px rgba(120, 53, 15, 0.10);
+        }
+        .rh6-btn-acao {
+            flex: 0 0 auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            min-height: 44px;
+            padding: 7px 15px;
+            border-radius: 9999px;
+            background: #065F46;
+            border: 2px solid #34D399;
+            color: #FFFBEB;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.82rem, 1.5vw, 0.96rem);
+            box-shadow: 0 3px 0 rgba(6, 78, 59, 0.35);
+            cursor: pointer;
+            transition: transform 0.15s ease, background-color 0.2s ease;
+        }
+        .rh6-btn-acao:active { transform: scale(0.95); }
+        .rh6-btn-acao.ativo {
+            background: #B45309;
+            border-color: #FCD34D;
+            box-shadow: 0 3px 0 rgba(120, 53, 15, 0.35);
+        }
+        .rh6-btn-acao.tocando {
+            background: #B45309;
+            border-color: #FCD34D;
+            box-shadow: 0 3px 0 rgba(120, 53, 15, 0.35);
+            animation: rh6BotaoPulsa 2.2s ease-in-out infinite;
+        }
+        @keyframes rh6BotaoPulsa {
+            0%, 100% { transform: scale(1); }
+            50%      { transform: scale(1.03); }
+        }
+        .rh6-verso-pill {
+            display: none;
+            flex: 1 1 220px;
+            min-height: 36px;
+            align-items: center;
+            justify-content: center;
+            padding: 5px 12px;
+            border-radius: 12px;
+            background: #FEF3C7;
+            border: 1.5px solid #F59E0B;
+            color: #78350F;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: clamp(0.86rem, 1.65vw, 1.06rem);
+            line-height: 1.25;
+            text-align: center;
+            opacity: 0;
+            overflow: hidden;
+            transition: opacity 0.22s ease;
+        }
+        .rh6-verso-pill.visivel {
+            display: flex;
+            opacity: 1;
+        }
+
+        /* Palcos de transição em camadas de cena (Págs. 1, 5, 6, 7, 8, 9, 10) */
+        .rh6-palco-cena {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 6;
+            pointer-events: none;
+            contain: strict;
+            isolation: isolate;
+        }
+        .rh6-mundo-cena {
+            position: absolute;
+            inset: 0;
+            transform-origin: 50% 50%;
+            transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .rh6-quadro-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            opacity: 0;
+            transition: opacity 0.45s ease;
+        }
+        .rh6-quadro-img.visivel { opacity: 1; }
+
+        /* Pág. 1: zoom dramático no embate ao ouvir passos na escada */
+        .rh6-p1-zoom .scene-img {
+            transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+            transform-origin: 48% 45%;
+        }
+        .rh6-p1-zoom.ativo .scene-img {
+            transform: scale(1.16);
+        }
+
+        /* Pág. 5 (Cap. 76 — 3 atos): p5-antes → p5-capuz → p5-real */
+        #drop-zone-5 .scene-img { opacity: 0; }
+        .rh6-p5-palco .rh6-mundo-cena { transform-origin: 36% 42%; }
+        .rh6-p5-palco[data-fase="capuz"] .rh6-mundo-cena { transform: scale(1.22); }
+        .rh6-p5-palco[data-fase="real"] .rh6-mundo-cena { transform: scale(1); transition-duration: 0.95s; }
+
+        /* Pág. 6 (Cap. 77): zoom teatral na cadeira vazia quando o Xerife some (stage-3) */
+        #drop-zone-6 .scene-img {
+            transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+            transform-origin: 78% 58%;
+        }
+        #drop-zone-6.rh6-p6-cadeira .scene-img {
+            transform: scale(1.32);
+        }
+
+        /* Pág. 7 (Cap. 78 — Cortina): balanço físico da cortina + transição p7-antes → p7-real */
+        #drop-zone-7 .scene-img { opacity: 0; }
+        .rh6-p7-palco.tremendo .rh6-mundo-cena {
+            animation: rh6P7Cortina 0.36s ease-in-out 4;
+            transform-origin: 34% 40%;
+        }
+        @keyframes rh6P7Cortina {
+            0%, 100% { transform: scale(1.04) translate3d(-4px, 0, 0); }
+            50%      { transform: scale(1.06) translate3d(5px, 0, 0); }
+        }
+
+        /* Pág. 8 (Cap. 79 — Queixo do Xerife): palco triplo + faixa esticável calibrada */
+        #drop-zone-8 .scene-img { opacity: 0; }
+        .rh6-p8-palco { background: #e8dcc4; }
+        .rh6-p8-palco .rh6-mundo-cena {
+            transform-origin: 79% 46%;
+            transition: transform 0.55s cubic-bezier(0.3, 0.7, 0.4, 1);
+        }
+        .rh6-p8-palco .rh6-mundo-cena.perto { transform: scale(1.68); }
+        .rh6-p8-palco .rh6-mundo-cena.longe { transition-duration: 0.95s; }
+        .rh6-p8-palco .rh6-mundo-cena.pulo { animation: rh6P8Pulo 0.55s cubic-bezier(0.3, 1.55, 0.5, 1); }
+        @keyframes rh6P8Pulo { 0% { transform: scale(1); } 40% { transform: scale(1.04); } 100% { transform: scale(1); } }
+        .rh6-p8-queixo {
+            position: absolute;
+            left: 77.2%;
+            top: 47.0%;
+            width: 3.6%;
+            height: 8.5%;
+            overflow: hidden;
+            opacity: 0;
+            transform-origin: 50% 0;
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+        }
+        .rh6-p8-queixo img {
+            position: absolute;
+            width: 2777.78%;
+            height: 1176.47%;
+            left: -2144.44%;
+            top: -552.94%;
+            max-width: none;
+            display: block;
+        }
+        .rh6-p8-queixo.cai {
+            opacity: 1;
+            animation: rh6P8Queixo 1.65s cubic-bezier(0.55, 0, 0.6, 1) forwards;
+        }
+        .rh6-p8-queixo.volta {
+            opacity: 1;
+            animation: rh6P8QueixoVolta 0.34s cubic-bezier(0.3, 1.5, 0.5, 1) forwards;
+        }
+        @keyframes rh6P8Queixo {
+            0%   { transform: scaleY(1); }
+            36%  { transform: scaleY(2.45); }
+            48%  { transform: scaleY(1.92); }
+            60%  { transform: scaleY(2.30); }
+            74%  { transform: scaleY(2.05); }
+            100% { transform: scaleY(2.18); }
+        }
+        @keyframes rh6P8QueixoVolta {
+            0%   { transform: scaleY(2.18); opacity: 1; }
+            100% { transform: scaleY(1); opacity: 0; }
+        }
+
+        /* Pág. 9 (Cap. 80 — Farinha Derramada): tumulto → silêncio de Grilo no banco */
+        #drop-zone-9 .scene-img { opacity: 0; }
+        .rh6-p9-palco .rh6-mundo-cena { transform-origin: 35% 56%; }
+        .rh6-p9-palco[data-fase="grilo"] .rh6-mundo-cena { transform: scale(1.12); }
+
+        /* Palcos <canvas> únicos (Págs. 11, 12, 14 e 15): ≤1,5× DPR, contain: strict */
+        .rh6-canvas-palco {
+            position: absolute;
+            inset: 0;
+            z-index: 7;
+            pointer-events: none;
+            overflow: hidden;
+            contain: strict;
+        }
+        .rh6-canvas-palco.interativo {
+            pointer-events: auto;
+            touch-action: none;
+            cursor: grab;
+        }
+        .rh6-canvas-palco.interativo:active { cursor: grabbing; }
+        .rh6-canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            contain: strict;
+        }
+        #drop-zone-1 .scene-img,
+        #drop-zone-4 .scene-img,
+        #drop-zone-5 .scene-img,
+        #drop-zone-11 .scene-img,
+        #drop-zone-12 .scene-img,
+        #drop-zone-14 .scene-img,
+        #drop-zone-15 .scene-img { opacity: 0; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .rh6-mundo-cena, .rh6-quadro-img, .rh6-p1-zoom .scene-img, #drop-zone-6 .scene-img {
+                transition: none !important;
+            }
+            .rh6-p8-palco .rh6-mundo-cena.perto,
+            .rh6-p5-palco[data-fase="capuz"] .rh6-mundo-cena,
+            .rh6-p9-palco[data-fase="grilo"] .rh6-mundo-cena,
+            .rh6-p1-zoom.ativo .scene-img,
+            #drop-zone-6.rh6-p6-cadeira .scene-img {
+                transform: none !important;
+            }
+            .rh6-p7-palco.tremendo .rh6-mundo-cena,
+            .rh6-p8-palco .rh6-mundo-cena.pulo,
+            .rh6-p8-queixo.cai,
+            .rh6-p8-queixo.volta,
+            .rh6-btn-acao.tocando {
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><noscript><main lang="en-GB">
+    <h1>Robin Hood, Part 6: The Hooded Guest and the New Laws — Living Classics</h1>
+    <p>Robin Hood for children: the hooded guest, the evidence on the table, fairer laws and a great party for everyone. A free, narrated interactive book, with a final song.</p>
+    <h2>Chapters</h2>
+    <ul>
+        <li>🛡️ Chapter 72 • Spears Standing Tall: Nobody Budges in Front of the Song</li>
+        <li>🧥 Chapter 73 • The Queen’s Plan: No Crown and No Sheriff</li>
+        <li>🍞 Chapter 74 • The Guest in the Cell: Shared Bread and Rhymes to the Harmonica</li>
+        <li>🥾 Chapter 75 • Climbing with the People: Pebbles in His Boots and Lovely Warm Bread</li>
+        <li>👑 Chapter 76 • The Hood Comes Down: The Gate Opens from the Inside</li>
+        <li>⚖️ Chapter 77 • The Evidence on the Table: When the Papers Do the Talking</li>
+        <li>🐴 Chapter 78 • The Smell of Wet Horse: Everyone Has the Right to Speak Up</li>
+        <li>👑 Chapter 79 • The King’s Signature: The One Who Listens Takes Charge</li>
+        <li>🌾 Chapter 80 • The Spilt Flour: Repair Instead of Revenge</li>
+        <li>🌱 Chapter 81 • A Fair Tax and Land to Plant: Safe Journey, But the Land Stays!</li>
+        <li>🔎 Chapter 82 • The Guardians of the Evidence: Obeying Nothing But the Truth</li>
+        <li>🏥 Chapter 83 • The Kingdom That Cares: Where the Fair Tax Goes</li>
+        <li>🏛️ Chapter 84 • The People’s House: Even the Queen Keeps the Law</li>
+        <li>🎉 Chapter 85 • A Feast Needs Someone to Do the Work!: Guests of Honour and Trays in Hand</li>
+        <li>🎶 Chapter 86 • The People’s Great Feast: When No Wall Shuts Anyone Out</li>
+    </ul>
+    <p>To read and listen to the interactive book, please turn on JavaScript in your browser.</p>
+    <p><a href="../index.en.html">See all the books</a> · <a href="./parte-6.html" hreflang="pt">Português</a></p>
+</main></noscript><!-- sem-script:fim -->
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+
+    <script>
+    /* =========================================================================
+       ROBIN HOOD — PARTE 6: O HÓSPEDE ENCAPUZADO E AS NOVAS LEIS
+       Animações cinematográficas locais, quadros Nano Banana 3 alinhados,
+       palcos <canvas> únicos (contain: strict, ≤1,5× DPR) e efeitos reais CC0.
+       Todo acesso a document/window/Audio/Image protegido para exportar-frases.mjs.
+       ========================================================================= */
+    const RH6 = (() => {
+        const reduzido = () => typeof window !== 'undefined' && window.matchMedia &&
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const limitar = (v, a, b) => Math.min(b, Math.max(a, v));
+        const suave = (t) => { const u = limitar(t, 0, 1); return u * u * (3 - 2 * u); };
+        const paginaVisivel = (pag) => {
+            if (typeof document === 'undefined' || document.visibilityState === 'hidden') return false;
+            const sec = document.getElementById(`page-${pag}`);
+            return !!(sec && !sec.classList.contains('page-hidden'));
+        };
+        /* Idioma da página (o motor troca <html lang> sem recarregar) e dicionário da tradução carregada
+           (robin-hood/traducoes/parte-6.<idioma>.js): os selos e botões que este controlador escreve direto na
+           tela passam por ele; sem tradução, fica o português. Tradução inglesa, 2026-12-22. */
+        const idiomaDaPagina = () => (typeof document === 'undefined' ? 'pt'
+            : String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase());
+        const tr = (txt) => {
+            const d = (typeof window !== 'undefined' && window.TRADUCOES) ? window.TRADUCOES[idiomaDaPagina()] : null;
+            return (d && d.textos && typeof txt === 'string' && d.textos[txt]) || txt;
+        };
+        const definirLegenda = (pag, txt) => {
+            if (typeof document === 'undefined' || !txt) return;
+            const b = document.getElementById(`lens-badge-${pag}`);
+            if (b) b.textContent = tr(txt);
+        };
+        /* Rótulo de botão: guarda o português (chave do dicionário) e mostra no idioma atual */
+        const rotular = (btn, pt) => {
+            if (!btn) return;
+            btn.dataset.rh6Pt = pt;
+            const txt = tr(pt);
+            if (btn.textContent !== txt) btn.textContent = txt;
+        };
+        const traduzirBotoes = () => {
+            if (typeof document === 'undefined') return;
+            document.querySelectorAll('.rh6-btn-acao').forEach((btn) => {
+                if (!btn.dataset.rh6Pt) btn.dataset.rh6Pt = btn.textContent.trim();
+                rotular(btn, btn.dataset.rh6Pt);
+            });
+        };
+        if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+            // Troca de idioma e barras de ação recém-desenhadas (cena.extraAbaixo): os botões acompanham
+            let pendente = 0;
+            const agendar = () => {
+                if (pendente) return;
+                pendente = requestAnimationFrame(() => { pendente = 0; traduzirBotoes(); });
+            };
+            new MutationObserver(agendar).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+            const ligarCorpo = () => new MutationObserver((muts) => {
+                if (muts.some((m) => [...m.addedNodes].some((n) => n.nodeType === 1 &&
+                    (n.matches?.('.rh6-btn-acao, .rh6-barra-acao') || n.querySelector?.('.rh6-btn-acao'))))) agendar();
+            }).observe(document.body, { childList: true, subtree: true });
+            if (document.body) ligarCorpo(); else document.addEventListener('DOMContentLoaded', ligarCorpo);
+            if (typeof window !== 'undefined') window.addEventListener('load', agendar);
+        }
+
+        /* ---- Gerenciador de Áudio Real CC0 (ZERO sons robóticos) ---- */
+        const audios = {};
+        let audioAtual = null;
+        function pararAudios() {
+            if (audioAtual) {
+                try { audioAtual.pause(); audioAtual.currentTime = 0; } catch (e) {}
+                audioAtual = null;
+            }
+        }
+        function tocarEfeito(nome) {
+            if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
+            try {
+                if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
+                pararAudios();
+                let a = audios[nome];
+                if (!a) {
+                    a = new Audio(`./audio/efeitos/${nome}.mp3`);
+                    a.preload = 'auto';
+                    audios[nome] = a;
+                }
+                a.currentTime = 0;
+                a.volume = 0.88;
+                audioAtual = a;
+                const p = a.play();
+                if (p && typeof p.catch === 'function') p.catch(() => {});
+            } catch (e) {}
+        }
+
+        /* ---- Helper de palcos de quadros em camadas DOM ---- */
+        function htmlQuadros(pag, cls, quadros, inicial) {
+            const imgs = quadros.map(q =>
+                `<img id="rh6-${pag}-${q.id}" class="rh6-quadro-img${q.id === inicial ? ' visivel' : ''}" src="./imagens/parte-6/${q.src}" alt="" draggable="false" />`
+            ).join('');
+            return `<div id="rh6-palco-${pag}" class="rh6-palco-cena ${cls}" data-fase="${inicial}" aria-hidden="true">
+                <div id="rh6-mundo-${pag}" class="rh6-mundo-cena">${imgs}</div>
+            </div>`;
+        }
+        function definirQuadro(pag, fase, ids) {
+            if (typeof document === 'undefined') return;
+            const palco = document.getElementById(`rh6-palco-${pag}`);
+            if (palco) palco.dataset.fase = fase;
+            ids.forEach((id) => {
+                const im = document.getElementById(`rh6-${pag}-${id}`);
+                if (im) im.classList.toggle('visivel', id === fase);
+            });
+        }
+
+        /* ---- Pág. 1 (Cap. 72): passos na escada ---- */
+        let timerP1 = 0;
+        function acaoP1Passos(api, ctx) {
+            if (ctx && ctx.instantaneo) return;
+            tocarEfeito('p1-passos-escada');
+            if (typeof document === 'undefined' || reduzido()) return;
+            const dz = document.getElementById('drop-zone-1');
+            if (!dz) return;
+            dz.classList.add('rh6-p1-zoom', 'ativo');
+            clearTimeout(timerP1);
+            timerP1 = setTimeout(() => dz.classList.remove('ativo'), 1600);
+        }
+
+        /* ---- Helper de páginas com etapas + marcadores ▶ (Págs. 3 e 6) ---- */
+        function criarControladorEtapas(pag, etapas, legendas, sons, aoMudar) {
+            const st = { etapaPalavra: 0, ultimoUsados: 0 };
+            function realCena(estado) {
+                let n = 0;
+                if (estado && estado.simulado) {
+                    n = estado.usados ? estado.usados.size : 0;
+                } else {
+                    const usados = estado && estado.usados ? estado.usados.size : 0;
+                    if (usados !== st.ultimoUsados) {
+                        const subiu = usados > st.ultimoUsados;
+                        st.ultimoUsados = usados;
+                        st.etapaPalavra = 0;
+                        if (subiu && sons && sons[usados]) tocarEfeito(sons[usados]);
+                        if (aoMudar) aoMudar(usados, false);
+                    }
+                    n = st.etapaPalavra || usados;
+                }
+                if (aoMudar && estado && estado.simulado) aoMudar(n, false);
+                if (!n || !etapas[n]) return null;
+                return { src: etapas[n], legenda: legendas[n] };
+            }
+            function acao(api, ctx) {
+                const p = ctx && ctx.ponto ? ctx.ponto : {};
+                const n = Number(p.etapa || 0);
+                if (p.som && !(ctx && ctx.instantaneo)) tocarEfeito(p.som);
+                if (n && etapas[n]) {
+                    if (ctx && ctx.palavra) {
+                        st.etapaPalavra = n;
+                        st.ultimoUsados = api && api.estado && api.estado.usados ? api.estado.usados.size : 0;
+                        if (api && typeof api.renderizar === 'function') api.renderizar();
+                        if (aoMudar) aoMudar(n, !!(ctx && ctx.instantaneo));
+                    }
+                }
+            }
+            function reiniciar() {
+                st.etapaPalavra = 0;
+                st.ultimoUsados = 0;
+                if (aoMudar) aoMudar(0, true);
+            }
+            function aoTerminarLeitura() {
+                st.etapaPalavra = 0;
+                if (aoMudar) aoMudar(0, true);
+            }
+            return { realCena, acao, reiniciar, aoTerminarLeitura };
+        }
+
+        const P3 = criarControladorEtapas(
+            3,
+            [null, 'p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'],
+            [
+                null,
+                '🪑 O Bando Abre Roda para o Hóspede Encapuzado!',
+                '🎶 Cauã Canta e Seu Juca Toca a Gaita Dividindo o Pão!',
+                '🏹 Robin Conta Toda a Verdade Sobre a Flecha de Ouro!'
+            ],
+            { 2: 'p3-gaita-acorde' }
+        );
+
+        const P6 = criarControladorEtapas(
+            6,
+            [null, 'p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'],
+            [
+                null,
+                '🔏 A Carta com Carimbo Roxo e Assinatura Chega à Mesa!',
+                '📜 O Rascunho do Cartaz e as Testemunhas Confirmam!',
+                '🪑 A Flecha de Ouro na Mesa — e a Cadeira do Xerife Vazia!'
+            ],
+            { 1: 'p6-carimbo-papel', 3: 'p6-cadeira-fuga' },
+            (n, inst) => {
+                if (typeof document === 'undefined') return;
+                const dz = document.getElementById('drop-zone-6');
+                if (dz) dz.classList.toggle('rh6-p6-cadeira', n >= 3 && !inst && !reduzido());
+            }
+        );
+
+        /* ---- Pág. 7 (Cap. 78): Cortina fechada → Xerife descoberto ---- */
+        const P7 = (() => {
+            let faseAtual = 'antes';
+            let tTremor = 0;
+            function ir(fase, ctx) {
+                faseAtual = fase;
+                definirQuadro(7, fase, ['antes', 'real']);
+                definirLegenda(7, fase === 'antes'
+                    ? '🐴 Que Cheiro de Cavalo Molhado Vem da Cortina?!'
+                    : '🛡️ O Xerife É Descoberto — Todo Mundo Tem Direito à Defesa!');
+                if (typeof document !== 'undefined') {
+                    const btn = document.getElementById('rh6-btn-p7');
+                    if (btn) rotular(btn, fase === 'antes' ? '🎭 Puxar a cortina!' : '🔄 Fechar a cortina de novo');
+                }
+                if (ctx && ctx.instantaneo) return;
+                if (fase === 'antes') {
+                    tocarEfeito('p7-cortina-cavalo');
+                    if (typeof document !== 'undefined' && !reduzido()) {
+                        const p = document.getElementById('rh6-palco-7');
+                        if (p) {
+                            p.classList.remove('tremendo'); void p.offsetWidth; p.classList.add('tremendo');
+                            clearTimeout(tTremor);
+                            tTremor = setTimeout(() => p.classList.remove('tremendo'), 1500);
+                        }
+                    }
+                }
+            }
+            return {
+                html: () => htmlQuadros(7, 'rh6-p7-palco', [
+                    { id: 'real', src: 'p7-real.webp' },
+                    { id: 'antes', src: 'p7-antes.webp' }
+                ], 'antes'),
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p7" class="rh6-btn-acao" data-rh6-acao="p7-alternar">🎭 Puxar a cortina!</button></div>`,
+                acao: (api, ctx) => {
+                    const p = ctx && ctx.ponto ? ctx.ponto : {};
+                    ir(p.fase || 'real', ctx || {});
+                },
+                alternar: () => ir(faseAtual === 'antes' ? 'real' : 'antes', {}),
+                reiniciar: () => { clearTimeout(tTremor); ir('antes', { instantaneo: true }); }
+            };
+        })();
+
+        /* ---- Pág. 8 (Cap. 79): Renúncia + Queixo do Xerife Caindo até o Chão ---- */
+        const P8 = (() => {
+            const fases = ['antes', 'real', 'queixo'];
+            let timers = [];
+            const limpar = () => { timers.forEach(clearTimeout); timers = []; };
+            const depois = (ms, fn) => { const id = setTimeout(fn, ms); timers.push(id); };
+            function ir(fase, ctx) {
+                limpar();
+                const mundo = typeof document !== 'undefined' && document.getElementById('rh6-mundo-8');
+                const faixa = typeof document !== 'undefined' && document.getElementById('rh6-p8-queixo');
+                if (mundo) mundo.classList.remove('perto', 'longe', 'pulo');
+                if (faixa) faixa.classList.remove('cai', 'volta');
+
+                if (fase === 'antes') {
+                    definirQuadro(8, 'antes', fases);
+                    definirLegenda(8, '✍️ O Xerife Aponta para a Assinatura do Rei!');
+                    return;
+                }
+                if (fase === 'real') {
+                    definirQuadro(8, 'real', fases);
+                    definirLegenda(8, '👑 O Povo Aclama a Rainha Leonor!');
+                    if (!(ctx && ctx.instantaneo)) {
+                        tocarEfeito('p5-aplausos-povo');
+                        if (mundo && !reduzido()) {
+                            void mundo.offsetWidth;
+                            mundo.classList.add('pulo');
+                        }
+                    }
+                    return;
+                }
+                // fase === 'queixo'
+                definirLegenda(8, '😮 O Queixo do Xerife Caiu até o Chão!');
+                if ((ctx && ctx.instantaneo) || reduzido()) {
+                    definirQuadro(8, 'queixo', fases);
+                    if (!(ctx && ctx.instantaneo)) tocarEfeito('p8-queixo-cai');
+                    return;
+                }
+                if (mundo) mundo.classList.add('perto');
+                depois(280, () => {
+                    definirQuadro(8, 'queixo', fases);
+                    tocarEfeito('p8-queixo-cai');
+                    if (faixa) { void faixa.offsetWidth; faixa.classList.add('cai'); }
+                });
+                depois(2600, () => {
+                    if (faixa) { faixa.classList.remove('cai'); void faixa.offsetWidth; faixa.classList.add('volta'); }
+                });
+                depois(3000, () => {
+                    if (mundo) { mundo.classList.add('longe'); mundo.classList.remove('perto'); }
+                });
+            }
+            return {
+                html: () => `<div id="rh6-palco-8" class="rh6-palco-cena rh6-p8-palco" data-fase="antes" aria-hidden="true">
+                    <div id="rh6-mundo-8" class="rh6-mundo-cena">
+                        <img id="rh6-8-queixo" class="rh6-quadro-img" src="./imagens/parte-6/p8-queixo.webp" alt="" draggable="false" />
+                        <img id="rh6-8-real" class="rh6-quadro-img" src="./imagens/parte-6/p8-real.webp" alt="" draggable="false" />
+                        <img id="rh6-8-antes" class="rh6-quadro-img visivel" src="./imagens/parte-6/p8-antes.webp" alt="" draggable="false" />
+                        <div id="rh6-p8-queixo" class="rh6-p8-queixo"><img src="./imagens/parte-6/p8-queixo.webp" alt="" draggable="false" /></div>
+                    </div>
+                </div>`,
+                extraAbaixo: () => `<div class="rh6-barra-acao">
+                    <button type="button" class="rh6-btn-acao" data-rh6-acao="p8-leonor">👑 Aclamar Rainha Leonor</button>
+                    <button type="button" class="rh6-btn-acao" data-rh6-acao="p8-queixo">😮 Ver o queixo do Xerife cair!</button>
+                </div>`,
+                acao: (api, ctx) => {
+                    const p = ctx && ctx.ponto ? ctx.ponto : {};
+                    ir(p.fase || 'queixo', ctx || {});
+                },
+                ir,
+                reiniciar: () => ir('antes', { instantaneo: true })
+            };
+        })();
+
+        /* ---- Pág. 9 (Cap. 80): Tumulto → Silêncio de Grilo no banco ---- */
+        const P9 = (() => {
+            let faseAtual = 'antes';
+            function ir(fase, ctx) {
+                faseAtual = fase;
+                definirQuadro(9, fase === 'grilo' ? 'real' : 'antes', ['antes', 'real']);
+                if (typeof document !== 'undefined') {
+                    const palco = document.getElementById('rh6-palco-9');
+                    if (palco) palco.dataset.fase = fase;
+                    const btn = document.getElementById('rh6-btn-p9');
+                    if (btn) rotular(btn, fase === 'antes' ? '🌾 Ouvir Grilo no banco!' : '🔄 Voltar ao debate');
+                }
+                definirLegenda(9, fase === 'antes'
+                    ? '📢 Tumulto no Salão: Barão e Dona Rosa Frente a Frente!'
+                    : '🌾 Silêncio no Salão: Mais Importante que Punição É a Reparação!');
+                if (ctx && ctx.instantaneo) return;
+                if (fase === 'antes') tocarEfeito('p9-murmurio-salao');
+                else pararAudios();
+            }
+            return {
+                html: () => htmlQuadros(9, 'rh6-p9-palco', [
+                    { id: 'real', src: 'p9-real.webp' },
+                    { id: 'antes', src: 'p9-antes.webp' }
+                ], 'antes'),
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p9" class="rh6-btn-acao" data-rh6-acao="p9-alternar">🌾 Ouvir Grilo no banco!</button></div>`,
+                acao: (api, ctx) => {
+                    const p = ctx && ctx.ponto ? ctx.ponto : {};
+                    ir(p.fase || 'grilo', ctx || {});
+                },
+                alternar: () => ir(faseAtual === 'antes' ? 'grilo' : 'antes', {}),
+                reiniciar: () => ir('antes', { instantaneo: true })
+            };
+        })();
+
+        /* ---- Pág. 10 (Cap. 81): Mala no chão + sons reais da plantação ---- */
+        const P10 = (() => {
+            let malaNoChao = false;
+            let ultimoUsado = 0;
+            function realCena(st) {
+                const n = st && st.usados ? st.usados.size : 0;
+                if (!(st && st.simulado) && n !== ultimoUsado) {
+                    const subiu = n > ultimoUsado;
+                    ultimoUsado = n;
+                    if (subiu) {
+                        if (n === 1) tocarEfeito('p10-chuva-mansa');
+                        else if (n >= 3) tocarEfeito('p10-galinhas');
+                    }
+                }
+                if (n === 0) {
+                    if (malaNoChao) return { src: 'p10-mala.webp', legenda: '💼 Pum! A Mala Cai no Chão — Mas a Terra Fica!' };
+                    return null;
+                }
+                const etapas = [null, 'p10-stage-1.webp', 'p10-stage-2.webp', 'p10-stage-3.webp'];
+                const legendas = [
+                    null,
+                    '🌧️ A Chuva Mansa Molha a Terra Livre!',
+                    '🌽 O Milho Cresce Alto no Mutirão das Famílias!',
+                    '🐔 Quintal Farto e Alegre nas Terras Livres!'
+                ];
+                return { src: etapas[n], legenda: legendas[n] };
+            }
+            function acaoMala(api, ctx) {
+                malaNoChao = true;
+                if (api && typeof api.renderizar === 'function') api.renderizar();
+                if (!(ctx && ctx.instantaneo)) tocarEfeito('p10-mala-chao');
+            }
+            function reiniciar() {
+                malaNoChao = false;
+                ultimoUsado = 0;
+            }
+            return { realCena, acaoMala, reiniciar };
+        })();
+
+        /* ---- Helper genérico para palcos <canvas> únicos (≤1,5× DPR, contain: strict) ---- */
+        function medirCanvas(palco, cv) {
+            if (!palco || !cv) return null;
+            const r = palco.getBoundingClientRect();
+            const w = r.width, h = r.height;
+            if (!w || !h) return null;
+            const dpr = (typeof window !== 'undefined' && window.devicePixelRatio) || 1;
+            const k = Math.min(dpr, 1.5, Math.sqrt(1.5e6 / Math.max(1, w * h)));
+            const pw = Math.max(1, Math.round(w * k));
+            const ph = Math.max(1, Math.round(h * k));
+            if (cv.width !== pw || cv.height !== ph) {
+                cv.width = pw;
+                cv.height = ph;
+            }
+            return { ctx: cv.getContext('2d', { alpha: false }) || cv.getContext('2d'), w: pw, h: ph };
+        }
+        function carregarImagens(mapa, aoCarregar) {
+            if (typeof Image === 'undefined') return {};
+            const out = {};
+            Object.entries(mapa).forEach(([k, src]) => {
+                const im = new Image();
+                im.decoding = 'async';
+                im.onload = aoCarregar;
+                im.src = `./imagens/parte-6/${src}`;
+                out[k] = im;
+            });
+            return out;
+        }
+        function desenharCover(ctx, im, cw, ch, alfa = 1) {
+            if (!im || !im.complete || !im.naturalWidth || alfa <= 0.002) return;
+            const iw = im.naturalWidth, ih = im.naturalHeight;
+            const esc = Math.max(cw / iw, ch / ih);
+            const dw = iw * esc, dh = ih * esc;
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            ctx.drawImage(im, (cw - dw) * 0.5, (ch - dh) * 0.5, dw, dh);
+            ctx.restore();
+        }
+
+        /* ---- Pág. 11 (Cap. 82): Lupa Óptica Viva em <canvas> ---- */
+        const P11 = (() => {
+            const st = { fase: 'antes', lupaAtiva: false, lx: 0.56, ly: 0.55, alvoX: 0.625, alvoY: 0.885, arrastando: false, raf: 0, imgs: null, obs: false };
+            function desenhar() {
+                if (typeof document === 'undefined') return;
+                const palco = document.getElementById('rh6-palco-11');
+                const cv = document.getElementById('rh6-canvas-11');
+                const m = medirCanvas(palco, cv);
+                if (!m) return;
+                if (!st.imgs) st.imgs = carregarImagens({ antes: 'p11-antes.webp', real: 'p11-real.webp' }, desenhar);
+                const { ctx, w, h } = m;
+                const im = st.fase === 'antes' ? st.imgs.antes : st.imgs.real;
+                ctx.fillStyle = '#e7d8be';
+                ctx.fillRect(0, 0, w, h);
+                desenharCover(ctx, im, w, h, 1);
+
+                if (st.lupaAtiva && im && im.complete && im.naturalWidth) {
+                    const cx = st.lx * w, cy = st.ly * h;
+                    const r = Math.min(w, h) * 0.165;
+                    const zoom = 2.75;
+                    const iw = im.naturalWidth, ih = im.naturalHeight;
+                    const esc = Math.max(w / iw, h / ih);
+                    const dx = (w - iw * esc) * 0.5, dy = (h - ih * esc) * 0.5;
+                    const sx = (cx - dx) / esc, sy = (cy - dy) / esc;
+                    const sr = r / (esc * zoom);
+
+                    // Sombra da lupa
+                    ctx.save();
+                    ctx.fillStyle = 'rgba(20, 14, 6, 0.34)';
+                    ctx.beginPath(); ctx.arc(cx + 4, cy + 7, r + 5, 0, Math.PI * 2); ctx.fill();
+                    // Cabo de madeira
+                    ctx.strokeStyle = '#78350F';
+                    ctx.lineWidth = r * 0.18;
+                    ctx.lineCap = 'round';
+                    ctx.beginPath();
+                    ctx.moveTo(cx + r * 0.72, cy + r * 0.72);
+                    ctx.lineTo(cx + r * 1.48, cy + r * 1.48);
+                    ctx.stroke();
+                    // Conteúdo ampliado opticamente dentro da lente
+                    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.clip();
+                    ctx.drawImage(im, sx - sr, sy - sr, sr * 2, sr * 2, cx - r, cy - r, r * 2, r * 2);
+                    // Reflexo de vidro
+                    const gr = ctx.createRadialGradient(cx - r * 0.32, cy - r * 0.32, r * 0.05, cx, cy, r);
+                    gr.addColorStop(0, 'rgba(255, 255, 255, 0.36)');
+                    gr.addColorStop(0.45, 'rgba(255, 255, 255, 0.06)');
+                    gr.addColorStop(1, 'rgba(186, 230, 253, 0.22)');
+                    ctx.fillStyle = gr;
+                    ctx.fillRect(cx - r, cy - r, r * 2, r * 2);
+                    ctx.restore();
+                    // Aro de latão dourado
+                    ctx.save();
+                    ctx.strokeStyle = '#D97706';
+                    ctx.lineWidth = Math.max(3, r * 0.10);
+                    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
+                    ctx.strokeStyle = '#FEF08A';
+                    ctx.lineWidth = Math.max(1.5, r * 0.035);
+                    ctx.beginPath(); ctx.arc(cx, cy, r - 2, 0, Math.PI * 2); ctx.stroke();
+                    ctx.restore();
+                }
+            }
+            function animarAteAlvo() {
+                cancelAnimationFrame(st.raf);
+                if (reduzido()) { st.lx = st.alvoX; st.ly = st.alvoY; desenhar(); return; }
+                const x0 = st.lx, y0 = st.ly, t0 = performance.now();
+                const passo = (ag) => {
+                    if (!paginaVisivel(11) || !st.lupaAtiva || st.arrastando) { st.raf = 0; return; }
+                    const u = suave((ag - t0) / 850);
+                    st.lx = x0 + (st.alvoX - x0) * u;
+                    st.ly = y0 + (st.alvoY - y0) * u;
+                    desenhar();
+                    if (u < 1) st.raf = requestAnimationFrame(passo); else st.raf = 0;
+                };
+                st.raf = requestAnimationFrame(passo);
+            }
+            function ativar(ctx) {
+                st.fase = 'real';
+                st.lupaAtiva = true;
+                st.lx = 0.56; st.ly = 0.52;
+                const palco = typeof document !== 'undefined' && document.getElementById('rh6-palco-11');
+                if (palco) palco.classList.add('interativo');
+                const btn = typeof document !== 'undefined' && document.getElementById('rh6-btn-p11');
+                if (btn) rotular(btn, '🔄 Voltar à entrega das lupas');
+                definirLegenda(11, '🔎 Olhe na Lupa: O Grãozinho de Farinha Virou Pedra Gigante!');
+                if (!(ctx && ctx.instantaneo)) tocarEfeito('p11-risada-lupa');
+                animarAteAlvo();
+            }
+            function reiniciar() {
+                cancelAnimationFrame(st.raf); st.raf = 0;
+                st.fase = 'antes'; st.lupaAtiva = false; st.arrastando = false;
+                const palco = typeof document !== 'undefined' && document.getElementById('rh6-palco-11');
+                if (palco) palco.classList.remove('interativo');
+                const btn = typeof document !== 'undefined' && document.getElementById('rh6-btn-p11');
+                if (btn) rotular(btn, '🔎 Espiar pela lupa de Grilo!');
+                definirLegenda(11, '🔎 Os Guardiões das Provas Recebem Suas Lupas');
+                desenhar();
+            }
+            function conectar() {
+                if (typeof document === 'undefined' || st.obs) return;
+                const palco = document.getElementById('rh6-palco-11');
+                const sec = document.getElementById('page-11');
+                if (!palco || !sec) return;
+                st.obs = true;
+                const mover = (ev) => {
+                    if (!st.arrastando || !st.lupaAtiva) return;
+                    const r = palco.getBoundingClientRect();
+                    if (!r.width || !r.height) return;
+                    st.lx = limitar((ev.clientX - r.left) / r.width, 0.1, 0.9);
+                    st.ly = limitar((ev.clientY - r.top) / r.height, 0.15, 0.92);
+                    desenhar();
+                };
+                palco.addEventListener('pointerdown', (ev) => {
+                    if (!st.lupaAtiva) return;
+                    st.arrastando = true;
+                    try { palco.setPointerCapture(ev.pointerId); } catch (e) {}
+                    mover(ev);
+                });
+                palco.addEventListener('pointermove', mover);
+                palco.addEventListener('pointerup', () => { st.arrastando = false; });
+                palco.addEventListener('pointercancel', () => { st.arrastando = false; });
+                if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { if (paginaVisivel(11)) desenhar(); }).observe(palco);
+                if (typeof MutationObserver !== 'undefined') new MutationObserver(() => { if (paginaVisivel(11)) desenhar(); }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+                if (paginaVisivel(11)) desenhar();
+            }
+            return {
+                html: () => `<div id="rh6-palco-11" class="rh6-canvas-palco" aria-hidden="true"><canvas id="rh6-canvas-11" class="rh6-canvas"></canvas></div>`,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p11" class="rh6-btn-acao" data-rh6-acao="p11-alternar">🔎 Espiar pela lupa de Grilo!</button></div>`,
+                ativar,
+                alternar: () => st.lupaAtiva ? reiniciar() : ativar({}),
+                reiniciar,
+                conectar
+            };
+        })();
+
+        /* ---- Pág. 13 (Cap. 84): Casa do Povo (5 passos, hotspots dinâmicos) ---- */
+        const P13 = criarControladorEtapas(
+            13,
+            [null, 'p13-stage-1.webp', 'p13-stage-1.webp', 'p13-stage-2.webp', 'p13-stage-2.webp', 'p13-stage-3.webp'],
+            [
+                null,
+                '✋ Mãos Levantadas Escolhendo Dona Rosa!',
+                '✋ Mãos Levantadas Escolhendo Dona Rosa!',
+                '📖 Representantes das Vilas na Casa do Povo!',
+                '📖 Representantes das Vilas na Casa do Povo!',
+                '👑 A Coroa Abaixo do Livro das Leis!'
+            ],
+            { 5: 'p5-aplausos-povo' },
+            (n) => {
+                if (typeof document === 'undefined') return;
+                const sec = document.getElementById('page-13');
+                if (!sec) return;
+                const hs = sec.querySelectorAll('.hotspot[data-hotspot]');
+                if (hs.length < 3) return;
+                // Nas etapas 2-3 (no salão da Casa do Povo), o Livro das Leis está no centro da mesa (x 44..57, y 63..80)
+                const caixaLivro = n >= 3
+                    ? { x: 44, y: 63, w: 14, h: 17 }
+                    : { x: 62, y: 38, w: 18, h: 42 };
+                hs[2].style.left = caixaLivro.x + '%';
+                hs[2].style.top = caixaLivro.y + '%';
+                hs[2].style.width = caixaLivro.w + '%';
+                hs[2].style.height = caixaLivro.h + '%';
+            }
+        );
+
+        /* ---- Palcos panorâmicos com câmera (Caps. 72, 75, 76, 83, 85 e 86) ----
+           Mundo = a panorâmica inteira em pixels (4128 × 1024). Câmera = { cx, cy, z }: o centro da vista no mundo
+           e o zoom (z = 1: a altura toda da panorâmica cabe na cena). Tudo num <canvas> só (AGENTS.md §2.1):
+           panorâmica em 2 pedaços (limite de textura 4096 dos tablets), laço único parado com a página escondida,
+           prefers-reduced-motion corta para o enquadramento final em vez de viajar. */
+        const PANO = { W: 4128, H: 1024 };
+        function carregarPano(src, aoPronto) {
+            const alvo = { pedacos: null, w: PANO.W, h: PANO.H };
+            if (typeof Image === 'undefined' || typeof document === 'undefined') return alvo;
+            const im = new Image();
+            im.decoding = 'async';
+            im.onload = () => {
+                const w = im.naturalWidth, h = im.naturalHeight, meio = Math.ceil(w / 2);
+                alvo.pedacos = [0, meio].map((x) => {
+                    const lw = Math.min(meio, w - x);
+                    const c = document.createElement('canvas');
+                    c.width = lw; c.height = h;
+                    c.getContext('2d').drawImage(im, x, 0, lw, h, 0, 0, lw, h);
+                    return { c, x };
+                });
+                alvo.w = w; alvo.h = h;
+                if (aoPronto) aoPronto();
+            };
+            im.src = `./imagens/parte-6/${src}`;
+            return alvo;
+        }
+        function carregarQuadros(lista, aoPronto) {
+            if (typeof Image === 'undefined') return [];
+            return lista.map((src) => {
+                const im = new Image();
+                im.decoding = 'async';
+                im.onload = aoPronto;
+                im.src = `./imagens/parte-6/${src}`;
+                return im;
+            });
+        }
+        function vistaDaCamera(cam, cw, ch) {
+            const s = Math.max((ch / PANO.H) * Math.max(1, cam.z), cw / PANO.W);
+            const vw = Math.min(PANO.W, cw / s), vh = Math.min(PANO.H, ch / s);
+            return { s, vw, vh, sx: limitar(cam.cx - vw / 2, 0, PANO.W - vw), sy: limitar(cam.cy - vh / 2, 0, PANO.H - vh) };
+        }
+        function desenharPanoVista(ctx, pano, v, alfa = 1) {
+            if (!pano || !pano.pedacos || alfa <= 0.002) return false;
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            pano.pedacos.forEach((p) => {
+                const x0 = Math.max(v.sx, p.x), x1 = Math.min(v.sx + v.vw, p.x + p.c.width);
+                if (x1 <= x0) return;
+                const dx = (x0 - v.sx) * v.s, dw = (x1 - x0) * v.s;
+                // clipa ao pedaço para que source-in (revelarPano) não apague a máscara do outro pedaço
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(Math.floor(dx), 0, Math.ceil(dw) + 1, v.vh * v.s);
+                ctx.clip();
+                // 1 px de sobra na emenda dos pedaços para não abrir uma linha fina
+                ctx.drawImage(p.c, x0 - p.x, v.sy, x1 - x0, v.vh, Math.floor(dx), 0, Math.ceil(dw) + 1, v.vh * v.s);
+                ctx.restore();
+            });
+            ctx.restore();
+            return true;
+        }
+        // Sprite recortado (camadas/*.webp): x = centro e yBase = pés, no mundo; hMundo = altura no mundo
+        function desenharSprite(ctx, im, v, x, yBase, hMundo, alfa = 1, espelhar = false) {
+            if (!im || !im.complete || !im.naturalWidth || alfa <= 0.002) return;
+            const h = hMundo * v.s, w = h * im.naturalWidth / im.naturalHeight;
+            const dx = (x - v.sx) * v.s - w / 2, dy = (yBase - v.sy) * v.s - h;
+            if (dx > ctx.canvas.width || dx + w < 0 || dy > ctx.canvas.height || dy + h < 0) return;
+            ctx.save();
+            ctx.globalAlpha = alfa;
+            if (espelhar) { ctx.translate(dx + w, dy); ctx.scale(-1, 1); ctx.drawImage(im, 0, 0, w, h); }
+            else ctx.drawImage(im, dx, dy, w, h);
+            ctx.restore();
+        }
+        // Stop-motion de papel: troca seca de quadro (a lista já vem na ordem de exibição, ex.: q1, q2, q3, q2)
+        function quadroDoCiclo(quadros, t, porSegundo = 6) {
+            const prontos = (quadros || []).filter((im) => im && im.complete && im.naturalWidth);
+            if (!prontos.length) return null;
+            if (reduzido()) return prontos[0];
+            return prontos[Math.floor(Math.max(0, t) * porSegundo) % prontos.length];
+        }
+        // Câmera ao longo de uma trilha [{ t, cx, cy, z }] (t em segundos desde o início do passo)
+        function cameraNoTempo(trilha, t) {
+            if (t <= trilha[0].t) return { cx: trilha[0].cx, cy: trilha[0].cy, z: trilha[0].z };
+            for (let i = 1; i < trilha.length; i++) {
+                const a = trilha[i - 1], b = trilha[i];
+                if (t < b.t) {
+                    const u = suave((t - a.t) / Math.max(0.001, b.t - a.t));
+                    return { cx: a.cx + (b.cx - a.cx) * u, cy: a.cy + (b.cy - a.cy) * u, z: a.z + (b.z - a.z) * u };
+                }
+            }
+            const f = trilha[trilha.length - 1];
+            return { cx: f.cx, cy: f.cy, z: f.z };
+        }
+        // Ponto num caminho de pés [{ x, y, h }] com u ∈ [0, 1] (a altura h encolhe colina acima)
+        function pontoNoCaminho(cam, u) {
+            const n = cam.length - 1, k = limitar(u, 0, 1) * n, i = Math.min(n - 1, Math.floor(k)), f = k - i;
+            const a = cam[i], b = cam[i + 1];
+            return { x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f, h: a.h + (b.h - a.h) * f };
+        }
+        // Revela a panorâmica "depois" só dentro de círculos suaves que crescem (técnica do antigo RH6.P12):
+        // circulos = [{ x, y, r, u }] no mundo, u ∈ [0, 1]
+        function revelarPano(ctx, b, panoNovo, v, circulos) {
+            const ativos = circulos.filter((c) => c.u > 0.01);
+            if (!b || !ativos.length || !panoNovo || !panoNovo.pedacos) return;
+            const w = ctx.canvas.width, h = ctx.canvas.height;
+            if (b.canvas.width !== w || b.canvas.height !== h) { b.canvas.width = w; b.canvas.height = h; }
+            b.clearRect(0, 0, w, h);
+            b.globalCompositeOperation = 'source-over';
+            ativos.forEach((c) => {
+                const px = (c.x - v.sx) * v.s, py = (c.y - v.sy) * v.s, rr = Math.max(1, c.r * v.s * c.u);
+                const gr = b.createRadialGradient(px, py, rr * 0.55, px, py, rr);
+                gr.addColorStop(0, 'rgba(0,0,0,1)');
+                gr.addColorStop(1, 'rgba(0,0,0,0)');
+                b.fillStyle = gr;
+                b.beginPath(); b.arc(px, py, rr, 0, Math.PI * 2); b.fill();
+            });
+            b.globalCompositeOperation = 'source-in';
+            desenharPanoVista(b, panoNovo, v, 1);
+            b.globalCompositeOperation = 'source-over';
+            ctx.drawImage(b.canvas, 0, 0);
+        }
+        // Quanto um passo já andou: 0 antes de começar, 1 depois de dur segundos (marca -1e9 = já feito)
+        function progresso(st, passo, atraso = 0, dur = 1.2) {
+            const m = st.marcas[passo];
+            if (m === undefined) return 0;
+            return suave((st.relogio - m - atraso) / Math.max(0.001, dur));
+        }
+
+        /* Fábrica de palco panorâmico. cfg:
+           - pag: número da página; inicio: { cx, cy, z } (enquadramento de abertura)
+           - panos: { nome: 'arquivo.webp' } (o primeiro é a referência); quadros: { nome: ['camadas/x-q1.webp', ...] }
+           - reserva: imagem 16:9 desenhada enquanto a panorâmica não carregou (ex.: 'p14-real.webp')
+           - caixas: [{ x, y, w, h }] dos hotspots no mundo, na ordem de cena.hotspots (null: escondido),
+             ou uma função (st) => lista; hotspotsTela(st) (opcional) devolve 'original' (posições do LIVRO),
+             uma lista em % da tela, ou undefined (usa as caixas no mundo)
+           - passos: { id: { trilha: [{ t, cx, cy, z }], som?, legenda?, ocupado? } }
+           - cena(ctx, v, st): desenha panorâmicas, sprites e efeitos com a vista v
+           - vivo: true → o laço roda sempre que a página está visível (sprites que não param, como na festa)
+           - legendaInicial, fundo */
+        function criarPalcoPano(cfg) {
+            const st = { cam: { ...cfg.inicio }, relogio: 0, tPasso: 0, ultimo: 0, raf: 0, trilha: null, fila: [],
+                ocupadoAte: 0, panos: null, quadros: null, reserva: null, buf: null, obs: false, ativo: false, marcas: {} };
+            function carregar() {
+                if (st.panos) return;
+                st.panos = {};
+                Object.entries(cfg.panos).forEach(([k, src]) => { st.panos[k] = carregarPano(src, desenhar); });
+                st.quadros = {};
+                Object.entries(cfg.quadros || {}).forEach(([k, lista]) => { st.quadros[k] = carregarQuadros(lista, desenhar); });
+                if (cfg.reserva) st.reserva = carregarImagens({ r: cfg.reserva }, desenhar).r;
+            }
+            st.buffer = () => {
+                if (!st.buf && typeof document !== 'undefined') st.buf = document.createElement('canvas').getContext('2d');
+                return st.buf;
+            };
+            function atualizarHotspots(v, w, h) {
+                const sec = document.getElementById(`page-${cfg.pag}`);
+                if (!sec) return;
+                const tela = cfg.hotspotsTela ? cfg.hotspotsTela(st) : undefined;
+                const caixas = typeof cfg.caixas === 'function' ? cfg.caixas(st) : cfg.caixas;
+                sec.querySelectorAll('.scene-hotspot[data-hotspot]').forEach((el) => {
+                    const k = Number(el.dataset.hotspot);
+                    if (tela === 'original') { el.style.display = ''; return; }
+                    if (tela) {
+                        const p = tela[k];
+                        if (!p) { el.style.display = 'none'; return; }
+                        el.style.display = '';
+                        el.style.left = p.x + '%'; el.style.top = p.y + '%'; el.style.width = p.w + '%'; el.style.height = p.h + '%';
+                        return;
+                    }
+                    const c = caixas && caixas[k];
+                    if (!c) { el.style.display = 'none'; return; }
+                    const x0 = Math.max(0, (c.x - v.sx) * v.s), y0 = Math.max(0, (c.y - v.sy) * v.s);
+                    const x1 = Math.min(w, (c.x + c.w - v.sx) * v.s), y1 = Math.min(h, (c.y + c.h - v.sy) * v.s);
+                    if ((x1 - x0) / w < 0.04 || (y1 - y0) / h < 0.04) { el.style.display = 'none'; return; }
+                    el.style.display = '';
+                    el.style.left = ((x0 / w) * 100).toFixed(2) + '%';
+                    el.style.top = ((y0 / h) * 100).toFixed(2) + '%';
+                    el.style.width = (((x1 - x0) / w) * 100).toFixed(2) + '%';
+                    el.style.height = (((y1 - y0) / h) * 100).toFixed(2) + '%';
+                });
+            }
+            function desenhar() {
+                if (typeof document === 'undefined') return;
+                const palco = document.getElementById(`rh6-palco-${cfg.pag}`);
+                const cv = document.getElementById(`rh6-canvas-${cfg.pag}`);
+                const m = medirCanvas(palco, cv);
+                if (!m) return;
+                carregar();
+                const { ctx, w, h } = m;
+                ctx.fillStyle = cfg.fundo || '#e5cf9d';
+                ctx.fillRect(0, 0, w, h);
+                const ref = st.panos[Object.keys(cfg.panos)[0]];
+                if (!ref || !ref.pedacos) { if (st.reserva) desenharCover(ctx, st.reserva, w, h, 1); return; }
+                const v = vistaDaCamera(st.cam, w, h);
+                cfg.cena(ctx, v, st);
+                atualizarHotspots(v, w, h);
+            }
+            function precisaDeLaco() {
+                return !reduzido() && paginaVisivel(cfg.pag) && (st.trilha || st.relogio < st.ocupadoAte || cfg.vivo);
+            }
+            function laco(agora) {
+                if (!paginaVisivel(cfg.pag)) { st.raf = 0; return; }
+                const dt = Math.min(0.05, Math.max(0, (agora - st.ultimo) / 1000));
+                st.ultimo = agora;
+                st.relogio += dt;
+                if (st.trilha) {
+                    st.tPasso += dt;
+                    st.cam = cameraNoTempo(st.trilha, st.tPasso);
+                    if (st.tPasso >= st.trilha[st.trilha.length - 1].t) {
+                        st.trilha = null;
+                        if (st.fila.length) tocarPasso(st.fila.shift(), {});
+                    }
+                }
+                desenhar();
+                st.raf = precisaDeLaco() ? requestAnimationFrame(laco) : 0;
+            }
+            function ligarLaco() {
+                if (st.raf || !precisaDeLaco()) return;
+                st.ultimo = performance.now();
+                st.raf = requestAnimationFrame(laco);
+            }
+            function tocarPasso(id, ctx) {
+                const p = cfg.passos[id];
+                if (!p) return;
+                carregar();
+                st.ativo = true;
+                const corta = !!(ctx && ctx.instantaneo) || reduzido();
+                st.marcas[id] = corta ? -1e9 : st.relogio;
+                st.ocupadoAte = corta ? 0 : st.relogio + (p.ocupado || 0);
+                if (p.legenda) definirLegenda(cfg.pag, p.legenda);
+                if (p.som && !(ctx && ctx.instantaneo)) tocarEfeito(p.som);
+                if (corta) {
+                    const f = p.trilha[p.trilha.length - 1];
+                    st.cam = { cx: f.cx, cy: f.cy, z: f.z };
+                    st.trilha = null;
+                    desenhar();
+                    return;
+                }
+                st.trilha = [{ t: 0, cx: st.cam.cx, cy: st.cam.cy, z: st.cam.z }, ...p.trilha];
+                st.tPasso = 0;
+                ligarLaco();
+            }
+            function passear(ids) {
+                if (reduzido()) {
+                    ids.forEach((id, i) => tocarPasso(id, { instantaneo: i < ids.length - 1 }));
+                    return;
+                }
+                st.fila = ids.slice(1);
+                tocarPasso(ids[0], {});
+            }
+            function reiniciar() {
+                if (st.raf && typeof cancelAnimationFrame !== 'undefined') cancelAnimationFrame(st.raf);
+                st.raf = 0;
+                st.fila = []; st.trilha = null; st.ativo = false; st.marcas = {}; st.relogio = 0; st.ocupadoAte = 0;
+                st.cam = { ...cfg.inicio };
+                if (cfg.legendaInicial) definirLegenda(cfg.pag, cfg.legendaInicial);
+                desenhar();
+            }
+            function conectar() {
+                if (typeof document === 'undefined' || st.obs) return;
+                const palco = document.getElementById(`rh6-palco-${cfg.pag}`);
+                const sec = document.getElementById(`page-${cfg.pag}`);
+                if (!palco || !sec) return;
+                st.obs = true;
+                if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { if (paginaVisivel(cfg.pag)) desenhar(); }).observe(palco);
+                if (typeof MutationObserver !== 'undefined') new MutationObserver(() => {
+                    if (paginaVisivel(cfg.pag)) { desenhar(); ligarLaco(); }
+                    else if (st.raf) { cancelAnimationFrame(st.raf); st.raf = 0; }
+                }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+                if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => {
+                    if (paginaVisivel(cfg.pag)) ligarLaco();
+                });
+                if (paginaVisivel(cfg.pag)) { desenhar(); ligarLaco(); }
+            }
+            return {
+                st,
+                html: () => `<div id="rh6-palco-${cfg.pag}" class="rh6-canvas-palco" aria-hidden="true"><canvas id="rh6-canvas-${cfg.pag}" class="rh6-canvas"></canvas></div>`,
+                tocarPasso, passear, reiniciar, conectar, desenhar,
+                acao: (api, ctx) => tocarPasso(ctx && ctx.ponto ? ctx.ponto.passo : null, ctx || {})
+            };
+        }
+
+        /* ---- Pág. 1 (Cap. 72): da colina ao salão em uma viagem só ----
+           Reaproveita a panorâmica da Parte 5 (copiada para parte-6/p1-pano.webp e p1-amanhecer.webp). */
+        const P1 = (() => {
+            let palco = null;
+            palco = criarPalcoPano({
+                pag: 1,
+                inicio: { cx: 1950, cy: 560, z: 1 },
+                panos: { pano: 'p1-pano.webp' },
+                reserva: 'p1-amanhecer.webp',
+                legendaInicial: '🛡️ As Lanças Ficam de Pé Diante do Povo',
+                passos: {
+                    tum: {
+                        som: 'p1-passos-escada',
+                        legenda: '🏃 O Xerife Sobe Correndo ao Salão!',
+                        ocupado: 4.6,
+                        trilha: [
+                            { t: 0.8, cx: 1950, cy: 560, z: 1 },
+                            { t: 2.4, cx: 3030, cy: 300, z: 1.8 },
+                            { t: 3.6, cx: 3780, cy: 560, z: 1.6 }
+                        ]
+                    }
+                },
+                // Abertura: a imagem do amanhecer (16:9) com MULTIDÃO e LANÇAS; no fim, a p1-real com os hotspots originais
+                hotspotsTela: (st) => {
+                    if (st.marcas.tum === undefined) return [{ x: 1, y: 22, w: 30, h: 62 }, { x: 66, y: 36, w: 31, h: 52 }, null];
+                    return progresso(st, 'tum', 3.6, 0.8) >= 1 ? 'original' : [null, null, null];
+                },
+                cena: (ctx, v, st) => {
+                    const w = ctx.canvas.width, h = ctx.canvas.height;
+                    const a = progresso(st, 'tum', 0, 0.8);
+                    const b = progresso(st, 'tum', 3.6, 0.8);
+                    if (!st.extra) st.extra = carregarImagens({ amanhecer: 'p1-amanhecer.webp', real: 'p1-real.webp' }, () => palco.desenhar());
+                    if (b < 1) {
+                        desenharPanoVista(ctx, st.panos.pano, v, 1);
+                        // a panorâmica da Parte 5 é de madrugada: um véu dourado de sol da manhã por cima
+                        ctx.save();
+                        ctx.globalAlpha = 0.16;
+                        ctx.fillStyle = '#ffc861';
+                        ctx.fillRect(0, 0, w, h);
+                        ctx.restore();
+                        if (a < 1) desenharCover(ctx, st.extra.amanhecer, w, h, 1 - a);
+                    }
+                    if (b > 0) desenharCover(ctx, st.extra.real, w, h, b);
+                }
+            });
+            return {
+                html: palco.html,
+                acao: palco.acao,
+                reiniciar: palco.reiniciar,
+                conectar: palco.conectar
+            };
+        })();
+
+
+        /* ---- Pág. 4 (Cap. 75): o rei encapuzado sobe a colina no meio do povo ---- */
+        const P4 = (() => {
+            // Caminho dos pés do rei no mundo (x, y dos pés, altura h do sprite: aumenta no primeiro plano e encolhe colina acima)
+            const CAMINHO = [
+                { x: 710, y: 865, h: 580 },
+                { x: 1320, y: 950, h: 650 },
+                { x: 2070, y: 850, h: 610 },
+                { x: 2440, y: 790, h: 510 },
+                { x: 2860, y: 655, h: 395 },
+                { x: 3240, y: 530, h: 280 },
+                { x: 3560, y: 425, h: 195 }
+            ];
+            const ANDAR = { ai: [0, 1 / 3, 6], escutou: [1 / 3, 2 / 3, 7], chegou: [2 / 3, 1, 6] }; // [de, até, segundos]
+            const palco = criarPalcoPano({
+                pag: 4,
+                inicio: { cx: 720, cy: 560, z: 1.3 },
+                panos: { pano: 'p4-pano.webp' },
+                quadros: {
+                    andar: ['camadas/p4-rei-q1.webp', 'camadas/p4-rei-q2.webp', 'camadas/p4-rei-q3.webp', 'camadas/p4-rei-q4.webp'],
+                    recebe: ['camadas/p4-rei-recebe.webp'],
+                    pao: ['camadas/p4-rei-pao-q1.webp', 'camadas/p4-rei-pao-q2.webp', 'camadas/p4-rei-pao-q3.webp', 'camadas/p4-rei-pao-q4.webp']
+                },
+                reserva: 'p4-real.webp',
+                legendaInicial: '🥾 Pão Quentinho e Pano Verde na Subida da Colina',
+                caixas: [
+                    { x: 2900, y: 0, w: 1228, h: 520 },   // COLINA (o alto, com o portão)
+                    { x: 250, y: 700, w: 1300, h: 324 },  // ESTRADA (o começo da subida)
+                    { x: 1650, y: 240, w: 390, h: 560 }   // PANO (Dona Nina com o cesto)
+                ],
+                passos: {
+                    ai: { som: 'p1-passos-escada', legenda: '🥾 Ai, Ai! Pedrinhas na Bota', ocupado: 6.2,
+                        trilha: [{ t: 3, cx: 1320, cy: 600, z: 1.25 }, { t: 6, cx: 1950, cy: 540, z: 1.3 }] },
+                    quentinho: { legenda: '🍞 Pão Quentinho e Pano Verde', ocupado: 2.6,
+                        trilha: [{ t: 2, cx: 1960, cy: 530, z: 1.32 }] },
+                    escutou: { som: 'p9-murmurio-salao', legenda: '👂 O Rei Escuta o Povo', ocupado: 7.2,
+                        trilha: [{ t: 3.5, cx: 2420, cy: 520, z: 1.35 }, { t: 7, cx: 2860, cy: 480, z: 1.45 }] },
+                    chegou: { legenda: '🚪 Diante do Portão Fechado', ocupado: 6.2,
+                        trilha: [{ t: 3, cx: 3260, cy: 430, z: 1.55 }, { t: 6, cx: 3550, cy: 380, z: 1.6 }] }
+                },
+                cena: (ctx, v, st) => {
+                    desenharPanoVista(ctx, st.panos.pano, v, 1);
+                    // onde o rei está: o último passo de caminhada marcado manda
+                    let u = st.marcas.quentinho !== undefined ? 1 / 3 : 0, andando = false;
+                    ['ai', 'escutou', 'chegou'].forEach((id) => {
+                        if (st.marcas[id] === undefined) return;
+                        const [de, ate, dur] = ANDAR[id];
+                        const f = limitar((st.relogio - st.marcas[id]) / dur, 0, 1);
+                        u = de + (ate - de) * f;
+                        andando = f > 0 && f < 1;
+                    });
+                    const p = pontoNoCaminho(CAMINHO, u);
+                    const temPao = st.marcas.quentinho !== undefined;
+                    const recebendo = temPao && st.relogio - st.marcas.quentinho < 2.5;
+                    const lista = recebendo ? st.quadros.recebe : (temPao ? st.quadros.pao : st.quadros.andar);
+                    const im = andando ? quadroDoCiclo(lista, st.relogio, 6) : quadroDoCiclo(lista, 0);
+                    desenharSprite(ctx, im, v, p.x, p.y, p.h, 1, recebendo);
+                }
+            });
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p4" class="rh6-btn-acao" data-rh6-acao="p4-passear">🥾 Subir a colina com o povo</button></div>`,
+                passear: () => palco.passear(['ai', 'quentinho', 'escutou', 'chegou']),
+                acao: palco.acao,
+                reiniciar: palco.reiniciar,
+                conectar: palco.conectar
+            };
+        })();
+
+        /* ---- Pág. 5 (Cap. 76): três panorâmicas travadas; cada uma aparece por círculos que crescem ---- */
+        const P5 = (() => {
+            const palco = criarPalcoPano({
+                pag: 5,
+                inicio: { cx: 650, cy: 420, z: 1.6 },
+                panos: { antes: 'p5-pano-antes.webp', capuz: 'p5-pano-capuz.webp', fim: 'p5-pano.webp' },
+                reserva: 'p5-real.webp',
+                legendaInicial: '🧱 Portão Fechado: O Encapuzado Sobe no Caixote',
+                caixas: [
+                    { x: 380, y: 80, w: 440, h: 420 },    // MURO (o Xerife no muro)
+                    { x: 1480, y: 270, w: 340, h: 680 },  // SILÊNCIO (o rei no caixote)
+                    { x: 2260, y: 380, w: 780, h: 560 }   // ABRAÇO
+                ],
+                passos: {
+                    puxou: { som: 'p5-susto-multidao', legenda: '👑 O Capuz Cai: É o Rei Ricardo!', ocupado: 6.2,
+                        trilha: [{ t: 2.5, cx: 1620, cy: 560, z: 1.6 }, { t: 4, cx: 1620, cy: 560, z: 1.6 }, { t: 6, cx: 800, cy: 360, z: 1.3 }] },
+                    rreeec: { som: 'p5-portao-ferro', legenda: '🚪 O Portão Se Abre por Dentro!', ocupado: 3.5,
+                        trilha: [{ t: 2, cx: 2340, cy: 480, z: 1.4 }] },
+                    tlim: { som: 'p3-chave-grade', legenda: '🫂 O Bando Verde Está Livre!', ocupado: 7.2,
+                        trilha: [{ t: 3, cx: 3600, cy: 560, z: 1.5 }, { t: 4, cx: 3600, cy: 560, z: 1.5 }, { t: 7, cx: 2660, cy: 520, z: 1.35 }] }
+                },
+                cena: (ctx, v, st) => {
+                    desenharPanoVista(ctx, st.panos.antes, v, 1);
+                    revelarPano(ctx, st.buffer(), st.panos.capuz, v, [
+                        { x: 1580, y: 560, r: 520, u: progresso(st, 'puxou', 2.0, 1.4) },
+                        { x: 560, y: 220, r: 420, u: progresso(st, 'puxou', 4.5, 1.2) }
+                    ]);
+                    revelarPano(ctx, st.buffer(), st.panos.fim, v, [
+                        { x: 2560, y: 520, r: 800, u: progresso(st, 'rreeec', 1.5, 1.8) },
+                        { x: 3580, y: 540, r: 960, u: progresso(st, 'tlim', 3.0, 1.4) },
+                        { x: 2640, y: 600, r: 820, u: progresso(st, 'tlim', 5.0, 1.4) }
+                    ]);
+                }
+            });
+            const ordem = [['puxou'], ['rreeec', 'tlim']];
+            let proximo = 0;
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p5" class="rh6-btn-acao" data-rh6-acao="p5-avancar">👑 Tirar o capuz e abrir o portão</button></div>`,
+                avancar: () => {
+                    if (proximo >= ordem.length) { palco.reiniciar(); proximo = 0; return; }
+                    palco.passear(ordem[proximo]);
+                    proximo += 1;
+                },
+                acao: palco.acao,
+                reiniciar: () => { proximo = 0; palco.reiniciar(); },
+                conectar: palco.conectar
+            };
+        })();
+
+
+        /* ---- Pág. 12 (Cap. 83): as aldeias antes e depois do mutirão, com o povo carregando tábuas ---- */
+        const P12 = (() => {
+            const palco = criarPalcoPano({
+                pag: 12,
+                inicio: { cx: 1000, cy: 512, z: 1 },
+                panos: { antes: 'p12-pano-antes.webp', depois: 'p12-pano.webp' },
+                quadros: {
+                    mutirao: ['camadas/p12-mutirao-q1.webp', 'camadas/p12-mutirao-q2.webp', 'camadas/p12-mutirao-q3.webp', 'camadas/p12-mutirao-q2.webp'],
+                    joao: ['camadas/p12-joao-q1.webp', 'camadas/p12-joao-q2.webp']
+                },
+                reserva: 'p12-real.webp',
+                legendaInicial: '🌾 As Aldeias Antes do Mutirão',
+                caixas: [
+                    { x: 1160, y: 470, w: 410, h: 310 },  // CUIDADO (casa de cura e poço)
+                    { x: 510, y: 395, w: 560, h: 400 },   // ESCOLA
+                    { x: 1690, y: 115, w: 520, h: 270 }   // CELEIRO
+                ],
+                passos: {
+                    moedinha: { som: 'p12-mutirao-vila', legenda: '🪙 Cada Moedinha Volta Como Cuidado', ocupado: 3.2,
+                        trilha: [{ t: 3, cx: 2048, cy: 512, z: 1 }] },
+                    bandeirinhas: { legenda: '🏫 Escola de Portas Largas e Casa de Cura', ocupado: 4.8,
+                        trilha: [{ t: 2, cx: 805, cy: 600, z: 1.5 }, { t: 4.5, cx: 1380, cy: 630, z: 1.5 }] },
+                    sequinho: { legenda: '🌾 O Celeiro no Alto do Morro Seco', ocupado: 3.5,
+                        trilha: [{ t: 2.5, cx: 1990, cy: 340, z: 1.5 }] },
+                    pulos: { legenda: '🌉 Três Pulos na Ponte Nova!', ocupado: 7.2,
+                        trilha: [{ t: 2.5, cx: 2980, cy: 620, z: 1.4 }, { t: 5.2, cx: 2980, cy: 620, z: 1.4 }, { t: 7, cx: 2600, cy: 512, z: 1 }] }
+                },
+                cena: (ctx, v, st) => {
+                    desenharPanoVista(ctx, st.panos.antes, v, 1);
+                    revelarPano(ctx, st.buffer(), st.panos.depois, v, [
+                        { x: 805, y: 685, r: 490, u: progresso(st, 'bandeirinhas', 1.6, 1.4) },
+                        { x: 1380, y: 665, r: 410, u: progresso(st, 'bandeirinhas', 3.2, 1.4) },
+                        { x: 1990, y: 280, r: 630, u: progresso(st, 'sequinho', 2.0, 1.4) },
+                        { x: 3090, y: 700, r: 420, u: progresso(st, 'pulos', 2.0, 1.2) },
+                        { x: 2715, y: 455, r: 280, u: progresso(st, 'pulos', 2.5, 1.2) }
+                    ]);
+                    // mutirão: começa a andar na "moedinha" e segue pelo caminho de terra vazio da frente até a entrada da ponte
+                    if (st.marcas.moedinha !== undefined) {
+                        const tAndar = reduzido() ? 1e9 : st.relogio - st.marcas.moedinha;
+                        const u = limitar(Math.max(0, tAndar) / 15, 0, 1);
+                        const p = pontoNoCaminho([
+                            { x: 950, y: 920, h: 225 },
+                            { x: 1480, y: 860, h: 215 },
+                            { x: 2020, y: 865, h: 210 },
+                            { x: 2520, y: 895, h: 215 }
+                        ], u);
+                        const parado = u >= 1 || reduzido();
+                        desenharSprite(ctx, quadroDoCiclo(st.quadros.mutirao, parado ? 0 : tAndar, 6), v, p.x, p.y, p.h);
+                    }
+                    // João: três pulos na ponte nova (q1 agachado, q2 no ar), 3 quadros por segundo por 2 segundos
+                    if (st.marcas.pulos !== undefined) {
+                        const tp = st.relogio - st.marcas.pulos - 3.0;
+                        const alfaJoao = reduzido() ? 1 : progresso(st, 'pulos', 2.5, 0.45);
+                        const pulando = tp > 0 && tp < 2 && !reduzido();
+                        desenharSprite(ctx, quadroDoCiclo(st.quadros.joao, pulando ? tp : 0, 3), v, 3100, 755, 260, alfaJoao);
+                    }
+                }
+            });
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p12" class="rh6-btn-acao" data-rh6-acao="p12-alternar">🏗️ Ver o mutirão das aldeias</button></div>`,
+                alternar: () => palco.passear(['moedinha', 'bandeirinhas', 'sequinho', 'pulos']),
+                acao: palco.acao,
+                reiniciar: palco.reiniciar,
+                conectar: palco.conectar
+            };
+        })();
+
+
+        /* Controle de volume suave (fade-in/fade-out) compatível com iPad/iOS (GainNode) e file:// (audio.volume) */
+        function criarControleVolume(audio) {
+            let ctx = null, ganho = null, ligado = false, raf = 0, volAtual = 1;
+            function conectar() {
+                if (ligado || typeof window === 'undefined') return;
+                ligado = true;
+                if (window.location && window.location.protocol === 'file:') return;
+                const AC = window.AudioContext || window.webkitAudioContext;
+                if (!AC) return;
+                try {
+                    ctx = new AC();
+                    const src = ctx.createMediaElementSource(audio);
+                    ganho = ctx.createGain();
+                    src.connect(ganho);
+                    ganho.connect(ctx.destination);
+                } catch (e) {
+                    ctx = null;
+                    ganho = null;
+                }
+            }
+            function cancelar() {
+                if (raf) { cancelAnimationFrame(raf); raf = 0; }
+                if (ctx && ganho) {
+                    try {
+                        const now = ctx.currentTime;
+                        ganho.gain.cancelScheduledValues(now);
+                        ganho.gain.setValueAtTime(ganho.gain.value, now);
+                    } catch (e) {}
+                }
+            }
+            function definir(v) {
+                conectar();
+                cancelar();
+                volAtual = limitar(v, 0, 1);
+                if (ctx && ganho) {
+                    if (ctx.state === 'suspended') { try { ctx.resume(); } catch (e) {} }
+                    try { ganho.gain.setValueAtTime(volAtual, ctx.currentTime); } catch (e) {}
+                    try { audio.volume = 1; } catch (e) {}
+                } else {
+                    try { audio.volume = volAtual; } catch (e) {}
+                }
+            }
+            function rampa(alvo, durSeg) {
+                conectar();
+                cancelar();
+                const dest = limitar(alvo, 0, 1);
+                if (durSeg <= 0.01) { definir(dest); return Promise.resolve(); }
+                if (ctx && ganho) {
+                    if (ctx.state === 'suspended') { try { ctx.resume(); } catch (e) {} }
+                    const now = ctx.currentTime;
+                    try {
+                        ganho.gain.cancelScheduledValues(now);
+                        ganho.gain.setValueAtTime(volAtual, now);
+                        ganho.gain.linearRampToValueAtTime(dest, now + durSeg);
+                    } catch (e) {}
+                    volAtual = dest;
+                    return new Promise((res) => setTimeout(res, Math.round(durSeg * 1000)));
+                }
+                return new Promise((res) => {
+                    const de = volAtual, t0 = performance.now(), durMs = durSeg * 1000;
+                    const passo = (agora) => {
+                        const f = Math.min(1, (agora - t0) / durMs);
+                        volAtual = de + (dest - de) * f;
+                        try { audio.volume = volAtual; } catch (e) {}
+                        if (f < 1) raf = requestAnimationFrame(passo);
+                        else { raf = 0; res(); }
+                    };
+                    raf = requestAnimationFrame(passo);
+                });
+            }
+            function preparar() {
+                conectar();
+                if (ctx && ctx.state === 'suspended') {
+                    try { ctx.resume(); } catch (e) {}
+                }
+            }
+            return { definir, rampa, cancelar, preparar };
+        }
+
+        function destravarAudioNoGesto(audio, ctrl) {
+            if (!audio) return;
+            if (ctrl && ctrl.preparar) ctrl.preparar();
+            if (ctrl && ctrl.definir) ctrl.definir(0);
+            try {
+                const p = audio.play();
+                if (p && typeof p.then === 'function') {
+                    p.then(() => {
+                        try { audio.pause(); audio.currentTime = 0; } catch (e) {}
+                    }).catch(() => {});
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            } catch (e) {}
+        }
+
+        /* ---- Pág. 14 (Cap. 85): a festa inteira numa panorâmica; quem trabalha anda em camadas por cima ---- */
+        const FESTA = {
+            corneta: { x: 1065, y: 295 },         // boca da corneta de Robin no palco
+            mesa: { x1: 1260, x2: 1860, y: 650 }, // faixa do vapor do pão sobre a mesa
+            testa: { x: 3700, y: 590 }            // meio da testa/nariz do Xerife no quadro q1
+        };
+        const P14 = (() => {
+            const bolhas = [];
+            for (let i = 0; i < 14; i++) bolhas.push({ dx: -110 + ((i * 37) % 220), fase: i * 0.37, r: 8 + (i % 5) * 3.5, vel: 0.22 + (i % 4) * 0.07 });
+            // ida e volta no corredor de serviço (cozinha ↔ mesa): x de 2220 a 2880 em 6,5 s, virando o sprite na volta
+            function corredor(t, atraso) {
+                const c = (((t + atraso) / 6.5) % 1 + 1) % 1, ida = c < 0.5, f = ida ? c * 2 : 2 - c * 2;
+                return { x: 2220 + 660 * f, espelhar: !ida };
+            }
+            let mus = null, musCtrl = null, musTocando = false, modoFundo = false, obsMus = false, cancelarEspera = null;
+            function garantirMusica() {
+                if (!mus && typeof Audio !== 'undefined') {
+                    mus = new Audio('./audio/cancoes/quem-divide-p14.mp3');
+                    mus.preload = 'auto';
+                    mus.onended = () => { musTocando = false; modoFundo = false; atualizarBtnMusica(false); };
+                    musCtrl = criarControleVolume(mus);
+                }
+                return mus;
+            }
+            function esperar(ms, cancelado) {
+                return new Promise((res) => {
+                    if (cancelado && cancelado()) { res(); return; }
+                    const tid = setTimeout(() => { cancelarEspera = null; res(); }, ms);
+                    cancelarEspera = () => { clearTimeout(tid); cancelarEspera = null; res(); };
+                });
+            }
+            function atualizarBtnMusica(tocando) {
+                if (typeof document === 'undefined') return;
+                const btn = document.getElementById('rh6-btn-p14-musica');
+                if (!btn) return;
+                btn.classList.toggle('tocando', tocando);
+                if (btn.setAttribute) btn.setAttribute('aria-pressed', String(tocando));
+                rotular(btn, tocando ? '⏸️ Pausar música da festa' : '🎵 Ouvir música da festa');
+            }
+            function pararMusica(resetar = true) {
+                if (cancelarEspera) cancelarEspera();
+                musTocando = false;
+                modoFundo = false;
+                if (musCtrl) musCtrl.cancelar();
+                if (mus) {
+                    try { mus.pause(); if (resetar) mus.currentTime = 0; } catch (e) {}
+                }
+                atualizarBtnMusica(false);
+            }
+            function alternarMusica() {
+                if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
+                if (musTocando && mus && !mus.paused) {
+                    pararMusica(false);
+                    return;
+                }
+                try { if (typeof stopReadingPage === 'function') stopReadingPage(); } catch (e) {}
+                pararAudios();
+                if (typeof P15 !== 'undefined' && P15 && P15.pararMusica) P15.pararMusica(true);
+                garantirMusica();
+                modoFundo = false;
+                musTocando = true;
+                atualizarBtnMusica(true);
+                if (musCtrl) musCtrl.definir(0.85);
+                const p = mus.play();
+                if (p && typeof p.catch === 'function') {
+                    p.catch(() => { musTocando = false; atualizarBtnMusica(false); });
+                }
+            }
+            function aoIniciarLeitura() {
+                pararMusica(true);
+                garantirMusica();
+                destravarAudioNoGesto(mus, musCtrl);
+            }
+            async function entreParagrafos(p, { cancelado } = {}) {
+                if (typeof Audio === 'undefined') return;
+                const isCancel = () => (cancelado && cancelado()) || !paginaVisivel(14);
+                garantirMusica();
+                if (!mus) return;
+                if (p === 1) {
+                    pararAudios();
+                    if (typeof P15 !== 'undefined' && P15 && P15.pararMusica) P15.pararMusica(true);
+                    modoFundo = true;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    try { mus.currentTime = 0; } catch (e) {}
+                    musCtrl.definir(0);
+                    const playP = mus.play();
+                    if (playP && typeof playP.catch === 'function') {
+                        try { await playP; } catch (e) { pararMusica(true); return; }
+                    }
+                    if (isCancel()) { pararMusica(true); return; }
+                    await musCtrl.rampa(0.85, 1.0);
+                    if (isCancel()) return;
+                    await esperar(3400, isCancel);
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.11, 1.0);
+                } else if (p === 2 || p === 3) {
+                    if (!modoFundo || mus.paused) {
+                        modoFundo = true;
+                        musTocando = true;
+                        atualizarBtnMusica(true);
+                        musCtrl.definir(0);
+                        const playP = mus.play();
+                        if (playP && typeof playP.catch === 'function') {
+                            try { await playP; } catch (e) { pararMusica(true); return; }
+                        }
+                    }
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.76, 0.7);
+                    if (isCancel()) return;
+                    await esperar(1500, isCancel);
+                    if (isCancel()) return;
+                    await musCtrl.rampa(0.11, 0.7);
+                }
+            }
+            function aoTerminarLeitura() {
+                if (typeof Audio === 'undefined' || !paginaVisivel(14)) return;
+                garantirMusica();
+                if (!mus) return;
+                if (modoFundo && !mus.paused) {
+                    modoFundo = false;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    musCtrl.rampa(0.85, 1.0);
+                } else if (!musTocando || mus.paused) {
+                    modoFundo = false;
+                    musTocando = true;
+                    atualizarBtnMusica(true);
+                    musCtrl.definir(0);
+                    const playP = mus.play();
+                    if (playP && typeof playP.catch === 'function') {
+                        playP.then(() => { if (musTocando) musCtrl.rampa(0.85, 1.0); }).catch(() => { pararMusica(false); });
+                    } else {
+                        musCtrl.rampa(0.85, 1.0);
+                    }
+                }
+            }
+            function aoPararLeitura() {
+                if (cancelarEspera) cancelarEspera();
+                if (modoFundo && mus && !mus.paused) {
+                    modoFundo = false;
+                    musTocando = false;
+                    atualizarBtnMusica(false);
+                    const mRef = mus;
+                    musCtrl.rampa(0, 0.35).then(() => {
+                        if (!musTocando && mRef) { try { mRef.pause(); } catch (e) {} }
+                    });
+                }
+            }
+            const palco = criarPalcoPano({
+                pag: 14,
+                inicio: { cx: 1024, cy: 520, z: 1 },
+                panos: { pano: 'p14-pano.webp' },
+                quadros: {
+                    guardas: ['camadas/p14-guardas-q1.webp', 'camadas/p14-guardas-q2.webp'],
+                    xerife: ['camadas/p14-xerife-q1.webp', 'camadas/p14-xerife-q2.webp', 'camadas/p14-xerife-q3.webp', 'camadas/p14-xerife-q2.webp'],
+                    rei: ['camadas/p14-rei-q1.webp', 'camadas/p14-rei-q2.webp', 'camadas/p14-rei-q3.webp', 'camadas/p14-rei-q2.webp'],
+                    barao: ['camadas/p14-barao-q1.webp', 'camadas/p14-barao-q2.webp', 'camadas/p14-barao-q3.webp', 'camadas/p14-barao-q2.webp'],
+                    sanfoneiro: ['camadas/p14-sanfoneiro-q1.webp', 'camadas/p14-sanfoneiro-q2.webp'],
+                    forro1: ['camadas/p14-forro-par1-q1.webp', 'camadas/p14-forro-par1-q2.webp'],
+                    forro2: ['camadas/p14-forro-par2-q1.webp']
+                },
+                reserva: 'p14-real.webp',
+                vivo: true,
+                legendaInicial: '🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!',
+                caixas: [
+                    { x: 1020, y: 265, w: 230, h: 360 },  // ALAÚDE (Cauã no palco dos músicos)
+                    { x: 3510, y: 490, w: 390, h: 430 },  // ESPUMA (o Xerife esfregando os banheiros)
+                    { x: 2150, y: 480, w: 780, h: 430 }   // BANDEJA (o corredor do ex-Rei e do Barão)
+                ],
+                passos: {
+                    tuuu: { som: 'p14-corneta-real', legenda: '🎺 Tuuu, Tuuu, Tuuu: Venham Festejar!', ocupado: 2.4,
+                        trilha: [{ t: 2.2, cx: 1080, cy: 460, z: 1.55 }] },
+                    maravilha: { legenda: '🍞 Convidados de Honra na Mesa Grande', ocupado: 2.6,
+                        trilha: [{ t: 2.5, cx: 1560, cy: 610, z: 1.45 }] },
+                    esfregava: { som: 'p14-escovao-espuma', legenda: '🧹 Quem Obedeceu Ordem Injusta Varre o Pátio', ocupado: 5.6,
+                        trilha: [{ t: 2.5, cx: 3260, cy: 620, z: 1.45 }, { t: 3.5, cx: 3260, cy: 620, z: 1.45 }, { t: 5.5, cx: 3500, cy: 640, z: 1.55 }] },
+                    plof: { som: 'p14-escovao-espuma', legenda: '🫧 Plof! Bem no Meio da Testa', ocupado: 2.2,
+                        trilha: [{ t: 1.4, cx: 3680, cy: 590, z: 2.3 }] },
+                    corriam: { legenda: '🍽️ O Ex-Rei e o Barão Servem a Festa', ocupado: 7.2,
+                        trilha: [{ t: 1.8, cx: 2680, cy: 640, z: 1.35 }, { t: 4, cx: 2450, cy: 640, z: 1.35 }, { t: 7, cx: 2048, cy: 512, z: 1 }] }
+                },
+                cena: (ctx, v, st) => {
+                    const t = reduzido() ? 0 : st.relogio;
+                    desenharPanoVista(ctx, st.panos.pano, v, 1);
+                    // Sanfoneiro no palco tocando forró (fole abrindo e fechando)
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.sanfoneiro, t, 3.6), v, 755, 626 - Math.abs(Math.sin(t * 3.6)) * 3, 295);
+                    // Pares felizes dançando forró dois a dois em frente ao portão, perto do palco
+                    const f2x = 935 + Math.sin(t * 2.4 + 1.4) * 24;
+                    const f2y = 902 - Math.abs(Math.sin(t * 4.8 + 1.4)) * 9;
+                    const f2Esp = Math.cos(t * 1.2 + 0.7) < 0;
+                    desenharSprite(ctx, st.quadros.forro2[0], v, f2x, f2y, 330, 1, f2Esp);
+                    const f1x = 620 + Math.sin(t * 2.6) * 24;
+                    const f1y = 965 - Math.abs(Math.sin(t * 5.2)) * 10;
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.forro1, t, 3.6), v, f1x, f1y, 355);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.guardas, t, 3), v, 3260, 855, 340);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.xerife, t, 5), v, 3700, 910, 400);
+                    const r = corredor(t, 0), b = corredor(t, 3.25);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.rei, t, 7), v, r.x, 840, 340, 1, r.espelhar);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.barao, t, 7), v, b.x, 890, 350, 1, b.espelhar);
+                    if (reduzido()) return;
+                    const s = v.s, px = (x) => (x - v.sx) * s, py = (y) => (y - v.sy) * s;
+                    // bolhas de sabão subindo do balde do Xerife
+                    bolhas.forEach((o) => {
+                        const k = ((st.relogio * o.vel + o.fase) % 1);
+                        const x = FESTA.testa.x - 40 + o.dx + Math.sin(st.relogio * 2 + o.fase * 9) * 14, y = 860 - k * 460;
+                        ctx.save();
+                        ctx.globalAlpha = 0.85 * (1 - k);
+                        ctx.beginPath(); ctx.arc(px(x), py(y), o.r * s, 0, Math.PI * 2);
+                        ctx.fillStyle = 'rgba(224, 242, 254, 0.38)'; ctx.fill();
+                        ctx.lineWidth = Math.max(1, 2 * s); ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.stroke();
+                        ctx.restore();
+                    });
+                    // ondas douradas da corneta (1,5 s depois do tuuu)
+                    const tc = st.marcas.tuuu === undefined ? 9 : st.relogio - st.marcas.tuuu - 0.8;
+                    if (tc > 0 && tc < 1.5) for (let k = 0; k < 3; k++) {
+                        const p = (tc / 1.5 + k * 0.3) % 1;
+                        ctx.save();
+                        ctx.globalAlpha = (1 - p) * 0.85;
+                        ctx.strokeStyle = '#f9c74f'; ctx.lineWidth = Math.max(2, 6 * s);
+                        ctx.beginPath(); ctx.arc(px(FESTA.corneta.x), py(FESTA.corneta.y), (26 + p * 140) * s, -0.85, 0.85); ctx.stroke();
+                        ctx.restore();
+                    }
+                    // vapor do pão quentinho sobre a mesa (depois da "maravilha")
+                    if (st.marcas.maravilha !== undefined) for (let k = 0; k < 6; k++) {
+                        const x = FESTA.mesa.x1 + (FESTA.mesa.x2 - FESTA.mesa.x1) * (k + 0.5) / 6;
+                        const u = ((st.relogio * 0.35 + k * 0.17) % 1);
+                        ctx.save();
+                        ctx.globalAlpha = 0.35 * Math.sin(u * Math.PI);
+                        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = Math.max(2, 7 * s); ctx.lineCap = 'round';
+                        ctx.beginPath();
+                        ctx.moveTo(px(x), py(FESTA.mesa.y - u * 120));
+                        ctx.quadraticCurveTo(px(x + 18), py(FESTA.mesa.y - 40 - u * 120), px(x), py(FESTA.mesa.y - 80 - u * 120));
+                        ctx.stroke();
+                        ctx.restore();
+                    }
+                    // plof: um anel de espuma estoura no meio da testa
+                    const tp = st.marcas.plof === undefined ? 9 : st.relogio - st.marcas.plof - 1.0;
+                    if (tp > 0 && tp < 0.6) {
+                        ctx.save();
+                        ctx.globalAlpha = 1 - tp / 0.6;
+                        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = Math.max(2, 5 * s);
+                        ctx.beginPath(); ctx.arc(px(FESTA.testa.x), py(FESTA.testa.y), (14 + tp * 100) * s, 0, Math.PI * 2); ctx.stroke();
+                        ctx.restore();
+                    }
+                }
+            });
+            const todos = ['tuuu', 'maravilha', 'esfregava', 'plof', 'corriam'];
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p14" class="rh6-btn-acao" data-rh6-acao="p14-alternar">🎉 Passear pela festa</button><button type="button" id="rh6-btn-p14-musica" class="rh6-btn-acao" data-rh6-acao="p14-musica" aria-pressed="false">🎵 Ouvir música da festa</button></div>`,
+                alternar: () => palco.passear(todos),
+                alternarMusica,
+                pararMusica,
+                aoIniciarLeitura,
+                entreParagrafos,
+                aoTerminarLeitura,
+                aoPararLeitura,
+                acao: palco.acao,
+                reiniciar: () => { pararMusica(true); palco.reiniciar(); },
+                conectar: () => {
+                    palco.conectar();
+                    if (typeof document === 'undefined' || obsMus) return;
+                    const sec = document.getElementById('page-14');
+                    if (!sec || typeof MutationObserver === 'undefined') return;
+                    obsMus = true;
+                    new MutationObserver(() => {
+                        if (!paginaVisivel(14) && musTocando) pararMusica(true);
+                    }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+                }
+            };
+        })();
+
+        /* ---- Pág. 15 (Cap. 86): a mesma festa na hora da canção, com ciranda, sing-along e slides da saga ---- */
+        const P15 = (() => {
+            const confete = [];
+            for (let i = 0; i < 40; i++) confete.push({ x: 1800 + ((i * 97) % 1300), fase: (i * 0.137) % 1, cor: ['#e63946', '#f9c74f', '#90be6d', '#4d96ff', '#f3722c'][i % 5] });
+            const VERSOS = [
+                [7.3, 11.8, 'Quem divide, multiplica!'],
+                [11.8, 16.0, 'Quem escuta, faz a paz!'],
+                [16.0, 19.4, 'Bate o pé, que a mesa é grande,'],
+                [19.4, 23.0, 'e ninguém fica pra trás!'],
+                [23.0, 27.5, 'Lá no alto, o rei comia'],
+                [27.5, 31.5, 'sem dar nada à multidão;'],
+                [31.5, 35.0, 'o Xerife foi cobrar,'],
+                [35.0, 39.5, 'e Tomé foi pra prisão.'],
+                [39.5, 43.5, 'Robin corre pra floresta'],
+                [43.5, 47.0, 'com o Grilo pela mão.'],
+                [47.0, 51.5, 'Sob a sombra do Carvalho'],
+                [51.5, 55.5, 'cada galho é um abrigo;'],
+                [55.5, 59.8, 'quem chegava sem riqueza'],
+                [59.8, 63.5, 'ganha a força de um amigo.'],
+                [63.5, 67.8, 'Devolver não é roubar,'],
+                [67.8, 72.2, 'e Tomé volta pro trigo.'],
+                [72.2, 76.5, 'Quem divide, multiplica!'],
+                [76.5, 80.6, 'Quem escuta, faz a paz!'],
+                [80.6, 84.4, 'Bate o pé, que a mesa é grande,'],
+                [84.4, 88.5, 'e ninguém fica pra trás!'],
+                [88.5, 103.0, '♪ (Baião da festa!) ♪'],
+                [103.0, 107.8, 'Um cantor chegou na feira,'],
+                [107.8, 112.0, 'pôs o reino pra cantar;'],
+                [112.0, 116.2, 'proibiram a canção,'],
+                [116.2, 120.5, 'mas quem pode prender o ar?'],
+                [120.5, 124.5, 'Mil lanternas na subida:'],
+                [124.5, 128.5, 'vila inteira a caminhar.'],
+                [128.5, 132.8, 'Quem divide, multiplica!'],
+                [132.8, 136.6, 'Quem escuta, faz a paz!'],
+                [136.6, 140.4, 'Bate o pé, que a mesa é grande,'],
+                [140.4, 144.5, 'e ninguém fica pra trás!'],
+                [144.5, 152.0, 'Quem divide, multiplica! Quem escuta, faz a paz!']
+            ];
+            const SLIDES = [
+                { ini: 23.6, fim: 31.5, src: './imagens/parte-1/p1-real.webp', pan: [0.025, -0.01] },
+                { ini: 31.5, fim: 39.5, src: './imagens/parte-1/p3-real.webp', pan: [-0.025, 0.01] },
+                { ini: 39.5, fim: 47.0, src: './imagens/parte-1/p4-real.webp', pan: [0.025, 0.01] },
+                { ini: 47.0, fim: 55.5, src: './imagens/parte-1/p8-real.webp', pan: [-0.02, -0.01] },
+                { ini: 55.5, fim: 63.5, src: './imagens/parte-3/p15-real.webp', pan: [0.025, 0] },
+                { ini: 63.5, fim: 72.0, src: './imagens/parte-1/p10-real.webp', pan: [-0.025, 0.01] },
+                { ini: 103.0, fim: 112.0, src: './imagens/parte-4/p3-real.webp', pan: [0.025, -0.01] },
+                { ini: 112.0, fim: 120.5, src: './imagens/parte-4/p12-real.webp', pan: [-0.025, 0.01] },
+                { ini: 120.5, fim: 128.0, src: './imagens/parte-5/p11-real.webp', pan: [0, -0.02] }
+            ];
+            const CAIXAS = [
+                { x: 1000, y: 260, w: 260, h: 370 },  // CANÇÃO (Cauã cantando no palco)
+                { x: 2050, y: 400, w: 840, h: 585 },  // CIRANDA (roda no centro do pátio)
+                { x: 1150, y: 440, w: 860, h: 480 }   // JUSTIÇA (mesa cheia e Rainha Leonor)
+            ];
+            const TRILHA_MUSICA = [
+                { t: 0, cx: 1120, cy: 460, z: 1.55 },
+                { t: 7, cx: 1120, cy: 460, z: 1.55 },
+                { t: 14, cx: 520, cy: 560, z: 1.55 },
+                { t: 23, cx: 2350, cy: 540, z: 1.15 },
+                { t: 72, cx: 2780, cy: 500, z: 1.5 },
+                { t: 82, cx: 2660, cy: 620, z: 1.3 },
+                { t: 93, cx: 1780, cy: 560, z: 1.6 },
+                { t: 103, cx: 2350, cy: 512, z: 1.05 },
+                { t: 128, cx: 2660, cy: 580, z: 1.25 },
+                { t: 137, cx: 1800, cy: 550, z: 1.45 },
+                { t: 145, cx: 2350, cy: 512, z: 1 },
+                { t: 155, cx: 2350, cy: 310, z: 1.45 }
+            ];
+            let mus = null, musCtrl = null, musAtiva = false, tempoForcado = null, slideImgs = null, obsMus = false;
+            let emPrevRefrao = false, retomarEm = null, cancelarEspera = null;
+            /* Uma gravação por idioma (2026-12-22): a inglesa, When We Share, It Multiplies, é outra música (o Lyria não
+               repete a mesma), com as estrofes 4 a 6 que faltam na portuguesa. Cada uma traz arquivo, versos, slides,
+               trilha da câmera e os tempos do 1º refrão, que toca entre os parágrafos na leitura.
+               Tempos ingleses em audio/cancoes/quem-divide-p15.en.json. Idioma sem gravação própria usa a portuguesa. */
+            const GRAVACOES = {
+                pt: {
+                    src: './audio/cancoes/quem-divide-p15.mp3',
+                    versos: VERSOS, slides: SLIDES, trilha: TRILHA_MUSICA,
+                    inicioPrevia: 0,
+                    fimPrimeiroRefrao: 23.0,  // "e ninguém fica pra trás!" termina em 23.0s; 1ª estrofe começa em 24.0s
+                    retomada: 23.2,
+                    confete: 128.0
+                },
+                en: {
+                    src: './audio/cancoes/quem-divide-p15.en.mp3',
+                    // Estrofe 7 (127,4–137 s): a gravação a encurtou; só os 2 primeiros versos entram no acompanhamento
+                    versos: [
+                        [19.20, 21.30, 'When we share, it multiplies!'],
+                        [21.30, 23.70, 'When we listen, peace we find!'],
+                        [23.70, 25.80, 'Stamp your feet — the table’s wide,'],
+                        [25.80, 27.90, 'and there’s no one left behind!'],
+                        [27.90, 29.95, 'High above, the king was feasting,'],
+                        [29.95, 32.10, 'gave no bread in all the land;'],
+                        [32.10, 34.22, 'then the Sheriff came for taxes —'],
+                        [34.22, 36.75, 'Thomas jailed at his command!'],
+                        [36.75, 39.70, 'Robin ran to Sherwood Forest,'],
+                        [39.70, 41.85, 'holding Cricket by the hand.'],
+                        [41.85, 44.10, 'Underneath the Great Oak’s shadow,'],
+                        [44.10, 47.10, 'ev’ry branch where we belong;'],
+                        [47.10, 49.40, 'those who came with empty pockets'],
+                        [49.40, 51.65, 'found that friends can make them strong.'],
+                        [51.65, 54.10, 'Giving back — it isn’t stealing!'],
+                        [54.10, 57.00, 'Thomas, free, grinds all day long.'],
+                        [58.15, 60.40, 'When we share, it multiplies!'],
+                        [60.40, 62.65, 'When we listen, peace we find!'],
+                        [62.65, 64.75, 'Stamp your feet — the table’s wide,'],
+                        [64.75, 66.90, 'and there’s no one left behind!'],
+                        [68.80, 71.95, 'To the market came a singer —'],
+                        [71.95, 75.40, 'soon his song went ev’rywhere;'],
+                        [75.40, 77.75, 'so they banned it — but, just tell me,'],
+                        [77.75, 80.05, 'who can lock up all the air?'],
+                        [80.05, 82.12, 'Then a thousand lanterns climbing:'],
+                        [82.12, 84.30, 'all the village, pair by pair!'],
+                        [84.35, 86.45, 'Not a crown, and not a Sheriff:'],
+                        [86.45, 88.50, 'someone came in plain disguise,'],
+                        [88.50, 90.75, 'shared warm bread with those in prison,'],
+                        [90.75, 92.90, 'found true nobles, kind and wise.'],
+                        [92.90, 95.25, 'Down the hood falls — who’s beneath it?'],
+                        [95.25, 97.70, 'It’s the King! What a surprise!'],
+                        [98.00, 100.50, 'From inside, the gate swung open;'],
+                        [100.50, 104.00, '“I was wrong,” the strongest said.'],
+                        [104.00, 106.30, 'All may speak up for themselves now,'],
+                        [106.30, 108.20, 'and the Queen, by law, is led.'],
+                        [108.20, 110.45, 'Knocked it over? Scoop the flour!'],
+                        [110.45, 112.80, 'Cricket’s words stay in my head.'],
+                        [113.55, 115.90, 'Those who have the most pay more,'],
+                        [115.90, 118.30, 'building schools for you and me;'],
+                        [118.30, 121.42, 'idle fields that no one planted'],
+                        [121.42, 123.75, 'now are growing, green and free;'],
+                        [123.75, 125.60, 'ev’ry voice can have its say —'],
+                        [125.60, 127.35, 'no high steps for majesty!'],
+                        [127.35, 129.70, 'Those who served are now the guests,'],
+                        [129.70, 132.20, 'those who ruled bring round the tray!'],
+                        [137.20, 147.30, '♪ (Dance break!) ♪'],
+                        [147.45, 149.70, 'When we share, it multiplies!'],
+                        [149.70, 151.95, 'When we listen, peace we find!'],
+                        [151.95, 154.05, 'Stamp your feet — the table’s wide,'],
+                        [154.05, 156.50, 'and there’s no one left behind!']
+                    ],
+                    slides: [
+                        { ini: 27.9, fim: 32, src: './imagens/parte-1/p1-real.webp', pan: [0.025, -0.01] },
+                        { ini: 32, fim: 36.7, src: './imagens/parte-1/p3-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 36.7, fim: 41.85, src: './imagens/parte-1/p4-real.webp', pan: [0.025, 0.01] },
+                        { ini: 41.85, fim: 47.1, src: './imagens/parte-1/p8-real.webp', pan: [-0.02, -0.01] },
+                        { ini: 47.1, fim: 51.65, src: './imagens/parte-3/p15-real.webp', pan: [0.025, 0] },
+                        { ini: 51.65, fim: 57.3, src: './imagens/parte-1/p10-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 68.6, fim: 75.3, src: './imagens/parte-4/p3-real.webp', pan: [0.025, -0.01] },
+                        { ini: 75.3, fim: 80, src: './imagens/parte-4/p12-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 80, fim: 84.35, src: './imagens/parte-5/p11-real.webp', pan: [0, -0.02] },
+                        { ini: 84.35, fim: 92.85, src: './imagens/parte-6/p3-real.webp', pan: [0.025, 0.01] },
+                        { ini: 92.85, fim: 98, src: './imagens/parte-6/p5-capuz.webp', pan: [-0.02, -0.01] },
+                        { ini: 98, fim: 103.9, src: './imagens/parte-6/p5-real.webp', pan: [-0.025, 0] },
+                        { ini: 103.9, fim: 108.15, src: './imagens/parte-6/p8-real.webp', pan: [0.025, 0] },
+                        { ini: 108.15, fim: 113.4, src: './imagens/parte-6/p9-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 113.4, fim: 118.2, src: './imagens/parte-6/p12-real.webp', pan: [0.025, -0.01] },
+                        { ini: 118.2, fim: 123.7, src: './imagens/parte-6/p10-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 123.7, fim: 127.5, src: './imagens/parte-6/p13-real.webp', pan: [0.02, 0] }
+                    ],
+                    trilha: [
+                        { t: 0, cx: 1120, cy: 460, z: 1.55 },
+                        { t: 18, cx: 1120, cy: 460, z: 1.55 },
+                        { t: 22, cx: 520, cy: 560, z: 1.55 },
+                        { t: 27.9, cx: 2350, cy: 540, z: 1.15 },
+                        { t: 57.3, cx: 2780, cy: 500, z: 1.5 },
+                        { t: 62, cx: 2660, cy: 620, z: 1.3 },
+                        { t: 67.5, cx: 1780, cy: 560, z: 1.6 },
+                        { t: 69, cx: 2350, cy: 512, z: 1.05 },
+                        { t: 127.3, cx: 2350, cy: 512, z: 1.05 },
+                        { t: 131, cx: 1780, cy: 560, z: 1.6 },
+                        { t: 135.5, cx: 1820, cy: 540, z: 1.7 },
+                        { t: 141, cx: 2350, cy: 560, z: 1.2 },
+                        { t: 147, cx: 2660, cy: 580, z: 1.25 },
+                        { t: 152, cx: 1800, cy: 550, z: 1.45 },
+                        { t: 157, cx: 2350, cy: 512, z: 1 },
+                        { t: 170, cx: 2350, cy: 310, z: 1.45 }
+                    ],
+                    inicioPrevia: 14.4,  // a introdução inglesa tem 19 s: na leitura, entra perto do 1º refrão
+                    fimPrimeiroRefrao: 27.8,
+                    retomada: 27.8,
+                    confete: 147.3
+                }
+            };
+            let grav = GRAVACOES.pt;
+            /* Acerta a gravação com o idioma da página; se mudou, a próxima execução usa outro arquivo e outros slides */
+            function escolherGravacao() {
+                const nova = GRAVACOES[idiomaDaPagina()] || GRAVACOES.pt;
+                if (nova === grav) return;
+                grav = nova;
+                slideImgs = null;
+                retomarEm = null;
+                if (mus) { try { mus.pause(); mus.src = grav.src; } catch (e) {} }
+            }
+            if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+                // Troca de idioma com a canção tocando: para, porque a gravação é outra
+                new MutationObserver(() => {
+                    if ((GRAVACOES[idiomaDaPagina()] || GRAVACOES.pt) === grav) return;
+                    if (musAtiva) pararMusica(true);
+                    escolherGravacao();
+                }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+            }
+            function garantirMusica() {
+                escolherGravacao();
+                if (!mus && typeof Audio !== 'undefined') {
+                    mus = new Audio(grav.src);
+                    mus.preload = 'auto';
+                    mus.onended = () => { retomarEm = null; pararMusica(true); };
+                    musCtrl = criarControleVolume(mus);
+                }
+                return mus;
+            }
+            function tempoMusica() {
+                if (tempoForcado !== null) return tempoForcado;
+                return mus ? (mus.currentTime || 0) : 0;
+            }
+            function garantirSlides() {
+                escolherGravacao();
+                if (slideImgs || typeof Image === 'undefined') return;
+                slideImgs = grav.slides.map((s) => {
+                    const im = new Image();
+                    im.decoding = 'async';
+                    im.onload = () => { if (palco) palco.desenhar(); };
+                    im.src = s.src;
+                    return im;
+                });
+            }
+            function desenharSlideKB(ctx, im, cw, ch, alfa, frac, pan) {
+                if (!im || !im.complete || !im.naturalWidth || alfa <= 0.002) return;
+                const iw = im.naturalWidth, ih = im.naturalHeight;
+                const red = reduzido();
+                const zoom = red ? 1 : (1 + 0.08 * limitar(frac, 0, 1));
+                const esc = Math.max(cw / iw, ch / ih) * zoom;
+                const dw = iw * esc, dh = ih * esc;
+                const ox = red ? 0 : (pan[0] * (frac - 0.5) * cw);
+                const oy = red ? 0 : (pan[1] * (frac - 0.5) * ch);
+                ctx.save();
+                ctx.globalAlpha = alfa;
+                ctx.drawImage(im, (cw - dw) * 0.5 + ox, (ch - dh) * 0.5 + oy, dw, dh);
+                ctx.restore();
+            }
+            function atualizarVerso(t) {
+                if (typeof document === 'undefined') return;
+                const pill = document.getElementById('rh6-verso-15');
+                if (!pill) return;
+                if (!musAtiva) {
+                    pill.classList.remove('visivel');
+                    pill.textContent = '';
+                    return;
+                }
+                const v = grav.versos.find((x) => t >= x[0] && t < x[1]);
+                if (v) {
+                    if (pill.textContent !== v[2]) pill.textContent = v[2];
+                    pill.classList.add('visivel');
+                } else {
+                    pill.classList.remove('visivel');
+                }
+            }
+            function atualizarBtnMusica(tocando) {
+                if (typeof document === 'undefined') return;
+                const btn = document.getElementById('rh6-btn-p15-musica');
+                if (!btn) return;
+                btn.classList.toggle('tocando', tocando);
+                if (btn.setAttribute) btn.setAttribute('aria-pressed', String(tocando));
+                rotular(btn, tocando ? '⏸️ Pausar: Quem Divide, Multiplica' : '🎵 Ouvir e dançar: Quem Divide, Multiplica');
+            }
+            function pararMusica(resetar = true) {
+                if (cancelarEspera) cancelarEspera();
+                musAtiva = false;
+                emPrevRefrao = false;
+                tempoForcado = null;
+                if (musCtrl) musCtrl.cancelar();
+                if (mus) {
+                    try { mus.pause(); if (resetar) { mus.currentTime = 0; retomarEm = null; } } catch (e) {}
+                }
+                atualizarBtnMusica(false);
+                atualizarVerso(0);
+                if (palco) palco.desenhar();
+            }
+            function alternarMusica() {
+                if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
+                if (musAtiva && mus && !mus.paused) {
+                    pararMusica(false);
+                    return;
+                }
+                try { if (typeof stopReadingPage === 'function') stopReadingPage(); } catch (e) {}
+                pararAudios();
+                if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
+                garantirSlides();
+                garantirMusica();
+                tempoForcado = null;
+                emPrevRefrao = false;
+                musAtiva = true;
+                if (musCtrl) musCtrl.definir(0.9);
+                atualizarBtnMusica(true);
+                definirLegenda(15, '🎶 Quem Divide, Multiplica! A Canção da Grande Festa');
+                const p = mus.play();
+                if (palco) palco.desenhar();
+                if (p && typeof p.catch === 'function') {
+                    p.catch(() => { pararMusica(false); });
+                }
+            }
+            function aoIniciarLeitura() {
+                pararMusica(true);
+                retomarEm = null;
+                garantirSlides();
+                garantirMusica();
+                destravarAudioNoGesto(mus, musCtrl);
+            }
+            async function entreParagrafos(p, { cancelado } = {}) {
+                if (p !== 1 || typeof Audio === 'undefined') return;
+                const isCancel = () => (cancelado && cancelado()) || !paginaVisivel(15) || !emPrevRefrao;
+                pararAudios();
+                if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
+                garantirSlides();
+                garantirMusica();
+                if (!mus) return;
+                tempoForcado = null;
+                emPrevRefrao = true;
+                musAtiva = true;
+                atualizarBtnMusica(true);
+                definirLegenda(15, '🎶 Quem Divide, Multiplica!');
+                try { mus.currentTime = grav.inicioPrevia; } catch (e) {}
+                musCtrl.definir(0);
+                const playP = mus.play();
+                if (palco) palco.desenhar();
+                if (playP && typeof playP.catch === 'function') {
+                    try { await playP; } catch (e) { pararMusica(true); return; }
+                }
+                if (isCancel()) { pararMusica(true); return; }
+                musCtrl.rampa(0.9, 0.9);
+                // Acompanha até o fim do 1º refrão ("e ninguém fica pra trás!" = 23.0s)
+                await new Promise((res) => {
+                    const iv = setInterval(() => {
+                        if (isCancel() || !mus || mus.ended || mus.currentTime >= grav.fimPrimeiroRefrao) {
+                            clearInterval(iv);
+                            cancelarEspera = null;
+                            res();
+                        }
+                    }, 50);
+                    cancelarEspera = () => { clearInterval(iv); cancelarEspera = null; res(); };
+                });
+                if (isCancel()) return;
+                await musCtrl.rampa(0, 0.85);
+                if (isCancel()) return;
+                try { mus.pause(); } catch (e) {}
+                retomarEm = grav.retomada;
+                emPrevRefrao = false;
+                musAtiva = false;
+                atualizarBtnMusica(false);
+                atualizarVerso(0);
+                definirLegenda(15, '🎶 Quando Nenhum Muro Fica Fechado!');
+                if (palco) palco.desenhar();
+            }
+            function aoTerminarLeitura() {
+                if (typeof Audio === 'undefined' || !paginaVisivel(15)) return;
+                pararAudios();
+                if (typeof P14 !== 'undefined' && P14 && P14.pararMusica) P14.pararMusica(true);
+                garantirSlides();
+                garantirMusica();
+                if (!mus) return;
+                const ponto = retomarEm !== null ? retomarEm : 0;
+                retomarEm = null;
+                tempoForcado = null;
+                emPrevRefrao = false;
+                musAtiva = true;
+                atualizarBtnMusica(true);
+                definirLegenda(15, '🎶 Quem Divide, Multiplica! A Canção da Grande Festa');
+                try { mus.currentTime = ponto; } catch (e) {}
+                musCtrl.definir(0);
+                const playP = mus.play();
+                if (palco) palco.desenhar();
+                if (playP && typeof playP.catch === 'function') {
+                    playP.then(() => { if (musAtiva) musCtrl.rampa(0.9, 0.85); }).catch(() => { pararMusica(false); });
+                } else {
+                    musCtrl.rampa(0.9, 0.85);
+                }
+            }
+            function aoPararLeitura() {
+                if (cancelarEspera) cancelarEspera();
+                if (emPrevRefrao && mus && !mus.paused) {
+                    emPrevRefrao = false;
+                    musAtiva = false;
+                    atualizarBtnMusica(false);
+                    atualizarVerso(0);
+                    if (palco) palco.desenhar();
+                    const mRef = mus;
+                    musCtrl.rampa(0, 0.35).then(() => {
+                        if (!musAtiva && mRef) { try { mRef.pause(); } catch (e) {} }
+                    });
+                }
+            }
+            function definirTempoMusica(t) {
+                garantirSlides();
+                musAtiva = true;
+                tempoForcado = t;
+                atualizarBtnMusica(true);
+                atualizarVerso(t);
+                if (palco) palco.desenhar();
+            }
+            const palco = criarPalcoPano({
+                pag: 15,
+                inicio: { cx: 2350, cy: 520, z: 1 },
+                panos: { pano: 'p15-pano.webp' },
+                quadros: {
+                    ciranda: ['camadas/p15-ciranda-q1.webp', 'camadas/p15-ciranda-q2.webp', 'camadas/p15-ciranda-q3.webp', 'camadas/p15-ciranda-q2.webp'],
+                    sanfoneiro: ['camadas/p14-sanfoneiro-q1.webp', 'camadas/p14-sanfoneiro-q2.webp'],
+                    forro1: ['camadas/p14-forro-par1-q1.webp', 'camadas/p14-forro-par1-q2.webp'],
+                    forro2: ['camadas/p14-forro-par2-q1.webp']
+                },
+                reserva: 'p15-real.webp',
+                vivo: true,
+                legendaInicial: '🎶 Quando Nenhum Muro Fica Fechado!',
+                caixas: () => {
+                    if (musAtiva && !emPrevRefrao) {
+                        const tm = tempoMusica();
+                        if (grav.slides.some((s) => tm >= s.ini && tm < s.fim)) return [null, null, null];
+                    }
+                    return CAIXAS;
+                },
+                passos: {
+                    palmas: { som: 'p15-festa-ciranda', legenda: '🎶 O Povo Inteiro Canta Junto', ocupado: 8.2,
+                        trilha: [{ t: 2.5, cx: 1120, cy: 460, z: 1.55 }, { t: 4.8, cx: 1120, cy: 460, z: 1.55 }, { t: 7.8, cx: 2350, cy: 540, z: 1.15 }] },
+                    pendurou: { legenda: '🎺 A Corneta Fica no Portão Aberto', ocupado: 10.8,
+                        trilha: [{ t: 2.8, cx: 520, cy: 560, z: 1.55 }, { t: 4.8, cx: 520, cy: 560, z: 1.55 }, { t: 7.5, cx: 2780, cy: 500, z: 1.55 }, { t: 10.5, cx: 2660, cy: 700, z: 1.35 }] },
+                    misturada: { som: 'p5-aplausos-povo', legenda: '👑 A Rainha Dança Misturada ao Povo', ocupado: 8.2,
+                        trilha: [{ t: 2.8, cx: 1740, cy: 580, z: 1.6 }, { t: 4.8, cx: 1820, cy: 540, z: 1.85 }, { t: 7.8, cx: 2350, cy: 560, z: 1.25 }] },
+                    subiu: { legenda: '☁️ A Canção Subiu Até as Nuvens!', ocupado: 7.2,
+                        trilha: [{ t: 2.8, cx: 2350, cy: 512, z: 1 }, { t: 6.8, cx: 2350, cy: 320, z: 1.45 }] }
+                },
+                cena: (ctx, v, st) => {
+                    const t = reduzido() ? 0 : st.relogio;
+                    const cw = ctx.canvas.width, ch = ctx.canvas.height;
+                    const tm = musAtiva ? tempoMusica() : 0;
+                    if (musAtiva) atualizarVerso(tm);
+                    const vUso = musAtiva ? vistaDaCamera(cameraNoTempo(grav.trilha, tm), cw, ch) : v;
+                    desenharPanoVista(ctx, st.panos.pano, vUso, 1);
+                    // Sanfoneiro no palco tocando forró (no lugar deixado por Robin, entre o tambor e Cauã)
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.sanfoneiro, t, 3.6), vUso, 955, 616 - Math.abs(Math.sin(t * 3.6)) * 3, 295);
+                    // Pares felizes dançando forró dois a dois em frente ao portão e perto do palco (sem tampar Robin/Mariana)
+                    const f2x = 985 + Math.sin(t * 2.4 + 1.4) * 24;
+                    const f2y = 915 - Math.abs(Math.sin(t * 4.8 + 1.4)) * 9;
+                    const f2Esp = Math.cos(t * 1.2 + 0.7) < 0;
+                    desenharSprite(ctx, st.quadros.forro2[0], vUso, f2x, f2y, 325, 1, f2Esp);
+                    const f1x = 700 + Math.sin(t * 2.6) * 24;
+                    const f1y = 965 - Math.abs(Math.sin(t * 5.2)) * 10;
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.forro1, t, 3.6), vUso, f1x, f1y, 345);
+                    desenharSprite(ctx, quadroDoCiclo(st.quadros.ciranda, t, 4), vUso, 2470, 985, 580);
+                    const mostrarConfete = !reduzido() && (musAtiva ? tm >= grav.confete : st.marcas.subiu !== undefined);
+                    if (mostrarConfete) {
+                        const s = vUso.s, ts = musAtiva ? (tm - grav.confete) : (st.relogio - st.marcas.subiu);
+                        confete.forEach((c) => {
+                            const u = ((ts * 0.12 + c.fase) % 1);
+                            const x = c.x + Math.sin(ts * 1.7 + c.fase * 20) * 30, y = 80 + u * 700;
+                            ctx.save();
+                            ctx.globalAlpha = Math.min(1, Math.max(0, ts) / 1.5) * 0.9;
+                            ctx.fillStyle = c.cor;
+                            ctx.translate((x - vUso.sx) * s, (y - vUso.sy) * s);
+                            ctx.rotate(ts * 3 + c.fase * 6);
+                            ctx.fillRect(-7 * s, -4 * s, 14 * s, 8 * s);
+                            ctx.restore();
+                        });
+                    }
+                    if (musAtiva && !emPrevRefrao && slideImgs) {
+                        const XF = 0.6;
+                        const slides = grav.slides;
+                        const idx = slides.findIndex((s) => tm >= s.ini && tm < s.fim);
+                        if (idx >= 0) {
+                            const cur = slides[idx];
+                            const prev = idx > 0 ? slides[idx - 1] : null;
+                            const next = idx < slides.length - 1 ? slides[idx + 1] : null;
+                            const consecPrev = !!(prev && Math.abs(prev.fim - cur.ini) < 0.05);
+                            const consecNext = !!(next && Math.abs(next.ini - cur.fim) < 0.05);
+                            const alfaIn = limitar((tm - cur.ini) / XF, 0, 1);
+                            const alfaOut = consecNext ? 1 : limitar((cur.fim - tm) / XF, 0, 1);
+                            const frac = limitar((tm - cur.ini) / Math.max(0.1, cur.fim - cur.ini), 0, 1);
+                            if (consecPrev && alfaIn < 1) {
+                                desenharSlideKB(ctx, slideImgs[idx - 1], cw, ch, 1, 1, prev.pan);
+                                desenharSlideKB(ctx, slideImgs[idx], cw, ch, alfaIn, frac, cur.pan);
+                            } else {
+                                desenharSlideKB(ctx, slideImgs[idx], cw, ch, Math.min(alfaIn, alfaOut), frac, cur.pan);
+                            }
+                        }
+                    }
+                }
+            });
+            const todos = ['palmas', 'pendurou', 'misturada', 'subiu'];
+            return {
+                html: palco.html,
+                extraAbaixo: () => `<div class="rh6-barra-acao"><button type="button" id="rh6-btn-p15-musica" class="rh6-btn-acao" data-rh6-acao="p15-musica" aria-pressed="false">🎵 Ouvir e dançar: Quem Divide, Multiplica</button><button type="button" id="rh6-btn-p15" class="rh6-btn-acao" data-rh6-acao="p15-alternar">💃 Passear pela festa</button><div id="rh6-verso-15" class="rh6-verso-pill" aria-live="polite"></div></div>`,
+                alternar: () => { if (musAtiva) pararMusica(true); palco.passear(todos); },
+                alternarMusica,
+                pararMusica,
+                definirTempoMusica,
+                aoIniciarLeitura,
+                entreParagrafos,
+                aoTerminarLeitura,
+                aoPararLeitura,
+                acao: (api, ctx) => { if (musAtiva) pararMusica(true); palco.acao(api, ctx); },
+                reiniciar: () => { pararMusica(true); palco.reiniciar(); },
+                conectar: () => {
+                    palco.conectar();
+                    if (typeof document === 'undefined' || obsMus) return;
+                    const sec = document.getElementById('page-15');
+                    if (!sec || typeof MutationObserver === 'undefined') return;
+                    obsMus = true;
+                    new MutationObserver(() => {
+                        if (!paginaVisivel(15) && musAtiva) pararMusica(true);
+                    }).observe(sec, { attributes: true, attributeFilter: ['class'] });
+                }
+            };
+        })();
+
+        if (typeof document !== 'undefined') {
+            document.addEventListener('DOMContentLoaded', () => {
+                setTimeout(() => { P1.conectar(); P4.conectar(); P5.conectar(); P11.conectar(); P12.conectar(); P14.conectar(); P15.conectar(); }, 0);
+            });
+            document.addEventListener('click', (ev) => {
+                const btn = ev.target.closest && ev.target.closest('[data-rh6-acao]');
+                if (!btn) return;
+                ev.stopPropagation();
+                const a = btn.dataset.rh6Acao;
+                if (a === 'p5-avancar') P5.avancar();
+                else if (a === 'p4-passear') P4.passear();
+                else if (a === 'p7-alternar') P7.alternar();
+                else if (a === 'p8-leonor') P8.ir('real', {});
+                else if (a === 'p8-queixo') P8.ir('queixo', {});
+                else if (a === 'p9-alternar') P9.alternar();
+                else if (a === 'p11-alternar') P11.alternar();
+                else if (a === 'p12-alternar') P12.alternar();
+                else if (a === 'p14-alternar') P14.alternar();
+                else if (a === 'p14-musica') P14.alternarMusica();
+                else if (a === 'p15-alternar') P15.alternar();
+                else if (a === 'p15-musica') P15.alternarMusica();
+            });
+            document.addEventListener('visibilitychange', () => {
+                if (document.visibilityState === 'hidden') {
+                    pararAudios();
+                    P14.pararMusica(false);
+                    P15.pararMusica(false);
+                }
+            });
+        }
+
+        function aoReiniciar(pag) {
+            pararAudios();
+            if (pag === 1) {
+                clearTimeout(timerP1);
+                const dz = typeof document !== 'undefined' && document.getElementById('drop-zone-1');
+                if (dz) dz.classList.remove('ativo');
+                P1.reiniciar();
+            }
+            else if (pag === 3) P3.reiniciar();
+            else if (pag === 4) P4.reiniciar();
+            else if (pag === 5) P5.reiniciar();
+            else if (pag === 6) P6.reiniciar();
+            else if (pag === 7) P7.reiniciar();
+            else if (pag === 8) P8.reiniciar();
+            else if (pag === 9) P9.reiniciar();
+            else if (pag === 10) P10.reiniciar();
+            else if (pag === 11) P11.reiniciar();
+            else if (pag === 12) P12.reiniciar();
+            else if (pag === 13) P13.reiniciar();
+            else if (pag === 14) P14.reiniciar();
+            else if (pag === 15) P15.reiniciar();
+        }
+
+        return {
+            tocarEfeito, pararAudios, acaoP1Passos,
+            P1, P3, P4, P5, P6, P7, P8, P9, P10, P11, P12, P13, P14, P15,
+            aoReiniciar
+        };
+    })();
+
+    window.LIVRO = {
+        obra: 'Robin Hood',
+        autor: 'Howard Pyle e lendas tradicionais',
+        parte: 6,
+        totalPartes: 6,
+        imagens: './imagens/parte-6/',
+        fim: {
+            mensagem: '🏹 E assim o Bando Verde, a Rainha Leonor e todas as aldeias escreveram um novo combinado de justiça, cuidado e liberdade em Nortigão! Obrigado por acompanhar toda a jornada de Robin Hood, da Floresta de Xervedo até a Casa do Povo!',
+            proxima: '../index.html',
+            proximaRotulo: 'Voltar para a estante'
+        },
+        paginas: [
+            {
+                capa: true,
+                titulo: 'Parte 6: O Hóspede Encapuzado e as Novas Leis',
+                texto: `Nesta parte, o sol desponta na colina de Nortigão, e o {{PORTÃO|POR • TÃO|🚪}} de ferro do palácio continua fechado. Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas. Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias. O dia da {{VERDADE|VER • DA • DE|✨}} chegou!
+
+                    Bem cedinho, um visitante misterioso de capa simples e {{CAPUZ|CA • PUZ|🧥}} escapa pelos fundos do palácio. Ninguém faz ideia de quem anda escondido ali debaixo! Primeiro, ele bate numa cela cheia de música. Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho.
+
+                    Logo as provas chegam à mesa, e o reino inteiro escreve junto um novo combinado de leis mais justas. Será que esse portão finalmente vai se abrir para uma grande festa?`,
+                cena: {
+                    real: 'p0-real.webp',
+                    emoji: '🧥',
+                    alt: 'Ao amanhecer na colina de Nortigão, a multidão plural com lanternas e panos verdes canta diante do portão do palácio enquanto uma figura misteriosa de capa simples e capuz desce pelos fundos',
+                    legendaReal: '🧥 O Hóspede Encapuzado e as Novas Leis',
+                    hotspots: [
+                        { x: 64, y: 29, w: 16, h: 49, palavra: 'PORTÃO', emoji: '🚪' },
+                        { x: 19, y: 21, w: 14, h: 20, palavra: 'VERDADE', emoji: '✨' },
+                        { x: 12, y: 63, w: 10, h: 30, palavra: 'CAPUZ', emoji: '🧥' }
+                    ]
+                }
+            },
+            {
+                capitulo: '🛡️ Capítulo 72 • Lanças de Pé',
+                corCapitulo: 'text-emerald-700',
+                titulo: 'Ninguém Se Mexe Diante da Canção',
+                texto: `O sol dourava a colina, e o canto das aldeias subia pelos muros. Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado. O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a {{MULTIDÃO|MUL • TI • DÃO|👥}}. Ninguém se mexeu! Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as {{LANÇAS|LAN • ÇAS|🛡️}} continuaram de pé, apontadas para o céu.
+
+                    Bufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa! Entrou no salão esbaforido. O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete. — Majestade, é uma {{REVOLTA|RE • VOL • TA|📢}}! — gritou, apontando para a janela. — Mande prender todo mundo agora mesmo!
+
+                    A Rainha Leonor deu um passo à frente e o cortou, serena: — Não é revolta, Xerife. É gente querendo ser ouvida. Olhe lá fora: ninguém está derrubando portão nem procurando briga.
+
+                    O Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito. O rei olhou para fora. Olhou para o Xerife suando frio e olhou para a Rainha. E ficou calado, pensando de verdade, tão quieto que nem lembrou do bolinho de mel no tapete.`,
+                cena: {
+                    real: 'p1-real.webp',
+                    emoji: '🛡️',
+                    alt: 'No salão do palácio com janela aberta para a colina cheia de gente cantando, a Rainha Leonor interrompe o Xerife agitado enquanto o Rei Ricardo observa pensativo ao lado de um bolinho de mel caído no tapete',
+                    legendaReal: '🛡️ As Lanças Ficam de Pé Diante do Povo',
+                    precarregar: ['p1-pano.webp', 'p1-amanhecer.webp'],
+                    extra: RH6.P1.html(),
+                    hotspots: [
+                        { x: 21, y: 49, w: 12, h: 16, palavra: 'MULTIDÃO', emoji: '👥' },
+                        { x: 44, y: 18, w: 11, h: 26, palavra: 'LANÇAS', emoji: '🛡️' },
+                        { x: 35, y: 31, w: 12, h: 48, palavra: 'REVOLTA', emoji: '📢' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'tum' }, acao: 'rh6P1', passo: 'tum', tocavel: 'tum, tum, tum' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(1)
+                }
+            },
+            {
+                capitulo: '🧥 Capítulo 73 • O Plano da Rainha',
+                corCapitulo: 'text-purple-700',
+                titulo: 'Sem Coroa e Sem Xerife',
+                texto: `A Rainha Leonor mandou o Xerife esperar no corredor. A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a {{CONFISSÃO|CON • FIS • SÃO|🗣️}} do próprio mordomo do Xerife. O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!
+
+                    O Rei Ricardo arregalou os olhos: — O meu próprio Xerife fez uma coisa dessas?! A Rainha segurou as mãos dele com carinho: — Não precisa acreditar só em mim, Ricardo. Desça lá fora e veja tudo com os próprios olhos, sem {{COROA|CO • RO • A|👑}} e sem Xerife!
+
+                    A um sinal da Rainha, Tonho chegou da lavanderia com uma capa simples de viagem e um {{CAPUZ|CA • PUZ|🧥}} bem fundo. O rei nunca tinha vestido um pano tão grosso! Largou o veludo fofo e ficou todo desajeitado, com o capuz caindo sobre o nariz.
+
+                    Enquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão. E barrou o Xerife com o sorriso mais calmo do mundo: — O rei está descansando, Xerife. Não incomode! E o Xerife ficou ali no corredor, vigiando a porta de um rei que nem estava mais lá.`,
+                cena: {
+                    real: 'p2-real.webp',
+                    emoji: '🧥',
+                    alt: 'No salão do palácio, o Rei Ricardo veste uma capa simples com capuz grande trazida por Tonho enquanto a Rainha Leonor segura a porta entreaberta barrando o Xerife no corredor',
+                    legendaReal: '🧥 Sem Coroa e Sem Xerife',
+                    hotspots: [
+                        { x: 61, y: 31, w: 18, h: 54, palavra: 'CONFISSÃO', emoji: '🗣️' },
+                        { x: 14, y: 65, w: 10, h: 14, palavra: 'COROA', emoji: '👑' },
+                        { x: 32, y: 31, w: 16, h: 52, palavra: 'CAPUZ', emoji: '🧥' }
+                    ]
+                }
+            },
+            {
+                capitulo: '🍞 Capítulo 74 • O Hóspede da Cela',
+                corCapitulo: 'text-amber-700',
+                titulo: 'Pão Dividido e Versos na Gaita',
+                comandoAtividade: 'Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.',
+                texto: `Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto. Antes de subir ao portão, ele quis ver os prisioneiros de perto. Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião e levou o dedo aos lábios: psiu! O carcereiro arregalou os olhos e girou a chave de latão, tlim, tlim. Para os presos, anunciou apenas que um {{VISITANTE|VI • SI • TAN • TE|🧥}} queria conversar.
+
+                    Mesmo presos na cela de pedra, os sete amigos e Seu Juca receberam o desconhecido como {{HÓSPEDE|HÓS • PE • DE|🍞}} de honra! Partiram o pão fresco e serviram água fria na caneca. Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.
+
+                    Seu Juca puxou a {{GAITA|GAI • TA|🎶}} prateada, e Cauã, só na voz, improvisou versinhos de boas-vindas enquanto o bando batia palmas no ritmo. Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?
+
+                    Robin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens. — E vocês têm como provar tudo isso? — perguntou o visitante. Robin sorriu: — Quem tem as provas é Mariana. Ela está lá fora, esperando o rei ouvir. Debaixo do capuz, alguém engoliu em seco.`,
+                cena: {
+                    real: 'p3-real.webp',
+                    emoji: '🍞',
+                    alt: 'Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores',
+                    legendaReal: '🍞 Um Visitante Misterioso Chega à Cela',
+                    precarregar: ['p3-stage-1.webp', 'p3-stage-2.webp', 'p3-stage-3.webp'],
+                    hotspots: [
+                        { x: 73, y: 38, w: 13, h: 50, palavra: 'VISITANTE', emoji: '🧥' },
+                        { x: 50, y: 47, w: 16, h: 36, palavra: 'HÓSPEDE', emoji: '🍞' },
+                        { x: 37, y: 46, w: 11, h: 34, palavra: 'GAITA', emoji: '🎶' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'tlim' }, acao: 'rh6P3', som: 'p3-chave-grade', tocavel: 'tlim, tlim' },
+                        { em: { paragrafo: 2, palavra: 'receberam' }, acao: 'rh6P3', etapa: 1, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'gaita' }, acao: 'rh6P3', etapa: 2, som: 'p3-gaita-acorde', tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'contou tudo' }, acao: 'rh6P3', etapa: 3, tocavel: 'contou tudo' }
+                    ],
+                    narracaoEtapas: [
+                        { paragrafo: 2, palavra: 'receberam' },
+                        { paragrafo: 3, palavra: 'gaita' },
+                        { paragrafo: 4, palavra: 'contou tudo' }
+                    ],
+                    realCena: RH6.P3.realCena,
+                    aoTerminarLeitura: RH6.P3.aoTerminarLeitura,
+                    aoReiniciar: () => RH6.aoReiniciar(3),
+                    cartoes: {
+                        tipo: 'escolha',
+                        rotulo: '🎵 Versinhos de boas-vindas na cela:',
+                        itens: [
+                            {
+                                id: 'cantinho', emoji: '🪑', rima: 'INHO',
+                                frase: 'Quem chega ao nosso CANTINHO / nunca mais fica ___!',
+                                pista: 'Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?',
+                                fala: 'Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!',
+                                opcoes: [
+                                    { texto: 'TRISTE', dica: 'Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!' },
+                                    { texto: 'SOZINHO', certa: true },
+                                    { texto: 'CALADO', dica: 'Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!' }
+                                ]
+                            },
+                            {
+                                id: 'verdade', emoji: '🎶', rima: 'ADE',
+                                frase: 'Aqui só se diz VERDADE / e se ganha uma ___!',
+                                pista: 'Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?',
+                                fala: 'Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!',
+                                opcoes: [
+                                    { texto: 'COMIDA', dica: 'Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!' },
+                                    { texto: 'ALEGRIA', dica: 'Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!' },
+                                    { texto: 'AMIZADE', certa: true }
+                                ]
+                            },
+                            {
+                                id: 'visitante', emoji: '🏹', rima: 'ANTE',
+                                frase: 'Escute bem, VISITANTE: / nossa história é ___!',
+                                pista: 'O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?',
+                                fala: 'Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!',
+                                opcoes: [
+                                    { texto: 'IMPORTANTE', certa: true },
+                                    { texto: 'BONITA', dica: 'Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!' },
+                                    { texto: 'VERDADEIRA', dica: 'Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!' }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                capitulo: '🥾 Capítulo 75 • Subindo com o Povo',
+                corCapitulo: 'text-emerald-700',
+                titulo: 'Pedrinhas na Bota e Pão Quentinho',
+                texto: `O visitante encapuzado começou a subir a {{COLINA|CO • LI • NA|⛰️}} bem atrás da multidão. Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem. As pedrinhas da {{ESTRADA|ES • TRA • DA|🛤️}} apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!
+
+                    Perto dali, Dona Nina descia com um cesto de pão para quem chegava cansado. De xale nos ombros e trança grisalha, ela reparou no passo arrastado dele. Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um {{PANO|PA • NO|💚}} verde para amarrar no braço. O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.
+
+                    Subindo no meio das famílias, o rei escutou de verdade. Um feirante contou que o imposto dobrado esvaziava a mesa de casa. Uma vizinha da Vila do Moinho lembrou do moleiro preso por uma farinha escondida que nem existia. Ninguém gritava. Cada um só contava, com calma, o que vivia todo dia.
+
+                    Suado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina. Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora.`,
+                cena: {
+                    real: 'p4-real.webp',
+                    emoji: '🥾',
+                    alt: 'Na estrada de pedra subindo a colina de Nortigão no meio das famílias das aldeias, Dona Nina entrega pão quentinho e um pano verde ao visitante encapuzado que caminha com expressão cansada e atenta',
+                    legendaReal: '🥾 Pão Quentinho e Pano Verde na Subida da Colina',
+                    precarregar: ['p4-pano.webp'],
+                    extra: RH6.P4.html(),
+                    extraAbaixo: RH6.P4.extraAbaixo(),
+                    hotspots: [
+                        { x: 54, y: 5, w: 40, h: 28, palavra: 'COLINA', emoji: '⛰️' },
+                        { x: 6, y: 41, w: 24, h: 32, palavra: 'ESTRADA', emoji: '🛤️' },
+                        { x: 47, y: 46, w: 14, h: 28, palavra: 'PANO', emoji: '💚' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'ai' }, acao: 'rh6P4', passo: 'ai', tocavel: 'ai, ai' },
+                        { em: { paragrafo: 2, palavra: 'quentinho' }, acao: 'rh6P4', passo: 'quentinho', tocavel: 'pão quentinho' },
+                        { em: { paragrafo: 3, palavra: 'escutou' }, acao: 'rh6P4', passo: 'escutou', tocavel: 'escutou de verdade' },
+                        { em: { paragrafo: 4, palavra: 'chegou' }, acao: 'rh6P4', passo: 'chegou', tocavel: 'chegou enfim' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(4)
+                }
+            },
+            {
+                capitulo: '👑 Capítulo 76 • O Capuz Cai',
+                corCapitulo: 'text-amber-700',
+                titulo: 'O Portão Se Abre por Dentro',
+                texto: `Do alto do {{MURO|MU • RO|🧱}}, o Xerife apareceu todo estufado e berrou: — Guardas, parem de olhar para o céu! Prendam todos eles agora! Os guardas continuaram imóveis, de lanças de pé. E ninguém na multidão recuou nem meio passo.
+
+                    Então o homem de capa simples e pano verde no braço abriu caminho até a frente. Subiu no caixote do pregoeiro e puxou o capuz para trás. A colina inteira caiu num {{SILÊNCIO|SI • LÊN • CIO|🤫}} de prender a respiração: era o Rei Ricardo! Lá em cima, o Xerife quase escorregou do muro de susto! E lá atrás, Dona Nina tapou a boca com as duas mãos: tinha dado pão e pano verde para o rei!
+
+                    Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora! Os dois lados do portão de ferro giraram por dentro, bem devagar: rreeec! E o rei mandou soltar o Bando Verde e Seu Juca.
+
+                    Bastião voou até a grade, e a chave de latão cantou, tlim, tlim! Os sete amigos e Seu Juca subiram a colina num pulo. Mariana correu ao encontro deles num {{ABRAÇO|A • BRA • ÇO|🫂}} apertado, de olhos brilhando e a bolsinha das provas firme na mão.`,
+                cena: {
+                    real: 'p5-real.webp',
+                    emoji: '👑',
+                    alt: 'Diante do portão de ferro do palácio se abrindo por dentro, o Rei Ricardo de pano verde no braço baixa o capuz sobre o caixote do pregoeiro enquanto o Xerife leva um susto no muro e Mariana abraça o bando que sobe da cadeia',
+                    legendaReal: '🧱 Portão Fechado: O Encapuzado Sobe no Caixote',
+                    precarregar: ['p5-pano-antes.webp', 'p5-pano-capuz.webp', 'p5-pano.webp'],
+                    extra: RH6.P5.html(),
+                    extraAbaixo: RH6.P5.extraAbaixo(),
+                    hotspots: [
+                        { x: 28, y: 6, w: 15, h: 24, palavra: 'MURO', emoji: '🧱' },
+                        { x: 24, y: 31, w: 15, h: 52, palavra: 'SILÊNCIO', emoji: '🤫' },
+                        { x: 56, y: 48, w: 17, h: 42, palavra: 'ABRAÇO', emoji: '🫂' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'puxou' }, acao: 'rh6P5', passo: 'puxou', tocavel: 'puxou o capuz' },
+                        { em: { paragrafo: 3, palavra: 'rreeec' }, acao: 'rh6P5', passo: 'rreeec', tocavel: 'rreeec' },
+                        { em: { paragrafo: 4, palavra: 'tlim' }, acao: 'rh6P5', passo: 'tlim', tocavel: 'tlim, tlim' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(5)
+                }
+            },
+            {
+                capitulo: '⚖️ Capítulo 77 • As Provas na Mesa',
+                corCapitulo: 'text-purple-700',
+                titulo: 'Quando os Papéis Falam Mais Alto',
+                comandoAtividade: 'Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.',
+                texto: `O grande salão abriu as portas para o povo entrar. O rei pôs de volta a coroa, mas deixou o pano verde no braço. E pediu à Rainha Leonor que conduzisse o {{JULGAMENTO|JUL • GA • MEN • TO|⚖️}}. A Rainha bateu de leve com a mão na {{MESA|ME • SA|🪵}} e avisou: — Canção bonita não é prova. O que vocês têm para mostrar aqui?
+
+                    Lady Mariana deu um passo à frente e abriu a bolsinha de couro. Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira. Bem no pé da folha, o selo roxo cheio de tinta e a assinatura do Xerife provavam que os documentos eram reais!
+
+                    Depois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou! A própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira. Logo atrás vieram as {{TESTEMUNHAS|TES • TE • MU • NHAS|🗣️}}: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.
+
+                    Diante do salão lotado, a mentira do Xerife se desmanchou feito pão molhado. A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer. Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!`,
+                cena: {
+                    real: 'p6-real.webp',
+                    emoji: '⚖️',
+                    alt: 'No grande salão aberto do palácio, a Rainha Leonor preside o julgamento à mesa diante da multidão plural enquanto Lady Mariana abre a bolsinha de couro e o Xerife tenta parecer calmo em sua cadeira',
+                    legendaReal: '⚖️ A Rainha Leonor Conduz o Julgamento',
+                    precarregar: ['p6-stage-1.webp', 'p6-stage-2.webp', 'p6-stage-3.webp'],
+                    hotspots: [
+                        { x: 42, y: 36, w: 14, h: 25, palavra: 'JULGAMENTO', emoji: '⚖️' },
+                        { x: 39, y: 61, w: 30, h: 15, palavra: 'MESA', emoji: '🪵' },
+                        { x: 2, y: 45, w: 19, h: 38, palavra: 'TESTEMUNHAS', emoji: '🗣️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'selo roxo' }, acao: 'rh6P6', etapa: 1, som: 'p6-carimbo-papel', tocavel: 'selo roxo' },
+                        { em: { paragrafo: 3, palavra: 'testemunhas' }, acao: 'rh6P6', etapa: 2, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'estava vazia' }, acao: 'rh6P6', etapa: 3, som: 'p6-cadeira-fuga', tocavel: 'estava vazia' }
+                    ],
+                    narracaoEtapas: [
+                        { paragrafo: 2, palavra: 'selo roxo' },
+                        { paragrafo: 3, palavra: 'testemunhas' },
+                        { paragrafo: 4, palavra: 'estava vazia' }
+                    ],
+                    realCena: RH6.P6.realCena,
+                    aoTerminarLeitura: RH6.P6.aoTerminarLeitura,
+                    aoReiniciar: () => RH6.aoReiniciar(6),
+                    cartoes: {
+                        tipo: 'silabas',
+                        rotulo: '📜 Provas na mesa do julgamento:',
+                        itens: [
+                            {
+                                id: 'carimbo', emoji: '🔏', palavra: 'CARIMBO',
+                                silabas: ['CA', 'RIM', 'BO'],
+                                opcoes: ['RIM', 'PO', 'CA', 'BO'],
+                                pista: 'A primeira prova é a carta da barreira com o carimbo roxo de tinta! Monte a palavra: ca... rim... bo... carimbo!',
+                                fala: 'Ca... rim... bo... carimbo! O selo roxo e a assinatura provando que a carta da barreira era real!',
+                                distratoras: [
+                                    { texto: 'PO', dica: 'Com PO fica carimpo! Carimpo não existe! Escute o finalzinho de carimbo: ca... rim... bo! Termina com o som de bola.' }
+                                ],
+                                dicaOrdem: 'Esse pedacinho vem depois! Escute o começo de carimbo: cá!'
+                            },
+                            {
+                                id: 'rascunho', emoji: '📜', palavra: 'RASCUNHO',
+                                silabas: ['RAS', 'CU', 'NHO'],
+                                opcoes: ['NHO', 'RAS', 'GU', 'CU'],
+                                pista: 'Agora a segunda prova da bolsinha de Mariana: o rascunho do cartaz! Monte a palavra: ras... cu... nho... rascunho!',
+                                fala: 'Ras... cu... nho... rascunho! O rascunho do cartaz do torneio, com a letra do Xerife!',
+                                distratoras: [
+                                    { texto: 'GU', dica: 'Com GU fica rasgunho! Rasgunho é palavra de mentirinha! Escute o meio de rascunho: ras... cu... nho! Tem o som de casa.' }
+                                ],
+                                dicaOrdem: 'Esse pedacinho vem depois! Comece pelo primeiro som de rascunho: ras!'
+                            },
+                            {
+                                id: 'recibo', emoji: '🧾', palavra: 'RECIBO',
+                                silabas: ['RE', 'CI', 'BO'],
+                                opcoes: ['CI', 'LE', 'RE', 'BO'],
+                                pista: 'E a última prova, que Mestra Helena trouxe junto com a Flecha de Ouro: o recibo assinado! Monte a palavra: re... ci... bo... recibo!',
+                                fala: 'Re... ci... bo... recibo! Assinado por Mestra Helena, junto com a Flecha de Ouro! E cadê o Xerife?!',
+                                distratoras: [
+                                    { texto: 'LE', dica: 'Com LE fica lecibo! Lecibo não existe! Escute: re... ci... bo, começa com o som forte de rato!' }
+                                ],
+                                dicaOrdem: 'Esse pedacinho vem depois! Escute o começo de recibo: re!'
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                capitulo: '🐴 Capítulo 78 • Cheiro de Cavalo Molhado',
+                corCapitulo: 'text-rose-700',
+                titulo: 'Todo Mundo Tem Direito à Defesa',
+                texto: `De repente, a cortina de veludo tremeu sozinha. E um {{CHEIRO|CHEI • RO|🐴}} forte invadiu o salão: cheiro de cavalo molhado! Os guardas franziram o nariz e logo entenderam. Era a capa roxa do Xerife, a mesma que Tonho e Lu tinham lavado junto com as mantas dos cavalos! Quando puxaram a cortina, lá estava ele, escondido e encolhido. Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando: — Não me tranquem na cadeia, por favor!
+
+                    Metade do salão gritou pedindo prisão. Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio! Todo mundo tem direito à {{DEFESA|DE • FE • SA|🛡️}}, até mesmo o Xerife. Sem ouvir o acusado, não existe justiça de verdade!
+
+                    O Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer? O salão inteiro bufou de revolta. Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!
+
+                    Encostado na parede, o Xerife ainda arriscou outra desculpa: — Então... então eu fiz tudo sem pensar! A Rainha Leonor olhou bem nos olhos dele: — Quem ocupa um {{CARGO|CAR • GO|⚖️}} que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar.`,
+                cena: {
+                    real: 'p7-real.webp',
+                    emoji: '🐴',
+                    alt: 'No salão lotado, o Xerife é descoberto atrás da cortina de veludo com sua capa roxa cheirando a cavalo molhado enquanto a Rainha Leonor ergue a mão pedindo silêncio para garantir o direito de defesa e Clara Escarlate rebate firme',
+                    legendaReal: '🐴 Que Cheiro de Cavalo Molhado Vem da Cortina?!',
+                    precarregar: ['p7-antes.webp'],
+                    extra: RH6.P7.html(),
+                    extraAbaixo: RH6.P7.extraAbaixo(),
+                    hotspots: [
+                        { x: 27, y: 37, w: 15, h: 55, palavra: 'CHEIRO', emoji: '🐴' },
+                        { x: 42, y: 36, w: 14, h: 46, palavra: 'DEFESA', emoji: '🛡️' },
+                        { x: 62, y: 38, w: 16, h: 55, palavra: 'CARGO', emoji: '⚖️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'tremeu' }, acao: 'rh6P7', fase: 'antes', tocavel: 'tremeu sozinha' },
+                        { em: { paragrafo: 1, palavra: 'saiu choramingando' }, acao: 'rh6P7', fase: 'real', tocavel: 'saiu choramingando' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(7)
+                }
+            },
+            {
+                capitulo: '👑 Capítulo 79 • A Assinatura do Rei',
+                corCapitulo: 'text-amber-700',
+                titulo: 'Quem Sabe Ouvir Assume o Comando',
+                texto: `Encurralado, o Xerife ergueu o queixo e apontou o dedo para o Rei, certo de que ia melar o julgamento: — Esperem aí! E o rei?! Tudo o que eu fiz tinha a {{ASSINATURA|AS • SI • NA • TU • RA|✍️}} dele! O salão inteiro prendeu a respiração e olhou para Ricardo.
+
+                    Em vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente. O rosto dele tinha a calma de quem dividiu pão numa cela e subiu a colina com pedrinhas na bota. Tirou a {{COROA|CO • RO • A|👑}} devagar, pousou na mesa ao lado da Flecha de Ouro e falou: — É verdade. Eu governei de olhos fechados entre almofadas, sem enxergar ninguém. Não tenho cabeça para ser rei.
+
+                    Diante de todos, Ricardo renunciou ao {{TRONO|TRO • NO|🏛️}} e propôs que a Rainha Leonor assumisse o comando do reino, porque ela sabia ouvir e tinha coragem para governar com justiça. O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!
+
+                    Já sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: — Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente. E ficou ali, de cabeça erguida, pronto até para ir para a prisão. O queixo do Xerife caiu até o chão!`,
+                cena: {
+                    real: 'p8-real.webp',
+                    emoji: '👑',
+                    alt: 'No salão do palácio, Ricardo sem coroa propõe que a Rainha Leonor assuma o comando do reino diante das famílias que aplaudem e caminha sério para ficar ao lado do Xerife boquiaberto',
+                    legendaReal: '✍️ O Xerife Aponta para a Assinatura do Rei!',
+                    precarregar: ['p8-antes.webp', 'p8-queixo.webp'],
+                    extra: RH6.P8.html(),
+                    extraAbaixo: RH6.P8.extraAbaixo(),
+                    hotspots: [
+                        { x: 70, y: 33, w: 16, h: 60, palavra: 'ASSINATURA', emoji: '✍️' },
+                        { x: 42, y: 36, w: 15, h: 48, palavra: 'COROA', emoji: '👑' },
+                        { x: 54, y: 34, w: 15, h: 58, palavra: 'TRONO', emoji: '🏛️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'apontou' }, acao: 'rh6P8', fase: 'antes', tocavel: 'apontou o dedo' },
+                        { em: { paragrafo: 3, palavra: 'explodiu' }, acao: 'rh6P8', fase: 'real', tocavel: 'explodiu em palmas' },
+                        { em: { paragrafo: 4, palavra: 'caiu' }, acao: 'rh6P8', fase: 'queixo', tocavel: 'caiu até o chão' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(8)
+                }
+            },
+            {
+                capitulo: '🌾 Capítulo 80 • A Farinha Derramada',
+                corCapitulo: 'text-emerald-700',
+                titulo: 'Reparação em Vez de Vingança',
+                texto: `Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo: — Então eu também quero justiça! Esse Robin Hood roubou meu saco de moedas! Guardas, uma cela bem trancada para ele! Dona Rosa do Prado deu um passo à frente e rebateu na hora: — Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas? Já voltou inteiro, com recibo assinado! E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!
+
+                    O Barão bateu o pé, vermelho de raiva: — Estava tudo escrito no papel da lei! Quem não paga no dia perde a terra, e pronto! O povo protestou que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.
+
+                    Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz. Todos calaram para ouvir o filho do moleiro: — Se alguém derruba a {{FARINHA|FA • RI • NHA|🌾}} do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão? Enche a barriga de quem ficou sem pão? Vingança só deixa celas cheias e panelas vazias! Mais importante que punição é a {{REPARAÇÃO|RE • PA • RA • ÇÃO|🤝}}! E completou, olhando para o Barão: — Ninguém queria viver escondido na mata! Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia. Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!
+
+                    O salão ficou em silêncio. Lá no fundo, Mestre Tomé enxugou os olhos, orgulhoso do filho. Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez. E, para ninguém mais precisar fugir para a mata, precisamos de um novo {{COMBINADO|COM • BI • NA • DO|📜}}: regras justas que todos sigam!`,
+                cena: {
+                    real: 'p9-real.webp',
+                    emoji: '🌾',
+                    alt: 'No centro do salão silenciado, Grilo em pé sobre um banco fala com firmeza diante do Barão e da multidão atenta, com Dona Rosa do Prado e Lady Mariana ao seu lado',
+                    legendaReal: '📢 Tumulto no Salão: Barão e Dona Rosa Frente a Frente!',
+                    precarregar: ['p9-antes.webp'],
+                    extra: RH6.P9.html(),
+                    extraAbaixo: RH6.P9.extraAbaixo(),
+                    hotspots: [
+                        { x: 27, y: 36, w: 13, h: 48, palavra: 'FARINHA', emoji: '🌾' },
+                        { x: 40, y: 37, w: 9, h: 49, palavra: 'REPARAÇÃO', emoji: '🤝' },
+                        { x: 49, y: 37, w: 10, h: 50, palavra: 'COMBINADO', emoji: '📜' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'tumulto' }, acao: 'rh6P9', fase: 'antes', tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'subiu' }, acao: 'rh6P9', fase: 'grilo', tocavel: 'subiu num banco' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(9)
+                }
+            },
+            {
+                capitulo: '🌱 Capítulo 81 • Imposto Justo e Terra para Plantar',
+                corCapitulo: 'text-emerald-700',
+                titulo: 'Boa Viagem, Mas a Terra Fica!',
+                comandoAtividade: 'Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.',
+                texto: `Começou então o novo combinado. A Rainha Leonor anunciou a primeira regra do {{IMPOSTO|IM • POS • TO|🪙}} justo: — Quem tem muito contribui mais, quem tem pouco contribui pouquinho! E acabavam ali as suaves prestações do Barão!
+
+                    Então Dona Rosa do Prado deu um passo ao centro e exigiu {{TERRA|TER • RA|🌱}} para quem não tem onde plantar: — O ex-Rei e o Barão guardam campos enormes e parados! Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!
+
+                    A Rainha Leonor concordou na hora. Como reparação pelo mal feito, o ex-Rei e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos. Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o {{ACORDO|A • COR • DO|🤝}}: — É justo, Rainha. As terras são do povo que nelas trabalha!
+
+                    O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino! Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão. Mas a terra fica! O salão inteiro explodiu na gargalhada. O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!`,
+                cena: {
+                    real: 'p10-real.webp',
+                    emoji: '🌱',
+                    alt: 'No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres',
+                    legendaReal: '🌱 Boa Viagem, Barão — Mas a Terra Fica!',
+                    precarregar: ['p10-mala.webp', 'p10-stage-1.webp', 'p10-stage-2.webp', 'p10-stage-3.webp'],
+                    hotspots: [
+                        { x: 68, y: 28, w: 25, h: 62, palavra: 'IMPOSTO', emoji: '🪙' },
+                        { x: 4, y: 42, w: 18, h: 20, palavra: 'TERRA', emoji: '🌱' },
+                        { x: 39, y: 27, w: 28, h: 58, palavra: 'ACORDO', emoji: '🤝' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'pum' }, acao: 'rh6P10Mala', tocavel: 'pum' }
+                    ],
+                    narracaoEtapas: false,
+                    realCena: RH6.P10.realCena,
+                    aoReiniciar: () => RH6.aoReiniciar(10),
+                    cartoes: {
+                        tipo: 'completar',
+                        rotulo: '🌱 Plano da nova plantação:',
+                        ordem: ['chuva', 'milho', 'galinha'],
+                        itens: [
+                            {
+                                id: 'chuva', palavra: 'CHUVA', silabas: 'CHU • VA', falta: 'CH', posicao: 0,
+                                figura: 'p10-fig-chuva.webp', emoji: '🌧️', opcoes: ['CH', 'LH', 'NH'],
+                                dicas: {
+                                    LH: 'Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!',
+                                    NH: 'Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!'
+                                }
+                            },
+                            {
+                                id: 'milho', palavra: 'MILHO', silabas: 'MI • LHO', falta: 'LH', posicao: 2,
+                                figura: 'p10-fig-milho.webp', emoji: '🌽', opcoes: ['LH', 'NH', 'CH'],
+                                dicas: {
+                                    NH: 'Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!',
+                                    CH: 'Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!'
+                                }
+                            },
+                            {
+                                id: 'galinha', palavra: 'GALINHA', silabas: 'GA • LI • NHA', falta: 'NH', posicao: 4,
+                                figura: 'p10-fig-galinha.webp', emoji: '🐔', opcoes: ['NH', 'LH', 'CH'],
+                                dicas: {
+                                    LH: 'Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!',
+                                    CH: 'Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!'
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                capitulo: '🔎 Capítulo 82 • Os Guardiões das Provas',
+                corCapitulo: 'text-sky-700',
+                titulo: 'Quem Só Obedece à Verdade',
+                voceSabia: 'No Brasil, existe a Polícia Científica! São peritos independentes que usam a ciência para estudar pistas e provas, sem receber ordens de quem acusa, para ajudar a justiça a descobrir a verdade.',
+                texto: `Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem {{PROVAS|PRO • VAS|🔎}} reais! Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento.
+
+                    A Rainha Leonor cravou a regra de ouro diante de todos: — Os Guardiões das Provas não obedecem a nenhum poderoso, nem a guardas, nem a barões, nem mesmo à própria Rainha! Eles obedecem apenas às pistas e à {{VERDADE|VER • DA • DE|✨}}!
+
+                    O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, ela que nunca deixava uma pista escapar. Mestre Tomé, que um dia foi preso sem prova nenhuma, aplaudiu mais alto que todo mundo. — Vamos examinar cada pista com calma e cuidado! — prometeu Mariana. E Grilo entrou como {{APRENDIZ|A • PREN • DIZ|📘}}: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de estudar e brincar.
+
+                    Mestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo. O menino apontou a lente para a própria bota e caiu na risada: — Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!`,
+                cena: {
+                    real: 'p11-real.webp',
+                    emoji: '🔎',
+                    alt: 'No salão claro do palácio, Mestra Helena entrega uma lupa brilhante a Lady Mariana e outra menor a Grilo, que ri olhando um grãozinho de farinha na própria bota enquanto a Rainha Leonor e o povo aplaudem',
+                    legendaReal: '🔎 Os Guardiões das Provas Recebem Suas Lupas',
+                    precarregar: ['p11-antes.webp'],
+                    extra: RH6.P11.html(),
+                    extraAbaixo: RH6.P11.extraAbaixo(),
+                    hotspots: [
+                        { x: 35, y: 37, w: 12, h: 16, palavra: 'PROVAS', emoji: '🔎' },
+                        { x: 72, y: 22, w: 16, h: 60, palavra: 'VERDADE', emoji: '✨' },
+                        { x: 55, y: 40, w: 16, h: 52, palavra: 'APRENDIZ', emoji: '📘' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'apontou' }, acao: 'rh6P11', tocavel: 'apontou a lente' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(11)
+                }
+            },
+            {
+                capitulo: '🏥 Capítulo 83 • O Reino que Cuida',
+                corCapitulo: 'text-teal-700',
+                titulo: 'Para Onde Vai o Imposto Justo',
+                texto: `Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas. A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de {{CUIDADO|CUI • DA • DO|❤️}} para todo mundo.
+
+                    Em cada vila nasceu uma {{ESCOLA|ES • CO • LA|🏫}} de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas. Bem perto dali, nasceu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse.
+
+                    As aldeias cavaram poços de água fresquinha perto das casas e ergueram um grande {{CELEIRO|CE • LEI • RO|🌾}} comum no alto de um morro seco, bem longe do rio. Dona Rosa sorriu satisfeita: — Se outra cheia vier, o trigo fica sequinho lá em cima, e ninguém mais precisa pedir ouro emprestado ao Barão!
+
+                    Em mutirão alegre, João Pequeno, que um dia perdeu as ferramentas para o imposto, martelava com os vizinhos as tábuas das novas pontes entre a Vila do Moinho, a Vila do Rio e todas as feiras. Grandão como era, deu três pulos no meio da ponte nova. Nem um rangido! — Essa aguenta até gigante! — riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra.`,
+                cena: {
+                    real: 'p12-real.webp',
+                    emoji: '🏥',
+                    alt: 'Vista luminosa das aldeias de Nortigão em mutirão alegre com escola de portas abertas, casa de cura, poço de água limpa, grande celeiro comum no alto do morro e pontes novas ligando as vilas',
+                    legendaReal: '🌾 As Aldeias Antes do Mutirão',
+                    precarregar: ['p12-pano-antes.webp', 'p12-pano.webp'],
+                    extra: RH6.P12.html(),
+                    extraAbaixo: RH6.P12.extraAbaixo(),
+                    hotspots: [
+                        { x: 55, y: 49, w: 16, h: 20, palavra: 'CUIDADO', emoji: '❤️' },
+                        { x: 3, y: 28, w: 16, h: 26, palavra: 'ESCOLA', emoji: '🏫' },
+                        { x: 61, y: 21, w: 15, h: 19, palavra: 'CELEIRO', emoji: '🌾' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'moedinha' }, acao: 'rh6P12', passo: 'moedinha', tocavel: 'cada moedinha' },
+                        { em: { paragrafo: 2, palavra: 'bandeirinhas' }, acao: 'rh6P12', passo: 'bandeirinhas', tocavel: 'bandeirinhas coloridas' },
+                        { em: { paragrafo: 3, palavra: 'sequinho' }, acao: 'rh6P12', passo: 'sequinho', tocavel: 'trigo fica sequinho' },
+                        { em: { paragrafo: 4, palavra: 'pulos' }, acao: 'rh6P12', passo: 'pulos', tocavel: 'três pulos' }
+                    ],
+                    aoReiniciar: () => RH6.aoReiniciar(12)
+                }
+            },
+            {
+                capitulo: '🏛️ Capítulo 84 • A Casa do Povo',
+                corCapitulo: 'text-amber-700',
+                titulo: 'Até a Rainha Cumpre a Lei',
+                comandoAtividade: 'Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!',
+                voceSabia: 'Na Inglaterra de verdade, lá em 1215, um papel chamado Magna Carta disse pela primeira vez que até quem governa precisa obedecer às leis. E, em 1265, surgiu um dos primeiros parlamentos a chamar representantes das vilas e cidades para participar das decisões!',
+                texto: `Faltava a última regra do novo combinado: quem ia escrever as {{LEIS|LEIS|📜}} do reino? Em cada aldeia, o povo se juntou na praça para escolher seus representantes levantando a {{MÃO|MÃO|✋}}. Na Vila do Rio, dezenas de braços subiram juntos: — Vai Dona Rosa, que sempre defendeu nossa vila!
+
+                    Os representantes de todas as vilas passaram a se reunir num grande salão do palácio, agora de portas abertas, chamado Casa do Povo. Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente.
+
+                    Então a Rainha Leonor fez a pergunta mais sábia do dia: — Não basta o reino ter sorte de encontrar uma rainha que escuta. E depois de mim? Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande {{LIVRO|LI • VRO|📖}} das Leis.
+
+                    O salão inteiro aplaudiu emocionado. A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo! De cabeça descoberta, Leonor bateu palmas ao lado de Dona Rosa. E até a velha almofada ganhou um trabalho importante: segurar a coroa, bem embaixo do Livro das Leis!`,
+                cena: {
+                    real: 'p13-real.webp',
+                    emoji: '🏛️',
+                    alt: 'Na praça ensolarada da Vila do Rio, famílias plurais conversam em roda preparando-se para escolher quem vai representá-las na Casa do Povo',
+                    legendaReal: '🏛️ A Vila do Rio Escolhe Sua Representante',
+                    precarregar: ['p13-stage-1.webp', 'p13-stage-2.webp', 'p13-stage-3.webp'],
+                    hotspots: [
+                        { x: 49, y: 37, w: 13, h: 45, palavra: 'LEIS', emoji: '📜' },
+                        { x: 18, y: 39, w: 28, h: 44, palavra: 'MÃO', emoji: '✋' },
+                        { x: 62, y: 38, w: 18, h: 42, palavra: 'LIVRO', emoji: '📖' }
+                    ],
+                    narracaoEtapas: [
+                        null,
+                        { paragrafo: 1, palavra: 'subiram' },
+                        null,
+                        { paragrafo: 2, palavra: 'Casa do Povo' },
+                        { paragrafo: 3, palavra: 'almofada' }
+                    ],
+                    realCena: RH6.P13.realCena,
+                    aoTerminarLeitura: RH6.P13.aoTerminarLeitura,
+                    aoReiniciar: () => RH6.aoReiniciar(13),
+                    cartoes: {
+                        tipo: 'ordem',
+                        faixaVazia: 'Primeira regra da Casa do Povo:',
+                        ordem: ['a', 'lei', 'vale', 'para', 'todos'],
+                        itens: [
+                            { id: 'lei', palavra: 'LEI', emoji: '📜', dica: 'Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!' },
+                            { id: 'todos', palavra: 'TODOS', emoji: '🤝', dica: 'Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!', acao: 'celebrarCasaDoPovo' },
+                            { id: 'a', palavra: 'A', emoji: '✨' },
+                            { id: 'poucos', palavra: 'POUCOS', emoji: '👑', dica: 'Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!' },
+                            { id: 'para', palavra: 'PARA', emoji: '➡️', dica: 'Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos.' },
+                            { id: 'vale', palavra: 'VALE', emoji: '⚖️', dica: 'Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!' }
+                        ]
+                    }
+                }
+            },
+            {
+                capitulo: '🎉 Capítulo 85 • Para a Festa Acontecer, Alguém Tem que Trabalhar!',
+                corCapitulo: 'text-rose-700',
+                titulo: 'Convidados de Honra e Bandejas na Mão',
+                texto: `O pátio do palácio se abriu de par em par para a festa do povo! Robin soprou a corneta dourada: tuuu, tuuu, tuuu! Os mesmos três toques que antes pediam socorro na mata agora queriam dizer: venham festejar! Cauã abraçou seu {{ALAÚDE|A • LA • Ú • DE|🪕}}, enfim devolvido pelos guardas, e os músicos puxaram uma música sem palavras, só de sopros, tambores e pandeiros, tão animada que ninguém conseguia ficar parado!
+
+                    Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra. Ao lado deles estavam Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família. — Que maravilha comer pão quentinho sem precisar correr na cozinha! — riu Dona Celeste.
+
+                    Quer dizer… quase todos estavam sentados! Pelo combinado da reparação, os guardas que tinham obedecido às ordens injustas do Xerife varriam o pátio cantarolando. E o Xerife, que já não era Xerife de nada, esfregava os banheiros da festa, de balde, escovão e {{ESPUMA|ES • PU • MA|🫧}} de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no meio da testa: plof!
+
+                    Já o ex-Rei Ricardo e o Barão corriam de um lado para o outro de {{BANDEJA|BAN • DE • JA|🍽️}} na mão, levando suco e pão sem parar! — Cuidado para não derrubar o suco, Barão! — brincava Ricardo, equilibrando os pães. Todo mundo ria: afinal, para a festa acontecer, alguém tem que trabalhar!`,
+                cena: {
+                    real: 'p14-real.webp',
+                    emoji: '🎉',
+                    alt: 'No pátio festivo do palácio aberto ao povo, trabalhadores do palácio e aldeões jantam felizes como convidados de honra enquanto o ex-Rei Ricardo e o Barão correm servindo bandejas e o ex-Xerife faz careta com balde, escovão e espuma de sabão',
+                    legendaReal: '🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!',
+                    precarregar: ['p14-pano.webp'],
+                    extra: RH6.P14.html(),
+                    extraAbaixo: RH6.P14.extraAbaixo(),
+                    hotspots: [
+                        { x: 27, y: 26, w: 13, h: 30, palavra: 'ALAÚDE', emoji: '🪕' },
+                        { x: 80, y: 31, w: 18, h: 59, palavra: 'ESPUMA', emoji: '🫧' },
+                        { x: 55, y: 32, w: 25, h: 48, palavra: 'BANDEJA', emoji: '🍽️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'tuuu' }, acao: 'rh6P14', passo: 'tuuu', tocavel: 'tuuu, tuuu, tuuu' },
+                        { em: { paragrafo: 2, palavra: 'maravilha' }, acao: 'rh6P14', passo: 'maravilha', tocavel: 'Que maravilha' },
+                        { em: { paragrafo: 3, palavra: 'esfregava' }, acao: 'rh6P14', passo: 'esfregava', tocavel: 'esfregava' },
+                        { em: { paragrafo: 3, palavra: 'plof' }, acao: 'rh6P14', passo: 'plof', tocavel: 'plof' },
+                        { em: { paragrafo: 4, palavra: 'corriam' }, acao: 'rh6P14', passo: 'corriam', tocavel: 'corriam de um lado para o outro' }
+                    ],
+                    aoIniciarLeitura: () => RH6.P14.aoIniciarLeitura(),
+                    entreParagrafos: (p, ctx) => RH6.P14.entreParagrafos(p, ctx),
+                    aoTerminarLeitura: () => RH6.P14.aoTerminarLeitura(),
+                    aoPararLeitura: () => RH6.P14.aoPararLeitura(),
+                    aoReiniciar: () => RH6.aoReiniciar(14)
+                }
+            },
+            {
+                capitulo: '🎶 Capítulo 86 • A Grande Festa do Povo',
+                corCapitulo: 'text-emerald-700',
+                titulo: 'Quando Nenhum Muro Fica Fechado',
+                texto: `O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado. Cauã dedilhou o alaúde recuperado e chamou todo mundo: — Cheguem mais perto, que hoje a festa é nossa! Então soltou a voz numa {{CANÇÃO|CAN • ÇÃO|🎶}} nova, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!
+
+                    No meio da roda, toda a jornada se encontrava. Robin pendurou a corneta dourada no portão aberto, e Lady Mariana sorriu: ali ninguém mais ia precisar pedir socorro. Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé. João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma {{CIRANDA|CI • RAN • DA|💃}} animada.
+
+                    Perto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita. E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo.
+
+                    As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora rodopiavam livres no coração de Nortigão. Robin olhou a mesa cheia, o portão aberto e os amigos dançando. Aquilo tinha cheiro de pão quentinho e de {{JUSTIÇA|JUS • TI • ÇA|⚖️}}. E a canção do povo subiu, subiu, até as nuvens!`,
+                cena: {
+                    real: 'p15-real.webp',
+                    emoji: '🎶',
+                    alt: 'No pátio dourado do palácio aberto com bandeirinhas coloridas, Cauã canta com seu alaúde no centro da grande festa enquanto Robin, Mariana, Grilo, João Pequeno, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca e a Rainha Leonor dançam e cantam misturados ao povo',
+                    legendaReal: '🎶 Quando Nenhum Muro Fica Fechado!',
+                    precarregar: ['p15-pano.webp'],
+                    extra: RH6.P15.html(),
+                    extraAbaixo: RH6.P15.extraAbaixo(),
+                    hotspots: [
+                        { x: 5, y: 36, w: 14, h: 48, palavra: 'CANÇÃO', emoji: '🎶' },
+                        { x: 24, y: 31, w: 46, h: 58, palavra: 'CIRANDA', emoji: '💃' },
+                        { x: 84, y: 35, w: 15, h: 46, palavra: 'JUSTIÇA', emoji: '⚖️' }
+                    ],
+                    narracaoAcoes: [
+                        { em: { paragrafo: 1, palavra: 'palmas' }, acao: 'rh6P15', passo: 'palmas', tocavel: 'batendo palmas' },
+                        { em: { paragrafo: 2, palavra: 'pendurou' }, acao: 'rh6P15', passo: 'pendurou', tocavel: 'pendurou a corneta' },
+                        { em: { paragrafo: 3, palavra: 'misturada' }, acao: 'rh6P15', passo: 'misturada', tocavel: 'misturada ao povo' },
+                        { em: { paragrafo: 4, palavra: 'subiu' }, acao: 'rh6P15', passo: 'subiu', tocavel: 'subiu, subiu' }
+                    ],
+                    aoIniciarLeitura: () => RH6.P15.aoIniciarLeitura(),
+                    entreParagrafos: (p, ctx) => RH6.P15.entreParagrafos(p, ctx),
+                    aoTerminarLeitura: () => RH6.P15.aoTerminarLeitura(),
+                    aoPararLeitura: () => RH6.P15.aoPararLeitura(),
+                    aoReiniciar: () => RH6.aoReiniciar(15)
+                }
+            }
+        ],
+        acoes: {
+            rh6P1Passos: (api, ctx) => RH6.acaoP1Passos(api, ctx),
+            rh6P1: (api, ctx) => RH6.P1.acao(api, ctx),
+            rh6P3: (api, ctx) => RH6.P3.acao(api, ctx),
+            rh6P4: (api, ctx) => RH6.P4.acao(api, ctx),
+            rh6P5: (api, ctx) => RH6.P5.acao(api, ctx),
+            rh6P6: (api, ctx) => RH6.P6.acao(api, ctx),
+            rh6P7: (api, ctx) => RH6.P7.acao(api, ctx),
+            rh6P8: (api, ctx) => RH6.P8.acao(api, ctx),
+            rh6P9: (api, ctx) => RH6.P9.acao(api, ctx),
+            rh6P10Mala: (api, ctx) => RH6.P10.acaoMala(api, ctx),
+            rh6P11: (api, ctx) => RH6.P11.ativar(ctx),
+            rh6P12: (api, ctx) => RH6.P12.acao(api, ctx),
+            rh6P14: (api, ctx) => RH6.P14.acao(api, ctx),
+            rh6P15: (api, ctx) => RH6.P15.acao(api, ctx),
+            celebrarCasaDoPovo: (api) => {
+                const st = api && api.estado;
+                setTimeout(() => {
+                    if (!st || !st.completo) return;
+                    const sec = typeof document !== 'undefined' && document.getElementById('page-13');
+                    if (sec && sec.classList.contains('page-hidden')) return;
+                    if (api && typeof api.falar === 'function') {
+                        api.falar('A lei vale para todos! Até a Rainha colocou a coroa abaixo do Livro das Leis!');
+                    }
+                    RH6.tocarEfeito('p5-aplausos-povo');
+                }, 1100);
+            }
+        }
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>

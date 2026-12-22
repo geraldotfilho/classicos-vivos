@@ -4,15 +4,17 @@
 import { readFileSync, writeFileSync, existsSync, globSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
+const semIdioma = (f) => !/\.[a-z]{2}\.html$/.test(f);
 const files = [
-    ...globSync('*.html'),
+    // Os endereços por idioma (index.en.html, parte-N.en.html) ficam de fora: sem internet, o SW usa a página em português
+    ...globSync('*.html').filter(semIdioma),
     'manifest.webmanifest',
     ...globSync('assets/css/*.css'),
     ...globSync('assets/js/*.js'),
     ...globSync('assets/fonts/*.woff2'),
     'assets/icones/icone-192.png',
     ...globSync('assets/icones/bandeiras/*.svg'),
-    ...globSync('*/parte-*.html'),
+    ...globSync('*/parte-*.html').filter(semIdioma),
     ...globSync('*/traducoes/*.js'),
     // Modo Desafio (segunda camada, docs/DESAFIOS.md): os dados de cada parte; o motor já entra por assets/
     ...globSync('*/desafios/*.js'),

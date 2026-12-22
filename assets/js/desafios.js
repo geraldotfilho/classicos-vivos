@@ -20,8 +20,8 @@
 
     const PARAMS = new URLSearchParams(window.location.search);
     const caminho = window.location.pathname.split('/');
-    // parte-5.html → parte-5 (o arquivo de desafios tem o mesmo nome do HTML)
-    const NOME_PARTE = (caminho[caminho.length - 1] || '').replace(/\.html?$/i, '') || `parte-${LIVRO.parte || 1}`;
+    // parte-5.html e parte-5.en.html → parte-5 (o arquivo de desafios tem o mesmo nome do HTML)
+    const NOME_PARTE = (caminho[caminho.length - 1] || '').replace(/(?:\.[a-z]{2})?\.html?$/i, '') || `parte-${LIVRO.parte || 1}`;
     const PASTA_LIVRO = decodeURIComponent(caminho[caminho.length - 2] || 'livro');
     const URL_DADOS = LIVRO.desafios || `./desafios/${NOME_PARTE}.js`;
 

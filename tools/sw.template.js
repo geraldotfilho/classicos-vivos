@@ -115,11 +115,14 @@ async function aquecerImagensFaltantes(oldHashes) {
 }
 
 /* Rede primeiro com limite de espera quando já existe cópia em cache (evita travar o livro em Wi-Fi lento) */
-async function redeComReservaCache(event, cacheName, req, { buscarEmTodos = false, timeoutMs = 2500 } = {}) {
+async function redeComReservaCache(event, cacheName, req, { buscarEmTodos = false, timeoutMs = 2500, reserva = null } = {}) {
     const cache = await caches.open(cacheName);
     let cached = await cache.match(req, { ignoreSearch: true });
     if (!cached && buscarEmTodos) {
         cached = await caches.match(req, { ignoreSearch: true });
+    }
+    if (!cached && reserva) {
+        cached = await cache.match(reserva, { ignoreSearch: true }) || await caches.match(reserva, { ignoreSearch: true });
     }
 
     const netPromise = fetch(req).then(res => {
@@ -170,7 +173,12 @@ self.addEventListener('fetch', (event) => {
     // Páginas HTML e a lista de narrações gravadas (vozes.js): rede primeiro (máx. 2,5 s se já houver cache)
     const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/audio\/vozes\.js$/.test(new URL(req.url).pathname);
     if (isPage) {
-        event.respondWith(redeComReservaCache(event, CACHE, req, { buscarEmTodos: true, timeoutMs: 2500 }));
+        // Endereços por idioma (parte-1.en.html): não são baixados para o tablet, para não pesar o dobro. Sem internet,
+        // vale a página em português guardada, que é o mesmo livro: o motor lê o idioma do endereço (AGENTS.md §2.11).
+        const url = new URL(req.url);
+        const emPortugues = url.pathname.replace(/\.(?:en)\.html$/, '.html');
+        const reserva = emPortugues !== url.pathname ? url.origin + emPortugues : null;
+        event.respondWith(redeComReservaCache(event, CACHE, req, { buscarEmTodos: true, timeoutMs: 2500, reserva }));
         return;
     }
 

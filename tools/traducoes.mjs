@@ -90,7 +90,7 @@ function textosDoLivro(livro, fonte) {
 
 function exportar() {
     mkdirSync('docs/traducao', { recursive: true });
-    for (const arquivo of globSync('*/parte-*.html').sort()) {
+    for (const arquivo of globSync('*/parte-*.html').filter(f => !/\.[a-z]{2}\.html$/.test(f)).sort()) {
         const { livro, fonte } = carregarLivro(arquivo);
         const pasta = arquivo.split(/[\\/]/)[0];
         const paginas = livro.paginas.map((pagina, i) => {
@@ -134,7 +134,7 @@ function conferir() {
     let avisos = 0;
     const erro = (m) => { erros++; console.log(`  ❌ ${m}`); };
     const aviso = (m) => { avisos++; console.log(`  ⚠️  ${m}`); };
-    for (const arquivo of globSync('*/parte-*.html').sort()) {
+    for (const arquivo of globSync('*/parte-*.html').filter(f => !/\.[a-z]{2}\.html$/.test(f)).sort()) {
         const { livro, fonte } = carregarLivro(arquivo);
         // Rascunho não carrega traduções (AGENTS §2.5); as de parte-N.<idioma>.js são da versão publicada
         if (livro.rascunho) continue;

@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-1a68d43aef10';
+const CACHE = 'classicos-vivos-2c4dc48289fa';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -101,19 +101,19 @@ const FILES = [
     ],
     [
         "./assets/js/desafios.js",
-        "e0f5e080"
+        "ca986cc1"
     ],
     [
         "./assets/js/i18n-site.js",
-        "3ce4f46f"
+        "deba96f7"
     ],
     [
         "./assets/js/livro.js",
-        "d0cc5e50"
+        "218990de"
     ],
     [
         "./assets/js/offline-manager.js",
-        "41dcac45"
+        "aad43d52"
     ],
     [
         "./assets/js/texto.js",
@@ -981,35 +981,35 @@ const FILES = [
     ],
     [
         "./dom-quixote/parte-1.html",
-        "3a700f8a"
+        "3a140554"
     ],
     [
         "./dom-quixote/parte-2.html",
-        "da43e69b"
+        "3e93f601"
     ],
     [
         "./dom-quixote/parte-3.html",
-        "a47dbf87"
+        "1e2b2a69"
     ],
     [
         "./dom-quixote/parte-4.html",
-        "b79aa9d0"
+        "4782d9b3"
     ],
     [
         "./dom-quixote/parte-5.html",
-        "0a631765"
+        "6818d14e"
     ],
     [
         "./dom-quixote/parte-6.html",
-        "04f64d44"
+        "e87e5cda"
     ],
     [
         "./dom-quixote/parte-7.html",
-        "23dcd847"
+        "22796195"
     ],
     [
         "./dom-quixote/parte-8.html",
-        "1f9fd5ac"
+        "0dbef674"
     ],
     [
         "./dom-quixote/traducoes/parte-1.en.js",
@@ -1109,7 +1109,7 @@ const FILES = [
     ],
     [
         "./index.html",
-        "93e81080"
+        "14a6b9ad"
     ],
     [
         "./manifest.webmanifest",
@@ -2197,27 +2197,27 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-1.html",
-        "9b994df2"
+        "729b6ea9"
     ],
     [
         "./robin-hood/parte-2.html",
-        "3f73adf1"
+        "f328a2b0"
     ],
     [
         "./robin-hood/parte-3.html",
-        "974194e2"
+        "1d355f3b"
     ],
     [
         "./robin-hood/parte-4.html",
-        "62850a09"
+        "82a017ee"
     ],
     [
         "./robin-hood/parte-5.html",
-        "c51d4c06"
+        "f199970a"
     ],
     [
         "./robin-hood/parte-6.html",
-        "e6b4f82c"
+        "932e89fb"
     ],
     [
         "./robin-hood/traducoes/parte-1.en.js",
@@ -2245,7 +2245,7 @@ const FILES = [
     ],
     [
         "./sobre.html",
-        "7a34153b"
+        "12d86375"
     ]
 ];
 
@@ -2352,11 +2352,14 @@ async function aquecerImagensFaltantes(oldHashes) {
 }
 
 /* Rede primeiro com limite de espera quando já existe cópia em cache (evita travar o livro em Wi-Fi lento) */
-async function redeComReservaCache(event, cacheName, req, { buscarEmTodos = false, timeoutMs = 2500 } = {}) {
+async function redeComReservaCache(event, cacheName, req, { buscarEmTodos = false, timeoutMs = 2500, reserva = null } = {}) {
     const cache = await caches.open(cacheName);
     let cached = await cache.match(req, { ignoreSearch: true });
     if (!cached && buscarEmTodos) {
         cached = await caches.match(req, { ignoreSearch: true });
+    }
+    if (!cached && reserva) {
+        cached = await cache.match(reserva, { ignoreSearch: true }) || await caches.match(reserva, { ignoreSearch: true });
     }
 
     const netPromise = fetch(req).then(res => {
@@ -2407,7 +2410,12 @@ self.addEventListener('fetch', (event) => {
     // Páginas HTML e a lista de narrações gravadas (vozes.js): rede primeiro (máx. 2,5 s se já houver cache)
     const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/audio\/vozes\.js$/.test(new URL(req.url).pathname);
     if (isPage) {
-        event.respondWith(redeComReservaCache(event, CACHE, req, { buscarEmTodos: true, timeoutMs: 2500 }));
+        // Endereços por idioma (parte-1.en.html): não são baixados para o tablet, para não pesar o dobro. Sem internet,
+        // vale a página em português guardada, que é o mesmo livro: o motor lê o idioma do endereço (AGENTS.md §2.11).
+        const url = new URL(req.url);
+        const emPortugues = url.pathname.replace(/\.(?:en)\.html$/, '.html');
+        const reserva = emPortugues !== url.pathname ? url.origin + emPortugues : null;
+        event.respondWith(redeComReservaCache(event, CACHE, req, { buscarEmTodos: true, timeoutMs: 2500, reserva }));
         return;
     }
 

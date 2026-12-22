@@ -10,6 +10,12 @@
 
 ## 1. Estado atual
 
+- **2026-12-22 (site preparado para o Google, Claude)**: pedido do humano, "Arrumar para o Google". Regras e motivos em `AGENTS.md` §2.11.
+  - `sitemap.xml` com 32 páginas (estante, sobre e as 14 partes, em português e em inglês); título, descrição, `canonical`, `hreflang` e prévia de link em todas; endereços próprios em inglês (`parte-N.en.html`, `index.en.html`, `sobre.en.html`), gerados por `npm run build:enderecos` (dentro do `build:sw`). 14 imagens de prévia recortadas das capas.
+  - **Conferido**: as 28 páginas dos livros e as 4 do site abertas num navegador simulado (jsdom), com troca de idioma, aviso do adulto, "Continuar lendo" e Modo Desafio; o service worker com rede simulada, sem internet.
+  - **Não feito, para o humano decidir**: transformar `robin-hood/` e `dom-quixote/` (hoje só redirecionam para a estante) em páginas de verdade de cada livro, que é o que poderia aparecer para "Robin Hood para crianças"; endereços em francês e espanhol.
+  - 🛑 **Próximo passo (do humano)**: reenviar o `sitemap.xml` no Search Console e acompanhar por algumas semanas. **Gasto: US$ 0,00.**
+
 - **2026-12-22 (Robin Hood em inglês: narração dos Livros 2 a 6 gravada e no ar, Claude)**:
   - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 a 6, a saga inteira narrada em inglês.** Gasto dos Livros 2 a 6: US$ 1,23.
   - Conferência nova, sem Whisper: `tools/alinhar.py` e `--alinhador sphinx` no `gravar-narracao.mjs` ([`TODO-NARRACAO.md`](TODO-NARRACAO.md) §13). Com ela, o Livro 1 teve as marcas das frases e os títulos cortados corrigidos, sem regravar, e as Partes narradas em inglês têm `minutagem`.

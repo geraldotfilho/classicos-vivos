@@ -295,6 +295,32 @@ const IDIOMAS = {
 };
 
 let idioma = PT;
+
+/* Endereços por idioma (AGENTS.md §2.11): parte-N.en.html é uma cópia gerada desta página para o Google e para
+   links compartilhados. O motor é o mesmo; o idioma vem do endereço. Mesma lista em i18n-site.js, sw.template.js e
+   tools/enderecos-textos.mjs. Os outros idiomas usam o endereço em português, com o idioma guardado no aparelho. */
+const IDIOMAS_COM_ENDERECO = ['en'];
+const IDIOMA_DO_ENDERECO = (window.location.pathname.match(/\.([a-z]{2})\.html$/) || [])[1] || '';
+
+function enderecoNoIdioma(href, codigo = idioma) {
+    const base = String(href).replace(/\.(?:en)\.html(?=$|[?#])/, '.html');
+    return IDIOMAS_COM_ENDERECO.includes(codigo) && !RASCUNHO ? base.replace(/\.html(?=$|[?#])/, `.${codigo}.html`) : base;
+}
+
+/* Ao trocar a bandeirinha, a barra de endereço acompanha (sem recarregar): recarregar ou copiar o link mantém o idioma */
+function sincronizarEndereco() {
+    try {
+        const url = new URL(window.location.href);
+        url.pathname = enderecoNoIdioma(url.pathname);
+        url.searchParams.delete('lang');
+        if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url.href);
+    } catch (e) {}   // file:// não deixa trocar o endereço: tudo bem, o idioma fica guardado no aparelho
+}
+
+/* Título da aba, na mesma fórmula do <title> gerado por tools/build-enderecos.mjs */
+function tituloDaAba() {
+    return `${obraNoIdioma()}, ${paginaNoIdioma(0).titulo} — ${idioma === 'en' ? 'Living Classics' : 'Clássicos Vivos'}`;
+}
 let textoMaiusculo = lerPreferencia(PREF_MAIUSCULAS) === '1';
 
 /* Texto da interface no idioma atual (chave de IDIOMAS[...].ui; funções recebem os argumentos) */
@@ -590,10 +616,10 @@ function montarConteudoDoTexto(i) {
                     <i class="ph-bold ph-arrow-counter-clockwise text-lg"></i><span>${escapeHtml(ui('lerDeNovo'))}</span>
                 </button>
                 ${fim.proxima ? `
-                <a href="${escapeHtml(fim.proxima)}" class="btn-chunky bg-rose-500 hover:bg-rose-600 text-white font-display font-bold py-2 px-4 rounded-2xl border-2 border-rose-700 flex items-center justify-center gap-2 text-sm">
+                <a href="${escapeHtml(enderecoNoIdioma(fim.proxima))}" class="btn-chunky bg-rose-500 hover:bg-rose-600 text-white font-display font-bold py-2 px-4 rounded-2xl border-2 border-rose-700 flex items-center justify-center gap-2 text-sm">
                     <span>${escapeHtml(t(fim.proximaRotulo) || ui('continuarHistoria'))}</span><i class="ph-bold ph-arrow-right text-lg"></i>
                 </a>` : `
-                <a href="../index.html" class="btn-chunky bg-white hover:bg-amber-50 text-amber-950 font-display font-bold py-2 px-4 rounded-2xl border-2 border-amber-500 flex items-center justify-center gap-2 text-sm">
+                <a href="${enderecoNoIdioma('../index.html')}" class="btn-chunky bg-white hover:bg-amber-50 text-amber-950 font-display font-bold py-2 px-4 rounded-2xl border-2 border-amber-500 flex items-center justify-center gap-2 text-sm">
                     <i class="ph-bold ph-books text-lg"></i><span>${escapeHtml(ui('bibliotecaBotao'))}</span>
                 </a>`}
             </div>
@@ -698,7 +724,7 @@ function montarLivro() {
     <main id="book-container" class="storybook-frame relative w-full max-w-6xl rounded-[24px] sm:rounded-[30px] flex flex-col justify-between overflow-hidden">
         <header id="barra-topo" class="barra-moldura w-full bg-amber-100/95 border-b-4 border-amber-300 px-2 py-1 sm:px-4 flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-1.5 gap-y-1 z-30 shrink-0">
             <div class="flex-1 flex items-center gap-1.5 min-w-0">
-                <a href="../index.html" class="btn-chunky btn-barra shrink-0 rounded-xl bg-white hover:bg-amber-50 text-amber-900 flex items-center justify-center border-2 border-amber-500" data-ui-title="bibliotecaTitulo" title="${escapeHtml(ui('bibliotecaTitulo'))}" data-ui-aria="biblioteca" aria-label="${escapeHtml(ui('biblioteca'))}">
+                <a id="link-biblioteca" href="${enderecoNoIdioma('../index.html')}" class="btn-chunky btn-barra shrink-0 rounded-xl bg-white hover:bg-amber-50 text-amber-900 flex items-center justify-center border-2 border-amber-500" data-ui-title="bibliotecaTitulo" title="${escapeHtml(ui('bibliotecaTitulo'))}" data-ui-aria="biblioteca" aria-label="${escapeHtml(ui('biblioteca'))}">
                     <i class="ph-bold ph-books"></i>
                 </a>
                 <div class="min-w-0">
@@ -4440,7 +4466,7 @@ function goToPage(index, options = {}) {
                 totalPartes: LIVRO.totalPartes,
                 pagina: index,
                 totalPaginas: totalPages,
-                url: window.location.pathname,
+                url: enderecoNoIdioma(window.location.pathname, PT),   // o idioma fica na preferência, não no "Continuar"
                 data: Date.now()
             };
             localStorage.setItem('cv-ultimo-livro', JSON.stringify(ultimo));
@@ -4497,6 +4523,8 @@ function traduzirInterface() {
     document.querySelectorAll('[data-ui-aria]').forEach(el => el.setAttribute('aria-label', ui(el.dataset.uiAria)));
     document.getElementById('parte-rotulo').textContent = rotuloDaParte();
     document.getElementById('titulo-obra').textContent = obraNoIdioma();
+    document.getElementById('link-biblioteca').setAttribute('href', enderecoNoIdioma('../index.html'));
+    if (!RASCUNHO) document.title = tituloDaAba();
     atualizarContadores();
     document.querySelectorAll('[data-idioma]').forEach(btn => {
         const ativo = btn.dataset.idioma === idioma;
@@ -4586,6 +4614,7 @@ function trocarIdioma(codigo, botao) {
         stopReadingPage();
         idioma = codigo;
         salvarPreferencia(PREF_IDIOMA, codigo);
+        sincronizarEndereco();
         aplicarIdioma();
         for (let i = 0; i < totalPages; i++) traduzirPagina(i);
         traduzirInterface();
@@ -4725,7 +4754,7 @@ function abrirPortao(codigo, naAbertura) {
         portao.innerHTML = `
             <div class="portao-cartao">
                 <h2 id="portao-titulo" class="portao-titulo">${escapeHtml(tx.titulo)}</h2>
-                ${tx.paragrafos.map(p => `<p>${typeof p === 'function' ? p(CONTATO) : p}</p>`).join('')}
+                ${tx.paragrafos.map(p => `<p>${typeof p === 'function' ? p(CONTATO).replace('../sobre.html', enderecoNoIdioma('../sobre.html', codigo)) : p}</p>`).join('')}
                 <form class="portao-desafio" novalidate>
                     <label for="portao-resposta">${escapeHtml(tx.desafio)} <strong class="portao-conta"></strong> =</label>
                     <input id="portao-resposta" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="${escapeHtml(tx.resposta)}">
@@ -4740,7 +4769,7 @@ function abrirPortao(codigo, naAbertura) {
                     </div>
                 </div>
                 ${naAbertura
-                    ? `<a href="../index.html" class="portao-sair">${escapeHtml(tx.voltar)}</a>`
+                    ? `<a href="${enderecoNoIdioma('../index.html', codigo)}" class="portao-sair">${escapeHtml(tx.voltar)}</a>`
                     : `<button type="button" class="portao-sair" data-portao-fechar>${escapeHtml(tx.agoraNao)}</button>`}
             </div>
         `;
@@ -5141,7 +5170,7 @@ function iniciarLivro() {
     window.CVContexto = () => {
         const pag = paginaNoIdioma(currentPage);
         const obraSlug = String(LIVRO.obra || 'livro').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
-        const pathLimpo = (location.pathname.match(/([^/]+\/parte-\d+\.html)$/) || [])[1] || location.pathname.replace(/^\/+/, '');
+        const pathLimpo = (enderecoNoIdioma(location.pathname, PT).match(/([^/]+\/parte-\d+\.html)$/) || [])[1] || location.pathname.replace(/^\/+/, '');
         return {
             obra: LIVRO.obra || 'Clássicos Vivos',
             parte: LIVRO.parte || 1,
@@ -5165,9 +5194,13 @@ function iniciarLivro() {
     }
 }
 
-/* Idioma da leitura: ?lang=en (testes) ou o último escolhido no tablet; a tradução carrega antes de montar o livro */
+/* Idioma da leitura: ?lang=en (testes), o do endereço (parte-N.en.html) ou o último escolhido no tablet; a tradução
+   carrega antes de montar o livro */
 function prepararIdioma() {
-    const pedido = new URLSearchParams(window.location.search).get('lang') || lerPreferencia(PREF_IDIOMA) || PT;
+    const doEndereco = IDIOMAS[IDIOMA_DO_ENDERECO] ? IDIOMA_DO_ENDERECO : '';
+    // Quem chega pelo Google sem idioma escolhido fica neste nas próximas partes; a escolha já guardada não muda
+    if (doEndereco && !lerPreferencia(PREF_IDIOMA)) salvarPreferencia(PREF_IDIOMA, doEndereco);
+    const pedido = new URLSearchParams(window.location.search).get('lang') || doEndereco || lerPreferencia(PREF_IDIOMA) || PT;
     const codigo = IDIOMAS[pedido] ? pedido : PT;
     return carregarTraducao(codigo).then(() => { idioma = codigo; }, () => {
         idioma = PT;

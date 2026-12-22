@@ -115,7 +115,7 @@ function exportar(livro, pasta, idioma, traducao) {
 }
 
 mkdirSync('docs/narracao', { recursive: true });
-for (const arquivo of globSync('*/parte-*.html').sort()) {
+for (const arquivo of globSync('*/parte-*.html').filter(f => !/\.[a-z]{2}\.html$/.test(f)).sort()) {
     const html = readFileSync(arquivo, 'utf8');
     const bloco = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(c => c.includes('window.LIVRO'));
     const contexto = { window: {} };

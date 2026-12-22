@@ -17,7 +17,7 @@
             bandeira: 'br',
             lerNesteIdioma: 'Ler em português',
             nomeApp: 'Clássicos Vivos',
-            tituloIndex: 'Clássicos Vivos — Biblioteca',
+            tituloIndex: 'Clássicos Vivos: grandes clássicos para crianças',
             tituloSobre: 'Sobre — Clássicos Vivos',
             telaCheia: 'Tela cheia',
             paraAdultos: 'Para adultos',
@@ -284,7 +284,7 @@
             bandeira: 'gb',
             lerNesteIdioma: 'Read in English',
             nomeApp: 'Living Classics',
-            tituloIndex: 'Living Classics — Library',
+            tituloIndex: 'Living Classics: great classics for children',
             tituloSobre: 'About — Living Classics',
             telaCheia: 'Full screen',
             paraAdultos: 'For grown-ups',
@@ -1086,6 +1086,12 @@
             const p = new URLSearchParams(window.location.search).get('lang');
             if (p && DICIONARIO[p]) return p;
             const salvo = localStorage.getItem(PREF_IDIOMA);
+            const doEndereco = (window.location.pathname.match(/\.([a-z]{2})\.html$/) || [])[1];
+            if (doEndereco && DICIONARIO[doEndereco]) {
+                // Quem chega pelo Google sem idioma escolhido fica neste; a escolha já guardada não muda
+                if (!salvo) localStorage.setItem(PREF_IDIOMA, doEndereco);
+                return doEndereco;
+            }
             if (salvo && DICIONARIO[salvo]) return salvo;
         } catch (e) {}
         return PT;
@@ -1093,10 +1099,42 @@
 
     let idiomaAtual = obterIdiomaAtual();
 
+    /* Idiomas com endereço próprio (AGENTS.md §2.11): index.en.html, parte-1.en.html... Os outros usam o endereço
+       em português, com o idioma guardado no aparelho. Mesma lista em livro.js, sw.template.js e enderecos-textos.mjs. */
+    const IDIOMAS_COM_ENDERECO = ['en'];
+
+    function enderecoNoIdioma(href, codigo = idiomaAtual) {
+        const base = String(href).replace(/\.(?:en)\.html(?=$|[?#])/, '.html');
+        return IDIOMAS_COM_ENDERECO.includes(codigo) ? base.replace(/\.html(?=$|[?#])/, `.${codigo}.html`) : base;
+    }
+
+    /* Links da estante e do sobre.html para as páginas do site no idioma atual (rascunhos só existem em português) */
+    function traduzirLinks() {
+        document.querySelectorAll('a[href]').forEach(a => {
+            const href = a.getAttribute('href');
+            if (!/^\.{1,2}\/(?:[a-z-]+\/parte-\d+|index|sobre)(?:\.en)?\.html(?:$|[?#])/.test(href)) return;
+            if (a.closest('#lista-rascunhos, #seletor-idiomas')) return;
+            a.setAttribute('href', enderecoNoIdioma(href));
+        });
+    }
+
+    /* Ao trocar a bandeirinha, a barra de endereço acompanha (sem recarregar): recarregar ou copiar o link mantém o idioma */
+    function sincronizarEndereco() {
+        try {
+            const url = new URL(window.location.href);
+            const caminho = /\.html$/.test(url.pathname) ? url.pathname
+                : (IDIOMAS_COM_ENDERECO.includes(idiomaAtual) && url.pathname.endsWith('/') ? url.pathname + 'index.html' : url.pathname);
+            url.pathname = enderecoNoIdioma(caminho);
+            url.searchParams.delete('lang');
+            if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url.href);
+        } catch (e) {}   // file:// não deixa trocar o endereço: tudo bem, o idioma fica guardado no aparelho
+    }
+
     function salvarIdioma(cod) {
         if (!DICIONARIO[cod]) return;
         idiomaAtual = cod;
         try { localStorage.setItem(PREF_IDIOMA, cod); } catch (e) {}
+        sincronizarEndereco();
         aplicarIdiomaNaPagina();
     }
 
@@ -1109,16 +1147,26 @@
                 ${codigos.map(c => {
                     const def = DICIONARIO[c];
                     const ativo = c === idiomaAtual;
+                    // Português e os idiomas com endereço próprio são links de verdade (o Google os segue); o toque troca sem recarregar
+                    const pagina = document.body.dataset.pagina;
+                    const comLink = (c === PT || IDIOMAS_COM_ENDERECO.includes(c)) && pagina;
+                    const tag = comLink ? 'a' : 'button';
+                    const extra = comLink ? `href="${enderecoNoIdioma(`./${pagina}.html`, c)}" hreflang="${c === PT ? 'pt' : c}" role="button"` : 'type="button"';
                     return `
-                        <button type="button" class="btn-idioma ${ativo ? 'idioma-ativo' : ''}" data-idioma-btn="${c}" lang="${def.lang}" title="${def.lerNesteIdioma}" aria-label="${def.lerNesteIdioma}" aria-pressed="${ativo}">
+                        <${tag} ${extra} class="btn-idioma ${ativo ? 'idioma-ativo' : ''}" data-idioma-btn="${c}" lang="${def.lang}" title="${def.lerNesteIdioma}" aria-label="${def.lerNesteIdioma}" aria-pressed="${ativo}">
                             <img src="${iconPath}bandeiras/${def.bandeira}.svg" alt="" draggable="false">
-                        </button>
+                        </${tag}>
                     `;
                 }).join('')}
             </div>
         `;
         container.querySelectorAll('[data-idioma-btn]').forEach(btn => {
-            btn.addEventListener('click', () => salvarIdioma(btn.dataset.idiomaBtn));
+            btn.addEventListener('click', (e) => {
+                if (e.ctrlKey || e.metaKey || e.shiftKey) return;   // abrir o endereço do idioma em outra aba
+                e.preventDefault();
+                salvarIdioma(btn.dataset.idiomaBtn);
+            });
+            if (btn.tagName === 'A') btn.addEventListener('keydown', (e) => { if (e.key === ' ') { e.preventDefault(); btn.click(); } });
         });
     }
 
@@ -1253,6 +1301,7 @@
             }
             renderRascunhos(d);
         }
+        traduzirLinks();
     }
 
     /* Obras em produção (assets/js/acervo.js): na estante, só capas-teaser com cadeado */

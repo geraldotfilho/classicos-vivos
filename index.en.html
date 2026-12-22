@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<!-- GERADO por tools/build-enderecos.mjs a partir de index.html: não edite este arquivo, edite o original e rode npm run build. -->
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#78350F">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
+    <title>Living Classics: great classics for children</title>
+    <meta name="description" content="Free interactive books that retell the great classics for children aged 5 to 8, with watercolour illustrations, narration and words to tap and hear. To read on a tablet, together with an adult.">
+    <link rel="canonical" href="https://geraldotfilho.github.io/classicos-vivos/index.en.html">
+    <link rel="alternate" hreflang="pt" href="https://geraldotfilho.github.io/classicos-vivos/">
+    <link rel="alternate" hreflang="en" href="https://geraldotfilho.github.io/classicos-vivos/index.en.html">
+    <!-- Prévia do link no WhatsApp, redes sociais etc. (Open Graph); a imagem precisa de endereço absoluto -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Living Classics">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://geraldotfilho.github.io/classicos-vivos/index.en.html">
+    <meta property="og:title" content="Living Classics: great classics for children">
+    <meta property="og:description" content="Free interactive books that retell the great classics for children aged 5 to 8, with watercolour illustrations, narration and words to tap and hear. To read on a tablet, together with an adult.">
+    <meta property="og:image" content="https://geraldotfilho.github.io/classicos-vivos/assets/icones/compartilhar.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Don Quixote and Sancho Panza in front of a windmill, in watercolour, with the name Clássicos Vivos">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- enderecos:fim -->
+    <meta name="google-site-verification" content="Ep74KfoSfdEelY7qQj9On1FpYq8I5k9v_UFgZvkDVlg">
+    <link rel="icon" type="image/png" href="./assets/icones/icone-192.png">
+    <!-- Estilos locais (offline): Tailwind compilado, fontes e ícones. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="./assets/css/tailwind.css">
+    <link rel="stylesheet" href="./assets/css/fonts.css">
+    <link rel="stylesheet" href="./assets/css/icons.css">
+    <script src="./assets/js/contador.js" async></script>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./assets/icones/icone-180.png">
+    <style>
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: radial-gradient(circle at top, #312e81 0%, #1e1b4b 45%, #0f172a 100%);
+            min-height: 100vh;
+            min-height: 100dvh;
+            margin: 0;
+            color: #1e293b;
+            touch-action: manipulation;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Céu estrelado discreto */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                radial-gradient(2px 2px at 12% 18%, rgba(255,255,255,0.8), transparent),
+                radial-gradient(2px 2px at 78% 12%, rgba(255,255,255,0.7), transparent),
+                radial-gradient(1.5px 1.5px at 42% 8%, rgba(255,255,255,0.6), transparent),
+                radial-gradient(1.5px 1.5px at 90% 40%, rgba(255,255,255,0.5), transparent),
+                radial-gradient(2px 2px at 6% 55%, rgba(255,255,255,0.5), transparent);
+        }
+
+        .btn-round {
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+            box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+        }
+        .btn-round:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+        }
+
+        /* Prateleira de madeira */
+        .shelf {
+            position: relative;
+            padding: 0 16px;
+        }
+        .shelf::after {
+            content: '';
+            display: block;
+            height: 22px;
+            margin: 0 -16px;
+            border-radius: 6px;
+            background: linear-gradient(180deg, #B45309 0%, #92400E 55%, #78350F 100%);
+            box-shadow: 0 10px 18px -6px rgba(0, 0, 0, 0.7), inset 0 2px 0 rgba(255, 255, 255, 0.25);
+        }
+
+        /* Coleção / Boxset em 3D: conjunto de volumes com efeito de lombadas empilhadas */
+        .boxset-card {
+            position: relative;
+            display: block;
+            width: 220px;
+            cursor: pointer;
+            transform-origin: bottom center;
+            transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease;
+            animation: bookBob 3.2s ease-in-out infinite;
+            text-align: left;
+            background: none;
+            border: none;
+            padding: 0;
+            outline: none;
+        }
+        @media (min-width: 640px) {
+            .boxset-card {
+                width: 260px;
+            }
+        }
+        .boxset-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            animation-play-state: paused;
+        }
+        .boxset-card:active {
+            transform: scale(0.96);
+            animation: none;
+        }
+        .boxset-card:focus-visible {
+            outline: 4px solid #FBBF24;
+            outline-offset: 6px;
+            border-radius: 24px;
+        }
+
+        /* Camadas de livros empilhados atrás da capa frontal */
+        .boxset-layer {
+            position: absolute;
+            inset: 0;
+            border-radius: 8px 24px 24px 8px;
+            pointer-events: none;
+            transition: transform 0.2s ease;
+        }
+        .boxset-layer-3 {
+            background: linear-gradient(135deg, #78350F 0%, #92400E 100%);
+            border: 3px solid #B45309;
+            transform: translate(14px, -10px) rotate(3deg);
+            box-shadow: 4px 6px 12px rgba(0, 0, 0, 0.45);
+        }
+        .boxset-layer-2 {
+            background: linear-gradient(135deg, #92400E 0%, #B45309 100%);
+            border: 3px solid #D97706;
+            transform: translate(9px, -6px) rotate(1.8deg);
+            box-shadow: 4px 6px 10px rgba(0, 0, 0, 0.35);
+        }
+        .boxset-layer-1 {
+            background: linear-gradient(135deg, #B45309 0%, #D97706 100%);
+            border: 3px solid #F59E0B;
+            transform: translate(4px, -3px) rotate(0.8deg);
+            box-shadow: 4px 6px 8px rgba(0, 0, 0, 0.3);
+        }
+        .boxset-card:hover .boxset-layer-3 {
+            transform: translate(18px, -14px) rotate(4deg);
+        }
+        .boxset-card:hover .boxset-layer-2 {
+            transform: translate(12px, -9px) rotate(2.4deg);
+        }
+        .boxset-card:hover .boxset-layer-1 {
+            transform: translate(6px, -4px) rotate(1.2deg);
+        }
+
+        .boxset-front {
+            position: relative;
+            z-index: 10;
+            box-shadow: 8px 12px 24px -4px rgba(0, 0, 0, 0.6), inset 12px 0 16px -8px rgba(0, 0, 0, 0.5);
+            border: 4px solid #F59E0B;
+        }
+
+
+        /* Volume 2 (1615): mesmo empilhamento do volume 1, em tons noturnos (.boxset-noturno).
+           .boxset-trancado = obra ainda com cadeado (Robin Hood, Viagem). Desde 2026-11-12 o volume 2 abre
+           (a Parte 5 está publicada; as Partes 6 a 8 aparecem com cadeado dentro dele).
+           CSS próprio (sem classes Tailwind novas) para funcionar mesmo com o CSS antigo em cache. */
+        .boxset-trancado { animation: none; }
+        .boxset-noturno .boxset-layer-3 { background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); border-color: #4338ca; }
+        .boxset-noturno .boxset-layer-2 { background: linear-gradient(135deg, #312e81 0%, #3730a3 100%); border-color: #6366f1; }
+        .boxset-noturno .boxset-layer-1 { background: linear-gradient(135deg, #3730a3 0%, #4f46e5 100%); border-color: #818cf8; }
+        .boxset-noturno .boxset-front {
+            position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden;
+            border-radius: 6px 24px 24px 6px; background: #1e1b4b; border-color: #a5b4fc;
+        }
+        .v2-arte { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; filter: saturate(0.75) brightness(0.8); }
+        .v2-veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,27,75,0.35) 0%, rgba(30,27,75,0.05) 35%, rgba(30,27,75,0.55) 60%, rgba(15,23,42,0.97) 100%); }
+        .v2-selo {
+            position: absolute; top: 12px; right: 12px; background: #6366f1; color: #fff;
+            font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 0.8rem;
+            padding: 4px 12px; border-radius: 9999px; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+        }
+        .v2-cadeado {
+            position: absolute; left: 50%; top: 54%; width: 64px; height: 64px; margin: -32px 0 0 -32px;
+            display: flex; align-items: center; justify-content: center; font-size: 2rem; line-height: 1;
+            border-radius: 9999px; background: rgba(30,27,75,0.88); border: 4px solid #c7d2fe;
+            box-shadow: 0 0 0 6px rgba(165,180,252,0.25), 0 8px 18px rgba(0,0,0,0.55);
+        }
+        .v2-rodape { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 12px 16px; text-align: center; }
+        .v2-titulo { display: block; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1; color: #fde68a; text-shadow: 0 2px 4px rgba(0,0,0,0.6); }
+        .v2-sub { display: block; font-weight: 700; font-size: 0.85rem; color: #fcd34d; margin-top: 4px; }
+        .v2-abrir {
+            display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; background: #fbbf24; color: #451a03;
+            font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 0.85rem;
+            padding: 4px 12px; border-radius: 9999px; border: 1px solid #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+        }
+        .boxset-noturno .v2-arte { filter: none; }
+        /* Partes ainda em produção dentro do volume 2 aberto */
+        .parte-trancada .book-cover { filter: saturate(0.6) brightness(0.85); }
+        .parte-trancada .v2-cadeado { width: 48px; height: 48px; margin: -24px 0 0 -24px; font-size: 1.4rem; top: 45%; }
+        .v2-embreve {
+            display: inline-block; margin-top: 10px; background: #c7d2fe; color: #1e1b4b;
+            font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 0.85rem;
+            padding: 4px 14px; border-radius: 9999px; border: 1px solid #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+        }
+        @media (min-width: 640px) { .v2-titulo { font-size: 1.9rem; } }
+        #fileira-volumes { gap: 2.5rem; }
+
+        /* Próximas Obras na Fila: Robin Hood e Viagem ao Centro da Terra */
+        .boxset-robin .boxset-layer-3 { background: linear-gradient(135deg, #064e3b 0%, #065f46 100%); border-color: #047857; }
+        .boxset-robin .boxset-layer-2 { background: linear-gradient(135deg, #065f46 0%, #047857 100%); border-color: #059669; }
+        .boxset-robin .boxset-layer-1 { background: linear-gradient(135deg, #047857 0%, #059669 100%); border-color: #10b981; }
+        .boxset-robin .boxset-front {
+            position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden;
+            border-radius: 6px 24px 24px 6px; background: #064e3b; border-color: #6ee7b7;
+        }
+        .robin-arte {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 50% 30%, #059669 0%, #047857 35%, #064e3b 70%, #022c22 100%);
+        }
+        .boxset-robin .v2-selo { background: #059669; border-color: #a7f3d0; }
+        .boxset-robin .v2-cadeado {
+            background: rgba(6,78,59,0.92); border-color: #6ee7b7;
+            box-shadow: 0 0 0 6px rgba(110,231,183,0.25), 0 8px 18px rgba(0,0,0,0.55);
+        }
+        .boxset-robin .v2-titulo { color: #fef08a; }
+        .boxset-robin .v2-sub { color: #a7f3d0; }
+        .boxset-robin .v2-embreve { background: #a7f3d0; color: #064e3b; }
+
+        .boxset-viagem .boxset-layer-3 { background: linear-gradient(135deg, #451a03 0%, #7c2d12 100%); border-color: #9a3412; }
+        .boxset-viagem .boxset-layer-2 { background: linear-gradient(135deg, #7c2d12 0%, #9a3412 100%); border-color: #c2410c; }
+        .boxset-viagem .boxset-layer-1 { background: linear-gradient(135deg, #9a3412 0%, #c2410c 100%); border-color: #ea580c; }
+        .boxset-viagem .boxset-front {
+            position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden;
+            border-radius: 6px 24px 24px 6px; background: #451a03; border-color: #fdba74;
+        }
+        .viagem-arte {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 50% 30%, #c2410c 0%, #9a3412 35%, #451a03 70%, #1c0a00 100%);
+        }
+        .boxset-viagem .v2-selo { background: #ea580c; border-color: #fed7aa; }
+        .boxset-viagem .v2-cadeado {
+            background: rgba(69,26,3,0.92); border-color: #fdba74;
+            box-shadow: 0 0 0 6px rgba(253,186,116,0.25), 0 8px 18px rgba(0,0,0,0.55);
+        }
+        .boxset-viagem .v2-titulo { color: #fef08a; }
+        .boxset-viagem .v2-sub { color: #fed7aa; }
+        .boxset-viagem .v2-embreve { background: #fed7aa; color: #451a03; }
+
+        /* Animação suave de entrada dos livros espalhados */
+        .book-spread-enter {
+            animation: bookSpread 0.45s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+        }
+        @keyframes bookSpread {
+            0% {
+                opacity: 0;
+                transform: translateY(24px) scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Livro individual quando a coleção está aberta */
+        .book {
+            display: block;
+            transform-origin: bottom center;
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+            animation: bookBob 3.2s ease-in-out infinite;
+        }
+        .book:active { transform: scale(0.96); animation: none; }
+        @keyframes bookBob {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        .book-cover {
+            box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.35), inset 10px 0 12px -8px rgba(0, 0, 0, 0.45);
+        }
+        @keyframes playPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); }
+            50% { transform: scale(1.08); box-shadow: 0 0 0 12px rgba(251, 191, 36, 0); }
+        }
+        .play-pulse { animation: playPulse 1.8s ease-in-out infinite; }
+
+        /* Controles offline de cada volume */
+        .btn-offline {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            cursor: pointer;
+            border-radius: 14px;
+            font-family: Fredoka, sans-serif;
+            font-weight: 700;
+            transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+            box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .btn-offline:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+        }
+        .btn-offline-baixar {
+            background: #F59E0B;
+            color: #451A03;
+            border: 2px solid #B45309;
+            padding: 6px 12px;
+            font-size: 0.85rem;
+            width: 100%;
+            min-height: 44px;
+        }
+        .btn-offline-baixar:hover {
+            background: #FBBF24;
+        }
+        .btn-offline-atualizar {
+            background: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
+            color: #451A03;
+            border: 2px solid #FFFFFF;
+            padding: 6px 10px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            box-shadow: 0 0 0 2px #F59E0B, 0 4px 12px rgba(234, 88, 12, 0.5);
+            min-height: 44px;
+        }
+        .btn-offline-atualizar:hover {
+            filter: brightness(1.1);
+        }
+        .btn-offline-lixeira {
+            background: rgba(127, 29, 29, 0.45);
+            color: #FECACA;
+            border: 2px solid rgba(239, 68, 68, 0.5);
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            font-size: 1.15rem;
+        }
+        .btn-offline-lixeira:hover {
+            background: rgba(220, 38, 38, 0.7);
+            color: #FFFFFF;
+            border-color: #EF4444;
+        }
+        .badge-offline-ok {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            background: rgba(16, 185, 129, 0.25);
+            color: #6EE7B7;
+            border: 2px solid #10B981;
+            border-radius: 14px;
+            padding: 6px 10px;
+            font-family: Fredoka, sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            min-height: 44px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+        }
+        .badge-offline-baixando {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: rgba(245, 158, 11, 0.22);
+            color: #FDE68A;
+            border: 2px solid rgba(245, 158, 11, 0.6);
+            border-radius: 14px;
+            padding: 6px 8px;
+            font-family: Nunito, sans-serif;
+            font-weight: 700;
+            font-size: 0.75rem;
+            min-height: 44px;
+            width: 100%;
+        }
+        #quixote-parts-shelf::-webkit-scrollbar {
+            height: 6px;
+        }
+        #quixote-parts-shelf::-webkit-scrollbar-thumb {
+            background: rgba(245, 158, 11, 0.4);
+            border-radius: 9999px;
+        }
+
+        /* Livro em produção: capa-teaser apagada, com cadeado */
+        .book-teaser {
+            display: block;
+            padding: 0;
+            border: 0;
+            background: none;
+            cursor: pointer;
+            transform-origin: bottom center;
+            transition: transform 0.2s ease;
+            filter: saturate(0.6);
+        }
+        .book-teaser:active { transform: scale(0.96); }
+
+        /* Bandeirinhas dos idiomas */
+        .btn-idioma {
+            width: 34px;
+            height: 32px;
+            padding: 4px 3px;
+            border-radius: 12px;
+            border: 2px solid transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+        }
+        .btn-idioma img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+            opacity: 0.55;
+            filter: saturate(0.7);
+            pointer-events: none;
+        }
+        .btn-idioma:active { transform: scale(0.92); }
+        .btn-idioma.idioma-ativo {
+            background: #FEF3C7;
+            border-color: #F59E0B;
+        }
+        .btn-idioma.idioma-ativo img { opacity: 1; filter: none; }
+        @media (min-width: 640px) {
+            .btn-idioma { width: 40px; height: 36px; }
+        }
+
+        /* Botão discreto de compartilhar no canto superior esquerdo do boxset fechado (abaixo do selo) */
+        .btn-share-boxset {
+            position: absolute;
+            top: 52px;
+            left: 10px;
+            z-index: 25;
+            width: 44px;
+            height: 44px;
+            border-radius: 9999px;
+            border: 2px solid rgba(255, 255, 255, 0.85);
+            background: rgba(15, 23, 42, 0.72);
+            color: #FEF3C7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+            transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .btn-share-boxset:hover {
+            background: rgba(245, 158, 11, 0.95);
+            color: #451A03;
+            transform: scale(1.06);
+        }
+        .btn-share-boxset:active {
+            transform: scale(0.94);
+        }
+        .btn-share-boxset-robin:hover {
+            background: rgba(16, 185, 129, 0.95);
+            color: #022C22;
+        }
+    </style>
+</head>
+<body data-pagina="index" class="flex flex-col items-center px-4 py-5 sm:py-8">
+
+    <!-- Topo: nome da biblioteca + idiomas + botões de controle -->
+    <header class="relative w-full max-w-5xl flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+            <span class="text-4xl sm:text-6xl" aria-hidden="true">📚</span>
+            <h1 class="font-display font-bold text-2xl sm:text-5xl text-amber-300 leading-none drop-shadow-lg" data-i18n="nomeApp">Clássicos Vivos</h1>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+            <!-- Seletor de Idiomas (sincronizado com os livros) -->
+            <div id="seletor-idiomas" data-icon-path="./assets/icones/"></div>
+            <button onclick="toggleFullscreen()" class="btn-round w-11 h-11 sm:w-14 sm:h-14 rounded-2xl bg-indigo-500 border-2 border-indigo-300 text-white text-xl sm:text-2xl flex items-center justify-center cursor-pointer min-h-[48px] min-w-[48px]" aria-label="Tela cheia" title="Tela cheia" data-i18n-aria="telaCheia" data-i18n-title="telaCheia">
+                <i id="fs-icon" class="ph-bold ph-corners-out"></i>
+            </button>
+            <button type="button" id="btn-buscar-versao" class="btn-round w-11 h-11 sm:w-14 sm:h-14 rounded-2xl bg-emerald-600 border-2 border-emerald-300 text-white text-xl sm:text-2xl flex items-center justify-center cursor-pointer min-h-[48px] min-w-[48px]" aria-label="Buscar a versão mais nova" title="Buscar a versão mais nova" data-i18n-aria="buscarVersao" data-i18n-title="buscarVersao">
+                <i class="ph-bold ph-arrows-clockwise"></i>
+            </button>
+            <a href="./sobre.en.html" class="btn-round h-11 sm:h-14 px-3.5 rounded-2xl bg-white/10 border-2 border-white/30 text-amber-100 flex items-center justify-center gap-1.5 font-display font-semibold text-xs sm:text-sm min-h-[48px]" aria-label="Sobre o projeto, para adultos" title="Sobre o projeto (para adultos)" data-i18n-aria="sobreAria" data-i18n-title="sobreTitulo">
+                <i class="ph-bold ph-info text-xl sm:text-2xl"></i>
+                <span class="hidden sm:inline" data-i18n="paraAdultos">Para adultos</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- M-6: Oferecer "Continuar de onde parou" se houver leitura em andamento -->
+    <div id="container-continuar" class="w-full max-w-5xl mt-4 sm:mt-6 hidden"></div>
+
+    <main class="w-full max-w-5xl flex-1 flex flex-col justify-center gap-10 sm:gap-14 py-8 [@media(max-height:820px)]:gap-6 [@media(max-height:820px)]:py-4">
+
+        <!-- Prateleira 1: Dom Quixote, Primeiro Volume (1605) -->
+        <section id="shelf-quixote" class="shelf" aria-label="Dom Quixote de La Mancha">
+
+            <!-- Estado 1: Boxset unificado da coleção (fechada) -->
+            <div id="container-boxset" class="w-full"><div id="fileira-volumes" class="flex flex-wrap items-end justify-center">
+                <div class="relative flex flex-col items-center justify-end">
+                <button type="button" class="btn-share-boxset" data-compartilhar-obra="dom-quixote" aria-label="Compartilhar Dom Quixote (Vol. 1)" title="Compartilhar Dom Quixote (Vol. 1)" data-i18n-aria="compartilharQuixote1Aria" data-i18n-title="compartilharQuixote1Aria">
+                    <i class="ph-bold ph-share-network"></i>
+                </button>
+                <button id="boxset-quixote" type="button" class="boxset-card" aria-expanded="false" aria-label="Coleção Dom Quixote: Primeiro Volume (1605) com 4 partes. Toque para abrir." data-i18n-aria="boxsetAria">
+                    <!-- Camadas simulando volumes empilhados em perspectiva -->
+                    <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
+                    <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
+                    <span class="boxset-layer boxset-layer-1" aria-hidden="true"></span>
+
+                    <!-- Capa principal do boxset -->
+                    <span class="boxset-front relative block aspect-[3/4] rounded-r-3xl rounded-l-lg overflow-hidden bg-amber-100">
+                        <img src="./dom-quixote/imagens/p0-real.webp" alt="Dom Quixote e Sancho Pança" class="absolute inset-0 w-full h-full object-cover object-[30%_50%]" />
+
+                        <!-- Badge da Coleção -->
+                        <span class="absolute top-3 right-3 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-3 py-1 rounded-full border-2 border-white shadow-md flex items-center gap-1.5">
+                            <i class="ph-bold ph-books"></i>
+                            <span data-i18n="colecaoCompletaBadge">Coleção Completa · 4 Partes</span>
+                        </span>
+
+                        <!-- Faixa inferior com título e chamada ao toque -->
+                        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-10 pb-4 px-3 text-center block">
+                            <h2 class="font-display font-bold text-2xl sm:text-3xl text-amber-200 leading-none drop-shadow" data-i18n="domQuixote">Dom Quixote</h2>
+                            <span class="block text-xs sm:text-sm font-semibold text-amber-300 mt-1" data-i18n="colecaoPrimeiroVolume">Primeiro Volume (1605)</span>
+                            <span class="mt-2.5 inline-flex items-center gap-1.5 bg-amber-400 text-amber-950 font-display font-bold text-xs sm:text-sm px-3 py-1 rounded-full border border-white shadow">
+                                <i class="ph-bold ph-arrow-down text-xs"></i>
+                                <span data-i18n="toqueParaAbrir">Toque para abrir a coleção</span>
+                            </span>
+                        </span>
+                    </span>
+                </button>
+                </div>
+
+                <!-- Volume 2 (1615): coleção completa com as Partes 5 a 8 publicadas -->
+                <div class="relative flex flex-col items-center justify-end">
+                    <button type="button" class="btn-share-boxset" data-compartilhar-obra="dom-quixote-2" aria-label="Compartilhar Dom Quixote (Vol. 2)" title="Compartilhar Dom Quixote (Vol. 2)" data-i18n-aria="compartilharQuixote2Aria" data-i18n-title="compartilharQuixote2Aria">
+                        <i class="ph-bold ph-share-network"></i>
+                    </button>
+                    <button id="boxset-quixote-2" type="button" class="boxset-card boxset-noturno" aria-expanded="false" aria-label="Dom Quixote: Segundo Volume (1615). Coleção completa com as Partes 5 a 8. Toque para abrir." data-i18n-aria="boxsetAria2">
+                        <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-1" aria-hidden="true"></span>
+                        <span class="boxset-front">
+                            <img src="./dom-quixote/imagens/parte-5/p0-real.webp" alt="" class="v2-arte" onerror="this.onerror=null;this.src='./dom-quixote/imagens/p0-imag.webp'" />
+                            <span class="v2-veu"></span>
+                            <span class="v2-selo" data-i18n="colecaoSegundoBadge">Coleção Completa · 4 Partes</span>
+                            <span class="v2-rodape">
+                                <span class="v2-titulo" data-i18n="domQuixote">Dom Quixote</span>
+                                <span class="v2-sub" data-i18n="colecaoSegundoVolume">Segundo Volume (1615)</span>
+                                <span class="v2-abrir">
+                                    <i class="ph-bold ph-arrow-down text-xs"></i>
+                                    <span data-i18n="toqueParaAbrir">Toque para abrir a coleção</span>
+                                </span>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+            </div></div>
+
+            <!-- Estado 2: Coleção expandida (as 4 partes alinhadas lateralmente na prateleira) -->
+            <div id="colecao-expandida" class="hidden w-full flex-col items-center">
+                <!-- Barra superior compacta com título da coleção e botão de recolher -->
+                <div class="flex items-center justify-between w-full max-w-4xl mb-2 sm:mb-3 px-2">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl sm:text-3xl" aria-hidden="true">📖</span>
+                        <div>
+                            <h2 class="font-display font-bold text-base sm:text-xl text-amber-200 leading-tight">
+                                <span data-i18n="domQuixote">Dom Quixote</span> · <span data-i18n="colecaoPrimeiroVolume">Primeiro Volume (1605)</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-amber-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-amber-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="dom-quixote" aria-label="Compartilhar Dom Quixote (Vol. 1)" title="Compartilhar Dom Quixote (Vol. 1)" data-i18n-aria="compartilharQuixote1Aria" data-i18n-title="compartilharQuixote1Aria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Prateleira com as 4 partes alinhadas lateralmente -->
+                <div id="quixote-parts-shelf" class="flex flex-nowrap overflow-x-auto sm:overflow-x-visible justify-start sm:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-4xl mx-auto px-2 pb-1">
+                    <!-- Parte 1 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter">
+                        <a id="link-parte-1" href="./dom-quixote/parte-1.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 1">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-amber-100 shadow-md">
+                                <img src="./dom-quixote/imagens/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover object-[30%_50%]" />
+                                <span id="badge-parte-1" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 1</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-1" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p1TituloCurto">O Cavaleiro da Super Imaginação</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-1" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 2 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -0.6s">
+                        <a id="link-parte-2" href="./dom-quixote/parte-2.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 2">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-amber-200 to-orange-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🐑</span>
+                                <img src="./dom-quixote/imagens/parte-2/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-2" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 2</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-2" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p2TituloCurto">Exércitos de Lã e o Elmo Encantado</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-2" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 3 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.2s">
+                        <a id="link-parte-3" href="./dom-quixote/parte-3.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 3">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-emerald-200 to-teal-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">⛰️</span>
+                                <img src="./dom-quixote/imagens/parte-3/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-3" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 3</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-3" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p3TituloCurto">Serra Morena e a Princesa Micomicona</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-3" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 4 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.8s">
+                        <a id="link-parte-4" href="./dom-quixote/parte-4.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 4">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-sky-200 to-indigo-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🛡️</span>
+                                <img src="./dom-quixote/imagens/parte-4/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-4" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 4</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-4" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p4TituloCurto">O Elmo, a Bacia e a Jaula Encantada</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-4" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estado 2b: Segundo volume expandido (Partes 5 a 8 publicadas) -->
+            <div id="colecao-expandida-2" class="hidden w-full flex-col items-center">
+                <div class="flex items-center justify-between w-full max-w-4xl mb-2 sm:mb-3 px-2">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl sm:text-3xl" aria-hidden="true">🦁</span>
+                        <div>
+                            <h2 class="font-display font-bold text-base sm:text-xl text-amber-200 leading-tight">
+                                <span data-i18n="domQuixote">Dom Quixote</span> · <span data-i18n="colecaoSegundoVolume">Segundo Volume (1615)</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-amber-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-amber-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="dom-quixote-2" aria-label="Compartilhar Dom Quixote (Vol. 2)" title="Compartilhar Dom Quixote (Vol. 2)" data-i18n-aria="compartilharQuixote2Aria" data-i18n-title="compartilharQuixote2Aria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao-2" type="button" class="btn-round bg-amber-400 hover:bg-amber-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-amber-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="quixote-parts-shelf-2" class="flex flex-nowrap overflow-x-auto sm:overflow-x-visible justify-start sm:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-4xl mx-auto px-2 pb-1">
+                    <!-- Parte 5 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter">
+                        <a id="link-parte-5" href="./dom-quixote/parte-5.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 5">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-amber-200 to-orange-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🦁</span>
+                                <img src="./dom-quixote/imagens/parte-5/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-5" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 5</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-5" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p5TituloCurto">O Livro Famoso e o Cavaleiro dos Leões</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-5" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 6 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -0.6s">
+                        <a id="link-parte-6" href="./dom-quixote/parte-6.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 6">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-sky-200 to-indigo-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🎠</span>
+                                <img src="./dom-quixote/imagens/parte-6/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-6" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 6</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-6" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p6TituloCurto">O Teatrinho, o Barco e o Cavalo Voador</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-6" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 7 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.2s">
+                        <a id="link-parte-7" href="./dom-quixote/parte-7.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 7">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-emerald-200 to-teal-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🏝️</span>
+                                <img src="./dom-quixote/imagens/parte-7/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-7" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 7</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-7" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p7TituloCurto">Sancho, Governador da Ilha</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-7" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 8 -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.8s">
+                        <a id="link-parte-8" href="./dom-quixote/parte-8.en.html" class="book w-full flex flex-col" aria-label="Ler Dom Quixote, parte 8">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-amber-500 bg-gradient-to-b from-slate-200 to-indigo-300 shadow-md">
+                                <span class="absolute inset-x-0 bottom-3 flex justify-center text-4xl" aria-hidden="true">🌙</span>
+                                <img src="./dom-quixote/imagens/parte-8/p0-real.webp" alt="" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-parte-8" class="absolute top-2 right-2 bg-rose-500 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow">Parte 8</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-parte-8" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="p8TituloCurto">O Cavaleiro da Branca Lua</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-8" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prateleira 2: Robin Hood (Partes 1 a 6 publicadas) -->
+        <section id="shelf-robin-hood" class="shelf" aria-label="Robin Hood" data-i18n-aria="shelfRobinHood">
+            <div id="container-boxset-robin" class="w-full flex justify-center">
+                <div class="relative flex flex-col items-center justify-end">
+                    <button type="button" class="btn-share-boxset btn-share-boxset-robin" data-compartilhar-obra="robin-hood" aria-label="Compartilhar Robin Hood" title="Compartilhar Robin Hood" data-i18n-aria="compartilharRobinAria" data-i18n-title="compartilharRobinAria">
+                        <i class="ph-bold ph-share-network"></i>
+                    </button>
+                    <button id="boxset-robin-hood" type="button" class="boxset-card boxset-noturno boxset-robin" aria-expanded="false" aria-label="Coleção Robin Hood: Partes 1 a 6 disponíveis. Toque para abrir." data-i18n-aria="boxsetRobinAria">
+                        <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-1" aria-hidden="true"></span>
+                        <span class="boxset-front">
+                            <img src="./robin-hood/imagens/parte-1/p0-real.webp" alt="Robin Hood, Lady Mariana, Grilo e João Pequeno" class="v2-arte" />
+                            <span class="v2-veu"></span>
+                            <span class="v2-selo" data-i18n="rhBadgeDisponivel">Partes 1 a 6 · Disponíveis</span>
+                            <span class="v2-rodape">
+                                <span class="v2-titulo" data-i18n="robinHood">Robin Hood</span>
+                                <span class="v2-sub" data-i18n="robinHoodSub">O Herói de Sherwood</span>
+                                <span class="v2-abrir">
+                                    <i class="ph-bold ph-arrow-down text-xs"></i>
+                                    <span data-i18n="toqueParaAbrir">Toque para abrir a coleção</span>
+                                </span>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="colecao-expandida-robin" class="hidden w-full flex-col items-center">
+                <div class="flex items-center justify-between w-full max-w-5xl mb-2 sm:mb-3 px-2">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl sm:text-3xl" aria-hidden="true">🏹</span>
+                        <div>
+                            <h2 class="font-display font-bold text-base sm:text-xl text-emerald-200 leading-tight">
+                                <span data-i18n="robinHood">Robin Hood</span> · <span data-i18n="robinHoodSub">O Herói de Sherwood</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-emerald-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-emerald-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="robin-hood" aria-label="Compartilhar Robin Hood" title="Compartilhar Robin Hood" data-i18n-aria="compartilharRobinAria" data-i18n-title="compartilharRobinAria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao-robin" type="button" class="btn-round bg-emerald-400 hover:bg-emerald-300 text-emerald-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-emerald-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="robin-parts-shelf" class="flex flex-nowrap overflow-x-auto lg:overflow-x-visible justify-start lg:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-5xl mx-auto px-2 pb-1">
+                    <!-- Parte 1 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter">
+                        <a id="link-rh-parte-1" href="./robin-hood/parte-1.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 1" data-i18n-aria="rhLerParte1">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-1/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-1" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte1Badge">Parte 1</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-1" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh1TituloCurto">O Segredo da Floresta de Xervedo</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-1" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 2 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -0.4s">
+                        <a id="link-rh-parte-2" href="./robin-hood/parte-2.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 2" data-i18n-aria="rhLerParte2">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-2/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-2" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte2Badge">Parte 2</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-2" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh2TituloCurto">A Flecha de Ouro e o Resgate na Torre</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-2" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 3 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -0.8s">
+                        <a id="link-rh-parte-3" href="./robin-hood/parte-3.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 3" data-i18n-aria="rhLerParte3">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-3/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-3" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte3Badge">Parte 3</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-3" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh3TituloCurto">O Açougueiro e a Cozinha do Castelo</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-3" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 4 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.2s">
+                        <a id="link-rh-parte-4" href="./robin-hood/parte-4.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 4" data-i18n-aria="rhLerParte4">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-4/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-4" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte4Badge">Parte 4</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-4" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh4TituloCurto">A Canção de Cauã</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-4" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 5 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.6s">
+                        <a id="link-rh-parte-5" href="./robin-hood/parte-5.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 5" data-i18n-aria="rhLerParte5">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-5/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-5" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte5Badge">Parte 5</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-5" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh5TituloCurto">A Força da Canção</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-5" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 6 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -2.0s">
+                        <a id="link-rh-parte-6" href="./robin-hood/parte-6.en.html" class="book w-full flex flex-col" aria-label="Ler Robin Hood, parte 6" data-i18n-aria="rhLerParte6">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-emerald-400 bg-emerald-950 shadow-md">
+                                <img src="./robin-hood/imagens/parte-6/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-rh-parte-6" class="absolute top-2 right-2 bg-emerald-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte6Badge">Parte 6</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-emerald-950/95 via-emerald-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-rh-parte-6" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="rh6TituloCurto">O Hóspede Encapuzado e as Novas Leis</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-rh-6" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prateleira 3: Viagem ao Centro da Terra -->
+        <section id="shelf-viagem" class="shelf" aria-label="Viagem ao Centro da Terra" data-i18n-aria="shelfViagem">
+            <div class="w-full flex justify-center">
+                <div class="flex flex-col items-center justify-end">
+                    <button id="boxset-viagem" type="button" class="boxset-card boxset-noturno boxset-trancado boxset-viagem" data-em-producao="viagem-ao-centro-da-terra" aria-label="Viagem ao Centro da Terra. Nova adaptação na fila, com cadeado até ser liberada." data-i18n-aria="boxsetViagemAria">
+                        <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
+                        <span class="boxset-layer boxset-layer-1" aria-hidden="true"></span>
+                        <span class="boxset-front">
+                            <span class="viagem-arte" aria-hidden="true"></span>
+                            <span class="absolute inset-x-0 top-14 flex justify-center text-7xl opacity-40 select-none pointer-events-none" aria-hidden="true">🌋</span>
+                            <span class="v2-veu"></span>
+                            <span class="v2-selo" data-i18n="emBreveNovaObra">Em breve · Nova Adaptação</span>
+                            <span class="v2-cadeado" aria-hidden="true">🔒</span>
+                            <span class="v2-rodape">
+                                <span class="v2-titulo" data-i18n="viagemCentroTerra">Viagem ao Centro da Terra</span>
+                                <span class="v2-sub" data-i18n="viagemCentroTerraSub">Júlio Verne</span>
+                                <span class="v2-embreve" data-i18n="emBreve">Em breve</span>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <script src="./assets/js/offline-manager.js"></script>
+    <script>
+        function toggleFullscreen() {
+            const docEl = document.documentElement;
+            if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+                const req = docEl.requestFullscreen || docEl.webkitRequestFullscreen;
+                if (req) req.call(docEl).catch(() => {});
+            } else {
+                const exit = document.exitFullscreen || document.webkitExitFullscreen;
+                if (exit) exit.call(document).catch(() => {});
+            }
+        }
+
+        document.addEventListener('fullscreenchange', () => {
+            const icon = document.getElementById('fs-icon');
+            if (icon) {
+                icon.className = document.fullscreenElement ? 'ph-bold ph-corners-in' : 'ph-bold ph-corners-out';
+            }
+        });
+
+        /* Síntese sonora procedural Web Audio API para expansão, recolhimento e ações offline */
+        let portalAudioCtx = null;
+        function playPortalSound(type) {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                if (!portalAudioCtx) portalAudioCtx = new AudioCtx();
+                if (portalAudioCtx.state === 'suspended') portalAudioCtx.resume();
+                const now = portalAudioCtx.currentTime;
+
+                if (type === 'expand') {
+                    // Arpeggio harmônico ascendente acolhedor
+                    const notes = [440, 554.37, 659.25, 880];
+                    notes.forEach((freq, idx) => {
+                        const osc = portalAudioCtx.createOscillator();
+                        const gain = portalAudioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.045);
+                        gain.gain.setValueAtTime(0.08, now + idx * 0.045);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.045 + 0.22);
+                        osc.connect(gain);
+                        gain.connect(portalAudioCtx.destination);
+                        osc.start(now + idx * 0.045);
+                        osc.stop(now + idx * 0.045 + 0.22);
+                    });
+                } else if (type === 'collapse') {
+                    // Tom suave descendente de recolhimento
+                    const notes = [659.25, 523.25, 392];
+                    notes.forEach((freq, idx) => {
+                        const osc = portalAudioCtx.createOscillator();
+                        const gain = portalAudioCtx.createGain();
+                        osc.type = 'sine';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.04);
+                        gain.gain.setValueAtTime(0.06, now + idx * 0.04);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.04 + 0.16);
+                        osc.connect(gain);
+                        gain.connect(portalAudioCtx.destination);
+                        osc.start(now + idx * 0.04);
+                        osc.stop(now + idx * 0.04 + 0.16);
+                    });
+                } else if (type === 'download-start') {
+                    const osc = portalAudioCtx.createOscillator();
+                    const gain = portalAudioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(523.25, now);
+                    osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.12);
+                    gain.gain.setValueAtTime(0.08, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+                    osc.connect(gain);
+                    gain.connect(portalAudioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.15);
+                } else if (type === 'download-success') {
+                    // Fanfarra triunfal alegre
+                    const notes = [523.25, 659.25, 783.99, 1046.50];
+                    notes.forEach((freq, idx) => {
+                        const osc = portalAudioCtx.createOscillator();
+                        const gain = portalAudioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+                        gain.gain.setValueAtTime(0.09, now + idx * 0.06);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.3);
+                        osc.connect(gain);
+                        gain.connect(portalAudioCtx.destination);
+                        osc.start(now + idx * 0.06);
+                        osc.stop(now + idx * 0.06 + 0.3);
+                    });
+                } else if (type === 'trash') {
+                    const osc = portalAudioCtx.createOscillator();
+                    const gain = portalAudioCtx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(392, now);
+                    osc.frequency.exponentialRampToValueAtTime(196, now + 0.15);
+                    gain.gain.setValueAtTime(0.07, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+                    osc.connect(gain);
+                    gain.connect(portalAudioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.18);
+                } else if (type === 'share') {
+                    const notes = [587.33, 880];
+                    notes.forEach((freq, idx) => {
+                        const osc = portalAudioCtx.createOscillator();
+                        const gain = portalAudioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.055);
+                        gain.gain.setValueAtTime(0.07, now + idx * 0.055);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.055 + 0.18);
+                        osc.connect(gain);
+                        gain.connect(portalAudioCtx.destination);
+                        osc.start(now + idx * 0.055);
+                        osc.stop(now + idx * 0.055 + 0.18);
+                    });
+                }
+            } catch (e) {}
+        }
+
+        /* Toast flutuante de confirmação */
+        let toastTimeout = null;
+        function showToast(msg) {
+            let toast = document.getElementById('cv-toast');
+            if (!toast) {
+                toast = document.createElement('div');
+                toast.id = 'cv-toast';
+                toast.className = 'fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-amber-950/95 text-amber-100 border-2 border-amber-400 rounded-2xl px-5 py-3 shadow-2xl flex items-center gap-2.5 backdrop-blur-sm transition-all duration-300 pointer-events-none opacity-0 translate-y-3';
+                document.body.appendChild(toast);
+            }
+            toast.innerHTML = `<span class="text-xl" aria-hidden="true">✨</span><span class="font-display font-semibold text-xs sm:text-sm">${msg}</span>`;
+            toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+            }, 3500);
+        }
+
+        /* Renderização dinâmica dos controles offline em cada volume */
+        function renderControlesOffline(parte) {
+            const el = document.getElementById(`offline-ctrl-${parte}`);
+            if (!el || !window.CV_OFFLINE) return;
+
+            const d = window.CV_I18N ? window.CV_I18N.getDicionario() : null;
+            const statusObj = window.CV_OFFLINE.obterStatus(parte);
+            const status = statusObj.status;
+
+            const txtBaixar = d?.baixarVolume || 'Baixar';
+            const txtBaixado = d?.volumeBaixado || 'Offline';
+            const txtAtualizar = d?.atualizarVolume || 'Atualizar';
+            const txtBaixando = d?.baixandoVolume || 'Baixando...';
+            const numParte = String(parte).replace(/^rh-/, '');
+            const ariaBaixar = d?.baixarVolumeAria ? d.baixarVolumeAria(numParte) : `Baixar Parte ${numParte}`;
+            const ariaLimpar = d?.limparVolumeAria ? d.limparVolumeAria(numParte) : `Limpar Parte ${numParte}`;
+            const ariaAtualizar = d?.atualizarVolumeAria ? d.atualizarVolumeAria(numParte) : `Atualizar Parte ${numParte}`;
+
+            if (status === 'baixando') {
+                el.innerHTML = `
+                    <div class="badge-offline-baixando" role="status" aria-live="polite">
+                        <i class="ph-bold ph-arrows-clockwise animate-spin text-sm"></i>
+                        <span>${txtBaixando} ${statusObj.porcentagem || 0}%</span>
+                    </div>
+                `;
+            } else if (status === 'baixado') {
+                el.innerHTML = `
+                    <div class="flex items-center justify-between w-full gap-1.5">
+                        <span class="badge-offline-ok flex-1" title="${txtBaixado}">
+                            <i class="ph-bold ph-check-circle text-base text-emerald-400"></i>
+                            <span>${txtBaixado}</span>
+                        </span>
+                        <button type="button" class="btn-offline btn-offline-lixeira" data-parte="${parte}" data-acao="excluir" aria-label="${ariaLimpar}" title="${ariaLimpar}">
+                            <i class="ph-bold ph-trash text-base"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (status === 'atualizacao') {
+                el.innerHTML = `
+                    <div class="flex items-center justify-between w-full gap-1.5">
+                        <button type="button" class="btn-offline btn-offline-atualizar flex-1" data-parte="${parte}" data-acao="atualizar" aria-label="${ariaAtualizar}" title="${ariaAtualizar}">
+                            <i class="ph-bold ph-arrows-clockwise text-base"></i>
+                            <span>${txtAtualizar}</span>
+                        </button>
+                        <button type="button" class="btn-offline btn-offline-lixeira" data-parte="${parte}" data-acao="excluir" aria-label="${ariaLimpar}" title="${ariaLimpar}">
+                            <i class="ph-bold ph-trash text-base"></i>
+                        </button>
+                    </div>
+                `;
+            } else {
+                el.innerHTML = `
+                    <button type="button" class="btn-offline btn-offline-baixar" data-parte="${parte}" data-acao="baixar" aria-label="${ariaBaixar}">
+                        <i class="ph-bold ph-download-simple text-base"></i>
+                        <span>${txtBaixar}</span>
+                    </button>
+                `;
+            }
+        }
+
+        function renderTodosControlesOffline() {
+            // Lê as barras presentes na página (Quixote 1–8, Robin Hood rh-1, rh-2…),
+            // para que cada parte nova ganhe os botões sem precisar mexer nesta lista.
+            document.querySelectorAll('[id^="offline-ctrl-"]').forEach(el => {
+                const chave = el.id.slice('offline-ctrl-'.length);
+                renderControlesOffline(/^\d+$/.test(chave) ? Number(chave) : chave);
+            });
+        }
+
+        async function acaoOffline(parte, tipo) {
+            const d = window.CV_I18N ? window.CV_I18N.getDicionario() : null;
+            if (!window.CV_OFFLINE) return;
+
+            if (tipo === 'baixar' || tipo === 'atualizar') {
+                playPortalSound('download-start');
+                try {
+                    await window.CV_OFFLINE.baixarVolume(parte);
+                    renderControlesOffline(parte);
+                    playPortalSound('download-success');
+                    const numParte = String(parte).replace(/^rh-/, '');
+                    const msg = d?.toastBaixado ? d.toastBaixado(numParte) : `Parte ${numParte} pronta para leitura offline! ✨`;
+                    showToast(msg);
+                } catch (err) {
+                    alert('Não foi possível concluir o download offline. Verifique sua conexão.');
+                }
+            } else if (tipo === 'excluir') {
+                const confMsg = d?.confirmarLimpeza || 'Deseja remover os arquivos locais desta parte do tablet para liberar espaço?';
+                if (confirm(confMsg)) {
+                    await window.CV_OFFLINE.excluirVolume(parte);
+                    renderControlesOffline(parte);
+                    playPortalSound('trash');
+                    const numParte = String(parte).replace(/^rh-/, '');
+                    const msg = d?.toastLimpo ? d.toastLimpo(numParte) : `Arquivos locais da Parte ${numParte} removidos do tablet.`;
+                    showToast(msg);
+                }
+            }
+        }
+
+        /* Controle do estado de expansão/recolhimento da Coleção */
+        // volume 1 → #colecao-expandida (Partes 1 a 4); volume 2 → #colecao-expandida-2 (Partes 5 a 8)
+        let volumeAberto = 1;
+        function setColecaoExpandida(expandir, emitirSom = true, volume = volumeAberto) {
+            volumeAberto = volume;
+            const containerBox = document.getElementById('container-boxset');
+            const colecaoExp = document.getElementById(volume === 2 ? 'colecao-expandida-2' : 'colecao-expandida');
+            const btnBox = document.getElementById(volume === 2 ? 'boxset-quixote-2' : 'boxset-quixote');
+            if (!containerBox || !colecaoExp) return;
+
+            if (expandir) {
+                if (emitirSom) playPortalSound('expand');
+                containerBox.classList.add('hidden');
+                colecaoExp.classList.remove('hidden');
+                colecaoExp.classList.add('flex');
+                if (btnBox) btnBox.setAttribute('aria-expanded', 'true');
+                renderTodosControlesOffline();
+                const p1Link = document.getElementById(volume === 2 ? 'link-parte-5' : 'link-parte-1');
+                if (p1Link) p1Link.focus();
+            } else {
+                if (emitirSom) playPortalSound('collapse');
+                colecaoExp.classList.add('hidden');
+                colecaoExp.classList.remove('flex');
+                containerBox.classList.remove('hidden');
+                if (btnBox) {
+                    btnBox.setAttribute('aria-expanded', 'false');
+                    btnBox.focus();
+                }
+            }
+        }
+
+        document.getElementById('boxset-quixote')?.addEventListener('click', () => setColecaoExpandida(true, true, 1));
+        document.getElementById('btn-fechar-colecao')?.addEventListener('click', () => setColecaoExpandida(false, true, 1));
+        document.getElementById('boxset-quixote-2')?.addEventListener('click', () => setColecaoExpandida(true, true, 2));
+        document.getElementById('btn-fechar-colecao-2')?.addEventListener('click', () => setColecaoExpandida(false, true, 2));
+
+        function setRobinExpandido(expandir, emitirSom = true) {
+            const box = document.getElementById('container-boxset-robin');
+            const exp = document.getElementById('colecao-expandida-robin');
+            const btn = document.getElementById('boxset-robin-hood');
+            if (!box || !exp) return;
+            if (expandir) {
+                if (emitirSom) playPortalSound('expand');
+                box.classList.add('hidden');
+                exp.classList.remove('hidden');
+                exp.classList.add('flex');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
+                renderTodosControlesOffline();
+                document.getElementById('link-rh-parte-1')?.focus();
+            } else {
+                if (emitirSom) playPortalSound('collapse');
+                exp.classList.add('hidden');
+                exp.classList.remove('flex');
+                box.classList.remove('hidden');
+                if (btn) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    btn.focus();
+                }
+            }
+        }
+        document.getElementById('boxset-robin-hood')?.addEventListener('click', () => setRobinExpandido(true, true));
+        document.getElementById('btn-fechar-colecao-robin')?.addEventListener('click', () => setRobinExpandido(false, true));
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                [1, 2].forEach(v => {
+                    const colecaoExp = document.getElementById(v === 2 ? 'colecao-expandida-2' : 'colecao-expandida');
+                    if (colecaoExp && !colecaoExp.classList.contains('hidden')) setColecaoExpandida(false, true, v);
+                });
+                const robinExp = document.getElementById('colecao-expandida-robin');
+                if (robinExp && !robinExp.classList.contains('hidden')) setRobinExpandido(false, true);
+            }
+        });
+
+        // Delegação de cliques nos botões de controle offline
+        ['quixote-parts-shelf', 'quixote-parts-shelf-2', 'robin-parts-shelf'].forEach(id => document.getElementById(id)?.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-acao]');
+            if (!btn) return;
+            e.preventDefault();
+            e.stopPropagation();
+            const parte = btn.dataset.parte;
+            const acao = btn.dataset.acao;
+            if (parte && acao) acaoOffline(parte, acao);
+        }));
+
+        /* Compartilhamento de cada obra com link dedicado (Open Graph + abertura automática da estante) */
+        const SITE_OFICIAL = 'https://geraldotfilho.github.io/classicos-vivos/';
+        const OBRAS_COMPARTILHAR = {
+            'dom-quixote': {
+                caminho: './dom-quixote/',
+                titulo: 'Dom Quixote (Vol. 1) — Clássicos Vivos',
+                texto: 'Leia Dom Quixote (Primeiro Volume) no Clássicos Vivos!',
+                nomePadrao: 'Dom Quixote (Vol. 1)',
+                chaveNome: 'compartilharNomeQuixote1'
+            },
+            'dom-quixote-2': {
+                caminho: './dom-quixote/volume-2/',
+                titulo: 'Dom Quixote (Vol. 2) — Clássicos Vivos',
+                texto: 'Leia Dom Quixote (Segundo Volume) no Clássicos Vivos!',
+                nomePadrao: 'Dom Quixote (Vol. 2)',
+                chaveNome: 'compartilharNomeQuixote2'
+            },
+            'robin-hood': {
+                caminho: './robin-hood/',
+                titulo: 'Robin Hood — Clássicos Vivos',
+                texto: 'Leia Robin Hood no Clássicos Vivos!',
+                nomePadrao: 'Robin Hood',
+                chaveNome: 'robinHood'
+            }
+        };
+
+        function linkDaObra(slug) {
+            const obra = OBRAS_COMPARTILHAR[slug];
+            if (!obra) return SITE_OFICIAL;
+            const base = window.location.protocol === 'file:' ? SITE_OFICIAL : window.location.href;
+            return new URL(obra.caminho, base).href;
+        }
+
+        async function copiarTexto(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                try {
+                    await navigator.clipboard.writeText(texto);
+                    return true;
+                } catch (e) {}
+            }
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = texto;
+                ta.setAttribute('readonly', '');
+                ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;';
+                document.body.appendChild(ta);
+                ta.select();
+                const ok = document.execCommand('copy');
+                ta.remove();
+                return ok;
+            } catch (e) {
+                return false;
+            }
+        }
+
+        async function compartilharObra(slug) {
+            const obra = OBRAS_COMPARTILHAR[slug];
+            if (!obra) return;
+            const d = window.CV_I18N ? window.CV_I18N.getDicionario() : null;
+            const url = linkDaObra(slug);
+            const nomeObra = (d && d[obra.chaveNome]) || obra.nomePadrao;
+            const titulo = (d && d.compartilharTitulo) ? d.compartilharTitulo(nomeObra) : obra.titulo;
+            const texto = (d && d.compartilharTexto) ? d.compartilharTexto(nomeObra) : obra.texto;
+
+            playPortalSound('share');
+
+            if (navigator.share) {
+                try {
+                    await navigator.share({ title: titulo, text: texto, url });
+                    return;
+                } catch (err) {
+                    if (err && err.name === 'AbortError') return;
+                }
+            }
+
+            const copiado = await copiarTexto(url);
+            if (copiado) {
+                const msg = (d && d.toastLinkCopiado)
+                    ? d.toastLinkCopiado(nomeObra)
+                    : `Link de ${nomeObra} copiado! 🔗`;
+                showToast(msg);
+            } else {
+                window.prompt(titulo, url);
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-compartilhar-obra]');
+            if (!btn) return;
+            e.preventDefault();
+            e.stopPropagation();
+            compartilharObra(btn.dataset.compartilharObra);
+        });
+
+        /* Abertura automática da estante quando o leitor chega por um link compartilhado (?obra=...) */
+        function abrirObraDaUrl() {
+            const params = new URLSearchParams(window.location.search);
+            const obra = (params.get('obra') || '').trim().toLowerCase();
+            if (!obra) return;
+
+            let alvo = null;
+            if (obra === 'robin-hood') {
+                setRobinExpandido(true, false);
+                alvo = document.getElementById('shelf-robin-hood');
+            } else if (obra === 'dom-quixote' || obra === 'dom-quixote-1') {
+                setColecaoExpandida(true, false, 1);
+                alvo = document.getElementById('shelf-quixote');
+            } else if (obra === 'dom-quixote-2') {
+                setColecaoExpandida(true, false, 2);
+                alvo = document.getElementById('shelf-quixote');
+            }
+
+            if (alvo) {
+                requestAnimationFrame(() => {
+                    alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                });
+            }
+        }
+
+        if (window.CV_OFFLINE) {
+            window.CV_OFFLINE.adicionarListener((parte) => renderControlesOffline(parte));
+        }
+        window.addEventListener('cv-idioma-mudou', () => renderTodosControlesOffline());
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTodosControlesOffline();
+            abrirObraDaUrl();
+        });    </script>
+        <script src="./assets/js/acervo.js"></script>
+    <script src="./assets/js/i18n-site.js"></script>
+
+    <!-- Botão "Buscar a versão mais nova" (🔄 verde no topo). Fica AQUI, no HTML, de propósito: a estante
+         sempre vem da rede, mas os .js e .css podem estar velhos no aparelho (era o caso do tablet preso na
+         versão antiga, 2026-11-14), e o botão precisa funcionar justamente nesse caso. Por isso não depende
+         de nenhum outro arquivo: textos e estilos próprios. -->
+    <script>
+    (function () {
+        var TEXTOS = {
+            pt: { procurando: 'Procurando a versão mais nova…', baixando: 'Baixando a versão nova… (pode levar um minutinho)', emDia: 'Você já tem a versão mais nova ✓', recarregando: 'Recarregando…', semInternet: 'Sem internet agora: tente de novo mais tarde.', erro: 'Não deu para conferir agora. Tente de novo.', versao: 'versão' },
+            en: { procurando: 'Looking for the newest version…', baixando: 'Downloading the new version… (this may take a minute)', emDia: 'You already have the newest version ✓', recarregando: 'Reloading…', semInternet: 'No internet right now: please try again later.', erro: 'Could not check right now. Please try again.', versao: 'version' },
+            fr: { procurando: 'Recherche de la version la plus récente…', baixando: 'Téléchargement de la nouvelle version… (cela peut prendre une minute)', emDia: 'Vous avez déjà la version la plus récente ✓', recarregando: 'Rechargement…', semInternet: 'Pas d’internet pour l’instant : réessayez plus tard.', erro: 'Impossible de vérifier maintenant. Réessayez.', versao: 'version' },
+            es: { procurando: 'Buscando la versión más nueva…', baixando: 'Descargando la versión nueva… (puede tardar un minuto)', emDia: 'Ya tienes la versión más nueva ✓', recarregando: 'Recargando…', semInternet: 'Sin internet ahora: inténtalo de nuevo más tarde.', erro: 'No se pudo comprobar ahora. Inténtalo de nuevo.', versao: 'versión' }
+        };
+        function textos() {
+            var id = 'pt';
+            try { id = localStorage.getItem('cv-idioma') || 'pt'; } catch (e) {}
+            return TEXTOS[id] || TEXTOS.pt;
+        }
+        function aviso(texto, girando) {
+            var el = document.getElementById('aviso-versao');
+            if (!el) {
+                el = document.createElement('div');
+                el.id = 'aviso-versao';
+                el.setAttribute('role', 'status');
+                el.setAttribute('aria-live', 'polite');
+                el.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;max-width:90vw;' +
+                    'display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:18px;border:3px solid #fbbf24;' +
+                    'background:#451a03;color:#fef3c7;font:600 17px/1.3 Fredoka,Nunito,system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.5);';
+                document.body.appendChild(el);
+            }
+            el.innerHTML = (girando ? '<span style="display:inline-block;width:18px;height:18px;border:3px solid #fbbf24;border-top-color:transparent;border-radius:50%;animation:cv-gira .8s linear infinite;flex:none"></span>' : '') + '<span></span>';
+            el.lastChild.textContent = texto;
+            clearTimeout(el._fim);
+            return el;
+        }
+        function sumir(ms) {
+            var el = document.getElementById('aviso-versao');
+            if (el) el._fim = setTimeout(function () { el.remove(); }, ms);
+        }
+        function esperarAtivacao(sw, limite) {
+            return new Promise(function (ok) {
+                if (sw.state === 'activated') return ok();
+                var t = setTimeout(ok, limite);
+                var pular = function () { if (sw.state === 'installed') sw.postMessage({ type: 'SKIP_WAITING' }); };
+                sw.addEventListener('statechange', function () {
+                    pular();
+                    if (sw.state === 'activated' || sw.state === 'redundant') { clearTimeout(t); ok(); }
+                });
+                pular();
+            });
+        }
+        function versaoAtiva() {
+            if (!('caches' in window)) return Promise.resolve('');
+            return caches.keys().then(function (ks) {
+                var k = ks.filter(function (n) { return n.indexOf('classicos-vivos-') === 0; })[0];
+                return k ? k.slice('classicos-vivos-'.length, 'classicos-vivos-'.length + 6) : '';
+            }).catch(function () { return ''; });
+        }
+        var ocupado = false;
+        function buscar() {
+            if (ocupado) return;
+            var T = textos();
+            ocupado = true;
+            aviso(T.procurando, true);   // retorno imediato ao toque
+            var fim = function (texto, ms) { aviso(texto); sumir(ms); ocupado = false; };
+            var recarregar = function (texto, ms) {
+                aviso(texto, true);
+                setTimeout(function () { location.reload(); }, ms);
+            };
+            if (!('serviceWorker' in navigator) || location.protocol.indexOf('http') !== 0) return recarregar(T.recarregando, 800);
+            if (navigator.onLine === false) return fim(T.semInternet, 5000);
+            navigator.serviceWorker.getRegistration().then(function (reg) {
+                if (!reg) return recarregar(T.recarregando, 800);
+                return reg.update().then(function () {
+                    var novo = reg.installing || reg.waiting;
+                    if (novo) {
+                        aviso(T.baixando, true);
+                        return esperarAtivacao(novo, 180000).then(function () { recarregar(T.recarregando, 400); });
+                    }
+                    // Já em dia: mostra por um tempo e recarrega, para a página usar a versão ativa
+                    return versaoAtiva().then(function (v) {
+                        aviso(T.emDia + (v ? ' (' + T.versao + ' ' + v + ')' : ''));
+                        setTimeout(function () { aviso(T.recarregando, true); location.reload(); }, 2500);
+                    });
+                });
+            }).catch(function () { fim(navigator.onLine === false ? T.semInternet : T.erro, 5000); });
+        }
+        var st = document.createElement('style');
+        st.textContent = '@keyframes cv-gira{to{transform:rotate(360deg)}}';
+        document.head.appendChild(st);
+        var btn = document.getElementById('btn-buscar-versao');
+        if (btn) btn.addEventListener('click', buscar);
+    })();
+    </script>
+</body>
+</html>
