@@ -1,0 +1,92 @@
+{
+  "indice": 9,
+  "hash": "43e9826238",
+  "capitulo": "🌾 Capítulo 80 • A Farinha Derramada",
+  "titulo": "Reparação em Vez de Vingança",
+  "texto": "Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo: — Então eu também quero justiça! Esse Robin Hood roubou meu saco de moedas! Guardas, uma cela bem trancada para ele! Dona Rosa do Prado deu um passo à frente e rebateu na hora: — Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas? Já voltou inteiro, com recibo assinado! E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!\n\nO Barão bateu o pé, vermelho de raiva: — Estava tudo escrito no papel da lei! Quem não paga no dia perde a terra, e pronto! O povo protestou que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho.\n\nEntão Grilo, sempre tão quietinho, subiu num banco e ergueu a voz. Todos calaram para ouvir o filho do moleiro: — Se alguém derruba a {{FARINHA|FA • RI • NHA|🌾}} do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão? Enche a barriga de quem ficou sem pão? Vingança só deixa celas cheias e panelas vazias! Mais importante que punição é a {{REPARAÇÃO|RE • PA • RA • ÇÃO|🤝}}! E completou, olhando para o Barão: — Ninguém queria viver escondido na mata! Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia. Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!\n\nO salão ficou em silêncio. Lá no fundo, Mestre Tomé enxugou os olhos, orgulhoso do filho. Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez. E, para ninguém mais precisar fugir para a mata, precisamos de um novo {{COMBINADO|COM • BI • NA • DO|📜}}: regras justas que todos sigam!",
+  "frases": [
+    [
+      "s1: Vendo o ex-Rei pronto para a prisão, o Barão estufou o peito bordado e apontou o dedo: — Então eu também quero justiça!",
+      "s2: Esse Robin Hood roubou meu saco de moedas!",
+      "s3: Guardas, uma cela bem trancada para ele!",
+      "s4: Dona Rosa do Prado deu um passo à frente e rebateu na hora: — Aquele saco que o senhor escondia enquanto jurava ter só dez moedinhas?",
+      "s5: Já voltou inteiro, com recibo assinado!",
+      "s6: E o senhor, Barão, que quis tomar todas as terras da nossa vila quando a grande cheia levou a colheita?!"
+    ],
+    [
+      "s7: O Barão bateu o pé, vermelho de raiva: — Estava tudo escrito no papel da lei!",
+      "s8: Quem não paga no dia perde a terra, e pronto!",
+      "s9: O povo protestou que aquela lei só protegia rico, e o salão virou um tumulto sem tamanho."
+    ],
+    [
+      "s10: Então Grilo, sempre tão quietinho, subiu num banco e ergueu a voz.",
+      "s11: Todos calaram para ouvir o filho do moleiro: — Se alguém derruba a FARINHA do meu pai na lama, trancar essa pessoa num quarto escuro junta a farinha do chão?",
+      "s12: Enche a barriga de quem ficou sem pão?",
+      "s13: Vingança só deixa celas cheias e panelas vazias!",
+      "s14: Mais importante que punição é a REPARAÇÃO!",
+      "s15: E completou, olhando para o Barão: — Ninguém queria viver escondido na mata!",
+      "s16: Mas a lei era injusta: prendia sem prova e tomava a terra de quem perdeu tudo na cheia.",
+      "s17: Assim fica difícil não quebrar regras, quando se luta pela vida e pela liberdade!"
+    ],
+    [
+      "s18: O salão ficou em silêncio.",
+      "s19: Lá no fundo, Mestre Tomé enxugou os olhos, orgulhoso do filho.",
+      "s20: Lady Mariana ficou ao lado de Grilo: — Quem causou o estrago vai consertar o que fez.",
+      "s21: E, para ninguém mais precisar fugir para a mata, precisamos de um novo COMBINADO: regras justas que todos sigam!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No centro do salão silenciado, Grilo em pé sobre um banco fala com firmeza diante do Barão e da multidão atenta, com Dona Rosa do Prado e Lady Mariana ao seu lado",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📢 Tumulto no Salão: Barão e Dona Rosa Frente a Frente!",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FARINHA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "REPARAÇÃO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COMBINADO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "tumulto"
+        },
+        "acao": "rh6P9",
+        "fase": "antes",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "subiu"
+        },
+        "acao": "rh6P9",
+        "fase": "grilo",
+        "tocavel": "subiu num banco"
+      }
+    ]
+  }
+}

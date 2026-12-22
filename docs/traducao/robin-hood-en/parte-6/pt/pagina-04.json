@@ -1,0 +1,103 @@
+{
+  "indice": 4,
+  "hash": "8aa1177822",
+  "capitulo": "🥾 Capítulo 75 • Subindo com o Povo",
+  "titulo": "Pedrinhas na Bota e Pão Quentinho",
+  "texto": "O visitante encapuzado começou a subir a {{COLINA|CO • LI • NA|⛰️}} bem atrás da multidão. Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem. As pedrinhas da {{ESTRADA|ES • TRA • DA|🛤️}} apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!\n\nPerto dali, Dona Nina descia com um cesto de pão para quem chegava cansado. De xale nos ombros e trança grisalha, ela reparou no passo arrastado dele. Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um {{PANO|PA • NO|💚}} verde para amarrar no braço. O rei olhou para aquela faixa verde com espanto e um calorzinho no peito.\n\nSubindo no meio das famílias, o rei escutou de verdade. Um feirante contou que o imposto dobrado esvaziava a mesa de casa. Uma vizinha da Vila do Moinho lembrou do moleiro preso por uma farinha escondida que nem existia. Ninguém gritava. Cada um só contava, com calma, o que vivia todo dia.\n\nSuado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina. Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora.",
+  "frases": [
+    [
+      "s1: O visitante encapuzado começou a subir a COLINA bem atrás da multidão.",
+      "s2: Pela primeira vez na vida, andava morro acima sem almofadas nem carruagem.",
+      "s3: As pedrinhas da ESTRADA apertavam a sola fina das botas, os pés já doíam, e ele fazia careta bufando baixinho: ai, ai!"
+    ],
+    [
+      "s4: Perto dali, Dona Nina descia com um cesto de pão para quem chegava cansado.",
+      "s5: De xale nos ombros e trança grisalha, ela reparou no passo arrastado dele.",
+      "s6: Sem saber quem se escondia sob o capuz, sorriu acolhedora e lhe deu um pedaço de pão quentinho e um PANO verde para amarrar no braço.",
+      "s7: O rei olhou para aquela faixa verde com espanto e um calorzinho no peito."
+    ],
+    [
+      "s8: Subindo no meio das famílias, o rei escutou de verdade.",
+      "s9: Um feirante contou que o imposto dobrado esvaziava a mesa de casa.",
+      "s10: Uma vizinha da Vila do Moinho lembrou do moleiro preso por uma farinha escondida que nem existia.",
+      "s11: Ninguém gritava.",
+      "s12: Cada um só contava, com calma, o que vivia todo dia."
+    ],
+    [
+      "s13: Suado, de pão na mão e pano verde no braço, o rei chegou enfim ao alto da colina.",
+      "s14: Parou diante do portão fechado, bem do lado do povo, enxergando a própria casa pelo lado de fora."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na estrada de pedra subindo a colina de Nortigão no meio das famílias das aldeias, Dona Nina entrega pão quentinho e um pano verde ao visitante encapuzado que caminha com expressão cansada e atenta",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🥾 Pão Quentinho e Pano Verde na Subida da Colina",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "COLINA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ESTRADA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PANO",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "ai"
+        },
+        "acao": "rh6P4",
+        "passo": "ai",
+        "tocavel": "ai, ai"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "quentinho"
+        },
+        "acao": "rh6P4",
+        "passo": "quentinho",
+        "tocavel": "pão quentinho"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "escutou"
+        },
+        "acao": "rh6P4",
+        "passo": "escutou",
+        "tocavel": "escutou de verdade"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "chegou"
+        },
+        "acao": "rh6P4",
+        "passo": "chegou",
+        "tocavel": "chegou enfim"
+      }
+    ]
+  }
+}

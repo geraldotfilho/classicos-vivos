@@ -1,0 +1,95 @@
+{
+  "indice": 5,
+  "hash": "3954a55062",
+  "capitulo": "👑 Capítulo 76 • O Capuz Cai",
+  "titulo": "O Portão Se Abre por Dentro",
+  "texto": "Do alto do {{MURO|MU • RO|🧱}}, o Xerife apareceu todo estufado e berrou: — Guardas, parem de olhar para o céu! Prendam todos eles agora! Os guardas continuaram imóveis, de lanças de pé. E ninguém na multidão recuou nem meio passo.\n\nEntão o homem de capa simples e pano verde no braço abriu caminho até a frente. Subiu no caixote do pregoeiro e puxou o capuz para trás. A colina inteira caiu num {{SILÊNCIO|SI • LÊN • CIO|🤫}} de prender a respiração: era o Rei Ricardo! Lá em cima, o Xerife quase escorregou do muro de susto! E lá atrás, Dona Nina tapou a boca com as duas mãos: tinha dado pão e pano verde para o rei!\n\nDa janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora! Os dois lados do portão de ferro giraram por dentro, bem devagar: rreeec! E o rei mandou soltar o Bando Verde e Seu Juca.\n\nBastião voou até a grade, e a chave de latão cantou, tlim, tlim! Os sete amigos e Seu Juca subiram a colina num pulo. Mariana correu ao encontro deles num {{ABRAÇO|A • BRA • ÇO|🫂}} apertado, de olhos brilhando e a bolsinha das provas firme na mão.",
+  "frases": [
+    [
+      "s1: Do alto do MURO, o Xerife apareceu todo estufado e berrou: — Guardas, parem de olhar para o céu!",
+      "s2: Prendam todos eles agora!",
+      "s3: Os guardas continuaram imóveis, de lanças de pé.",
+      "s4: E ninguém na multidão recuou nem meio passo."
+    ],
+    [
+      "s5: Então o homem de capa simples e pano verde no braço abriu caminho até a frente.",
+      "s6: Subiu no caixote do pregoeiro e puxou o capuz para trás.",
+      "s7: A colina inteira caiu num SILÊNCIO de prender a respiração: era o Rei Ricardo!",
+      "s8: Lá em cima, o Xerife quase escorregou do muro de susto!",
+      "s9: E lá atrás, Dona Nina tapou a boca com as duas mãos: tinha dado pão e pano verde para o rei!"
+    ],
+    [
+      "s10: Da janela alta, a Rainha Leonor sorriu e ordenou com voz clara: — Abram o portão agora!",
+      "s11: Os dois lados do portão de ferro giraram por dentro, bem devagar: rreeec!",
+      "s12: E o rei mandou soltar o Bando Verde e Seu Juca."
+    ],
+    [
+      "s13: Bastião voou até a grade, e a chave de latão cantou, tlim, tlim!",
+      "s14: Os sete amigos e Seu Juca subiram a colina num pulo.",
+      "s15: Mariana correu ao encontro deles num ABRAÇO apertado, de olhos brilhando e a bolsinha das provas firme na mão."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Diante do portão de ferro do palácio se abrindo por dentro, o Rei Ricardo de pano verde no braço baixa o capuz sobre o caixote do pregoeiro enquanto o Xerife leva um susto no muro e Mariana abraça o bando que sobe da cadeia",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧱 Portão Fechado: O Encapuzado Sobe no Caixote",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "MURO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SILÊNCIO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ABRAÇO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "puxou"
+        },
+        "acao": "rh6P5",
+        "passo": "puxou",
+        "tocavel": "puxou o capuz"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "rreeec"
+        },
+        "acao": "rh6P5",
+        "passo": "rreeec",
+        "tocavel": "rreeec"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "tlim"
+        },
+        "acao": "rh6P5",
+        "passo": "tlim",
+        "tocavel": "tlim, tlim"
+      }
+    ]
+  }
+}

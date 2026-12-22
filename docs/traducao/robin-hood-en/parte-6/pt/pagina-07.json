@@ -1,0 +1,86 @@
+{
+  "indice": 7,
+  "hash": "332b3e29f9",
+  "capitulo": "🐴 Capítulo 78 • Cheiro de Cavalo Molhado",
+  "titulo": "Todo Mundo Tem Direito à Defesa",
+  "texto": "De repente, a cortina de veludo tremeu sozinha. E um {{CHEIRO|CHEI • RO|🐴}} forte invadiu o salão: cheiro de cavalo molhado! Os guardas franziram o nariz e logo entenderam. Era a capa roxa do Xerife, a mesma que Tonho e Lu tinham lavado junto com as mantas dos cavalos! Quando puxaram a cortina, lá estava ele, escondido e encolhido. Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando: — Não me tranquem na cadeia, por favor!\n\nMetade do salão gritou pedindo prisão. Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio! Todo mundo tem direito à {{DEFESA|DE • FE • SA|🛡️}}, até mesmo o Xerife. Sem ouvir o acusado, não existe justiça de verdade!\n\nO Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer? O salão inteiro bufou de revolta. Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!\n\nEncostado na parede, o Xerife ainda arriscou outra desculpa: — Então... então eu fiz tudo sem pensar! A Rainha Leonor olhou bem nos olhos dele: — Quem ocupa um {{CARGO|CAR • GO|⚖️}} que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar.",
+  "frases": [
+    [
+      "s1: De repente, a cortina de veludo tremeu sozinha.",
+      "s2: E um CHEIRO forte invadiu o salão: cheiro de cavalo molhado!",
+      "s3: Os guardas franziram o nariz e logo entenderam.",
+      "s4: Era a capa roxa do Xerife, a mesma que Tonho e Lu tinham lavado junto com as mantas dos cavalos!",
+      "s5: Quando puxaram a cortina, lá estava ele, escondido e encolhido.",
+      "s6: Descoberto, o Xerife saiu choramingando feito criança, enxugando o nariz na manga e implorando: — Não me tranquem na cadeia, por favor!"
+    ],
+    [
+      "s7: Metade do salão gritou pedindo prisão.",
+      "s8: Mas a Rainha Leonor ergueu a mão, com a voz forte e serena: — Silêncio!",
+      "s9: Todo mundo tem direito à DEFESA, até mesmo o Xerife.",
+      "s10: Sem ouvir o acusado, não existe justiça de verdade!"
+    ],
+    [
+      "s11: O Xerife engoliu seco e tentou se esgueirar: — E se eu disser que foi tudo sem querer?",
+      "s12: O salão inteiro bufou de revolta.",
+      "s13: Clara Escarlate deu um passo à frente, ajeitando o lenço vermelho: — Ninguém pega a flecha do rei escondido, manda erguer barreira, mente no palácio e me tranca numa torre sem querer!"
+    ],
+    [
+      "s14: Encostado na parede, o Xerife ainda arriscou outra desculpa: — Então... então eu fiz tudo sem pensar!",
+      "s15: A Rainha Leonor olhou bem nos olhos dele: — Quem ocupa um CARGO que cuida da vida de tantas famílias jamais tem o direito de agir sem pensar."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão lotado, o Xerife é descoberto atrás da cortina de veludo com sua capa roxa cheirando a cavalo molhado enquanto a Rainha Leonor ergue a mão pedindo silêncio para garantir o direito de defesa e Clara Escarlate rebate firme",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🐴 Que Cheiro de Cavalo Molhado Vem da Cortina?!",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CHEIRO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DEFESA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARGO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "tremeu"
+        },
+        "acao": "rh6P7",
+        "fase": "antes",
+        "tocavel": "tremeu sozinha"
+      },
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "saiu choramingando"
+        },
+        "acao": "rh6P7",
+        "fase": "real",
+        "tocavel": "saiu choramingando"
+      }
+    ]
+  }
+}

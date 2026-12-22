@@ -1,0 +1,79 @@
+{
+  "indice": 1,
+  "hash": "617135bbbb",
+  "capitulo": "🛡️ Capítulo 72 • Lanças de Pé",
+  "titulo": "Ninguém Se Mexe Diante da Canção",
+  "texto": "O sol dourava a colina, e o canto das aldeias subia pelos muros. Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado. O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a {{MULTIDÃO|MUL • TI • DÃO|👥}}. Ninguém se mexeu! Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as {{LANÇAS|LAN • ÇAS|🛡️}} continuaram de pé, apontadas para o céu.\n\nBufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa! Entrou no salão esbaforido. O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete. — Majestade, é uma {{REVOLTA|RE • VOL • TA|📢}}! — gritou, apontando para a janela. — Mande prender todo mundo agora mesmo!\n\nA Rainha Leonor deu um passo à frente e o cortou, serena: — Não é revolta, Xerife. É gente querendo ser ouvida. Olhe lá fora: ninguém está derrubando portão nem procurando briga.\n\nO Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito. O rei olhou para fora. Olhou para o Xerife suando frio e olhou para a Rainha. E ficou calado, pensando de verdade, tão quieto que nem lembrou do bolinho de mel no tapete.",
+  "frases": [
+    [
+      "s1: O sol dourava a colina, e o canto das aldeias subia pelos muros.",
+      "s2: Diante do portão, Mariana e Dona Rosa seguiam firmes, lado a lado.",
+      "s3: O Xerife correu ao pátio, vermelho feito pimentão, e berrou para os guardas espalharem a MULTIDÃO.",
+      "s4: Ninguém se mexeu!",
+      "s5: Davi olhou para a mãe, Dona Nina, de pano verde no braço, e todas as LANÇAS continuaram de pé, apontadas para o céu."
+    ],
+    [
+      "s6: Bufando, o Xerife disparou escada acima, tum, tum, tum, quase tropeçando na própria capa roxa!",
+      "s7: Entrou no salão esbaforido.",
+      "s8: O Rei Ricardo ainda piscava assustado, com o bolinho de mel caído no tapete.",
+      "s9: — Majestade, é uma REVOLTA! — gritou, apontando para a janela.",
+      "s10: — Mande prender todo mundo agora mesmo!"
+    ],
+    [
+      "s11: A Rainha Leonor deu um passo à frente e o cortou, serena: — Não é revolta, Xerife.",
+      "s12: É gente querendo ser ouvida.",
+      "s13: Olhe lá fora: ninguém está derrubando portão nem procurando briga."
+    ],
+    [
+      "s14: O Xerife tentou retrucar, mas o canto do povo entrou pela janela, ainda mais forte e bonito.",
+      "s15: O rei olhou para fora.",
+      "s16: Olhou para o Xerife suando frio e olhou para a Rainha.",
+      "s17: E ficou calado, pensando de verdade, tão quieto que nem lembrou do bolinho de mel no tapete."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão do palácio com janela aberta para a colina cheia de gente cantando, a Rainha Leonor interrompe o Xerife agitado enquanto o Rei Ricardo observa pensativo ao lado de um bolinho de mel caído no tapete",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🛡️ As Lanças Ficam de Pé Diante do Povo",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "MULTIDÃO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LANÇAS",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "REVOLTA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "tum"
+        },
+        "acao": "rh6P1",
+        "passo": "tum",
+        "tocavel": "tum, tum, tum"
+      }
+    ]
+  }
+}

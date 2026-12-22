@@ -1,0 +1,108 @@
+{
+  "indice": 15,
+  "hash": "bcc4cc3e63",
+  "capitulo": "🎶 Capítulo 86 • A Grande Festa do Povo",
+  "titulo": "Quando Nenhum Muro Fica Fechado",
+  "texto": "O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado. Cauã dedilhou o alaúde recuperado e chamou todo mundo: — Cheguem mais perto, que hoje a festa é nossa! Então soltou a voz numa {{CANÇÃO|CAN • ÇÃO|🎶}} nova, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!\n\nNo meio da roda, toda a jornada se encontrava. Robin pendurou a corneta dourada no portão aberto, e Lady Mariana sorriu: ali ninguém mais ia precisar pedir socorro. Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé. João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma {{CIRANDA|CI • RAN • DA|💃}} animada.\n\nPerto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita. E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo.\n\nAs roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora rodopiavam livres no coração de Nortigão. Robin olhou a mesa cheia, o portão aberto e os amigos dançando. Aquilo tinha cheiro de pão quentinho e de {{JUSTIÇA|JUS • TI • ÇA|⚖️}}. E a canção do povo subiu, subiu, até as nuvens!",
+  "frases": [
+    [
+      "s1: O ritmo alegre cresceu no pátio aberto, banhado pelo sol dourado.",
+      "s2: Cauã dedilhou o alaúde recuperado e chamou todo mundo: — Cheguem mais perto, que hoje a festa é nossa!",
+      "s3: Então soltou a voz numa CANÇÃO nova, e o coro do povo inteiro cantou junto, batendo palmas e girando no compasso!"
+    ],
+    [
+      "s4: No meio da roda, toda a jornada se encontrava.",
+      "s5: Robin pendurou a corneta dourada no portão aberto, e Lady Mariana sorriu: ali ninguém mais ia precisar pedir socorro.",
+      "s6: Grilo, de lupa no bolso, dançava ao lado do pai, Mestre Tomé.",
+      "s7: João Pequeno erguia crianças nos ombros enquanto Clara Escarlate, de lenço vermelho, e Mestra Marta puxavam uma CIRANDA animada."
+    ],
+    [
+      "s8: Perto da mesa grande, Dona Rosa do Prado conversava feliz com Mestra Helena e Seu Juca, que acompanhava tudo na gaita.",
+      "s9: E a Rainha Leonor não assistia lá da janela alta: estava ali no chão do pátio, misturada ao povo, cantando e batendo palmas como todo mundo."
+    ],
+    [
+      "s10: As roupas verdes de Xervedo, que antes precisavam se esconder na mata, agora rodopiavam livres no coração de Nortigão.",
+      "s11: Robin olhou a mesa cheia, o portão aberto e os amigos dançando.",
+      "s12: Aquilo tinha cheiro de pão quentinho e de JUSTIÇA.",
+      "s13: E a canção do povo subiu, subiu, até as nuvens!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No pátio dourado do palácio aberto com bandeirinhas coloridas, Cauã canta com seu alaúde no centro da grande festa enquanto Robin, Mariana, Grilo, João Pequeno, Clara, Mestra Marta, Dona Rosa, Mestra Helena, Seu Juca e a Rainha Leonor dançam e cantam misturados ao povo",
+      "onde": [
+        "página 15: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎶 Quando Nenhum Muro Fica Fechado!",
+      "onde": [
+        "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CANÇÃO",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CIRANDA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JUSTIÇA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "A lei vale para todos! Até a Rainha colocou a coroa abaixo do Livro das Leis!",
+      "onde": [
+        "página 15 (achada no código): fala de comemoração ao completar a atividade"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "palmas"
+        },
+        "acao": "rh6P15",
+        "passo": "palmas",
+        "tocavel": "batendo palmas"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "pendurou"
+        },
+        "acao": "rh6P15",
+        "passo": "pendurou",
+        "tocavel": "pendurou a corneta"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "misturada"
+        },
+        "acao": "rh6P15",
+        "passo": "misturada",
+        "tocavel": "misturada ao povo"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "subiu"
+        },
+        "acao": "rh6P15",
+        "passo": "subiu",
+        "tocavel": "subiu, subiu"
+      }
+    ]
+  }
+}

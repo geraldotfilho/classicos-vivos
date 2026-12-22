@@ -1,0 +1,88 @@
+{
+  "indice": 8,
+  "hash": "f3605a7bce",
+  "capitulo": "👑 Capítulo 79 • A Assinatura do Rei",
+  "titulo": "Quem Sabe Ouvir Assume o Comando",
+  "texto": "Encurralado, o Xerife ergueu o queixo e apontou o dedo para o Rei, certo de que ia melar o julgamento: — Esperem aí! E o rei?! Tudo o que eu fiz tinha a {{ASSINATURA|AS • SI • NA • TU • RA|✍️}} dele! O salão inteiro prendeu a respiração e olhou para Ricardo.\n\nEm vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente. O rosto dele tinha a calma de quem dividiu pão numa cela e subiu a colina com pedrinhas na bota. Tirou a {{COROA|CO • RO • A|👑}} devagar, pousou na mesa ao lado da Flecha de Ouro e falou: — É verdade. Eu governei de olhos fechados entre almofadas, sem enxergar ninguém. Não tenho cabeça para ser rei.\n\nDiante de todos, Ricardo renunciou ao {{TRONO|TRO • NO|🏛️}} e propôs que a Rainha Leonor assumisse o comando do reino, porque ela sabia ouvir e tinha coragem para governar com justiça. O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!\n\nJá sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: — Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente. E ficou ali, de cabeça erguida, pronto até para ir para a prisão. O queixo do Xerife caiu até o chão!",
+  "frases": [
+    [
+      "s1: Encurralado, o Xerife ergueu o queixo e apontou o dedo para o Rei, certo de que ia melar o julgamento: — Esperem aí!",
+      "s2: E o rei?!",
+      "s3: Tudo o que eu fiz tinha a ASSINATURA dele!",
+      "s4: O salão inteiro prendeu a respiração e olhou para Ricardo."
+    ],
+    [
+      "s5: Em vez de fugir ou inventar desculpas, o Rei Ricardo deu um passo à frente.",
+      "s6: O rosto dele tinha a calma de quem dividiu pão numa cela e subiu a colina com pedrinhas na bota.",
+      "s7: Tirou a COROA devagar, pousou na mesa ao lado da Flecha de Ouro e falou: — É verdade.",
+      "s8: Eu governei de olhos fechados entre almofadas, sem enxergar ninguém.",
+      "s9: Não tenho cabeça para ser rei."
+    ],
+    [
+      "s10: Diante de todos, Ricardo renunciou ao TRONO e propôs que a Rainha Leonor assumisse o comando do reino, porque ela sabia ouvir e tinha coragem para governar com justiça.",
+      "s11: O salão inteiro explodiu em palmas e vivas: o povo aclamava Leonor!"
+    ],
+    [
+      "s12: Já sem a coroa, Ricardo caminhou sério e digno até ficar bem ao lado do Xerife: — Nós dois erramos, Xerife, e precisamos aceitar o que vem pela frente.",
+      "s13: E ficou ali, de cabeça erguida, pronto até para ir para a prisão.",
+      "s14: O queixo do Xerife caiu até o chão!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão do palácio, Ricardo sem coroa propõe que a Rainha Leonor assuma o comando do reino diante das famílias que aplaudem e caminha sério para ficar ao lado do Xerife boquiaberto",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "✍️ O Xerife Aponta para a Assinatura do Rei!",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "ASSINATURA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TRONO",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "apontou"
+        },
+        "acao": "rh6P8",
+        "fase": "antes",
+        "tocavel": "apontou o dedo"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "explodiu"
+        },
+        "acao": "rh6P8",
+        "fase": "real",
+        "tocavel": "explodiu em palmas"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "caiu"
+        },
+        "acao": "rh6P8",
+        "fase": "queixo",
+        "tocavel": "caiu até o chão"
+      }
+    ]
+  }
+}

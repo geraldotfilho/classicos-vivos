@@ -1,0 +1,65 @@
+{
+  "indice": 11,
+  "hash": "2de3e541ce",
+  "capitulo": "🔎 Capítulo 82 • Os Guardiões das Provas",
+  "titulo": "Quem Só Obedece à Verdade",
+  "texto": "Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem {{PROVAS|PRO • VAS|🔎}} reais! Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento.\n\nA Rainha Leonor cravou a regra de ouro diante de todos: — Os Guardiões das Provas não obedecem a nenhum poderoso, nem a guardas, nem a barões, nem mesmo à própria Rainha! Eles obedecem apenas às pistas e à {{VERDADE|VER • DA • DE|✨}}!\n\nO salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, ela que nunca deixava uma pista escapar. Mestre Tomé, que um dia foi preso sem prova nenhuma, aplaudiu mais alto que todo mundo. — Vamos examinar cada pista com calma e cuidado! — prometeu Mariana. E Grilo entrou como {{APRENDIZ|A • PREN • DIZ|📘}}: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de estudar e brincar.\n\nMestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo. O menino apontou a lente para a própria bota e caiu na risada: — Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!",
+  "frases": [
+    [
+      "s1: Logo veio a segunda regra do novo combinado: nunca mais ninguém seria preso sem PROVAS reais!",
+      "s2: Para cuidar disso, nascia o grupo independente dos peritos, investigadores treinados para examinar pegadas na lama, marcas na madeira e papéis assinados antes de qualquer julgamento."
+    ],
+    [
+      "s3: A Rainha Leonor cravou a regra de ouro diante de todos: — Os Guardiões das Provas não obedecem a nenhum poderoso, nem a guardas, nem a barões, nem mesmo à própria Rainha!",
+      "s4: Eles obedecem apenas às pistas e à VERDADE!"
+    ],
+    [
+      "s5: O salão inteiro aplaudiu quando escolheram Lady Mariana para chefiar o grupo, ela que nunca deixava uma pista escapar.",
+      "s6: Mestre Tomé, que um dia foi preso sem prova nenhuma, aplaudiu mais alto que todo mundo.",
+      "s7: — Vamos examinar cada pista com calma e cuidado! — prometeu Mariana.",
+      "s8: E Grilo entrou como APRENDIZ: ainda era novo demais para chefiar, então ia aprender aos poucos, sem deixar de estudar e brincar."
+    ],
+    [
+      "s9: Mestra Helena tirou de um estojo uma lupa brilhante para Mariana e outra menor para Grilo.",
+      "s10: O menino apontou a lente para a própria bota e caiu na risada: — Olhem só, um grãozinho de farinha do moinho virou uma pedra gigante!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão claro do palácio, Mestra Helena entrega uma lupa brilhante a Lady Mariana e outra menor a Grilo, que ri olhando um grãozinho de farinha na própria bota enquanto a Rainha Leonor e o povo aplaudem",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔎 Os Guardiões das Provas Recebem Suas Lupas",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PROVAS",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "APRENDIZ",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "apontou"
+        },
+        "acao": "rh6P11",
+        "tocavel": "apontou a lente"
+      }
+    ]
+  }
+}

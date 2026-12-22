@@ -1,0 +1,218 @@
+{
+  "indice": 10,
+  "hash": "e900a70971",
+  "capitulo": "🌱 Capítulo 81 • Imposto Justo e Terra para Plantar",
+  "titulo": "Boa Viagem, Mas a Terra Fica!",
+  "texto": "Começou então o novo combinado. A Rainha Leonor anunciou a primeira regra do {{IMPOSTO|IM • POS • TO|🪙}} justo: — Quem tem muito contribui mais, quem tem pouco contribui pouquinho! E acabavam ali as suaves prestações do Barão!\n\nEntão Dona Rosa do Prado deu um passo ao centro e exigiu {{TERRA|TER • RA|🌱}} para quem não tem onde plantar: — O ex-Rei e o Barão guardam campos enormes e parados! Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!\n\nA Rainha Leonor concordou na hora. Como reparação pelo mal feito, o ex-Rei e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos. Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o {{ACORDO|A • COR • DO|🤝}}: — É justo, Rainha. As terras são do povo que nelas trabalha!\n\nO Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino! Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão. Mas a terra fica! O salão inteiro explodiu na gargalhada. O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!",
+  "frases": [
+    [
+      "s1: Começou então o novo combinado.",
+      "s2: A Rainha Leonor anunciou a primeira regra do IMPOSTO justo: — Quem tem muito contribui mais, quem tem pouco contribui pouquinho!",
+      "s3: E acabavam ali as suaves prestações do Barão!"
+    ],
+    [
+      "s4: Então Dona Rosa do Prado deu um passo ao centro e exigiu TERRA para quem não tem onde plantar: — O ex-Rei e o Barão guardam campos enormes e parados!",
+      "s5: Com chuva boa, aquela terra dá milho alto e galinha ciscando no quintal, comida farta para todo o reino!"
+    ],
+    [
+      "s6: A Rainha Leonor concordou na hora.",
+      "s7: Como reparação pelo mal feito, o ex-Rei e o Barão iam doar suas terras paradas para as famílias plantarem e colherem para todos.",
+      "s8: Sem coroa e sem reclamar, Ricardo abaixou a cabeça e aceitou o ACORDO: — É justo, Rainha.",
+      "s9: As terras são do povo que nelas trabalha!"
+    ],
+    [
+      "s10: O Barão bufou de raiva, agarrou sua mala e repetiu a ameaça antiga: — Se for assim, levo minhas riquezas, minhas carroças e meu ouro para outro reino!",
+      "s11: Desta vez, a Rainha respondeu com calma: — Boa viagem, Barão.",
+      "s12: Mas a terra fica!",
+      "s13: O salão inteiro explodiu na gargalhada.",
+      "s14: O Barão largou a mala no chão, pum, e ficou ali mesmo, de bico fechado!"
+    ]
+  ],
+  "comandoAtividade": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "chuva",
+      "milho",
+      "galinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "CHUVA",
+        "silabas": "CHU • VA",
+        "falta": "CH",
+        "posicao": 0,
+        "emoji": "🌧️",
+        "figura": "p10-fig-chuva.webp",
+        "opcoes": [
+          "CH",
+          "LH",
+          "NH"
+        ],
+        "dicas": {
+          "LH": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+          "NH": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!"
+        }
+      },
+      {
+        "id": "milho",
+        "palavra": "MILHO",
+        "silabas": "MI • LHO",
+        "falta": "LH",
+        "posicao": 2,
+        "emoji": "🌽",
+        "figura": "p10-fig-milho.webp",
+        "opcoes": [
+          "LH",
+          "NH",
+          "CH"
+        ],
+        "dicas": {
+          "NH": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+          "CH": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!"
+        }
+      },
+      {
+        "id": "galinha",
+        "palavra": "GALINHA",
+        "silabas": "GA • LI • NHA",
+        "falta": "NH",
+        "posicao": 4,
+        "emoji": "🐔",
+        "figura": "p10-fig-galinha.webp",
+        "opcoes": [
+          "NH",
+          "LH",
+          "CH"
+        ],
+        "dicas": {
+          "LH": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+          "CH": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!"
+        }
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "completar",
+    "rotulo": "🌱 Plano da nova plantação:",
+    "ordem": [
+      "chuva",
+      "milho",
+      "galinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "CHUVA",
+        "silabas": "CHU • VA",
+        "falta": "CH",
+        "posicao": 0,
+        "figura": "p10-fig-chuva.webp",
+        "emoji": "🌧️",
+        "opcoes": [
+          "CH",
+          "LH",
+          "NH"
+        ],
+        "dicas": {
+          "LH": "Com LH, fica lhuva! Lhuva não existe! O som de chuva é chhh, igual ao de chave: chu... va... chuva!",
+          "NH": "Com NH, fica nhuva! Nhuva não existe! O som do comecinho é chhh, igual ao de chave: chu... va... chuva!"
+        }
+      },
+      {
+        "id": "milho",
+        "palavra": "MILHO",
+        "silabas": "MI • LHO",
+        "falta": "LH",
+        "posicao": 2,
+        "figura": "p10-fig-milho.webp",
+        "emoji": "🌽",
+        "opcoes": [
+          "LH",
+          "NH",
+          "CH"
+        ],
+        "dicas": {
+          "NH": "Com NH, fica minho! Minho não é comida! O som de milho é lho, igual ao de filho: mi... lho... milho!",
+          "CH": "Com CH, fica micho! Que engraçado, mas o som de milho é lho, igual ao de filho: mi... lho... milho!"
+        }
+      },
+      {
+        "id": "galinha",
+        "palavra": "GALINHA",
+        "silabas": "GA • LI • NHA",
+        "falta": "NH",
+        "posicao": 4,
+        "figura": "p10-fig-galinha.webp",
+        "emoji": "🐔",
+        "opcoes": [
+          "NH",
+          "LH",
+          "CH"
+        ],
+        "dicas": {
+          "LH": "Com LH, fica galilha! Galilha não existe! O som de galinha é nha, da família de moinho: ga... li... nha... galinha!",
+          "CH": "Com CH, fica galicha! Galicha é palavra de mentirinha! O som do fim é nha, da família de moinho: ga... li... nha... galinha!"
+        }
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.",
+      "onde": [
+        "página 10: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌱 Boa Viagem, Barão — Mas a Terra Fica!",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🌱 Plano da nova plantação:",
+      "onde": [
+        "página 10: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "IMPOSTO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TERRA",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ACORDO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false,
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "pum"
+        },
+        "acao": "rh6P10Mala",
+        "tocavel": "pum"
+      }
+    ]
+  }
+}

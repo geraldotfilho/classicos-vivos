@@ -1,0 +1,57 @@
+{
+  "indice": 2,
+  "hash": "a78c5dd862",
+  "capitulo": "🧥 Capítulo 73 • O Plano da Rainha",
+  "titulo": "Sem Coroa e Sem Xerife",
+  "texto": "A Rainha Leonor mandou o Xerife esperar no corredor. A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a {{CONFISSÃO|CON • FIS • SÃO|🗣️}} do próprio mordomo do Xerife. O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!\n\nO Rei Ricardo arregalou os olhos: — O meu próprio Xerife fez uma coisa dessas?! A Rainha segurou as mãos dele com carinho: — Não precisa acreditar só em mim, Ricardo. Desça lá fora e veja tudo com os próprios olhos, sem {{COROA|CO • RO • A|👑}} e sem Xerife!\n\nA um sinal da Rainha, Tonho chegou da lavanderia com uma capa simples de viagem e um {{CAPUZ|CA • PUZ|🧥}} bem fundo. O rei nunca tinha vestido um pano tão grosso! Largou o veludo fofo e ficou todo desajeitado, com o capuz caindo sobre o nariz.\n\nEnquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão. E barrou o Xerife com o sorriso mais calmo do mundo: — O rei está descansando, Xerife. Não incomode! E o Xerife ficou ali no corredor, vigiando a porta de um rei que nem estava mais lá.",
+  "frases": [
+    [
+      "s1: A Rainha Leonor mandou o Xerife esperar no corredor.",
+      "s2: A sós com o rei, contou tudo o que tinha ouvido no palácio: a cantiga de Dona Filó entre as rosas, a conversa na cozinha de Dona Celeste e a CONFISSÃO do próprio mordomo do Xerife.",
+      "s3: O Xerife tinha pego a Flecha de Ouro escondido e mandado erguer a barreira para trapacear!"
+    ],
+    [
+      "s4: O Rei Ricardo arregalou os olhos: — O meu próprio Xerife fez uma coisa dessas?!",
+      "s5: A Rainha segurou as mãos dele com carinho: — Não precisa acreditar só em mim, Ricardo.",
+      "s6: Desça lá fora e veja tudo com os próprios olhos, sem COROA e sem Xerife!"
+    ],
+    [
+      "s7: A um sinal da Rainha, Tonho chegou da lavanderia com uma capa simples de viagem e um CAPUZ bem fundo.",
+      "s8: O rei nunca tinha vestido um pano tão grosso!",
+      "s9: Largou o veludo fofo e ficou todo desajeitado, com o capuz caindo sobre o nariz."
+    ],
+    [
+      "s10: Enquanto o rei descia de mansinho pela escada dos fundos, a Rainha abriu só uma frestinha da porta do salão.",
+      "s11: E barrou o Xerife com o sorriso mais calmo do mundo: — O rei está descansando, Xerife.",
+      "s12: Não incomode!",
+      "s13: E o Xerife ficou ali no corredor, vigiando a porta de um rei que nem estava mais lá."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão do palácio, o Rei Ricardo veste uma capa simples com capuz grande trazida por Tonho enquanto a Rainha Leonor segura a porta entreaberta barrando o Xerife no corredor",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧥 Sem Coroa e Sem Xerife",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CONFISSÃO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COROA",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena",
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

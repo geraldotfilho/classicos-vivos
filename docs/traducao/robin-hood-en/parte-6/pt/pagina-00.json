@@ -1,0 +1,59 @@
+{
+  "indice": 0,
+  "hash": "3795f8d4a2",
+  "capa": true,
+  "titulo": "Parte 6: O Hóspede Encapuzado e as Novas Leis",
+  "texto": "Nesta parte, o sol desponta na colina de Nortigão, e o {{PORTÃO|POR • TÃO|🚪}} de ferro do palácio continua fechado. Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas. Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias. O dia da {{VERDADE|VER • DA • DE|✨}} chegou!\n\nBem cedinho, um visitante misterioso de capa simples e {{CAPUZ|CA • PUZ|🧥}} escapa pelos fundos do palácio. Ninguém faz ideia de quem anda escondido ali debaixo! Primeiro, ele bate numa cela cheia de música. Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho.\n\nLogo as provas chegam à mesa, e o reino inteiro escreve junto um novo combinado de leis mais justas. Será que esse portão finalmente vai se abrir para uma grande festa?",
+  "frases": [
+    [
+      "s1: Nesta parte, o sol desponta na colina de Nortigão, e o PORTÃO de ferro do palácio continua fechado.",
+      "s2: Do lado de fora, uma multidão inteira canta junta, erguendo suas lanternas.",
+      "s3: Nos muros, os guardas já deixam as lanças de pé, olhando para as famílias das aldeias.",
+      "s4: O dia da VERDADE chegou!"
+    ],
+    [
+      "s5: Bem cedinho, um visitante misterioso de capa simples e CAPUZ escapa pelos fundos do palácio.",
+      "s6: Ninguém faz ideia de quem anda escondido ali debaixo!",
+      "s7: Primeiro, ele bate numa cela cheia de música.",
+      "s8: Depois, sobe a estrada junto do povo para ouvir cada história de bem pertinho."
+    ],
+    [
+      "s9: Logo as provas chegam à mesa, e o reino inteiro escreve junto um novo combinado de leis mais justas.",
+      "s10: Será que esse portão finalmente vai se abrir para uma grande festa?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Ao amanhecer na colina de Nortigão, a multidão plural com lanternas e panos verdes canta diante do portão do palácio enquanto uma figura misteriosa de capa simples e capuz desce pelos fundos",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧥 O Hóspede Encapuzado e as Novas Leis",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PORTÃO",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDADE",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAPUZ",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

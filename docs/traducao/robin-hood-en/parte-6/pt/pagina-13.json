@@ -1,0 +1,188 @@
+{
+  "indice": 13,
+  "hash": "a792802408",
+  "capitulo": "🏛️ Capítulo 84 • A Casa do Povo",
+  "titulo": "Até a Rainha Cumpre a Lei",
+  "texto": "Faltava a última regra do novo combinado: quem ia escrever as {{LEIS|LEIS|📜}} do reino? Em cada aldeia, o povo se juntou na praça para escolher seus representantes levantando a {{MÃO|MÃO|✋}}. Na Vila do Rio, dezenas de braços subiram juntos: — Vai Dona Rosa, que sempre defendeu nossa vila!\n\nOs representantes de todas as vilas passaram a se reunir num grande salão do palácio, agora de portas abertas, chamado Casa do Povo. Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente.\n\nEntão a Rainha Leonor fez a pergunta mais sábia do dia: — Não basta o reino ter sorte de encontrar uma rainha que escuta. E depois de mim? Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande {{LIVRO|LI • VRO|📖}} das Leis.\n\nO salão inteiro aplaudiu emocionado. A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo! De cabeça descoberta, Leonor bateu palmas ao lado de Dona Rosa. E até a velha almofada ganhou um trabalho importante: segurar a coroa, bem embaixo do Livro das Leis!",
+  "frases": [
+    [
+      "s1: Faltava a última regra do novo combinado: quem ia escrever as LEIS do reino?",
+      "s2: Em cada aldeia, o povo se juntou na praça para escolher seus representantes levantando a MÃO.",
+      "s3: Na Vila do Rio, dezenas de braços subiram juntos: — Vai Dona Rosa, que sempre defendeu nossa vila!"
+    ],
+    [
+      "s4: Os representantes de todas as vilas passaram a se reunir num grande salão do palácio, agora de portas abertas, chamado Casa do Povo.",
+      "s5: Ali, conversavam de igual para igual e escreviam regras novas para proteger todos os moradores, não apenas poucos poderosos como antigamente."
+    ],
+    [
+      "s6: Então a Rainha Leonor fez a pergunta mais sábia do dia: — Não basta o reino ter sorte de encontrar uma rainha que escuta.",
+      "s7: E depois de mim?",
+      "s8: Com serenidade, ela tirou a coroa e a pousou numa almofada abaixo do grande LIVRO das Leis."
+    ],
+    [
+      "s9: O salão inteiro aplaudiu emocionado.",
+      "s10: A partir daquele dia, até a Rainha tinha de cumprir o que estava escrito na Casa do Povo!",
+      "s11: De cabeça descoberta, Leonor bateu palmas ao lado de Dona Rosa.",
+      "s12: E até a velha almofada ganhou um trabalho importante: segurar a coroa, bem embaixo do Livro das Leis!"
+    ]
+  ],
+  "comandoAtividade": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "a",
+      "lei",
+      "vale",
+      "para",
+      "todos"
+    ],
+    "itens": [
+      {
+        "id": "lei",
+        "palavra": "LEI",
+        "emoji": "📜",
+        "dica": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!"
+      },
+      {
+        "id": "todos",
+        "palavra": "TODOS",
+        "emoji": "🤝",
+        "dica": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!"
+      },
+      {
+        "id": "a",
+        "palavra": "A",
+        "emoji": "✨"
+      },
+      {
+        "id": "poucos",
+        "palavra": "POUCOS",
+        "emoji": "👑",
+        "dica": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!"
+      },
+      {
+        "id": "para",
+        "palavra": "PARA",
+        "emoji": "➡️",
+        "dica": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos."
+      },
+      {
+        "id": "vale",
+        "palavra": "VALE",
+        "emoji": "⚖️",
+        "dica": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "Primeira regra da Casa do Povo:",
+    "ordem": [
+      "a",
+      "lei",
+      "vale",
+      "para",
+      "todos"
+    ],
+    "itens": [
+      {
+        "id": "lei",
+        "palavra": "LEI",
+        "emoji": "📜",
+        "dica": "Lei vem logo depois da primeira palavrinha! Comece com a palavrinha de uma letra só: A!"
+      },
+      {
+        "id": "todos",
+        "palavra": "TODOS",
+        "emoji": "🤝",
+        "dica": "Todos fecha a frase lá no fim! Leia desde o começo: A lei vale para... todos!",
+        "acao": "celebrarCasaDoPovo"
+      },
+      {
+        "id": "a",
+        "palavra": "A",
+        "emoji": "✨"
+      },
+      {
+        "id": "poucos",
+        "palavra": "POUCOS",
+        "emoji": "👑",
+        "dica": "Poucos? Não! Antes a lei só protegia poucos. Na Casa do Povo, a lei vale para todos — até para a Rainha!"
+      },
+      {
+        "id": "para",
+        "palavra": "PARA",
+        "emoji": "➡️",
+        "dica": "Para vem quase no fim! Leia o que já montou e veja qual palavra liga vale com todos."
+      },
+      {
+        "id": "vale",
+        "palavra": "VALE",
+        "emoji": "⚖️",
+        "dica": "Vale vem depois de A lei! Escute devagarinho: A... lei... vale... para... todos!"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!",
+      "onde": [
+        "página 13: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na praça ensolarada da Vila do Rio, famílias plurais conversam em roda preparando-se para escolher quem vai representá-las na Casa do Povo",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏛️ A Vila do Rio Escolhe Sua Representante",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Primeira regra da Casa do Povo:",
+      "onde": [
+        "página 13: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "LEIS",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÃO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LIVRO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      null,
+      {
+        "paragrafo": 1,
+        "palavra": "subiram"
+      },
+      null,
+      {
+        "paragrafo": 2,
+        "palavra": "Casa do Povo"
+      },
+      {
+        "paragrafo": 3,
+        "palavra": "almofada"
+      }
+    ]
+  }
+}
