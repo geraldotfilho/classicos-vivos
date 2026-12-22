@@ -358,6 +358,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | fechou a cara / silenciou o salão (do trono) / sorriso azedo / papel carimbado / imposto das vilas | **scowled** / **hushed the whole grand hall** / **sour smile** / **the tax paper with the royal seal** / **the village taxes** | **P4 p05**; *grand hall* é o salão do palácio (P1 p01, P3 p01; *great hall* fica para o castelo, P3 p10); *tax paper* e *royal seal* como na P1 p01–p02 e P3 p01; *village taxes* como na P3 p10 |
 | logo o Barão, que podia pagar mais / famílias simples / E veja só que injustiça | **the Baron, of all people, who could easily afford to pay more** / **ordinary families** / **And just look how unfair it was** | **P4 p05**; *podia pagar* é ter dinheiro, não hipótese (*could have paid* recusado); *unfair* liga ao *unfair tax* da saga |
 | Barão / Rainha / moinho (palavras-chave) | **BARON** (🎩, `BA • RON`) / **QUEEN** (👑, `QUEEN`; *QUEEN Eleanor*) / **MILL** (⚙️, `MILL`, igual à P1 p02) | **P4 p05**; `BA • RON` como se fala (/ˈbær.ən/): `BAR • ON` recusado (o dígrafo *ar* de *car* leria /bɑː/), espelha `BA • RÃO`. Dicas da cena iguais às palavras. Dicionário único da Parte 4: `"BARÃO": "BARON"`, `"RAINHA": "QUEEN"`, `"MOINHO": "MILL"` |
+| A Pergunta da Verdade (Cap. 48) / Quem Diz a Verdade Segue em Paz (título da p06) / selo da Lente | **The Question of Truth** / **Tell the Truth and Go in Peace** / **💰 The Gold Hidden Under the Seat!** | **P4 p06** |
+| carruagem elegante (do Barão) / balançava pela estrada / cidade vizinha / cavalos de raça | **elegant carriage** / **came rocking and swaying along the ROAD** / **the next town** / **the finest horses** | **P4 p06**; *fancy* do rascunho trocado pelo revisor final (americano, como *posh, nunca fancy* da P3 p07); *smart* recusado (a criança lê “esperto”). *pela estrada de Xervedo* = **along the ROAD through Sherwood** |
+| regra da mata (quem diz a verdade segue viagem com tudo; quem mente perde o que escondeu) | **the rule of the greenwood** (*whoever tells the TRUTH about what they’re carrying goes on their way with all of it; whoever lies loses whatever they’ve hidden!*) | **P4 p06**; *mata* = **greenwood** (P1 p04); *Fiel à regra* = **True to the rule** (s10) |
+| Diga com sinceridade, Barão (o senhor) | **“Tell me honestly, Baron: …”** | **P4 p06**; *my lord Baron* recusado (pesa na leitura em voz alta, sem precedente na saga); *Baron* com maiúscula e *Tell me honestly* carregam a cortesia irônica do *o senhor* |
+| dez moedinhas / bolsinha balançada na mão / assento fofo / puxou lá de baixo um saco pesado | **ten little coins** / **jiggled the little pouch in his hand** / **the soft, squashy seat** / **pulled a heavy bag out from underneath** (*jingle-jangle*, P3 p05) | **P4 p06**; *moedinhas* = *little coins* (o *little* guarda o diminutivo); objeto antes de *out from underneath* para ler em linha reta; bolsinha = **pouch** (P4 p02). Dicionário único da Parte 4: `"ESTRADA": "ROAD"`, `"MOEDAS": "COINS"` (como na P3 p05) |
+| sem um arranhão / sem gastar nem uma moeda / guardou fechadinho | **without so much as a scratch** / **without spending a single coin** / **kept it shut up tight** | **P4 p06**; *without a single scratch* recusado (ecoaria *a single coin* da frase seguinte; o português varia) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -522,6 +528,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P4 p05 | BARÃO | BARON | BA • RON |
 | P4 p05 | RAINHA | QUEEN | QUEEN |
 | P4 p05 | MOINHO | MILL | MILL |
+| P4 p06 | ESTRADA | ROAD | ROAD |
+| P4 p06 | VERDADE | TRUTH | TRUTH |
+| P4 p06 | MOEDAS | COINS | COINS |
 
 ## 5. Canções
 
