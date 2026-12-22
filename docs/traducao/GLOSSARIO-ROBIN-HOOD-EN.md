@@ -448,6 +448,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | lamparina / terreiro (de família lavradora) / fizeram uma roda / perto do fogão (descrição) | **a little oil lamp** / **the farmyard** / **gathered in a circle** / **by the fire** | **P5 p02**; *candle* e *lantern* recusados (LANTERN é a palavra-chave da p00); fogão = fogo da lareira (P3 p11) |
 | O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro | **“The king won’t open his door to one person from a village, but he won’t be able to shut his ears to all the people at once!”** | **P5 p02**; *won’t see* recusado (a criança lê “enxergar”); *open his door* faz par com *shut his ears* e ecoa a porta aberta de Mrs Rosa |
 | perguntou à roda quem ia junto / subiu uma mão, depois outra… até não sobrar nenhuma no colo / verde feito o bando | **asked everyone in the circle who would come with her** / **Up went one HAND, then another, then another, until there wasn’t a single one left in anyone’s lap** / **as green as the Green Band** | **P5 p02**; *go along* recusado (puxa *go along with*, concordar) |
+| **café (bebida) / café da manhã** (P5 inteira) | **warm milk** (*fresh warm milk*; *the king would wake up with no warm milk*) / **breakfast** | **P5 p03**, decisão da equipe (tradutor, adaptação cultural, alfabetização, revisor literário), **vale para a Parte 5 inteira**: *coffee* é anacrônico na Inglaterra medieval (só no séc. XVII, como chá → *warm herbs*, P2 p02). Dicionário único da Parte 5: `"CAFÉ": "MILK"` (palavra-chave da p08 = MILK, emoji ☕ de bebida quente; 🥛 recusado, sugere leite frio no copo). **café da manhã = breakfast**, nunca *milk*: também na p07 s12 *trazendo o café* (dos presos) = **bringing breakfast**. Na p08: *salt instead of sugar in his warm milk* / *nice and sweet*; o trio `ordem` CAFÉ→CAPA→CARTAZ é refeito em inglês |
+| Quem Acorda Antes do Rei (Cap. 62, selo da Lente) / Uma Canção Entre as Panelas (título da p03) | **Up Before the King** / **A Song Among the Pots and Pans** | **P5 p03**; selo: **🍞 Up Before the King** |
+| caldeirões / camisola (amarrotada) / gorro de dormir / feito maestra / tum, tum (colher de pau) / rrronc (rei) / os guardas trocavam de turno / Todos vindos das aldeias | **the big cooking pots** / **a (crumpled) nightshirt** / **nightcap** / **like the leader of a choir** / **dum, dum** / **snorrrk** / **the guards changed the watch** / **Every one of them came from the villages** | **P5 p03**; *cauldrons* recusado (puxa bruxa); *conductor* recusado (anacrônico); **tum da colher = dum** (≠ *rum-tum-tum* do tambor, *thump* do carimbo, *tap* do pé, *clomp* dos guardas); *snorrrk* como P2 p12 e P3 p13 |
+| bananas (P5 p03, cena da cozinha) | **bananas** (licença da obra, mantida) | **P5 p03**; a gravura mostra bananas amarelas na bacia: trocar a fruta desmentiria a cena; sem explicação a mais (§5.7). Diferente do café, cuja bebida a imagem não mostra |
+| atividade `escolha` de começo igual (P5 p03): café/banana/bolo | **MILK → MUG** (CUP, BOX) / **BANANA → BOWL** (DISH, PAW) / **CAKE → COOK** (TABLE, BOOK); `inicio` **M, B, C** | **P5 p03**, `@alfabetizacao-en`; ids `cafe`, `banana`, `bolo` mantidos; em inglês se repete o primeiro som, não a sílaba. *The CAKE goes to the cook* (o português: *na boca*). **Regra para toda `escolha` de começo igual:** nunca o nome da letra solta nas dicas, pistas e falas (o TTS lê *c* = “see”, *b* = “bee”); som contínuo se alonga (*mmm*), som explosivo vai por palavra-âncora (*starts like ball / cat / dog / toes / pig*). Selos: **☕ Warm Milk in the Mug!** / **🍌 Bananas in a Bowl, on Top of the Table!** / **🍰 A Little Piece of Cake for the Early Birds!**; rótulo: **☕ The same-start game:** |
+| citação do refrão cantarolado por Seu Dito (P5 p03 s8) | **“Hope, hope, it’s a doing word…”** | **P5 p03**; verso 1 do refrão de *Hope Is a Doing Word* (como P4 p17, P5 p01); registrado em `CANCOES.md` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -657,6 +663,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p02 | PROVAS | PROOF | PROOF |
 | P5 p02 | MÃO | HAND | HAND |
 | P5 p02 | GALO | COCKEREL | COCK • ER • EL |
+| P5 p03 | PÃO | BREAD | BREAD |
+| P5 p03 | COZINHA | KITCHEN | KITCH • EN |
+| P5 p03 | CAVALO | HORSE | HORSE |
 
 ## 5. Canções
 

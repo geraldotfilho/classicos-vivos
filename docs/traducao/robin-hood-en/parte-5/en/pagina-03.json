@@ -1,0 +1,89 @@
+{
+  "hash": "65c6c910ba",
+  "capitulo": "🍞 Chapter 62 • Up Before the King",
+  "titulo": "A Song Among the Pots and Pans",
+  "texto": "The palace woke up before the sun. Mr Dito the baker could tell when the {{BREAD|BREAD|🍞}} was ready by the smell of the oven. In the {{KITCHEN|KITCH • EN|🍳}}, Mrs Celeste and her helpers stirred the big cooking pots. Tonho folded cloaks into seven neat pleats, Lu knew every {{HORSE|HORSE|🐴}} just by the way it walked, Mrs Filó watered the flowers, and the guards changed the watch. Every one of them came from the villages.\n\nWithout these people, the king would wake up with no warm milk, in a crumpled nightshirt, and the gate would have a hen on guard! To chase the sleep away before dawn, the kitchen was bubbling: there was fresh warm milk, ripe bananas and a cake still hot from the oven.\n\nMr Dito kneaded the dough and hummed: “Hope, hope, it’s a doing word…” Mrs Celeste beat time with her wooden spoon, like the leader of a choir: dum, dum. Tonho folded a sheet in time to the beat, Lu brushed a horse’s mane to the very same rhythm, and one by one, everybody joined in the song.\n\nQueen Eleanor, who got up early to see the garden, stopped at the door to listen. Upstairs, the king was snoring away on his cushions: snorrrk! At the end of the corridor, the Sheriff went by in his nightcap, without noticing a thing.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "cafe",
+        "frase": "The MILK goes in the ___!",
+        "opcoes": [
+          {
+            "texto": "CUP",
+            "dica": "In the cup? Milk does go in a cup, yes, but cup starts like cat, not like milk! The game is about the same start: mmm… ilk. Look for the mmm!"
+          },
+          {
+            "texto": "MUG",
+            "certa": true
+          },
+          {
+            "texto": "BOX",
+            "dica": "In the box? The milk would leak right out! And box starts like ball, not like milk. Listen again: mmm… ilk!"
+          }
+        ],
+        "inicio": "M",
+        "pista": "In the kitchen, the game is to put each thing in a place that starts with the same sound! The milk goes in the… Which word starts with mmm, just like milk?",
+        "fala": "The milk goes in the mug! Milk, mug: they both start with mmm!",
+        "emoji": "☕"
+      },
+      {
+        "id": "banana",
+        "frase": "The BANANA goes in the ___!",
+        "opcoes": [
+          {
+            "texto": "DISH",
+            "dica": "In the dish? Bananas can go in a dish, yes, but dish starts like dog! Listen to the start of banana… ball… Look for the word that starts like ball!"
+          },
+          {
+            "texto": "PAW",
+            "dica": "In the paw? A paw is a dog’s foot! Paw starts like pig, and banana starts like ball: close, but not the same!"
+          },
+          {
+            "texto": "BOWL",
+            "certa": true
+          }
+        ],
+        "inicio": "B",
+        "pista": "Now the bananas! The banana goes in the… Which word starts with the same sound as banana?",
+        "fala": "The banana goes in the bowl! Banana, bowl: they start with the same sound!",
+        "emoji": "🍌"
+      },
+      {
+        "id": "bolo",
+        "frase": "The CAKE goes to the ___!",
+        "opcoes": [
+          {
+            "texto": "COOK",
+            "certa": true
+          },
+          {
+            "texto": "TABLE",
+            "dica": "To the table? The cake does sit on the table, yes, but table starts like toes! Listen: cake… cat… Look for the word that starts like cat!"
+          },
+          {
+            "texto": "BOOK",
+            "dica": "To the book? A book can’t eat cake! Book does end like one of the other words, but this game is about the start: book starts like ball, and cake starts like cat!"
+          }
+        ],
+        "inicio": "C",
+        "pista": "And the warm cake? The cake goes to the… Which word starts with the same sound as cake?",
+        "fala": "The cake goes to the cook! Cake, cook: they start with the same sound! Everyone who wakes up before the king deserves a little piece of cake too!",
+        "emoji": "🍰"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.": "Help the palace kitchen get breakfast ready before the king wakes up! Listen to the start of each word and choose the one that starts with the same sound.",
+    "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir": "In the palace kitchen, before dawn, the baker takes bread out of the oven, the cook beats time with her wooden spoon and Queen Eleanor stops at the door to listen",
+    "🍞 Quem Acorda Antes do Rei": "🍞 Up Before the King",
+    "☕ Brincadeira do começo igual:": "☕ The same-start game:",
+    "PÃO": "BREAD",
+    "COZINHA": "KITCHEN",
+    "CAVALO": "HORSE",
+    "☕ Café Quentinho na Caneca!": "☕ Warm Milk in the Mug!",
+    "🍌 Bananas na Bacia, em Cima da Mesa!": "🍌 Bananas in a Bowl, on Top of the Table!",
+    "🍰 Um Pedacinho de Bolo para Quem Acorda Cedo!": "🍰 A Little Piece of Cake for the Early Birds!"
+  }
+}
