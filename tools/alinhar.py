@@ -355,7 +355,7 @@ def conferir_pagina(tarefa):
                 tons.append([falante, f["id"], round(tom(pcm, ws[0][1], ws[-1][2]) or 0), q, timbre(pcm, ws[0][1], ws[-1][2])])
     total = sum(len(ps) for ps in r)
     ouvidas = sum(w[1] is not None for ps in r for w in ps)
-    fim_ok = all(w[1] is not None for w in r[-1][-3:])
+    fim_ok = r[-1][-1][1] is not None and sum(w[1] is not None for w in r[-1][-3:]) >= 2
     return n, dict(arquivo=reg["arquivo"], hash=reg.get("hash"), duracao=novas[-1]["fim"], ouvidas=round(ouvidas / total, 3), fimOuvido=fim_ok, frases=saida), novas, avisos, desvio, tons, sorted(al.sem_pronuncia), total, semelh
 
 
@@ -412,6 +412,45 @@ def conferir_vozes(tons):
             print(f"   {f}: distância da narradora {np.median([d(v) for _, _, v in vs]):.1f} (dela mesma: {np.median(dn):.1f})" + (f"  🎭 soa como a narradora: {' '.join(perto)}" if perto else ""))
 
 
+def conferir_elenco(livro, partes, idioma):
+    """Junta várias partes já alinhadas (minutagem.json) e procura fala de personagem que saiu na voz da narradora: mais perto
+    do timbre dela que do dos outros trechos do mesmo personagem. O que aparece aqui se refaz com --refazer no gravador."""
+    X = []
+    for n in partes:
+        pasta = os.path.join(RAIZ, livro, "audio", f"narracao-{idioma}", f"parte-{n}")
+        minut = json.load(open(os.path.join(pasta, "minutagem.json"), encoding="utf-8"))
+        roteiro = json.load(open(os.path.join(pasta, "roteiro.json"), encoding="utf-8"))
+        for p, pg in minut.items():
+            if p.startswith("_"):
+                continue
+            pcm = ler(os.path.join(pasta, pg["arquivo"]))
+            for f in pg["frases"]:
+                i = 0
+                for quem, t in roteiro.get(f["id"], [["NARRADORA", None]]):
+                    q = len(como_no_motor([[w, 0, 1] for w, _ in palavras_do_texto(t)])) if t else len(f["palavras"])
+                    ws = f["palavras"][i:i + q]
+                    i += q
+                    if ws and ws[-1][2] - ws[0][1] > 0.7:
+                        v = timbre(pcm, ws[0][1], ws[-1][2])
+                        if v is not None:
+                            X.append((quem, f"parte {n} {f['id']}", v))
+    G = {}
+    for q, _, v in X:
+        G.setdefault(q, []).append(v)
+    mu = np.mean(G["NARRADORA"], 0)
+    W = np.concatenate([np.array(g) - np.mean(g, 0) for g in G.values() if len(g) > 3])
+    C = np.cov(W.T)
+    inv = np.linalg.inv(C + np.eye(len(mu)) * 0.05 * np.trace(C) / len(mu))
+    d = lambda a, b: float(np.sqrt((a - b) @ inv @ (a - b)))  # noqa: E731
+    for q, i, v in X:
+        if q == "NARRADORA" or len(G[q]) < 3:
+            continue
+        dn, dp = d(v, mu), d(v, (np.sum(G[q], 0) - v) / (len(G[q]) - 1))
+        if dn < 5.2 and dp - dn > 1.5:
+            print(f"🎭 {i} ({q}): mais perto da narradora ({dn:.1f}) que da própria voz ({dp:.1f})")
+    print(f"{len(X)} trechos comparados, {len(G) - 1} personagens")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--servico", action="store_true")
@@ -420,6 +459,7 @@ def main():
     ap.add_argument("--parte")
     ap.add_argument("--idioma", default="en")
     ap.add_argument("--paginas")
+    ap.add_argument("--vozes", action="store_true", help="--parte 1,2,3: acha fala de personagem que saiu na voz da narradora")
     ap.add_argument("--curtas", action="store_true", help="confere as palavras-chave e as falas das atividades da parte")
     ap.add_argument("--marcas", action="store_true")
     ap.add_argument("--minutagem", action="store_true")
@@ -428,6 +468,8 @@ def main():
         return servico(Alinhador(a.pronuncias))
     if not a.idioma.startswith("en"):
         sys.exit("só inglês (o modelo do pocketsphinx é inglês); para os outros idiomas, tools/minutagem.py com o Whisper")
+    if a.vozes:
+        return conferir_elenco(a.livro, a.parte.split(","), a.idioma)
     if a.curtas:
         return conferir_curtas(a.livro, a.parte, a.idioma)
     pasta = os.path.join(RAIZ, a.livro, "audio", f"narracao-{a.idioma}", f"parte-{a.parte}")

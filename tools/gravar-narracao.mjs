@@ -36,6 +36,8 @@
 //       cada rodada junta os pedidos que faltam num lote só, espera o resultado (minutos) e sai com código 76;
 //       rode o mesmo comando de novo para montar as páginas e pedir o que faltar (reparos). Use tools/gravar-lote.sh,
 //       que repete sozinho até terminar. Testado em 2026-11-23 (docs/TODO-NARRACAO.md §8.7).
+//   ... --paginas 5 --remontar --refazer p5-s3                             # pede de novo só essas frases (com a anterior de contexto) e emenda na página, a
+//       # partir do cache (ex.: fala de personagem que saiu na voz da narradora, tools/alinhar.py avisa)
 //   ... --relote "trecho"                                                 # (lote) pede de novo, com áudio novo, os pedidos que contêm esse texto
 //   ... --standard                                                        # nível Standard (o padrão é o Flex: metade do preço, resposta em minutos)
 //   npm run gravar:narracao -- --criar-voz SANCHICA --descricao "..." --autorizado   # cria uma voz por descrição (voice design)
@@ -860,8 +862,10 @@ function chaveBloco(bloco, roteiro) {
 /* Reparo cirúrgico: frases com defeito de verdade (mais que RETENTAR_ACIMA palavras diferentes, ex.: um trecho que a voz
    pulou) são pedidas de novo SÓ elas (1 pedido por trecho seguido de frases ruins, em vez de regravar o bloco todo) e
    emendadas no áudio do bloco, no meio das pausas onde as marcas já estão. */
+const REFAZER = new Set((o.refazer || '').split(',').filter(Boolean));
 function frasesRuins(r) {
-    return new Set((r.avisos || []).map(a => a.match(/^(\S+): (\d+) palavra/)).filter(m => m && Number(m[2]) > RETENTAR_ACIMA).map(m => m[1]));
+    return new Set([...(r.avisos || []).map(a => a.match(/^(\S+): (\d+) palavra/)).filter(m => m && Number(m[2]) > RETENTAR_ACIMA).map(m => m[1]),
+        ...(r.marcas || []).map(m => m.id).filter(id => REFAZER.has(id))]);
 }
 async function repararBloco(bloco, roteiro, melhor, rotulo) {
     const ruins = frasesRuins(melhor);
@@ -1014,7 +1018,7 @@ async function gravarPaginas(fonte, pasta, paginas, ids) {
     // Nas rodadas seguintes do lote, só sobram algumas páginas: dividir de novo só elas mudava os blocos e pedia (e pagava)
     // áudio que já estava no cache. Se algum bloco da divisão da parte inteira está no cache, vale a divisão inteira.
     if (!ids) {
-        const daParte = blocosDe(fonte.frases.filter(f => numeros.includes(f.pagina)), roteiro, { cap: MAX_LETRAS })
+        const daParte = blocosDe(fonte.frases, roteiro, { cap: MAX_LETRAS })
             .filter(b => b.frases.some(f => unidades.some(u => u.n === f.pagina)));
         if (daParte.some(b => existsSync(join(CACHE, `${chaveBloco(b, roteiro)}.json`)))) blocos = daParte;
     }

@@ -305,6 +305,8 @@ Caps. 45, 52, 53–54 e 59 ficam livres para escuta das canções. Progressão c
 - **Português:** nenhuma mudança no texto em português.
 - **Não conferido no navegador:** sem navegador do site nesta sessão. Vale abrir em English no tablet: pág. 3 (botão da canção, *(in Portuguese)*), pág. 9 (`silabas`), pág. 16 (sincronia da fuga, legendas das etapas, ordem e a fala final) e a pág. 7 da **Parte 2** (a flecha agora deve voar em inglês).
 
-**Pendente (depende do sim do humano):** aprovar as letras inglesas; depois, com o sim ao gasto, gravar as canções no Lyria e preencher `IDIOMAS_CANCAO.en`; e a narração inglesa da Parte 4 (roteiro em `docs/narracao/frases-robin-hood-parte-4-en.json`: 232 frases, 51 palavras-chave, 48 falas de atividade). Até lá o site lê em inglês com a voz do aparelho.
+**Canções inglesas:** gravadas em 2026-12-22 (ver [`CANCOES.md`](../traducao/robin-hood-en/CANCOES.md)).
+
+**Narração inglesa (2026-12-22, autorizada pelo humano):** 18/18 páginas inteiras (`robin-hood/audio/narracao-en/parte-4/`), 51/51 palavras-chave e 48/48 falas das atividades, em lote (Batch), pelo repasse do Supabase. Gasto: US$ 0,27. Vozes novas em [`narracao-en/elenco.json`](../../robin-hood/audio/narracao-en/elenco.json): Cauã, a Rainha Eleanor, o Barão, Mrs Rosa, o pregoeiro, a feirante e o rapaz. Conferência com `tools/alinhar.py` e pontos de escuta em [`qa-robin-hood-en.md`](../narracao/qa-robin-hood-en.md).
 
 **Canções inglesas gravadas (2026-12-22).** O humano aprovou as letras (com o refrão de *The Golden Arrow* trocado: *Now he shouts: “A thief!” A lie! / What a fib, it won’t get by! / And we laugh until we cry!*) e autorizou uma tomada de cada. No ar em inglês: *The Green Band Song* (p3), *The Golden Arrow* (p10; Rainha na p11, em clipe próprio; recorte do refrão na p12) e a Parte 1 de *Hope Is a Doing Word* (p17, etapas nos tempos novos). `IDIOMAS_CANCAO.en` preenchido em `parte-4.html`. Não conferido de ouvido nem no navegador.
