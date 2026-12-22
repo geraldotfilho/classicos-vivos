@@ -11,12 +11,14 @@ Enquanto a canção inglesa não existir, a página em inglês **toca a canção
 | *A Flecha de Ouro* (Rainha Leonor, a capela) | P4, Cap. 53 (pág. 11) | `bonus-2-rainha.*` | 📝 proposta (refrão) | 📝 | ⬜ |
 | trecho da censura (Cap. 54) | P4, pág. 12 | `bonus-2-censura.mp3` | 📝 proposta (refrão) | 📝 | ⬜ |
 | *Esperançar*, Parte 1 → *Hope Is a Doing Word* | P4, Cap. 59 (pág. 17) | `esperancar-master.*`, `esperancar-p4.*` | 📝 proposta | 📝 | ⬜ |
-| *O Blues da Gaita* | P5, Cap. 66 (pág. 7) | `bonus-3-blues-gaita.*` | ⬜ | ⬜ | ⬜ |
-| *Esperançar*, Parte 2 → *Hope Is a Doing Word* | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | 📝 proposta (feita com a P4) | 📝 | ⬜ |
+| *O Blues da Gaita* → *The Harmonica Blues* | P5, Cap. 66 (pág. 7) | `bonus-3-blues-gaita.*` | 📝 proposta (aguarda aprovação) | 📝 | ⬜ |
+| *Esperançar*, Parte 2 → *Hope Is a Doing Word* | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | 📝 proposta (feita com a P4, conferida na P5) | 📝 (recorte da faixa da P4) | ⬜ |
 | *Quem Divide, Multiplica* (instrumental) | P6, Cap. 85 (pág. 14) | `quem-divide-p14.mp3` | — (sem letra; pode reaproveitar o instrumental) | ⬜ | ⬜ |
 | *Quem Divide, Multiplica* (com voz) | P6, Cap. 86 (pág. 15) | `quem-divide-p15.mp3` | ⬜ | ⬜ | ⬜ |
 
 **Livro 4 (Parte 4)**: letras e fichas inglesas propostas em 2026-12-22 em [`parte-4/cancoes-en.md`](parte-4/cancoes-en.md) e no Claude Doc "Robin Hood em inglês: canções do Livro 4", à espera da aprovação do humano. A página em inglês já mostra o botão com *(in Portuguese)* e toca a gravação portuguesa; quando a inglesa existir, preencha `IDIOMAS_CANCAO.en[pagina]` em `robin-hood/parte-4.html` (`src`, `versos` e, no hino da pág. 17, `etapas`, que dependem da nova minutagem). As Partes 5 e 6 podem copiar esse molde nos seus controladores.
+
+**Livro 5 (Parte 5)**: letra e ficha de *The Harmonica Blues* propostas em 2026-12-22 em [`parte-5/cancoes-en.md`](parte-5/cancoes-en.md) e no Claude Doc "Robin Hood em inglês: canções do Livro 5", à espera da aprovação; a Parte 2 do hino é a mesma letra do Livro 4 (conferida, sem mudança) e sai como recorte da mesma faixa inglesa. `robin-hood/parte-5.html` já tem o molde `IDIOMAS_CANCAO` (botões *(in Portuguese)*); quando a gravação inglesa existir, preencha `IDIOMAS_CANCAO.en[7]` e `[12]` (`src`, `versos`; no hino, também o mapa de tempos do palco `desenharP12`).
 
 **Livro 1 (Parte 1)**: não tem canção. As Partes 2 e 3 também não têm faixa gravada (só cantoria narrada na prosa, traduzida com o texto).
 
