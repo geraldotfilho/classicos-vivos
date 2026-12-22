@@ -37,3 +37,5 @@ Leitura em voz alta: o resto já soa bem (ritmo, a fala da Rainha, o suspense da
 Fidelidade conferida frase a frase (14 frases, 4 parágrafos; nada some, nada inventado); palavras-chave TRIAL, TABLE, WITNESSES na ordem do português; `textos` completo; aspas e apóstrofos curvos; britânico. Atividade `silabas` com os mesmos `id` e falas pelo som (P4 p09); LETTER/NOTICE/RECEIPT coerentes com P3 p01, P3 p13 e P3 p16. Nenhuma correção necessária. Glossário: §3 (título, falas, `silabas`, dicionário único) e §4 (P6 p06). `conferir` da página e da Parte: 0 erro, 0 aviso.
 
 FECHADA
+
+**Adendo (`@revisor-final-en`, P6 p11):** *Lady Marian* → **Maid Marian** na s6 e na descrição da ilustração, pela regra do glossário §2 (sempre *Maid Marian*). `conferir` da Parte: 0 erro, 0 aviso.
