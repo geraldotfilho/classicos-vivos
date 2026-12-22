@@ -364,6 +364,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Diga com sinceridade, Barão (o senhor) | **“Tell me honestly, Baron: …”** | **P4 p06**; *my lord Baron* recusado (pesa na leitura em voz alta, sem precedente na saga); *Baron* com maiúscula e *Tell me honestly* carregam a cortesia irônica do *o senhor* |
 | dez moedinhas / bolsinha balançada na mão / assento fofo / puxou lá de baixo um saco pesado | **ten little coins** / **jiggled the little pouch in his hand** / **the soft, squashy seat** / **pulled a heavy bag out from underneath** (*jingle-jangle*, P3 p05) | **P4 p06**; *moedinhas* = *little coins* (o *little* guarda o diminutivo); objeto antes de *out from underneath* para ler em linha reta; bolsinha = **pouch** (P4 p02). Dicionário único da Parte 4: `"ESTRADA": "ROAD"`, `"MOEDAS": "COINS"` (como na P3 p05) |
 | sem um arranhão / sem gastar nem uma moeda / guardou fechadinho | **without so much as a scratch** / **without spending a single coin** / **kept it shut up tight** | **P4 p06**; *without a single scratch* recusado (ecoaria *a single coin* da frase seguinte; o português varia) |
+| A Lavradora de Bolso Vazio (Cap. 49) / Uma Moedinha Só e um Coração Honesto (título da p07) / selo da Lente | **The Farmer with Empty Pockets** / **Just One Little Coin and an Honest Heart** / **🌾 Whoever Tells the Truth Is a Friend of the Forest!** | **P4 p07**; o selo repete a s9 (*Whoever told the truth was a friend of the forest!*) |
+| mula mansa / carroça vazia toda remendada / lenço simples na cabeça / mãos calejadas de cuidar da terra | **a gentle mule** (*leading a gentle mule that pulled an empty CART, patched all over*) / **a plain scarf on her head** / **hands worn rough from working the land** | **P4 p07**; a mula **está no português** (s1 *puxando uma mula mansa*, e na descrição da ilustração): conferido, não é acréscimo. *lead* vale para o animal, não para a carroça, por isso *that pulled*. Cascos e rodas = *clip-clop* (P3 p03). *gentle* como a *gentle mare* (P3 p03). Lenço = *scarf* (P2 p11) |
+| a senhora (tratamento de Robin a Dona Rosa) / a mesma pergunta da verdade / quanto dinheiro a senhora carrega | **madam** / **the very same honest question** / **how much money have you got on this journey, madam?** | **P4 p07**; *have you got* ecoa a pergunta ao Barão (P4 p06 *how much money have you got in this carriage?*), que o português diz ser *exatamente a mesma*; *madam* é a cortesia de época; Dona Rosa abreviada = **Mrs Rosa** |
+| pediu licença com jeitinho / sorriso admirado / a pura verdade / seguiu os amigos até o cheirinho do pão… e da sopa | **politely asked if he might take a look** / **an admiring smile** / **the honest truth** / **followed her new friends all the way to the lovely smell of Master Thomas’s bread and Mistress Marta’s soup** | **P4 p07**; *ever so politely* recusado (tique já usado na p06); *new friends* porque ela acabou de conhecer o bando; *lovely smell* como na P3 p15. Dicionário único da Parte 4: `"LAVRADORA": "FARMER"`, `"CARROÇA": "CART"` (como na P3), `"ALMOÇO": "LUNCH"` (P3 p07, nunca *dinner*) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -531,6 +535,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P4 p06 | ESTRADA | ROAD | ROAD |
 | P4 p06 | VERDADE | TRUTH | TRUTH |
 | P4 p06 | MOEDAS | COINS | COINS |
+| P4 p07 | LAVRADORA | FARMER | FAR • MER |
+| P4 p07 | CARROÇA | CART | CART |
+| P4 p07 | ALMOÇO | LUNCH | LUNCH |
 
 ## 5. Canções
 
