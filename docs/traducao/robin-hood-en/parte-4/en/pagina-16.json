@@ -1,0 +1,62 @@
+{
+  "hash": "5e9c5021e4",
+  "capitulo": "💧 Chapter 58 • Surrounded at the Great Oak",
+  "titulo": "The Water Washes Away the Footprints",
+  "texto": "Without wasting a moment, Cauã pointed to the shallow edge of Deep {{STREAM|STREAM|💧}}, just behind the tree trunk: “Go through the water, Marian! Running water washes footprints away!” Robin gave his friend a firm nod: with the three pieces of proof in the pouch at her waist, she had to escape!\n\nTo clear the way, Little John took one great big step and bumped, boof, into three guards at once, who went down like skittles and landed on their bottoms in the soft grass! While everyone was in a muddle, Marian dashed off through the shallow water, sending up splashes: splish, splash!\n\nIn no time at all, she was safely out of sight among the trees on the far bank. Gisborne ran to the water’s edge, crouched down and frowned: the current had washed the whole {{TRAIL|TRAIL|👣}} away! The three pieces of proof were safe!\n\nSurrounded on every side, Robin, Little John, Cricket, Master Thomas, Clara, Mistress Marta and Cauã raised their hands in the air, without a fight and without so much as a scratch. The guards took Cauã’s lute away and marched all seven of them off to the stone {{JAIL|JAIL|🔒}}. Heads bowed all the way there, the friends still shared a steady look: Marian was free, and the proof was safe!",
+  "cartoes": {
+    "ordem": ["mariana", "foge", "pelo", "riacho"],
+    "itens": [
+      {
+        "id": "foge",
+        "palavra": "ESCAPES",
+        "emoji": "🏃",
+        "dica": "Who escapes with the proof? Start with her name!"
+      },
+      {
+        "id": "trilha",
+        "palavra": "ROAD",
+        "emoji": "👣",
+        "dica": "By road? Oh no! A muddy road keeps every footprint, and Gisborne would find Marian! Which way has water to wash away the trail?"
+      },
+      {
+        "id": "mariana",
+        "palavra": "MARIAN",
+        "emoji": "👜"
+      },
+      {
+        "id": "riacho",
+        "palavra": "WATER",
+        "emoji": "💧",
+        "dica": "Almost! Before water, we need the little linking word: Marian escapes… by… water!",
+        "acao": "celebrarFugaRiacho"
+      },
+      {
+        "id": "pelo",
+        "palavra": "BY",
+        "emoji": "➡️",
+        "dica": "By goes just before the water! Read what we’ve built so far and see what’s missing."
+      }
+    ]
+  },
+  "textos": {
+    "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.": "Build the sentence that shows how Marian keeps the proof safe! Careful: one word doesn’t belong, because it would leave footprints.",
+    "Ao amanhecer na clareira do Grande Carvalho junto ao Riacho Fundo, Cauã aponta a água corrente para Lady Mariana enquanto os guardas e Gisberto fecham o cerco ao fundo": "At dawn in the clearing of the Great Oak beside Deep Stream, Cauã points Maid Marian towards the running water while, in the background, the guards and Gisborne close in",
+    "💧 Cauã Mostra a Saída pelo Riacho Fundo!": "💧 Cauã Shows the Way Out Through Deep Stream!",
+    "Como Mariana salva as provas?": "How does Marian keep the proof safe?",
+    "RIACHO": "STREAM",
+    "RASTRO": "TRAIL",
+    "PRISÃO": "JAIL",
+    "pof": "boof",
+    "tchibum": "splish",
+    "agachou": "crouched",
+    "ergueram": "raised",
+    "tchibum, tchibum": "splish, splash",
+    "se agachou e franziu a testa": "crouched down and frowned",
+    "ergueram as mãos": "raised their hands",
+    "🎳 João Pequeno Abre Caminho Sem Machucar Ninguém!": "🎳 Little John Clears the Way Without Hurting Anyone!",
+    "💧 Lady Mariana Dispara pela Água Rasa!": "💧 Maid Marian Dashes Through the Shallow Water!",
+    "🌊 A Correnteza Apagou Todo o Rastro!": "🌊 The Current Washed Away the Whole Trail!",
+    "🔒 Os Sete Amigos Presos — Mas as Provas Estão Salvas!": "🔒 The Seven Friends Are Locked Up — But the Proof Is Safe!",
+    "Mariana foge pelo riacho! A água apaga as pegadas, e as provas estão salvas!": "Marian escapes by water! The water washes away the footprints, and the proof is safe!"
+  }
+}
