@@ -444,6 +444,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | andou riacho abaixo, pela água rasa, para não deixar rastro / plof (saindo da água) / sequinhas / Pois vai ganhar pegadas! / voltou de costas … para o lado oposto | **waded downstream through the shallow water, so that she wouldn’t leave a trail** / **splosh** / **as dry as a bone** / **Well then, he’ll get footprints!** / **went back the way she had come, walking backwards in the very same prints, and hopped from STONE to stone the other way** | **P5 p01**; *plop* recusado (é cair na água, não sair dela); *so as not to* recusado (negativa pesada para a idade); *Then he can have all the footprints he likes!* recusado (acrescenta ao português); *in the opposite direction* recusado (longo); *the other way* ecoa o selo |
 | brejo / croac (do sapo) / procurando a trilha / terras do rio | **the marsh** / **croak!** / **searching for her trail** / **the river land** (P4 p08) | **P5 p01**; *bog* recusado (gíria britânica para banheiro); *ribbit* recusado (de desenho americano). Âncoras e tocáveis da sincronia, dicionário único da Parte 5: `"SEGUIU": "FOLLOWED"`, `"CROAC": "CROAK"` (parágrafo 4); `"PEDRA": "STONE"`, `"PEGADA": "FOOTPRINT"`, `"SAPO": "FROG"` |
 | citação do refrão cantado pelas aldeias (s7) | **“Hope, hope, it’s a doing word, it isn’t sit-and-wait!”** | **P5 p01**; versos 1–2 do refrão de *Hope Is a Doing Word* (`parte-4/cancoes-en.md` §3, proposta pendente de aprovação); registrado em `CANCOES.md`. Se a letra aprovada mudar, conferir a s7 |
+| As Terras do Rio (Cap. 61) / O Primeiro Pano Verde (título da p02 e selo da Lente) | **The River Land** / **The First Strip of Green Cloth** / **🌾 The First Strip of Green Cloth** | **P5 p02**; *terras do rio* = **the river land** (P4 p08, P5 p01) |
+| lamparina / terreiro (de família lavradora) / fizeram uma roda / perto do fogão (descrição) | **a little oil lamp** / **the farmyard** / **gathered in a circle** / **by the fire** | **P5 p02**; *candle* e *lantern* recusados (LANTERN é a palavra-chave da p00); fogão = fogo da lareira (P3 p11) |
+| O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro | **“The king won’t open his door to one person from a village, but he won’t be able to shut his ears to all the people at once!”** | **P5 p02**; *won’t see* recusado (a criança lê “enxergar”); *open his door* faz par com *shut his ears* e ecoa a porta aberta de Mrs Rosa |
+| perguntou à roda quem ia junto / subiu uma mão, depois outra… até não sobrar nenhuma no colo / verde feito o bando | **asked everyone in the circle who would come with her** / **Up went one HAND, then another, then another, until there wasn’t a single one left in anyone’s lap** / **as green as the Green Band** | **P5 p02**; *go along* recusado (puxa *go along with*, concordar) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -650,6 +654,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p01 | PEGADA | FOOTPRINT | FOOT • PRINT |
 | P5 p01 | PEDRA | STONE | STONE |
 | P5 p01 | SAPO | FROG | FROG |
+| P5 p02 | PROVAS | PROOF | PROOF |
+| P5 p02 | MÃO | HAND | HAND |
+| P5 p02 | GALO | COCKEREL | COCK • ER • EL |
 
 ## 5. Canções
 
