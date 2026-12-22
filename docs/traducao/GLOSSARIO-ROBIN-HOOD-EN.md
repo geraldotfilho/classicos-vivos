@@ -440,6 +440,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | com muita coragem no peito / as três provas / rastreador de botas macias / enxerga até um galhinho quebrado no escuro | **with plenty of COURAGE in her heart** / **The three pieces of proof are inside the pouch** (ordem direta) / **the tracker with the soft boots** / **can spot even a tiny broken twig in the dark** | **P5 p00**; *pieces of proof* contável porque conta as provas (P4 p02); *tracker*, *soft boots* e *twig* como na P4 p13 |
 | uma aldeia chama a outra / brotam / quem acorda antes do rei começa a cantarolar baixinho / ninguém, ninguém mesmo, consegue cumprir | **one VILLAGE calls out to the next** / **sprout** / **those who wake up early, before the king, start humming softly** / **nobody, nobody at all, can obey** | **P5 p00**; as vírgulas em volta de *before the king* evitam a leitura *the king starts humming*; *humming softly* como na P4 p11; *absolutely … can possibly obey* recusado (palavra longa e *possibly* inventado) |
 | luzinhas / lanterna acesa / uma canção na boca / chega mais longe | **little lights** / **a glowing LANTERN** / **a song on their lips** / **reach further** | **P5 p00**; *further* (britânico) |
+| A Outra Margem (Cap. 60) / Pegadas de Trás para a Frente (título da p01) / selo da Lente | **The Far Bank** / **Footprints Back to Front** / **🌊 Marian Escapes Over the Stones — Footprints Going the Other Way** | **P5 p01**; *a outra margem* = **the far bank** também na s2; *back to front* é expressão britânica do dia a dia |
+| andou riacho abaixo, pela água rasa, para não deixar rastro / plof (saindo da água) / sequinhas / Pois vai ganhar pegadas! / voltou de costas … para o lado oposto | **waded downstream through the shallow water, so that she wouldn’t leave a trail** / **splosh** / **as dry as a bone** / **Well then, he’ll get footprints!** / **went back the way she had come, walking backwards in the very same prints, and hopped from STONE to stone the other way** | **P5 p01**; *plop* recusado (é cair na água, não sair dela); *so as not to* recusado (negativa pesada para a idade); *Then he can have all the footprints he likes!* recusado (acrescenta ao português); *in the opposite direction* recusado (longo); *the other way* ecoa o selo |
+| brejo / croac (do sapo) / procurando a trilha / terras do rio | **the marsh** / **croak!** / **searching for her trail** / **the river land** (P4 p08) | **P5 p01**; *bog* recusado (gíria britânica para banheiro); *ribbit* recusado (de desenho americano). Âncoras e tocáveis da sincronia, dicionário único da Parte 5: `"SEGUIU": "FOLLOWED"`, `"CROAC": "CROAK"` (parágrafo 4); `"PEDRA": "STONE"`, `"PEGADA": "FOOTPRINT"`, `"SAPO": "FROG"` |
+| citação do refrão cantado pelas aldeias (s7) | **“Hope, hope, it’s a doing word, it isn’t sit-and-wait!”** | **P5 p01**; versos 1–2 do refrão de *Hope Is a Doing Word* (`parte-4/cancoes-en.md` §3, proposta pendente de aprovação); registrado em `CANCOES.md`. Se a letra aprovada mudar, conferir a s7 |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -643,6 +647,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p00 | CORAGEM | COURAGE | COUR • AGE |
 | P5 p00 | ALDEIA | VILLAGE | VIL • LAGE |
 | P5 p00 | LANTERNA | LANTERN | LAN • TERN |
+| P5 p01 | PEGADA | FOOTPRINT | FOOT • PRINT |
+| P5 p01 | PEDRA | STONE | STONE |
+| P5 p01 | SAPO | FROG | FROG |
 
 ## 5. Canções
 
