@@ -475,6 +475,8 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | selos das etapas da cena da p08 (`pt/geral.json`, calculados pelo estado) | **☕ Pfff! Salty Warm Milk!** / **🐴 The Purple Cloak That Smells of Wet Horse!** / **🙃 Notices Upside Down!** | **P5 p08**; valem para a Parte 5 inteira (dicionário único) |
 | atividade `ordem` (P5 p08): café/capa/cartaz, pegadinha coroa | **MILK → CLOAK → NOTICE**, pegadinha **CROWN** (👑); ids `cafe`, `capa`, `cartaz`, `coroa` e figuras (☕ 🧥 🙃 👑) mantidos; faixa **The Sheriff’s morning, in order:** | **P5 p08**, `@alfabetizacao-en` + `@revisor-literario-en`: o trio de começo igual (*CA-*) não existe em inglês sem quebrar o glossário (*MANTLE*, *poster*, *CUP* recusados); a leitura até o fim mora no par **CLOAK × CROWN** (*cl* × *cr*, *oa* × *ow*). Dicas pelo som: *cl… oak*, *mmm… ilk* (som contínuo, P5 p03), *crown, like down* (nunca *cr… own*, a voz lê /əʊn/; sem nome de letra solta), *No… tiss, notice!* (molde *Re... seat!*, P4 p09); *Read right to the end.* sai da dica de CLOAK e vai para a de CROWN |
 | âncoras e tocáveis da sincronia P5 p08 (`textos`) | `"sal": "salt"` (s4) / `"cavalo": "horse"` (s7) / **`"cabeça": "upside"`** (s8) / `"cavalo molhado": "wet horse"` / `"cabeça para baixo": "upside down"` | **P5 p08**, dicionário único da **Parte 5 inteira**: a chave **cabeça** já está tomada por **upside** (âncora de *de cabeça para baixo*). Se outra página da P5 precisar de *cabeça* como âncora, dica ou tocável no sentido de cabeça mesmo (*head*), não reusar a chave: mudar a âncora no HTML ou escolher outra palavra da frase (regra do dicionário único, acima). Na prosa, *cabeça* fora de chave (ex.: p10 s19, *pôs na cabeça do seu burrinho*) traduz-se livremente (*head*) |
+| A Rainha Escuta (Cap. 68) / Papel na mão, dúvida que vira certeza (título da p09) / selo da Lente | **The Queen Listens** / **A Paper in Her Hand, and Doubt Turns to Certainty** / **👂 The Queen Listens** | **P5 p09**; *Certainty* só no título; na prosa, *A dúvida grande virou certeza* = **Her great big doubt was gone, and now she was sure** (eco de *great big DOUBT*, P4 p11) |
+| ouvir (palavra-chave) / plic, plic (regador) / a flecha do rei, pega escondido e perdida mesmo com a barreira / imposto dobrado / papel dobradinho / Está escrito aqui! / conversa de feira / firme (parada, olhando) / bolinhos ganharam | **LISTEN** (👂, `LIS • TEN`; *she knew how to LISTEN*) / **drip, drop** / **he had sneaked off with the king’s arrow, and still lost it, even with his own barrier** / **my father’s tax has been doubled** / **a little folded paper** / **It says so right here!** / **market gossip** / **steady and still** / **As always, the honey cakes won.** | **P5 p09**; LISTEN é *tricky word* (*t* mudo), aceita por fidelidade como RECEIPT/DEBT; HEAR perderia o *saber escutar*. *the king’s arrow* em **minúsculas** (posse, como Mrs Nina na P5 p05), não o nome *the King’s Arrow* (P3 p02); a frase ecoa P3 p10 (*still lost, even with the barrier*). *whom* evitado (*brought along by Mrs Celeste*). *firme* de pessoa = **steady** (P4 p02, p11). Dicionário único da Parte 5: `"OUVIR": "LISTEN"`, `"RECIBO": "RECEIPT"`, `"JANELA": "WINDOW"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -702,6 +704,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p08 | CAFÉ | MILK | MILK |
 | P5 p08 | CAPA | CLOAK | CLOAK |
 | P5 p08 | CARTAZ | NOTICE | NO • TICE |
+| P5 p09 | OUVIR | LISTEN | LIS • TEN |
+| P5 p09 | RECIBO | RECEIPT | RE • CEIPT |
+| P5 p09 | JANELA | WINDOW | WIN • DOW |
 
 ## 5. Canções
 
