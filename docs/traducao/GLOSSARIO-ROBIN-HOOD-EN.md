@@ -494,6 +494,11 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | visitante misterioso de capa simples e capuz / escapa pelos fundos (do palácio) / Ninguém faz ideia / bate numa cela / de bem pertinho | **a mysterious visitor in a plain cloak and HOOD** / **slips out through the back of the palace** / **Nobody has any idea** / **knocks at the door of a cell** / **right up close** | **P6 p00**; *plain cloak* (P2 p02, P4 p02); *the faintest idea* segue recusado (P4 p01–p02); *the palace’s* recusado (possessivo difícil de decodificar): *the iron GATE of the palace* |
 | festa (portão aberto, mesa grande das p14–15) | **a great big feast** | **P6 p00**; *festa* com mesa = **feast** (§3 *banquete*) |
 | descrição da capa da P6: multidão plural com lanternas e panos verdes / desce pelos fundos | **a crowd of all sorts of people, with lanterns and strips of green cloth** / **slips down the back way** | **P6 p00**; *all sorts of people* (P4 p00), *strip of green cloth* (P5 p00) |
+| Lanças de Pé (Cap. 72) / Ninguém Se Mexe Diante da Canção (título da p01) / selo da Lente / selo da cena | **🛡️ Chapter 72 • Spears Standing Tall** / **Nobody Budges in Front of the Song** / **🛡️ The Spears Stand Tall in Front of the People** / **🏃 The Sheriff Races Up to the Grand Hall!** | **P6 p01**; *Moves Against* recusado (lê oposição; *Diante da* = em frente de); *budge* ecoa o *Nobody moved!* da s4. O selo da cena (calculado pelo estado, `pt/geral.json`) fica no `textos` da página, como nas P4 p16 e P5 p08 |
+| as lanças continuaram de pé / seguiam firmes | **all the SPEARS still stood up straight, pointing at the sky** / **stood firm** | **P6 p01**; lanças como sujeito = *stood up straight* (P5 p12); *upright* só com os guardas como sujeito (P6 p00); *stood firm* como na P5 p12 |
+| tum, tum, tum (Xerife subindo a escada) | **thump, thump, thump** (âncora `"tum": "thump"`, tocável `"tum, tum, tum": "thump, thump, thump"`) | **P6 p01**, dicionário único da Parte 6 (*tum* só nesta página; *tumulto* da p09 é outra chave). Distinto do *stomp* do Xerife marchando (P3 p01) e do *rum, tum, tum* do tambor (P2 p04, P5 p12) |
+| Bufando / esbaforido / suando frio / o cortou, serena / revolta / Mande prender todo mundo agora mesmo! / procurando briga | **Huffing and puffing** / **completely out of breath** / **in a cold sweat** / **calmly cut him short** / **revolt** / **Have them all locked up this very minute!** / **picking a fight** | **P6 p01**; *huffing and puffing* (P2 p06), *in a cold sweat* (P3 p01), *grand hall* do palácio (P1 p01, P3 p01) |
+| piscava assustado / ficou calado, pensando de verdade, tão quieto | **blinking with fright** / **kept quiet, thinking hard, so quiet that** | **P6 p01**; *in alarm* recusado (abstrato para 6–8); *really thinking* recusado (soa traduzido no meio da frase) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -736,6 +741,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P6 p00 | PORTÃO | GATE | GATE |
 | P6 p00 | VERDADE | TRUTH | TRUTH |
 | P6 p00 | CAPUZ | HOOD | HOOD |
+| P6 p01 | MULTIDÃO | CROWD | CROWD |
+| P6 p01 | LANÇAS | SPEARS | SPEARS |
+| P6 p01 | REVOLTA | REVOLT | RE • VOLT |
 
 ## 5. Canções
 
