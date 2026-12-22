@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '45552a938e7c';
+    const VERSAO_ATUAL = '915f73149fb8';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -720,7 +720,8 @@
         "./robin-hood/audio/cancoes/bonus-2-flecha-ouro.mp3",
         "./robin-hood/audio/cancoes/bonus-2-rainha.mp3",
         "./robin-hood/audio/cancoes/esperancar-p4.mp3",
-        "./robin-hood/parte-4.html"
+        "./robin-hood/parte-4.html",
+        "./robin-hood/traducoes/parte-4.en.js"
     ],
     "rh-5": [
         "./assets/icones/icone-192.png",

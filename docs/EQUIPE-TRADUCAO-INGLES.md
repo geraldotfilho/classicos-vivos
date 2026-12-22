@@ -126,7 +126,7 @@ Antes de `preparar`, rode `npm run exportar:traducoes` para a fonte `docs/traduc
 ## 8. Narração e músicas em inglês (pendente de autorização)
 
 - **Narração inglesa** por Parte: `npm run gravar:narracao` no Claude Code do humano, com a chave; referência de custo em `docs/narracao/gastos.csv` e RECEITA §6.7 (cerca de US$ 0,08 a 0,26 por Parte por idioma). Precisa de elenco de vozes em inglês (nomes como *Cauã* com pronúncia anotada).
-- **Canções** (Partes 4 a 6): música nova no Lyria **só depois** de o humano aprovar a letra inglesa e autorizar o gasto. Integração: os controladores das páginas com canção (objeto `CANCOES` no HTML) precisarão escolher o arquivo e os versos pelo idioma; isso é código da tarefa do Livro 4.
+- **Canções** (Partes 4 a 6): música nova no Lyria **só depois** de o humano aprovar a letra inglesa e autorizar o gasto. Integração: os controladores das páginas com canção (objeto `CANCOES` no HTML) escolhem o arquivo e os versos pelo idioma: na Parte 4, `IDIOMAS_CANCAO` em `robin-hood/parte-4.html` (feito em 2026-12-22; ver `CANCOES.md`).
 
 ## 9. Prompts dos papéis (modelo)
 
