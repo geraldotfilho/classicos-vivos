@@ -1,0 +1,91 @@
+{
+  "hash": "4a8f2fd822",
+  "capitulo": "📜 Chapter 51 • The Paid-in-Full Paper",
+  "titulo": "All Paid Up — and a Familiar Face!",
+  "texto": "On the day the debt was due, Mrs Rosa arrived at the Baron’s manor house with her farmer neighbours from River Village. Quietly, behind them, with a plain hat pulled down over his eyes, came Little John as their helper. At a table piled high with food, the Baron had the Sheriff as his guest that day, and he grumbled that he had been robbed in the woods while his friend tucked in.\n\nMrs Rosa asked for more time just once more, but the Baron banged on the table: “No more time! Tomorrow the river land is mine!” Then she tipped out the hundred gold coins: jingle-jangle! The man who kept the Baron’s accounts checked the {{SUM|SUM|🧮}}: spot on! The very same gold was going back to the Baron, and he was left without the land he had wanted to take!\n\nClever Mrs Rosa insisted on a {{RECEIPT|RE • CEIPT|🧾}} signed there and then, the paid-in-full paper, proving the debt was over, with every one of her neighbours there to {{WITNESS|WIT • NESS|🗣️}} it. Huffing and puffing, the Baron signed, and she tucked the paper safely away in her pocket.\n\nOn the way out of the manor house, right by the road through Sherwood, Little John raised his hat to the window where the Sheriff sat eating and spying: “Good morning, Sheriff! I heard every single word at the castle!” The Sheriff choked and roared: “It’s Reynold Greenleaf! The giant of the Green Band! After them, guards!” Too late: they were already vanishing into the woods! Safe on the forest path, Mrs Rosa gave Little John’s hand a warm squeeze: “Tell Robin and your friends that if you ever need a safe place to stay, our land and our homes in River Village are yours too!”",
+  "cartoes": {
+    "itens": [
+      {
+        "id": "conta",
+        "emoji": "🧮",
+        "palavra": "HUNDRED",
+        "silabas": [
+          "HUN",
+          "DRED"
+        ],
+        "opcoes": [
+          "DRED",
+          "HUN",
+          "TRED"
+        ],
+        "pista": "The first word on the paper is: hundred! A hundred gold coins! Build... hundred!",
+        "fala": "Hun... dred! Hundred! The man who kept the accounts checked them coin by coin!",
+        "distratoras": [
+          {
+            "texto": "TRED",
+            "dica": "With the piece tred, it says hun... tred! It isn’t huntred, it’s hun... dred! The second piece starts with the d sound, like dog: dred!"
+          }
+        ],
+        "dicaOrdem": "Dred comes at the end! Which piece starts the word... hun... dred?"
+      },
+      {
+        "id": "paga",
+        "emoji": "🪙",
+        "palavra": "PAYMENT",
+        "silabas": [
+          "PAY",
+          "MENT"
+        ],
+        "opcoes": [
+          "MENT",
+          "BAY",
+          "PAY"
+        ],
+        "pista": "Now write the word that shows the debt is paid: payment! Build... payment!",
+        "fala": "Pay... ment! Payment! The debt is all paid!",
+        "distratoras": [
+          {
+            "texto": "BAY",
+            "dica": "With the piece bay, it says bay... ment! Payment starts with the p sound, like pig: pay... ment!"
+          }
+        ],
+        "dicaOrdem": "Ment comes after! How does the word start... pay... ment?"
+      },
+      {
+        "id": "recibo",
+        "emoji": "🧾",
+        "palavra": "RECEIPT",
+        "silabas": [
+          "RE",
+          "CEIPT"
+        ],
+        "opcoes": [
+          "CEIPT",
+          "WE",
+          "RE"
+        ],
+        "pista": "Last of all, build the word: receipt!",
+        "fala": "Re... seat! Receipt! With the receipt signed, the farmers’ land is safe!",
+        "distratoras": [
+          {
+            "texto": "WE",
+            "dica": "With the piece we, it says we... seat! Receipt starts with the r sound, like rabbit: re... seat... receipt!"
+          }
+        ],
+        "dicaOrdem": "That piece comes later! Listen to the start: re... seat... receipt!"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.": "Help write the paid-in-full paper! Listen to each word and tap the syllables in the right order.",
+    "No salão de jantar do casarão do Barão, Dona Rosa do Prado e seus vizinhos lavradores estão diante da mesa onde o Barão recebe o Xerife como convidado, com João Pequeno atrás disfarçado de ajudante de chapéu abaixado": "In the dining hall of the Baron’s manor house, Mrs Rosa Meadows and her farmer neighbours stand before the table where the Baron has the Sheriff as his guest, with Little John behind them, disguised as a helper with his hat pulled down",
+    "📜 Hora de Pagar a Conta e Exigir o Recibo!": "📜 Time to Pay Up and Ask for a Receipt!",
+    "📜 Escreva no recibo:": "📜 Write on the receipt:",
+    "CONTA": "SUM",
+    "RECIBO": "RECEIPT",
+    "TESTEMUNHA": "WITNESS",
+    "🧮 Cem Moedas Conferidas na Mesa!": "🧮 A Hundred Coins Counted on the Table!",
+    "🧾 O Barão Assina o Recibo de Quitação!": "🧾 The Baron Signs the Paid-in-Full Receipt!",
+    "🎩 Recibo no Bolso — e Tchauzinho para o Xerife!": "🎩 Receipt in the Pocket — and Cheerio, Sheriff!"
+  }
+}
