@@ -1,0 +1,89 @@
+{
+  "hash": "79cd838a81",
+  "capitulo": "✍️ Chapter 46 • A Singer Who Listens",
+  "titulo": "Half a Verse by Candlelight",
+  "texto": "By day, Cauã walked from village to village, listening to everything. He listened to the farmers, people who grow crops in the fields, to the water in the streams and to the song of every little {{BIRD|BIRD|🐦}} in the branches. That way, he could always tell at once whether the woods were calm or restless.\n\nAt night, he lit a golden {{CANDLE|CAN • DLE|🕯️}} by the window and spread out sheets of paper. He wanted to make a poem out of something he had once heard from a wise old man, who came from a far-off land of tall coconut palms: to turn hope into action — to make hope a doing word! That kind of hope isn’t sitting and waiting for everything to fall from the sky; it’s standing up, holding hands and making good things happen!\n\nBut finding just the right words is hard work! Cauã would write a line, cross it all out and crumple up the page: scrunch! The basket was already overflowing with little balls of paper. He thought of the river soaking the ground and of a {{SEED|SEED|🌱}} sprouting in the earth, but the heart of the poem was still missing.\n\nMuch later that night, an idea lit up in his head. Cauã smiled, dipped his quill in the ink and scribbled at the top of the page: “Hope isn’t sit-and-wait: it’s standing up, it’s holding hands…” He put the paper away carefully: one day, that poem would become the greatest song in the kingdom!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "vela",
+        "frase": "The candle glows so BRIGHT, all through the ___!",
+        "opcoes": [
+          {
+            "texto": "DARK",
+            "dica": "All through the dark? A candle does glow in the dark, but it doesn’t rhyme! Bright ends with the sound ight, as in light. Look for the word that ends with ight too!"
+          },
+          {
+            "texto": "NIGHT",
+            "certa": true
+          },
+          {
+            "texto": "ROOM",
+            "dica": "All through the room? A candle does light up the room, but room doesn’t rhyme with bright! Bright ends with the sound ight, as in light. Look for the word that ends with ight too!"
+          }
+        ],
+        "rima": "IGHT",
+        "pista": "Listen to Cauã’s little rhyme: The candle glows so bright, all through the… Which word rhymes with bright?",
+        "fala": "The candle glows so bright, all through the night! Bright, night: they rhyme!",
+        "emoji": "🕯️"
+      },
+      {
+        "id": "passarinho",
+        "frase": "The little bird sings its SONG: follow me, come ___!",
+        "opcoes": [
+          {
+            "texto": "HOME",
+            "dica": "Come home? The bird could show the way home, but it doesn’t rhyme! Song ends with the sound ong. Look for the word that ends with ong too!"
+          },
+          {
+            "texto": "HERE",
+            "dica": "Come here? That works too, but here doesn’t rhyme with song! Listen for the sound ong at the end!"
+          },
+          {
+            "texto": "ALONG",
+            "certa": true
+          }
+        ],
+        "rima": "ONG",
+        "pista": "Another line on the page: The little bird sings its song: follow me, come… Which word rhymes with song?",
+        "fala": "The little bird sings its song: follow me, come along! Song, along: they rhyme!",
+        "emoji": "🐦"
+      },
+      {
+        "id": "chao",
+        "frase": "A seed sprouts in the GROUND, and a song is ___!",
+        "opcoes": [
+          {
+            "texto": "FOUND",
+            "certa": true
+          },
+          {
+            "texto": "BORN",
+            "dica": "A song is born? How lovely, but it doesn’t rhyme! Ground ends with the sound ound. Look for the word that ends with ound too!"
+          },
+          {
+            "texto": "MADE",
+            "dica": "A song is made? That makes sense, but made doesn’t rhyme with ground! Listen for the sound ound at the end!"
+          }
+        ],
+        "rima": "OUND",
+        "pista": "The last line of the draft: A seed sprouts in the ground, and a song is… Which word rhymes with ground?",
+        "fala": "A seed sprouts in the ground, and a song is found! Ground, found: they rhyme! And Cauã starts to write: Hope isn’t sit-and-wait!",
+        "emoji": "🎶"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.": "Help Cauã finish the little rhymes in his draft! Listen to the sound at the end of the words and choose the one that rhymes.",
+    "Num quarto simples de pedra à noite, iluminado por uma vela dourada junto à janela aberta, Cauã pensa com a pena sobre o pergaminho enquanto um cesto cheio de bolinhas de papel fica ao lado": "In a simple stone room at night, lit by a golden candle beside the open window, Cauã sits thinking with his quill over the parchment, next to a basket full of little balls of paper",
+    "✍️ Cauã Procura as Palavras Certas à Luz da Vela": "✍️ Cauã Searches for the Right Words by Candlelight",
+    "✍️ Rascunho de Cauã:": "✍️ Cauã’s draft:",
+    "PASSARINHO": "BIRD",
+    "VELA": "CANDLE",
+    "SEMENTE": "SEED",
+    "🕯️ Brilha a Vela, Junto da Janela!": "🕯️ The Candle Glows So Bright, All Through the Night!",
+    "🐦 Canta o Passarinho, Mostrando o Caminho!": "🐦 The Little Bird Sings Its Song: Come Along!",
+    "🎶 Nasce a Poesia do Esperançar!": "🎶 A Poem of Hope Is Born!"
+  }
+}

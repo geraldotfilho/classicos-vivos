@@ -196,8 +196,8 @@ Hope, hope — come and hope with me!
 | :--- | :--- | :--- |
 | P1 p10 (já publicada) | *Devolver não é roubar!* | *Giving back isn’t stealing!* — **sem mudança**: é o último verso do refrão de *The Green Band Song* |
 | p3 | refrão, *"devolver não é roubar!"* | *“Giving back isn’t stealing!”* |
-| p4 | *"esperançar não é sentar pra esperar, é levantar, é dar a mão…"* (rascunho de Cauã) | *“hope isn’t sit-and-wait: it’s standing up, it’s holding hands…”* (versos 2–3 do refrão, com *hope* como sujeito, como o português) |
-| p4 | *transformar esperança em ação, em esperançar!* / selo *🎶 Nasce a Poesia do Esperançar!* | *to make hope a DOING word!* / *🎶 A Poem of Hope Is Born!* |
+| p4 | *"esperançar não é sentar pra esperar, é levantar, é dar a mão…"* (rascunho de Cauã) | *“Hope isn’t sit-and-wait: it’s standing up, it’s holding hands…”* (versos 2–3 do refrão, com *hope* como sujeito, como o português; maiúscula porque o verso escrito abre o poema; na `fala` do cartão `chao`: *Hope isn’t sit-and-wait!*) |
+| p4 | *transformar esperança em ação, em esperançar!* / selo *🎶 Nasce a Poesia do Esperançar!* | *to make hope a doing word!* (minúsculas na prosa) / *🎶 A Poem of Hope Is Born!* |
 | p10 | resumo da canção: *o Xerife pegou a flecha do rei sem pedir, trapaceou, perdeu feio e agora jurava que foi roubada* | não é citação; se quiser eco: *took the king’s arrow without asking, cheated, lost badly and now swore it had been stolen* |
 | p11 | *"Flecha de Ouro do rei, quem ganhou foi no torneio…"* (a Rainha cantarola) | *“Golden Arrow of the king, won in the contest, fair and square…”* |
 | p17 | refrão, *"esperançar, esperançar!"* | *“Hope, hope, it’s a doing word!”* |
