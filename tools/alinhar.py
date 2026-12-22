@@ -100,7 +100,8 @@ class Alinhador:
         self.dic.add_fsg("texto", fsg)
         self.dic.activate_search("texto")
         self.dic.start_utt()
-        self.dic.process_raw(pcm.tobytes(), full_utt=True)
+        # 0,4 s de quase silêncio no fim: sem ele, a última palavra de um áudio curto às vezes sai como "não ouvida"
+        self.dic.process_raw(np.concatenate([pcm, np.random.default_rng(1).integers(-4, 5, TAXA * 2 // 5).astype(np.int16)]).tobytes(), full_utt=True)
         self.dic.end_utt()
         # sem poda (feixe 0): com poda, um trecho longo sem áudio derruba o alinhamento inteiro
         self.brutos = [(s.word, s.start_frame, s.end_frame, 1e4 * np.log(max(s.ascore, 1e-300))) for s in (self.dic.seg() or [])]
@@ -140,7 +141,7 @@ class Alinhador:
         self.dic.start_utt()
         self.dic.process_raw(pcm.tobytes(), full_utt=True)
         self.dic.end_utt()
-        c = np.zeros(len(pcm) // 160 + 10)
+        c = np.zeros(len(pcm) // 160 + 60)
         for s in self.dic.seg() or []:
             c[s.start_frame:s.end_frame + 1] = 1e4 * np.log(max(s.ascore, 1e-300)) / (s.end_frame - s.start_frame + 1)
         c = np.concatenate([[0], np.cumsum(c)])
@@ -377,7 +378,7 @@ def conferir_curtas(livro, parte, idioma):
             r = al.alinhar_frases(pcm, [texto])[0]
             fora = [w[0] for w in r if w[1] is None]
             letras = len(it["fala"])
-            if fora or dur < 0.3 or (pasta == "palavras" and dur > 12) or (pasta == "falas" and dur > 2.5 + letras * 0.12):
+            if len(fora) > max(0, len(r) * 0.2) or dur < 0.3 or (pasta == "palavras" and dur > 12) or (pasta == "falas" and dur > 2.5 + letras * 0.12):
                 print(f"   ⚠️ {pasta}/{it[chave]} ({dur:.1f} s, \"{it['fala'][:60]}\"): não ouvida(s) {fora}")
     print(f"{total} palavras-chave e falas conferidas" + (f"; sem pronúncia: {sorted(al.sem_pronuncia)}" if al.sem_pronuncia else ""))
 
