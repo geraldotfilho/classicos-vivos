@@ -457,6 +457,12 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Aldeia Chama Aldeia (Cap. 63, selo da Lente) / O Reino Vai Ficando Verde (título da p04) | **One Village Calls the Next** / **The Kingdom Turns Green** / selo **🗺️ One Village Calls the Next** | **P5 p04**; ecoa *one VILLAGE calls out to the next* (P5 p00) |
 | quem quis amarrou pano verde… no chapéu… cabresto de um burrinho / Vá chamar a aldeia de lá! / ia ficando verdinho / chuá (roda do moinho) / com uma fita verde dançando na ponta | **Lots of people chose to tie green cloth on their doors, at their windows, round their hats and even on a little donkey’s halter** / **“Off you go and call the village down the road!”** / **everything turned greener and greener** / **splish, splash, splosh** (P1 p02) / **with a green ribbon dancing from its rim** | **P5 p04**; *all who wished* recusado (arcaico, trava a leitura); *chose to* guarda o “quem quis”; *round their hats* britânico; *would have needed* trocado por *would need* (tempo simples como *ia gastar*). Roda de moinho não tem *tip*: **rim**. Âncora da sincronia, dicionário único da Parte 5: `"verdinho": "greener"` (s9); `"MAPA": "MAP"`, `"VERDE": "GREEN"` |
 | milharal (do espantalho) | **cornfield** | **P5 p04**; no britânico *corn* é cereal (trigo, cevada), o que uma vila medieval inglesa teria; *maize field* recusado (anacronismo pré-1492 e americanismo). **Aviso para a P6:** a palavra-chave MILHO (🌽, *O Milho Cresce Alto…*) decide CORN × outro termo e o emoji, coerente com este *cornfield* |
+| O Guarda do Portão (Cap. 64) / Um queijo embrulhado e uma verdade inteira (título da p05) / selo da Lente | **The Guard at the Gate** / **A Wrapped-Up Cheese and the Whole Truth** / **🧀 The Guard at the Gate and His Mum** | **P5 p05** |
+| dia de folga / gente da vila, e das boas / trança grisalha / xale nos ombros / um pano verde no braço / embrulhado (o queijo) / o paninho do queijo | **a day off** / **village folk, and the very best kind** / **a grey plait** / **a shawl round her shoulders** / **a strip of green cloth round her arm** / **wrapped up in a little cloth** / **the little cloth from his mum’s cheese** | **P5 p05**; *little cloth* (pano do queijo) ≠ *strip of green cloth* (sinal do povo), para a criança não confundir os dois panos na mesma linha; *village folk* como P4 p02 |
+| devagarinho / quem pegou sem avisar foi ele (o Xerife) / mansinha / não brigou | **ever so slowly** / **then it was the Sheriff who sneaked off with it, without telling anyone** / **gently** / **didn’t scold him** | **P5 p05**; *nice and slowly* recusado (meio-termo); *he* recusado na s8 (a criança pode ler Robin); *sneaked*, nunca *snuck* (P3 p02) |
+| fazer uma coisa injusta só porque alguém mandou… não tira a responsabilidade de quem faz / a mão que tranca o portão ainda é a sua / Quem faz também escolhe | **doing something unfair just because someone told you to… doesn’t take the responsibility away from the person who does it** / **the hand that locks the gate is still your own** / **Whoever does it is choosing too** | **P5 p05**; *The one who does it chooses too* recusado (decalque) |
+| palavras-chave da P5 p05: emojis | **CHEESE** 🧀 / **BEETROOT** 🔴 (`BEET • ROOT`; *went as red as a BEETROOT*) / **GUARD** 💂 | **P5 p05**, decisão do `@revisor-final-en`: 🍠 (batata-doce) e 🥕 recusados (contradizem a palavra); 🫜 (Unicode 16, 2024) recusado porque o site usa só a fonte de emoji do aparelho e tablets sem atualização de 2025 mostram um quadradinho no cartão; 🔴 guarda o “vermelho” da comparação sem nomear outra comida. Se um dia o site carregar fonte própria de emoji, trocar por 🫜. Dicionário único da Parte 5: `"QUEIJO": "CHEESE"`, `"TOMATE": "BEETROOT"`, `"GUARDA": "GUARD"` |
+| citação do refrão subindo da vila (P5 p05 s18) | **the song came drifting up the hill: “Hope, hope, it’s a doing word!”** | **P5 p05**; verso 1 do refrão de *Hope Is a Doing Word* (como P4 p17); registrado em `CANCOES.md` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -672,6 +678,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p04 | ALDEIA | VILLAGE | VIL • LAGE |
 | P5 p04 | MAPA | MAP | MAP |
 | P5 p04 | VERDE | GREEN | GREEN |
+| P5 p05 | QUEIJO | CHEESE | CHEESE |
+| P5 p05 | TOMATE | BEETROOT | BEET • ROOT |
+| P5 p05 | GUARDA | GUARD | GUARD |
 
 ## 5. Canções
 
