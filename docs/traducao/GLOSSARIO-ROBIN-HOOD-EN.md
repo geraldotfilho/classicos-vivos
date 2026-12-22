@@ -93,7 +93,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | cartaz (do Xerife, da Flecha de Ouro) | **notice** | P1 p11; *poster* é anacrônico; volta na Parte 2 |
 | praça (de Nortigão) | **market square** / **the square** | P1 p11 |
 | tim, tim! (brinde) | **clink, clink!** (*Everyone tapped their mugs together: clink, clink!*) | P1 p11; volta nas Partes 2 e 3 |
-| vaga-lumes | **glow-worms** | P1 p11; *firefly* soa americano; volta na Parte 5 |
+| vaga-lumes | **glow-worms** | P1 p11; *firefly* soa americano; voltou na **P5 p11** (*like a river of glow-worms*) |
 | banquete | **banquet** (palavra-chave); *festa* com mesa segue **feast**; *festa* sem mesa (celebração na praça) = **party** | P1 p11; *party* desde P2 p08 (*Vanished in the Middle of the Party!*) |
 | campeonato de arco e flecha (do Xerife) | **archery contest** | P2 p00; disputa = *contest* |
 | pista(s) | **clue(s)** | P2 p00; palavra-chave PISTA = CLUE, volta na p11 |
@@ -481,6 +481,9 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | carroceiro / padaria (janela da) / Proibido cantar Esperançar! / Proibido pano verde! / sem nem abrir direito os olhos | **the cart driver** / **the baker’s window** / **No singing the song Hope Is a Doing Word!** / **No green cloth!** / **without even opening his eyes properly** | **P5 p10**; *carter* recusado (raro aos 6–8 e lido como sobrenome); *the song* antes do nome inglês da canção para o título não soar como frase (“no singing hope is…”); registrado em `CANCOES.md` |
 | com tanta pressa / nem um pinguinho de roxo / branquinho, branquinho, feito lençol lavado / tão baixinho, tão baixinho / pombo do telhado | **In such a rush** / **not one tiny drop of purple** / **stayed white, ever so white, like a bedsheet fresh from the wash** / **so quietly, so very quietly** / **the pigeon on the roof** | **P5 p10**; a repetição de *white* ecoa a de *quietly* (como *branquinho* / *baixinho*); *snowy white* recusado (empilha duas comparações) |
 | as próprias mães e avós / de boca aberta / Filho, cantar não é crime / ajeitando o capacete dele / Ninguém prendeu ninguém / feirante / burrinho / rindo de orelha a orelha | **their very own mums and grannies** / **stopped dead, with their mouths wide open** / **“Son, singing isn’t a crime”** / **putting his helmet straight** / **Nobody arrested anybody** / **stallholder** (P2 p03) / **little donkey** / **grinning from ear to ear** | **P5 p10**; *isn’t a crime* ecoa P5 p07; pregoeiro = **town CRIER** com a explicação da P4 p10 (*who reads out the kingdom’s news in a loud voice*); Depois = *Then* |
+| Lanternas na Estrada (Cap. 70) / Um rio de luzes rumo à colina / selo da Lente | **🏮 Chapter 70 • Lanterns on the Road** / **A River of Lights Heading for the Hill** / **🏮 The Villages Gather on the Road** | **P5 p11** |
+| faixa (das crianças) / refrão / serpenteava / ao pé da cadeia / avós / pão quentinho / tlim, tlim (chave de latão no cinto) | **banner** / **the chorus** (P4 p03) / **snaked along the road** / **ran right beneath the jail walls** / **grannies and grandads** / **lovely warm bread** / **jingle, jingle** | **P5 p11**; *wound* recusado (homógrafo de “ferida”, a criança e o TTS leem /wuːnd/); *the foot of* só para morro, escada ou muro; *jingle, jingle* é a chave de latão (*jingled*, P5 p07), distinta do *jingle-jangle* das moedas (P3 p05). Faixas da marcha: ver a regra do `separar` abaixo |
+| atividade `separar` (P5 p11, **primeira traduzida**): faixas das crianças, ids `mao`, `mar` | **HOPE IS HOLDING HANDS** (🤝; certas 4, 6, 13) / **TOGETHER WE ARE THE SEA** (🌊; certas 8, 10, 13, 16); rótulo **🏮 The children’s banners:**; selos **🤝 “Hope Is Holding Hands”: The First Banner Goes Up!** / **🏮 “Together We Are the Sea”: The Whole Road Lights Up!** | **P5 p11**; versos do refrão proposto de *Hope Is a Doing Word* (`parte-4/cancoes-en.md` §3), citação marcada em `CANCOES.md`. **Regra para todo `separar` inglês:** (1) a faixa **nunca leva contração nem apóstrofo**: o motor (`letrasDe`/`posicoesDoSeparar`) faz de cada caractere uma letra tocável, e a voz leria o apóstrofo como letra; por isso *it’s* → *HOPE IS*, *we’re* → *WE ARE*. (2) As chaves de `dicas` são **o número de letras antes do toque errado** (`letrasAntes`, contado na frase sem espaços), sempre numa fronteira errada (nunca numa certa nem no comprimento total); recalcular para a frase inglesa, nunca copiar as chaves do português. Fronteira sem chave cai na dica padrão (`DICA_SEPARAR.en`, que diz o pedaço cortado): dê chave própria quando esse pedaço for uma letra solta (*t* = “tee”) ou um pedaço que a voz leia como outra palavra ou soletre. (3) Nas dicas, como no `escolha` (P5 p03), **nunca nome de letra solta**: pedaço pronunciável (*Huh… ope?*, *Ih…?*), som (*buzzy zzz*, *long eee*, *sss*) ou a palavra inteira; as armadilhas inglesas viram dica (*HOP/HOPE*, *HOLD*, *HAND*, *TO GET HER*, *HE*). (4) Dica de quem pode chegar à fronteira com a palavra anterior já separada ou não precisa servir nos dois casos (*mar* `"12"`). (5) Se o humano mudar o refrão na aprovação, mudam frases, dicas, `fala` e selos |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -714,6 +717,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p10 | CARIMBO | SEAL | SEAL |
 | P5 p10 | PREGOEIRO | CRIER | CRI • ER |
 | P5 p10 | DECRETO | DECREE | DE • CREE |
+| P5 p11 | LANTERNA | LANTERN | LAN • TERN |
+| P5 p11 | CRIANÇAS | CHILDREN | CHIL • DREN |
+| P5 p11 | FAMÍLIA | FAMILY | FAM • I • LY |
 
 ## 5. Canções
 

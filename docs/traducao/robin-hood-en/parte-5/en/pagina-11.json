@@ -1,0 +1,64 @@
+{
+  "hash": "c69b9d35aa",
+  "capitulo": "🏮 Chapter 70 • Lanterns on the Road",
+  "titulo": "A River of Lights Heading for the Hill",
+  "texto": "At nightfall, the people of the villages gathered on the road, each with a {{LANTERN|LAN • TERN|🏮}} and a strip of green cloth round their arm. At the front went Marian and Mrs Rosa, with Mistress Helena, the judge and the ribbon guards. Behind them came whole families: grannies and grandads, mums and dads, and children riding on shoulders.\n\nThe line of little lights snaked along the road like a river of glow-worms, heading for the hill. Nobody wanted violence, or a fight: all they carried were lanterns, lovely warm bread and a firm wish to be heard and respected, as they deserved. The {{CHILDREN|CHIL • DREN|🧒}} carried two banners with lines from the chorus, painted in a great hurry, with all the letters stuck together!\n\nThe road ran right beneath the jail walls. Through the little window of the cell, the band saw the tiny lights down below. “Look, everyone’s come!” whispered Cricket, up on Little John’s shoulders. Robin gripped the bars, his eyes shining. Cauã smiled, his heart full to bursting: the song had turned into a road!\n\nOutside the jail, Bastian the guard spotted his own {{FAMILY|FAM • I • LY|👨‍👩‍👧‍👦}} in the crowd: his wife and their two children, holding their lanterns up high. He waved with his whole arm, and the brass key swung on his belt: jingle, jingle!",
+  "cartoes": {
+    "tipo": "separar",
+    "ordem": [
+      "mao",
+      "mar"
+    ],
+    "itens": [
+      {
+        "id": "mao",
+        "frase": "HOPE IS HOLDING HANDS",
+        "pista": "The letters on the banner are all stuck together! Listen: hope... is... holding... hands. Tap the last letter of each word.",
+        "fala": "Hope is holding hands! Four words: hope, is, holding, hands. The teeny-tiny one in the middle is a word too: is!",
+        "dicas": {
+          "1": "Huh... ope? Hope is one word, all in one piece! Listen: hope... is... holding... hands.",
+          "2": "Ho...? Hope is one word: hope! Keep it all together.",
+          "3": "Hop? Hop is what a frog does on the stones! But listen: hope. That quiet letter at the end belongs to hope too.",
+          "5": "Ih...? Listen again: hope... is... That little word, is, ends with a buzzy zzz, like a bee. Tap the zzz!",
+          "7": "Huh... olding? Holding is one word: holding! Keep it all together.",
+          "9": "Hol... ding is one word, with two little pieces: holding! The pieces stay stuck together.",
+          "10": "Hold is a word, yes, but listen: holding! Holding is one word, so keep it all together.",
+          "12": "Holdin? Listen right to the very end: holding! That ringing sound at the end belongs to holding too.",
+          "14": "Huh... ands? Hands is one word: hands! Keep it all together.",
+          "17": "Hand? There are lots of hands here, not just one: hands! The sss at the end belongs to it too."
+        },
+        "emoji": "🤝"
+      },
+      {
+        "id": "mar",
+        "frase": "TOGETHER WE ARE THE SEA",
+        "pista": "Now the big banner! Listen: together... we... are... the... sea. Tap the last letter of each word.",
+        "fala": "Together we are the sea! Alone, I’m just a drop of rain, but together we’re the sea, a whole sea of people!",
+        "dicas": {
+          "1": "Tuh on its own isn’t a word! Listen: together. Together is one long word: to... geth... er. Keep it in one piece!",
+          "2": "To? To is a little word, but not here! Listen: together. Together is one long word: to... geth... er. Keep it in one piece!",
+          "5": "To get...? It sounds like to... get... her, but listen: together! It’s one long word, so keep it in one piece.",
+          "6": "To... geth... er is one word, with three little pieces: together! The pieces stay stuck together.",
+          "9": "Wuh on its own isn’t a word! Listen: we... are. That little word, we, ends with a long eee. Tap the eee!",
+          "11": "Ah...? Are is one little word: are! Keep it all together.",
+          "12": "Oops! Listen: we... are. Are is one little word, and that quiet letter at the end belongs to it too!",
+          "14": "He? He is a word too, but listen: the... sea. That little word, the, stays all together!",
+          "15": "Th...? Listen: the... sea. That little word, the, stays all together. Tap its very last letter!",
+          "17": "Sss...? Sea is one word: sea, like the big blue sea! Keep it all together.",
+          "18": "Se...? Listen: sea. Sea is one short word, so keep it all together!"
+        },
+        "emoji": "🌊"
+      }
+    ]
+  },
+  "textos": {
+    "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.": "The children painted the banners in such a hurry that the words got all stuck together! Read slowly and tap the last letter of each word to open up a little space.",
+    "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas verdes, e da janelinha da cela o bando vê as luzes passando": "At night, a long line of lanterns climbs the road towards the palace; children carry green banners, and from the little window of the cell the band watches the lights go by",
+    "🏮 As Aldeias se Juntam na Estrada": "🏮 The Villages Gather on the Road",
+    "🏮 As faixas das crianças:": "🏮 The children’s banners:",
+    "CRIANÇAS": "CHILDREN",
+    "FAMÍLIA": "FAMILY",
+    "🤝 \"É Dar a Mão\": a Primeira Faixa Sobe!": "🤝 “Hope Is Holding Hands”: The First Banner Goes Up!",
+    "🏮 \"Juntos Temos Força de Mar\": a Estrada Inteira se Acende!": "🏮 “Together We Are the Sea”: The Whole Road Lights Up!"
+  }
+}
