@@ -454,6 +454,9 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | bananas (P5 p03, cena da cozinha) | **bananas** (licença da obra, mantida) | **P5 p03**; a gravura mostra bananas amarelas na bacia: trocar a fruta desmentiria a cena; sem explicação a mais (§5.7). Diferente do café, cuja bebida a imagem não mostra |
 | atividade `escolha` de começo igual (P5 p03): café/banana/bolo | **MILK → MUG** (CUP, BOX) / **BANANA → BOWL** (DISH, PAW) / **CAKE → COOK** (TABLE, BOOK); `inicio` **M, B, C** | **P5 p03**, `@alfabetizacao-en`; ids `cafe`, `banana`, `bolo` mantidos; em inglês se repete o primeiro som, não a sílaba. *The CAKE goes to the cook* (o português: *na boca*). **Regra para toda `escolha` de começo igual:** nunca o nome da letra solta nas dicas, pistas e falas (o TTS lê *c* = “see”, *b* = “bee”); som contínuo se alonga (*mmm*), som explosivo vai por palavra-âncora (*starts like ball / cat / dog / toes / pig*). Selos: **☕ Warm Milk in the Mug!** / **🍌 Bananas in a Bowl, on Top of the Table!** / **🍰 A Little Piece of Cake for the Early Birds!**; rótulo: **☕ The same-start game:** |
 | citação do refrão cantarolado por Seu Dito (P5 p03 s8) | **“Hope, hope, it’s a doing word…”** | **P5 p03**; verso 1 do refrão de *Hope Is a Doing Word* (como P4 p17, P5 p01); registrado em `CANCOES.md` |
+| Aldeia Chama Aldeia (Cap. 63, selo da Lente) / O Reino Vai Ficando Verde (título da p04) | **One Village Calls the Next** / **The Kingdom Turns Green** / selo **🗺️ One Village Calls the Next** | **P5 p04**; ecoa *one VILLAGE calls out to the next* (P5 p00) |
+| quem quis amarrou pano verde… no chapéu… cabresto de um burrinho / Vá chamar a aldeia de lá! / ia ficando verdinho / chuá (roda do moinho) / com uma fita verde dançando na ponta | **Lots of people chose to tie green cloth on their doors, at their windows, round their hats and even on a little donkey’s halter** / **“Off you go and call the village down the road!”** / **everything turned greener and greener** / **splish, splash, splosh** (P1 p02) / **with a green ribbon dancing from its rim** | **P5 p04**; *all who wished* recusado (arcaico, trava a leitura); *chose to* guarda o “quem quis”; *round their hats* britânico; *would have needed* trocado por *would need* (tempo simples como *ia gastar*). Roda de moinho não tem *tip*: **rim**. Âncora da sincronia, dicionário único da Parte 5: `"verdinho": "greener"` (s9); `"MAPA": "MAP"`, `"VERDE": "GREEN"` |
+| milharal (do espantalho) | **cornfield** | **P5 p04**; no britânico *corn* é cereal (trigo, cevada), o que uma vila medieval inglesa teria; *maize field* recusado (anacronismo pré-1492 e americanismo). **Aviso para a P6:** a palavra-chave MILHO (🌽, *O Milho Cresce Alto…*) decide CORN × outro termo e o emoji, coerente com este *cornfield* |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -666,6 +669,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p03 | PÃO | BREAD | BREAD |
 | P5 p03 | COZINHA | KITCHEN | KITCH • EN |
 | P5 p03 | CAVALO | HORSE | HORSE |
+| P5 p04 | ALDEIA | VILLAGE | VIL • LAGE |
+| P5 p04 | MAPA | MAP | MAP |
+| P5 p04 | VERDE | GREEN | GREEN |
 
 ## 5. Canções
 
