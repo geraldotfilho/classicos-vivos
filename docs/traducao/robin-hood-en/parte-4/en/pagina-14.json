@@ -1,0 +1,86 @@
+{
+  "hash": "1adf756d56",
+  "capitulo": "🏃 Chapter 56 • The Wanted Singer",
+  "titulo": "So You Really Do Exist!",
+  "texto": "At Nottingham market, a guard recognised Cauã from the drawing on the notice and pointed straight at him! Three guards began closing in around him. Suddenly, a quick hand tugged Cauã by the sleeve into a narrow {{ALLEY|AL • LEY|🏘️}} between two houses: it was Cricket, winking and waving at him to run!\n\nThe two of them dashed through the little lanes, leaving the guards lost behind them, and plunged into the green {{WOODS|WOODS|🌳}} of Sherwood. After crossing Deep Stream, they arrived all out of breath at the clearing of the Great Oak, where Robin Hood, Maid Marian, Little John, Master Thomas, Clara and Mistress Marta were waiting.\n\nCauã stopped, open-mouthed, hugging his lute tight: “So you really do exist!” Robin gave a cheerful laugh and shook his hand: “And you sing better than we fight!” Everyone clapped, welcoming their new friend.\n\nBut in their hurry along the damp path, the two of them had left two pairs of deep footprints in the {{MUD|MUD|👣}}. Far behind, among the ferns, Gisborne crouched down without a sound, looked at those fresh marks and smiled a cold smile: now he had found the way to the hideout!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "beco",
+        "frase": "Which way does Cricket pull Cauã to escape from the market?",
+        "opcoes": [
+          {
+            "texto": "VALLEY",
+            "dica": "A valley? A valley is a great big dip between hills, not a gap between two houses! Look at the first letter: alley starts with a, and valley has a v in front. Read it again!"
+          },
+          {
+            "texto": "ALLEY",
+            "certa": true
+          },
+          {
+            "texto": "BELLY",
+            "dica": "A belly? Nobody can hide inside a belly! Read it nice and slowly: al… ley, starting with a!"
+          }
+        ],
+        "pista": "Which way does Cricket pull Cauã to escape from the market? Read all three words carefully!",
+        "fala": "Into the alley! Cricket quickly pulls Cauã into the narrow alley!",
+        "emoji": "🏘️"
+      },
+      {
+        "id": "mata",
+        "frase": "After the alley, where do the two of them run to hide?",
+        "opcoes": [
+          {
+            "texto": "HOODS",
+            "dica": "Into hoods? Cauã and Cricket can’t fit inside a hood! A hood goes over your head. Look at the first letter: woods starts with w, and hoods starts with h!"
+          },
+          {
+            "texto": "WORDS",
+            "dica": "Into words? Words are for reading on paper: nobody can run inside them! Look in the middle: woods has two o’s, and words has an r!"
+          },
+          {
+            "texto": "WOODS",
+            "certa": true
+          }
+        ],
+        "pista": "After the alley, where do the two of them run to hide?",
+        "fala": "Into the woods! Among the green trees, the guards can’t catch them!",
+        "emoji": "🌳"
+      },
+      {
+        "id": "lama",
+        "frase": "Where are their footprints left on the path?",
+        "opcoes": [
+          {
+            "texto": "MUD",
+            "certa": true
+          },
+          {
+            "texto": "MUG",
+            "dica": "In a mug? A footprint can’t sink into a mug! Look at the last letter: mud ends with d, not g!"
+          },
+          {
+            "texto": "BUD",
+            "dica": "In a bud? A bud is a little flower that hasn’t opened yet, and no foot could fit inside! Look at the first letter: mud starts with m!"
+          }
+        ],
+        "pista": "Where are their footprints left on the path?",
+        "fala": "In the mud! The two of them reached the Great Oak, but they left footprints in the mud!",
+        "emoji": "👣"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.": "Help Cricket guide Cauã to the hideout! Read every letter carefully, because the words look a lot alike.",
+    "Na feira de Nortigão, três guardas avançam sobre Cauã enquanto Grilo espia na boca de um beco estreito entre duas casas, piscando e chamando o cantor": "At Nottingham market, three guards close in on Cauã while Cricket peeps out from the mouth of a narrow alley between two houses, winking and calling to the singer",
+    "🏃 Grilo Chama Cauã para Dentro do Beco!": "🏃 Cricket Calls Cauã into the Alley!",
+    "🏃 Rota até Xervedo:": "🏃 The way to Sherwood:",
+    "BECO": "ALLEY",
+    "MATA": "WOODS",
+    "LAMA": "MUD",
+    "🏘️ Pelo Beco Estreito, Deixando os Guardas para Trás!": "🏘️ Down the Narrow Alley, Leaving the Guards Behind!",
+    "🌳 Mergulho na Mata Verde de Xervedo!": "🌳 A Dive into the Green Woods of Sherwood!",
+    "👣 Recepção no Grande Carvalho — e Pegadas na Lama!": "👣 A Welcome at the Great Oak — and Footprints in the Mud!"
+  }
+}
