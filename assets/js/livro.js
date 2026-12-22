@@ -4502,6 +4502,7 @@ function goToPage(index, options = {}) {
     if (window.CVColaboracao && window.CVColaboracao.aoIrParaPagina) {
         window.CVColaboracao.aoIrParaPagina(currentPage);
     }
+    if (window.CVContador) window.CVContador.aoIrParaPagina();   // avanço na parte, em totais anônimos
 }
 
 function nextPage() {
@@ -5158,7 +5159,7 @@ function iniciarLivro() {
     // Modo Desafio lembrado no aparelho (ou ?nivel=2): carrega a camada sob demanda
     if (modoDesafio) aplicarModoDesafio(false);
 
-    // Contador de visitas anônimo (assets/js/contador.js); rascunhos não contam
+    // Contador anônimo de visitas, avanço e instalações (assets/js/contador.js); rascunhos não contam
     if (!RASCUNHO) {
         const contador = document.createElement('script');
         contador.async = true;

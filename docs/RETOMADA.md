@@ -10,6 +10,12 @@
 
 ## 1. Estado atual
 
+- **2026-12-22 (contador: leituras sem internet, instalações e avanço nos livros, Claude)**: pedido do humano. O que cada número quer dizer: `AGENTS.md` §2.12.
+  - `assets/js/contador.js` refeito: fila offline com envio na volta da conexão, evento de instalação e eventos "começou", "metade" e "fim" de cada parte, por idioma. Gancho de uma linha no `goToPage` do `livro.js`. Aviso aos pais atualizado nos 4 idiomas (o que contamos e o que o adulto envia pelas estrelas e sugestões).
+  - **Conferido** num Chromium de verdade, com o site e o GoatCounter simulados numa rede local e o `count.js` original: com e sem internet, Wi-Fi sem conexão, volta da rede, duas abas, bloqueador, rascunho, endereço de teste, armazenamento cheio, inglês e francês.
+  - **Não conferido**: o painel real (pede o login do humano), a instalação de verdade num tablet e o Safari/iPad.
+  - 🛑 **Próximo passo (do humano)**: abrir o site com internet no tablet (para atualizar), ler um pouco sem internet, reconectar e olhar o painel. **Gasto: US$ 0,00.**
+
 - **2026-12-22 (site preparado para o Google, Claude)**: pedido do humano, "Arrumar para o Google". Regras e motivos em `AGENTS.md` §2.11.
   - `sitemap.xml` com 32 páginas (estante, sobre e as 14 partes, em português e em inglês); título, descrição, `canonical`, `hreflang` e prévia de link em todas; endereços próprios em inglês (`parte-N.en.html`, `index.en.html`, `sobre.en.html`), gerados por `npm run build:enderecos` (dentro do `build:sw`). 14 imagens de prévia recortadas das capas.
   - **Conferido**: as 28 páginas dos livros e as 4 do site abertas num navegador simulado (jsdom), com troca de idioma, aviso do adulto, "Continuar lendo" e Modo Desafio; o service worker com rede simulada, sem internet.
