@@ -273,3 +273,18 @@ Lista das páginas afetadas na varredura de 2026-11-28: `docs/narracao/fim-corta
 **Para o livro usar**: ponha o número da parte em `minutagem: [...]` na voz do `<livro>/audio/vozes.js` (o motor só busca a minutagem das partes listadas ali; `AGENTS.md` §2.2.1). Com ela, `narracaoAcoes`/`narracaoEtapas` disparam no tempo exato da palavra e as ações recebem `ctx.tempoAte`.
 
 **Uso nas animações**: o tempo de uma palavra dentro do `pN.mp3` diz exatamente quando a voz chega a ela (o "ZUP!" e o "TUC!" da flecha, o "PUF!" da farinha). O `paginas.json` continua sendo o que o livro toca; a minutagem é o mapa fino para calibrar as ações e as durações.
+
+---
+
+## 13. Conferência do inglês sem o Whisper (`tools/alinhar.py`, 2026-12-22)
+**Quando usar**: no ambiente de nuvem do Claude, o modelo do Whisper não baixa (o Hugging Face está fora da rede permitida). A narração inglesa do Livro 1 de Robin Hood saiu com `--sem-qa`: as marcas foram calculadas pelas pausas, e o resultado foi pior do que parecia (53 das 227 frases com a marca a mais de 0,4 s do lugar, algumas a mais de 3 s, e três títulos de capítulo cortados entre duas páginas, com o começo no fim do MP3 anterior). **Não use mais `--sem-qa` para páginas**: o corte entre páginas também sai das pausas.
+
+**Como funciona**: o `pocketsphinx` (`pip install pocketsphinx numpy`) traz o modelo acústico inglês dentro do pacote. Ele recebe o áudio **e** o texto e diz quando cada palavra foi dita; palavra ou frase que a voz pulou sai como "não ouvida". Pronúncia de nome ou som que o dicionário não tem: `<livro>/audio/narracao-en/pronuncias.json` (fonemas ARPAbet; o script lista as que faltam em "sem pronúncia").
+
+**Uso** (só inglês):
+- na gravação: `AUTORIZADO=1 bash tools/gravar-lote.sh --livro robin-hood --idioma en --voz narracao --parte N --pagina-inteira --max-letras 1200 --alinhador sphinx` (cortes de página, marcas e reparo de frase pulada, como com o Whisper). Palavras-chave e falas das atividades: `--agrupar 1 --sem-qa` (um item por pedido, sem corte a errar; em lote custa o mesmo);
+- no arquivo final: `python3 tools/alinhar.py --livro robin-hood --parte N --marcas --minutagem` confere palavra por palavra, refaz as marcas do `paginas.json`, grava o `minutagem.json` (§12) e compara o timbre de cada trecho com o da narradora (o problema do §11). `--curtas` confere as palavras-chave e as falas.
+
+**Limites, para não prometer demais**: ele pega bem a voz que **parou ou pulou** um trecho (a falha mais comum do lote) e o corte no lugar errado; **não** garante que a voz disse exatamente a palavra do texto. Num teste com palavras trocadas de propósito, percebeu cerca de 4 em 10; em palavra solta, quase nenhuma. Pronúncia, entonação e troca de palavra continuam sendo de ouvido. Se o Whisper estiver disponível, ele é melhor para isso.
+
+**Consertar página já gravada sem regravar**: quando o título ficou no MP3 da página anterior, dá para mover o trecho entre os dois arquivos (foi o que se fez no Livro 1: `p3`→`p4`, `p5`→`p6`, `p8`→`p9`) e rodar o `--marcas` de novo.

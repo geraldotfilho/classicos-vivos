@@ -259,3 +259,9 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-flecha-ouro --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 52, The Golden Arrow) --autorizado",1,0,0,0.0800
 2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-quem-divide --tomadas 1 --inicio 1 (Robin Hood en, P6 Cap. 86, When We Share, It Multiplies) --autorizado",1,0,0,0.0800
 2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-esperancar --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 59 + P5 Cap. 71, Hope Is a Doing Word) --autorizado",1,0,0,0.0800
+2026-12-22T13:51,"--livro robin-hood --idioma en --voz falas --parte 2 --agrupar 1 --sem-qa --lote --autorizado",21,2869,0,0.0131
+2026-12-22T13:51,"--livro robin-hood --idioma en --voz palavras --parte 2 --agrupar 1 --sem-qa --lote --autorizado",39,3548,0,0.0161
+2026-12-22T13:51,"--livro robin-hood --idioma en --voz narracao --parte 2 --pagina-inteira --max-letras 1200 --alinhador sphinx --lote --autorizado",27,40279,0,0.1837
+2026-12-22T14:00,"--livro robin-hood --idioma en --voz narracao --parte 2 --pagina-inteira --max-letras 1200 --alinhador sphinx --lote --autorizado",1,1101,0,0.0050
+2026-12-22T14:03,"--livro robin-hood --idioma en --voz narracao --parte 2 --pagina-inteira --max-letras 1200 --alinhador sphinx --lote --autorizado",1,964,0,0.0044
+2026-12-22T14:06,"--livro robin-hood --idioma en --voz narracao --parte 2 --pagina-inteira --max-letras 1200 --alinhador sphinx --lote --autorizado",1,1562,0,0.0071

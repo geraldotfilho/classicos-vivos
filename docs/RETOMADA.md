@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês com os 6 livros traduzidos e as canções inglesas gravadas e no ar, uma tomada de cada; Livro 1 narrado; narração inglesa dos Livros 2 a 6 depende do sim ao gasto)
+# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês com os 6 livros traduzidos e as canções inglesas gravadas e no ar, uma tomada de cada; Livro 1 narrado; narração inglesa dos Livros 1 e 2 no ar, 3 a 6 em produção, um livro por vez)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -9,6 +9,11 @@
 ---
 
 ## 1. Estado atual
+
+- **2026-12-22 (Robin Hood em inglês: narração dos Livros 2 a 6, em produção, Claude)**:
+  - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 e 2.**
+  - Conferência nova, sem Whisper: `tools/alinhar.py` e `--alinhador sphinx` no `gravar-narracao.mjs` ([`TODO-NARRACAO.md`](TODO-NARRACAO.md) §13). Com ela, o Livro 1 teve as marcas das frases e os títulos cortados corrigidos, sem regravar, e as Partes narradas em inglês têm `minutagem`.
+  - Gastos por parte e pontos de escuta: [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md).
 
 - **2026-12-22 (Robin Hood em inglês: canções gravadas e no ar, Claude)**:
   - O humano aprovou todas as letras inglesas e autorizou **uma tomada de cada, pela API**; só se não gostar de alguma ele pede outra. Antes, trocou o refrão de *The Golden Arrow* (*What a fib, it won’t get by!* no lugar de *it’s got a hole in*).

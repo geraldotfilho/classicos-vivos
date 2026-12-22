@@ -20,6 +20,8 @@
 //   ... --seco                                                            # mostra o que faria, sem chamar a API
 //   ... --forcar                                                          # regrava mesmo com o hash igual
 //   ... --sem-qa                                                          # pula a transcrição de conferência
+//   ... --alinhador sphinx                                                # (inglês) confere e marca as frases com tools/alinhar.py em vez do Whisper,
+//       # para ambientes onde o modelo do Whisper não baixa (docs/TODO-NARRACAO.md §13)
 //   ... --paralelo N                                                      # pedidos ao mesmo tempo (padrão 4)
 //   ... --agrupar N                                                       # palavras-chave por pedido (padrão 25; 1 = uma por pedido)
 //   ... --parte 2,3,4                                                     # (palavras-chave) as palavras de várias partes nos mesmos pedidos
@@ -447,6 +449,45 @@ function transcritorLocal() {
     return whisper;
 }
 
+/* Alinhador local para o inglês (--alinhador sphinx, tools/alinhar.py): recebe o áudio E as frases e devolve, por frase,
+   o tempo da primeira e da última palavra ouvida e o texto ouvido (as palavras que a voz pulou ficam de fora) */
+const SPHINX = o.alinhador === 'sphinx';
+let sphinx = null;
+function alinhadorLocal() {
+    if (sphinx) return sphinx;
+    const proc = spawn(process.env.CV_PYTHON || 'python3', ['-u', join(RAIZ, 'tools', 'alinhar.py'), '--servico', '--pronuncias', join(RAIZ, o.livro, 'audio', `narracao${SUFIXO}`, 'pronuncias.json')], { stdio: ['pipe', 'pipe', 'inherit'] });
+    const fila = [];
+    let resto = '', pronto;
+    const carregou = new Promise((ok, falha) => { pronto = ok; proc.on('error', falha); proc.on('exit', c => falha(new Error(`alinhar.py saiu (${c}); instale com: pip install pocketsphinx numpy`))); });
+    proc.stdout.setEncoding('utf8');
+    proc.stdout.on('data', d => {
+        resto += d;
+        let n;
+        while ((n = resto.indexOf('\n')) >= 0) {
+            const r = JSON.parse(resto.slice(0, n));
+            resto = resto.slice(n + 1);
+            if (r.pronto) pronto(); else fila.shift()(r);
+        }
+    });
+    sphinx = {
+        alinhar: async (wav, frases) => {
+            await carregou;
+            const arq = join(resolve(tmpdir()), `cv-al-${process.pid}-${tmpN++}.wav`);
+            writeFileSync(arq, wav);
+            const r = await new Promise(ok => { fila.push(ok); proc.stdin.write(JSON.stringify({ arquivo: arq, textos: frases.map(f => f.fala) }) + '\n'); });
+            unlinkSync(arq);
+            if (r.erro) throw new Error(r.erro);
+            if (r.extra.length) console.log(`  👂 voz sem texto em ${frases[0].id}…${frases.at(-1).id}: ${r.extra.map(e => e.join('–')).join(', ')} s`);
+            return r.frases.map(ps => {
+                const ok = ps.filter(p => p[1] !== null);
+                return ok.length ? { ini: ok[0][1], fim: ok.at(-1)[2], ouvido: ok.map(p => p[0]).join(' ') } : null;
+            });
+        },
+        fechar: () => proc.stdin.end()
+    };
+    return sphinx;
+}
+
 let tmpN = 0;
 async function transcrever(wav, comPalavras = false) {
     const arq = join(resolve(tmpdir()), `cv-qa-${process.pid}-${tmpN++}.wav`);
@@ -767,9 +808,9 @@ async function tentarBloco(bloco, roteiro) {
 
     let cortes, ouvidos = null;
     if (!o['sem-qa']) {
-        const r = await transcrever(wav, true);
-        const al = alinharFrases(frases, r.palavras);
-        if (al.every(x => !x)) return { erros: 999, motivo: `nenhuma palavra reconhecida: "${r.texto}"` };
+        const r = SPHINX ? null : await transcrever(wav, true);
+        const al = SPHINX ? await alinhadorLocal().alinhar(wav, frases) : alinharFrases(frases, r.palavras);
+        if (al.every(x => !x)) return { erros: 999, motivo: `nenhuma palavra reconhecida: "${r?.texto || ''}"` };
         const gaps = pausas(a, vozIni, vozFim);
         // Frase que a voz pulou (nenhuma palavra reconhecida) fica com duração zero, no ponto entre as vizinhas: vira
         // defeito reparável (repararBloco pede só ela), em vez de jogar fora o bloco inteiro
@@ -969,8 +1010,15 @@ async function gravarPaginas(fonte, pasta, paginas, ids) {
         unidades.push({ n, id, frases, hash, blocos: [] });
     }
     if (!unidades.length) { console.log('nada a gravar: todas as páginas pedidas já estão gravadas'); return; }
-    const blocos = blocosDe(unidades.flatMap(u => u.frases), roteiro, { cap: MAX_LETRAS, porPagina: !!ids });
-    blocos.forEach((b, k) => b.frases.forEach(f => { const u = unidades.find(x => x.n === f.pagina); if (!u.blocos.includes(k)) u.blocos.push(k); }));
+    let blocos = blocosDe(unidades.flatMap(u => u.frases), roteiro, { cap: MAX_LETRAS, porPagina: !!ids });
+    // Nas rodadas seguintes do lote, só sobram algumas páginas: dividir de novo só elas mudava os blocos e pedia (e pagava)
+    // áudio que já estava no cache. Se algum bloco da divisão da parte inteira está no cache, vale a divisão inteira.
+    if (!ids) {
+        const daParte = blocosDe(fonte.frases.filter(f => numeros.includes(f.pagina)), roteiro, { cap: MAX_LETRAS })
+            .filter(b => b.frases.some(f => unidades.some(u => u.n === f.pagina)));
+        if (daParte.some(b => existsSync(join(CACHE, `${chaveBloco(b, roteiro)}.json`)))) blocos = daParte;
+    }
+    blocos.forEach((b, k) => b.frases.forEach(f => { const u = unidades.find(x => x.n === f.pagina); if (u && !u.blocos.includes(k)) u.blocos.push(k); }));
     const rotuloBloco = (k) => `bloco ${k + 1}/${blocos.length} (${blocos[k].frases[0].id}…${blocos[k].frases.at(-1).id})`;
     console.log(`${unidades.length} página(s) pendente(s) [${unidades.map(u => u.id).join(' ')}] em ${blocos.length} pedido(s) de voz${o.seco ? ' [seco]' : ''}:`);
     blocos.forEach((b, k) => console.log(`  ${rotuloBloco(k)}: ${b.frases.length} frases, ${b.frases.reduce((t, f) => t + f.fala.length, 0)} letras [${['NARRADORA', b.personagem].filter(Boolean).join(' + ')}]`));
@@ -999,7 +1047,7 @@ async function gravarPaginas(fonte, pasta, paginas, ids) {
             salvarMp3(amostras, join(pasta, `${u.id}.mp3`));
             Object.assign(registro, lerJson(arqPaginas, {}));
             registro[u.id] = { arquivo: `${u.id}.mp3`, hash: u.hash, frases: marcas };
-            Object.assign(registro, { modelo: cfg.modelo, elenco: ELENCO, qa: o['sem-qa'] ? 'sem' : 'whisper-large-v3-turbo (local)' });
+            Object.assign(registro, { modelo: cfg.modelo, elenco: ELENCO, qa: o['sem-qa'] ? 'sem' : SPHINX ? 'alinhamento local (tools/alinhar.py)' : 'whisper-large-v3-turbo (local)' });
             delete registro.voz; delete registro.estilo;
             writeFileSync(arqPaginas, JSON.stringify(registro, null, 2) + '\n');
             console.log(`  ✓ ${u.id}.mp3 (${segundos.toFixed(1)} s)`);
@@ -1180,7 +1228,7 @@ async function gravarPalavrasAgrupadas(itens, pasta, indiceArq, ids) {
                 const item = grupo.find(g => g.id === m.id);
                 const atual = lerJson(indiceArq, { frases: {} });
                 atual.frases[m.id] = item.hash;
-                Object.assign(atual, { modelo: MODELO_TTS, voz: ELENCO.NARRADORA.voz, estilo: VOZES.palavras.estilo, qa: o['sem-qa'] ? 'sem' : 'whisper-large-v3-turbo (local)' });
+                Object.assign(atual, { modelo: MODELO_TTS, voz: ELENCO.NARRADORA.voz, estilo: VOZES.palavras.estilo, qa: o['sem-qa'] ? 'sem' : SPHINX ? 'alinhamento local (tools/alinhar.py)' : 'whisper-large-v3-turbo (local)' });
                 writeFileSync(indiceArq, JSON.stringify(atual, null, 2) + '\n');
                 console.log(`  ✓ ${m.id} (${(m.fim - m.ini).toFixed(1)} s)`);
             }
@@ -1270,7 +1318,7 @@ async function gravarFalas(itens, pasta, indiceArq, ids) {
                 atual.textos = atual.textos || {};
                 atual.frases[f.id] = f.hash;
                 atual.textos[f.chave] = f.id;
-                Object.assign(atual, { modelo: MODELO_TTS, voz: ELENCO.NARRADORA.voz, qa: o['sem-qa'] ? 'sem' : 'whisper-large-v3-turbo (local)' });
+                Object.assign(atual, { modelo: MODELO_TTS, voz: ELENCO.NARRADORA.voz, qa: o['sem-qa'] ? 'sem' : SPHINX ? 'alinhamento local (tools/alinhar.py)' : 'whisper-large-v3-turbo (local)' });
                 writeFileSync(indiceArq, JSON.stringify(atual, null, 2) + '\n');
                 Object.assign(indice, atual);
                 console.log(`  ✓ ${f.id} (${(peca.amostras.length / TAXA).toFixed(1)} s)`);
@@ -1337,7 +1385,7 @@ async function main() {
             const r = await gravar(p.item, p.wav, p.faixa);
             execFileSync('node', [join(RAIZ, 'tools', 'otimizar-audio.mjs'), p.wav], { stdio: ['ignore', 'ignore', 'inherit'] });
             indice.frases = { ...lerJson(indiceArq, { frases: {} }).frases, ...indice.frases, [p.item.id]: p.item.hash };
-            Object.assign(indice, { modelo: cfg.modelo, voz: cfg.voz, estilo: cfg.estilo, qa: o['sem-qa'] ? 'sem' : 'whisper-large-v3-turbo (local)' });
+            Object.assign(indice, { modelo: cfg.modelo, voz: cfg.voz, estilo: cfg.estilo, qa: o['sem-qa'] ? 'sem' : SPHINX ? 'alinhamento local (tools/alinhar.py)' : 'whisper-large-v3-turbo (local)' });
             writeFileSync(indiceArq, JSON.stringify(indice, null, 2) + '\n');
             console.log(`  ✓ ${p.item.id} (${r.segundos.toFixed(1)} s${r.tentativas > 1 ? `, ${r.tentativas} tentativas` : ''})`);
             if (r.aviso) falhas.push(`${p.item.id}: gravada, mas revise de ouvido (${r.aviso})`);
@@ -1379,6 +1427,7 @@ function registrarGasto() {
     }
 }).finally(() => {
     whisper?.fechar();
+    sphinx?.fechar();
     registrarGasto();
     if (cotaEsgotada) {
         // O dia da cota do plano pago vira às 07:00 UTC. O que foi pago está no cache e nas páginas/palavras já salvas:
