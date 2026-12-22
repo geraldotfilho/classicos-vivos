@@ -11,7 +11,7 @@
 ## 1. Estado atual
 
 - **2026-12-22 (Robin Hood em inglês: narração dos Livros 2 a 6 gravada e no ar, Claude)**:
-  - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 a 6, a saga inteira narrada em inglês,** Gasto dos Livros 2 a 6: US$ 1,23.
+  - O humano autorizou a narração inglesa dos Livros 2 a 6 pela API. Um livro por vez, cada um na `main` antes do seguinte, no padrão do Livro 1 (páginas, palavras-chave e falas das atividades). **No ar: Livros 1 a 6, a saga inteira narrada em inglês.** Gasto dos Livros 2 a 6: US$ 1,23.
   - Conferência nova, sem Whisper: `tools/alinhar.py` e `--alinhador sphinx` no `gravar-narracao.mjs` ([`TODO-NARRACAO.md`](TODO-NARRACAO.md) §13). Com ela, o Livro 1 teve as marcas das frases e os títulos cortados corrigidos, sem regravar, e as Partes narradas em inglês têm `minutagem`.
   - Gastos por parte e pontos de escuta: [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md).
   - **Não conferido**: ninguém ouviu ainda, e a sessão não tinha navegador do site. Pronúncia, entonação e palavra trocada só de ouvido.
