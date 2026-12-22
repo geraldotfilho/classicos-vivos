@@ -501,6 +501,10 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | piscava assustado / ficou calado, pensando de verdade, tão quieto | **blinking with fright** / **kept quiet, thinking hard, so quiet that** | **P6 p01**; *in alarm* recusado (abstrato para 6–8); *really thinking* recusado (soa traduzido no meio da frase) |
 | mandado erguer a barreira (ordem do Xerife) | **ordered the barrier to be put up** | **P6 p02**; deixa explícito quem mandou (*had the barrier put up* recusado, causativo difícil para 6–8). Vale nas **p06** (*a carta mandando erguer a barreira* → *the letter ordering the barrier to be put up*) e **p07** (*manda erguer barreira* → *orders a barrier to be put up*) |
 | sem coroa (Ricardo disfarçado) / Sem Coroa e Sem Xerife (título da p02) | **with no CROWN** / **No Crown and No Sheriff** | **P6 p02**; vale nas **p08** e **p10** (*Sem coroa e sem reclamar*: começa por *With no crown*). Dicionário único da Parte 6: `"COROA": "CROWN"` (dica da cena também na p08), `"CONFISSÃO": "CONFESSION"` |
+| o visitante (Ricardo encapuzado) / hóspede de honra / queria conversar / bandida (o que o Xerife chama o bando) | **the visitor** / **as a GUEST of honour** / **wanted a word with them** / **outlaws** | **P6 p03**; *the visitor* volta na **p04** (*O visitante encapuzado* → *The hooded visitor*). Dicionário único da Parte 6: `"VISITANTE": "VISITOR"`, `"HÓSPEDE": "GUEST"`, `"GAITA": "HARMONICA"`, `"gaita": "harmonica"` (P4 p17, P5 p07), âncoras `"receberam": "welcomed"`, `"contou tudo": "told him everything"` |
+| tlim, tlim (chave de latão do carcereiro) | **jingle, jingle** (*turned the brass key, his keys going jingle, jingle*) | **P6 p03**, como na P5 p11. Dicionário único: `"tlim": "jingle"`, `"tlim, tlim": "jingle, jingle"`, **obrigatórios também na p05** (*a chave de latão cantou, tlim, tlim!*: âncora e tocável precisam de *jingle, jingle* na frase s13) |
+| como foi? (pedindo a história) / entre um gole e outro / só na voz | **what really happened?** / **Between sips** / **with nothing but his voice** | **P6 p03**; *how did it go?* recusado (pergunta como correu, não o que aconteceu) |
+| versinhos da `escolha` (ids `cantinho`, `verdade`, `visitante`) | *Whoever comes to our cell of* **STONE** / *will never be* **ALONE** (pegadinhas SAD, SCARED; rima ONE) · *Tell the truth right to the* **END**, / *and you will always have a* **FRIEND** (LOAF, SMILE; rima END) · *Listen, visitor, lend an* **EAR**: / *our story’s one you need to* **HEAR** (KNOW, TELL; rima EAR) | **P6 p03**; rótulo *🎵 Little rhymes of welcome in the cell:*; título *Shared Bread and Rhymes to the Harmonica* (*Harmonica Rhymes* recusado: quem rima é Cauã) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -749,6 +753,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P6 p02 | CONFISSÃO | CONFESSION | CON • FES • SION |
 | P6 p02 | COROA | CROWN | CROWN |
 | P6 p02 | CAPUZ | HOOD | HOOD |
+| P6 p03 | VISITANTE | VISITOR | VIS • I • TOR |
+| P6 p03 | HÓSPEDE | GUEST | GUEST |
+| P6 p03 | GAITA | HARMONICA | HAR • MON • I • CA |
 
 ## 5. Canções
 

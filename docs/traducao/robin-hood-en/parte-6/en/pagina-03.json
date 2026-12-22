@@ -1,0 +1,91 @@
+{
+  "hash": "66891b38ea",
+  "capitulo": "🍞 Chapter 74 • The Guest in the Cell",
+  "titulo": "Shared Bread and Rhymes to the Harmonica",
+  "texto": "Mrs Celeste opened the little kitchen door so that the hooded man could slip out without being seen. Before going up to the gate, he wanted to see the prisoners up close. At the bars, the stranger lifted just the tiniest corner of his hood for Bastian and put a finger to his lips: shh! The jailer’s eyes went wide, and he turned the brass key, his keys going jingle, jingle. All he told the prisoners was that a {{VISITOR|VIS • I • TOR|🧥}} wanted a word with them.\n\nEven though they were locked in a stone cell, the seven friends and Mr Juca welcomed the stranger as a {{GUEST|GUEST|🍞}} of honour! They shared out the fresh bread and poured him a mug of cold water. Under his hood, the king was amazed at the kindness of the very people that the Sheriff called outlaws.\n\nMr Juca brought out his silver {{HARMONICA|HAR • MON • I • CA|🎶}}, and Cauã, with nothing but his voice, made up little rhymes of welcome while the band clapped along in time. Between sips, the visitor asked softly: “And that story about the Golden Arrow, what really happened?”\n\nRobin looked deep into the eyes under the hood and told him everything: the contest, the barrier in the square and the arrow up in the clouds. “And can you prove all this?” asked the visitor. Robin smiled: “Marian is the one with the evidence. She’s out there right now, waiting for the king to listen.” Under the hood, somebody gulped.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "cantinho",
+        "frase": "Whoever comes to our cell of STONE / will never be ___!",
+        "opcoes": [
+          {
+            "texto": "SAD",
+            "dica": "Never be sad? That makes sense, but sad doesn’t rhyme with stone! Stone ends with the sound own, as in bone. Look for the word that ends like bone too!"
+          },
+          {
+            "texto": "ALONE",
+            "certa": true
+          },
+          {
+            "texto": "SCARED",
+            "dica": "Never be scared? That makes sense, but scared doesn’t rhyme with stone! Listen: stone, bone… Look for the word that ends with that same sound!"
+          }
+        ],
+        "rima": "ONE",
+        "pista": "Cauã made up a little rhyme for the visitor, and Mr Juca played along on the harmonica! Whoever comes to our cell of stone… will never be… Which word rhymes with stone?",
+        "fala": "Whoever comes to our cell of stone will never be alone! Stone, alone: they rhyme!",
+        "emoji": "🪑"
+      },
+      {
+        "id": "verdade",
+        "frase": "Tell the truth right to the END, / and you will always have a ___!",
+        "opcoes": [
+          {
+            "texto": "LOAF",
+            "dica": "Always have a loaf? They did share their bread, yes, but loaf doesn’t rhyme with end! Listen: end, bend, mend… Look for the word that ends with that same sound!"
+          },
+          {
+            "texto": "SMILE",
+            "dica": "Always have a smile? How lovely, but smile doesn’t rhyme with end! End, bend, mend… Look for the word that ends just like end!"
+          },
+          {
+            "texto": "FRIEND",
+            "certa": true
+          }
+        ],
+        "rima": "END",
+        "pista": "Now Cauã’s second little rhyme in the cell! Tell the truth right to the end, and you will always have a… Which word rhymes with end?",
+        "fala": "Tell the truth right to the end, and you will always have a friend! End, friend: they rhyme!",
+        "emoji": "🎶"
+      },
+      {
+        "id": "visitante",
+        "frase": "Listen, visitor, lend an EAR: / our story’s one you need to ___!",
+        "opcoes": [
+          {
+            "texto": "HEAR",
+            "certa": true
+          },
+          {
+            "texto": "KNOW",
+            "dica": "One you need to know? That’s true, but know doesn’t rhyme with ear! Ear, dear, near… Look for the word that ends with that same sound!"
+          },
+          {
+            "texto": "TELL",
+            "dica": "One you need to tell? Maybe one day, but tell doesn’t rhyme with ear! Listen: ear, dear, near… Look for the word that ends just like ear!"
+          }
+        ],
+        "rima": "EAR",
+        "pista": "Cauã’s last little rhyme, just before Robin starts to speak! Listen, visitor, lend an ear… our story’s one you need to… Which word rhymes with ear?",
+        "fala": "Listen, visitor, lend an ear: our story’s one you need to hear! Ear, hear: they rhyme!",
+        "emoji": "🏹"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.": "Help Cauã finish his little rhymes of welcome in the cell while Mr Juca plays the harmonica! Listen to the end of each word and choose the one that rhymes.",
+    "Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores": "In a bright jail cell, Bastian opens the barred door to let the hooded guest in, while the seven friends of the Green Band and Mr Juca watch him, curious and welcoming",
+    "🍞 Um Visitante Misterioso Chega à Cela": "🍞 A Mysterious Visitor Comes to the Cell",
+    "🎵 Versinhos de boas-vindas na cela:": "🎵 Little rhymes of welcome in the cell:",
+    "VISITANTE": "VISITOR",
+    "HÓSPEDE": "GUEST",
+    "GAITA": "HARMONICA",
+    "tlim": "jingle",
+    "tlim, tlim": "jingle, jingle",
+    "receberam": "welcomed",
+    "gaita": "harmonica",
+    "contou tudo": "told him everything"
+  }
+}
