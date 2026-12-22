@@ -506,6 +506,7 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | como foi? (pedindo a história) / entre um gole e outro / só na voz | **what really happened?** / **Between sips** / **with nothing but his voice** | **P6 p03**; *how did it go?* recusado (pergunta como correu, não o que aconteceu) |
 | versinhos da `escolha` (ids `cantinho`, `verdade`, `visitante`) | *Whoever comes to our cell of* **STONE** / *will never be* **ALONE** (pegadinhas SAD, SCARED; rima ONE) · *Tell the truth right to the* **END**, / *and you will always have a* **FRIEND** (LOAF, SMILE; rima END) · *Listen, visitor, lend an* **EAR**: / *our story’s one you need to* **HEAR** (KNOW, TELL; rima EAR) | **P6 p03**; rótulo *🎵 Little rhymes of welcome in the cell:*; título *Shared Bread and Rhymes to the Harmonica* (*Harmonica Rhymes* recusado: quem rima é Cauã) |
 | pedrinhas na bota / bufando baixinho: ai, ai! / passo arrastado / pão quentinho / pano verde no braço / com espanto e um calorzinho no peito / Suado | **pebbles** / **huffing softly: ouch, ouch!** / **how slowly he was trudging along** / **lovely warm bread** / **a strip of green CLOTH to tie round his arm** / **in amazement, and felt a little glow spreading in his chest** / **Hot and sweaty** | **P6 p04**; *dragging his feet* recusado (no britânico é “fazer corpo mole”), *under his breath* recusado (vai com falar baixo), *ow* recusado (*ouch* já em `textos`, selo e sincronia). Dicionário único da Parte 6: `"ai": "ouch"`, `"ai, ai": "ouch, ouch"`, `"quentinho": "warm"`, `"pão quentinho": "warm bread"` (o *pão quentinho* volta nas **p14** e **p15**: manter *warm bread*), `"escutou": "listened"`, `"escutou de verdade": "really listened"`, `"chegou": "reached"`, `"chegou enfim": "finally reached"`, `"COLINA": "HILL"`, `"ESTRADA": "ROAD"`, `"PANO": "CLOTH"` |
+| todo estufado e berrou / ninguém recuou nem meio passo / Abram o portão agora! (Rainha) / rreeec (portão de ferro) / correu ao encontro deles num abraço apertado | **all puffed up with pride, and roared** / **nobody … budged, not even half a step** / **“Open the gate at once!”** / **creeeak** / **ran to meet them and wrapped them in a big, tight HUG** | **P6 p05**; *roared* (P3 p06); *budged* ecoa P6 p01; *at once* é a ordem real e separa a rainha do *right now* do Xerife; *creeeak* como portão e baú (P2 p03, P3 p14); *jingle, jingle* da chave (P6 p03), *ting* recusado pelo dicionário único. Dicionário único da Parte 6: `"puxou": "pulled"`, `"puxou o capuz": "pulled back his hood"`, `"rreeec": "creeeak"`, `"MURO": "WALL"`, `"SILÊNCIO": "SILENCE"`, `"ABRAÇO": "HUG"` |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -760,6 +761,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P6 p04 | COLINA | HILL | HILL |
 | P6 p04 | ESTRADA | ROAD | ROAD |
 | P6 p04 | PANO | CLOTH | CLOTH |
+| P6 p05 | MURO | WALL | WALL |
+| P6 p05 | SILÊNCIO | SILENCE | SI • LENCE |
+| P6 p05 | ABRAÇO | HUG | HUG |
 
 ## 5. Canções
 
