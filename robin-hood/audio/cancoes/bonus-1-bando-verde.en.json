@@ -1,0 +1,116 @@
+{
+  "titulo": "The Green Band Song",
+  "idioma": "en",
+  "pagina": "Parte 4, pág. 3",
+  "tomada": 1,
+  "modelo": "lyria-3.5",
+  "data": "2026-12-22T10:04:36.825Z",
+  "custoUsd": 0.08,
+  "duracaoSegundos": 77.48,
+  "arquivo": "robin-hood/audio/cancoes/bonus-1-bando-verde.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "versos": [
+    {
+      "ini": 4.5,
+      "fim": 7.45,
+      "texto": "They taxed the ones with little,"
+    },
+    {
+      "ini": 7.45,
+      "fim": 10.45,
+      "texto": "locked Master Thomas away,"
+    },
+    {
+      "ini": 10.45,
+      "fim": 13.5,
+      "texto": "no proof at all, just lies —"
+    },
+    {
+      "ini": 13.5,
+      "fim": 16.7,
+      "texto": "so the Green Band stood up that day!"
+    },
+    {
+      "ini": 17.8,
+      "fim": 20.85,
+      "texto": "Dressed in green in Sherwood Forest,"
+    },
+    {
+      "ini": 20.85,
+      "fim": 23.75,
+      "texto": "so there’s always bread for eating,"
+    },
+    {
+      "ini": 23.75,
+      "fim": 26.85,
+      "texto": "standing up for those with little:"
+    },
+    {
+      "ini": 26.85,
+      "fim": 30.4,
+      "texto": "Giving back isn’t stealing!"
+    },
+    {
+      "ini": 31.2,
+      "fim": 34.2,
+      "texto": "Marian gave them forest green,"
+    },
+    {
+      "ini": 34.2,
+      "fim": 37.2,
+      "texto": "with the horn held in her hand;"
+    },
+    {
+      "ini": 37.2,
+      "fim": 40.15,
+      "texto": "then the giant from the bridge"
+    },
+    {
+      "ini": 40.15,
+      "fim": 43.0,
+      "texto": "brought his staff and joined the band!"
+    },
+    {
+      "ini": 44.5,
+      "fim": 47.55,
+      "texto": "Cricket slipped in through the window,"
+    },
+    {
+      "ini": 47.55,
+      "fim": 50.5,
+      "texto": "brought his dad out, soft and slow,"
+    },
+    {
+      "ini": 50.5,
+      "fim": 53.6,
+      "texto": "and the flour found its way home"
+    },
+    {
+      "ini": 53.6,
+      "fim": 56.8,
+      "texto": "into every neighbour’s dough!"
+    },
+    {
+      "ini": 57.9,
+      "fim": 60.9,
+      "texto": "Dressed in green in Sherwood Forest,"
+    },
+    {
+      "ini": 60.9,
+      "fim": 63.85,
+      "texto": "so there’s always bread for eating,"
+    },
+    {
+      "ini": 63.85,
+      "fim": 66.95,
+      "texto": "standing up for those with little:"
+    },
+    {
+      "ini": 66.95,
+      "fim": 71.7,
+      "texto": "Giving back isn’t stealing!"
+    }
+  ],
+  "prompt": "Playful medieval acoustic folk song for children, cheerful English village market atmosphere, in A major, 4/4 time, 108 BPM, about 70 seconds long.\nVocal style: Warm, gentle young adult male tenor, clear British English diction, friendly storyteller phrasing, clean smooth acoustic vocal, bright natural timbre. Sing the English lyrics exactly as written, with clear syllable articulation for children.\nInstrumentation: Acoustic lute in rhythmic fingerpicking during the verses; soft handclaps, light tambourine and a small friendly village square chorus with children's voices joining in during the choruses.\n\nLyrics:\n\n[0:00 - 0:04] [Intro] (upbeat solo acoustic lute, cheerful village fair rhythm)\n\n[0:04 - 0:16] [Verse 1] (Solo male tenor with rhythmic fingerpicked lute)\nThey taxed the ones with little,\nlocked Master Thomas away,\nno proof at all, just lies,\nso the Green Band stood up that day!\n\n[0:16 - 0:28] [Chorus] (Male tenor joined by soft handclaps, tambourine and small village chorus)\nDressed in green in Sherwood Forest,\nso there's always bread for eating,\nstanding up for those with little:\nGiving back isn't stealing!\n\n[0:28 - 0:40] [Verse 2] (Solo male tenor with rhythmic fingerpicked lute)\nMarian gave them forest green,\nwith the horn held in her hand;\nthen the giant from the bridge\nbrought his staff and joined the band!\n\n[0:40 - 0:52] [Verse 3] (Solo male tenor with rhythmic fingerpicked lute)\nCricket slipped in through the window,\nbrought his dad out, soft and slow,\nand the flour found its way home\ninto every neighbour's dough!\n\n[0:52 - 1:05] [Chorus] (Male tenor joined by soft handclaps, tambourine and small village chorus)\nDressed in green in Sherwood Forest,\nso there's always bread for eating,\nstanding up for those with little:\nGiving back isn't stealing!\n\n[1:05 - 1:09] [Outro] (clean acoustic lute cadence resolving warmly on an A major chord)",
+  "outputText": "[[A0]]\n[[B1]]\n[4.4:] They taxed the ones with little,\n[7.4:] Locked Master Thomas away,\n[10.4:] No proof at all, just lies,\n[13.4:] So the Green Band stood up that day!\n[[C2]]\n[17.8:] Dressed in green in Sherwood Forest,\n[20.8:] So there's always bread for eating,\n[23.8:] Standing up for those with little:\n[26.8:] Giving back isn't stealing!\n[[B3]]\n[31.1:] Marian gave them forest green,\n[34.1:] With the horn held in her hand;\n[37.1:] Then the giant from the bridge\n[40.1:] Brought his staff and joined the band!\n[[B4]]\n[44.4:] Cricket slipped in through the window,\n[47.4:] Brought his dad out, soft and slow,\n[50.4:] And the flour found its way home\n[53.4:] Into every neighbour's dough!\n[[C5]]\n[57.8:] Dressed in green in Sherwood Forest,\n[60.8:] So there's always bread for eating,\n[63.8:] Standing up for those with little:\n[66.8:] Giving back isn't stealing!\n[[D6]]"
+}

@@ -2,19 +2,21 @@
 
 O Lyria não refaz a mesma música: cada canção em inglês será **uma música nova**, com **letra inglesa adaptada** (mesmo sentido, imagens e lições; rima e métrica cantáveis em inglês), não traduzida palavra por palavra. Quem escreve: `@letrista-en` (ver [`../../EQUIPE-TRADUCAO-INGLES.md`](../../EQUIPE-TRADUCAO-INGLES.md) §4). As letras vão para o humano aprovar num Claude Doc; **nada é gerado no Lyria sem a aprovação da letra e a autorização do gasto**.
 
+> **Gravadas em 2026-12-22.** O humano aprovou todas as letras e autorizou **uma tomada de cada, pela API** ("só se eu não gostar de alguma eu peço outra tomada"). Seis chamadas, **US$ 0,44** (`docs/narracao/gastos.csv`), prompts em `tools/lyria/prompts/en-*.txt`, pela função `lyria-proxy-classicos` do Supabase. Os tempos dos versos ficam no `.en.json` de cada faixa. **Não gravar outra tomada sem ele pedir.** Os parágrafos por Livro abaixo contam como era antes da gravação.
+
 Enquanto a canção inglesa não existir, a página em inglês **toca a canção em português com a letra em português** no acompanhamento (o controlador da página não passa pelo dicionário de traduções). Isso é o esperado até a gravação.
 
 | Canção (português) | Onde entra | Arquivos atuais | Letra en | Ficha musical en | Gravação en |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| *A Canção do Bando Verde* → *The Green Band Song* | P4, Cap. 45 (pág. 3) | `audio/cancoes/bonus-1-bando-verde.*` | 📝 proposta (aguarda aprovação) | 📝 | ⬜ |
-| *A Flecha de Ouro* → *The Golden Arrow* | P4, Cap. 52 (pág. 10) | `bonus-2-flecha-ouro.*` | 📝 proposta | 📝 | ⬜ |
-| *A Flecha de Ouro* (Rainha Leonor, a capela) | P4, Cap. 53 (pág. 11) | `bonus-2-rainha.*` | 📝 proposta (refrão) | 📝 | ⬜ |
-| trecho da censura (Cap. 54) | P4, pág. 12 | `bonus-2-censura.mp3` | 📝 proposta (refrão) | 📝 | ⬜ |
-| *Esperançar*, Parte 1 → *Hope Is a Doing Word* | P4, Cap. 59 (pág. 17) | `esperancar-master.*`, `esperancar-p4.*` | 📝 proposta | 📝 | ⬜ |
-| *O Blues da Gaita* → *The Harmonica Blues* | P5, Cap. 66 (pág. 7) | `bonus-3-blues-gaita.*` | 📝 proposta (aguarda aprovação) | 📝 | ⬜ |
-| *Esperançar*, Parte 2 → *Hope Is a Doing Word* | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | 📝 proposta (feita com a P4, conferida na P5) | 📝 (recorte da faixa da P4) | ⬜ |
-| *Quem Divide, Multiplica* (instrumental) → *When We Share, It Multiplies* | P6, Cap. 85 (pág. 14) | `quem-divide-p14.mp3` | — (sem letra; recorte instrumental da faixa inglesa) | 📝 | ⬜ |
-| *Quem Divide, Multiplica* (com voz) → *When We Share, It Multiplies* | P6, Cap. 86 (pág. 15) | `quem-divide-p15.mp3` | 📝 proposta (aguarda aprovação) | 📝 | ⬜ |
+| *A Canção do Bando Verde* → *The Green Band Song* | P4, Cap. 45 (pág. 3) | `audio/cancoes/bonus-1-bando-verde.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `bonus-1-bando-verde.en.*` |
+| *A Flecha de Ouro* → *The Golden Arrow* | P4, Cap. 52 (pág. 10) | `bonus-2-flecha-ouro.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `bonus-2-flecha-ouro.en.*` |
+| *A Flecha de Ouro* (Rainha Leonor, a capela) | P4, Cap. 53 (pág. 11) | `bonus-2-rainha.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `bonus-2-rainha.en.*` (clipe próprio) |
+| trecho da censura (Cap. 54) | P4, pág. 12 | `bonus-2-censura.mp3` | ✅ aprovada (2026-12-22) | ✅ | ✅ recorte, `bonus-2-censura.en.mp3` |
+| *Esperançar*, Parte 1 → *Hope Is a Doing Word* | P4, Cap. 59 (pág. 17) | `esperancar-master.*`, `esperancar-p4.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `esperancar-master.en.*`, `esperancar-p4.en.mp3` |
+| *O Blues da Gaita* → *The Harmonica Blues* | P5, Cap. 66 (pág. 7) | `bonus-3-blues-gaita.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `bonus-3-blues-gaita.en.*` |
+| *Esperançar*, Parte 2 → *Hope Is a Doing Word* | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | ✅ aprovada (2026-12-22) | ✅ | ✅ recorte, `esperancar-p5.en.mp3` |
+| *Quem Divide, Multiplica* (instrumental) → *When We Share, It Multiplies* | P6, Cap. 85 (pág. 14) | `quem-divide-p14.mp3` | — (sem letra) | ✅ | ♻️ usa a portuguesa: é só instrumental |
+| *Quem Divide, Multiplica* (com voz) → *When We Share, It Multiplies* | P6, Cap. 86 (pág. 15) | `quem-divide-p15.mp3` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `quem-divide-p15.en.*` |
 
 **Livro 4 (Parte 4)**: letras e fichas inglesas propostas em 2026-12-22 em [`parte-4/cancoes-en.md`](parte-4/cancoes-en.md) e no Claude Doc "Robin Hood em inglês: canções do Livro 4", à espera da aprovação do humano. A página em inglês já mostra o botão com *(in Portuguese)* e toca a gravação portuguesa; quando a inglesa existir, preencha `IDIOMAS_CANCAO.en[pagina]` em `robin-hood/parte-4.html` (`src`, `versos` e, no hino da pág. 17, `etapas`, que dependem da nova minutagem). As Partes 5 e 6 podem copiar esse molde nos seus controladores.
 

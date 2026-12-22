@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = 'ef39bd5585ba';
+    const VERSAO_ATUAL = '88b639537d95';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -715,10 +715,15 @@
         "./robin-hood/imagens/parte-4/p9-stage-1.webp",
         "./robin-hood/imagens/parte-4/p9-stage-2.webp",
         "./robin-hood/imagens/parte-4/p9-stage-3.webp",
+        "./robin-hood/audio/cancoes/bonus-1-bando-verde.en.mp3",
         "./robin-hood/audio/cancoes/bonus-1-bando-verde.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-censura.en.mp3",
         "./robin-hood/audio/cancoes/bonus-2-censura.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-flecha-ouro.en.mp3",
         "./robin-hood/audio/cancoes/bonus-2-flecha-ouro.mp3",
+        "./robin-hood/audio/cancoes/bonus-2-rainha.en.mp3",
         "./robin-hood/audio/cancoes/bonus-2-rainha.mp3",
+        "./robin-hood/audio/cancoes/esperancar-p4.en.mp3",
         "./robin-hood/audio/cancoes/esperancar-p4.mp3",
         "./robin-hood/parte-4.html",
         "./robin-hood/traducoes/parte-4.en.js"
@@ -784,7 +789,9 @@
         "./robin-hood/imagens/parte-5/p8-stage-2.webp",
         "./robin-hood/imagens/parte-5/p8-stage-3.webp",
         "./robin-hood/imagens/parte-5/p9-real.webp",
+        "./robin-hood/audio/cancoes/bonus-3-blues-gaita.en.mp3",
         "./robin-hood/audio/cancoes/bonus-3-blues-gaita.mp3",
+        "./robin-hood/audio/cancoes/esperancar-p5.en.mp3",
         "./robin-hood/audio/cancoes/esperancar-p5.mp3",
         "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
         "./robin-hood/parte-5.html",
@@ -903,6 +910,7 @@
         "./robin-hood/imagens/parte-6/p9-antes.webp",
         "./robin-hood/imagens/parte-6/p9-real.webp",
         "./robin-hood/audio/cancoes/quem-divide-p14.mp3",
+        "./robin-hood/audio/cancoes/quem-divide-p15.en.mp3",
         "./robin-hood/audio/cancoes/quem-divide-p15.mp3",
         "./robin-hood/parte-6.html",
         "./robin-hood/traducoes/parte-6.en.js"

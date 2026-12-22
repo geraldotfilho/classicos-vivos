@@ -1819,11 +1819,140 @@
             ];
             let mus = null, musCtrl = null, musAtiva = false, tempoForcado = null, slideImgs = null, obsMus = false;
             let emPrevRefrao = false, retomarEm = null, cancelarEspera = null;
-            const FIM_PRIMEIRO_REFRAO = 23.0;  // "e ninguém fica pra trás!" termina em 23.0s; 1ª estrofe começa em 24.0s
-            const RETOMADA_PRIMEIRA_ESTROFE = 23.2;
+            /* Uma gravação por idioma (2026-12-22): a inglesa, When We Share, It Multiplies, é outra música (o Lyria não
+               repete a mesma), com as estrofes 4 a 6 que faltam na portuguesa. Cada uma traz arquivo, versos, slides,
+               trilha da câmera e os tempos do 1º refrão, que toca entre os parágrafos na leitura.
+               Tempos ingleses em audio/cancoes/quem-divide-p15.en.json. Idioma sem gravação própria usa a portuguesa. */
+            const GRAVACOES = {
+                pt: {
+                    src: './audio/cancoes/quem-divide-p15.mp3',
+                    versos: VERSOS, slides: SLIDES, trilha: TRILHA_MUSICA,
+                    inicioPrevia: 0,
+                    fimPrimeiroRefrao: 23.0,  // "e ninguém fica pra trás!" termina em 23.0s; 1ª estrofe começa em 24.0s
+                    retomada: 23.2,
+                    confete: 128.0
+                },
+                en: {
+                    src: './audio/cancoes/quem-divide-p15.en.mp3',
+                    // Estrofe 7 (127,4–137 s): a gravação a encurtou; só os 2 primeiros versos entram no acompanhamento
+                    versos: [
+                        [19.20, 21.30, 'When we share, it multiplies!'],
+                        [21.30, 23.70, 'When we listen, peace we find!'],
+                        [23.70, 25.80, 'Stamp your feet — the table’s wide,'],
+                        [25.80, 27.90, 'and there’s no one left behind!'],
+                        [27.90, 29.95, 'High above, the king was feasting,'],
+                        [29.95, 32.10, 'gave no bread in all the land;'],
+                        [32.10, 34.22, 'then the Sheriff came for taxes —'],
+                        [34.22, 36.75, 'Thomas jailed at his command!'],
+                        [36.75, 39.70, 'Robin ran to Sherwood Forest,'],
+                        [39.70, 41.85, 'holding Cricket by the hand.'],
+                        [41.85, 44.10, 'Underneath the Great Oak’s shadow,'],
+                        [44.10, 47.10, 'ev’ry branch where we belong;'],
+                        [47.10, 49.40, 'those who came with empty pockets'],
+                        [49.40, 51.65, 'found that friends can make them strong.'],
+                        [51.65, 54.10, 'Giving back — it isn’t stealing!'],
+                        [54.10, 57.00, 'Thomas, free, grinds all day long.'],
+                        [58.15, 60.40, 'When we share, it multiplies!'],
+                        [60.40, 62.65, 'When we listen, peace we find!'],
+                        [62.65, 64.75, 'Stamp your feet — the table’s wide,'],
+                        [64.75, 66.90, 'and there’s no one left behind!'],
+                        [68.80, 71.95, 'To the market came a singer —'],
+                        [71.95, 75.40, 'soon his song went ev’rywhere;'],
+                        [75.40, 77.75, 'so they banned it — but, just tell me,'],
+                        [77.75, 80.05, 'who can lock up all the air?'],
+                        [80.05, 82.12, 'Then a thousand lanterns climbing:'],
+                        [82.12, 84.30, 'all the village, pair by pair!'],
+                        [84.35, 86.45, 'Not a crown, and not a Sheriff:'],
+                        [86.45, 88.50, 'someone came in plain disguise,'],
+                        [88.50, 90.75, 'shared warm bread with those in prison,'],
+                        [90.75, 92.90, 'found true nobles, kind and wise.'],
+                        [92.90, 95.25, 'Down the hood falls — who’s beneath it?'],
+                        [95.25, 97.70, 'It’s the King! What a surprise!'],
+                        [98.00, 100.50, 'From inside, the gate swung open;'],
+                        [100.50, 104.00, '“I was wrong,” the strongest said.'],
+                        [104.00, 106.30, 'All may speak up for themselves now,'],
+                        [106.30, 108.20, 'and the Queen, by law, is led.'],
+                        [108.20, 110.45, 'Knocked it over? Scoop the flour!'],
+                        [110.45, 112.80, 'Cricket’s words stay in my head.'],
+                        [113.55, 115.90, 'Those who have the most pay more,'],
+                        [115.90, 118.30, 'building schools for you and me;'],
+                        [118.30, 121.42, 'idle fields that no one planted'],
+                        [121.42, 123.75, 'now are growing, green and free;'],
+                        [123.75, 125.60, 'ev’ry voice can have its say —'],
+                        [125.60, 127.35, 'no high steps for majesty!'],
+                        [127.35, 129.70, 'Those who served are now the guests,'],
+                        [129.70, 132.20, 'those who ruled bring round the tray!'],
+                        [137.20, 147.30, '♪ (Dance break!) ♪'],
+                        [147.45, 149.70, 'When we share, it multiplies!'],
+                        [149.70, 151.95, 'When we listen, peace we find!'],
+                        [151.95, 154.05, 'Stamp your feet — the table’s wide,'],
+                        [154.05, 156.50, 'and there’s no one left behind!']
+                    ],
+                    slides: [
+                        { ini: 27.9, fim: 32, src: './imagens/parte-1/p1-real.webp', pan: [0.025, -0.01] },
+                        { ini: 32, fim: 36.7, src: './imagens/parte-1/p3-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 36.7, fim: 41.85, src: './imagens/parte-1/p4-real.webp', pan: [0.025, 0.01] },
+                        { ini: 41.85, fim: 47.1, src: './imagens/parte-1/p8-real.webp', pan: [-0.02, -0.01] },
+                        { ini: 47.1, fim: 51.65, src: './imagens/parte-3/p15-real.webp', pan: [0.025, 0] },
+                        { ini: 51.65, fim: 57.3, src: './imagens/parte-1/p10-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 68.6, fim: 75.3, src: './imagens/parte-4/p3-real.webp', pan: [0.025, -0.01] },
+                        { ini: 75.3, fim: 80, src: './imagens/parte-4/p12-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 80, fim: 84.35, src: './imagens/parte-5/p11-real.webp', pan: [0, -0.02] },
+                        { ini: 84.35, fim: 92.85, src: './imagens/parte-6/p3-real.webp', pan: [0.025, 0.01] },
+                        { ini: 92.85, fim: 98, src: './imagens/parte-6/p5-capuz.webp', pan: [-0.02, -0.01] },
+                        { ini: 98, fim: 103.9, src: './imagens/parte-6/p5-real.webp', pan: [-0.025, 0] },
+                        { ini: 103.9, fim: 108.15, src: './imagens/parte-6/p8-real.webp', pan: [0.025, 0] },
+                        { ini: 108.15, fim: 113.4, src: './imagens/parte-6/p9-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 113.4, fim: 118.2, src: './imagens/parte-6/p12-real.webp', pan: [0.025, -0.01] },
+                        { ini: 118.2, fim: 123.7, src: './imagens/parte-6/p10-real.webp', pan: [-0.025, 0.01] },
+                        { ini: 123.7, fim: 127.5, src: './imagens/parte-6/p13-real.webp', pan: [0.02, 0] }
+                    ],
+                    trilha: [
+                        { t: 0, cx: 1120, cy: 460, z: 1.55 },
+                        { t: 18, cx: 1120, cy: 460, z: 1.55 },
+                        { t: 22, cx: 520, cy: 560, z: 1.55 },
+                        { t: 27.9, cx: 2350, cy: 540, z: 1.15 },
+                        { t: 57.3, cx: 2780, cy: 500, z: 1.5 },
+                        { t: 62, cx: 2660, cy: 620, z: 1.3 },
+                        { t: 67.5, cx: 1780, cy: 560, z: 1.6 },
+                        { t: 69, cx: 2350, cy: 512, z: 1.05 },
+                        { t: 127.3, cx: 2350, cy: 512, z: 1.05 },
+                        { t: 131, cx: 1780, cy: 560, z: 1.6 },
+                        { t: 135.5, cx: 1820, cy: 540, z: 1.7 },
+                        { t: 141, cx: 2350, cy: 560, z: 1.2 },
+                        { t: 147, cx: 2660, cy: 580, z: 1.25 },
+                        { t: 152, cx: 1800, cy: 550, z: 1.45 },
+                        { t: 157, cx: 2350, cy: 512, z: 1 },
+                        { t: 170, cx: 2350, cy: 310, z: 1.45 }
+                    ],
+                    inicioPrevia: 14.4,  // a introdução inglesa tem 19 s: na leitura, entra perto do 1º refrão
+                    fimPrimeiroRefrao: 27.8,
+                    retomada: 27.8,
+                    confete: 147.3
+                }
+            };
+            let grav = GRAVACOES.pt;
+            /* Acerta a gravação com o idioma da página; se mudou, a próxima execução usa outro arquivo e outros slides */
+            function escolherGravacao() {
+                const nova = GRAVACOES[idiomaDaPagina()] || GRAVACOES.pt;
+                if (nova === grav) return;
+                grav = nova;
+                slideImgs = null;
+                retomarEm = null;
+                if (mus) { try { mus.pause(); mus.src = grav.src; } catch (e) {} }
+            }
+            if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+                // Troca de idioma com a canção tocando: para, porque a gravação é outra
+                new MutationObserver(() => {
+                    if ((GRAVACOES[idiomaDaPagina()] || GRAVACOES.pt) === grav) return;
+                    if (musAtiva) pararMusica(true);
+                    escolherGravacao();
+                }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+            }
             function garantirMusica() {
+                escolherGravacao();
                 if (!mus && typeof Audio !== 'undefined') {
-                    mus = new Audio('./audio/cancoes/quem-divide-p15.mp3');
+                    mus = new Audio(grav.src);
                     mus.preload = 'auto';
                     mus.onended = () => { retomarEm = null; pararMusica(true); };
                     musCtrl = criarControleVolume(mus);
@@ -1835,8 +1964,9 @@
                 return mus ? (mus.currentTime || 0) : 0;
             }
             function garantirSlides() {
+                escolherGravacao();
                 if (slideImgs || typeof Image === 'undefined') return;
-                slideImgs = SLIDES.map((s) => {
+                slideImgs = grav.slides.map((s) => {
                     const im = new Image();
                     im.decoding = 'async';
                     im.onload = () => { if (palco) palco.desenhar(); };
@@ -1867,7 +1997,7 @@
                     pill.textContent = '';
                     return;
                 }
-                const v = VERSOS.find((x) => t >= x[0] && t < x[1]);
+                const v = grav.versos.find((x) => t >= x[0] && t < x[1]);
                 if (v) {
                     if (pill.textContent !== v[2]) pill.textContent = v[2];
                     pill.classList.add('visivel');
@@ -1939,7 +2069,7 @@
                 musAtiva = true;
                 atualizarBtnMusica(true);
                 definirLegenda(15, '🎶 Quem Divide, Multiplica!');
-                try { mus.currentTime = 0; } catch (e) {}
+                try { mus.currentTime = grav.inicioPrevia; } catch (e) {}
                 musCtrl.definir(0);
                 const playP = mus.play();
                 if (palco) palco.desenhar();
@@ -1951,7 +2081,7 @@
                 // Acompanha até o fim do 1º refrão ("e ninguém fica pra trás!" = 23.0s)
                 await new Promise((res) => {
                     const iv = setInterval(() => {
-                        if (isCancel() || !mus || mus.ended || mus.currentTime >= FIM_PRIMEIRO_REFRAO) {
+                        if (isCancel() || !mus || mus.ended || mus.currentTime >= grav.fimPrimeiroRefrao) {
                             clearInterval(iv);
                             cancelarEspera = null;
                             res();
@@ -1963,7 +2093,7 @@
                 await musCtrl.rampa(0, 0.85);
                 if (isCancel()) return;
                 try { mus.pause(); } catch (e) {}
-                retomarEm = RETOMADA_PRIMEIRA_ESTROFE;
+                retomarEm = grav.retomada;
                 emPrevRefrao = false;
                 musAtiva = false;
                 atualizarBtnMusica(false);
@@ -2033,7 +2163,7 @@
                 caixas: () => {
                     if (musAtiva && !emPrevRefrao) {
                         const tm = tempoMusica();
-                        if (SLIDES.some((s) => tm >= s.ini && tm < s.fim)) return [null, null, null];
+                        if (grav.slides.some((s) => tm >= s.ini && tm < s.fim)) return [null, null, null];
                     }
                     return CAIXAS;
                 },
@@ -2052,7 +2182,7 @@
                     const cw = ctx.canvas.width, ch = ctx.canvas.height;
                     const tm = musAtiva ? tempoMusica() : 0;
                     if (musAtiva) atualizarVerso(tm);
-                    const vUso = musAtiva ? vistaDaCamera(cameraNoTempo(TRILHA_MUSICA, tm), cw, ch) : v;
+                    const vUso = musAtiva ? vistaDaCamera(cameraNoTempo(grav.trilha, tm), cw, ch) : v;
                     desenharPanoVista(ctx, st.panos.pano, vUso, 1);
                     // Sanfoneiro no palco tocando forró (no lugar deixado por Robin, entre o tambor e Cauã)
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.sanfoneiro, t, 3.6), vUso, 955, 616 - Math.abs(Math.sin(t * 3.6)) * 3, 295);
@@ -2065,9 +2195,9 @@
                     const f1y = 965 - Math.abs(Math.sin(t * 5.2)) * 10;
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.forro1, t, 3.6), vUso, f1x, f1y, 345);
                     desenharSprite(ctx, quadroDoCiclo(st.quadros.ciranda, t, 4), vUso, 2470, 985, 580);
-                    const mostrarConfete = !reduzido() && (musAtiva ? tm >= 128.0 : st.marcas.subiu !== undefined);
+                    const mostrarConfete = !reduzido() && (musAtiva ? tm >= grav.confete : st.marcas.subiu !== undefined);
                     if (mostrarConfete) {
-                        const s = vUso.s, ts = musAtiva ? (tm - 128.0) : (st.relogio - st.marcas.subiu);
+                        const s = vUso.s, ts = musAtiva ? (tm - grav.confete) : (st.relogio - st.marcas.subiu);
                         confete.forEach((c) => {
                             const u = ((ts * 0.12 + c.fase) % 1);
                             const x = c.x + Math.sin(ts * 1.7 + c.fase * 20) * 30, y = 80 + u * 700;
@@ -2082,11 +2212,12 @@
                     }
                     if (musAtiva && !emPrevRefrao && slideImgs) {
                         const XF = 0.6;
-                        const idx = SLIDES.findIndex((s) => tm >= s.ini && tm < s.fim);
+                        const slides = grav.slides;
+                        const idx = slides.findIndex((s) => tm >= s.ini && tm < s.fim);
                         if (idx >= 0) {
-                            const cur = SLIDES[idx];
-                            const prev = idx > 0 ? SLIDES[idx - 1] : null;
-                            const next = idx < SLIDES.length - 1 ? SLIDES[idx + 1] : null;
+                            const cur = slides[idx];
+                            const prev = idx > 0 ? slides[idx - 1] : null;
+                            const next = idx < slides.length - 1 ? slides[idx + 1] : null;
                             const consecPrev = !!(prev && Math.abs(prev.fim - cur.ini) < 0.05);
                             const consecNext = !!(next && Math.abs(next.ini - cur.fim) < 0.05);
                             const alfaIn = limitar((tm - cur.ini) / XF, 0, 1);

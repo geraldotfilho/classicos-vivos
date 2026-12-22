@@ -570,7 +570,7 @@
         "🎶 Quem Divide, Multiplica! A Canção da Grande Festa": "🎶 When We Share, It Multiplies! The Song of the Great Feast",
         "🎶 Quem Divide, Multiplica!": "🎶 When We Share, It Multiplies!",
         "💃 Passear pela festa": "💃 Stroll Around the Feast",
-        "🎵 Ouvir e dançar: Quem Divide, Multiplica": "🎵 Listen and Dance: When We Share, It Multiplies (in Portuguese)",
+        "🎵 Ouvir e dançar: Quem Divide, Multiplica": "🎵 Listen and Dance: When We Share, It Multiplies",
         "⏸️ Pausar: Quem Divide, Multiplica": "⏸️ Pause: When We Share, It Multiplies"
     }
 };

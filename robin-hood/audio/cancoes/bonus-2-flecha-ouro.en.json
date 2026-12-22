@@ -1,0 +1,124 @@
+{
+  "titulo": "The Golden Arrow",
+  "idioma": "en",
+  "pagina": "Parte 4, pág. 10",
+  "tomada": 1,
+  "modelo": "lyria-3.5",
+  "data": "2026-12-22T10:04:39.258Z",
+  "custoUsd": 0.08,
+  "duracaoSegundos": 64.1,
+  "arquivo": "robin-hood/audio/cancoes/bonus-2-flecha-ouro.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "recortes": {
+    "bonus-2-censura.en.mp3": {
+      "pagina": "Parte 4, pág. 12",
+      "inicio": 11.7,
+      "fim": 24.7,
+      "fadeOut": "11,2-13,0 s do recorte"
+    }
+  },
+  "versos": [
+    {
+      "ini": 2.0,
+      "fim": 4.2,
+      "texto": "Didn’t ask the king, just took it,"
+    },
+    {
+      "ini": 4.2,
+      "fim": 6.62,
+      "texto": "put a barrier up, so tall;"
+    },
+    {
+      "ini": 6.62,
+      "fim": 8.42,
+      "texto": "but the arrow climbed the clouds,"
+    },
+    {
+      "ini": 8.42,
+      "fim": 10.4,
+      "texto": "dived — and didn’t miss at all!"
+    },
+    {
+      "ini": 11.9,
+      "fim": 13.68,
+      "texto": "Golden Arrow of the king,"
+    },
+    {
+      "ini": 13.68,
+      "fim": 15.6,
+      "texto": "won in the contest, fair and square!"
+    },
+    {
+      "ini": 15.6,
+      "fim": 17.05,
+      "texto": "Oh, Sheriff, you lost — so there!"
+    },
+    {
+      "ini": 17.05,
+      "fim": 18.95,
+      "texto": "Now he shouts: “A thief!” A lie!"
+    },
+    {
+      "ini": 18.95,
+      "fim": 20.55,
+      "texto": "What a fib, it won’t get by!"
+    },
+    {
+      "ini": 20.55,
+      "fim": 22.75,
+      "texto": "And we laugh until we cry!"
+    },
+    {
+      "ini": 31.1,
+      "fim": 33.05,
+      "texto": "Flour came pouring on his hat,"
+    },
+    {
+      "ini": 33.05,
+      "fim": 35.65,
+      "texto": "white as snow on a winter’s day;"
+    },
+    {
+      "ini": 35.65,
+      "fim": 37.6,
+      "texto": "two guards tangled in the ribbon,"
+    },
+    {
+      "ini": 37.6,
+      "fim": 39.6,
+      "texto": "and the champion got away!"
+    },
+    {
+      "ini": 41.0,
+      "fim": 42.84,
+      "texto": "Golden Arrow of the king,"
+    },
+    {
+      "ini": 42.84,
+      "fim": 44.6,
+      "texto": "won in the contest, fair and square!"
+    },
+    {
+      "ini": 44.6,
+      "fim": 46.35,
+      "texto": "Oh, Sheriff, you lost — so there!"
+    },
+    {
+      "ini": 46.35,
+      "fim": 48.1,
+      "texto": "Now he shouts: “A thief!” A lie!"
+    },
+    {
+      "ini": 48.1,
+      "fim": 49.65,
+      "texto": "What a fib, it won’t get by!"
+    },
+    {
+      "ini": 49.65,
+      "fim": 51.85,
+      "texto": "And we laugh until we cry!"
+    }
+  ],
+  "prompt": "Fast, bouncy, mischievous medieval folk polka for children, lively comic village fair dance, market-square puppet-theatre mischief, upbeat playful storytelling, energetic and bright, in G major, 2/4 bouncing time, 136 BPM, about 65 seconds total.\nVocal style: Warm young adult male tenor with a smile, clear British English diction, friendly storyteller phrasing, clean smooth acoustic vocal, bright natural timbre. Sing the English lyrics exactly as written, with clear syllable articulation for children.\nInstrumentation: Brisk percussive acoustic lute, lively tambourine and playful wooden flute in the verses, adding bouncy folk fiddle, fast off-beat handclaps and a small laughing village fair chorus in the choruses.\n\nLyrics:\n\n[0:00 - 0:04] [Intro] (fast, bouncy strummed acoustic lute, lively tambourine and playful wooden flute)\n\n[0:04 - 0:15] [Verse 1] (Warm male tenor with brisk lute, tambourine and short playful flute fills)\nDidn't ask the king, just took it,\nput a barrier up, so tall;\nbut the arrow climbed the clouds,\ndived and didn't miss at all!\n\n[0:15 - 0:31] [Chorus 1] (Warm male tenor joined by bouncy fiddle, fast handclaps and a small laughing village chorus)\nGolden Arrow of the king,\nwon in the contest, fair and square!\nOh, Sheriff, you lost, so there!\nNow he shouts: \"A thief!\" A lie!\nWhat a fib, it won't get by!\nAnd we laugh until we cry!\n\n[0:31 - 0:33] [Interlude] (clean 2-second solo acoustic lute and wooden flute turnaround, bright instrumental cadence)\n\n[0:33 - 0:44] [Verse 2] (Warm male tenor with brisk lute, tambourine and playful flute)\nFlour came pouring on his hat,\nwhite as snow on a winter's day;\ntwo guards tangled in the ribbon,\nand the champion got away!\n\n[0:44 - 1:00] [Chorus 2] (Warm male tenor joined by bouncy fiddle, fast handclaps and a small laughing village chorus)\nGolden Arrow of the king,\nwon in the contest, fair and square!\nOh, Sheriff, you lost, so there!\nNow he shouts: \"A thief!\" A lie!\nWhat a fib, it won't get by!\nAnd we laugh until we cry!\n\n[1:00 - 1:04] [Outro] (playful flute and fiddle flourish resolving cleanly on a G major chord and final tambourine tap)",
+  "outputText": "[[A0]]\n[[B1]]\n[4.0:] Didn't ask the king, just took it,\n[4.0:] Put a barrier up, so tall;\n[4.0:] But the arrow climbed the clouds,\n[4.0:] Dived and didn't miss at all!\n[[C2]]\n[15.0:] Golden Arrow of the king,\n[15.0:] Won in the contest, fair and square!\n[15.0:] Oh, Sheriff, you lost, so there!\n[15.0:] Now he shouts: 'A thief!' A lie!\n[15.0:] What a fib, it won't get by!\n[15.0:] And we laugh until we cry!\n[[D3]]\n[[B4]]\n[33.0:] Flour came pouring on his hat,\n[33.0:] White as snow on a winter's day;\n[33.0:] Two guards tangled in the ribbon,\n[33.0:] And the champion got away!\n[[C5]]\n[44.0:] Golden Arrow of the king,\n[44.0:] Won in the contest, fair and square!\n[44.0:] Oh, Sheriff, you lost, so there!\n[44.0:] Now he shouts: 'A thief!' A lie!\n[44.0:] What a fib, it won't get by!\n[44.0:] And we laugh until we cry!\n[[E6]]"
+}

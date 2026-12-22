@@ -1,0 +1,96 @@
+{
+  "titulo": "The Harmonica Blues",
+  "idioma": "en",
+  "pagina": "Parte 5, pág. 7",
+  "tomada": 1,
+  "modelo": "lyria-3.5",
+  "data": "2026-12-22T10:04:37.428Z",
+  "custoUsd": 0.08,
+  "duracaoSegundos": 65.25,
+  "arquivo": "robin-hood/audio/cancoes/bonus-3-blues-gaita.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "versos": [
+    {
+      "ini": 9.55,
+      "fim": 12.05,
+      "texto": "Sun came in the window, bright,"
+    },
+    {
+      "ini": 12.05,
+      "fim": 14.5,
+      "texto": "filled our little cell with light!"
+    },
+    {
+      "ini": 14.5,
+      "fim": 16.85,
+      "texto": "Mr Juca, basket man,"
+    },
+    {
+      "ini": 16.85,
+      "fim": 19.25,
+      "texto": "play harmonica with our band!"
+    },
+    {
+      "ini": 19.25,
+      "fim": 21.6,
+      "texto": "Play, harmonica, high and low,"
+    },
+    {
+      "ini": 21.6,
+      "fim": 24.05,
+      "texto": "so the fear will never grow!"
+    },
+    {
+      "ini": 24.05,
+      "fim": 26.35,
+      "texto": "Clap your hands and don’t you stop:"
+    },
+    {
+      "ini": 26.35,
+      "fim": 29.2,
+      "texto": "justice will come out on top!"
+    },
+    {
+      "ini": 38.4,
+      "fim": 40.85,
+      "texto": "Green cloth tied on every stall,"
+    },
+    {
+      "ini": 40.85,
+      "fim": 43.0,
+      "texto": "even the cow’s tail — best of all!"
+    },
+    {
+      "ini": 43.0,
+      "fim": 45.6,
+      "texto": "And the band smiled, everyone:"
+    },
+    {
+      "ini": 45.6,
+      "fim": 48.05,
+      "texto": "Marian did it — job well done!"
+    },
+    {
+      "ini": 48.05,
+      "fim": 50.4,
+      "texto": "Play, harmonica, high and low,"
+    },
+    {
+      "ini": 50.4,
+      "fim": 52.85,
+      "texto": "so the fear will never grow!"
+    },
+    {
+      "ini": 52.85,
+      "fim": 55.15,
+      "texto": "Clap your hands and don’t you stop:"
+    },
+    {
+      "ini": 55.15,
+      "fim": 58.2,
+      "texto": "justice will come out on top!"
+    }
+  ],
+  "prompt": "Cheerful acoustic children's blues, joyful, warm and playful, improvised by friends in a sunny stone room, E major, 4/4 shuffle with swung eighths, 100 BPM, about 65 seconds long. All-acoustic: diatonic harmonica with simple bends, small parlour acoustic guitar playing a gentle shuffle, finger snaps and natural handclaps.\nVocal style: Warm, expressive, smiling young adult male tenor, clear British English diction, light bluesy playful phrasing. Sing the English lyrics exactly as written, one line per bar, with clear syllable articulation for children.\n\nLyrics:\n\n[0:00 - 0:10] [Intro] (finger snaps, small acoustic guitar shuffle and warm expressive solo harmonica opening)\n\n[0:10 - 0:20] [Verse 1] (solo male voice, harmonica answering between lines)\nSun came in the window, bright,\nfilled our little cell with light!\nMister Juca, basket man,\nplay harmonica with our band!\n\n[0:20 - 0:30] [Chorus] (small warm group of adults and children joining in unison with handclaps on 2 and 4)\nPlay, harmonica, high and low,\nso the fear will never grow!\nClap your hands and don't you stop:\njustice will come out on top!\n\n[0:30 - 0:39] [Interlude] (spirited solo harmonica over guitar shuffle and handclaps)\n\n[0:39 - 0:49] [Verse 2] (smiling solo male voice, playful harmonica answering)\nGreen cloth tied on every stall,\neven the cow's tail, best of all!\nAnd the band smiled, everyone:\nMarian did it, job well done!\n\n[0:49 - 0:59] [Chorus] (joyful unison voices, handclaps and soaring harmonica)\nPlay, harmonica, high and low,\nso the fear will never grow!\nClap your hands and don't you stop:\njustice will come out on top!\n\n[0:59 - 1:04] [Outro] (short cheerful harmonica ending and one last handclap)",
+  "outputText": "[[A0]]\n[[B1]]\n[9.6:] Sun came in the window, bright,\n[12.0:] Filled our little cell with light!\n[14.4:] Mister Juca, basket man,\n[16.8:] Play harmonica with our band!\n[[C2]]\n[19.2:] Play, harmonica, high and low,\n[21.6:] So the fear will never grow!\n[24.0:] Clap your hands and don't you stop:\n[26.4:] Justice will come out on top!\n[[D3]]\n[[B4]]\n[38.4:] Green cloth tied on every stall,\n[40.8:] Even the cow's tail, best of all!\n[43.2:] And the band smiled, everyone:\n[45.6:] Marian did it, job well done!\n[[C5]]\n[48.0:] Play, harmonica, high and low,\n[50.4:] So the fear will never grow!\n[52.8:] Clap your hands and don't you stop:\n[55.2:] Justice will come out on top!\n[[E6]]"
+}

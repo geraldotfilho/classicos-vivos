@@ -253,3 +253,9 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-17T12:28,"--livro robin-hood --voz palavras --idioma en --parte 1 --sem-qa --agrupar 1 --lote --autorizado",35,3086,0,0.0140
 2026-12-17T12:31,"--livro robin-hood --voz falas --idioma en --parte 1 --sem-qa --agrupar 1 --lote --autorizado",16,1671,0,0.0076
 2026-12-17T12:34,"--livro robin-hood --voz narracao --idioma en --amostra --sem-qa --autorizado",1,155,0,0.0007
+2026-12-22T10:04,"lyria lyria-3-clip-preview --prefixo en-rainha --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 53, a Rainha a capela) --autorizado",1,0,0,0.0400
+2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-bando-verde --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 45, The Green Band Song) --autorizado",1,0,0,0.0800
+2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-blues-gaita --tomadas 1 --inicio 1 (Robin Hood en, P5 Cap. 66, The Harmonica Blues) --autorizado",1,0,0,0.0800
+2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-flecha-ouro --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 52, The Golden Arrow) --autorizado",1,0,0,0.0800
+2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-quem-divide --tomadas 1 --inicio 1 (Robin Hood en, P6 Cap. 86, When We Share, It Multiplies) --autorizado",1,0,0,0.0800
+2026-12-22T10:04,"lyria lyria-3.5 --prefixo en-esperancar --tomadas 1 --inicio 1 (Robin Hood en, P4 Cap. 59 + P5 Cap. 71, Hope Is a Doing Word) --autorizado",1,0,0,0.0800

@@ -1,0 +1,272 @@
+{
+  "titulo": "When We Share, It Multiplies",
+  "idioma": "en",
+  "pagina": "Parte 6, pág. 15",
+  "tomada": 1,
+  "modelo": "lyria-3.5",
+  "data": "2026-12-22T10:04:45.806Z",
+  "custoUsd": 0.08,
+  "duracaoSegundos": 171.73,
+  "arquivo": "robin-hood/audio/cancoes/quem-divide-p15.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "observacao": "7 estrofes e 4 refrões pedidos; vieram 3 refrões. A estrofe 7 (127,4-137 s) dura cerca de 4 versos em vez de 6: parece encurtada.",
+  "versos": [
+    {
+      "ini": 19.2,
+      "fim": 21.3,
+      "texto": "When we share, it multiplies!"
+    },
+    {
+      "ini": 21.3,
+      "fim": 23.7,
+      "texto": "When we listen, peace we find!"
+    },
+    {
+      "ini": 23.7,
+      "fim": 25.8,
+      "texto": "Stamp your feet — the table’s wide,"
+    },
+    {
+      "ini": 25.8,
+      "fim": 27.9,
+      "texto": "and there’s no one left behind!"
+    },
+    {
+      "ini": 27.9,
+      "fim": 29.95,
+      "texto": "High above, the king was feasting,"
+    },
+    {
+      "ini": 29.95,
+      "fim": 32.1,
+      "texto": "gave no bread in all the land;"
+    },
+    {
+      "ini": 32.1,
+      "fim": 34.22,
+      "texto": "then the Sheriff came for taxes —"
+    },
+    {
+      "ini": 34.22,
+      "fim": 36.75,
+      "texto": "Thomas jailed at his command!"
+    },
+    {
+      "ini": 36.75,
+      "fim": 39.7,
+      "texto": "Robin ran to Sherwood Forest,"
+    },
+    {
+      "ini": 39.7,
+      "fim": 41.85,
+      "texto": "holding Cricket by the hand."
+    },
+    {
+      "ini": 41.85,
+      "fim": 44.1,
+      "texto": "Underneath the Great Oak’s shadow,"
+    },
+    {
+      "ini": 44.1,
+      "fim": 47.1,
+      "texto": "ev’ry branch where we belong;"
+    },
+    {
+      "ini": 47.1,
+      "fim": 49.4,
+      "texto": "those who came with empty pockets"
+    },
+    {
+      "ini": 49.4,
+      "fim": 51.65,
+      "texto": "found that friends can make them strong."
+    },
+    {
+      "ini": 51.65,
+      "fim": 54.1,
+      "texto": "Giving back — it isn’t stealing!"
+    },
+    {
+      "ini": 54.1,
+      "fim": 57.0,
+      "texto": "Thomas, free, grinds all day long."
+    },
+    {
+      "ini": 58.15,
+      "fim": 60.4,
+      "texto": "When we share, it multiplies!"
+    },
+    {
+      "ini": 60.4,
+      "fim": 62.65,
+      "texto": "When we listen, peace we find!"
+    },
+    {
+      "ini": 62.65,
+      "fim": 64.75,
+      "texto": "Stamp your feet — the table’s wide,"
+    },
+    {
+      "ini": 64.75,
+      "fim": 66.9,
+      "texto": "and there’s no one left behind!"
+    },
+    {
+      "ini": 68.8,
+      "fim": 71.95,
+      "texto": "To the market came a singer —"
+    },
+    {
+      "ini": 71.95,
+      "fim": 75.4,
+      "texto": "soon his song went ev’rywhere;"
+    },
+    {
+      "ini": 75.4,
+      "fim": 77.75,
+      "texto": "so they banned it — but, just tell me,"
+    },
+    {
+      "ini": 77.75,
+      "fim": 80.05,
+      "texto": "who can lock up all the air?"
+    },
+    {
+      "ini": 80.05,
+      "fim": 82.12,
+      "texto": "Then a thousand lanterns climbing:"
+    },
+    {
+      "ini": 82.12,
+      "fim": 84.3,
+      "texto": "all the village, pair by pair!"
+    },
+    {
+      "ini": 84.35,
+      "fim": 86.45,
+      "texto": "Not a crown, and not a Sheriff:"
+    },
+    {
+      "ini": 86.45,
+      "fim": 88.5,
+      "texto": "someone came in plain disguise,"
+    },
+    {
+      "ini": 88.5,
+      "fim": 90.75,
+      "texto": "shared warm bread with those in prison,"
+    },
+    {
+      "ini": 90.75,
+      "fim": 92.9,
+      "texto": "found true nobles, kind and wise."
+    },
+    {
+      "ini": 92.9,
+      "fim": 95.25,
+      "texto": "Down the hood falls — who’s beneath it?"
+    },
+    {
+      "ini": 95.25,
+      "fim": 97.7,
+      "texto": "It’s the King! What a surprise!"
+    },
+    {
+      "ini": 98.0,
+      "fim": 100.5,
+      "texto": "From inside, the gate swung open;"
+    },
+    {
+      "ini": 100.5,
+      "fim": 104.0,
+      "texto": "“I was wrong,” the strongest said."
+    },
+    {
+      "ini": 104.0,
+      "fim": 106.3,
+      "texto": "All may speak up for themselves now,"
+    },
+    {
+      "ini": 106.3,
+      "fim": 108.2,
+      "texto": "and the Queen, by law, is led."
+    },
+    {
+      "ini": 108.2,
+      "fim": 110.45,
+      "texto": "Knocked it over? Scoop the flour!"
+    },
+    {
+      "ini": 110.45,
+      "fim": 112.8,
+      "texto": "Cricket’s words stay in my head."
+    },
+    {
+      "ini": 113.55,
+      "fim": 115.9,
+      "texto": "Those who have the most pay more,"
+    },
+    {
+      "ini": 115.9,
+      "fim": 118.3,
+      "texto": "building schools for you and me;"
+    },
+    {
+      "ini": 118.3,
+      "fim": 121.42,
+      "texto": "idle fields that no one planted"
+    },
+    {
+      "ini": 121.42,
+      "fim": 123.75,
+      "texto": "now are growing, green and free;"
+    },
+    {
+      "ini": 123.75,
+      "fim": 125.6,
+      "texto": "ev’ry voice can have its say —"
+    },
+    {
+      "ini": 125.6,
+      "fim": 127.35,
+      "texto": "no high steps for majesty!"
+    },
+    {
+      "ini": 127.35,
+      "fim": 129.7,
+      "texto": "Those who served are now the guests,"
+    },
+    {
+      "ini": 129.7,
+      "fim": 132.2,
+      "texto": "those who ruled bring round the tray!"
+    },
+    {
+      "ini": 137.2,
+      "fim": 147.3,
+      "texto": "♪ (Dance break!) ♪"
+    },
+    {
+      "ini": 147.45,
+      "fim": 149.7,
+      "texto": "When we share, it multiplies!"
+    },
+    {
+      "ini": 149.7,
+      "fim": 151.95,
+      "texto": "When we listen, peace we find!"
+    },
+    {
+      "ini": 151.95,
+      "fim": 154.05,
+      "texto": "Stamp your feet — the table’s wide,"
+    },
+    {
+      "ini": 154.05,
+      "fim": 156.5,
+      "texto": "and there’s no one left behind!"
+    }
+  ],
+  "prompt": "Festive Northeastern Brazilian street-party anthem, joyful sing-along, A major, 2/4, about 2 minutes 50 seconds. Story verses in a swinging coco and baião groove around 112 BPM with zabumba, crisp triangle, lively accordion, acoustic lute and harmonica; every chorus bursts into bright frevo around 132 BPM with light brass, fiddle, fast pandeiro, handclaps and foot stamps. Warm smiling young adult male tenor storyteller with clear British English diction, happy village and children choir on the choruses, short intro. Sing the English lyrics word for word, exactly as written.\n\nLyrics:\n\n[Intro] (short instrumental intro)\n\n[Chorus]\nWhen we share, it multiplies!\nWhen we listen, peace we find!\nStamp your feet, the table's wide,\nand there's no one left behind!\n\n[Verse 1]\nHigh above, the king was feasting,\ngave no bread in all the land;\nthen the Sheriff came for taxes,\nThomas jailed at his command!\nRobin ran to Sherwood Forest,\nholding Cricket by the hand.\n\n[Verse 2]\nUnderneath the Great Oak's shadow,\nevery branch where we belong;\nthose who came with empty pockets\nfound that friends can make them strong.\nGiving back, it isn't stealing!\nThomas, free, grinds all day long.\n\n[Chorus]\nWhen we share, it multiplies!\nWhen we listen, peace we find!\nStamp your feet, the table's wide,\nand there's no one left behind!\n\n[Verse 3]\nTo the market came a singer,\nsoon his song went everywhere;\nso they banned it, but, just tell me,\nwho can lock up all the air?\nThen a thousand lanterns climbing:\nall the village, pair by pair!\n\n[Verse 4]\nNot a crown, and not a Sheriff:\nsomeone came in plain disguise,\nshared warm bread with those in prison,\nfound true nobles, kind and wise.\nDown the hood falls, who's beneath it?\nIt's the King! What a surprise!\n\n[Verse 5]\nFrom inside, the gate swung open;\n\"I was wrong,\" the strongest said.\nAll may speak up for themselves now,\nand the Queen, by law, is led.\nKnocked it over? Scoop the flour!\nCricket's words stay in my head.\n\n[Chorus]\nWhen we share, it multiplies!\nWhen we listen, peace we find!\nStamp your feet, the table's wide,\nand there's no one left behind!\n\n[Verse 6]\nThose who have the most pay more,\nbuilding schools for you and me;\nidle fields that no one planted\nnow are growing, green and free;\nevery voice can have its say,\nno high steps for majesty!\n\n[Verse 7]\nThose who served are now the guests,\nthose who ruled bring round the tray!\nWith a brush, the Sheriff's scrubbing,\npulls a face: \"Just look away!\"\nAnd the Queen is in the middle\nof the dancing ring, hooray!\n\n[Final Chorus] (faster, everyone singing, ending on a bright held chord with cheers)\nWhen we share, it multiplies!\nWhen we listen, peace we find!\nStamp your feet, the table's wide,\nand there's no one left behind!",
+  "outputText": "[[A0]]\n[[B1]]\n[:] When we share, it multiplies!\n[:] When we listen, peace we find!\n[:] Stamp your feet, the table's wide,\n[:] And there's no one left behind!\n[[C2]]\n[:] High above, the king was feasting,\n[:] Gave no bread in all the land;\n[:] Then the Sheriff came for taxes,\n[:] Thomas jailed at his command!\n[:] Robin ran to Sherwood Forest,\n[:] Holding Cricket by the hand.\n[:] Underneath the Great Oak's shadow,\n[:] Every branch where we belong;\n[:] Those who came with empty pockets\n[:] Found that friends can make them strong.\n[:] Giving back, it isn't stealing!\n[:] Thomas, free, grinds all day long.\n[[B3]]\n[:] When we share, it multiplies!\n[:] When we listen, peace we find!\n[:] Stamp your feet, the table's wide,\n[:] And there's no one left behind!\n[[C4]]\n[:] To the market came a singer,\n[:] Soon his song went everywhere;\n[:] So they banned it, but, just tell me,\n[:] Who can lock up all the air?\n[:] Then a thousand lanterns climbing:\n[:] All the village, pair by pair!\n[:] Not a crown, and not a Sheriff:\n[:] Someone came in plain disguise,\n[:] Shared warm bread with those in prison,\n[:] Found true nobles, kind and wise.\n[:] Down the hood falls, who's beneath it?\n[:] It's the King! What a surprise!\n[:] From inside, the gate swung open;\n[:] \"I was wrong,\" the strongest said.\n[:] All may speak up for themselves now,\n[:] And the Queen, by law, is led.\n[:] Knocked it over? Scoop the flour!\n[:] Cricket's words stay in my head.\n[[C5]]\n[:] Those who have the most pay more,\n[:] Building schools for you and me;\n[:] Idle fields that no one planted\n[:] Now are growing, green and free;\n[:] Every voice can have its say,\n[:] No high steps for majesty!\n[:] Those who served are now the guests,\n[:] Those who ruled bring round the tray!\n[:] With a brush, the Sheriff's scrubbing,\n[:] Pulls a face: \"Just look away!\"\n[:] And the Queen is in the middle\n[:] Of the dancing ring, hooray!\n[[B6]]\n[:] When we share, it multiplies!\n[:] When we listen, peace we find!\n[:] Stamp your feet, the table's wide,\n[:] And there's no one left behind!"
+}

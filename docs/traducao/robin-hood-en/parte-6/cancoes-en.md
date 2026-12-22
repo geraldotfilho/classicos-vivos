@@ -1,6 +1,6 @@
 # Parte 6 — canção em inglês (`@letrista-en`, 2026-12-22)
 
-Proposta para o humano aprovar (o coordenador passa para um Claude Doc). **Nada foi gerado**: Lyria e narração só depois do sim à letra e ao gasto.
+**Letras aprovadas pelo humano e gravadas em 2026-12-22**, uma tomada de cada pela API (situação e arquivos em [`../CANCOES.md`](../CANCOES.md)). O texto abaixo é a proposta original; onde diz "nada gerado" ou "pendente", já foi feito.
 
 A Parte 6 tem uma só canção, o hino final *Quem Divide, Multiplica*: Parte 1 instrumental na pág. 14 (Cap. 85) e Parte 2 com voz na pág. 15 (Cap. 86). Base: letra, métrica, forma e arranjo aprovados no caderno da Parte 6, §1.2 e §1.4; ficha portuguesa em `docs/narracao/ficha-musical-quem-divide-multiplica.md`; lições do Lyria em `docs/estudos/LYRIA-CANCOES.md` §10.
 

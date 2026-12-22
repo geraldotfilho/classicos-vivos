@@ -532,8 +532,62 @@
         const IDIOMAS_CANCAO = {
             en: {
                 ui: { pausar: 'Pause the Song' },
-                7: { rotulo: 'Listen to the Harmonica Blues (in Portuguese)' },
-                12: { rotulo: 'Listen to the Hope Song (in Portuguese)' }
+                7: {
+                    rotulo: 'Listen to the Harmonica Blues',
+                    src: './audio/cancoes/bonus-3-blues-gaita.en.mp3',
+                    versos: [
+                        { ini: 9.55, fim: 12.05, texto: 'Sun came in the window, bright,' },
+                        { ini: 12.05, fim: 14.50, texto: 'filled our little cell with light!' },
+                        { ini: 14.50, fim: 16.85, texto: 'Mr Juca, basket man,' },
+                        { ini: 16.85, fim: 19.25, texto: 'play harmonica with our band!' },
+                        { ini: 19.25, fim: 21.60, texto: 'Play, harmonica, high and low,' },
+                        { ini: 21.60, fim: 24.05, texto: 'so the fear will never grow!' },
+                        { ini: 24.05, fim: 26.35, texto: 'Clap your hands and don’t you stop:' },
+                        { ini: 26.35, fim: 29.20, texto: 'justice will come out on top!' },
+                        { ini: 38.40, fim: 40.85, texto: 'Green cloth tied on every stall,' },
+                        { ini: 40.85, fim: 43.00, texto: 'even the cow’s tail — best of all!' },
+                        { ini: 43.00, fim: 45.60, texto: 'And the band smiled, everyone:' },
+                        { ini: 45.60, fim: 48.05, texto: 'Marian did it — job well done!' },
+                        { ini: 48.05, fim: 50.40, texto: 'Play, harmonica, high and low,' },
+                        { ini: 50.40, fim: 52.85, texto: 'so the fear will never grow!' },
+                        { ini: 52.85, fim: 55.15, texto: 'Clap your hands and don’t you stop:' },
+                        { ini: 55.15, fim: 58.20, texto: 'justice will come out on top!' }
+                    ]
+                },
+                12: {
+                    rotulo: 'Listen to the Hope Song',
+                    src: './audio/cancoes/esperancar-p5.en.mp3',
+                    // O palco (desenharP12) anda nos tempos da gravação portuguesa: pares [tempo inglês, tempo português]
+                    mapaPalco: [[0, 0], [5.10, 1.46], [14.70, 10.90], [24.90, 19.76], [43.05, 38.00], [44.05, 38.28], [53.80, 48.00], [71.85, 68.64], [73.35, 74.80]],
+                    versos: [
+                        { ini: 5.10, fim: 7.45, texto: 'Out come people, not afraid,' },
+                        { ini: 7.45, fim: 9.70, texto: 'every village, every door;' },
+                        { ini: 9.70, fim: 12.15, texto: 'truth goes marching at the front,' },
+                        { ini: 12.15, fim: 14.60, texto: 'and our road fills more and more!' },
+                        { ini: 14.70, fim: 16.85, texto: 'Up beside the palace walls,' },
+                        { ini: 16.85, fim: 19.35, texto: 'that big gate will have to swing:' },
+                        { ini: 19.35, fim: 21.75, texto: 'when the people sing together,' },
+                        { ini: 21.75, fim: 24.15, texto: 'even the king will hear us sing!' },
+                        { ini: 24.90, fim: 26.93, texto: 'Hope, hope, it’s a doing word,' },
+                        { ini: 26.93, fim: 29.05, texto: 'it isn’t sit-and-wait:' },
+                        { ini: 29.05, fim: 31.43, texto: 'it’s standing up, it’s holding hands,' },
+                        { ini: 31.43, fim: 33.90, texto: 'it’s planting seeds and marching straight!' },
+                        { ini: 33.90, fim: 36.27, texto: 'Alone, I’m just a drop of rain,' },
+                        { ini: 36.27, fim: 38.75, texto: 'together, we’re the sea!' },
+                        { ini: 38.75, fim: 43.05, texto: 'Hope, hope — come and hope with me!' },
+                        { ini: 44.05, fim: 46.45, texto: 'All with fairness in their hearts' },
+                        { ini: 46.45, fim: 48.75, texto: 'march together, full of cheer;' },
+                        { ini: 48.75, fim: 51.05, texto: 'and the sun shines on us all —' },
+                        { ini: 51.05, fim: 53.55, texto: 'soon a brand-new day is here!' },
+                        { ini: 53.80, fim: 55.83, texto: 'Hope, hope, it’s a doing word,' },
+                        { ini: 55.83, fim: 57.95, texto: 'it isn’t sit-and-wait:' },
+                        { ini: 57.95, fim: 60.33, texto: 'it’s standing up, it’s holding hands,' },
+                        { ini: 60.33, fim: 62.80, texto: 'it’s planting seeds and marching straight!' },
+                        { ini: 62.80, fim: 65.17, texto: 'Alone, I’m just a drop of rain,' },
+                        { ini: 65.17, fim: 67.65, texto: 'together, we’re the sea!' },
+                        { ini: 67.65, fim: 71.85, texto: 'Hope, hope — come and hope with me!' }
+                    ]
+                }
             }
         };
 
@@ -553,8 +607,19 @@
             return {
                 ...base,
                 rotulo: doIdioma.rotulo || base.rotulo,
-                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos } : {})
+                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, mapaPalco: doIdioma.mapaPalco } : {})
             };
+        }
+
+        /* Tempo da faixa → tempo do palco da pág. 12 (interpolação linear entre os pares de `mapaPalco`) */
+        function tempoDoPalco(cfg, t) {
+            const m = cfg && cfg.mapaPalco;
+            if (!m) return t;
+            const i = m.findIndex((p) => t < p[0]);
+            if (i < 0) return m[m.length - 1][1];
+            if (i === 0) return m[0][1];
+            const a = m[i - 1], b = m[i];
+            return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]);
         }
 
         function rotuloPausar() {
@@ -855,7 +920,7 @@
             }
             if (cfg.hino) {
                 if (!pagina12Visivel()) return;
-                desenharP12(t);
+                desenharP12(tempoDoPalco(cfg, t));
             }
             quadroRaf = requestAnimationFrame(atualizarSincronia);
         }
@@ -974,6 +1039,8 @@
         if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
             // O motor troca o idioma sem recarregar (muda <html lang>): os botões das canções acompanham
             new MutationObserver(() => {
+                // Outro idioma, outra gravação: a que estava tocando para
+                if (paginaAtiva !== null && cancao(paginaAtiva).src !== srcAtivo) parar(true);
                 Object.keys(CANCOES).forEach(p => {
                     const pg = Number(p);
                     atualizarUI(pg, paginaAtiva === pg && Boolean(audio) && !audio.paused);

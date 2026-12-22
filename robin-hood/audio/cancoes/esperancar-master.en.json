@@ -1,0 +1,308 @@
+{
+  "titulo": "Hope Is a Doing Word (master)",
+  "idioma": "en",
+  "pagina": "Parte 4, pág. 17 e Parte 5, pág. 12",
+  "tomada": 1,
+  "modelo": "lyria-3.5",
+  "data": "2026-12-22T10:04:49.376Z",
+  "custoUsd": 0.08,
+  "duracaoSegundos": 162.66,
+  "arquivo": "robin-hood/audio/cancoes/esperancar-master.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "recortes": {
+    "esperancar-p4.en.mp3": {
+      "inicio": 0,
+      "fim": 86.4,
+      "fadeOut": "85,4-86,4 s"
+    },
+    "esperancar-p5.en.mp3": {
+      "inicio": 87.15,
+      "fim": 160.45,
+      "nota": "começa nas batidas de tambor"
+    }
+  },
+  "versos": [
+    {
+      "ini": 0.3,
+      "fim": 2.85,
+      "texto": "When the night is long and still"
+    },
+    {
+      "ini": 2.85,
+      "fim": 5.75,
+      "texto": "and the village makes no sound,"
+    },
+    {
+      "ini": 5.75,
+      "fim": 8.45,
+      "texto": "softly, softly runs the river,"
+    },
+    {
+      "ini": 8.45,
+      "fim": 11.3,
+      "texto": "gently soaking all the ground."
+    },
+    {
+      "ini": 12.35,
+      "fim": 14.8,
+      "texto": "In that earth, in no great hurry,"
+    },
+    {
+      "ini": 14.8,
+      "fim": 17.3,
+      "texto": "one small seed sleeps out of sight;"
+    },
+    {
+      "ini": 17.3,
+      "fim": 19.7,
+      "texto": "with a strength that wakes inside it,"
+    },
+    {
+      "ini": 19.7,
+      "fim": 22.8,
+      "texto": "sprouting through hard ground to light!"
+    },
+    {
+      "ini": 22.85,
+      "fim": 24.88,
+      "texto": "Hope, hope, it’s a doing word,"
+    },
+    {
+      "ini": 24.88,
+      "fim": 27.0,
+      "texto": "it isn’t sit-and-wait:"
+    },
+    {
+      "ini": 27.0,
+      "fim": 29.38,
+      "texto": "it’s standing up, it’s holding hands,"
+    },
+    {
+      "ini": 29.38,
+      "fim": 31.85,
+      "texto": "it’s planting seeds and marching straight!"
+    },
+    {
+      "ini": 31.85,
+      "fim": 34.22,
+      "texto": "Alone, I’m just a drop of rain,"
+    },
+    {
+      "ini": 34.22,
+      "fim": 36.7,
+      "texto": "together, we’re the sea!"
+    },
+    {
+      "ini": 36.7,
+      "fim": 40.4,
+      "texto": "Hope, hope — come and hope with me!"
+    },
+    {
+      "ini": 44.8,
+      "fim": 46.95,
+      "texto": "One is singing at the market,"
+    },
+    {
+      "ini": 46.95,
+      "fim": 49.6,
+      "texto": "one sings at the mill, on a stone:"
+    },
+    {
+      "ini": 49.6,
+      "fim": 51.75,
+      "texto": "if you sing among the people,"
+    },
+    {
+      "ini": 51.75,
+      "fim": 54.1,
+      "texto": "you will never sing alone."
+    },
+    {
+      "ini": 54.2,
+      "fim": 56.9,
+      "texto": "They can shut the window tight,"
+    },
+    {
+      "ini": 56.9,
+      "fim": 59.4,
+      "texto": "bolt the gate the whole night long,"
+    },
+    {
+      "ini": 59.4,
+      "fim": 61.6,
+      "texto": "but there are no bars or walls"
+    },
+    {
+      "ini": 61.6,
+      "fim": 64.0,
+      "texto": "that can ever hold a song."
+    },
+    {
+      "ini": 65.55,
+      "fim": 67.58,
+      "texto": "Hope, hope, it’s a doing word,"
+    },
+    {
+      "ini": 67.58,
+      "fim": 69.7,
+      "texto": "it isn’t sit-and-wait:"
+    },
+    {
+      "ini": 69.7,
+      "fim": 72.08,
+      "texto": "it’s standing up, it’s holding hands,"
+    },
+    {
+      "ini": 72.08,
+      "fim": 74.55,
+      "texto": "it’s planting seeds and marching straight!"
+    },
+    {
+      "ini": 74.55,
+      "fim": 76.92,
+      "texto": "Alone, I’m just a drop of rain,"
+    },
+    {
+      "ini": 76.92,
+      "fim": 79.4,
+      "texto": "together, we’re the sea!"
+    },
+    {
+      "ini": 79.4,
+      "fim": 83.2,
+      "texto": "Hope, hope — come and hope with me!"
+    },
+    {
+      "ini": 92.25,
+      "fim": 94.6,
+      "texto": "Out come people, not afraid,"
+    },
+    {
+      "ini": 94.6,
+      "fim": 96.85,
+      "texto": "every village, every door;"
+    },
+    {
+      "ini": 96.85,
+      "fim": 99.3,
+      "texto": "truth goes marching at the front,"
+    },
+    {
+      "ini": 99.3,
+      "fim": 101.75,
+      "texto": "and our road fills more and more!"
+    },
+    {
+      "ini": 101.85,
+      "fim": 104.0,
+      "texto": "Up beside the palace walls,"
+    },
+    {
+      "ini": 104.0,
+      "fim": 106.5,
+      "texto": "that big gate will have to swing:"
+    },
+    {
+      "ini": 106.5,
+      "fim": 108.9,
+      "texto": "when the people sing together,"
+    },
+    {
+      "ini": 108.9,
+      "fim": 111.3,
+      "texto": "even the king will hear us sing!"
+    },
+    {
+      "ini": 112.05,
+      "fim": 114.08,
+      "texto": "Hope, hope, it’s a doing word,"
+    },
+    {
+      "ini": 114.08,
+      "fim": 116.2,
+      "texto": "it isn’t sit-and-wait:"
+    },
+    {
+      "ini": 116.2,
+      "fim": 118.58,
+      "texto": "it’s standing up, it’s holding hands,"
+    },
+    {
+      "ini": 118.58,
+      "fim": 121.05,
+      "texto": "it’s planting seeds and marching straight!"
+    },
+    {
+      "ini": 121.05,
+      "fim": 123.42,
+      "texto": "Alone, I’m just a drop of rain,"
+    },
+    {
+      "ini": 123.42,
+      "fim": 125.9,
+      "texto": "together, we’re the sea!"
+    },
+    {
+      "ini": 125.9,
+      "fim": 130.2,
+      "texto": "Hope, hope — come and hope with me!"
+    },
+    {
+      "ini": 131.2,
+      "fim": 133.6,
+      "texto": "All with fairness in their hearts"
+    },
+    {
+      "ini": 133.6,
+      "fim": 135.9,
+      "texto": "march together, full of cheer;"
+    },
+    {
+      "ini": 135.9,
+      "fim": 138.2,
+      "texto": "and the sun shines on us all —"
+    },
+    {
+      "ini": 138.2,
+      "fim": 140.7,
+      "texto": "soon a brand-new day is here!"
+    },
+    {
+      "ini": 140.95,
+      "fim": 142.98,
+      "texto": "Hope, hope, it’s a doing word,"
+    },
+    {
+      "ini": 142.98,
+      "fim": 145.1,
+      "texto": "it isn’t sit-and-wait:"
+    },
+    {
+      "ini": 145.1,
+      "fim": 147.48,
+      "texto": "it’s standing up, it’s holding hands,"
+    },
+    {
+      "ini": 147.48,
+      "fim": 149.95,
+      "texto": "it’s planting seeds and marching straight!"
+    },
+    {
+      "ini": 149.95,
+      "fim": 152.32,
+      "texto": "Alone, I’m just a drop of rain,"
+    },
+    {
+      "ini": 152.32,
+      "fim": 154.8,
+      "texto": "together, we’re the sea!"
+    },
+    {
+      "ini": 154.8,
+      "fim": 159.0,
+      "texto": "Hope, hope — come and hope with me!"
+    }
+  ],
+  "prompt": "Deeply moving, soaring uplifting sing-along anthem of hope, courage and togetherness, unforgettable sing-along chorus melody, warm passionate British English vocals, organic gradual build from bare intimate solo voice to massive joyous open-air crowd choir, then a happy people's march. D major, 4/4, steady 96 BPM, around 2 minutes 45 seconds.\nVocal style: Passionate, expressive, warm young adult male tenor, clear British English diction, heartfelt phrasing. Sing the English lyrics word for word, exactly as written.\n\nLyrics:\n\n[Verse 1] (bare solo male voice a cappella, intimate and deeply emotional)\nWhen the night is long and still\nand the village makes no sound,\nsoftly, softly runs the river,\ngently soaking all the ground.\n\n[Verse 2] (solo male voice with one soft harmonica entering)\nIn that earth, in no great hurry,\none small seed sleeps out of sight;\nwith a strength that wakes inside it,\nsprouting through hard ground to light!\n\n[Chorus 1] (small group of warm voices joining in unison with rhythmic handclaps and harmonica)\nHope, hope, it's a doing word,\nit isn't sit-and-wait:\nit's standing up, it's holding hands,\nit's planting seeds and marching straight!\nAlone, I'm just a drop of rain,\ntogether, we're the sea!\nHope, hope, come and hope with me!\n\n[Verse 3] (fiddle, wooden flute, tambourine and lute entering gradually one by one, brightening the arrangement)\nOne is singing at the market,\none sings at the mill, on a stone:\nif you sing among the people,\nyou will never sing alone.\n\n[Verse 4] (hand drums and growing crowd voices building steady momentum)\nThey can shut the window tight,\nbolt the gate the whole night long,\nbut there are no bars or walls\nthat can ever hold a song.\n\n[Chorus 2] (large uplifting choir and full rich ensemble soaring together)\nHope, hope, it's a doing word,\nit isn't sit-and-wait:\nit's standing up, it's holding hands,\nit's planting seeds and marching straight!\nAlone, I'm just a drop of rain,\ntogether, we're the sea!\nHope, hope, come and hope with me!\n\n[Interlude] (brief clean sustained chord release followed by four firm drum beats lifting the energy into Part 2)\n\n[Verse 5] (energetic joyful march of many people, strong drums and big crowd singing with the lead voice)\nOut come people, not afraid,\nevery village, every door;\ntruth goes marching at the front,\nand our road fills more and more!\n\n[Verse 6] (rising unstoppable emotional momentum, fuller instrumentation and crowd choir stepping forward)\nUp beside the palace walls,\nthat big gate will have to swing:\nwhen the people sing together,\neven the king will hear us sing!\n\n[Chorus 3] (powerful united crowd choir in soaring harmonies and loud joyful handclaps)\nHope, hope, it's a doing word,\nit isn't sit-and-wait:\nit's standing up, it's holding hands,\nit's planting seeds and marching straight!\nAlone, I'm just a drop of rain,\ntogether, we're the sea!\nHope, hope, come and hope with me!\n\n[Verse 7] (radiant sunrise moment: instruments recede slightly as bright children voices shine, then rising drum swell into the finale)\nAll with fairness in their hearts\nmarch together, full of cheer;\nand the sun shines on us all,\nsoon a brand-new day is here!\n\n[Chorus 4 and Coda] (triumphant joyous maximum climax, massive open-air choir of children and adults, ending on a bright sustained final chord)\nHope, hope, it's a doing word,\nit isn't sit-and-wait:\nit's standing up, it's holding hands,\nit's planting seeds and marching straight!\nAlone, I'm just a drop of rain,\ntogether, we're the sea!\nHope, hope, come and hope with me!\nHope, hope, come and hope with me!",
+  "outputText": "[[A0]]\n[:] When the night is long and still\n[:] And the village makes no sound,\n[:] Softly, softly runs the river,\n[:] Gently soaking all the ground.\n[[A1]]\n[:] In that earth, in no great hurry,\n[:] One small seed sleeps out of sight;\n[:] With a strength that wakes inside it,\n[:] Sprouting through hard ground to light!\n[[B2]]\n[:] Hope, hope, it's a doing word,\n[:] It isn't sit-and-wait:\n[:] It's standing up, it's holding hands,\n[:] It's planting seeds and marching straight!\n[:] Alone, I'm just a drop of rain,\n[:] Together, we're the sea!\n[:] Hope, hope, come and hope with me!\n[[A3]]\n[:] One is singing at the market,\n[:] One sings at the mill, on a stone:\n[:] If you sing among the people,\n[:] You will never sing alone.\n[[A4]]\n[:] They can shut the window tight,\n[:] Bolt the gate the whole night long,\n[:] But there are no bars or walls\n[:] That can ever hold a song.\n[[B5]]\n[:] Hope, hope, it's a doing word,\n[:] It isn't sit-and-wait:\n[:] It's standing up, it's holding hands,\n[:] It's planting seeds and marching straight!\n[:] Alone, I'm just a drop of rain,\n[:] Together, we're the sea!\n[:] Hope, hope, come and hope with me!\n[[C6]]\n[[A7]]\n[:] Out come people, not afraid,\n[:] Every village, every door;\n[:] Truth goes marching at the front,\n[:] And our road fills more and more!\n[[A8]]\n[:] Up beside the palace walls,\n[:] That big gate will have to swing:\n[:] When the people sing together,\n[:] Even the king will hear us sing!\n[[B9]]\n[:] Hope, hope, it's a doing word,\n[:] It isn't sit-and-wait:\n[:] It's standing up, it's holding hands,\n[:] It's planting seeds and marching straight!\n[:] Alone, I'm just a drop of rain,\n[:] Together, we're the sea!\n[:] Hope, hope, come and hope with me!\n[[A10]]\n[:] All with fairness in their hearts\n[:] March together, full of cheer;\n[:] And the sun shines on us all,\n[:] Soon a brand-new day is here!\n[[B11]]\n[:] Hope, hope, it's a doing word,\n[:] It isn't sit-and-wait:\n[:] It's standing up, it's holding hands,\n[:] It's planting seeds and marching straight!\n[:] Alone, I'm just a drop of rain,\n[:] Together, we're the sea!\n[:] Hope, hope, come and hope with me!\n[:] Hope, hope, come and hope with me!"
+}

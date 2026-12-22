@@ -1,6 +1,6 @@
 # Parte 4 — canções em inglês (`@letrista-en`, 2026-12-22)
 
-Proposta para o humano aprovar (o coordenador passa para um Claude Doc). **Nada foi gerado**: Lyria e narração só depois do sim à letra e ao gasto.
+**Letras aprovadas pelo humano e gravadas em 2026-12-22**, uma tomada de cada pela API (situação e arquivos em [`../CANCOES.md`](../CANCOES.md)). O texto abaixo é a proposta original; onde diz "nada gerado" ou "pendente", já foi feito.
 
 Princípios: letra **nova** em inglês britânico, com o mesmo sentido, imagens e lições da portuguesa (não tradução palavra por palavra); versos curtos de 7–8 sílabas, ritmo trocaico regular (o par inglês da redondilha maior), rimas simples nos versos pares, refrão que uma criança de 6–8 anos repete depois de ouvir uma vez. Nomes e termos do glossário: *Sherwood, Master Thomas, Cricket, Marian, the Green Band, the Golden Arrow, the Sheriff, contest* (torneio = *contest*, nunca *tournament*), *ribbon, flour, staff, horn*. A estrutura de cada canção é a mesma da portuguesa, porque as páginas recortam trechos (págs. 11 e 12) e o hino da pág. 17 tem etapas de animação presas às seções.
 
@@ -63,9 +63,9 @@ dived — and didn’t miss at all!
 Golden Arrow of the king,
 won in the contest, fair and square!
 Oh, Sheriff, you lost — so there!
-Now he says: “It was stolen!”
-What a trick — it’s got a hole in!
-And the laughs come rolling in!
+Now he shouts: “A thief!” A lie!
+What a fib, it won’t get by!
+And we laugh until we cry!
 
 **(Verse 2)**
 Flour came pouring on his hat,
@@ -77,11 +77,11 @@ and the champion got away!
 Golden Arrow of the king,
 won in the contest, fair and square!
 Oh, Sheriff, you lost — so there!
-Now he says: “It was stolen!”
-What a trick — it’s got a hole in!
-And the laughs come rolling in!
+Now he shouts: “A thief!” A lie!
+What a fib, it won’t get by!
+And we laugh until we cry!
 
-*Notas.* O refrão guarda o esquema do português (1 verso solto, 2 rimados, 3 rimados) e as três ideias: foi prêmio de *contest* (é isso que a Rainha percebe na pág. 11), o Xerife perdeu feio, e agora diz que foi roubada. *Fair and square* reforça o sentido de *fair* = justo da saga (*unfair tax*). *So there!* é a provocação clássica das crianças britânicas, no tom zombeteiro de *perdeu feio*. *It’s got a hole in* (sem *it*, como o britânico fala de uma meia furada) é o par exato de *trapaça mais furada*, e rima com *stolen* e *rolling in*. *Didn’t miss at all* faz o *mergulhou pra não errar*; *white as snow on a winter’s day* faz o *feito neve*; *ribbon* é a FITA da P2 p08.
+*Notas.* O refrão guarda o esquema do português (1 verso solto, 2 rimados, 3 rimados) e as três ideias: foi prêmio de *contest* (é isso que a Rainha percebe na pág. 11), o Xerife perdeu feio, e agora diz que foi roubada (*“A thief!”*). *Fair and square* reforça o sentido de *fair* = justo da saga (*unfair tax*). *So there!* é a provocação clássica das crianças britânicas, no tom zombeteiro de *perdeu feio*. As três últimas linhas foram trocadas com o humano em 2026-12-22 (antes: *“It was stolen!” / it’s got a hole in / rolling in*, que ele não entendeu: em inglês, *it’s got a hole in* fala de meia furada, não de mentira). Agora *What a fib, it won’t get by!* (*fib* = mentirinha boba, conhecida das crianças britânicas e americanas) faz *que trapaça mais furada*, e *lie / by / cry* rimam como *roubada / furada / gargalhada*. *Didn’t miss at all* faz o *mergulhou pra não errar*; *white as snow on a winter’s day* faz o *feito neve*; *ribbon* é a FITA da P2 p08.
 
 **Ficha musical (música nova, mesmo espírito)**
 - Estilo: polca/giga cômica de teatro de feira, saltitante e travessa; contraste forte com *The Green Band Song*.

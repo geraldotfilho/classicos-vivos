@@ -1,6 +1,6 @@
 # Parte 5 — canções em inglês (`@letrista-en`, 2026-12-22)
 
-Proposta para o humano aprovar (o coordenador passa para um Claude Doc). **Nada foi gerado**: Lyria e narração só depois do sim à letra e ao gasto.
+**Letras aprovadas pelo humano e gravadas em 2026-12-22**, uma tomada de cada pela API (situação e arquivos em [`../CANCOES.md`](../CANCOES.md)). O texto abaixo é a proposta original; onde diz "nada gerado" ou "pendente", já foi feito.
 
 Princípios (os mesmos do Livro 4, [`../parte-4/cancoes-en.md`](../parte-4/cancoes-en.md)): letra **nova** em inglês britânico, com o mesmo sentido, imagens e lições da portuguesa, não tradução palavra por palavra; versos curtos de 7–8 sílabas, ritmo trocaico regular (o par inglês da redondilha maior), rimas emparelhadas como no português (AABB), refrão que uma criança de 6–8 anos repete depois de ouvir uma vez. Glossário: *Mr Juca*, *Bastian*, *Marian*, *the band*, *cell*, *harmonica* (gaita, P4 p17), *green cloth* (incontável quando genérico, P5 p00), *fairness* (justiça no hino). Cada canção tem a mesma estrutura e o mesmo número de versos da portuguesa, porque o controlador da página mostra os versos um a um (`versos`).
 

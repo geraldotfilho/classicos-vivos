@@ -1,0 +1,46 @@
+{
+  "titulo": "The Golden Arrow (Queen Eleanor, a cappella)",
+  "idioma": "en",
+  "pagina": "Parte 4, pág. 11",
+  "tomada": 1,
+  "modelo": "lyria-3-clip-preview",
+  "data": "2026-12-22T10:04:05.960Z",
+  "custoUsd": 0.04,
+  "duracaoSegundos": 25.84,
+  "arquivo": "robin-hood/audio/cancoes/bonus-2-rainha.en.mp3",
+  "minutagem": "alinhamento fonético local (pocketsphinx) + autossimilaridade dos refrões; falta conferência de ouvido",
+  "versos": [
+    {
+      "ini": 2.0,
+      "fim": 5.35,
+      "texto": "Golden Arrow of the king,"
+    },
+    {
+      "ini": 5.35,
+      "fim": 9.45,
+      "texto": "won in the contest, fair and square!"
+    },
+    {
+      "ini": 9.45,
+      "fim": 12.35,
+      "texto": "Oh, Sheriff, you lost — so there!"
+    },
+    {
+      "ini": 12.35,
+      "fim": 15.35,
+      "texto": "Now he shouts: “A thief!” A lie!"
+    },
+    {
+      "ini": 15.35,
+      "fim": 18.5,
+      "texto": "What a fib, it won’t get by!"
+    },
+    {
+      "ini": 18.5,
+      "fim": 22.0,
+      "texto": "And we laugh until we cry!"
+    }
+  ],
+  "prompt": "Pure a cappella solo female vocal, unaccompanied singing only, single soft, gentle, absent-minded young queen voice with clear British English diction, singing playfully to herself in a quiet stone palace hall. Bouncy medieval folk polka melody in G major, 2/4 time, 136 BPM, about 25 seconds long. Sing the English lyrics exactly as written, with clear syllable articulation and a light, absent-minded smile.\n\nLyrics:\n\n[0:00 - 0:02] [Intro] (hummed)\n\n[0:02 - 0:22] [Verse - Solo Female A Cappella] (pure unaccompanied solo female voice, soft and absent-minded)\nGolden Arrow of the king,\nwon in the contest, fair and square!\nOh, Sheriff, you lost, so there!\nNow he shouts: \"A thief!\" A lie!\nWhat a fib, it won't get by!\nAnd we laugh until we cry!\n\n[0:22 - 0:26] [Outro] (hummed)",
+  "outputText": "[0.0:2.0] (hummed)\n[2.0:5.5] Golden Arrow of the king,\n[5.5:9.5] won in the contest, fair and square!\n[9.5:12.5] Oh, Sheriff, you lost, so there!\n[12.5:15.5] Now he shouts: \"A thief!\" A lie!\n[15.5:18.5] What a fib, it won't get by!\n[18.5:22.0] And we laugh until we cry!\n[22.0:26.0] (hummed)"
+}

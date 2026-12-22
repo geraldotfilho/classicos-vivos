@@ -1,4 +1,4 @@
-# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês — os 6 livros traduzidos e publicados; letras inglesas das canções dos Livros 4, 5 e 6 à espera de aprovação; Livro 1 narrado; narração inglesa dos Livros 2 a 6 e canções inglesas dependem do sim ao gasto)
+# 🔁 Retomada — onde o trabalho parou (2026-12-22: Robin Hood em inglês com os 6 livros traduzidos e as canções inglesas gravadas e no ar, uma tomada de cada; Livro 1 narrado; narração inglesa dos Livros 2 a 6 depende do sim ao gasto)
 
 **Leia este arquivo primeiro numa sessão nova**, seja qual for o agente. Depois, siga a ordem de leitura do `AGENTS.md` §0.2 (AGENTS → receita geral → receita específica → plano → caderno da parte).
 
@@ -10,13 +10,21 @@
 
 ## 1. Estado atual
 
+- **2026-12-22 (Robin Hood em inglês: canções gravadas e no ar, Claude)**:
+  - O humano aprovou todas as letras inglesas e autorizou **uma tomada de cada, pela API**; só se não gostar de alguma ele pede outra. Antes, trocou o refrão de *The Golden Arrow* (*What a fib, it won’t get by!* no lugar de *it’s got a hole in*).
+  - **6 chamadas ao Lyria, US$ 0,44**: *The Green Band Song*, *The Golden Arrow*, a Rainha a capela, *Hope Is a Doing Word* (faixa única, recortada para P4 p17 e P5 p12), *The Harmonica Blues* e *When We Share, It Multiplies*. Tudo em `robin-hood/audio/cancoes/*.en.*`; situação em [`traducao/robin-hood-en/CANCOES.md`](traducao/robin-hood-en/CANCOES.md); lições no fim de [`estudos/LYRIA-CANCOES.md`](estudos/LYRIA-CANCOES.md).
+  - As páginas em inglês tocam a gravação inglesa com os versos ingleses; o português não mudou. A música da P6 p14 é instrumental e serve às duas línguas. Trocar de idioma com a canção tocando agora a para.
+  - **Para o humano ouvir primeiro**: *When We Share* (P6 p15), onde a última estrofe parece encurtada, entre 2:07 e 2:17.
+  - **Não conferido**: de ouvido e no navegador (tempos dos versos, etapas da P4 p17, palco da P5 p12, slides da P6 p15).
+  - 🛑 **Próximo passo (só quando o humano pedir)**: nova tomada da canção que ele não aprovar; narração inglesa dos Livros 2 a 6, com o sim ao gasto.
+
 - **2026-12-22 (Robin Hood em inglês: Livro 6 publicado, saga completa em inglês, Claude)**:
   - **Livro 6 (Parte 6, *The Hooded Guest and the New Laws*, capa + Caps. 72–86) em inglês britânico publicado**: [`robin-hood/traducoes/parte-6.en.js`](../robin-hood/traducoes/parte-6.en.js) (16 páginas, 198 textos), montado de `docs/traducao/robin-hood-en/parte-6/en/`, cada página pela equipe inteira (decisões em `.../parte-6/mural/`). `conferir:traducoes` com 0 erro e 0 aviso; `sw.js` e `offline-manager.js` regenerados; `rh6Desc` inglês refeito; roteiro de narração em `docs/narracao/frases-robin-hood-parte-6-en.json`. Escolhas no caderno [`cadernos/robin-hood-parte-6.md`](cadernos/robin-hood-parte-6.md) §Traduções (*the new agreement*, *evidence*, REPAIR, *the People’s House*, sempre *Maid Marian*).
   - **Código**: o controlador `RH6` de `robin-hood/parte-6.html` passa selos e botões pelo dicionário (`tr()`/`rotular()`), e `tools/traducoes.mjs` exporta esses textos (25 novos).
   - **Hino**: letra nova *When We Share, It Multiplies* e ficha musical em `docs/traducao/robin-hood-en/parte-6/cancoes-en.md` e no Claude Doc "Robin Hood em inglês: canções do Livro 6" (https://claude.ai/artifact/AEQfY3SJF3eDm3EoCe59Rc), **à espera da aprovação do humano**. Nada gerado. Botões *(in Portuguese)* tocam a gravação portuguesa.
   - **Não conferido no navegador**: em English, págs. 3, 6, 10 e 13 (atividades) e os selos e botões das págs. 4–15 da Parte 6.
   - **Gasto: US$ 0,00.**
-  - 🛑 **Próximo passo (só quando o humano pedir)**: aprovar as letras inglesas dos Livros 4, 5 e 6; com o sim ao gasto, gravar as canções no Lyria e ligar as faixas (`IDIOMAS_CANCAO` nas Partes 4–5; na Parte 6, `P14`/`P15` precisam escolher o mp3 e os versos pelo idioma); ouvir a narração inglesa do Livro 1 e liberar (ou não) a dos Livros 2 a 6. A tradução inglesa de *Robin Hood* não tem mais livros a traduzir.
+  - ✅ (canções feitas em 2026-12-22, ver acima) **Próximo passo**: aprovar as letras inglesas dos Livros 4, 5 e 6; com o sim ao gasto, gravar as canções no Lyria e ligar as faixas (`IDIOMAS_CANCAO` nas Partes 4–5; na Parte 6, `P14`/`P15` precisam escolher o mp3 e os versos pelo idioma); ouvir a narração inglesa do Livro 1 e liberar (ou não) a dos Livros 2 a 6. A tradução inglesa de *Robin Hood* não tem mais livros a traduzir.
 
 - **2026-12-22 (Robin Hood em inglês: Livro 5 publicado, Claude)**:
   - **Livro 5 (Parte 5, *The Power of the Song*, capa + Caps. 60–71) em inglês britânico publicado**: [`robin-hood/traducoes/parte-5.en.js`](../robin-hood/traducoes/parte-5.en.js) (13 páginas, 97 textos), montado de `docs/traducao/robin-hood-en/parte-5/en/`, cada página pela equipe inteira (decisões em `.../parte-5/mural/`). `conferir:traducoes` com 0 erro e 0 aviso; `sw.js` e `offline-manager.js` regenerados; `rh5Desc` inglês refeito; roteiro de narração em `docs/narracao/frases-robin-hood-parte-5-en.json`. Escolhas no caderno [`cadernos/robin-hood-parte-5.md`](cadernos/robin-hood-parte-5.md) §5 (café = *warm milk*, panos verdes = *strips of green cloth*, primeira `separar` traduzida).

@@ -199,3 +199,13 @@ Teste controlado (1 chamada, US$ 0,04) para a Rainha Leonor cantarolando o refr�
 - **Rainha Leonor** (`lyria-3-clip-preview`: 2 tomadas): 2 chamadas × US$ 0,04 = **US$ 0,08**
 - **Hino *Esperançar*** (Tomadas 1 a 7): 7 chamadas × US$ 0,08 = **US$ 0,56**
 - **Total acumulado das canções da P4**: **22 chamadas · US$ 1,68** (sendo **US$ 1,60** em áudio aproveitado/audições + US$ 0,08 da primeira chamada de parser).
+
+---
+
+## Canções inglesas (2026-12-22, uma tomada de cada)
+
+1. **Pelo proxy**: `tools/lyria/gerar-cancao.mjs` aceita `GEMINI_API_BASE`, `GEMINI_PROXY_TOKEN` e `GEMINI_PROXY_AUTH` (como o `gravar-narracao.mjs`) e roda sem `undici` com `NODE_USE_ENV_PROXY=1`. A função `lyria-proxy-classicos` (Supabase claudinho) só aceita `lyria-3.5` e `lyria-3-clip-preview` e manda espaços enquanto espera, para a conexão não cair. Uma chamada por pedido, sem repetição automática.
+2. **Rubricas só entre parênteses na linha da tag**: nenhuma das 6 faixas cantou rubrica.
+3. **O `outputText` é o plano, não o áudio**: nas faixas com tempos na tag ele bateu com o áudio (Bando Verde, Blues, Rainha); em *The Golden Arrow* veio com os tempos colapsados, mas a faixa está inteira, com o canto 2 a 3 s antes do pedido e uma parte instrumental longa no meio e no fim.
+4. **Sete estrofes continuam no limite**: em *When We Share* a estrofe 7 durou cerca de 4 versos em vez de 6, mesmo com 4 refrões pedidos (vieram 3).
+5. **Minutagem sem Whisper**: `pocketsphinx` (modelo inglês dentro do pacote do PyPI) com a letra forçada alinha bem voz solo; em coro, vale cruzar com a autossimilaridade dos refrões. A conferência final é de ouvido.

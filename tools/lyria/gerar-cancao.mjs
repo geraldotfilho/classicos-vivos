@@ -12,12 +12,19 @@
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { setGlobalDispatcher, EnvHttpProxyAgent } from 'undici';
 
-setGlobalDispatcher(new EnvHttpProxyAgent({ headersTimeout: 10 * 60e3, bodyTimeout: 10 * 60e3 }));
+// undici só existe depois de `npm install`; sem ele, rode com NODE_USE_ENV_PROXY=1 (o fetch do Node basta).
+try {
+    const { setGlobalDispatcher, EnvHttpProxyAgent } = await import('undici');
+    setGlobalDispatcher(new EnvHttpProxyAgent({ headersTimeout: 10 * 60e3, bodyTimeout: 10 * 60e3 }));
+} catch { /* segue com o fetch padrão */ }
 
 const RAIZ = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const API_INTERACTIONS = 'https://generativelanguage.googleapis.com/v1beta/interactions';
+// Opcionais, como em tools/gravar-narracao.mjs: GEMINI_API_BASE (proxy no Supabase, função lyria-proxy-classicos),
+// GEMINI_PROXY_TOKEN (cabeçalho x-proxy-token) e GEMINI_PROXY_AUTH (JWT). Com o proxy, a chave não passa por aqui.
+const API_BASE = (process.env.GEMINI_API_BASE || 'https://generativelanguage.googleapis.com').replace(/\/+$/, '');
+const VIA_PROXY = Boolean(process.env.GEMINI_API_BASE);
+const API_INTERACTIONS = `${API_BASE}/v1beta/interactions`;
 const GASTOS_CSV = join(RAIZ, 'docs', 'narracao', 'gastos.csv');
 
 const PRECO_POR_FAIXA = {
@@ -135,7 +142,10 @@ function registrarGasto(comandoResumo, pedidos, usdTotal) {
 
 async function chamarLyria(modelo, prompt, chave) {
     const cabecalhos = { 'Content-Type': 'application/json' };
-    if (chave) cabecalhos['x-goog-api-key'] = chave;
+    if (VIA_PROXY) {
+        cabecalhos['x-proxy-token'] = process.env.GEMINI_PROXY_TOKEN || '';
+        cabecalhos.Authorization = `Bearer ${process.env.GEMINI_PROXY_AUTH || ''}`;
+    } else if (chave) cabecalhos['x-goog-api-key'] = chave;
 
     const corpo = {
         model: modelo,
@@ -159,9 +169,9 @@ async function chamarLyria(modelo, prompt, chave) {
         throw new Error(`Resposta não-JSON (${res.status}): ${textoBruto.slice(0, 500)}`);
     }
 
-    if (!res.ok) {
+    if (!res.ok || json?.error) {
         const msg = json?.error?.message || textoBruto.slice(0, 500);
-        throw new Error(`Erro HTTP ${res.status}: ${msg}`);
+        throw new Error(`Erro HTTP ${json?.error?.status || res.status}: ${msg}`);
     }
 
     const extraido = extrairAudioETexto(json);
@@ -201,8 +211,8 @@ async function main() {
         process.exit(1);
     }
 
-    const chave = obterChave(args.chaveReserva);
-    if (!chave) {
+    const chave = VIA_PROXY ? '' : obterChave(args.chaveReserva);
+    if (!chave && !VIA_PROXY) {
         console.error('ERRO: GEMINI_API_KEY não encontrada no ambiente.');
         process.exit(1);
     }
