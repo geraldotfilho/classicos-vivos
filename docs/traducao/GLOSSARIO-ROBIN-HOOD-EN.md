@@ -487,6 +487,13 @@ Fonte única de nomes, termos e escolhas para todas as tarefas de tradução de 
 | Esperançar: o Portão (Cap. 71) / Quando o sol chega à colina / selo da Lente / fim da madrugada / Lá no fundo (o céu) / feito trepadeira / de boca fechada | **🌅 Chapter 71 • Hope Is a Doing Word: The Gate** / **When the Sun Reaches the Hill** / **🌅 The People at the Gate** / **Just before dawn** / **In the distance** / **like ivy** / **with their mouths shut** | **P5 p12**; *Far away* e *far off* recusados para *Lá no fundo* (fórmula de conto de fadas, P3 p06; é o horizonte visto da colina); *with their lips closed* segue recusado (P4 p12). Fala de Davi igual à P4 p02 (*“The king won’t see village folk!”*); *honey cake* (P3 p01); *a strip of green cloth round her arm* (P5 p00). A fala da comemoração da p12 é a da p08 (valor idêntico, dicionário único) |
 | âncoras e tocáveis da sincronia P5 p12 (`textos`) | `"clanc": "clank"` (s2, lanças; P2 p04) / `"pof": "plop"` (s12, bolinho caindo da mão do rei) / `"tum": "tum"` (s16) e tocável `"tum, tum, tum, tum": "rum, tum, tum, tum"` (tambor do juiz; vírgulas, sem hífen) | **P5 p12**, dicionário único da Parte 5. *pof* = **plop** só nesta Parte (coisa mole que cai); na P4 p16 *pof* = *boof* (trombada) e na P2 p09 *puf* = *puff* (farinha), cada um no dicionário da sua Parte. Dicas da cena: `"PORTÃO": "GATE"`, `"MULTIDÃO": "CROWD"`, `"SOL": "SUN"` |
 | fim da Parte 5 (`en/geral.json`): o sol nasceu sobre a colina / a canção já passou por cima dos muros / o portão do palácio continua fechado / quando escutar de verdade / botão da próxima parte | **The sun has risen over the hill** / **the people’s song has already climbed over the walls** / **the palace gate is still shut** / **when he really listens** / **Read Part 6: The Hooded Guest and the New Laws** | **P5 p12**; *climbed* ecoa *climbed up the walls like ivy* e *still shut* ecoa *The gate was still shut... for now* (p12); *palace* e *gate* como no dicionário (P4 p02). Nome da Parte 6 igual ao do site (`rh6TituloCurto` em `assets/js/i18n-site.js`); *Read* como nos botões das Partes 1–4 |
+| O Hóspede Encapuzado e as Novas Leis (título da Parte 6) / selo da Lente da capa | **Part 6: The Hooded Guest and the New Laws** / **🧥 The Hooded Guest and the New Laws** | **P6 p00**; igual ao botão do fim da P5 e ao `rh6TituloCurto` do site |
+| novo combinado (de leis mais justas) / o reino inteiro escreve junto | **the new agreement** (*a new agreement: a set of fairer laws*) / **the whole kingdom works together to write** | **P6 p00**; *combinado* do reino (pacto escrito por todos) = **agreement**, nunca *deal* (aperto de mão, P3 p12; acordo do Barão, P4 p05); *full of fairer laws* recusado (soa traduzido); *together* no meio da frase recusado (quebra a leitura) |
+| as provas chegam à mesa | **the evidence is laid on the table** | **P6 p00**; *evidence* = as provas na mesa (P5–P6, glossário §3 *prova(s)*); *the proof reaches the table* recusado |
+| guardas deixam as lanças de pé (gesto de paz) / famílias das aldeias | **the guards hold their spears upright** / **the village families** | **P6 p00**; *standing … up straight* recusado (lê posição de sentido); quando o sujeito são as lanças segue *the spears stood up straight* (P5 p12) |
+| visitante misterioso de capa simples e capuz / escapa pelos fundos (do palácio) / Ninguém faz ideia / bate numa cela / de bem pertinho | **a mysterious visitor in a plain cloak and HOOD** / **slips out through the back of the palace** / **Nobody has any idea** / **knocks at the door of a cell** / **right up close** | **P6 p00**; *plain cloak* (P2 p02, P4 p02); *the faintest idea* segue recusado (P4 p01–p02); *the palace’s* recusado (possessivo difícil de decodificar): *the iron GATE of the palace* |
+| festa (portão aberto, mesa grande das p14–15) | **a great big feast** | **P6 p00**; *festa* com mesa = **feast** (§3 *banquete*) |
+| descrição da capa da P6: multidão plural com lanternas e panos verdes / desce pelos fundos | **a crowd of all sorts of people, with lanterns and strips of green cloth** / **slips down the back way** | **P6 p00**; *all sorts of people* (P4 p00), *strip of green cloth* (P5 p00) |
 | Lente da Realidade / da Imaginação | **Reality Lens / Imagination Lens** | já está na interface do motor |
 | *Você sabia?* | não traduzir (o campo `voceSabia` não aparece fora do português) | |
 
@@ -726,6 +733,9 @@ Mesmo número de palavras-chave por página que o português; mesma palavra em M
 | P5 p12 | PORTÃO | GATE | GATE |
 | P5 p12 | MULTIDÃO | CROWD | CROWD |
 | P5 p12 | SOL | SUN | SUN |
+| P6 p00 | PORTÃO | GATE | GATE |
+| P6 p00 | VERDADE | TRUTH | TRUTH |
+| P6 p00 | CAPUZ | HOOD | HOOD |
 
 ## 5. Canções
 
