@@ -1,0 +1,81 @@
+{
+  "hash": "e900a70971",
+  "capitulo": "🌱 Chapter 81 • A Fair Tax and Land to Plant",
+  "titulo": "Safe Journey, But the Land Stays!",
+  "texto": "And so the new agreement began. Queen Eleanor announced the first rule of the fair {{TAX|TAX|🪙}}: “Those with plenty pay more, and those with little pay just a tiny bit!” And that was the end of the Baron’s easy instalments!\n\nThen Mrs Rosa Meadows stepped into the middle of the hall and demanded {{LAND|LAND|🌱}} for everyone with nowhere to plant: “The former king and the Baron are keeping huge fields with nothing growing in them! With good rain, that land would grow tall corn, with chickens scratching about in the farmyard and plenty of food for the whole kingdom!”\n\nQueen Eleanor agreed straight away. To repair the harm they had done, the former king and the Baron would give away their unused land, so that the families could plant and harvest food for everyone. With no crown and without a single grumble, Richard bowed his head and accepted the {{AGREEMENT|A • GREE • MENT|🤝}}: “It’s only fair, Your Majesty. The land belongs to the people who work it!”\n\nThe Baron huffed with rage, grabbed his bag and repeated his old threat: “If that’s how it’s going to be, I’ll take my riches, my carts and my gold off to another kingdom!” This time, the Queen answered calmly: “Safe journey, Baron. But the land stays!” The whole hall burst out laughing. The Baron dropped his bag on the floor, thud, and stayed right where he was, without another peep!",
+  "textos": {
+    "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.": "Help the families plan the new crops on the free land! Say the word really slowly and tap the two letters that make the missing sound.",
+    "No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres": "In the open courtyard of the palace, with empty fields far behind them, Queen Eleanor smiles firmly at the sulking Baron, who has his bag in his hand, while Mrs Rosa points to the free fields",
+    "🌱 Boa Viagem, Barão — Mas a Terra Fica!": "🌱 Safe Journey, Baron — But the Land Stays!",
+    "🌱 Plano da nova plantação:": "🌱 Plan for the new crops:",
+    "IMPOSTO": "TAX",
+    "TERRA": "LAND",
+    "ACORDO": "AGREEMENT",
+    "pum": "thud",
+    "💼 Pum! A Mala Cai no Chão — Mas a Terra Fica!": "💼 Thud! The Bag Drops to the Floor — But the Land Stays!",
+    "🌧️ A Chuva Mansa Molha a Terra Livre!": "🌧️ Gentle Rain Waters the Free Land!",
+    "🌽 O Milho Cresce Alto no Mutirão das Famílias!": "🌽 The Corn Grows Tall as the Families Work Together!",
+    "🐔 Quintal Farto e Alegre nas Terras Livres!": "🐔 A Full, Happy Farmyard on the Free Land!"
+  },
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "chuva",
+      "milho",
+      "galinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "RAIN",
+        "silabas": "RAIN",
+        "falta": "AI",
+        "posicao": 1,
+        "emoji": "🌧️",
+        "opcoes": [
+          "AI",
+          "EE",
+          "OI"
+        ],
+        "dicas": {
+          "EE": "That piece says reen! Reen isn’t a word, not even in Silly Land! Listen again: raaain... rain! It has the same sound as train and snail.",
+          "OI": "That piece says roin! Roin is a made-up word, and no cloud can make it! Listen again: raaain... rain! It has the same sound as train and snail."
+        }
+      },
+      {
+        "id": "milho",
+        "palavra": "CORN",
+        "silabas": "CORN",
+        "falta": "OR",
+        "posicao": 1,
+        "emoji": "🌽",
+        "opcoes": [
+          "OR",
+          "AR",
+          "UR"
+        ],
+        "dicas": {
+          "AR": "That piece says carn! Carn isn’t a word, and nobody can plant it in a field! Listen again: cooorn... corn! It has the same sound as fork and horse.",
+          "UR": "That piece says curn! Curn is a made-up word! Listen to the middle: cooorn... corn! It has the same sound as fork and horse."
+        }
+      },
+      {
+        "id": "galinha",
+        "palavra": "CHICKEN",
+        "silabas": "CHICK • EN",
+        "falta": "CH",
+        "posicao": 0,
+        "emoji": "🐔",
+        "opcoes": [
+          "CH",
+          "SH",
+          "TH"
+        ],
+        "dicas": {
+          "SH": "That piece says shicken! Shh, that’s the sound for keeping quiet, and chickens are never quiet! Listen again: chick... en... chicken! It starts just like cheese and chair.",
+          "TH": "That piece says thicken! Thicken is what you do to gravy, not a bird with feathers! Listen to the start: chick... en... chicken! It starts just like cheese and chair."
+        }
+      }
+    ]
+  }
+}
