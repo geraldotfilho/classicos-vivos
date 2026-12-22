@@ -1,0 +1,66 @@
+{
+  "hash": "a792802408",
+  "capitulo": "🏛️ Chapter 84 • The People’s House",
+  "titulo": "Even the Queen Keeps the Law",
+  "texto": "One last rule of the new agreement was still missing: who was going to write the {{LAWS|LAWS|📜}} of the kingdom? In every village, the people gathered in the square to choose their representatives, each one putting up a {{HAND|HAND|✋}}. In River Village, dozens of arms shot up together: “Send Mrs Rosa — she’s always stood up for our village!”\n\nThe representatives from all the villages began to meet in a grand hall of the palace, its doors now wide open, called the People’s House. There they talked to one another as equals and wrote new rules to protect everyone who lived in the kingdom, not just a powerful few, as in the old days.\n\nThen Queen Eleanor asked the wisest question of the day: “It isn’t enough for the kingdom to be lucky and find a queen who listens. And what about after me?” Very calmly, she took off her crown and laid it on a cushion, below the great {{BOOK|BOOK|📖}} of Laws.\n\nThe whole hall clapped, their hearts full. From that day on, even the Queen had to keep to what was written in the People’s House! With no crown on her head, Eleanor clapped her hands beside Mrs Rosa. And even the old cushion was given an important job: holding the crown, right underneath the Book of Laws!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "a",
+      "lei",
+      "vale",
+      "para",
+      "todos"
+    ],
+    "itens": [
+      {
+        "id": "lei",
+        "palavra": "LAW",
+        "emoji": "📜",
+        "dica": "Law comes straight after the first little word! Start with the tiny word: The!"
+      },
+      {
+        "id": "todos",
+        "palavra": "EVERYONE",
+        "emoji": "🤝",
+        "dica": "Everyone comes right at the end! Read it from the beginning: The law is for… everyone!",
+        "acao": "celebrarCasaDoPovo"
+      },
+      {
+        "id": "a",
+        "palavra": "THE",
+        "emoji": "✨"
+      },
+      {
+        "id": "poucos",
+        "palavra": "FEW",
+        "emoji": "👑",
+        "dica": "Few? No! In the old days, the law only looked after a powerful few. In the People’s House, the law is for everyone — even the Queen!"
+      },
+      {
+        "id": "para",
+        "palavra": "FOR",
+        "emoji": "➡️",
+        "dica": "For comes nearly at the end! Read what you’ve made so far and find the little word that goes between IS and EVERYONE."
+      },
+      {
+        "id": "vale",
+        "palavra": "IS",
+        "emoji": "⚖️",
+        "dica": "Is comes after The law! Listen slowly: The… law… is… for… everyone!"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude a gravar a primeira regra no Livro das Leis da Casa do Povo! Leia os cartões e toque nas palavras na ordem certa. Cuidado: uma palavra não entra!": "Help write the first rule in the Book of Laws of the People’s House! Read the cards and tap the words in the right order. Careful: one word doesn’t belong!",
+    "Na praça ensolarada da Vila do Rio, famílias plurais conversam em roda preparando-se para escolher quem vai representá-las na Casa do Povo": "In the sunny square of River Village, families of every kind chat together in a circle as they get ready to choose who will speak for them in the People’s House",
+    "🏛️ A Vila do Rio Escolhe Sua Representante": "🏛️ River Village Chooses Its Representative",
+    "Primeira regra da Casa do Povo:": "The first rule of the People’s House:",
+    "LEIS": "LAWS",
+    "MÃO": "HAND",
+    "LIVRO": "BOOK",
+    "subiram": "shot up",
+    "Casa do Povo": "People’s House",
+    "almofada": "cushion"
+  }
+}
