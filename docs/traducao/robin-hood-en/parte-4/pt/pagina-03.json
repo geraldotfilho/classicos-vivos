@@ -1,0 +1,49 @@
+{
+  "indice": 3,
+  "hash": "3c987e6439",
+  "capitulo": "🎵 Capítulo 45 • O Cantor da Feira",
+  "titulo": "Uma Música que Corre de Boca em Boca",
+  "texto": "Enquanto o portão do palácio seguia trancado, uma feira colorida fervia de gente bem longe dali. Um jovem {{CANTOR|CAN • TOR|🎵}} de roupas simples, cabelos lisos escuros e sorriso aberto subiu num banquinho de madeira. Era Cauã, abraçado ao seu {{ALAÚDE|A • LA • Ú • DE|🪕}}, um instrumento redondo de cordas, parecido com um violão.\n\nDlim, dlim, dlim! Assim que os dedos de Cauã tocaram as cordas, o falatório da praça silenciou. Mães, pais, avós, feirantes e crianças foram chegando de mansinho e formaram uma roda alegre em volta dele, curiosos com a novidade que vinha da Vila do Moinho.\n\nCom voz calorosa, Cauã puxou a {{CANÇÃO|CAN • ÇÃO|🎶}} do Bando Verde! Cantou sobre o imposto desigual, sobre Mestre Tomé preso sem prova, as roupas verdes de Xervedo e a defesa de quem tem menos. Quando chegou ao refrão, \"devolver não é roubar!\", a praça inteira bateu palmas no ritmo e cantou junto!\n\nCauã nunca tinha visto Robin Hood nem seus amigos de perto. Mesmo assim, adorava transformar em música as histórias verdadeiras que escutava do povo. Naquela tarde, a cantiga saiu voando da feira, de boca em boca, pronta para correr o reino inteiro!",
+  "frases": [
+    [
+      "s1: Enquanto o portão do palácio seguia trancado, uma feira colorida fervia de gente bem longe dali.",
+      "s2: Um jovem CANTOR de roupas simples, cabelos lisos escuros e sorriso aberto subiu num banquinho de madeira.",
+      "s3: Era Cauã, abraçado ao seu ALAÚDE, um instrumento redondo de cordas, parecido com um violão."
+    ],
+    [
+      "s4: Dlim, dlim, dlim!",
+      "s5: Assim que os dedos de Cauã tocaram as cordas, o falatório da praça silenciou.",
+      "s6: Mães, pais, avós, feirantes e crianças foram chegando de mansinho e formaram uma roda alegre em volta dele, curiosos com a novidade que vinha da Vila do Moinho."
+    ],
+    [
+      "s7: Com voz calorosa, Cauã puxou a CANÇÃO do Bando Verde!",
+      "s8: Cantou sobre o imposto desigual, sobre Mestre Tomé preso sem prova, as roupas verdes de Xervedo e a defesa de quem tem menos.",
+      "s9: Quando chegou ao refrão, \"devolver não é roubar!\", a praça inteira bateu palmas no ritmo e cantou junto!"
+    ],
+    [
+      "s10: Cauã nunca tinha visto Robin Hood nem seus amigos de perto.",
+      "s11: Mesmo assim, adorava transformar em música as histórias verdadeiras que escutava do povo.",
+      "s12: Naquela tarde, a cantiga saiu voando da feira, de boca em boca, pronta para correr o reino inteiro!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Numa feira colorida ao sol da tarde, Cauã em pé num banquinho de madeira toca seu alaúde redondo cercado por uma roda alegre e diversa de famílias, idosos, feirantes e crianças batendo palmas",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎵 Cauã Canta a História do Bando Verde na Feira!",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "ALAÚDE",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

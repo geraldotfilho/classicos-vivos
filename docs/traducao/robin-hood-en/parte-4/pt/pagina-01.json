@@ -1,0 +1,64 @@
+{
+  "indice": 1,
+  "hash": "3d50568059",
+  "capitulo": "🎩 Capítulo 43 • O Chapeuzinho na Gaveta Vazia",
+  "titulo": "Sumiu Tudo — Menos Uma Lembrancinha!",
+  "texto": "Na manhã seguinte, o Xerife voltou da estrada com a barriga roncando, sonhando com bolo dourado e mel. Quando abriu a {{DESPENSA|DES • PEN • SA|🧺}}, arregalou os olhos: sobravam só migalhas! O mordomo gaguejou que Mestra Marta e Reinaldo da Folha tinham sumido. Os guardas coçaram o capacete, sem jeito: abriram o portão e ainda deram tchau para a carroça!\n\nDesconfiado, o Xerife correu ao escritório. Revirou os livros de contas sobre a mesa e puxou a {{GAVETA|GA • VE • TA|🗄️}} de segredos: tudo vazio! Sumiram o rascunho do cartaz com carimbo roxo e a carta da barreira. E, equilibrado de brincadeira ao lado, estava só um chapeuzinho minúsculo de papel dobrado, igualzinho ao de Reinaldo!\n\nAs pernas do Xerife tremeram feito gelatina. Alguém tinha nas mãos provas escritas pela própria letra dele! Se aqueles papéis chegassem ao Rei Ricardo, adeus emprego e manto roxo! Só que ele ainda nem imaginava quem era o tal Reinaldo.\n\nRoxo de raiva, bateu o chapeuzinho na mesa, paf, e berrou aos guardas: — Revirem a cidade inteira! Tragam um {{GIGANTE|GI • GAN • TE|🥾}} de peruca laranja, bigode enrolado e túnica vermelha! Sem entender nada, os guardas saíram marchando, tum, tum, tum, e o castelo virou correria!",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, o Xerife voltou da estrada com a barriga roncando, sonhando com bolo dourado e mel.",
+      "s2: Quando abriu a DESPENSA, arregalou os olhos: sobravam só migalhas!",
+      "s3: O mordomo gaguejou que Mestra Marta e Reinaldo da Folha tinham sumido.",
+      "s4: Os guardas coçaram o capacete, sem jeito: abriram o portão e ainda deram tchau para a carroça!"
+    ],
+    [
+      "s5: Desconfiado, o Xerife correu ao escritório.",
+      "s6: Revirou os livros de contas sobre a mesa e puxou a GAVETA de segredos: tudo vazio!",
+      "s7: Sumiram o rascunho do cartaz com carimbo roxo e a carta da barreira.",
+      "s8: E, equilibrado de brincadeira ao lado, estava só um chapeuzinho minúsculo de papel dobrado, igualzinho ao de Reinaldo!"
+    ],
+    [
+      "s9: As pernas do Xerife tremeram feito gelatina.",
+      "s10: Alguém tinha nas mãos provas escritas pela própria letra dele!",
+      "s11: Se aqueles papéis chegassem ao Rei Ricardo, adeus emprego e manto roxo!",
+      "s12: Só que ele ainda nem imaginava quem era o tal Reinaldo."
+    ],
+    [
+      "s13: Roxo de raiva, bateu o chapeuzinho na mesa, paf, e berrou aos guardas: — Revirem a cidade inteira!",
+      "s14: Tragam um GIGANTE de peruca laranja, bigode enrolado e túnica vermelha!",
+      "s15: Sem entender nada, os guardas saíram marchando, tum, tum, tum, e o castelo virou correria!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No escritório do castelo, o Xerife roxo de raiva encara a gaveta de segredos vazia e um chapeuzinho minúsculo equilibrado sobre a mesa enquanto o mordomo e dois guardas ficam sem jeito",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎩 A Gaveta Vazia e o Chapeuzinho de Lembrança!",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "DESPENSA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GAVETA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GIGANTE",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

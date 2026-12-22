@@ -1,0 +1,177 @@
+{
+  "indice": 9,
+  "hash": "4a8f2fd822",
+  "capitulo": "📜 Capítulo 51 • O Papel da Quitação",
+  "titulo": "A Conta Paga e Um Rosto Conhecido!",
+  "texto": "No dia do vencimento, Dona Rosa chegou ao casarão do Barão junto com os vizinhos lavradores da Vila do Rio. Quietinho atrás deles, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante. À mesa farta, o Barão recebia o Xerife como convidado naquele dia e resmungava que fora roubado na mata enquanto o amigo comia.\n\nDona Rosa pediu prazo uma última vez, mas o Barão bateu na mesa: — Prazo nenhum! Amanhã as terras do rio são minhas! Então ela despejou as cem moedas de ouro: tlim, tlam! O ajudante das contas conferiu a {{CONTA|CON • TA|🧮}}: certinha! O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!\n\nEsperta, Dona Rosa exigiu um {{RECIBO|RE • CI • BO|🧾}} assinado na hora, o papel da quitação, provando que a dívida acabou, com todos os vizinhos de {{TESTEMUNHA|TES • TE • MU • NHA|🗣️}}. Bufando, o Barão assinou, e ela guardou o papel bem seguro no bolso.\n\nNa saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: — Bom dia, Xerife! Ouvi tudinho no castelo! O Xerife engasgou e berrou: — É Reinaldo da Folha! O gigante do Bando Verde! Guardas, corram! Tarde demais: eles já sumiam na mata! Segura na trilha, Dona Rosa apertou com carinho a mão de João: — Diga a Robin e aos amigos que, se algum dia precisarem de um lugar seguro para ficar, nossas terras e nossas casas na Vila do Rio são de vocês também!",
+  "frases": [
+    [
+      "s1: No dia do vencimento, Dona Rosa chegou ao casarão do Barão junto com os vizinhos lavradores da Vila do Rio.",
+      "s2: Quietinho atrás deles, de chapéu simples abaixado sobre os olhos, vinha João Pequeno como ajudante.",
+      "s3: À mesa farta, o Barão recebia o Xerife como convidado naquele dia e resmungava que fora roubado na mata enquanto o amigo comia."
+    ],
+    [
+      "s4: Dona Rosa pediu prazo uma última vez, mas o Barão bateu na mesa: — Prazo nenhum!",
+      "s5: Amanhã as terras do rio são minhas!",
+      "s6: Então ela despejou as cem moedas de ouro: tlim, tlam!",
+      "s7: O ajudante das contas conferiu a CONTA: certinha!",
+      "s8: O mesmo ouro voltava ao Barão, ficando sem as terras que queria tomar!"
+    ],
+    [
+      "s9: Esperta, Dona Rosa exigiu um RECIBO assinado na hora, o papel da quitação, provando que a dívida acabou, com todos os vizinhos de TESTEMUNHA.",
+      "s10: Bufando, o Barão assinou, e ela guardou o papel bem seguro no bolso."
+    ],
+    [
+      "s11: Na saída do casarão, já na beira da estrada de Xervedo, João ergueu o chapéu para a janela onde o Xerife comia espiando: — Bom dia, Xerife!",
+      "s12: Ouvi tudinho no castelo!",
+      "s13: O Xerife engasgou e berrou: — É Reinaldo da Folha!",
+      "s14: O gigante do Bando Verde!",
+      "s15: Guardas, corram!",
+      "s16: Tarde demais: eles já sumiam na mata!",
+      "s17: Segura na trilha, Dona Rosa apertou com carinho a mão de João: — Diga a Robin e aos amigos que, se algum dia precisarem de um lugar seguro para ficar, nossas terras e nossas casas na Vila do Rio são de vocês também!"
+    ]
+  ],
+  "comandoAtividade": "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.",
+  "atividadeCompleta": {
+    "tipo": "silabas",
+    "rotulo": "📜 Escreva no recibo:",
+    "itens": [
+      {
+        "id": "conta",
+        "emoji": "🧮",
+        "palavra": "CONTA",
+        "silabas": [
+          "CON",
+          "TA"
+        ],
+        "opcoes": [
+          "TA",
+          "CON",
+          "DA"
+        ],
+        "pista": "A primeira palavra do papel é: conta! Monte... conta!",
+        "fala": "Con... ta! Conta! O ajudante das contas conferiu moeda por moeda!",
+        "distratoras": [
+          {
+            "texto": "DA",
+            "dica": "Com dá, fica con... da! Não é conda, é con... ta! Termina com o som tê, de tatu!"
+          }
+        ],
+        "dicaOrdem": "Tá vem no final! Qual pedacinho começa a palavra... con... ta?"
+      },
+      {
+        "id": "paga",
+        "emoji": "🪙",
+        "palavra": "PAGA",
+        "silabas": [
+          "PA",
+          "GA"
+        ],
+        "opcoes": [
+          "GA",
+          "BA",
+          "PA"
+        ],
+        "pista": "Agora escreva que a dívida está: paga! Monte... paga!",
+        "fala": "Pa... ga! Paga! A dívida está toda paga!",
+        "distratoras": [
+          {
+            "texto": "BA",
+            "dica": "Com bá, fica ba... ga! Paga começa com o som pê, de pato: pa... ga!"
+          }
+        ],
+        "dicaOrdem": "Gá vem depois! Como começa a palavra... pa... ga?"
+      },
+      {
+        "id": "recibo",
+        "emoji": "🧾",
+        "palavra": "RECIBO",
+        "silabas": [
+          "RE",
+          "CI",
+          "BO"
+        ],
+        "opcoes": [
+          "CI",
+          "LE",
+          "BO",
+          "RE"
+        ],
+        "pista": "Por último, monte a palavra: recibo!",
+        "fala": "Re... ci... bo! Recibo! Com o recibo assinado, as terras dos lavradores estão salvas!",
+        "distratoras": [
+          {
+            "texto": "LE",
+            "dica": "Com lê, fica le... ci... bo! Recibo começa com o som forte de erre, como rato: re... ci... bo!"
+          }
+        ],
+        "dicaOrdem": "Esse pedacinho vem depois! Escute o começo: re... ci... bo!"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.",
+      "onde": [
+        "página 9: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No salão de jantar do casarão do Barão, Dona Rosa do Prado e seus vizinhos lavradores estão diante da mesa onde o Barão recebe o Xerife como convidado, com João Pequeno atrás disfarçado de ajudante de chapéu abaixado",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📜 Hora de Pagar a Conta e Exigir o Recibo!",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📜 Escreva no recibo:",
+      "onde": [
+        "página 9: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CONTA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RECIBO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TESTEMUNHA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🧮 Cem Moedas Conferidas na Mesa!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧾 O Barão Assina o Recibo de Quitação!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🎩 Recibo no Bolso — e Tchauzinho para o Xerife!",
+      "onde": [
+        "página 9 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

@@ -2645,7 +2645,8 @@ function apiDaPagina(i) {
         convidarImaginacao: () => inviteImagination(i),
         elemento: (seletor) => document.querySelector(`#page-${i} ${seletor}`),
         som: playSound,
-        falar,
+        // Fala pedida pelo controlador da página: passa pelo dicionário do idioma (sem tradução, fica o original)
+        falar: (texto, opcoes) => falar(t(texto), opcoes),
         faiscas: spawnSparkles
     };
 }

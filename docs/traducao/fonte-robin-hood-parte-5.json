@@ -727,6 +727,24 @@
       ]
     },
     {
+      "texto": "☕ Pfff! Café com Sal!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🐴 A Capa Roxa com Cheiro de Cavalo Molhado!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🙃 Cartazes de Cabeça para Baixo!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
       "texto": "☕ Café Quentinho na Caneca!",
       "onde": [
         "selo da cena (calculado pelo estado)"
@@ -772,6 +790,12 @@
       "texto": "🏮 \"Juntos Temos Força de Mar\": a Estrada Inteira se Acende!",
       "onde": [
         "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!",
+      "onde": [
+        "fala de comemoração ao completar a atividade"
       ]
     },
     {

@@ -1,0 +1,63 @@
+{
+  "indice": 8,
+  "hash": "b38d2e7d38",
+  "capitulo": "🌾 Capítulo 50 • Terras Penhoradas",
+  "titulo": "O Barão Não Quer Dinheiro: Quer as Terras do Rio!",
+  "texto": "Na clareira de Xervedo, Dona Rosa tomou a sopa quentinha, mas seguia de olhar triste. Lady Mariana perguntou o que havia acontecido. Ela baixou a colher e contou: uma grande cheia do rio transbordou pelas margens e levou embora toda a {{COLHEITA|CO • LHEI • TA|🌾}} das famílias da Vila do Rio!\n\nPara nenhum vizinho ser preso pelo Xerife nem perder a casa sem pagar o imposto, todas as famílias juntas pegaram dinheiro emprestado com o Barão. Como garantia, deram as {{TERRAS|TER • RAS|🌿}} boas da beira do rio, que valiam muito mais. Com um pouco de prazo até a próxima safra, a vila pagaria tudo!\n\nSó que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio! E a {{DÍVIDA|DÍ • VI • DA|💰}} vencia em três dias. — Quanto a vila deve? — perguntou Robin. — Cem moedas de ouro — suspirou Dona Rosa.\n\nRobin buscou o saco fechado do Barão e despejou o ouro na mesa. Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem! Era exatamente a mesma quantia: cem moedas de ouro! Robin emprestou todas às famílias com um aperto de mão firme, e João Pequeno bateu no peito: iria junto como ajudante de Dona Rosa para ver aquele pagamento de perto!",
+  "frases": [
+    [
+      "s1: Na clareira de Xervedo, Dona Rosa tomou a sopa quentinha, mas seguia de olhar triste.",
+      "s2: Lady Mariana perguntou o que havia acontecido.",
+      "s3: Ela baixou a colher e contou: uma grande cheia do rio transbordou pelas margens e levou embora toda a COLHEITA das famílias da Vila do Rio!"
+    ],
+    [
+      "s4: Para nenhum vizinho ser preso pelo Xerife nem perder a casa sem pagar o imposto, todas as famílias juntas pegaram dinheiro emprestado com o Barão.",
+      "s5: Como garantia, deram as TERRAS boas da beira do rio, que valiam muito mais.",
+      "s6: Com um pouco de prazo até a próxima safra, a vila pagaria tudo!"
+    ],
+    [
+      "s7: Só que o Barão negou qualquer prazo: queria mesmo era tomar as terras do rio!",
+      "s8: E a DÍVIDA vencia em três dias.",
+      "s9: — Quanto a vila deve? — perguntou Robin.",
+      "s10: — Cem moedas de ouro — suspirou Dona Rosa."
+    ],
+    [
+      "s11: Robin buscou o saco fechado do Barão e despejou o ouro na mesa.",
+      "s12: Os amigos contaram juntos, tlim, tlam: noventa e oito, noventa e nove… cem!",
+      "s13: Era exatamente a mesma quantia: cem moedas de ouro!",
+      "s14: Robin emprestou todas às famílias com um aperto de mão firme, e João Pequeno bateu no peito: iria junto como ajudante de Dona Rosa para ver aquele pagamento de perto!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho em Xervedo, os sete amigos do Bando Verde e Dona Rosa do Prado contam juntos uma pilha reluzente de cem moedas de ouro sobre a mesa de tronco",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 Noventa e Nove… Cem Moedas de Ouro!",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "COLHEITA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TERRAS",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DÍVIDA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

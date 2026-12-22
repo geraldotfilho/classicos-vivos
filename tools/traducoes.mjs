@@ -65,9 +65,13 @@ function textosDoLivro(livro, fonte) {
         for (const m of lista[1].matchAll(/(['"])((?:(?!\1).)*)\1/g)) add(m[2], 'selo da cena (calculado pelo estado)');
     }
     // Legendas numa lista dentro de realCena (`const legendas = [null, '🍃 ...', ...]`, Robin Hood Parte 1 cap. 4)
-    for (const lista of fonte.matchAll(/legendas\s*=\s*\[([^\]]*)\]/g)) {
+    // (também `const LEGENDAS = [...]`, Robin Hood Partes 4 e 5)
+    for (const lista of fonte.matchAll(/legendas\s*=\s*\[([^\]]*)\]/gi)) {
         for (const m of lista[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) add(m[2], 'selo da cena (calculado pelo estado)');
     }
+    // Falas de comemoração ditas pelo controlador da página (`api.falar('...')`, Robin Hood Partes 4 a 6);
+    // o motor passa a fala pelo dicionário antes de falar
+    for (const m of fonte.matchAll(/api\.falar\(\s*(['"])((?:(?!\1).)+)\1\s*\)/g)) add(m[2], 'fala de comemoração ao completar a atividade');
     add(livro.fim?.mensagem, 'mensagem do fim da parte');
     add(livro.fim?.proximaRotulo, 'botão para a próxima parte');
     return [...textos].map(([texto, onde]) => ({ texto, onde: [...onde] }));

@@ -1,0 +1,61 @@
+{
+  "indice": 12,
+  "hash": "e05afad682",
+  "capitulo": "🚫 Capítulo 54 • A Canção Proibida",
+  "titulo": "Ninguém Consegue Prender Uma Melodia",
+  "texto": "O Xerife saiu do salão roendo as unhas. O Bando Verde já era caçado, mas agora o maior perigo era o cantor! Se o rei acreditasse naquela música, o Xerife perdia o emprego na hora. Voltou depressa e convenceu o rei de que a cantiga desrespeitava a Coroa.\n\nSem sair das almofadas, o Rei Ricardo bateu o carimbo, plac, num novo {{DECRETO|DE • CRE • TO|📜}}, uma ordem oficial do reino: ficava {{PROIBIDO|PRO • I • BI • DO|🚫}} cantar a canção da Flecha de Ouro! E os guardas deviam prender o cantor assim que o encontrassem.\n\nNa manhã seguinte, cartazes com o desenho de Cauã e seu alaúde cobriram os muros. Guardas tomavam instrumentos nas feiras, e um pregoeiro mandou calar uma roda de crianças na praça. O povo se olhou, espantado: por que tanto medo de uma simples cantiga?\n\nMas ninguém consegue trancar uma melodia numa gaveta! Bastava os guardas virarem a esquina para os feirantes cantarolarem baixinho, de boca fechada, e as crianças passarem o ritmo num {{ASSOBIO|AS • SO • BI • O|🎶}} alegre: fiu, fiu, fiu! Quando quem manda proíbe uma canção, todo mundo percebe que ela conta algo que ele não quer que se saiba!",
+  "frases": [
+    [
+      "s1: O Xerife saiu do salão roendo as unhas.",
+      "s2: O Bando Verde já era caçado, mas agora o maior perigo era o cantor!",
+      "s3: Se o rei acreditasse naquela música, o Xerife perdia o emprego na hora.",
+      "s4: Voltou depressa e convenceu o rei de que a cantiga desrespeitava a Coroa."
+    ],
+    [
+      "s5: Sem sair das almofadas, o Rei Ricardo bateu o carimbo, plac, num novo DECRETO, uma ordem oficial do reino: ficava PROIBIDO cantar a canção da Flecha de Ouro!",
+      "s6: E os guardas deviam prender o cantor assim que o encontrassem."
+    ],
+    [
+      "s7: Na manhã seguinte, cartazes com o desenho de Cauã e seu alaúde cobriram os muros.",
+      "s8: Guardas tomavam instrumentos nas feiras, e um pregoeiro mandou calar uma roda de crianças na praça.",
+      "s9: O povo se olhou, espantado: por que tanto medo de uma simples cantiga?"
+    ],
+    [
+      "s10: Mas ninguém consegue trancar uma melodia numa gaveta!",
+      "s11: Bastava os guardas virarem a esquina para os feirantes cantarolarem baixinho, de boca fechada, e as crianças passarem o ritmo num ASSOBIO alegre: fiu, fiu, fiu!",
+      "s12: Quando quem manda proíbe uma canção, todo mundo percebe que ela conta algo que ele não quer que se saiba!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na praça de Nortigão cheia de cartazes com o desenho de Cauã, guardas recolhem um alaúde enquanto atrás deles feirantes cantarolam baixinho e crianças passam o ritmo assobiando",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🚫 Proibida nos Muros, Mas Viva no Assobio do Povo!",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "DECRETO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PROIBIDO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ASSOBIO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

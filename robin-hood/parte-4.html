@@ -421,13 +421,56 @@
             }
         };
 
+        /* Canções em outro idioma (tradução inglesa, 2026-12-22). Cada canção pode ganhar, por idioma,
+           `IDIOMAS_CANCAO[idioma][pagina] = { rotulo, src, versos, etapas }`. Enquanto a música nova daquele
+           idioma não existir (o Lyria não repete a mesma música: a letra inglesa é nova e espera o sim do
+           humano ao gasto; ver docs/traducao/robin-hood-en/CANCOES.md), só o rótulo muda e a página toca a
+           gravação em português com os versos em português. Quando a gravação chegar, preencha `src` e
+           `versos` (e `etapas` no hino da pág. 17, que dependem da minutagem da nova gravação). */
+        const IDIOMAS_CANCAO = {
+            en: {
+                ui: { pausar: 'Pause the Song' },
+                3: { rotulo: 'Listen to the Green Band Song (in Portuguese)' },
+                10: { rotulo: 'Listen to the Golden Arrow Song (in Portuguese)' },
+                11: { rotulo: 'Listen to the Queen Humming (in Portuguese)' },
+                12: { rotulo: 'Listen to the Tune in the Square' },
+                17: { rotulo: 'Listen to the Hope Song (in Portuguese)' }
+            }
+        };
+
+        function idiomaDaPagina() {
+            if (typeof document === 'undefined') return 'pt';
+            return String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
+        }
+
+        /* Configuração da canção no idioma atual: rótulo traduzido; áudio, versos e etapas só trocam juntos,
+           quando a gravação daquele idioma existe */
+        function cancao(pagina) {
+            const base = CANCOES[pagina];
+            if (!base) return null;
+            const doIdioma = (IDIOMAS_CANCAO[idiomaDaPagina()] || {})[pagina];
+            if (!doIdioma) return base;
+            const gravada = Boolean(doIdioma.src && doIdioma.versos);
+            return {
+                ...base,
+                rotulo: doIdioma.rotulo || base.rotulo,
+                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, etapas: doIdioma.etapas || base.etapas } : {})
+            };
+        }
+
+        function rotuloPausar() {
+            const ui = (IDIOMAS_CANCAO[idiomaDaPagina()] || {}).ui || {};
+            return ui.pausar || 'Pausar Canção';
+        }
+
         let audio = null;
+        let srcAtivo = '';
         let paginaAtiva = null;
         let quadroRaf = 0;
         let iniciando = false;
 
         function htmlMusica(pagina) {
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return '';
             const palcoHino = cfg.hino ? `
                 <div id="rh4-hino-palco" class="rh4-hino-palco" aria-hidden="true">
@@ -447,7 +490,7 @@
         }
 
         function htmlBarraMusica(pagina) {
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return '';
             return `<div class="rh4-musica-barra">
                     <button type="button" id="rh4-btn-${pagina}" class="rh4-btn-cancao" data-rh4-cancao="${pagina}" aria-pressed="false" aria-label="${cfg.rotulo}">
@@ -483,7 +526,7 @@
 
         function atualizarUI(pagina, tocando) {
             if (typeof document === 'undefined') return;
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return;
             const btn = document.getElementById(`rh4-btn-${pagina}`);
             const notas = document.getElementById(`rh4-notas-${pagina}`);
@@ -491,7 +534,7 @@
             if (btn) {
                 btn.classList.toggle('tocando', tocando);
                 btn.setAttribute('aria-pressed', String(tocando));
-                const rotulo = tocando ? 'Pausar Canção' : cfg.rotulo;
+                const rotulo = tocando ? rotuloPausar() : cfg.rotulo;
                 btn.setAttribute('aria-label', rotulo);
                 const ico = btn.querySelector('.rh4-nota-ico');
                 const txt = btn.querySelector('.rh4-btn-txt');
@@ -514,7 +557,7 @@
 
         function atualizarSincronia() {
             if (!audio || paginaAtiva === null || audio.paused) return;
-            const cfg = CANCOES[paginaAtiva];
+            const cfg = cancao(paginaAtiva);
             const t = audio.currentTime || 0;
             const pill = document.getElementById(`rh4-verso-${paginaAtiva}`);
             if (pill && cfg.versos) {
@@ -553,7 +596,7 @@
 
         function tocar(pagina, { alternar = false } = {}) {
             if (typeof document === 'undefined' || typeof Audio === 'undefined') return;
-            const cfg = CANCOES[pagina];
+            const cfg = cancao(pagina);
             if (!cfg) return;
             if (alternar && paginaAtiva === pagina && audio && !audio.paused) {
                 parar(false);
@@ -566,8 +609,9 @@
             } catch (e) {}
             iniciando = false;
             if (!audio) audio = new Audio();
-            if (paginaAtiva !== pagina) {
+            if (paginaAtiva !== pagina || srcAtivo !== cfg.src) {
                 audio.src = cfg.src;
+                srcAtivo = cfg.src;
                 audio.currentTime = 0;
                 if (cfg.hino) resetarPalcoHino();
             }
@@ -595,6 +639,16 @@
                     paginaAtiva = null;
                 });
             }
+        }
+
+        if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+            // O motor troca o idioma sem recarregar (muda <html lang>): os botões das canções acompanham
+            new MutationObserver(() => {
+                Object.keys(CANCOES).forEach(p => {
+                    const pg = Number(p);
+                    atualizarUI(pg, paginaAtiva === pg && Boolean(audio) && !audio.paused);
+                });
+            }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
         }
 
         if (typeof document !== 'undefined') {

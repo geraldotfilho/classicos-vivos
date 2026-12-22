@@ -1,0 +1,61 @@
+{
+  "indice": 10,
+  "hash": "d90e55f197",
+  "capitulo": "🏹 Capítulo 52 • A Canção da Flecha de Ouro",
+  "titulo": "Quando a Mentira Vira Gargalhada na Praça",
+  "texto": "Numa feira animada de Nortigão, um pregoeiro, o mensageiro que lê os avisos do reino em voz alta, subiu num caixote. Ergueu um {{CARTAZ|CAR • TAZ|📜}} novo do Xerife e anunciou, estufando o peito: — Procura-se o bando de Robin Hood, que roubou a Flecha de Ouro do rei!\n\nEm vez de medo, a praça inteira explodiu numa {{RISADA|RI • SA • DA|😂}}! Uma feirante enxugou os olhos: — Roubou? Eu estava lá no {{TORNEIO|TOR • NEI • O|🎯}}! — Se era do rei, ele pegou escondido! — riu um rapaz. Uma menina imitou a flecha subindo às nuvens, zup, e todos riram do Xerife feito boneco de neve!\n\nEncostado numa barraca de frutas, Cauã escutou cada pedacinho daquela história, de olhos brilhando. Era boa demais para ficar parada ali! Com um sorriso travesso, correu para o seu alaúde e transformou a trapalhada inteira numa cantiga saltitante.\n\nDias depois, Cauã já cantava de aldeia em aldeia a canção da Flecha de Ouro: que o Xerife pegou a flecha do rei sem pedir, trapaceou, perdeu feio e agora jurava que foi roubada! E cada praça onde a música chegava caía na gargalhada!",
+  "frases": [
+    [
+      "s1: Numa feira animada de Nortigão, um pregoeiro, o mensageiro que lê os avisos do reino em voz alta, subiu num caixote.",
+      "s2: Ergueu um CARTAZ novo do Xerife e anunciou, estufando o peito: — Procura-se o bando de Robin Hood, que roubou a Flecha de Ouro do rei!"
+    ],
+    [
+      "s3: Em vez de medo, a praça inteira explodiu numa RISADA!",
+      "s4: Uma feirante enxugou os olhos: — Roubou?",
+      "s5: Eu estava lá no TORNEIO!",
+      "s6: — Se era do rei, ele pegou escondido! — riu um rapaz.",
+      "s7: Uma menina imitou a flecha subindo às nuvens, zup, e todos riram do Xerife feito boneco de neve!"
+    ],
+    [
+      "s8: Encostado numa barraca de frutas, Cauã escutou cada pedacinho daquela história, de olhos brilhando.",
+      "s9: Era boa demais para ficar parada ali!",
+      "s10: Com um sorriso travesso, correu para o seu alaúde e transformou a trapalhada inteira numa cantiga saltitante."
+    ],
+    [
+      "s11: Dias depois, Cauã já cantava de aldeia em aldeia a canção da Flecha de Ouro: que o Xerife pegou a flecha do rei sem pedir, trapaceou, perdeu feio e agora jurava que foi roubada!",
+      "s12: E cada praça onde a música chegava caía na gargalhada!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na praça da feira de Nortigão, um pregoeiro lê um cartaz sobre um caixote enquanto a multidão plural cai na gargalhada e Cauã observa tudo encostado numa barraca com seu alaúde",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏹 O Cartaz Vira Piada — e Canção na Feira!",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CARTAZ",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RISADA",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TORNEIO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

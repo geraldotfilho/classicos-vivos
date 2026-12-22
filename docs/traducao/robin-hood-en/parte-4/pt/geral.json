@@ -1,0 +1,41 @@
+{
+  "obra": "Robin Hood",
+  "textos": [
+    {
+      "texto": "🎳 João Pequeno Abre Caminho Sem Machucar Ninguém!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "💧 Lady Mariana Dispara pela Água Rasa!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌊 A Correnteza Apagou Todo o Rastro!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🔒 Os Sete Amigos Presos — Mas as Provas Estão Salvas!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌟 A canção de Cauã já corre o reino inteiro! E, livre na estrada com as três provas guardadas na bolsa, Lady Mariana não vai descansar. Descubra na Parte 5 como a coragem do povo vai crescer de aldeia em aldeia!",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "Parte 5: A Força da Canção",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}
