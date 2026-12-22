@@ -22,7 +22,7 @@ window.VOZES_GRAVADAS = [
         idioma: 'en',
         nome: 'Storyteller',
         descricao: 'Recorded narration, with a warm British voice',
-        partes: [1, 2],
-        minutagem: [1, 2]
+        partes: [1, 2, 3],
+        minutagem: [1, 2, 3]
     }
 ];
