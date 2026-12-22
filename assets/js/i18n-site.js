@@ -1414,9 +1414,9 @@
             return;
         }
 
-        const url = salvo.url
+        const url = enderecoNoIdioma(salvo.url
             ? `${salvo.url}?page=${salvo.pagina}`
-            : `./dom-quixote/parte-${salvo.parte}.html?page=${salvo.pagina}`;
+            : `./dom-quixote/parte-${salvo.parte}.html?page=${salvo.pagina}`);
         const nomeObra = salvo.obra === 'Robin Hood' ? d.robinHood : d.domQuixote;
         container.classList.remove('hidden');
         container.innerHTML = `
