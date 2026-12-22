@@ -1,0 +1,58 @@
+{
+  "hash": "8b7049c6d1",
+  "capitulo": "🧂 Chapter 67 • The Truth Runs Down the Corridors",
+  "titulo": "Salt in the Milk and Notices Upside Down",
+  "texto": "The chorus and the truth about the arrow were already running from one person to the next along the palace corridors, from the kitchen to the stables. Nobody there took the Sheriff’s unfair orders seriously any more: he was losing support and respect in his very own house. So, one by one, they began to play tricks on him, the way ordinary folk always have.\n\nFirst thing in the morning, his warm {{MILK|MILK|☕}} arrived with salt in it instead of sugar. Mrs Celeste, who would never dream of playing with food, gave a wink: just a tiny pinch, and only in that one mug! The milk for the king and the Queen arrived just as usual, nice and sweet. Then his purple {{CLOAK|CLOAK|🧥}} came back from the laundry with a lovely little whiff of wet horse.\n\nOut in the street, every Wanted {{NOTICE|NO • TICE|🪧}} for Marian had been nailed to the wall upside down. The guards on their rounds marched so slowly that a snail overtook them!\n\nThe Sheriff went as purple as his cloak: “Who did this?” Nobody told a lie. Some shrugged their shoulders, others just hummed to themselves. Mrs Celeste put her hands on her hips, wooden spoon and all: “Aren’t you always saying you don’t need any proof, sir?” With no answer to give, the Sheriff took a sip of his milk… and pulled a face: salty!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "cafe",
+      "capa",
+      "cartaz"
+    ],
+    "itens": [
+      {
+        "id": "capa",
+        "palavra": "CLOAK",
+        "emoji": "🧥",
+        "dica": "This one says cl… oak, cloak! The cloak comes later: first thing in the morning, the Sheriff drinks his warm mmm… ilk!"
+      },
+      {
+        "id": "coroa",
+        "palavra": "CROWN",
+        "emoji": "👑",
+        "dica": "Crown? It starts just like cloak, but read right to the end: crown, like down! The crown belongs to the king, and nobody plays tricks on the king and the Queen! The tricks are only on the Sheriff."
+      },
+      {
+        "id": "cafe",
+        "palavra": "MILK",
+        "emoji": "☕"
+      },
+      {
+        "id": "cartaz",
+        "palavra": "NOTICE",
+        "emoji": "🙃",
+        "dica": "No… tiss, notice! The notices are outside, in the square. The Sheriff only goes out after drinking his milk and putting on his cloak!",
+        "acao": "celebrarJeitoDoPovo"
+      }
+    ]
+  },
+  "textos": {
+    "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!": "Read the cards and tap what happened on the Sheriff’s mixed-up day, from the morning to the street. Careful: one word doesn’t belong!",
+    "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente": "In a palace hall in the morning, the Sheriff pulls a face at his warm milk while the people who work in the palace walk past looking as innocent as can be",
+    "😤 Uma Manhã Muito Estranha para o Xerife": "😤 A Very Strange Morning for the Sheriff",
+    "A manhã do Xerife, na ordem:": "The Sheriff’s morning, in order:",
+    "CAFÉ": "MILK",
+    "CAPA": "CLOAK",
+    "CARTAZ": "NOTICE",
+    "sal": "salt",
+    "cavalo": "horse",
+    "cabeça": "upside",
+    "cavalo molhado": "wet horse",
+    "cabeça para baixo": "upside down",
+    "☕ Pfff! Café com Sal!": "☕ Pfff! Salty Warm Milk!",
+    "🐴 A Capa Roxa com Cheiro de Cavalo Molhado!": "🐴 The Purple Cloak That Smells of Wet Horse!",
+    "🙃 Cartazes de Cabeça para Baixo!": "🙃 Notices Upside Down!",
+    "Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!": "Salt in the milk, a cloak that smelt of horse and a notice upside down! And the people, with perfectly straight faces, just hummed the chorus!"
+  }
+}
