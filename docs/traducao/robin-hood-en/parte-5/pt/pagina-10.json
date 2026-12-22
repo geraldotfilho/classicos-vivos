@@ -1,0 +1,69 @@
+{
+  "indice": 10,
+  "hash": "df2d367664",
+  "capitulo": "📜 Capítulo 69 • O Decreto que Ninguém Cumpre",
+  "titulo": "Plac! Um carimbo sem tinta",
+  "texto": "O Xerife via verde por toda parte: no chapéu do carroceiro, na janela da padaria, até na corda do varal! Correu ao salão, onde o rei cochilava nas almofadas. — Majestade, assine este novo decreto! Proibido cantar Esperançar! Proibido pano verde! O rei rabiscou o nome sem nem abrir direito os olhos.\n\nCom tanta pressa, o Xerife esqueceu de molhar o {{CARIMBO|CA • RIM • BO|🔏}} na tinta. Bateu com força: plac! E nada. No papel, nem um pinguinho de roxo. O lugar do carimbo ficou branquinho, branquinho, feito lençol lavado.\n\nMesmo assim, o {{PREGOEIRO|PRE • GO • EI • RO|📢}}, que lê os avisos do reino em voz alta, subiu no caixote da praça. Leu tão baixinho, tão baixinho, que nem o pombo do telhado escutou. Depois, o Xerife mandou os guardas prenderem quem cantasse. Na praça, encontraram as próprias mães e avós cantando! Pararam, de boca aberta.\n\n— Filho, cantar não é crime — disse uma delas, ajeitando o capacete dele. Ninguém prendeu ninguém. Na feira, o {{DECRETO|DE • CRE • TO|📜}} sem carimbo virou piada: um feirante dobrou o papel em forma de chapéu e pôs na cabeça do seu burrinho. E a praça inteira cantou mais alto, rindo de orelha a orelha.",
+  "frases": [
+    [
+      "s1: O Xerife via verde por toda parte: no chapéu do carroceiro, na janela da padaria, até na corda do varal!",
+      "s2: Correu ao salão, onde o rei cochilava nas almofadas.",
+      "s3: — Majestade, assine este novo decreto!",
+      "s4: Proibido cantar Esperançar!",
+      "s5: Proibido pano verde!",
+      "s6: O rei rabiscou o nome sem nem abrir direito os olhos."
+    ],
+    [
+      "s7: Com tanta pressa, o Xerife esqueceu de molhar o CARIMBO na tinta.",
+      "s8: Bateu com força: plac!",
+      "s9: E nada.",
+      "s10: No papel, nem um pinguinho de roxo.",
+      "s11: O lugar do carimbo ficou branquinho, branquinho, feito lençol lavado."
+    ],
+    [
+      "s12: Mesmo assim, o PREGOEIRO, que lê os avisos do reino em voz alta, subiu no caixote da praça.",
+      "s13: Leu tão baixinho, tão baixinho, que nem o pombo do telhado escutou.",
+      "s14: Depois, o Xerife mandou os guardas prenderem quem cantasse.",
+      "s15: Na praça, encontraram as próprias mães e avós cantando!",
+      "s16: Pararam, de boca aberta."
+    ],
+    [
+      "s17: — Filho, cantar não é crime — disse uma delas, ajeitando o capacete dele.",
+      "s18: Ninguém prendeu ninguém.",
+      "s19: Na feira, o DECRETO sem carimbo virou piada: um feirante dobrou o papel em forma de chapéu e pôs na cabeça do seu burrinho.",
+      "s20: E a praça inteira cantou mais alto, rindo de orelha a orelha."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "O Xerife bate o carimbo num decreto que sai em branco enquanto, na praça, o pregoeiro lê baixinho e o povo canta",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📜 O Decreto que Ninguém Cumpre",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CARIMBO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PREGOEIRO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "DECRETO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

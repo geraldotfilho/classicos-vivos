@@ -1,0 +1,65 @@
+{
+  "indice": 7,
+  "hash": "5e37a10337",
+  "capitulo": "🎶 Capítulo 66 • O Preso da Gaita",
+  "titulo": "Na cela, o medo não cresce",
+  "texto": "De manhã, o sol entrou pela janelinha da cela de pedra. Seu Juca tocava a gaita prateada, que brilhava feito colher nova. Era um velhinho risonho, de bigode branco feito algodão. Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?\n\n— Sou cesteiro da feira, menino. Trançava {{CESTO|CES • TO|🧺}} de palha tão grande que cabia pão para a família inteira! Reclamei do imposto dobrado em voz alta. E me prenderam, sem julgamento, sem me deixar explicar nada. Ele piscou e soprou um fiozinho de {{MÚSICA|MÚ • SI • CA|🎵}} na gaita: — Eu toco para o medo não crescer.\n\nMestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca. Eu sei bem: já me prenderam por uma farinha que nem existia!\n\nNisso, a {{CHAVE|CHA • VE|🗝️}} de latão tilintou: era Bastião, o guarda, trazendo o café. — Lá fora, andam amarrando pano verde em tudo! Até no rabo da vaca da vizinha! O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana! Cauã estalou os dedos, Seu Juca soprou a gaita, e Bastião puxou o violãozinho que guardava no corredor para acompanhar os dois numa canção!",
+  "frases": [
+    [
+      "s1: De manhã, o sol entrou pela janelinha da cela de pedra.",
+      "s2: Seu Juca tocava a gaita prateada, que brilhava feito colher nova.",
+      "s3: Era um velhinho risonho, de bigode branco feito algodão.",
+      "s4: Grilo, que já não aguentava de curiosidade, perguntou: — Seu Juca, por que o senhor está preso?"
+    ],
+    [
+      "s5: — Sou cesteiro da feira, menino.",
+      "s6: Trançava CESTO de palha tão grande que cabia pão para a família inteira!",
+      "s7: Reclamei do imposto dobrado em voz alta.",
+      "s8: E me prenderam, sem julgamento, sem me deixar explicar nada.",
+      "s9: Ele piscou e soprou um fiozinho de MÚSICA na gaita: — Eu toco para o medo não crescer."
+    ],
+    [
+      "s10: Mestre Tomé pousou a mão no ombro dele e falou firme: — Reclamar de injustiça não é crime, Seu Juca.",
+      "s11: Eu sei bem: já me prenderam por uma farinha que nem existia!"
+    ],
+    [
+      "s12: Nisso, a CHAVE de latão tilintou: era Bastião, o guarda, trazendo o café.",
+      "s13: — Lá fora, andam amarrando pano verde em tudo!",
+      "s14: Até no rabo da vaca da vizinha!",
+      "s15: O bando sorriu, e Robin piscou para Grilo: só podia ser Mariana!",
+      "s16: Cauã estalou os dedos, Seu Juca soprou a gaita, e Bastião puxou o violãozinho que guardava no corredor para acompanhar os dois numa canção!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na cela de pedra iluminada pelo sol da manhã, o bando escuta Seu Juca tocar a gaita enquanto Cauã canta improvisando e o guarda Bastião acompanha no violão ao lado da bandeja de café",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎶 O Preso da Gaita",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CESTO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÚSICA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CHAVE",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

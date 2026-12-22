@@ -1,0 +1,35 @@
+{
+  "obra": "Robin Hood",
+  "textos": [
+    {
+      "texto": "☕ Pfff! Café com Sal!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🐴 A Capa Roxa com Cheiro de Cavalo Molhado!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🙃 Cartazes de Cabeça para Baixo!",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌟 O sol nasceu sobre a colina e a canção do povo já passou por cima dos muros, mas o portão do palácio continua fechado! O que o Rei Ricardo vai fazer quando escutar de verdade? Descubra na Parte 6!",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "Parte 6: O Hóspede Encapuzado e as Novas Leis",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}

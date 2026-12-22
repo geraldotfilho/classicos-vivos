@@ -1,0 +1,151 @@
+{
+  "indice": 11,
+  "hash": "c69b9d35aa",
+  "capitulo": "🏮 Capítulo 70 • Lanternas na Estrada",
+  "titulo": "Um rio de luzes rumo à colina",
+  "texto": "À noite, o povo das aldeias se juntou na estrada, cada um de {{LANTERNA|LAN • TER • NA|🏮}} e pano verde no braço. Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz e os guardas da fita. Atrás vinham famílias inteiras: avós, mães, pais e crianças nos ombros.\n\nA fila de luzinhas serpenteava pela estrada feito rio de vaga-lumes, rumo à colina. Ninguém ia querendo violência nem briga: levavam só lanternas, pão quentinho e a vontade firme de serem ouvidos e respeitados, como mereciam. As {{CRIANÇAS|CRI • AN • ÇAS|🧒}} levavam duas faixas do refrão, pintadas às pressas, com as letras todas grudadas!\n\nA estrada passava ao pé da cadeia. Pela janelinha da cela, o bando viu as luzinhas lá embaixo. — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno. Robin apertou a grade, de olhos brilhando. Cauã sorriu de coração cheio: a canção tinha virado estrada!\n\nDo lado de fora da cadeia, o guarda Bastião reconheceu a própria {{FAMÍLIA|FA • MÍ • LIA|👨‍👩‍👧‍👦}} na multidão: a mulher e os dois filhos, de lanterna no alto. Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!",
+  "frases": [
+    [
+      "s1: À noite, o povo das aldeias se juntou na estrada, cada um de LANTERNA e pano verde no braço.",
+      "s2: Na frente iam Mariana e Dona Rosa, com Mestra Helena, o juiz e os guardas da fita.",
+      "s3: Atrás vinham famílias inteiras: avós, mães, pais e crianças nos ombros."
+    ],
+    [
+      "s4: A fila de luzinhas serpenteava pela estrada feito rio de vaga-lumes, rumo à colina.",
+      "s5: Ninguém ia querendo violência nem briga: levavam só lanternas, pão quentinho e a vontade firme de serem ouvidos e respeitados, como mereciam.",
+      "s6: As CRIANÇAS levavam duas faixas do refrão, pintadas às pressas, com as letras todas grudadas!"
+    ],
+    [
+      "s7: A estrada passava ao pé da cadeia.",
+      "s8: Pela janelinha da cela, o bando viu as luzinhas lá embaixo.",
+      "s9: — Olhem, é o povo todo! — sussurrou Grilo, nos ombros de João Pequeno.",
+      "s10: Robin apertou a grade, de olhos brilhando.",
+      "s11: Cauã sorriu de coração cheio: a canção tinha virado estrada!"
+    ],
+    [
+      "s12: Do lado de fora da cadeia, o guarda Bastião reconheceu a própria FAMÍLIA na multidão: a mulher e os dois filhos, de lanterna no alto.",
+      "s13: Ele acenou com o braço inteiro, e a chave de latão balançou no cinto: tlim, tlim!"
+    ]
+  ],
+  "comandoAtividade": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+  "cartoes": {
+    "tipo": "separar",
+    "itens": [
+      {
+        "id": "mao",
+        "frase": "É DAR A MÃO",
+        "pista": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+        "fala": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+        "dicas": {
+          "2": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+          "3": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+          "6": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+          "7": "Mão é uma palavra inteirinha, não se separa! Escute: mão."
+        },
+        "emoji": "🤝"
+      },
+      {
+        "id": "mar",
+        "frase": "JUNTOS TEMOS FORÇA DE MAR",
+        "pista": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+        "fala": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+        "dicas": {
+          "3": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+          "8": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+          "14": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+          "17": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+          "19": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+          "20": "Mar é uma palavra só, curtinha: m, a, r, mar!"
+        },
+        "emoji": "🌊"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "separar",
+    "rotulo": "🏮 As faixas das crianças:",
+    "itens": [
+      {
+        "id": "mao",
+        "emoji": "🤝",
+        "frase": "É DAR A MÃO",
+        "pista": "As letras da faixa ficaram todas grudadas! Escute: é... dar... a... mão. Toque na última letra de cada palavra.",
+        "fala": "É dar a mão! Quatro palavras: é, dar, a, mão. O é e o a também são palavras, pequenininhas!",
+        "dicas": {
+          "2": "Éd? Não tem palavra éd! O é é uma palavrinha de uma letra só. Toque logo nele!",
+          "3": "Da... e ra? Escute: é... dar... a... mão. Dar termina com o som de erre!",
+          "6": "Mão é uma palavra inteirinha, não se separa! Escute: mão.",
+          "7": "Mão é uma palavra inteirinha, não se separa! Escute: mão."
+        }
+      },
+      {
+        "id": "mar",
+        "emoji": "🌊",
+        "frase": "JUNTOS TEMOS FORÇA DE MAR",
+        "pista": "Agora a faixa grande! Escute: juntos... temos... força... de... mar. Toque na última letra de cada palavra.",
+        "fala": "Juntos temos força de mar! Sozinho eu sou uma gotinha, mas juntos somos um mar de gente!",
+        "dicas": {
+          "3": "Jun... tos é uma palavra só, com dois pedacinhos: juntos! Os pedacinhos ficam grudados.",
+          "8": "Te... mos é uma palavra só: temos! Pedacinho não é palavra. Escute de novo: temos.",
+          "14": "For... ça é uma palavra só: força! Os pedacinhos ficam juntos.",
+          "17": "D sozinho não é palavra! A palavrinha é de: d, e. Toque no e!",
+          "19": "Mar é uma palavra só, curtinha: m, a, r, mar!",
+          "20": "Mar é uma palavra só, curtinha: m, a, r, mar!"
+        }
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.",
+      "onde": [
+        "página 11: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas verdes, e da janelinha da cela o bando vê as luzes passando",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏮 As Aldeias se Juntam na Estrada",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🏮 As faixas das crianças:",
+      "onde": [
+        "página 11: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CRIANÇAS",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FAMÍLIA",
+      "onde": [
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🤝 \"É Dar a Mão\": a Primeira Faixa Sobe!",
+      "onde": [
+        "página 11 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🏮 \"Juntos Temos Força de Mar\": a Estrada Inteira se Acende!",
+      "onde": [
+        "página 11 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

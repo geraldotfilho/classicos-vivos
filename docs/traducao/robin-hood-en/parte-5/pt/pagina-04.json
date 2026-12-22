@@ -1,0 +1,67 @@
+{
+  "indice": 4,
+  "hash": "c2279c32b2",
+  "capitulo": "🗺️ Capítulo 63 • Aldeia Chama Aldeia",
+  "titulo": "O Reino Vai Ficando Verde",
+  "texto": "De manhã cedinho, Mariana, Dona Rosa e os lavradores da Vila do Rio pegaram a estrada. Uns iam de carroça, outros a pé na poeira, e Dona Rosa na mula mansa: poc, poc. Mariana ia de capa comum, com o capuz baixo. Por onde passavam, o povo já cantarolava o refrão, desde a noite em que a canção escapou da cela.\n\nEm cada {{ALDEIA|AL • DEI • A|🏘️}}, Mariana contava o que levava na bolsinha e mostrava de pertinho a quem pedisse. E cada aldeia mandava alguém chamar a seguinte: uma menina na garupa da avó, um moleiro com farinha no bigode, uma feirante de cesto no braço. — Vá chamar a aldeia de lá!\n\nQuem quis amarrou pano verde na porta, na janela, no chapéu e até no cabresto de um burrinho. Quem desenhasse o {{MAPA|MA • PA|🗺️}} do reino naquela semana ia gastar muita tinta {{VERDE|VER • DE|💚}}: aldeia por aldeia, tudo ia ficando verdinho, feito grama depois da chuva.\n\nPor último, chegaram à Vila do Moinho, onde tudo tinha começado. O espantalho do milharal ganhou um pano verde no braço de palha e pareceu sorrir. E a roda do moinho girou, chuá, chuá, chuá, com uma fita verde dançando na ponta.",
+  "frases": [
+    [
+      "s1: De manhã cedinho, Mariana, Dona Rosa e os lavradores da Vila do Rio pegaram a estrada.",
+      "s2: Uns iam de carroça, outros a pé na poeira, e Dona Rosa na mula mansa: poc, poc.",
+      "s3: Mariana ia de capa comum, com o capuz baixo.",
+      "s4: Por onde passavam, o povo já cantarolava o refrão, desde a noite em que a canção escapou da cela."
+    ],
+    [
+      "s5: Em cada ALDEIA, Mariana contava o que levava na bolsinha e mostrava de pertinho a quem pedisse.",
+      "s6: E cada aldeia mandava alguém chamar a seguinte: uma menina na garupa da avó, um moleiro com farinha no bigode, uma feirante de cesto no braço.",
+      "s7: — Vá chamar a aldeia de lá!"
+    ],
+    [
+      "s8: Quem quis amarrou pano verde na porta, na janela, no chapéu e até no cabresto de um burrinho.",
+      "s9: Quem desenhasse o MAPA do reino naquela semana ia gastar muita tinta VERDE: aldeia por aldeia, tudo ia ficando verdinho, feito grama depois da chuva."
+    ],
+    [
+      "s10: Por último, chegaram à Vila do Moinho, onde tudo tinha começado.",
+      "s11: O espantalho do milharal ganhou um pano verde no braço de palha e pareceu sorrir.",
+      "s12: E a roda do moinho girou, chuá, chuá, chuá, com uma fita verde dançando na ponta."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Mariana, Dona Rosa e lavradores passam por feiras e moinhos enquanto panos verdes aparecem nas portas e janelas das aldeias",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🗺️ Aldeia Chama Aldeia",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "MAPA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDE",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "frase": "p4-s9",
+          "palavra": "verdinho"
+        },
+        "acao": "animarMapaVerde",
+        "tocavel": "verdinho"
+      }
+    ]
+  }
+}

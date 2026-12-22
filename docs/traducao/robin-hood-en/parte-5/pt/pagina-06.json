@@ -1,0 +1,230 @@
+{
+  "indice": 6,
+  "hash": "31046c4d52",
+  "capitulo": "🔎 Capítulo 65 • As Testemunhas",
+  "titulo": "Um nome depois do outro na lista",
+  "texto": "Os papéis precisavam de testemunhas: pessoas que viram tudo com os próprios olhos e podem contar a verdade ao rei. Com papel e pena, Mariana e Dona Rosa foram atrás delas. Primeiro, Mestra Helena girou a chave do {{COFRE|CO • FRE|🔐}}: créc! Lá dentro, brilhava a Flecha de Ouro. — Fui eu que assinei aquele recibo! Mariana anotou o primeiro nome.\n\nDepois, por recado de Dona Rosa, vieram os dois guardas da {{FITA|FI • TA|🎀}}, de pano verde no bolso. Riram sem jeito: — Ficamos enrolados feito pacote de presente! Então baixaram a voz, de orelhas vermelhas: — Carregamos a barreira por ordem do Xerife. Queremos consertar isso! Mariana anotou mais dois nomes.\n\nPor último, acharam o juiz do torneio, de {{TAMBOR|TAM • BOR|🥁}} debaixo do braço. Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio. Eu vi! Mariana escreveu o nome dele com letra redondinha.\n\nCada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto! O juiz bateu o tambor: tum, tum, tum. À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro testemunhas no papel.",
+  "frases": [
+    [
+      "s1: Os papéis precisavam de testemunhas: pessoas que viram tudo com os próprios olhos e podem contar a verdade ao rei.",
+      "s2: Com papel e pena, Mariana e Dona Rosa foram atrás delas.",
+      "s3: Primeiro, Mestra Helena girou a chave do COFRE: créc!",
+      "s4: Lá dentro, brilhava a Flecha de Ouro.",
+      "s5: — Fui eu que assinei aquele recibo!",
+      "s6: Mariana anotou o primeiro nome."
+    ],
+    [
+      "s7: Depois, por recado de Dona Rosa, vieram os dois guardas da FITA, de pano verde no bolso.",
+      "s8: Riram sem jeito: — Ficamos enrolados feito pacote de presente!",
+      "s9: Então baixaram a voz, de orelhas vermelhas: — Carregamos a barreira por ordem do Xerife.",
+      "s10: Queremos consertar isso!",
+      "s11: Mariana anotou mais dois nomes."
+    ],
+    [
+      "s12: Por último, acharam o juiz do torneio, de TAMBOR debaixo do braço.",
+      "s13: Ele estufou o peito: — Mesmo com a barreira, a flecha do viajante caiu no meio do meio.",
+      "s14: Eu vi!",
+      "s15: Mariana escreveu o nome dele com letra redondinha."
+    ],
+    [
+      "s16: Cada um fez a mesma promessa: — Quando o povo for ao palácio, eu vou junto!",
+      "s17: O juiz bateu o tambor: tum, tum, tum.",
+      "s18: À luz da vela, Mariana releu a lista: três provas na bolsinha e quatro testemunhas no papel."
+    ]
+  ],
+  "comandoAtividade": "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "cofre",
+      "fita",
+      "tambor"
+    ],
+    "itens": [
+      {
+        "id": "cofre",
+        "palavra": "COFRE",
+        "silabas": "CO • FRE",
+        "falta": "CO",
+        "posicao": 0,
+        "emoji": "🔐",
+        "figura": "p6-fig-cofre.webp",
+        "opcoes": [
+          "CO",
+          "GO",
+          "CA"
+        ],
+        "dicas": {
+          "GO": "Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.",
+          "CA": "Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!"
+        }
+      },
+      {
+        "id": "fita",
+        "palavra": "FITA",
+        "silabas": "FI • TA",
+        "falta": "TA",
+        "posicao": 2,
+        "emoji": "🎀",
+        "figura": "p6-fig-fita.webp",
+        "opcoes": [
+          "TA",
+          "DA",
+          "LA"
+        ],
+        "dicas": {
+          "DA": "Com DA, fica fida! Fida não existe! Escute de novo: fi... ta... fita! Termina com o som de tatu.",
+          "LA": "Com LA, fica fila! Fila é gente esperando a vez, não enrola guarda nenhum! Escute de novo: fi... ta... fita!"
+        }
+      },
+      {
+        "id": "tambor",
+        "palavra": "TAMBOR",
+        "silabas": "TAM • BOR",
+        "falta": "TAM",
+        "posicao": 0,
+        "emoji": "🥁",
+        "figura": "p6-fig-tambor.webp",
+        "opcoes": [
+          "TAM",
+          "DAM",
+          "TA"
+        ],
+        "dicas": {
+          "DAM": "Com DAM, fica dambor! Dambor não existe! Escute de novo: tam... bor... tambor! Começa com o som de tatu.",
+          "TA": "Com TA, fica tabor! Faltou o som que sai pelo nariz: taaam! Escute: tam... bor... tambor!"
+        }
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "completar",
+    "rotulo": "📝 A lista das testemunhas:",
+    "ordem": [
+      "cofre",
+      "fita",
+      "tambor"
+    ],
+    "itens": [
+      {
+        "id": "cofre",
+        "palavra": "COFRE",
+        "silabas": "CO • FRE",
+        "falta": "CO",
+        "posicao": 0,
+        "figura": "p6-fig-cofre.webp",
+        "emoji": "🔐",
+        "opcoes": [
+          "CO",
+          "GO",
+          "CA"
+        ],
+        "dicas": {
+          "GO": "Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.",
+          "CA": "Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!"
+        }
+      },
+      {
+        "id": "fita",
+        "palavra": "FITA",
+        "silabas": "FI • TA",
+        "falta": "TA",
+        "posicao": 2,
+        "figura": "p6-fig-fita.webp",
+        "emoji": "🎀",
+        "opcoes": [
+          "TA",
+          "DA",
+          "LA"
+        ],
+        "dicas": {
+          "DA": "Com DA, fica fida! Fida não existe! Escute de novo: fi... ta... fita! Termina com o som de tatu.",
+          "LA": "Com LA, fica fila! Fila é gente esperando a vez, não enrola guarda nenhum! Escute de novo: fi... ta... fita!"
+        }
+      },
+      {
+        "id": "tambor",
+        "palavra": "TAMBOR",
+        "silabas": "TAM • BOR",
+        "falta": "TAM",
+        "posicao": 0,
+        "figura": "p6-fig-tambor.webp",
+        "emoji": "🥁",
+        "opcoes": [
+          "TAM",
+          "DAM",
+          "TA"
+        ],
+        "dicas": {
+          "DAM": "Com DAM, fica dambor! Dambor não existe! Escute de novo: tam... bor... tambor! Começa com o som de tatu.",
+          "TA": "Com TA, fica tabor! Faltou o som que sai pelo nariz: taaam! Escute: tam... bor... tambor!"
+        }
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.",
+      "onde": [
+        "página 6: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "📝 Quem Viu de Perto Vai Contar",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📝 A lista das testemunhas:",
+      "onde": [
+        "página 6: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "COFRE",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FITA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TAMBOR",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🔐 Mestra Helena e a Flecha no Cofre",
+      "onde": [
+        "página 6 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🎀 Os Guardas da Fita Contam Tudo",
+      "onde": [
+        "página 6 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🥁 O Juiz Rufa o Tambor e Vai Junto",
+      "onde": [
+        "página 6 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

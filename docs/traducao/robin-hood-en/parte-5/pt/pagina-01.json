@@ -1,0 +1,90 @@
+{
+  "indice": 1,
+  "hash": "759f9d7811",
+  "capitulo": "🌊 Capítulo 60 • A Outra Margem",
+  "titulo": "Pegadas de Trás para a Frente",
+  "texto": "O dia inteiro, Lady Mariana andou riacho abaixo, pela água rasa, para não deixar rastro. Só quando escureceu, plof, ela subiu na outra margem, pingando da capa até as botas. Onde estariam os sete amigos agora? Apertou a bolsinha bem fechada: as três provas continuavam sequinhas.\n\nEntão o vento trouxe uma cantiga lá de longe. Não era a voz de Cauã. Eram muitas vozes juntas, vindas das aldeias: \"Esperançar, esperançar, não é sentar pra esperar!\" Mariana sorriu no escuro. Ela não estava sozinha.\n\nDo outro lado da água, uma lanterna balançava entre as árvores. Era Gisberto, procurando a trilha. Mariana pensou feito rastreador: ele quer pegadas? Pois vai ganhar pegadas! Andou pelo barro até o brejo, deixando uma {{PEGADA|PE • GA • DA|👣}} atrás da outra. Depois voltou de costas, pisando dentro das mesmas marcas, e saiu pulando de {{PEDRA|PE • DRA|🪨}} em pedra para o lado oposto.\n\nGisberto cruzou o riacho, achou as pegadas fresquinhas e sorriu, frio. Seguiu as marcas sem perder nenhuma. Elas terminavam no brejo, onde só havia lama e um {{SAPO|SA • PO|🐸}} gordo: croac! Gisberto era muito bom no que fazia. Mas, naquela noite, Mariana foi melhor. Ela já ia longe, rumo às terras do rio.",
+  "frases": [
+    [
+      "s1: O dia inteiro, Lady Mariana andou riacho abaixo, pela água rasa, para não deixar rastro.",
+      "s2: Só quando escureceu, plof, ela subiu na outra margem, pingando da capa até as botas.",
+      "s3: Onde estariam os sete amigos agora?",
+      "s4: Apertou a bolsinha bem fechada: as três provas continuavam sequinhas."
+    ],
+    [
+      "s5: Então o vento trouxe uma cantiga lá de longe.",
+      "s6: Não era a voz de Cauã.",
+      "s7: Eram muitas vozes juntas, vindas das aldeias: \"Esperançar, esperançar, não é sentar pra esperar!\"",
+      "s8: Mariana sorriu no escuro.",
+      "s9: Ela não estava sozinha."
+    ],
+    [
+      "s10: Do outro lado da água, uma lanterna balançava entre as árvores.",
+      "s11: Era Gisberto, procurando a trilha.",
+      "s12: Mariana pensou feito rastreador: ele quer pegadas?",
+      "s13: Pois vai ganhar pegadas!",
+      "s14: Andou pelo barro até o brejo, deixando uma PEGADA atrás da outra.",
+      "s15: Depois voltou de costas, pisando dentro das mesmas marcas, e saiu pulando de PEDRA em pedra para o lado oposto."
+    ],
+    [
+      "s16: Gisberto cruzou o riacho, achou as pegadas fresquinhas e sorriu, frio.",
+      "s17: Seguiu as marcas sem perder nenhuma.",
+      "s18: Elas terminavam no brejo, onde só havia lama e um SAPO gordo: croac!",
+      "s19: Gisberto era muito bom no que fazia.",
+      "s20: Mas, naquela noite, Mariana foi melhor.",
+      "s21: Ela já ia longe, rumo às terras do rio."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Cena panorâmica à noite: à esquerda, Lady Mariana pula de pedra em pedra fugindo pelo riacho enquanto suas pegadas de bota na lama apontam para o lado oposto, seguindo pela mata até o brejo à direita, onde Gisberto ajoelhado de costas ilumina o fim do rastro diante de um sapo gordo",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌊 Mariana Foge pelas Pedras — Pegadas para o Lado Oposto",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PEDRA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PEGADA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SAPO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "SEGUIU"
+        },
+        "acao": "p1SeguirPegadas",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "CROAC"
+        },
+        "acao": "p1Coachar",
+        "tocavel": true
+      }
+    ]
+  }
+}
