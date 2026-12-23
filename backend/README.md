@@ -36,6 +36,7 @@ Ponte serverless mínima (zero dependências externas) que recebe:
 ## 4. Como usar
 - **No seu tablet**: abra qualquer livro (ou `sobre.html`), toque no botão de anotação (ou no bloco *Modo Autor* em `sobre.html`) e informe sua `AUTHOR_KEY` uma única vez. A partir daí, o botão abre direto sem trava infantil, suas notas vão como `revisao-autor` e até funcionam offline (ficam na fila até reconectar).
 - **Para moderar comentários**: acesse `https://<sua-url-vercel>/admin` e entre com a mesma `AUTHOR_KEY`.
+- **Se errar a chave 5 vezes**: a ponte pede uma espera, de 1 a 15 minutos, e diz quanto falta. Para destravar na hora, apague no Supabase as linhas de `cv_rate_limits` cuja `chave` começa com `aut:`.
 - **Com agentes de IA**: abra uma nova sessão e diga *"liste os pedidos de revisão do site"*. O agente mostra a lista (`npm run revisoes`), você responde os números que aprova, e só esses são tratados (`docs/arquitetura/IDIOMAS-E-SITE.md` §2.10).
 - **Para desenvolver**: sirva o site e a ponte em `localhost` e abra o livro com `?api=http://localhost:3000/api`. Fora do `localhost` esse parâmetro é ignorado.
 

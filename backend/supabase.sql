@@ -36,7 +36,8 @@ create table if not exists public.cv_comentarios (
 
 create index if not exists idx_cv_comentarios_slug_status on public.cv_comentarios (slug, status, criado_em desc);
 
--- 3. Controle simples de taxa (anti-spam) por janela de 1 hora
+-- 3. Controle simples de taxa (anti-spam) por janela de 1 hora.
+--    Linhas "aut:" são erros da chave do autor (lib/limite-chave.js): contagem = erros, janela_inicio = o último.
 create table if not exists public.cv_rate_limits (
     chave text primary key,
     contagem integer not null default 1,

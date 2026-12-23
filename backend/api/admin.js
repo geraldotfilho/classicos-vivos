@@ -1,4 +1,5 @@
-import { aplicarCors, ehAutorValido, lerJson, responderJson } from '../lib/http.js';
+import { aplicarCors, lerJson, responderJson } from '../lib/http.js';
+import { avisarEspera, conferirChaveAutor } from '../lib/limite-chave.js';
 import { supabaseFetch } from '../lib/supabase.js';
 
 function extrairChave(req) {
@@ -11,8 +12,10 @@ function extrairChave(req) {
 export default async function handler(req, res) {
     if (aplicarCors(req, res)) return;
 
-    if (!ehAutorValido(extrairChave(req))) {
-        return responderJson(res, 401, { erro: 'Acesso restrito ao autor.' });
+    const conferencia = await conferirChaveAutor(req, extrairChave(req));
+    if (!conferencia.ok) {
+        avisarEspera(res, conferencia);
+        return responderJson(res, conferencia.status, { erro: conferencia.erro });
     }
 
     if (req.method === 'GET') {

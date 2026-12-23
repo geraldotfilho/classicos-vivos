@@ -353,8 +353,8 @@
                 await enviarRevisaoApi({ ...item, chaveAutor: item.chaveAutor || chaveAutor() });
                 enviados++;
             } catch (err) {
-                // Erro de rede mantém na fila; erro 4xx definitivo descarta após registro
-                if (!err.status || err.status >= 500) restantes.push(item);
+                // Rede, servidor ou limite de tentativas (429): fica na fila; outro 4xx é definitivo e descarta
+                if (!err.status || err.status >= 500 || err.status === 429) restantes.push(item);
             }
         }
         salvarFila(restantes);

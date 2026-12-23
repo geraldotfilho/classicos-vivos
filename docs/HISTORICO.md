@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-23 — Segurança: limite de tentativas da chave do autor
+- Pedido do humano ("Limitar e publicar"). Depois de 5 erros, espera de 1 a 15 minutos, contada por endereço de rede; acertar zera. Vale para o Modo Autor, as anotações com chave e o `/admin` (§2.10; `backend/lib/limite-chave.js`). Usa a tabela `cv_rate_limits`, sem mudança no banco.
+- `colaboracao.js`: anotação da fila offline recusada pela espera fica na fila, não se perde. O `/admin` mostra quanto falta.
+- Decisão do humano: a chave do autor atual fica, por já ser longa e aleatória.
+- Conferido em simulação (erros nos três caminhos, 60 pedidos ao mesmo tempo, outra rede, banco fora do ar). Não conferido na ponte publicada nem num tablet. Gasto: US$ 0,00.
+
 ## 2026-12-23 — Segurança: endereço fixo do serviço e Issues só com aprovação
 - Pedido do humano ("Corrigir e publicar"), depois do estudo de segurança dos projetos dele.
 - `assets/js/colaboracao.js`: anotações, chave do autor e avaliações vão sempre para o endereço oficial. Link com `?api=` não muda mais o destino, e o endereço que algum aparelho tenha guardado é apagado. Desenvolvimento em `localhost` continua possível, só entre endereços locais.

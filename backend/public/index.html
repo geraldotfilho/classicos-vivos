@@ -177,6 +177,10 @@ async function carregarLista() {
         return;
     }
     const dados = await res.json();
+    if (res.status === 429 && document.getElementById('tela-painel').classList.contains('hidden')) {
+        mostrarLogin(dados.erro);
+        return;
+    }
     if (!res.ok) {
         err.textContent = dados.erro || 'Erro ao carregar.';
         err.classList.remove('hidden');
@@ -249,7 +253,8 @@ document.getElementById('lista').addEventListener('click', async (e) => {
         body: JSON.stringify({ id, acao })
     });
     if (!res.ok) {
-        alert('Erro ao executar ação.');
+        const dados = await res.json().catch(() => ({}));
+        alert(res.status === 429 && dados.erro ? dados.erro : 'Erro ao executar ação.');
         btn.disabled = false;
         return;
     }

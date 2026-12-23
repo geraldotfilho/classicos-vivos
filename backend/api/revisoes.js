@@ -1,4 +1,5 @@
-import { aplicarCors, ehAutorValido, ipHash, lerJson, responderJson } from '../lib/http.js';
+import { aplicarCors, ipHash, lerJson, responderJson } from '../lib/http.js';
+import { avisarEspera, conferirChaveAutor } from '../lib/limite-chave.js';
 import { verificarRateLimit } from '../lib/supabase.js';
 
 function limparTexto(val, max = 3000) {
@@ -73,18 +74,18 @@ export default async function handler(req, res) {
 
     const chave = typeof body.chaveAutor === 'string' ? body.chaveAutor.trim() : '';
 
-    // Endpoint usado pela tela de ativação do Modo Autor para validar a chave sem abrir Issue
-    if (body.verificar === true) {
-        return responderJson(res, ehAutorValido(chave) ? 200 : 401, {
-            ok: ehAutorValido(chave),
-            erro: ehAutorValido(chave) ? undefined : 'Chave do autor inválida.'
-        });
+    // Toda chave recebida passa pelo mesmo limite de tentativas, na ativação ou junto de uma anotação
+    const conferencia = chave || body.verificar === true ? await conferirChaveAutor(req, chave) : null;
+    if (conferencia && !conferencia.ok) {
+        avisarEspera(res, conferencia);
+        return responderJson(res, conferencia.status, { ok: false, erro: conferencia.erro });
     }
+    const ehAutor = Boolean(conferencia?.ok);
 
-    if (chave && !ehAutorValido(chave)) {
-        return responderJson(res, 401, { erro: 'Chave do autor inválida. Confira a chave nas configurações.' });
+    // Usado pela tela de ativação do Modo Autor para validar a chave sem abrir Issue
+    if (body.verificar === true) {
+        return responderJson(res, 200, { ok: true });
     }
-    const ehAutor = ehAutorValido(chave);
 
     const texto = limparTexto(body.texto, 3000);
     if (texto.length < 3) {

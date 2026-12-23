@@ -40,7 +40,6 @@ Fora da tabela: ***Viagem ao Centro da Terra no Século XXI*** está na fase 0 (
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).
 - **Escolher**, se quiser, uma das três finalistas do hino em baião completo ([`narracao/experimentos-baiao-quem-divide.md`](narracao/experimentos-baiao-quem-divide.md)); os áudios estão só no computador em que foram gerados. Sem escolha, fica a gravação atual.
-- **Trocar a chave do autor** na Vercel e no tablet, por precaução, depois do ajuste de 2026-12-23: passo a passo em [`backend/README.md`](../backend/README.md) §5.
 - **Reenviar** o `sitemap.xml` no Search Console, e abrir um livro no tablet sem internet para ver o contador novo funcionar.
 
 ## 4. Ainda não conferido
