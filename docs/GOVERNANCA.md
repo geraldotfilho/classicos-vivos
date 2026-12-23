@@ -44,7 +44,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/ARTE-PELA-API.md` | ilustração: método, preços, lições (API e Antigravity) |
 | `docs/TODO-NARRACAO.md` | narração: decisões do humano, método, conferência, consertos |
 | `docs/estudos/LYRIA-CANCOES.md` | canções no Lyria |
-| `docs/estudos/SONS-ROBIN-HOOD.md` | Candidatos de sons reais para as animações de *Robin Hood* Partes 2 a 5 |
+| `docs/estudos/SONS-ROBIN-HOOD.md` | Sons das animações de *Robin Hood* Partes 2 a 5: o que o humano escolheu |
 | `docs/EQUIPE-SWARM.md` | equipe no Antigravity: papéis, **modelos em vigor**, fluxo e abertura |
 | `docs/EQUIPE-TRADUCAO-INGLES.md` | equipe e fluxo da tradução inglesa, com `docs/traducao/GLOSSARIO-ROBIN-HOOD-EN.md` |
 | `docs/RECEITA-COORDENADOR-CLAUDE.md` | como o Claude coordena uma equipe de subagentes |

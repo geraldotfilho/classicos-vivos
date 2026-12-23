@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-23 — Robin Hood: sons escolhidos pelo humano
+- Das 23 cenas com som sintetizado, 14 passaram a tocar áudio real CC0, 8 ficaram como estavam por escolha dele e 1 (acorde da Parte 4) espera nova escolha. Lista: [`estudos/SONS-ROBIN-HOOD.md`](estudos/SONS-ROBIN-HOOD.md).
+- `livro.js` ganhou `tocarEfeitoGravado` e `prepararEfeitos`. Saiu a reserva sintetizada do sapo da Parte 5.
+- Os três anéis da corneta (Parte 3) agora saem a cada 0,8 s, junto dos sopros.
+- Conferido no navegador, em português e inglês: cada palavra dispara o som certo. Não conferido: volume junto da narração e num tablet. Gasto: US$ 0,00.
+
 ## 2026-12-23 — Robin Hood: página para escolher os sons reais
 - Pedido do humano. Página privada com 23 momentos das Partes 2 a 5 e três sons CC0 para cada um, ao lado do som atual (pedido dele, para comparar); lista em [`estudos/SONS-ROBIN-HOOD.md`](estudos/SONS-ROBIN-HOOD.md).
 - Nada mudou no livro: os sons entram depois da escolha. Ninguém escutou os candidatos ainda. Gasto: US$ 0,00.

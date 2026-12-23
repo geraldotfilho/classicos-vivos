@@ -852,7 +852,12 @@
         ];
         const st = { etapaPalavra: 0, ultimoUsados: 0 };
 
+        // Gravados (CC0), escolhidos de ouvido pelo humano: guardas no capim fofo, tchibum no riacho, correnteza.
+        // O acorde da etapa 4 segue sintetizado até ele escolher outro (docs/estudos/SONS-ROBIN-HOOD.md).
+        const GRAVADOS = { 1: 'parte4-tombo-capim', 2: 'parte4-tchibum', 3: 'parte4-correnteza' };
+        if (typeof prepararEfeitos === 'function') window.addEventListener('load', () => prepararEfeitos(Object.values(GRAVADOS)));
         function somEtapa(etapa) {
+            if (GRAVADOS[etapa]) { tocarEfeitoGravado(GRAVADOS[etapa]); return; }
             try {
                 if (typeof soundEnabled !== 'undefined' && !soundEnabled) return;
                 const ctx = typeof getAudioContext === 'function' ? getAudioContext() : null;
@@ -869,20 +874,7 @@
                     o.connect(g); g.connect(ctx.destination);
                     o.start(t + (atraso || 0)); o.stop(t + (atraso || 0) + dur + 0.03);
                 };
-                if (etapa === 1) {
-                    // Pof! Três guardas caindo feito pinos de boliche no capim fofo
-                    nota('triangle', 220, 78, 0.18, 0.16, 0);
-                    nota('sine', 340, 170, 0.12, 0.10, 0.10);
-                    nota('sine', 290, 140, 0.12, 0.09, 0.20);
-                } else if (etapa === 2) {
-                    // Tchibum, tchibum! Dois respingos luminosos no riacho raso
-                    nota('sine', 360, 760, 0.13, 0.11, 0);
-                    nota('sine', 420, 880, 0.14, 0.11, 0.16);
-                } else if (etapa === 3) {
-                    // Correnteza serena apagando o rastro (dois tons calmos descendo)
-                    nota('sine', 520, 390, 0.24, 0.09, 0);
-                    nota('sine', 440, 330, 0.28, 0.08, 0.16);
-                } else if (etapa === 4) {
+                if (etapa === 4) {
                     // Acorde firme e sereno: amigos presos, provas salvas
                     nota('triangle', 262, 262, 0.36, 0.08, 0);
                     nota('triangle', 330, 330, 0.36, 0.07, 0.06);

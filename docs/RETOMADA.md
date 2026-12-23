@@ -29,7 +29,7 @@ Fora da tabela: ***Viagem ao Centro da Terra no Século XXI*** está na fase 0 (
 
 **Deixar *Robin Hood* redondo antes da próxima obra** (decisão do humano, 2026-12-23). Narração cortada, texto antigo da Parte 3 e as duas gravuras já foram corrigidos. Falta:
 
-1. **Trocar os sons sintetizados** das Partes 2 a 5 por áudio real CC0, depois que ele escolher na página de sons ([`estudos/SONS-ROBIN-HOOD.md`](estudos/SONS-ROBIN-HOOD.md); `BACKLOG.md` M-17).
+1. **Escolher o acorde** da Parte 4, pág. 17 (`BACKLOG.md` M-17). Os outros 14 sons escolhidos por ele já entraram.
 2. Depois, a próxima frente: ***Viagem ao Centro da Terra*** (A-11) ou a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 
 ## 3. O que espera o humano 🛑

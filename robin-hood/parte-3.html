@@ -312,9 +312,10 @@
             } catch (e) { /* sem som, sem problema */ }
         }
         const apito = () => tom('sine', 1500, 260, 0.62, 0.16, 0, 7);             // fiiiiuuu (o queixo descendo)
-        const boing = () => { tom('triangle', 110, 260, 0.12, 0.22, 0); tom('triangle', 260, 90, 0.5, 0.18, 0.11, 18); };
+        const boing = () => tocarEfeitoGravado('parte3-queixo-boing');             // gravado (CC0)
         const pop = () => tom('sine', 300, 900, 0.12, 0.14, 0);                    // o queixo volta: plop!
-        const sopro = (atraso) => { tom('sawtooth', 392, 392, 0.36, 0.11, atraso, 5); tom('sawtooth', 588, 588, 0.36, 0.05, atraso, 5); };
+        const tresSopros = () => tocarEfeitoGravado('parte3-corneta-tres');         // gravado (CC0): um sopro a cada 0,8 s
+        if (typeof prepararEfeitos === 'function') window.addEventListener('load', () => prepararEfeitos(['parte3-queixo-boing', 'parte3-corneta-tres']));
 
         function fase(f) { st.fase = f; const p = el('rh3-p6-palco'); if (p) p.dataset.fase = f; }
         function legenda(t) { const b = el('lens-badge-6'); if (b && t) b.textContent = t; }
@@ -322,7 +323,7 @@
 
         function html() {
             const img = (nome) => `<img id="rh3-${nome}" class="rh3-p6-img rh3-${nome}-img" src="./imagens/parte-3/${nome}.webp" alt="" draggable="false" />`;
-            const aneis = [0, 0.5, 1.0].map(d => `<circle class="rh3-p6-anel" cx="640" cy="290" r="38" fill="none" stroke="#FFD75E" stroke-width="7" style="--d:${d}s"/>
+            const aneis = [0, 0.8, 1.6].map(d => `<circle class="rh3-p6-anel" cx="640" cy="290" r="38" fill="none" stroke="#FFD75E" stroke-width="7" style="--d:${d}s"/>
                             <circle class="rh3-p6-anel" cx="640" cy="290" r="24" fill="none" stroke="#FFF4C2" stroke-width="5" style="--d:${d + 0.12}s"/>`).join('');
             return `<div id="rh3-p6-palco" class="rh3-p6-palco" data-fase="antes" aria-hidden="true">
                 <div id="rh3-p6-mundo" class="rh3-p6-mundo">
@@ -359,7 +360,7 @@
         function corneta(api, ctx) {
             if (ctx && ctx.instantaneo) return;
             legenda('📯 Tuuu, Tuuu, Tuuu! Três Sopros da Corneta!');
-            [0, 0.5, 1.0].forEach(sopro);
+            tresSopros();
             if (!reduzido()) reiniciarAnim(el('rh3-p6-aneis'), 'toca');
         }
         // "De trás dos troncos e arbustos surgiram..."

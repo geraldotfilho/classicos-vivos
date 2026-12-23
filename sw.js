@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-17bd8b0f701f';
+const CACHE = 'classicos-vivos-b4c217103c5e';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -109,11 +109,11 @@ const FILES = [
     ],
     [
         "./assets/js/livro.js",
-        "419fb762"
+        "6e3580f5"
     ],
     [
         "./assets/js/offline-manager.js",
-        "e47b2c92"
+        "f8add25f"
     ],
     [
         "./assets/js/texto.js",
@@ -1196,6 +1196,78 @@ const FILES = [
         "e9cd717a"
     ],
     [
+        "./robin-hood/audio/efeitos/parte2-farinha-puf.mp3",
+        "dc071079"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte2-povo-vivas.mp3",
+        "6e52f31c"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte3-corneta-tres.mp3",
+        "3337e279"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte3-queixo-boing.mp3",
+        "2fa9b727"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte4-correnteza.mp3",
+        "8241e9ff"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte4-tchibum.mp3",
+        "034a94b0"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte4-tombo-capim.mp3",
+        "34d287ed"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-aldeia-1.mp3",
+        "962e0f19"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-aldeia-2.mp3",
+        "24a679c8"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-aldeia-3.mp3",
+        "1cfb00bd"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-aldeia-4.mp3",
+        "c5982e32"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-aldeias-juntas.mp3",
+        "c15573b2"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-bolinho-pof.mp3",
+        "c1016428"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-cafe-cuspe.mp3",
+        "c2495156"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-cartaz-papel.mp3",
+        "8112f6cc"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-cavalo-bufa.mp3",
+        "cb9c5bbb"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-lancas-clanc.mp3",
+        "03375535"
+    ],
+    [
+        "./robin-hood/audio/efeitos/parte5-tambor-quatro.mp3",
+        "953225d8"
+    ],
+    [
         "./robin-hood/imagens/parte-1/camadas/p0-passarinhos.webp",
         "41c33a3e"
     ],
@@ -2201,19 +2273,19 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-2.html",
-        "f328a2b0"
+        "77cfe10a"
     ],
     [
         "./robin-hood/parte-3.html",
-        "1d355f3b"
+        "0f4b6eb5"
     ],
     [
         "./robin-hood/parte-4.html",
-        "82a017ee"
+        "3ed95662"
     ],
     [
         "./robin-hood/parte-5.html",
-        "f199970a"
+        "df57bebc"
     ],
     [
         "./robin-hood/parte-6.html",

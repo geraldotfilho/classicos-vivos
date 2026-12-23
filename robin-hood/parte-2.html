@@ -1760,8 +1760,10 @@
                 });
             } catch (e) { /* sem som */ }
         }
-        const vivas = () => { ruido(2.2, 900, 0.16, 0.35); ruido(1.6, 2200, 0.06, 0.2); };   // o "uêêê!" do povo
-        const puf = () => { ruido(0.9, 500, 0.3, 0.03); };
+        // Gravados (CC0), escolhidos de ouvido pelo humano; as fitas e os tambores seguem sintetizados por escolha dele
+        const vivas = () => tocarEfeitoGravado('parte2-povo-vivas');
+        const puf = () => tocarEfeitoGravado('parte2-farinha-puf');
+        if (typeof prepararEfeitos === 'function') window.addEventListener('load', () => prepararEfeitos(['parte2-povo-vivas', 'parte2-farinha-puf']));
 
         // ---- chapéus de papel jogados para o alto (sobem, giram e caem de volta) ----
         const CHAPEUS = [

@@ -1270,6 +1270,38 @@ function getAudioContext() {
     return audioCtx;
 }
 
+/* Efeitos GRAVADOS das cenas (<livro>/audio/efeitos/*.mp3, docs/arquitetura/MOTOR.md §2.1). Tocam no mesmo AudioContext
+   que o toque da criança já liberou, então funcionam também quando é a narração que dispara a cena, e podem se sobrepor.
+   Sem o arquivo ou com o som desligado, a cena segue em silêncio. */
+const efeitosGravados = {};
+function carregarEfeito(nome) {
+    if (!efeitosGravados[nome]) {
+        efeitosGravados[nome] = fetch(`./audio/efeitos/${nome}.mp3`)
+            .then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); });
+        efeitosGravados[nome].catch(() => { delete efeitosGravados[nome]; });   // sem rede agora: tenta de novo no próximo toque
+    }
+    return efeitosGravados[nome];
+}
+function prepararEfeitos(nomes) { nomes.forEach(n => carregarEfeito(n).catch(() => {})); }
+async function tocarEfeitoGravado(nome) {
+    if (!soundEnabled) return;
+    try {
+        const ctx = getAudioContext();
+        const pedido = ctx.currentTime;
+        let dados = await carregarEfeito(nome);
+        if (!(dados instanceof AudioBuffer)) {
+            // decodeAudioData esvazia o ArrayBuffer: decodifica uma cópia e guarda o som pronto
+            dados = await new Promise((ok, erro) => ctx.decodeAudioData(dados.slice(0), ok, erro));
+            efeitosGravados[nome] = Promise.resolve(dados);
+        }
+        if (!soundEnabled || ctx.currentTime - pedido > 1.5) return;   // chegou tarde demais para a cena
+        const fonte = ctx.createBufferSource();
+        fonte.buffer = dados;
+        fonte.connect(ctx.destination);
+        fonte.start();
+    } catch (e) { /* sem som, sem problema */ }
+}
+
 function playSound(type) {
     if (!soundEnabled) return;
     try {
