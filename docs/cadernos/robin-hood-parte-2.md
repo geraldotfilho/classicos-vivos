@@ -293,3 +293,5 @@ Págs. 3, 11 e 13 (gravuras sequenciais): o controle sem som são os cartões; s
 - **Não conferido no navegador:** esta sessão não tinha navegador; a conferência foi pelo `conferir` (frases por parágrafo, âncoras, palavras-chave, dicas) e pela leitura do `parte-2.en.js`. Vale abrir a pág. 7 (voo da flecha) e a pág. 8 (fuga na festa) em English no tablet.
 
 **Narração inglesa (2026-12-22, autorizada pelo humano):** 16/16 páginas inteiras (`robin-hood/audio/narracao-en/parte-2/`), 45/45 palavras-chave e 22/22 falas das atividades, em lote (Batch), pelo repasse do Supabase. Gasto: US$ 0,23. Vozes novas em [`narracao-en/elenco.json`](../../robin-hood/audio/narracao-en/elenco.json) (Clara, o guarda da praça, a vizinha, a vovó, o menininho, o vizinho e o juiz). Conferência com `tools/alinhar.py` e pontos de escuta em [`qa-robin-hood-en.md`](../narracao/qa-robin-hood-en.md).
+
+**Sons (2026-12-23)**: o humano comparou o som sintetizado com áudios reais e escolheu um a um; veja [`SONS-ROBIN-HOOD.md`](../estudos/SONS-ROBIN-HOOD.md).

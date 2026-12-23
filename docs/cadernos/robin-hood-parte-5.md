@@ -167,3 +167,5 @@ Regras gerais: a multidão é plural em etnia (negros, pardos, indígenas, branc
 **Narração inglesa (2026-12-22, autorizada pelo humano):** 13/13 páginas inteiras (`robin-hood/audio/narracao-en/parte-5/`), 37/37 palavras-chave e 60/60 falas das atividades, em lote (Batch), pelo repasse do Supabase. Gasto: US$ 0,24. Vozes novas em [`narracao-en/elenco.json`](../../robin-hood/audio/narracao-en/elenco.json): Mrs Nina, Davi, a ourives Mistress Helena, os guardas da fita, Mr Juca, Bastian, Mrs Celeste, Tainá e a mãe da praça. Conferência com `tools/alinhar.py` e pontos de escuta em [`qa-robin-hood-en.md`](../narracao/qa-robin-hood-en.md).
 
 **Canções inglesas gravadas (2026-12-22).** *The Harmonica Blues* (p7) e a Parte 2 de *Hope Is a Doing Word* (p12, recorte da mesma faixa do Livro 4, começando nos tambores). `IDIOMAS_CANCAO.en` preenchido em `parte-5.html`; na p12, `mapaPalco` converte o tempo da faixa inglesa no tempo do palco. Não conferido de ouvido nem no navegador.
+
+**Sons (2026-12-23)**: o humano comparou o som sintetizado com áudios reais e escolheu um a um; veja [`SONS-ROBIN-HOOD.md`](../estudos/SONS-ROBIN-HOOD.md).
