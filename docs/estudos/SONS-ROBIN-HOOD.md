@@ -1,6 +1,6 @@
 # Sons reais para *Robin Hood* Partes 2 a 5: candidatos (2026-12-23)
 
-Para trocar os sons sintetizados (`BACKLOG.md` M-17). Três candidatos CC0 do Freesound por momento, com a licença conferida na página de cada um. **Ninguém escutou ainda**: o humano escolhe na página privada "Sons de Robin Hood", nos artefatos dele no claude.ai, e as escolhas ficam no banco dela (coleção `escolhas`: `opcao` = número do Freesound ou `nenhum`; `nota`).
+Para trocar os sons sintetizados (`BACKLOG.md` M-17). Três candidatos CC0 do Freesound por momento, com a licença conferida na página de cada um. **Ninguém escutou ainda**: o humano escolhe na página privada "Sons de Robin Hood", nos artefatos dele no claude.ai, e as escolhas ficam no banco dela (coleção `escolhas`: `opcao` = número do Freesound, `atual` para manter o som de hoje, ou `nenhum`; `nota`). O som sintetizado que ele mandar manter fica, mesmo com a regra do §2.1. Já decidido: **não mexer no BUM da barreira** (`p2-barreira`; decisão do humano, 2026-12-23).
 
 Preparo de cada som: mono, volume nivelado, silêncio das pontas aparado, até 4 s, fim suave.
 
