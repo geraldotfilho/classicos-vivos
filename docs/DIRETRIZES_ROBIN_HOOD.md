@@ -49,9 +49,9 @@ Resumo operacional para agentes e subagentes (atualizado em 2026-11-21 após apr
 
 ---
 
-## 10. Método de Produção Literária em Três Camadas (Humano → Diretor Estratégico → Redator Hydrogen → Lapidador Opus 5.5)
+## 10. Método de Produção Literária em Três Camadas (Humano → Diretor Estratégico → Redator Hydrogen → Revisor Literário)
 
-> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os nomes e modelos abaixo são os de novembro: onde se lê `@revisor-opus`, o papel de hoje é o `@revisor-literario`. O **método** e as **regras de estilo** desta seção continuam valendo.
+> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os demais nomes e modelos abaixo são os de novembro. A revisão literária é do `@revisor-literario` (antigo `@revisor-opus`), pelo Gemini ou pelo Claude Opus, conforme a cota disponível (decisão do humano, 2026-12-23). O **método** e as **regras de estilo** desta seção continuam valendo.
 
 Para garantir alta qualidade literária sem decaimento ao longo dos capítulos e com economia de cota, a redação segue esta arquitetura de 3 agentes no Swarm, capítulo por capítulo:
 
@@ -62,15 +62,15 @@ Para garantir alta qualidade literária sem decaimento ao longo dos capítulos e
    - Controla rigorosamente a **extensão** (trava de **4 parágrafos curtos, ~170 a 195 palavras por capítulo**) e a **continuidade** (quem veste o quê, quem sabe o quê, o que não antecipar).
 3. **Subagente 1 — Redator Inicial (`@escritor-hydrogen`, modelo `gemini-4-hydrogen-medium` / `flash`)**:
    - Recebe o briefing de direção de **um único capítulo** por vez.
-   - Faz a estruturação rápida dos 4 parágrafos (~165–185 palavras), posiciona as 3 palavras-chave `{{PALAVRA|SÍ • LA • BAS|emoji}}`, o `comandoAtividade` e o `voceSabia`, e posta no quadro do Swarm chamando diretamente o `@revisor-opus`.
-4. **Subagente 2 — Lapidador Literário (`@revisor-opus`, modelo `claude-opus-5-5-high`)**:
+   - Faz a estruturação rápida dos 4 parágrafos (~165–185 palavras), posiciona as 3 palavras-chave `{{PALAVRA|SÍ • LA • BAS|emoji}}`, o `comandoAtividade` e o `voceSabia`, e posta no quadro do Swarm chamando diretamente o `@revisor-literario`.
+4. **Subagente 2 — Lapidador Literário (`@revisor-literario`, Gemini ou Claude Opus, conforme a cota: `EQUIPE-SWARM.md` §1)**:
    - Recebe o rascunho enxuto do `@escritor-hydrogen` e tem **uma única missão**: dar **beleza literária, sensorialidade, sonoridade de leitura em voz alta e poesia do cotidiano para uma criança de 6 anos** (padrão Monteiro Lobato / Ruth Rocha / Ana Maria Machado), mantendo o teto rígido de 4 parágrafos curtos (~180–195 palavras) e sem alterar os fatos do roteiro.
    - Devolve ao `@coordinator [done]` o texto lapidado + 3 a 5 notas curtas explicando as escolhas estilísticas e apontando qualquer dúvida de título ou continuidade.
 
 ### 10.2. Template de Prompt do Diretor para o `@escritor-hydrogen` (1 capítulo por vez)
 ```markdown
 @escritor-hydrogen Vamos produzir o **Capítulo N** (`<emoji> Capítulo N • <Título>`).
-Escreva o rascunho enxuto e passe direto ao `@revisor-opus` para lapidar e entregar ao `@coordinator [done]`.
+Escreva o rascunho enxuto e passe direto ao `@revisor-literario` para lapidar e entregar ao `@coordinator [done]`.
 
 ### Diretrizes de Direção Estratégica para o Capítulo N (Página N)
 - **Cabeçalho (`capitulo`)**: `<emoji> Capítulo N • <Nome>`
@@ -85,11 +85,11 @@ Escreva o rascunho enxuto e passe direto ao `@revisor-opus` para lapidar e entre
 - **(Quando houver) `comandoAtividade` / `voceSabia`**: <instrução clara>.
 ```
 
-### 10.3. Diretrizes Permanentes do `@revisor-opus` (Claude Opus 5.5)
+### 10.3. Diretrizes Permanentes do `@revisor-literario` (Gemini ou Claude Opus)
 - **Trocar explicações de dicionário por imagens sensoriais e sons**: a criança de 6 anos entende pela cena (*chuá, chuá, chuá* da roda d'água; farinha *"macia como talco"*; o rei *"afundado em almofadas macias, atrás de cortinas de veludo"*; o Xerife *"vermelho feito tomate"*).
 - **Verbos e gestos no lugar de adjetivos abstratos**: o personagem bate palmas, esfrega as mãos, esvazia um riachinho de dentro da bota, fica parado feito estátua.
 - **Ritmo de leitura em voz alta**: frases curtas, ordem direta, onomatopeias naturais em português (`toc, tac, toc!`, `plof!`, `tuuu, tuuu, tuuu!`, `tum, tum, tum`), zero arcaísmos, zero abreviações com ponto (`Sr.`) e zero rótulos raciais assimétricos no texto.
-- **Respeito ao teto de cota do modelo**: quando a cota diária do Claude Opus 5.5 se aproxima do fim, o Diretor agenda (`schedule`) a retomada para o horário exato de renovação da cota, nunca trocando o modelo de lapidação literária sem autorização do humano.
+- **Cota do modelo**: a revisão literária pode ser feita pelo Gemini ou pelo Claude Opus, conforme a cota disponível (decisão do humano, 2026-12-23). Se a de um acabar, siga com o outro. Outro modelo, só com autorização do humano.
 
 ---
 
@@ -133,7 +133,7 @@ Validado por Teste de Conceito (Capítulos 1 e 2) em 2026-11-21. Combina **Palco
 
 ## 12. Tabela de Referência do Swarm Completo (formação atualizada em 2026-11-26)
 
-> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os nomes e modelos abaixo são os de novembro: onde se lê `@revisor-opus`, o papel de hoje é o `@revisor-literario`. O **método** e as **regras de estilo** desta seção continuam valendo.
+> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os demais nomes e modelos abaixo são os de novembro. A revisão literária é do `@revisor-literario` (antigo `@revisor-opus`), pelo Gemini ou pelo Claude Opus, conforme a cota disponível (decisão do humano, 2026-12-23). O **método** e as **regras de estilo** desta seção continuam valendo.
 
 Para iniciar uma nova Parte (ex.: *Robin Hood — Parte 2*), o Agente Principal (`@coordinator`, Diretor Estratégico / Showrunner) instancia este time enxuto de **6 workers** no Swarm (`swarm` tool):
 
@@ -141,8 +141,8 @@ Para iniciar uma nova Parte (ex.: *Robin Hood — Parte 2*), o Agente Principal 
 | :--- | :--- | :--- | :--- |
 | **`@coordinator`** *(Agente Principal)* | `Gemini 4 Neon (Medium)` | **Diretor Estratégico, Showrunner & CI/CD**: alinha escaleta e Jornada do Herói com o humano, redige briefings parágrafo a parágrafo (1 capítulo por vez), invoca o `image-generator` nativo, roda build/validadores/CI e entrega na `main`. | Do início ao fim da parte |
 | **`@diversidade-compliance`** | `Gemini 4 Neon` | **Especialista em Antirracismo, Diversidade e Compliance**: atua desde a concepção (sugestões de elenco e cenas) até a revisão (texto e gravuras); evita "falsa diversidade" e captura **nuances discretas** que possam incomodar algum público de forma nociva, sempre propondo soluções que **mantenham viva a alma e o espírito original** de *Robin Hood*. | Concepção (Fase 0/1) e Revisão de texto/arte |
-| **`@escritor-hydrogen`** | `gemini-4-hydrogen-medium` (`flash`) | **Redator Literário Inicial**: estrutura rapidamente o capítulo de 4 parágrafos curtos (~170–185 palavras) com as 3 palavras-chave `{{...}}`, `comandoAtividade` e `voceSabia`, e passa direto ao `@revisor-opus`. | Fase 1 (1 capítulo por vez) |
-| **`@revisor-opus`** | `claude-opus-5-5-high` | **Lapidador Literário Exclusivo**: transforma explicações secas em imagens sensoriais, sons e poesia do cotidiano para 6 anos, mantendo o teto rígido de 4 parágrafos curtos (~185–190 palavras) sem alterar fatos do roteiro. | Fase 1 (logo após `@escritor-hydrogen`) |
+| **`@escritor-hydrogen`** | `gemini-4-hydrogen-medium` (`flash`) | **Redator Literário Inicial**: estrutura rapidamente o capítulo de 4 parágrafos curtos (~170–185 palavras) com as 3 palavras-chave `{{...}}`, `comandoAtividade` e `voceSabia`, e passa direto ao `@revisor-literario`. | Fase 1 (1 capítulo por vez) |
+| **`@revisor-literario`** | Gemini ou Claude Opus, conforme a cota (`EQUIPE-SWARM.md` §1) | **Lapidador Literário**: transforma explicações secas em imagens sensoriais, sons e poesia do cotidiano para 6 anos, mantendo o teto rígido de 4 parágrafos curtos (~185–190 palavras) sem alterar fatos do roteiro. | Fase 1 (logo após `@escritor-hydrogen`) |
 | **`@ilustrador-hydrogen`** | `gemini-4-hydrogen-medium` (`flash`) | **Arquiteto de Prompts de Diorama (Opção C)**: projeta os Palcos Reaproveitáveis, as etapas progressivas das atividades e os sprites necessários em fundo `#FF00FF`, respeitando a geometria 2D frontal e a continuidade visual. | Fase 2 e Fase 4 |
 | **`@diretor-animacao`** | `Gemini 4 Neon` | **Diretor de Animação, Integração Visual e Montagem DOM**: define apenas animações que nascem da história (CSS/SVG sutis de luz/partículas + sprites integrados à paleta/luz do palco), calibra `(x, y, w)`, `realCena` e `hotspots`, e aprova visualmente via screenshots 1280×800 e 800×1280. | Fase 4 |
 | **`@critico-arte-hydrogen`** | `gemini-4-hydrogen-medium` (`flash`) | **Auditor Visual e de Continuidade**: inspeciona todas as gravuras `.webp` e screenshots renderizados contra o checklist (Estilo C sem contorno preto, geometria 2D/3D, idades/etnias/roupas, zero cara de adesivo ou texto espúrio). | Fase 4 (após `@diretor-animacao`) |

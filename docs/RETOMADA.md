@@ -41,7 +41,6 @@ Fora da tabela: ***Viagem ao Centro da Terra no Século XXI*** está na fase 0 (
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).
 - **Escolher**, se quiser, uma das três finalistas do hino em baião completo ([`narracao/experimentos-baiao-quem-divide.md`](narracao/experimentos-baiao-quem-divide.md)); os áudios estão só no computador em que foram gerados. Sem escolha, fica a gravação atual.
 - **Reenviar** o `sitemap.xml` no Search Console, e abrir um livro no tablet sem internet para ver o contador novo funcionar.
-- **Conferir** a equipe do Swarm: desde 2026-11-28 o lapidador do texto é um modelo Gemini (`EQUIPE-SWARM.md` §1), e a regra antiga pedia o sim dele para trocar o Claude Opus. Por ser o texto mais novo, e do commit dele, está valendo.
 
 ## 4. Ainda não conferido
 

@@ -6,6 +6,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-23 — Revisão literária: Gemini ou Claude Opus
+- Decisão do humano: no Swarm, a revisão literária pode ser feita pelos dois, conforme a cota disponível. Resolve a contradição entre a equipe de 28/11 (Gemini) e a regra antiga (só o Claude Opus).
+- Acertados `EQUIPE-SWARM.md` §1, `DIRETRIZES_ROBIN_HOOD.md` §10 e §12 e `RECEITA-COORDENADOR-CLAUDE.md`. Gasto: US$ 0,00.
+
 ## 2026-12-23 — Governança da documentação
 - Pedido do humano: um estudo global e uma faxina para agentes do Claude e do Gemini (Antigravity) trabalharem com as mesmas regras.
 - `AGENTS.md` caiu de 110 KB para cerca de 11 KB. O motivo é prático: o Antigravity corta arquivo de regras acima de 24.000 bytes, então os agentes Gemini só recebiam o primeiro quinto dele. O detalhe foi para `docs/arquitetura/`, com os mesmos números de seção (§2.5, §3.4…).

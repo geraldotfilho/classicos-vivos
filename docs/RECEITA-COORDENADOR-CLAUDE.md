@@ -12,9 +12,9 @@ Para **um futuro coordenador que viva no Claude** (Claude Code, na nuvem ou no a
 
 - O **coordenador** é a conversa em que o swarm nasce. Ele conversa com o humano, divide o trabalho e **não faz o trabalho técnico**: lê o que volta, julga e decide o próximo passo.
 - Os **trabalhadores** são outras conversas completas, cada uma com **um papel, um modelo e um briefing**. O briefing é tudo o que o trabalhador sabe: ele não viu a conversa com o humano.
-- Todos escrevem num **mural** comum e se acordam por `@menção` (o escritor posta e chama o `@revisor-opus`; o revisor devolve com `@coordinator [done]`). Quem espera dorme sem gastar nada.
+- Todos escrevem num **mural** comum e se acordam por `@menção` (o escritor posta e chama o `@revisor-literario`; o revisor devolve com `@coordinator [done]`). Quem espera dorme sem gastar nada.
 - Regras de ouro do próprio Swarm: **um dono por arquivo**; **time enxuto** (todo membro custa cota, todo post é lido por todos); **um verificador** para cada 2–4 trabalhadores; o verificador aponta, o autor corrige.
-- O time de Robin Hood (`DIRETRIZES_ROBIN_HOOD.md` §12): coordenador (Neon), diversidade e compliance (Neon), escritor (Hydrogen, barato), lapidador (Claude Opus), ilustrador de prompts (Hydrogen), diretor de animação (Neon) e crítico de arte (Hydrogen). A arte saía do gerador gratuito do Antigravity e, quando autorizado, da API em Batch.
+- O time de Robin Hood (`DIRETRIZES_ROBIN_HOOD.md` §12): coordenador (Neon), diversidade e compliance (Neon), escritor (Hydrogen, barato), revisor literário (Gemini ou Claude Opus, conforme a cota), ilustrador de prompts (Hydrogen), diretor de animação (Neon) e crítico de arte (Hydrogen). A arte saía do gerador gratuito do Antigravity e, quando autorizado, da API em Batch.
 
 ## 2. O que muda no Claude
 
@@ -38,7 +38,7 @@ O coordenador é a própria sessão. Os papéis viram subagentes chamados com es
 | :--- | :--- | :--- | :--- | :--- |
 | `@coordinator` | **a sessão principal** | o da sessão | o humano, os cadernos, as entregas | briefings, decisões, `parte-N.html` editado, build, commits, entrega na `main` |
 | `@escritor-hydrogen` | subagente **escritor** | `haiku` ou `sonnet` | briefing de **um** capítulo (§5.1) | só o texto do capítulo (cabeçalho, título, 4 parágrafos, palavras-chave, `comandoAtividade`, `voceSabia`). **Não edita arquivos** |
-| `@revisor-opus` | subagente **lapidador** | `opus` | rascunho + briefing + regras do §10.3 das diretrizes | texto lapidado + 3 a 5 notas curtas. **Não edita arquivos** |
+| `@revisor-literario` | subagente **lapidador** | `opus` | rascunho + briefing + regras do §10.3 das diretrizes | texto lapidado + 3 a 5 notas curtas. **Não edita arquivos** |
 | `@diversidade-compliance` | subagente **diversidade** | `sonnet` (ou `opus` em decisões de elenco) | escaleta ou bloco de capítulos lapidados, regras de diversidade da obra | lista de pontos, cada um com trecho, motivo e proposta que mantém o espírito da obra |
 | crítico adversarial (receita geral) | subagente **crítico**, contexto limpo | `sonnet` | a parte inteira em rascunho | notas por página e correções críticas |
 | `@ilustrador-hydrogen` | subagente **ilustrador** | `sonnet` | caderno (pedidos de arte), estilo da obra, fichas de personagem | a lista de pedidos `tools/arte/<obra>-parte-N.mjs` (pode escrever esse arquivo) |
@@ -83,7 +83,7 @@ Diga só o que avaliar, contra qual checklist e em que formato devolver. Não co
 
 - **O coordenador não lapida nem escreve rascunho**: ele gasta a cota com o que só ele pode fazer (decidir, conferir, aplicar). O texto grande vai para o escritor barato; o Opus entra só na lapidação.
 - **Briefings enxutos**: mande ao subagente o trecho das regras de que ele precisa, não o projeto inteiro.
-- **Cota acabando**: pare num ponto limpo (commit do que está pronto), registre no caderno e na `RETOMADA.md` onde parou e qual é o próximo capítulo. **Não troque o modelo do lapidador sem o sim do humano**. Agendar retomada só se o humano pedir.
+- **Cota acabando**: pare num ponto limpo (commit do que está pronto), registre no caderno e na `RETOMADA.md` onde parou e qual é o próximo capítulo. A revisão literária pode ser do Claude Opus ou do Gemini (este no Antigravity), conforme a cota disponível (decisão do humano, 2026-12-23): se a do Opus acabar, registre que o texto pode seguir com o Gemini. **Outro modelo nesse papel, só com o sim do humano**. Agendar retomada só se o humano pedir.
 - API paga do Gemini: as regras do `AGENTS.md` §2.7 valem integralmente (autorização no prompt, modo mais barato, `--seco` primeiro, gasto registrado e informado ao fim).
 
 ## 7. Como o humano chama o coordenador
