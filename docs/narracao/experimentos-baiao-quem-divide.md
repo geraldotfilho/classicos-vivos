@@ -1,7 +1,7 @@
 # 🎵 Experimentos de Baião — *Quem Divide, Multiplica* (Robin Hood, Parte 6 · Cap. 86)
 
 > **Data**: 2026-12-15 · **Objetivo**: testar se o `lyria-3.5` consegue cantar **100% da letra original completa (7 estrofes)** em ritmo de **Baião festivo**, e comparar com **versões enxutas planejadas sob controle** (redondilha maior rigorosa, cobrindo o arco inteiro das Partes 1 a 6).
-> **Painel offline comparativo (8 faixas)**: [`robin-hood/audio/cancoes/audicao-baiao-experimentos/index.html`](../../robin-hood/audio/cancoes/audicao-baiao-experimentos/index.html) *(fora do Git pelo `.gitignore`)*.
+> **Painel offline comparativo (8 faixas)**: `robin-hood/audio/cancoes/audicao-baiao-experimentos/index.html` *(fora do Git pelo `.gitignore`)*.
 > **Gasto desta rodada**: **US$ 0,56** (7 tomadas em `docs/narracao/gastos.csv`; a 8ª tomada, `exp2b-tomada-2`, foi bloqueada por `HTTP 429` spend cap mensal sem cobrança). **Nenhuma alteração foi feita em `robin-hood/parte-6.html`** (o livro publicado no site permanece pronto para leitura).
 
 ---

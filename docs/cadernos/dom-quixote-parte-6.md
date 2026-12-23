@@ -1,6 +1,8 @@
 # Caderno — Dom Quixote, Parte 6: O Teatrinho, o Barco e o Cavalo Voador
-Arquivo: `dom-quixote/parte-6.html` (**publicada** em 2026-11-13, sem narração gravada e só em português) · Trecho do original: 1615, caps. 18–41 · Nossos capítulos: 43–51 (capa + 9 páginas)
+Arquivo: `dom-quixote/parte-6.html` (**publicada** em 2026-11-13) · Trecho do original: 1615, caps. 18–41 · Nossos capítulos: 43–51 (capa + 9 páginas)
 Plano: [`../PLANO-DOM-QUIXOTE-VOLUME-2.md`](../PLANO-DOM-QUIXOTE-VOLUME-2.md) · Regras: [`../DIRETRIZES_VOL2.md`](../DIRETRIZES_VOL2.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |

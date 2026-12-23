@@ -1,5 +1,7 @@
 # Estudo: canções do enredo com o Lyria (Robin Hood, a partir da Parte 4)
 
+> ✅ **Situação em 2026-12-23**: o método foi usado de verdade. As canções das Partes 4 a 6 de *Robin Hood* estão gravadas em português e em inglês; as lições de uso estão no fim deste arquivo e valem mais que as suposições da pesquisa.
+
 > Pesquisa feita pelo Claude em 2026-11-30, a pedido do humano, **só na documentação pública do Google**: a API não foi chamada, porque é paga e precisa de autorização (`AGENTS.md` §2.7). **Nada foi testado ainda.** Os pontos marcados com ⚠️ precisam ser conferidos num teste antes de virar decisão. Fontes no fim.
 >
 > Por que existe: o plano da obra decidiu que, a partir da estreia do menestrel **Cauã** (Parte 4; até 2026-12-01 chamado *Alan do Vale*), a obra terá **poesias e cantigas rimadas musicadas no Gemini Lyria** e tocadas offline na página ([`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) §4).

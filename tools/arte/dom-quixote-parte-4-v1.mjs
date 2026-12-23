@@ -1,5 +1,5 @@
 // Pedidos de arte da Parte 4 de Dom Quixote para tools/gerar-imagens.mjs (Nano Banana 2 pela API, Batch).
-// Fonte: docs/TODO-NANO-BANANA-PARTES-2-4.md (P4-0 a P4-7) e o texto de dom-quixote/parte-4.html.
+// Fonte: docs/arquivo/TODO-NANO-BANANA-PARTES-2-4.md (P4-0 a P4-7) e o texto de dom-quixote/parte-4.html.
 // Nas páginas do governo (4 a 6), a Imaginação é a de Sancho: ele vira o governador sábio, não o escudeiro.
 import { P1, P2, REF, estilo, estiloCamada, imaginacao, personagens } from './dom-quixote-comum.mjs';
 

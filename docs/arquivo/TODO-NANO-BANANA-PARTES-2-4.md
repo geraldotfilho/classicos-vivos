@@ -1,5 +1,7 @@
 # 🎨 TODO — Ilustrações das Partes 2, 3 e 4 (agente Gemini + Nano-Banana)
 
+> 🗄️ **Arquivado em 2026-12-23. Não siga: é registro.** Lista cumprida. O método de hoje está em [`ARTE-PELA-API.md`](../ARTE-PELA-API.md); a arte por fazer, no [`BACKLOG.md`](../BACKLOG.md).
+
 > ✅ **Concluído** (2026-10-24): Parte 2 (páginas 0–3 pelo Gemini, o resto pela API) e Partes 3 e 4 pela API. Fica como **registro** e como fonte das **fichas de personagens** (§0.3) e do sistema de posições das camadas (§0.4). ⚠️ A **Parte 4** desta lista será substituída pela correção de rumo (`docs/PLANO-DOM-QUIXOTE-PARTES-4-7.md`): parte das cenas é reaproveitada nas novas Partes 4, 6 e 7 (plano §5).
 
 Os textos e as interações das Partes 2–4 de **Dom Quixote** já estão prontos em `dom-quixote/parte-2.html`, `parte-3.html` e `parte-4.html`. O livro **já funciona sem a arte**: as cenas mostram "Ilustração a caminho" e as camadas aparecem como emojis provisórios. Cada arquivo entregue substitui automaticamente o provisório, **sem mexer no código**.
@@ -15,7 +17,7 @@ Valem **todas as regras gerais do `TODO-NANO-BANANA.md` §0** (Master Style, Cha
 
 1. Abra **todo** prompt com o *Master Style*:
    > `Warm, whimsical children's picture book watercolor and soft gouache illustration with gentle colored-pencil outlines, rich storybook textures, 16:9 landscape aspect ratio, no text or words anywhere in the image.`
-2. Para personagens, use as descrições da *Character Bible* de [`dom-quixote/PROMPTS_ILUSTRACOES.md`](../dom-quixote/PROMPTS_ILUSTRACOES.md) e as **novas** descrições da seção 0.3 abaixo.
+2. Para personagens, use as descrições da *Character Bible* de [`dom-quixote/PROMPTS_ILUSTRACOES.md`](../../dom-quixote/PROMPTS_ILUSTRACOES.md) e as **novas** descrições da seção 0.3 abaixo.
 3. Envie as **referências** listadas em cada tarefa como imagens de contexto.
 4. **Lente da Realidade × Lente da Imaginação**: as duas versões de uma página têm **a mesma câmera, o mesmo enquadramento e os personagens nas mesmas posições**. Gere a `-real` primeiro e depois a `-imag` **editando a `-real`**. A Imaginação é como Dom Quixote enxerga: mágica, dourada, heroica, mas sempre com a atmosfera clássica de Cervantes (nada de aliens nem monstros genéricos de desenho animado, `AGENTS.md` §4.4).
 5. **Cenários para camadas**: quando uma página tem camadas, o cenário `-real` precisa deixar **livre** a área onde a camada vai aparecer (descrita em cada tarefa). Gere depois cada camada **usando o cenário como referência** (luz, escala, perspectiva, paleta).

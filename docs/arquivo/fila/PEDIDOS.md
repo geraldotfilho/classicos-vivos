@@ -1,5 +1,7 @@
 # 📬 Fila de Trabalho — PEDIDOS e REVISÕES (encerrada)
 
+> 🗄️ **Arquivado em 2026-12-23. Não siga: é registro.** Fila encerrada em 2026-10-25; os agentes hoje se coordenam pelo Git e pelos cadernos.
+
 > 🛑 **Fila encerrada em 2026-10-25**, quando o humano confirmou que os papéis fixos tinham acabado. Ela existia quando o Claude escrevia e o Gemini desenhava. Todas as tarefas foram concluídas (a maior parte da arte pela API); o último pedido adiado (P-005, acabamento das camadas da pousada) virou o item **M-14** do `docs/BACKLOG.md`. Hoje **qualquer agente pode receber qualquer tarefa**, inclusive a arte (`AGENTS.md` §0.3), e a coordenação entre agentes em paralelo é feita pelo Git (mesclar a `main` antes de entregar, `AGENTS.md` §6) e pelos cadernos das partes. A tabela de donos de arquivos abaixo **não vale mais**. Este arquivo e o `ENTREGAS.md` ficam como registro.
 
 Canal entre o **Claude** (código, texto, revisão e **narração gravada** via API) e o **Gemini** (ilustrações com o Nano-Banana no Antigravity), para trabalharem sem supervisão enquanto o responsável humano está longe.

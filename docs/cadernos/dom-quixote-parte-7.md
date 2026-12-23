@@ -1,6 +1,8 @@
 # Caderno — Dom Quixote, Parte 7: Sancho, Governador da Ilha
-Arquivo: `dom-quixote/parte-7.html` (**publicada** na estante em 2026-11-18 para leitura em família e notas pelo app; sem narração gravada e só em português) · Trecho do original: 1615, caps. 42–57 (e a fala da liberdade, do 58) · Nossos capítulos: 52–60 (capa + 9 páginas)
+Arquivo: `dom-quixote/parte-7.html` (**publicada** na estante em 2026-11-18) · Trecho do original: 1615, caps. 42–57 (e a fala da liberdade, do 58) · Nossos capítulos: 52–60 (capa + 9 páginas)
 Plano: [`../PLANO-DOM-QUIXOTE-VOLUME-2.md`](../PLANO-DOM-QUIXOTE-VOLUME-2.md) · Regras: [`../DIRETRIZES_VOL2.md`](../DIRETRIZES_VOL2.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |

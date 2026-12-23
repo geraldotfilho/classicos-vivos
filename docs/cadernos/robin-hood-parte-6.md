@@ -1,7 +1,9 @@
 # Caderno — Robin Hood, Parte 6: O Hóspede Encapuzado e as Novas Leis
 
-Arquivo: `robin-hood/parte-6.html` (`rascunho: true`) · Trecho de referência: Pyle 21 (*King Richard cometh to Sherwood*) · *Gest* fyttes 7–8 (o rei disfarçado como hóspede) · adaptação (pilar 3, justiça restaurativa e final institucional) · Nossos capítulos: **72 a 86** (Capa + 15 capítulos = 16 páginas)
+Arquivo: `robin-hood/parte-6.html` (**publicada** em 2026-12-15) · Trecho de referência: Pyle 21 (*King Richard cometh to Sherwood*) · *Gest* fyttes 7–8 (o rei disfarçado como hóspede) · adaptação (pilar 3, justiça restaurativa e final institucional) · Nossos capítulos: **72 a 86** (Capa + 15 capítulos = 16 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.3 e §5.1, itens 16 e 17) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-5.md`](robin-hood-parte-5.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
@@ -275,13 +277,12 @@ Detalhamento dos 31 itens produzidos:
 
 ---
 
-## 5. Próximos passos
+## 5. Próximos passos (✅ todos feitos)
 
-0. **Panorâmicas animadas (✅ 100% concluídas em 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passos 1 (Cap. 72), 2–3 (Caps. 85–86), 4 (Caps. 75–76) e 5 (Cap. 83) ✅ concluídos, calibrados, validados no Playwright (0 erros) e entregues** (gasto total de arte das panorâmicas: **US$ 1,6992**).
+0. **Panorâmicas animadas (✅ 100% concluídas em 2026-12-15)**: [`../PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md`](../arquivo/PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md) — **Passos 1 (Cap. 72), 2–3 (Caps. 85–86), 4 (Caps. 75–76) e 5 (Cap. 83) ✅ concluídos, calibrados, validados no Playwright (0 erros) e entregues** (gasto total de arte das panorâmicas: **US$ 1,6992**).
 1. **Fase 2c — O hino final *Quem Divide, Multiplica* (Caps. 85–86) (✅ integrado em rascunho em 2026-12-15)**: `quem-divide-p14.mp3` (Tomada 2 instrumental nordestina) na pág. 14 e `quem-divide-p15.mp3` (Aberto 3 — Baião festivo) na pág. 15 com sing-along sincronizado + **9 slides reais das Partes 1–5** alternando com a Grande Festa animada nos refrões (gasto Lyria: **US$ 0,80**).
-2. **Fase 3 / 5 — Leitura completa do rascunho em família** (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*) para aprovação final (ou ajustes finos na música/arte).
-3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
-3. **Fase 6 — Narração PT-BR e publicação final da saga de Robin Hood** na estante principal (`index.html`).
+2. **Fase 3 / 5 — Leitura do rascunho em família** (✅) (`sobre.html` → Rascunhos → *Robin Hood — Parte 6*) para aprovação final (ou ajustes finos na música/arte).
+3. **Fase 6 — Narração PT-BR e publicação final** (✅ concluída em 2026-12-15).
 
 ---
 

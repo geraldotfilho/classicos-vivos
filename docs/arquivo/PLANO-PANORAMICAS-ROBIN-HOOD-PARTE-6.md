@@ -1,5 +1,7 @@
 # Plano executivo: panorâmicas animadas da Parte 6 de Robin Hood
 
+> 🗄️ **Arquivado em 2026-12-23. Não siga: é registro.** Plano cumprido em 2026-12-15.
+
 > **Para quem executa** (Claude Code na máquina do Geraldo, onde está a chave do Gemini): siga os passos **na ordem**, um por vez, sem decidir nada de desenho. Tudo o que é escolha já está decidido aqui ou no código pronto em `tools/arte/rh6-panoramicas/`. Onde o plano manda **PARAR**, pare e mostre ao Geraldo. Se algo não sair como o critério de aceite diz, **não invente outro caminho**: registre o que aconteceu no fim deste arquivo (seção 10) e pare.
 >
 > Escrito em 2026-12-15 (Claude, a partir do estudo das animações da Parte 6, com a seleção feita pelo Claude a pedido do Geraldo). Nada foi gerado nem gasto ao escrever o plano.

@@ -1,5 +1,5 @@
 // Pedidos de arte da Parte 3 de Dom Quixote para tools/gerar-imagens.mjs (Nano Banana 2 pela API, Batch).
-// Fonte: docs/TODO-NANO-BANANA-PARTES-2-4.md (P3-0 a P3-7) e o texto de dom-quixote/parte-3.html.
+// Fonte: docs/arquivo/TODO-NANO-BANANA-PARTES-2-4.md (P3-0 a P3-7) e o texto de dom-quixote/parte-3.html.
 // Rodadas: (1) Realidades sem dependência + camadas soltas; (2) Realidades com personagens já criados
 // (padre, barbeiro, Doroteia), Imaginações e camadas da cena; (3) correções. Ver docs/ARTE-PELA-API.md.
 import { P1, P2, REF, estilo, estiloCamada, imaginacao, personagens } from './dom-quixote-comum.mjs';

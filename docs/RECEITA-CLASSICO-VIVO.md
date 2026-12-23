@@ -249,7 +249,7 @@ Varie as mecânicas dentro da parte.
 | Narração em português de uma parte (Flex) | ~US$ 0,08 | páginas inteiras + palavras-chave |
 | Narração de uma parte em outro idioma | ~US$ 0,08 por idioma | |
 | Traduções (agentes) | US$ 0 | sem API paga |
-| **Parte completa em 4 idiomas** | **~US$ 1,20** (≈ R$ 7) | teto do humano: R$ 30/mês |
+| **Parte completa em 4 idiomas** | **~US$ 1,20** (≈ R$ 7) | teto do humano: `AGENTS.md` §2.7 |
 
 ---
 

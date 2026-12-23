@@ -17,18 +17,22 @@ Cada livro é construído como uma aplicação web leve e autônoma (HTML5, CSS3
 
 ---
 
-## 📖 Acervo em Construção
+## 📖 Acervo
 
-| Obra | Autor Original | Status | Capítulos Disponíveis |
+<!-- situacao:inicio (gerado por tools/situacao.mjs; não edite aqui) -->
+| Obra | Partes publicadas | Idiomas do texto | Narração gravada |
 | :--- | :--- | :--- | :--- |
-| 🛡️ **Dom Quixote de La Mancha** · primeiro volume (1605) | Miguel de Cervantes | ✅ Partes 1–3 ilustradas, narradas e traduzidas (en, fr, es) · 🔁 Parte 4 sendo refeita | [Parte 1](./dom-quixote/parte-1.html) · [Parte 2](./dom-quixote/parte-2.html) · [Parte 3](./dom-quixote/parte-3.html) · [Parte 4](./dom-quixote/parte-4.html) |
-| 🛡️ **Dom Quixote de La Mancha** · segundo volume (1615) | Miguel de Cervantes | 🚧 Partes 5–7 em produção | — |
+| **Dom Quixote de La Mancha** | [1](./dom-quixote/parte-1.html) · [2](./dom-quixote/parte-2.html) · [3](./dom-quixote/parte-3.html) · [4](./dom-quixote/parte-4.html) · [5](./dom-quixote/parte-5.html) · [6](./dom-quixote/parte-6.html) · [7](./dom-quixote/parte-7.html) · [8](./dom-quixote/parte-8.html) | português, inglês, espanhol, francês | português, inglês, espanhol, francês |
+| **Robin Hood** | [1](./robin-hood/parte-1.html) · [2](./robin-hood/parte-2.html) · [3](./robin-hood/parte-3.html) · [4](./robin-hood/parte-4.html) · [5](./robin-hood/parte-5.html) · [6](./robin-hood/parte-6.html) | português, inglês | português, inglês |
+<!-- situacao:fim -->
+
+Na fila: *Viagem ao Centro da Terra no Século XXI*, a partir de Júlio Verne.
 
 ---
 
 ## 🚀 Como Usar
 
-1. **Pelo navegador do tablet** (GitHub Pages): na primeira visita com internet, o livro é baixado por inteiro (~6 MB) e depois **abre mesmo sem conexão**. No Chrome Android, use *"Adicionar à tela inicial"* para instalar como aplicativo em tela cheia.
+1. **Pelo navegador do tablet** (GitHub Pages): abra um livro uma vez com internet, ou use o botão "Baixar" da estante, e ele **abre mesmo sem conexão**. No Chrome Android, use *"Adicionar à tela inicial"* para instalar como aplicativo em tela cheia.
 2. **Sem internet desde o início**: baixe o repositório (*Code → Download ZIP*), descompacte e abra `index.html`. Tudo é local: estilos, fontes, ícones e ilustrações. Nenhum CDN é usado.
 
 ## 🛠️ Para Desenvolvedores
@@ -39,13 +43,14 @@ O leitor não exige build. Os arquivos gerados ficam versionados em `assets/` e 
 npm install          # uma vez
 npm run build        # regenera CSS (Tailwind), fontes, ícones e o service worker
 npm run build:images # converte novas ilustrações JPG/PNG para WebP
+npm run conferir     # confere documentação, traduções e desafios
 ```
 
 Cada livro é só configuração sobre o motor comum [`assets/js/livro.js`](assets/js/livro.js).
 
-- **Agentes de IA e pessoas que vão trabalhar no projeto**: comecem por [`docs/RETOMADA.md`](docs/RETOMADA.md) (onde o trabalho parou) e [`AGENTS.md`](AGENTS.md) (filosofia, arquitetura, regras e ordem de leitura, §0).
-- **Como se cria um livro**: a receita geral [`docs/RECEITA-CLASSICO-VIVO.md`](docs/RECEITA-CLASSICO-VIVO.md) e as receitas específicas de cada obra em [`docs/receitas/`](docs/receitas/).
-- **Pendências e histórico**: [`docs/BACKLOG.md`](docs/BACKLOG.md) e [`docs/HISTORICO.md`](docs/HISTORICO.md).
+- **Agentes de IA e pessoas que vão trabalhar no projeto**: comecem por [`AGENTS.md`](AGENTS.md) (regras e o que ler para cada tarefa) e [`docs/RETOMADA.md`](docs/RETOMADA.md) (onde o trabalho está). O Claude entra por [`CLAUDE.md`](CLAUDE.md), e o Gemini, por [`GEMINI.md`](GEMINI.md).
+- **Como se cria um livro**: a receita geral [`docs/RECEITA-CLASSICO-VIVO.md`](docs/RECEITA-CLASSICO-VIVO.md) e as receitas de cada obra em [`docs/receitas/`](docs/receitas/).
+- **Mapa da documentação**: [`docs/GOVERNANCA.md`](docs/GOVERNANCA.md). Pendências em [`docs/BACKLOG.md`](docs/BACKLOG.md); entregas em [`docs/HISTORICO.md`](docs/HISTORICO.md).
 
 ---
 

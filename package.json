@@ -10,7 +10,7 @@
     "build": "npm run build:fonts && npm run build:icons && npm run build:css && npm run exportar:frases && npm run exportar:traducoes && npm run build:sw",
     "build:enderecos": "node tools/build-enderecos.mjs",
     "build:previas": "python3 tools/previas-de-link.py",
-    "build:sw": "npm run build:enderecos && node tools/build-sw.mjs",
+    "build:sw": "npm run build:enderecos && node tools/build-sw.mjs && npm run situacao",
     "build:audio": "node tools/otimizar-audio.mjs",
     "testar:audio": "python3 tools/testar-audio-gate.py",
     "conferir:fim": "python3 tools/conferir-fim.py",
@@ -18,6 +18,9 @@
     "exportar:traducoes": "node tools/traducoes.mjs exportar",
     "conferir:traducoes": "node tools/traducoes.mjs",
     "conferir:desafios": "node tools/conferir-desafios.mjs",
+    "conferir:docs": "node tools/conferir-docs.mjs",
+    "conferir": "npm run conferir:docs && npm run conferir:traducoes && npm run conferir:desafios",
+    "situacao": "node tools/situacao.mjs",
     "revisoes": "node tools/revisoes.mjs",
     "gravar:narracao": "NODE_USE_ENV_PROXY=1 node --no-warnings tools/gravar-narracao.mjs",
     "gerar:imagens": "NODE_USE_ENV_PROXY=1 node --no-warnings tools/gerar-imagens.mjs"

@@ -6,7 +6,7 @@ O que valeu **só para Dom Quixote**, ou para o tipo de adaptação dele (**cond
 - **Tipo de adaptação**: **condensação** (receita geral §2). O desafio não é só deixar a obra adequada para crianças de hoje, mas **escolher e resumir**: 126 capítulos viram cerca de 7 partes de 8 páginas.
 - **Recurso visual próprio**: as **lentes da Realidade e da Imaginação** (§3), porque o tema da obra é o choque entre o que existe e o que Dom Quixote imagina.
 - **Segundo volume (1615) em quatro partes (5 a 8)**: [`PLANO-DOM-QUIXOTE-VOLUME-2.md`](../PLANO-DOM-QUIXOTE-VOLUME-2.md) e [`DIRETRIZES_VOL2.md`](../DIRETRIZES_VOL2.md) (2026-11-10).
-- **Plano e andamento do primeiro volume**: [`PLANO-DOM-QUIXOTE-PARTES-4-7.md`](../PLANO-DOM-QUIXOTE-PARTES-4-7.md) (a correção de rumo de 2026-10-25) e, para as Partes 2 e 3, [`PLANO-PARTES-2-4.md`](../PLANO-PARTES-2-4.md).
+- **Plano e andamento do primeiro volume**: [`docs/arquivo/PLANO-DOM-QUIXOTE-PARTES-4-7.md`](../arquivo/PLANO-DOM-QUIXOTE-PARTES-4-7.md) (a correção de rumo de 2026-10-25) e, para as Partes 2 e 3, [`docs/arquivo/PLANO-PARTES-2-4.md`](../arquivo/PLANO-PARTES-2-4.md).
 
 ---
 
@@ -29,7 +29,7 @@ O erro mais caro de Dom Quixote não foi de texto nem de arte: foi de **divisão
 - **Fios longos** são o que mais sofre no resumo: a ilha prometida a Sancho, Sansão Carrasco, o elmo de Mambrino, o livro famoso. A tabela de fios do plano (§3) é obrigatória.
 
 ### 1.3 Cortes por idade (proteção da infância em Dom Quixote)
-Registrados em [`PLANO-PARTES-2-4.md`](../PLANO-PARTES-2-4.md) §2. Em resumo: fora a violência como eixo (o biscainho, os arrieiros iangueses, os galeotes), a humilhação (Maritornes, o manteamento de Sancho), o humor de vômito (o bálsamo de Ferrabrás), a mentira de Sancho sobre a Dulcineia encantada e a morte de Alonso Quixano (substituída por um final sereno: ele volta a ser Alonso e conta as aventuras às crianças). As pedras dos pastores viraram "pedrinhas para proteger os animais"; os odres de vinho ficaram, como humor, sem sangue. **Sem Lúcifer, demônio ou inferno como piada ou referência** (decisão do humano, 2026-11-13, ao vetar a resposta de Sancho em II-22): quando a fala de Cervantes depende disso, fica a nossa. Fantasia de teatro com chifres de papelão (o diabinho da carroça dos atores) é outra coisa e pode ficar.
+Registrados em [`docs/arquivo/PLANO-PARTES-2-4.md`](../arquivo/PLANO-PARTES-2-4.md) §2. Em resumo: fora a violência como eixo (o biscainho, os arrieiros iangueses, os galeotes), a humilhação (Maritornes, o manteamento de Sancho), o humor de vômito (o bálsamo de Ferrabrás), a mentira de Sancho sobre a Dulcineia encantada e a morte de Alonso Quixano (substituída por um final sereno: ele volta a ser Alonso e conta as aventuras às crianças). As pedras dos pastores viraram "pedrinhas para proteger os animais"; os odres de vinho ficaram, como humor, sem sangue. **Sem Lúcifer, demônio ou inferno como piada ou referência** (decisão do humano, 2026-11-13, ao vetar a resposta de Sancho em II-22): quando a fala de Cervantes depende disso, fica a nossa. Fantasia de teatro com chifres de papelão (o diabinho da carroça dos atores) é outra coisa e pode ficar.
 
 ### 1.4 Leitura das partes publicadas (receita geral, fase 1.0)
 - **Nova Parte 4**: ler as Partes 1, 2 e 3 (`dom-quixote/parte-1.html` a `parte-3.html`), com atenção ao **fim da Parte 3**: o cap. 20 manda Dom Quixote "de volta para casa" para salvar a Princesa Micomicona, o cap. 21 é a batalha dos odres na pousada, e o cap. 22 termina no salão da pousada, depois do discurso das armas e das letras, com o padre e o barbeiro decidindo que "estava na hora de levar o querido amigo de volta". A Parte 4 começa daí. A Parte 4 antiga **não** é referência de continuidade (foi reprovada); serve só como material reaproveitável (plano §5).
@@ -89,7 +89,7 @@ O motor tem as duas lentes; outro livro só usa um recurso assim se o mapa da ob
 
 ### 3.3 Continuidade dos personagens
 - A bacia **amassada** depois do tombo nos moinhos (Parte 2), a **"janelinha"** de dois dentes depois das ovelhas (Parte 2), a **bacia nova do barbeiro** a partir do elmo de Mambrino (Parte 2, cap. 15), o **camisolão** (Parte 3).
-- Fichas de todos os personagens (Realidade) em `tools/arte/dom-quixote-comum.mjs` e em `docs/TODO-NANO-BANANA-PARTES-2-4.md` §0.3; referências em `dom-quixote/biblioteca/referencias/`.
+- Fichas de todos os personagens (Realidade) em `tools/arte/dom-quixote-comum.mjs` e em `docs/arquivo/TODO-NANO-BANANA-PARTES-2-4.md` §0.3; referências em `dom-quixote/biblioteca/referencias/`.
 - **Fantasias, montarias e objetos que voltam numa página seguinte**: recorte-os da arte aprovada e passe o recorte como referência (`ARTE-PELA-API.md` §4.3). Na nova Parte 4: os "magos" do padre e de Nicolau (`biblioteca/referencias/personagens/magos-de-mentira-padre-e-nicolau.png` e `magos-celestes-padre-e-nicolau.png`) e **um cavalo para cada um** (o padre num tordilho, Nicolau num preto): ninguém monta Rocinante além de Dom Quixote.
 - **Quem está na viagem aparece na cena**: o padre e mestre Nicolau acompanham Dom Quixote dos caps. 25 a 32 da Parte 4; a página que os esquece (a cabra fujona, 1ª versão) recebe a crítica "cadê o padre?".
 

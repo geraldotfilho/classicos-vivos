@@ -1,0 +1,88 @@
+# Arquitetura: idiomas, estante, colaboração, Google e contador
+
+> Parte detalhada das regras do projeto. As seções guardam os números de sempre (`§2.5`, `§3.4`…): "AGENTS.md §2.5" quer dizer a §2.5 desta pasta. O índice de todas está no [`AGENTS.md`](../../AGENTS.md). **Leia quando** for mexer em tradução, `index.html`, `sobre.html`, Issues do site, endereços em inglês, publicação de uma parte ou contador.
+
+## 2.8 Idiomas (bandeirinhas no topo do livro)
+- O **português é o original** (`window.LIVRO` em `parte-N.html`). Cada tradução fica em `<livro>/traducoes/parte-N.<idioma>.js` (`en`, `fr`, `es`) e é carregada por `<script>` só quando o idioma é escolhido (funciona em `file://` e offline: o SW pré-baixa as traduções).
+  ```js
+  (window.TRADUCOES = window.TRADUCOES || {})['en'] = {
+    obra: 'Don Quixote of La Mancha',
+    paginas: [{ hash, capitulo?, titulo, texto, cartoes?: { ordem, itens } }],  // uma por página, na mesma ordem
+    textos: { '👓 Lente da Realidade: ...': '👓 Reality Lens: ...', 'ARMADURA': 'ARMOUR' }  // dicionário pt → idioma
+  };
+  ```
+  - `paginas[i]`: capítulo, título e texto (com as palavras-chave `{{WORD|SYL • LA • BLES|emoji}}` silabadas no idioma). `cartoes` só para os cartões do tipo `ordem` (a assinatura tem outra quantidade de palavras em cada idioma; palavras repetidas valem em qualquer um dos cartões iguais). Também para os do tipo `pedido` (as pegadinhas de cada idioma) e `completar` (`cartoes: { ordem, itens: [{ id, palavra, silabas, falta, posicao, emoji, opcoes, dicas }] }`: cada idioma escolhe as suas palavras, a letra que falta e as distratoras; o `exportar:traducoes` já põe esse bloco na fonte, e o `conferir:traducoes` confere se a `falta` está na `palavra`).
+  - `textos`: legendas da cena, palavras dos cartões, falas da contagem, dicas dos hotspots, mensagem do fim. O motor traduz qualquer texto solto por `t(texto)`; o que faltar fica em português.
+  - `hash`: copiado de `docs/traducao/fonte-<livro>-parte-N.json` (`npm run exportar:traducoes`). Mudou o português? `npm run conferir:traducoes` avisa quais páginas traduzir de novo.
+- A **interface** (botões, painel de voz, dicas) fica em `IDIOMAS` no motor, com a bandeira (`assets/icones/bandeiras/*.svg`) e a variante de voz preferida (`pt-BR`, `en-GB`, `fr-FR`, `es-ES`). Idioma novo: uma entrada em `IDIOMAS` + os arquivos de tradução.
+- Trocar de idioma refaz só os textos (`traduzirPagina`): a página, a lente e o progresso dos cartões continuam. A escolha fica em `cv-idioma` e vale para todas as partes; `?lang=en` abre direto num idioma (testes).
+- **Narração**: cada idioma pode ter a sua narração gravada, com o mesmo fluxo do português (`npm run gravar:narracao -- --idioma en ...`, só com autorização do humano, §2.7):
+  - pastas `<livro>/audio/narracao-<idioma>/` (com `elenco.json`: vozes, estilo, frase de amostra e nomes para o Whisper; e `parte-N/roteiro.json`) e `palavras-<idioma>/`;
+  - frases em `docs/narracao/frases-<livro>-parte-N-<idioma>.json` (`npm run exportar:frases` exporta também as traduções);
+  - no `vozes.js`, a voz leva `idioma: 'en'` (sem ele, é português); o painel só mostra as gravações do idioma atual;
+  - sem gravação, a voz do aparelho naquele idioma (a escolha de voz é guardada por idioma: `cv-voz-en` etc.), inclusive nas palavras-chave.
+- **Parte ainda sem tradução** (ex.: *Robin Hood* em francês e espanhol): o livro abre em português e mostra um aviso no idioma escolhido (`avisarSemTraducao`, texto `semTraducao` em `IDIOMAS`), ao abrir e ao tocar na bandeirinha. A escolha do idioma continua guardada, e as outras partes abrem traduzidas (decisão do humano, 2026-10-26).
+- A segmentação de frases (`texto.js`) aceita o « » francês com espaço antes do fecho. Nas traduções, evite abreviações com ponto (Mr., Sr.), que cortariam a frase.
+- **Portal e Menus Multilíngues**: `assets/js/i18n-site.js` estende o funcionamento multilíngue para fora dos livros (estante da biblioteca `index.html` e página explicativa `sobre.html`), com seletor de bandeiras sincronizado via `cv-idioma`.
+
+## 2.10 Revisões do Autor, Sugestões e Avaliações (`assets/js/colaboracao.js` + `backend/`)
+- **Anotação por página**: botão discreto `#btn-anotar` na barra inferior (`#barra-base`), disponível em livros publicados e rascunhos. Para leitores comuns, exige 2 toques seguidos ou segurar ~750 ms (trava infantil). Com o **Modo Autor** ativado (`cv-autor-chave` validada e salva no `localStorage`, via modal ou `sobre.html`), abre em 1 toque e funciona até offline (enfileira em `cv-revisoes-fila` e sincroniza ao reconectar).
+- **Ponte serverless (`backend/` na Vercel + Supabase + GitHub Issues)**:
+  - `POST /api/revisoes` cria Issues no GitHub com a referência exata da página (`?page=N`, lente, idioma e arquivo-fonte): etiqueta **`revisao-autor`** (quando autenticado com `AUTHOR_KEY`) ou **`sugestao-leitor`** (terceiros).
+  - `GET/POST /api/avaliacoes` grava notas de **0 a 5 estrelas** por parte (`cv_avaliacoes`, 1 voto por `deviceId`) e comentários opcionais (`cv_comentarios` nascem como `pendente`; `email` opcional fica privado no Supabase e nunca vai para o repositório público).
+  - `GET/POST /api/admin` + `backend/public/index.html` (`/admin`) formam o mini-painel de moderação protegido pela mesma `AUTHOR_KEY`.
+- **Fluxo para agentes**: quando o humano pedir para tratar as observações do site, rode **`npm run revisoes`** (`tools/revisoes.mjs`) para listar as Issues abertas separadas entre `revisao-autor` (prioritárias) e `sugestao-leitor`.
+
+## 2.11 Google, prévias de link e endereços em inglês (`tools/build-enderecos.mjs`)
+Pedido do humano em 2026-12-22 ("Arrumar para o Google"). Tudo sai do build; nada disso se edita à mão.
+- **Textos** (título da estante, descrições): `tools/enderecos-textos.mjs`. O título de cada parte vem da capa do livro (`LIVRO.obra` + título da página 0, e a tradução), na mesma fórmula de `tituloDaAba()` do motor. Parte sem descrição: o build avisa.
+- **`<head>`**: em cada parte publicada, na estante e no `sobre.html`, o trecho entre `enderecos:inicio` e `enderecos:fim` (título, descrição, `canonical`, `hreflang`, Open Graph) é gerado. O bloco `sem-script` do `<body>` (um `<noscript>` com título, descrição e capítulos) também.
+- **Endereços em inglês**: `parte-N.en.html`, `index.en.html` e `sobre.en.html` são **cópias geradas** da página em português, na mesma pasta, só com o `<head>` em inglês. O livro é o mesmo: o texto vem de `<livro>/traducoes/parte-N.en.js`, e o motor lê o idioma do endereço. **Nunca edite um `.en.html`**: edite o original e rode o build.
+  - Ordem do idioma ao abrir: `?lang=`, o do endereço, o guardado no aparelho (`cv-idioma`), português. O endereço em inglês só grava `cv-idioma` se nada estava escolhido.
+  - Ao tocar na bandeirinha, a barra de endereço acompanha (`sincronizarEndereco`, sem recarregar). Links entre páginas passam por `enderecoNoIdioma`. O endereço antigo (`parte-N.html`, com ou sem `?lang=en`) continua valendo, e o "Continuar lendo" guarda sempre o endereço em português.
+  - **Offline**: os `.en.html` não entram no pré-cache (dobrariam os HTML no tablet). Sem internet, o service worker entrega a página em português guardada, e o motor a mostra em inglês por causa do endereço.
+  - Scripts que varrem `parte-*.html` têm de pular os `.en.html` (`/\.[a-z]{2}\.html$/`).
+  - **Francês e espanhol**: a mesma máquina serve (só *Dom Quixote* tem as traduções). Falta escrever os textos deles em `enderecos-textos.mjs` e pôr o código em `IDIOMAS_COM_ENDERECO` (`livro.js`, `i18n-site.js`) e nas expressões `(?:en)` desses dois e do `sw.template.js`. Não foi pedido.
+- **Por que assim**: o Google recomenda [um endereço por idioma](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites), e não trocar o idioma por cookie ou preferência do navegador, e as versões ligadas por [`hreflang`](https://developers.google.com/search/docs/specialty/international/localized-versions) nos dois sentidos. O `?lang=en` já era outro endereço, mas o HTML chegava com título e descrição em português, e o Google [desaconselha trocar o `canonical` por JavaScript](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics). O corpo do livro segue montado por JavaScript, que o Google executa. Ficar na mesma pasta mantém todos os caminhos relativos.
+- **`sitemap.xml`**: todas as páginas públicas nos dois idiomas. O `lastmod` só muda quando o conteúdo muda (hash no comentário ao lado). `dom-quixote/`, `dom-quixote/volume-2/` e `robin-hood/` **não entram**: são redirecionamentos imediatos para a estante, que o Google [trata como permanentes](https://developers.google.com/search/docs/crawling-indexing/301-redirects); servem para a prévia do link compartilhado.
+- **Rascunhos** (`rascunho: true`): `noindex`, sem endereço em inglês e fora do `sitemap.xml`. A Parte 4 antiga (`docs/arquivo/`) e o painel de moderação também têm `noindex`. Não há `robots.txt`: num projeto do GitHub Pages ele não ficaria na raiz do domínio, único lugar em que vale.
+- **Contador**: o GoatCounter usa o `canonical` como caminho. Por isso `?page=3` e afins contam na própria parte, `index.html` conta como a estante, e as visitas aos endereços em inglês aparecem separadas (quem lê em inglês pelo endereço em português conta no português). Ver §2.12.
+
+## 2.12 O que o contador conta (`assets/js/contador.js`)
+Pedido do humano em 2026-12-22: contar as leituras sem internet, as instalações e se os leitores avançam pelos livros. Os números novos valem **a partir da publicação dessa versão, em cada aparelho quando ele se atualiza**; o que foi lido offline antes não se recupera.
+
+| No painel | O que quer dizer |
+| :--- | :--- |
+| `/classicos-vivos/robin-hood/parte-1.html` (e `parte-1.en.html`) | **Visitas** à página: o mesmo aparelho conta uma vez a cada 8 horas, com ou sem internet. |
+| Ao tocar nessa linha, a origem **"Lido sem internet"** | Quantas dessas visitas foram feitas offline e chegaram depois. Aparecem **no dia do envio**: o GoatCounter não aceita a data da leitura. |
+| Evento `Robin Hood, Parte 1: começou` | Leituras que saíram da capa. |
+| Evento `Robin Hood, Parte 1: metade` | Leituras que chegaram à metade das páginas. |
+| Evento `Robin Hood, Parte 1: fim` | Leituras que chegaram à última página. |
+| Evento `Instalou o site` | Aparelhos com o site instalado, uma vez cada. Não desconta quem desinstala. |
+
+- **Idioma do avanço**: o da leitura naquele momento: `Robin Hood, Parte 1 (inglês): começou`, `(francês)`, `(espanhol)`; sem nada, português. O das visitas é o do endereço (§2.11), por isso os dois podem diferir um pouco.
+- **Uma leitura**: cada marca conta uma vez por aparelho até a criança chegar ao fim e sair da capa de novo. Contar uma marca conta as anteriores que faltarem (quem abre pelo "Continuar"), para "começou" nunca ser menor que "fim". A página precisa ficar aberta por 5 segundos, à vista e sem o aviso do adulto na frente. Mede **páginas abertas**, não prova que o texto foi lido.
+- **"Começou" pode passar das visitas**: o GoatCounter junta numa visita só aparelhos iguais na mesma rede (os tablets da escola, por exemplo); os eventos e as visitas offline não passam por essa junção.
+- **Total do painel**: os eventos entram no "Totais" e o fazem subir. Para ver só visitas, marque *Desconsiderar eventos* (*Exclude events*) na configuração do painel.
+- **Instalação**: Chrome, Edge e Samsung Internet avisam (`appinstalled`). Safari (iPhone e iPad) e Firefox não avisam: conta na primeira vez que o site abre como aplicativo. Quem já tinha instalado antes entra da mesma forma.
+- **Fila offline** (`cv-contador`, no `localStorage`): até 80 itens, por até 60 dias, com a página ou o evento e a hora. O item sai da fila antes do envio, e assim nada conta duas vezes; se a página fechar no meio, perde-se um. A hora e o código interno do item nunca são enviados, nem o `?page=N`.
+- **Bloqueadores de anúncio** (combinado com o humano, 2026-12-22): se há internet e o contador não passa, nada é enviado nem guardado. Nunca contornar (domínio próprio, servidor intermediário, outro caminho).
+- **Tirar um aparelho da conta** (o do autor, por exemplo): abrir nele o site uma vez com `#toggle-goatcounter` no fim do endereço. Repetir volta a contar.
+- **Mudou o que é contado ou guardado?** Atualize o aviso aos pais (`avisoPaisTexto`, 4 idiomas em `i18n-site.js`, e o texto em português do `sobre.html`).
+- **Testar**: o arquivo só age no endereço oficial. Use um navegador automático com `--host-resolver-rules` apontando tudo para um servidor local, com cópias do `count.js` e do `/count`: assim nada chega ao painel de verdade.
+
+## 3.4 Biblioteca para Crianças, Detalhes para Adultos
+- `index.html` é uma **estante lúdica**: livros como capas grandes e tocáveis numa prateleira de madeira, com botão ▶. **Quanto menos texto, melhor**: nada de descrições, pilares, faixas etárias ou títulos de capítulos.
+  - **Prateleira de cima**: as 4 partes do primeiro volume de Dom Quixote, publicadas (a capa de cada uma é o `p0-real` da parte, fixa no HTML).
+  - **Segundo volume** de Dom Quixote (Partes 5–8): boxset próprio ao lado do primeiro (`#boxset-quixote-2`), que abre (`#colecao-expandida-2`) com as quatro partes, todas publicadas. Uma parte que ainda falta aparece como capa com cadeado 🔒 (`.parte-trancada`, `data-em-producao`: um toque dá o aviso gentil de que ainda está sendo feita).
+  - **Robin Hood** (Partes 1–6): boxset próprio, com as seis partes publicadas.
+  - A lista do botão "Baixar" de cada parte publicada (`ARQUIVOS_PARTE` em `offline-manager.js`) é refeita pelo `npm run build:sw` (rascunhos ficam de fora).
+- **Obras em produção** (`assets/js/acervo.js`, lista única lida pela estante e pela página dos adultos): cada entrada tem `situacao` (`'fila'` ou `'rascunho'`), a `estante` onde aparece a capa-teaser (ou `null`, para uma versão nova de uma parte já publicada) e o `href` do rascunho. **Só entra ali o que já é rascunho ou está na fila para virar rascunho em breve** (decisão do humano, 2026-10-25): nada de cadeados de "próximos clássicos" sem obra definida.
+- Tudo que é informação para adultos (proposta pedagógica, acervo detalhado, instruções de instalação e voz, licença) fica em `sobre.html`, acessível por um botão discreto "Para adultos" (ícone ⓘ). Lá fica também a seção **Livros em produção**, com a chave **"Mostrar os rascunhos"** (lembrada no aparelho em `cv-rascunhos`): ligada, lista as obras do `acervo.js`, e os rascunhos se abrem por ali. Na estante, nunca.
+- **Publicar uma obra**: tirar `rascunho` do `window.LIVRO`, tirar a entrada do `acervo.js`, pôr a capa fixa na prateleira certa do `index.html` e a descrição no "Acervo" de `sobre.html` (textos traduzidos em `assets/js/i18n-site.js`). Livro novo: uma prateleira nova para ele. Escrever a descrição da parte em `tools/enderecos-textos.mjs` e rodar `npm run build:previas` e o build: o endereço em inglês e o `sitemap.xml` saem sozinhos (§2.11).
+- **Fluxos de Leitura ("Continuar", "Ler de Novo" e "Recomeçar Página")**:
+  - `Continuar de onde parou`: guarda o progresso da leitura em `localStorage` (`cv-progresso-<livro>` e `cv-ultimo-livro`), oferecendo atalho destacado "Continuar da Página X" tanto na capa do livro quanto na estante da biblioteca (`index.html`).
+  - `Ler de Novo`: na última página, limpa e reinicia o estado de todas as páginas (cartões, lentes, camadas) e retorna à capa.
+  - `Botão 🔄 Recomeçar`: presente nas páginas de leitura ao lado do botão de lente, permite à criança reiniciar apenas as interações daquela página atual de volta ao estado inicial para brincar de novo à vontade.
+- **Aviso do adulto** (`abrirPortao` no motor, decisão do humano, 2026-10-26): na primeira abertura de uma obra no aparelho, um aviso no idioma pedido pede que um adulto leia o livro antes ou junto, conta os cuidados da adaptação e o uso de IA (traduções ainda não revisadas por nativos) e traz o e-mail de contato. O adulto libera com uma conta de duas operações que muda a cada vez e escolhe **só o português** ou **todos os idiomas**; uma bandeirinha ainda não liberada abre o aviso de novo. Guardado por obra em `cv-adulto-v<VERSAO_PORTAO>-<obra>` (`'pt'` ou `'todos'`); para todos lerem de novo um texto novo, suba `VERSAO_PORTAO`. Rascunhos não pedem, e os testes abrem com `?adulto=1`. É ciência informada, não segurança: o texto não promete que só adultos passam.
+- **Notificação de Atualização do PWA**: Quando o service worker detecta uma nova versão em cache, um aviso sutil (`✨ Nova versão disponível`) convida o usuário a atualizar com um toque. O navegador só confere o `sw.js` ao abrir uma página, e o app no tablet volta do segundo plano sem abrir nenhuma: por isso a estante e os livros pedem `reg.update()` ao voltar à tela (`visibilitychange`, no máximo a cada 5 min) e mostram o aviso também no `controllerchange` (versão ativada por outra aba). **Botão "Buscar a versão mais nova"** (🔄 verde no topo da estante, `#btn-buscar-versao`; pedido do humano, 2026-11-14). **A lógica dele fica num `<script>` dentro do próprio `index.html`, com textos nos 4 idiomas e estilos próprios**: a estante sempre vem da rede, mas os `.js`/`.css` podem estar velhos no aparelho, e é justamente aí que o botão precisa responder (no tablet preso na versão antiga, o botão aparecia e não fazia nada, porque o `i18n-site.js` era o velho): força a busca; se houver versão nova, espera ela baixar e ativar (com aviso "Baixando…") e recarrega; se não houver, avisa "Você já tem a versão mais nova ✓ (versão xxxxxx)" por 2,5 s e recarrega do mesmo jeito; sem internet, só avisa.

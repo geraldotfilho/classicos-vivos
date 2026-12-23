@@ -125,7 +125,7 @@ Com folga de 50% para retentativas, o pacote inteiro fica abaixo de **US$ 0,40**
 
 Alternativa sem API para os cartões de letras e sílabas: o motor poderia, nas atividades de assinatura, ler as letras isoladas pelo nome (ex.: "agá", "cê"), o que já corrigiria os piores erros da voz do aparelho. Também é mudança no motor.
 
-### 4.3 Gargalos simples nas ferramentas de conferência (propostos, não aplicados)
+### 4.3 Gargalos simples nas ferramentas de conferência (✅ aplicados depois em `tools/conferir-narracao.mjs`)
 Não alterei nenhuma ferramenta (fora do escopo desta entrega, que mexe só neste arquivo). As três melhorias são em `tools/conferir-narracao.mjs`, sem tocar no leitor:
 1. **Aceitar páginas gravadas frase a frase** (acaba o falso alarme da P1 p0/p1). No filtro `pendentesPag`, antes do teste do `paginas.json`:
    ```js

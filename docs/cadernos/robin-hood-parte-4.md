@@ -3,6 +3,8 @@
 Arquivo: `robin-hood/parte-4.html` (publicada na estante principal) · Trecho de referência: Howard Pyle (1883), caps. 11, 14–15, 19–20 · *A Gest of Robyn Hode*, fyttes 1–4 · Nossos capítulos: **43 a 59** (Capa + 17 capítulos = 18 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.1 e §5) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-3.md`](robin-hood-parte-3.md)
 
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
+
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0/1a Escaleta **só de enredo** (receita geral §5) | ✅ aprovada pelo humano (17 capítulos, 43–59, e o mapa das canções §1.2) | 2026-12-05 | — | US$ 0,00 |

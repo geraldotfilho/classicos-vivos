@@ -1,5 +1,7 @@
 # Retomada dos agentes de Dom Quixote (fila combinada em 2026-11-22)
 
+> 🗄️ **Arquivado em 2026-12-23. Não siga: é registro.** Fila concluída em 2026-11-23.
+
 Plano para reiniciar a fila de agentes. Os subagentes pararam por limite de uso: o do assistente zera de tempos em tempos, e o da API de voz do Gemini (100 pedidos por dia) zera às 07:00 UTC (04:00 em Brasília).
 
 ## Situação em 2026-11-22, 19:50 (Brasília)

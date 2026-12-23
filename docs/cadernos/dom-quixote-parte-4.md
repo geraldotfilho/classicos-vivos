@@ -2,6 +2,8 @@
 
 Arquivo: `dom-quixote/parte-4.html` (**publicada em 2026-10-26**; a antiga está em `docs/arquivo/dom-quixote-parte-4-v1/`) · Trecho do original: 1605, caps. 39 a 52 · Nossos capítulos: 23 a 33 (11 capítulos + capa = 12 páginas; o cap. 30 virou dois na fase 5)
 
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
+
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 Terreno | ✅ feito | 2026-10-25 | branch `gemini/dom-quixote-parte-4` | — |

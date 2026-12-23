@@ -2,7 +2,7 @@
 
 O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-CLASSICO-VIVO.md). Leia a receita geral primeiro: esta só acrescenta ou especializa.
 
-> **Situação: ✅ Fase 0 aprovada (2026-11-21) · ✅ Parte 1 publicada na estante principal (2026-11-22) · 🟡 Parte 2 em preparação (2026-11-26).**
+> **Situação: ✅ as 6 partes publicadas em português (2026-11-22 a 2026-12-15) e em inglês (dezembro de 2026).** Esta receita vale para revisões e traduções.
 > Plano: [`PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Diretrizes operacionais: [`DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa com fontes: [`pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md).
 
 - **As obras-fonte**: *The Merry Adventures of Robin Hood*, de **Howard Pyle** (1883, Prefácio + 22 capítulos, domínio público), combinada com as baladas medievais (*A Gest of Robyn Hode*) e o folclore posterior (Grande Carvalho, Lady Mariana).
@@ -16,7 +16,7 @@ O que vale **só para Robin Hood**, complementando a [receita geral](../RECEITA-
 1. **Justiça tributária (impostos desiguais)**:
    - Mostrar de forma concreta para uma criança de 6 anos que cobrar a *mesma quantia* de todos é injusto: para o rico de celeiro ou carroça cheia, dois sacos de farinha não fazem diferença alguma; para quem só tem três sacos, quase não sobra pão. O bando recupera e devolve impostos injustos cobrados dos pobres.
 2. **Libertação de presos injustos e valor das provas**:
-   - Além da devolução de impostos, Robin e seu bando atuam para **libertar pessoas pobres presas injustamente** sem provas. Ao longo das 5 partes, o bando passa a observar vestígios reais (marcas, recibos, pistas) para provar a inocência dos acusados.
+   - Além da devolução de impostos, Robin e seu bando atuam para **libertar pessoas pobres presas injustamente** sem provas. Ao longo das partes, o bando passa a observar vestígios reais (marcas, recibos, pistas) para provar a inocência dos acusados.
 3. **Pressão social e transformação do Estado no desfecho**:
    - Os atos do bando despertam a coragem das aldeias. No final da série (Parte 5), a pressão popular unida diante do **Rei Ricardo** transforma as leis do reino: cria-se um sistema de **imposto mais justo** e um **corpo independente de investigadores das provas (peritos)** — que não obedece ao Xerife e averigua se existem provas reais para condenar alguém e quem são os verdadeiros culpados (referência discreta à autonomia constitucional da Polícia Científica no Brasil).
 

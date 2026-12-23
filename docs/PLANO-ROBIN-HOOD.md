@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** Planejado e **aprovado pelo humano em 2026-11-21** (`✅`), reorganizado em **6 partes** em 2026-11-26 e com a **trilha até o fim refeita com o humano em 2026-11-30 e 2026-12-01** (§2 e §5) e **revista para as Partes 5 e 6 em 2026-12-06**, depois do rascunho da P4, depois da publicação das Partes 1 a 3. Segue o modelo de [`PLANO-DOM-QUIXOTE-VOLUME-2.md`](PLANO-DOM-QUIXOTE-VOLUME-2.md) e a receita geral ([`RECEITA-CLASSICO-VIVO.md`](RECEITA-CLASSICO-VIVO.md) §3).
 
-> **Situação: ✅ Fase 0 fechada · ✅ Partes 1 a 5 publicadas na estante principal · ✅ trilha macro das Partes 4 a 6 aprovada (2026-12-01) e revista (2026-12-06) · ✅ escaleta da Parte 6 aprovada pelo humano (2026-12-13; [caderno](cadernos/robin-hood-parte-6.md), Caps. 72–86) · ⬜ atividades, redação, canção final e produção da P6.**
+> **Situação: ✅ as 6 partes publicadas** (a última em 2026-12-15) e traduzidas para o inglês. Este plano vale como mapa da obra para revisões; as decisões do §5 continuam valendo.
 > **Documentos desta obra**: [pesquisa com fontes](pesquisa/ROBIN-HOOD.md) · [receita específica](receitas/ROBIN-HOOD.md) · [diretrizes de escrita (1 página)](DIRETRIZES_ROBIN_HOOD.md) · cadernos das partes [1](cadernos/robin-hood-parte-1.md), [2](cadernos/robin-hood-parte-2.md), [3](cadernos/robin-hood-parte-3.md), [4](cadernos/robin-hood-parte-4.md), [5](cadernos/robin-hood-parte-5.md) e [6](cadernos/robin-hood-parte-6.md) · [estudo das canções no Lyria](estudos/LYRIA-CANCOES.md).
 
 ---
@@ -18,7 +18,7 @@ As partes cresceram ao serem escritas (P1: 11 capítulos; P2: 15; P3: 16). **Ref
 | **3** | **O Açougueiro e a Cozinha do Castelo** | Pyle 5–7 | 27–42 | **Esperteza e primeiras provas**: a mentira do Xerife ao rei, o açougueiro da feira, João Pequeno no castelo, Mestra Marta, a carta da barreira e o recibo de Mestra Helena | ✅ publicada |
 | **4** | **A Canção de Cauã** | Pyle 11, 14–15, 19–20 · *Gest* (fyttes 1–4) | 43–59 | **A fama e a caçada**: o cantor Cauã espalha os feitos do bando, o Barão que empresta ao rei e quer as terras da Vila do Rio, a Rainha como contraponto ao Xerife, o reino inteiro caça o bando, o Grande Carvalho descoberto, **o bando preso** e Mariana escapa com as provas | ✅ publicada |
 | **5** | **A Força da Canção** | Adaptação (pilar 3) · *Gest* (a confiança retribuída) | 60–71 | **O povo se levanta**: Mariana mobiliza as aldeias com as provas, enquanto, dentro do palácio, quem trabalha (guardas incluídos) também é do povo e a verdade se espalha até a Rainha, que escuta; tudo converge no povo diante do portão do palácio, cantando a Parte 2 de *Esperançar* | ✅ publicada |
-| **6** | **O Hóspede Encapuzado e as Novas Leis** | Pyle 21 · *Gest* (fyttes 7–8) · justiça restaurativa e final institucional | 72–86 | **O novo combinado e a reparação**: o rei sai encapuzado (cela e povo), julgamento das provas com direito de defesa, o rei renuncia em favor da Rainha Leonor (aclamada pelo povo), fala antipunitivista de Grilo (*reparação > punição*), novo combinado (imposto justo + doação de terras improdutivas, peritos independentes, estado social, Casa do Povo) e dois capítulos finais de festa popular com reparação prática e hino novo em ritmo de frevo | ✅ escaleta aprovada (2026-12-13) |
+| **6** | **O Hóspede Encapuzado e as Novas Leis** | Pyle 21 · *Gest* (fyttes 7–8) · justiça restaurativa e final institucional | 72–86 | **O novo combinado e a reparação**: o rei sai encapuzado (cela e povo), julgamento das provas com direito de defesa, o rei renuncia em favor da Rainha Leonor (aclamada pelo povo), fala antipunitivista de Grilo (*reparação > punição*), novo combinado (imposto justo + doação de terras improdutivas, peritos independentes, estado social, Casa do Povo) e dois capítulos finais de festa popular com reparação prática e hino novo em ritmo de frevo | ✅ publicada |
 
 ---
 
@@ -168,12 +168,8 @@ Conversa com o humano a partir de uma proposta de trilha do agente (diagnóstico
 
 ### 5.2 Pendente
 
-- **Nome do cavaleiro endividado** (homem): não usar *Ricardo*, que confunde com o Rei Ricardo. Provisório: *Dom Ramiro do Prado*.
-- **Motivo da viagem do Barão** na pergunta da verdade (P4, Cap. 48): **pode melhorar** (nota do humano); provisório no caderno da P4 §2.
-- **Tamanho de cada parte**: ~16 capítulos como referência; confirmar em cada escaleta.
-- **Gerar as canções da P4 no Lyria** (API paga, centavos de dólar por faixa): precisa de autorização do humano.
-- **Produção da Parte 4** (próximo passo): Swarm no Antigravity, com os papéis novos `@alfabetizacao`, `@letrista`, `@compositor-arranjador` e `@prompt-lyria` ([`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §5).
+Nada. O que estava aberto aqui foi decidido nas escaletas e na produção das Partes 4 a 6 (cadernos das partes).
 
 ### 5.3 A menção ao frade na Parte 3
 
-O Cap. 42 (pág. 16) e a mensagem final da P3 prometiam "um frade alegre perto do rio". Trocado em 2026-12-01 por um **músico que anda de feira em feira cantando as histórias do Bando Verde**, que é Cauã ([caderno da P3 §5](cadernos/robin-hood-parte-3.md)). Na mesma página, Mariana passa a guardar as provas na bolsinha de couro e a última fala de Robin passa a ser "se até as canções já falavam deles, a verdade ia achar um caminho até o rei". **A narração gravada da pág. 16 ainda diz as frases antigas**: regravar essa página precisa de autorização da API (centavos de dólar).
+O Cap. 42 (pág. 16) e a mensagem final da P3 prometiam "um frade alegre perto do rio". Trocado em 2026-12-01 por um **músico que anda de feira em feira cantando as histórias do Bando Verde**, que é Cauã ([caderno da P3 §5](cadernos/robin-hood-parte-3.md)). Na mesma página, Mariana passa a guardar as provas na bolsinha de couro e a última fala de Robin passa a ser "se até as canções já falavam deles, a verdade ia achar um caminho até o rei". **A narração gravada da pág. 16 ainda diz as frases antigas** (`BACKLOG.md` A-16).

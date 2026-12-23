@@ -51,6 +51,8 @@ Resumo operacional para agentes e subagentes (atualizado em 2026-11-21 após apr
 
 ## 10. Método de Produção Literária em Três Camadas (Humano → Diretor Estratégico → Redator Hydrogen → Lapidador Opus 5.5)
 
+> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os nomes e modelos abaixo são os de novembro: onde se lê `@revisor-opus`, o papel de hoje é o `@revisor-literario`. O **método** e as **regras de estilo** desta seção continuam valendo.
+
 Para garantir alta qualidade literária sem decaimento ao longo dos capítulos e com economia de cota, a redação segue esta arquitetura de 3 agentes no Swarm, capítulo por capítulo:
 
 ### 10.1. Os Papéis
@@ -130,6 +132,8 @@ Validado por Teste de Conceito (Capítulos 1 e 2) em 2026-11-21. Combina **Palco
 ---
 
 ## 12. Tabela de Referência do Swarm Completo (formação atualizada em 2026-11-26)
+
+> **Equipe em vigor: [`EQUIPE-SWARM.md`](EQUIPE-SWARM.md) §1** (2026-11-28, ampliada em 2026-12-05). Os nomes e modelos abaixo são os de novembro: onde se lê `@revisor-opus`, o papel de hoje é o `@revisor-literario`. O **método** e as **regras de estilo** desta seção continuam valendo.
 
 Para iniciar uma nova Parte (ex.: *Robin Hood — Parte 2*), o Agente Principal (`@coordinator`, Diretor Estratégico / Showrunner) instancia este time enxuto de **6 workers** no Swarm (`swarm` tool):
 

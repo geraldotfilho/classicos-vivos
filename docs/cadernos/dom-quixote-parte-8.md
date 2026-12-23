@@ -1,6 +1,8 @@
 # Caderno — Dom Quixote, Parte 8: O Cavaleiro da Branca Lua
-Arquivo: `dom-quixote/parte-8.html` (**publicada** na estante em 2026-11-18 para leitura em família e notas pelo app; fecha o segundo volume e a obra inteira; sem narração gravada e só em português) · Trecho do original: 1615, caps. 58–74 · Nossos capítulos: 61–69 (capa + 9 páginas) · **Fecha a obra**
+Arquivo: `dom-quixote/parte-8.html` (**publicada** na estante em 2026-11-18; fecha o segundo volume e a obra inteira) · Trecho do original: 1615, caps. 58–74 · Nossos capítulos: 61–69 (capa + 9 páginas) · **Fecha a obra**
 Plano: [`../PLANO-DOM-QUIXOTE-VOLUME-2.md`](../PLANO-DOM-QUIXOTE-VOLUME-2.md) · Regras: [`../DIRETRIZES_VOL2.md`](../DIRETRIZES_VOL2.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |

@@ -1,6 +1,8 @@
 # Caderno — Dom Quixote, Parte 5: O Livro Famoso e o Cavaleiro dos Leões
-Arquivo: `dom-quixote/parte-5.html` (rascunho: **sim**) · Trecho do original: 1615, caps. 1–17 · Nossos capítulos: 34–42 (capa + 9 páginas)
+Arquivo: `dom-quixote/parte-5.html` (**publicada** em 2026-11-12) · Trecho do original: 1615, caps. 1–17 · Nossos capítulos: 34–42 (capa + 9 páginas)
 Plano do volume: [`../PLANO-DOM-QUIXOTE-VOLUME-2.md`](../PLANO-DOM-QUIXOTE-VOLUME-2.md) · Regras em uma página: [`../DIRETRIZES_VOL2.md`](../DIRETRIZES_VOL2.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |

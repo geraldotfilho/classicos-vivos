@@ -1,5 +1,7 @@
 # 🎨 TODO — Ilustrações para o Nano-Banana (agente Gemini)
 
+> 🗄️ **Arquivado em 2026-12-23. Não siga: é registro.** Lista cumprida. O método de hoje está em [`ARTE-PELA-API.md`](../ARTE-PELA-API.md); a arte por fazer, no [`BACKLOG.md`](../BACKLOG.md).
+
 > ✅ **Concluído** (NB-1 a NB-8 entregues e aprovados até 2026-10-24; P-001 em `docs/fila/PEDIDOS.md`). Fica como **registro** e como **exemplo de pedido de arte bem especificado** (arquivo, referências, prompt, critério de aceite). Os pedidos de arte agora ficam no caderno de cada parte (fase 2 da receita) e podem ser feitos por qualquer agente, com as regras da receita geral (`docs/RECEITA-CLASSICO-VIVO.md` §6.3).
 
 Lista de ilustrações novas ou refeitas para **Dom Quixote — Parte 1**, levantadas na inspeção do sprint 1 (2026-10). Cada tarefa traz o arquivo exato, as referências visuais, o prompt e os critérios de aceite. Execute **na ordem de prioridade**.
@@ -9,7 +11,7 @@ Lista de ilustrações novas ou refeitas para **Dom Quixote — Parte 1**, levan
 ## 0. Regras gerais (valem para TODAS as tarefas)
 
 1. **Ferramenta**: gere toda arte exclusivamente com o Nano-Banana (`image-generator`), nunca com colagem SVG ou montagem manual (`AGENTS.md` §4.1).
-2. **Âncora de estilo**: comece todo prompt com o *Master Style Prompt* e use as descrições de personagens da *Character Bible* em [`dom-quixote/PROMPTS_ILUSTRACOES.md`](../dom-quixote/PROMPTS_ILUSTRACOES.md):
+2. **Âncora de estilo**: comece todo prompt com o *Master Style Prompt* e use as descrições de personagens da *Character Bible* em [`dom-quixote/PROMPTS_ILUSTRACOES.md`](../../dom-quixote/PROMPTS_ILUSTRACOES.md):
    > `Warm, whimsical children's picture book watercolor and soft gouache illustration with gentle colored-pencil outlines, rich storybook textures, 16:9 landscape aspect ratio, no text or words anywhere in the image.`
 3. **Referências**: envie ao Nano-Banana, como imagens de contexto, os arquivos listados em cada tarefa. Elas garantem continuidade de rosto, proporção, roupas e paleta. Todos os caminhos são relativos à raiz do repositório.
 4. **Formato das cenas**: 16:9, de preferência 1376 × 768 px. Personagens **sem texto, letras ou placas legíveis** (a cena antiga `p4-real-flauta` tem uma placa "Mesón del Sol", que deve ser evitada).
@@ -28,8 +30,8 @@ Lista de ilustrações novas ou refeitas para **Dom Quixote — Parte 1**, levan
    npm run build:sw
    ```
    O script gera `<arquivo>.webp` (qualidade 80, máx. 1376 px) e apaga o original. Sprites de referência vão para `dom-quixote/biblioteca/referencias/...` **sem** conversão (ficam em PNG).
-8. **Não edite o HTML.** Quando a tarefa exigir integração no código, ela aponta o item correspondente em [`BACKLOG.md`](BACKLOG.md). Substituições com **o mesmo nome de arquivo** não precisam de código.
-9. Atualize [`dom-quixote/biblioteca/CATALOGO.md`](../dom-quixote/biblioteca/CATALOGO.md) e acrescente o prompt usado em `PROMPTS_ILUSTRACOES.md`.
+8. **Não edite o HTML.** Quando a tarefa exigir integração no código, ela aponta o item correspondente em [`BACKLOG.md`](BACKLOG-ate-2026-12-22.md). Substituições com **o mesmo nome de arquivo** não precisam de código.
+9. Atualize [`dom-quixote/biblioteca/CATALOGO.md`](../../dom-quixote/biblioteca/CATALOGO.md) e acrescente o prompt usado em `PROMPTS_ILUSTRACOES.md`.
 10. Faça um commit por tarefa: `art(dom-quixote): <descrição>`.
 
 ---

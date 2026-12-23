@@ -4,8 +4,6 @@ O Lyria não refaz a mesma música: cada canção em inglês será **uma música
 
 > **Gravadas em 2026-12-22.** O humano aprovou todas as letras e autorizou **uma tomada de cada, pela API** ("só se eu não gostar de alguma eu peço outra tomada"). Seis chamadas, **US$ 0,44** (`docs/narracao/gastos.csv`), prompts em `tools/lyria/prompts/en-*.txt`, pela função `lyria-proxy-classicos` do Supabase. Os tempos dos versos ficam no `.en.json` de cada faixa. **Não gravar outra tomada sem ele pedir.** Os parágrafos por Livro abaixo contam como era antes da gravação.
 
-Enquanto a canção inglesa não existir, a página em inglês **toca a canção em português com a letra em português** no acompanhamento (o controlador da página não passa pelo dicionário de traduções). Isso é o esperado até a gravação.
-
 | Canção (português) | Onde entra | Arquivos atuais | Letra en | Ficha musical en | Gravação en |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | *A Canção do Bando Verde* → *The Green Band Song* | P4, Cap. 45 (pág. 3) | `audio/cancoes/bonus-1-bando-verde.*` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `bonus-1-bando-verde.en.*` |
@@ -17,6 +15,8 @@ Enquanto a canção inglesa não existir, a página em inglês **toca a canção
 | *Esperançar*, Parte 2 → *Hope Is a Doing Word* | P5, Cap. 71 (pág. 12) | `esperancar-p5.mp3` | ✅ aprovada (2026-12-22) | ✅ | ✅ recorte, `esperancar-p5.en.mp3` |
 | *Quem Divide, Multiplica* (instrumental) → *When We Share, It Multiplies* | P6, Cap. 85 (pág. 14) | `quem-divide-p14.mp3` | — (sem letra) | ✅ | ♻️ usa a portuguesa: é só instrumental |
 | *Quem Divide, Multiplica* (com voz) → *When We Share, It Multiplies* | P6, Cap. 86 (pág. 15) | `quem-divide-p15.mp3` | ✅ aprovada (2026-12-22) | ✅ | ✅ tomada 1, `quem-divide-p15.en.*` |
+
+> Os três parágrafos seguintes registram as propostas de 2026-12-22, **aprovadas e gravadas no mesmo dia** (quadro acima).
 
 **Livro 4 (Parte 4)**: letras e fichas inglesas propostas em 2026-12-22 em [`parte-4/cancoes-en.md`](parte-4/cancoes-en.md) e no Claude Doc "Robin Hood em inglês: canções do Livro 4", à espera da aprovação do humano. A página em inglês já mostra o botão com *(in Portuguese)* e toca a gravação portuguesa; quando a inglesa existir, preencha `IDIOMAS_CANCAO.en[pagina]` em `robin-hood/parte-4.html` (`src`, `versos` e, no hino da pág. 17, `etapas`, que dependem da nova minutagem). As Partes 5 e 6 podem copiar esse molde nos seus controladores.
 

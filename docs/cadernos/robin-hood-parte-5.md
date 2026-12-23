@@ -1,7 +1,9 @@
 # Caderno — Robin Hood, Parte 5: A Força da Canção
 
-Arquivo (a criar): `robin-hood/parte-5.html` · Trecho de referência: adaptação (pilar 3) · *A Gest of Robyn Hode* (a confiança retribuída) · Nossos capítulos: **60 a 71** (Capa + 12 capítulos = 13 páginas)
+Arquivo: `robin-hood/parte-5.html` (**publicada** em 2026-12-06) · Trecho de referência: adaptação (pilar 3) · *A Gest of Robyn Hode* (a confiança retribuída) · Nossos capítulos: **60 a 71** (Capa + 12 capítulos = 13 páginas)
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) (§2.2 e §5.1, item 15) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-4.md`](robin-hood-parte-4.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |

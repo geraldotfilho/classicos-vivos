@@ -1,7 +1,9 @@
 # Caderno — Robin Hood, Parte 2: A Flecha de Ouro e o Resgate na Torre
 
-Arquivo: `robin-hood/parte-2.html` (`rascunho: true` até aprovação) · Trecho de referência: Howard Pyle (1883), caps. 3–4 (adaptados com Clara Escarlate e investigação por pistas) · Nossos capítulos: **12–25 (capa + 14 capítulos = 15 páginas)**; o Cap. 17 (desempate) entrou em 2026-11-28, Issues #80 e #81, e os seguintes andaram um número
+Arquivo: `robin-hood/parte-2.html` (**publicada** em 2026-11-27) · Trecho de referência: Howard Pyle (1883), caps. 3–4 (adaptados com Clara Escarlate e investigação por pistas) · Nossos capítulos: **12–26 (capa + 15 capítulos = 16 páginas)**; os Caps. 17 (desempate) e 18 (a flecha nas nuvens) entraram em 2026-11-28, e os seguintes andaram
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-1.md`](robin-hood-parte-1.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |

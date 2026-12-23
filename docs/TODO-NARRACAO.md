@@ -1,10 +1,10 @@
 # 🎙️ TODO — Narração Gravada dos Livros (Claude + API de voz do Gemini)
 
-> 🧭 **Como ler este arquivo (2026-10-25).** Para gravar hoje, leia: as **Decisões do humano** (logo abaixo), a **§5** (pronúncia dos nomes) e a **§8** (execução pela API, com `tools/gravar-narracao.mjs`). As §0 a §4, §6, §7 e §9 são o **plano original** (2026-10-23) e o estado de 24/10, guardados como registro. Onde conflitam com as decisões, **valem as decisões**: uma voz só no livro (a pasta `narracao`, com narradora + personagens; as pastas `narradora` e `teatro` não existem), **página inteira** num pedido só, conferência **local** pelo Whisper (nunca transcrição pela API, `AGENTS.md` §2.7) e o arquivo `paginas.json` com os tempos das frases. Vale para qualquer agente que faça a narração. O lugar da narração no processo é a fase 6 da receita geral (`docs/RECEITA-CLASSICO-VIVO.md` §5).
+> 🧭 **Como ler este arquivo.** Para gravar: as **decisões do humano** (logo abaixo), a **§5** (pronúncia), a **§6** (conferência obrigatória) e a **§8** (execução pela API). Problemas já resolvidos e como evitá-los: **§10** (fim cortado), **§11** (voz trocada), **§12** (minutagem) e **§13** (conferir sem o Whisper). Vale para qualquer agente com autorização; o lugar da narração no processo é a fase 6 da receita geral (`docs/RECEITA-CLASSICO-VIVO.md` §5).
+>
+> As §0 a §4, §7 e §9 eram o plano original de outubro de 2026, superado pelas decisões, e estão em [`arquivo/TODO-NARRACAO-plano-original.md`](arquivo/TODO-NARRACAO-plano-original.md).
 
-O livro já sabe tocar narração gravada **frase por frase**, com o destaque da frase lida sincronizado e a **voz do aparelho como reserva** para qualquer frase ainda não gravada. Falta gravar. Este documento diz exatamente o quê, com qual voz e onde salvar.
-
-> 👤 **Quem faz**: o **Claude**, chamando a API do Gemini (chave num segredo de rede do ambiente) numa sessão própria, **em paralelo** à arte, que segue com o agente Gemini. Decisão do responsável humano em 2026-10-23. Pedido **P-006**. A execução pela API está na seção 8; o ponto de partida, em [`RETOMADA.md`](RETOMADA.md).
+O livro toca a narração por **página inteira** (`pN.mp3`, com os tempos das frases em `paginas.json`), com o destaque da frase lida e a **voz do aparelho como reserva** para o que ainda não foi gravado. O que está gravado: tabela da [`RETOMADA.md`](RETOMADA.md) §1.
 
 ---
 
@@ -17,7 +17,7 @@ O livro já sabe tocar narração gravada **frase por frase**, com o destaque da
 6. **Página inteira num pedido só é o padrão** (`--pagina-inteira`, §8.5): aprovada de ouvido ("ficou muito melhor"). Frase por frase, só em gravações avulsas.
 7. **O Claude escolhe o elenco** pelas descrições do catálogo e, se nenhuma voz servir, **cria uma por descrição** (voice design). Escolhidos na Parte 1: **Dom Quixote** `pt-br-concierge-3` (62 anos, grave, "ressonante e espirituosa") e **Sancho** `pt-br-storyteller-2` (49, grave, humorista, "envolvente e empática"). O elenco fica em `ELENCO`, no script; o roteiro de quem fala cada trecho, em `narracao/parte-N/roteiro.json` (escrito à mão a partir do texto: falas continuam em frases sem travessão).
 8. **O título é lido**: capítulo + título no começo de cada página, a "frase 0" (`pN-s0`). Na capa: obra + título da parte.
-9. **Economia (limite de R$ 30/mês no projeto; era R$ 10 até 2026-10-24)**: a API paga só faz **o que só ela faz, produzir as vozes**. A conferência é **local** (Whisper no ambiente, `tools/transcrever.py`), no máximo 2 tentativas, 1 palavra diferente não regrava (fica o aviso) e a comparação tolera nomes mal ouvidos, palavras juntas/separadas e números em algarismos. Cada rodada registra o gasto estimado em `docs/narracao/gastos.csv`. A Parte 1 inteira custou ~US$ 0,15 nesta fase (fora os testes).
+9. **Economia (teto do mês em `AGENTS.md` §2.7)**: a API paga só faz **o que só ela faz, produzir as vozes**. A conferência é **local** (Whisper no ambiente, `tools/transcrever.py`), no máximo 2 tentativas, 1 palavra diferente não regrava (fica o aviso) e a comparação tolera nomes mal ouvidos, palavras juntas/separadas e números em algarismos. Cada rodada registra o gasto estimado em `docs/narracao/gastos.csv`. A Parte 1 inteira custou ~US$ 0,15 nesta fase (fora os testes).
 10. **Clonar a voz do humano**: adiado ("preciso refletir mais").
 11. **Regra da API paga (AGENTS.md §2.7)**: usar **sempre de forma econômica**, para sobrar verba para muitos livros e novas vozes; **só para produzir as vozes da leitura**, nada mais (nem teste, transcrição, avaliação, listagem ou criação de voz "para ver"); e **só com autorização do humano no prompt inicial da sessão**. O script exige `--autorizado`.
 12. **Flex é o padrão** (aprovado pelo humano em 2026-10-24): metade do preço, mesma voz. Na prática, cada pedido levou de 1 a 3 minutos. Se o Flex falhar de vez, o script manda aquele pedido no Standard e avisa (`--standard` desliga o Flex).
@@ -31,81 +31,7 @@ O livro já sabe tocar narração gravada **frase por frase**, com o destaque da
 18. **Poupar pedidos (o limite de 100 por dia é o gargalo, não o dinheiro)**: (a) as **palavras-chave de todas as partes juntas**, até 25 por pedido (`--parte 2,3,4`, 4 pedidos por idioma em vez de ~10), cortadas pelo Whisper local (o corte agora é o ponto mais silencioso entre o fim da palavra inteira e o começo da seguinte, e as pronúncias que o Whisper escreve de outro jeito, tipo "dew ty" para *duty*, são aceitas com aviso); (b) os **blocos de narração atravessam as páginas** (narradora + 1 personagem por pedido, até 3500 letras): a Parte 2 caiu de 16 para 10 pedidos, a 3 de 15 para 11; (c) **sem regravar o bloco por causa de uma palavra fora do lugar** (`--retentar-acima 2`); frases que a voz pulou ou trocou ficam com um **reparo cirúrgico** (só elas, com a frase anterior de contexto, emendadas no bloco); (d) cota diária esgotada → o script encerra com código 75 e a fila é retomada depois das 07:00 UTC, sem pagar de novo (cache de blocos e `hash` das páginas). Detalhes: `docs/RECEITA-CLASSICO-VIVO.md` §6.4.
 19. **Filtro de ruído e Whisper na GPU**: `tools/otimizar-audio.mjs` chama `audio_gate.py` com `python` e ignora erros em silêncio. Num ambiente novo, instale antes `pip install imageio-ffmpeg faster-whisper` (sem o `imageio_ffmpeg` o filtro não roda e o MP3 sai sem a limpeza espectral). Para filtrar arquivos já gerados: `python3 tools/audio_gate.py arquivo.mp3 ...`. O `tools/transcrever.py` detecta GPU (CUDA) automaticamente (`CV_WHISPER_DEVICE=auto`, fallback seguro para CPU se faltarem placa ou DLLs) e registra pastas `nvidia/*/bin` do Python e de `CV_CUDA_BIN` no Windows; `gravar-narracao.mjs` e `otimizar-audio.mjs` também aceitam `CV_PYTHON` para apontar para um ambiente virtual pronto. **Na máquina Windows local do projeto**, a `.venv` do projeto irmão *Ateliê Pericial* (`C:\Users\geral\Projetos\field-image-curator\.venv\Scripts\python.exe`) já possui `faster-whisper`, `numpy`, `imageio-ffmpeg` e as DLLs CUDA 12 / cuDNN 9 (`nvidia/cublas/bin`, `nvidia/cudnn/bin`, `nvidia/cuda_nvrtc/bin`): rodar com `$env:CV_PYTHON="C:\Users\geral\Projetos\field-image-curator\.venv\Scripts\python.exe"` usa a GPU (RTX 4050, ~2,5 s por página, sem travar a CPU).
 
-20. **Chave reserva (2026-10-27)**: o limite de 100 pedidos por dia é **por projeto** do AI Studio. O humano pode ter uma segunda chave, de **outro projeto** (variável de ambiente `GEMINI_API_KEY_ANTIGRAVITY`, definida nas configurações do ambiente; só vale em sessão nova). `tools/gravar-narracao.mjs` a usa sozinho quando a cota diária da chave principal (a do proxy) acaba; `--chave-reserva` usa logo a reserva. A chave nunca é impressa nem versionada. Se o proxy do ambiente sobrescrever o cabeçalho `x-goog-api-key`, o erro de cota diária volta idêntico e o script para (código 75): nesse caso, a reserva precisa entrar por `GEMINI_API_KEY` no lugar do segredo de rede. **Confirmado em 2026-11-14**: com o segredo de rede `x-goog-api-key` ativo no ambiente "Classicos Vivos", a reserva recebeu o mesmo 429 da principal no primeiro pedido. Para usar as duas chaves, tire o segredo de rede do ambiente e ponha as duas como variáveis (`GEMINI_API_KEY` e `GEMINI_API_KEY_ANTIGRAVITY`), numa sessão nova.
-
-## 0. Visão geral
-
-| Narração | ID (pasta) | O que é |
-| :--- | :--- | :--- |
-| **Contadora de histórias** | `narradora` | Uma única voz feminina, calorosa, narra todo o texto (inclusive as falas dos personagens, com leve mudança de tom) |
-| **Teatro de vozes** | `teatro` | A mesma narradora para a narração + **uma voz para cada personagem** nas falas com travessão |
-| **Palavras-chave** | `palavras` | A pronúncia pausada de cada palavra em destaque (sílabas devagar e depois a palavra inteira), com a voz da narradora. Serve para as duas narrações |
-
-**Entradas** (geradas por `npm run exportar:frases`, não edite à mão): `docs/narracao/frases-dom-quixote-parte-N.json`, uma por parte. Cada frase traz:
-```json
-{ "id": "p2-s5", "pagina": 2, "texto": "como aparece no livro", "fala": "texto já preparado para falar", "hash": "6b19fbdf98" }
-```
-e cada palavra-chave traz:
-```json
-{ "slug": "estrelas", "palavra": "ESTRELAS", "silabas": "ES • TRE • LAS", "fala": "es... tre... las... estrelas!", "hash": "..." }
-```
-
-**Saídas** (`dom-quixote/audio/**`):
-```text
-dom-quixote/audio/
-├── vozes.js                          # acrescente a parte em `partes` quando ela estiver completa
-├── narradora/amostra.mp3             # amostra curta (FRASE DE AMOSTRA abaixo), usada no botão ▶ do painel
-├── narradora/parte-N/<id>.mp3        # uma frase por arquivo: p0-s1.mp3, p0-s2.mp3, ...
-├── narradora/parte-N/indice.json     # { "<id>": "<hash da frase gravada>" }
-├── teatro/amostra.mp3
-├── teatro/parte-N/<id>.mp3 + indice.json + roteiro.json
-└── palavras/<slug>.mp3 + indice.json
-```
-
----
-
-## 1. Ferramenta e formato
-- Use o **modelo de voz (TTS) mais recente do Gemini** com suporte a português do Brasil, a instruções de estilo e a **vários falantes** (até 2 por pedido). Registre o nome exato do modelo e das vozes usadas na seção Revisões de `docs/fila/PEDIDOS.md` e no `indice.json`.
-- **Antes de produzir em massa, confirme** que os termos de uso permitem distribuir os áudios num projeto aberto (CC BY 4.0) e anote a conclusão em `docs/fila/PEDIDOS.md`. Se não permitirem, pare e registre o bloqueio.
-- O modelo 3.8 devolve **WAV** (PCM 16 bits, 24 kHz, mono); os anteriores, PCM bruto. Salve como **`.wav`** (com cabeçalho) ou **`.pcm`** (bruto) **com o nome final** (`p2-s5.wav`). Depois rode:
-  ```bash
-  npm run build:audio   # converte para MP3 (48 kbps mono), corta o silêncio das pontas e apaga os originais
-  npm run build:sw
-  ```
-- **Uma frase por pedido ao modelo**, mas envie junto, como contexto (não para ler), as frases vizinhas da mesma página, para a entoação acompanhar a cena.
-
-## 2. Voz da narradora (`narradora` e a parte narrada do `teatro`)
-- **Voz**: de preferência uma **voz nativa brasileira** da biblioteca estendida (seção 8.1), feminina e calorosa. Em teste (2026-10-24, capa da Parte 1, painel "Voz" do livro): **A** `pt-br-storyteller-9`, **B** `pt-br-tutor-5`, **C** `pt-br-assistant-6`; `Sulafat` (multilíngue) entra se nenhuma agradar. O humano escolhe de ouvido; depois, **use sempre a mesma** em tudo (a pasta da escolhida vira `narradora`).
-- **Intenção de estilo** (a API recebe a versão curta, em inglês, que está em `tools/gravar-narracao.mjs`; ver 8.2):
-  > Leia em português do Brasil, como uma contadora de histórias calorosa lendo em voz alta para crianças de 5 a 8 anos. Ritmo calmo e claro, com pausas naturais na pontuação. Entonação expressiva que acompanha a emoção da cena: alegria, suspense, humor e ternura, sem exagero teatral. Perguntas soam como perguntas; exclamações, com entusiasmo. Nas falas dos personagens, mude levemente o tom, sem imitar vozes.
-- **Texto a enviar**: o campo `fala` da frase. Ele já vem limpo (sem travessões e com as palavras-chave em minúsculas). Não acrescente nem tire palavras.
-- **FRASE DE AMOSTRA** (`amostra.mp3`): "Olá! Eu vou ler esta história com você. Vire a página quando quiser!"
-
-## 3. Teatro de vozes (`teatro`)
-1. **Roteiro primeiro**: para cada parte, monte `dom-quixote/audio/teatro/parte-N/roteiro.json`, dividindo cada frase em trechos de **narradora** e de **personagem** a partir do campo `texto`, que mantém os travessões. Use o contexto da página para saber quem fala:
-   ```json
-   { "p7-s5": [ { "falante": "SANCHO", "texto": "Que gigantes, meu senhor?" }, { "falante": "NARRADORA", "texto": "avisou Sancho." } ] }
-   ```
-   Frases sem fala de personagem têm um único trecho `NARRADORA`. **Não mude palavras**: só divida.
-   ⚠️ **Falas continuam em frases sem travessão.** Exemplo (Parte 1): `p7-s4` "— Veja, amigo Sancho!" abre a fala de Dom Quixote, e `p7-s5` "A sorte guia nossos passos!" e `p7-s6` continuam sendo **Dom Quixote**, embora não tenham travessão. A fala só termina quando volta a narração ("— disse...", "exclamou") ou outro personagem começa. Leia a página inteira antes de atribuir.
-2. **Elenco** (vozes pré-prontas sugeridas; troque por equivalentes se não existirem, mas mantenha a mesma voz para o mesmo personagem em todos os livros):
-   | Personagem | Voz sugerida | Direção |
-   | :--- | :--- | :--- |
-   | NARRADORA | a mesma da `narradora` | como na seção 2 |
-   | DOM QUIXOTE | `Gacrux` (madura) | avô sonhador, nobre e solene, palavras floreadas ditas com convicção, nunca ridículo |
-   | SANCHO PANÇA | `Achird` (amigável) | lavrador simples, bem-humorado e afetuoso, fala direta e prática |
-   | DULCINEIA / DOROTEIA / MICOMICONA / DUQUESA | `Leda` (jovem) | doce e esperta; como princesa, um pouco mais solene |
-   | ESTALAJADEIRO / PADRE / BARBEIRO / DUQUE / VELHINHOS / SANSÃO | `Algieba` ou `Charon` | adulto cordial; o velhinho da bengala, mais rouco e apressado |
-   | PASTORES / CRIADOS / CRIANÇAS / SANCHICA | `Puck` (animado) | leve e alegre |
-   | TERESA PANÇA / SOBRINHA / GOVERNANTA | `Vindemiatrix` | maternal e carinhosa |
-3. Gere cada frase com **no máximo 2 falantes por pedido** (narradora + 1 personagem). Se uma frase tiver dois personagens, gere em dois pedidos e junte os WAV na ordem antes de converter (sem pausa extra).
-4. A `amostra.mp3` do teatro: o diálogo dos gigantes, de Dom Quixote e Sancho (Parte 1, `p7-s4` a `p7-s8`), num só arquivo.
-
-## 4. Palavras-chave (`palavras`)
-- Texto: o campo `fala` da palavra (ex.: "es... tre... las... estrelas!").
-- Instrução de estilo:
-  > Pronuncie em português do Brasil como uma professora alfabetizadora: sílaba por sílaba, devagar e bem separado, com uma pausa curta entre as sílabas; depois diga a palavra inteira, com alegria e naturalidade.
-- Voz: a da narradora. Um arquivo por `slug`. Duração aceita: 1 a 12 s de fala, medida sem o silêncio das pontas (as de 5 sílabas passam de 10 s). Palavras repetidas entre as partes (ex.: `imaginacao`) são gravadas **uma vez só**.
+20. **Chave reserva (2026-10-27)**: o limite de 100 pedidos por dia é **por projeto** do AI Studio. O humano pode ter uma segunda chave, de **outro projeto** (variável de ambiente `GEMINI_API_KEY_RESERVA` ou, no nome antigo, `GEMINI_API_KEY_ANTIGRAVITY`, definida nas configurações do ambiente; só vale em sessão nova). `tools/gravar-narracao.mjs` a usa sozinho quando a cota diária da chave principal (a do proxy) acaba; `--chave-reserva` usa logo a reserva. A chave nunca é impressa nem versionada. Se o proxy do ambiente sobrescrever o cabeçalho `x-goog-api-key`, o erro de cota diária volta idêntico e o script para (código 75): nesse caso, a reserva precisa entrar por `GEMINI_API_KEY` no lugar do segredo de rede. **Confirmado em 2026-11-14**: com o segredo de rede `x-goog-api-key` ativo no ambiente "Classicos Vivos", a reserva recebeu o mesmo 429 da principal no primeiro pedido. Para usar as duas chaves, tire o segredo de rede do ambiente e ponha as duas como variáveis (`GEMINI_API_KEY` e `GEMINI_API_KEY_ANTIGRAVITY`), numa sessão nova.
 
 ## 5. Pronúncia dos nomes (confira em toda gravação)
 | Escrita | Como soa |
@@ -134,20 +60,11 @@ Se o modelo errar um nome, reescreva só aquele trecho foneticamente no pedido (
 6. **Fim da página inteiro** (desde 2026-11-28, §10): `node tools/conferir-narracao.mjs --partes N --idiomas pt --fim` confere de ouvido, no MP3 **final** (depois do gate), se a última palavra de cada página está lá. A conferência da gravação roda antes do gate e não pega um corte feito por ele. `CORTE?` com nome próprio (o Whisper escreve "Sherwood" para *Xervedo*) é falso alarme: confira de ouvido.
 7. Quando **todas** as frases de uma parte estiverem gravadas numa voz, acrescente o número da parte em `partes` daquela voz em `dom-quixote/audio/vozes.js`. A partir daí ela aparece como opção no painel "Voz" do livro.
 
-## 7. Ordem de produção e entregas
-Uma entrega (commit + merge na `main` + uma linha nas Revisões de `docs/fila/PEDIDOS.md`) por item. **Antes do item 1**, entregue as amostras de 2 ou 3 narradoras e espere o humano escolher a voz de ouvido:
-1. `narradora/amostra` + **Parte 1** completa na `narradora` + palavras-chave da Parte 1.
-2. Partes 2, 3 e 4 na `narradora`, cada uma com suas palavras-chave.
-3. `teatro`: roteiro + áudios, uma parte por vez (1 → 4), + `teatro/amostra`.
-
-Tamanho esperado: ~20–40 KB por frase, ~6–8 MB por voz para os 4 livros. O tablet só baixa a voz escolhida, na primeira vez que ela toca.
-
----
-
 ## 8. Execução pelo Claude via API (`tools/gravar-narracao.mjs`)
 
 ### 8.1 Chave, rede e modelo
 - **Como a chave chega: segredo de rede do ambiente.** O proxy injeta `x-goog-api-key` em toda requisição a `generativelanguage.googleapis.com`: o Claude nunca vê a chave e o script **não manda cabeçalho de autenticação**. `$GEMINI_API_KEY` vazio é o esperado (se existir, o script a usa no cabeçalho; nunca na URL, nunca impressa).
+- **Repasse opcional**: onde não há chave, a gravação pode passar por uma função do humano, com `GEMINI_API_BASE` (endereço), `GEMINI_PROXY_TOKEN` e `GEMINI_PROXY_AUTH`. Foi assim que a narração inglesa de *Robin Hood* saiu em dezembro de 2026. Os valores nunca vão para o repositório; sem essas variáveis, nada muda.
 - **Node atrás do proxy**: o `fetch` do Node só usa o proxy com `NODE_USE_ENV_PROXY=1` (o `npm run gravar:narracao` já põe).
 - **Acesso**: testado em 2026-10-24 e funcionando. **Não repita o teste** (regra 11): com autorização, rode direto a produção; um `403 "unregistered callers"` nela quer dizer que a chave não chegou.
 - **Modelos de voz disponíveis** (2026-10-24): `gemini-3.8-flash-tts` (GA desde 2026-09, o mais expressivo: **é o da produção**), `gemini-3.8-flash-lite-tts` (mais barato, mesma API), `gemini-3.1-flash-tts-preview`, `gemini-2.5-pro-preview-tts` (sem plano gratuito), `gemini-2.5-flash-preview-tts`. Só os 3.8 têm voz desenhada (voice design) e a biblioteca estendida.
@@ -171,7 +88,7 @@ POST https://generativelanguage.googleapis.com/v1beta/interactions
 
 ### 8.3 Robustez do script
 - **Retomável**: pule a frase cujo `.mp3` já existe com o mesmo `hash` no `indice.json`. Assim o script pode ser rodado de novo depois de uma queda ou do fim da cota.
-- **Cota e erros**: em `429`, respeite o `retryDelay` da resposta (ou espere com recuo exponencial). Se a cota **diária** acabar, salve o progresso e registre em `PEDIDOS.md` quando retomar. Em `5xx`, faça até 4 tentativas.
+- **Cota e erros**: em `429`, respeite o `retryDelay` da resposta (ou espere com recuo exponencial). Se a cota **diária** acabar, salve o progresso e registre na `docs/RETOMADA.md` o que falta. Em `5xx`, faça até 4 tentativas.
 - **Implementado** em `tools/gravar-narracao.mjs` (`npm run gravar:narracao -- ...`): `--voz <pasta>` (as vozes ficam na tabela `VOZES` do script, com modelo e estilo), `--parte N`, `--paginas 0,1`, `--ids p2-s5,p2-s6`, `--amostra`, `--forcar`, `--sem-qa`, `--seco`. Ele já transcreve, converte para MP3 e atualiza o `indice.json` (com modelo, voz e estilo usados).
 - **Liberar aos poucos no livro**: ponha a parte em `previa` da voz no `vozes.js`. A voz aparece no painel como "prévia" e as frases sem gravação usam a voz do aparelho. O humano ouve no próprio livro (GitHub Pages) e dá o retorno. **Toda voz ou entonação nova passa por essa escuta antes de seguir** (pedido do humano, 2026-10-24).
 
@@ -222,11 +139,6 @@ O áudio gerado custa por token: **25 tokens por segundo de fala**. O texto envi
 - **Falso alarme conhecido**: o modelo de transcrição tende a "corrigir" nomes famosos (ex.: "Quijano" para "Quixano"). Na dúvida, só o ouvido do humano decide.
 - **Pedir a um modelo para avaliar sotaque ou naturalidade não funciona** (no primeiro teste, deu 10/10 para todas as vozes) e é proibido pela regra 11. A escolha de voz e entonação é sempre de ouvido, pelo humano.
 - O Claude **não escuta**: entonação e naturalidade são julgadas pelo humano. Registre em `docs/narracao/qa-parte-N.md` o que precisou de regravação ou merece ser ouvido.
-
----
-
-## 9. Situação em 2026-10-24 (manhã)
-**As quatro partes de Dom Quixote estão gravadas** (`partes: [1, 2, 3, 4]` no `vozes.js`): páginas inteiras com títulos, vozes dos personagens e todas as palavras-chave. QA em `docs/narracao/qa-parte-N.md`. Gasto da produção das Partes 2–4: ~US$ 0,42 (Flex), incluindo ~US$ 0,13 perdidos na madrugada antes do cache de blocos.
 
 ---
 

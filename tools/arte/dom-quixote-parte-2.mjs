@@ -1,5 +1,5 @@
 // Pedidos de arte da Parte 2 de Dom Quixote para tools/gerar-imagens.mjs (Nano Banana 2 pela API, Batch).
-// Fonte das cenas: docs/TODO-NANO-BANANA-PARTES-2-4.md (P2-4 a P2-8) e o texto de dom-quixote/parte-2.html.
+// Fonte das cenas: docs/arquivo/TODO-NANO-BANANA-PARTES-2-4.md (P2-4 a P2-8) e o texto de dom-quixote/parte-2.html.
 // Regras: cena -real primeiro; a -imag é uma EDIÇÃO da -real (mesma câmera e posições). Camadas sobre magenta
 // puro, recortadas depois por tools/recortar-camada.py.
 const P2 = 'dom-quixote/imagens/parte-2';

@@ -4,7 +4,7 @@
 // Também mostra se cada parte está ligada no <livro>/audio/vozes.js (partes / prévia / fora) e avisa nos desencontros:
 // parte toda gravada que ainda não está em `partes` (nem as palavras-chave tocam) e parte em `partes` com algo faltando.
 // Com --fim, confere também de ouvido (Whisper local, tools/conferir-fim.py) se a ÚLTIMA palavra de cada página está
-// no MP3 final: o gate antigo cortava o fim das páginas (Issues #75, #76, #79 de 2026-11-28; docs/TODO-NARRACAO.md §20).
+// no MP3 final: o gate antigo cortava o fim das páginas (Issues #75, #76, #79 de 2026-11-28; docs/TODO-NARRACAO.md §10).
 // Uso: node tools/conferir-narracao.mjs [--livro dom-quixote] [--partes 1,2,3] [--idiomas pt,en,fr,es] [--fim]
 //      (sem --partes: todas as partes que têm docs/narracao/frases-<livro>-parte-N.json)
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
@@ -99,6 +99,6 @@ if (args.fim) {
     if (!r) console.error('⚠️  Não deu para conferir o fim das páginas (precisa de python3 com faster-whisper; ver tools/transcrever.py).');
     else {
         console.log((r.stdout || '').split('\n').filter(l => !l.startsWith('OK')).join('\n').trim());
-        if (r.status) { console.error('❌ Página com o fim cortado (ou nome próprio a conferir de ouvido): veja docs/TODO-NARRACAO.md §20.'); process.exitCode = 1; }
+        if (r.status) { console.error('❌ Página com o fim cortado (ou nome próprio a conferir de ouvido): veja docs/TODO-NARRACAO.md §10.'); process.exitCode = 1; }
     }
 }

@@ -1,7 +1,9 @@
 # Caderno — Robin Hood, Parte 3: O Açougueiro e a Cozinha do Castelo
 
-Arquivo: `robin-hood/parte-3.html` (`rascunho: true` até aprovação) · Trecho de referência: Howard Pyle (1883), caps. 5–7 (*Robin Hood Turns Butcher*, *Little John Goes to the Fair at Nottingham Town*, *How Little John Lived at the Sheriff's*) · Nossos capítulos: **27–42 (Capa + 16 capítulos = 17 páginas)**
+Arquivo: `robin-hood/parte-3.html` (**publicada** em 2026-11-29) · Trecho de referência: Howard Pyle (1883), caps. 5–7 (*Robin Hood Turns Butcher*, *Little John Goes to the Fair at Nottingham Town*, *How Little John Lived at the Sheriff's*) · Nossos capítulos: **27–42 (Capa + 16 capítulos = 17 páginas)**
 Plano: [`../PLANO-ROBIN-HOOD.md`](../PLANO-ROBIN-HOOD.md) · Receita: [`../receitas/ROBIN-HOOD.md`](../receitas/ROBIN-HOOD.md) · Diretrizes: [`../DIRETRIZES_ROBIN_HOOD.md`](../DIRETRIZES_ROBIN_HOOD.md) · Pesquisa: [`../pesquisa/ROBIN-HOOD.md`](../pesquisa/ROBIN-HOOD.md) · Parte anterior: [`robin-hood-parte-2.md`](robin-hood-parte-2.md)
+
+> ✅ **Parte publicada.** O que ela tem hoje (texto, narração, idiomas) está na tabela da [`RETOMADA.md`](../RETOMADA.md) §1. As fases e situações abaixo registram cada momento da produção.
 
 | Fase | Situação | Data | Commit/PR | Gasto |
 | :--- | :--- | :--- | :--- | :--- |

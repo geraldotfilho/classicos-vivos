@@ -1,0 +1,30 @@
+# Confere a documentação e o registro de cada entrega (docs/GOVERNANCA.md §6).
+# Só lê o repositório: não instala nada, não usa segredos e não interfere na publicação do site.
+name: Documentação
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Documentação e registro da entrega
+        run: node tools/conferir-docs.mjs --base "$BASE"
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      - name: Traduções e desafios
+        if: ${{ !cancelled() }}
+        run: node tools/traducoes.mjs && node tools/conferir-desafios.mjs

@@ -1,18 +1,18 @@
 # 🧊 Plano — Viagem ao Centro da Terra (Antártida no futuro)
 
-**Fase 0 da receita geral: o Mapa da Obra.** Proposta escrita em 2026-11-07 a partir da concepção inicial que o humano fez com o Gemini (guardada sem alterações em [`arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md`](arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md)).
+**Fase 0 da receita geral: o Mapa da Obra.** Proposta escrita em 2026-11-07 a partir da concepção inicial que o humano fez com o Gemini (guardada sem alterações em [`arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md`](viagem-ao-centro-da-terra-concepcao-gemini.md)).
 
 > **Situação: 🟡 em discussão.** O humano respondeu as primeiras perguntas em 2026-11-08 (§12). **O enredo ainda está em conversa**: o humano discorda de algumas suposições desta proposta, então os §3 a §6 e o §10 são só ponto de partida e **não** devem ser seguidos até a nova versão. 🛑 O humano aprova o mapa antes da fase 1.
 >
 > **Ritmo combinado (humano, 2026-11-08)**: avançar devagar, conversando sobre o enredo, com poucas perguntas por vez.
 >
-> Como trabalhar: o processo está na [receita geral](RECEITA-CLASSICO-VIVO.md); as regras próprias desta obra (o tipo **transposição**, a ciência de verdade × a imaginação, a Lente do Tempo), na [receita específica](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md). Este arquivo diz **o que** fazer.
+> Como trabalhar: o processo está na [receita geral](../RECEITA-CLASSICO-VIVO.md); as regras próprias desta obra (o tipo **transposição**, a ciência de verdade × a imaginação, a Lente do Tempo), na [receita específica](../receitas/VIAGEM-AO-CENTRO-DA-TERRA.md). Este arquivo diz **o que** fazer.
 
 ---
 
 ## 0. A premissa do humano (2026-11-08, em construção)
 
-> **Pesquisa com fontes**: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md). Ela corrige alguns fatos dos §4 e §7 deste plano, que foram escritos de memória; na dúvida, vale a pesquisa.
+> **Pesquisa com fontes**: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md). Ela corrige alguns fatos dos §4 e §7 deste plano, que foram escritos de memória; na dúvida, vale a pesquisa.
 
 > Método combinado: **primeiro um enredo maduro para a transposição; só depois a adaptação ao público (de ~6 a ~10 anos, leitura em camadas; item 5 abaixo).** Esta seção manda sobre as anteriores: o que for contrário a ela no resto do plano (sobretudo §1, §3, §5 e §6) está desatualizado.
 

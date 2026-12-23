@@ -1,5 +1,5 @@
 // Pedidos de arte das panorâmicas animadas da Parte 6 de Robin Hood (Caps. 75, 76, 83, 85 e 86), para
-// tools/gerar-imagens.mjs. Quem executa: siga docs/PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md, passo a passo e
+// tools/gerar-imagens.mjs. Quem executa: siga docs/arquivo/PLANO-PANORAMICAS-ROBIN-HOOD-PARTE-6.md, passo a passo e
 // rodada por rodada (as ids de cada rodada estão lá). NUNCA rode a lista inteira de uma vez: há pedidos que
 // usam como referência a imagem escolhida na rodada anterior.
 //
