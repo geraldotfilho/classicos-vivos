@@ -6,6 +6,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-23 — Robin Hood: página para escolher os sons reais
+- Pedido do humano. Página privada com 23 momentos das Partes 2 a 5 e três sons CC0 para cada um; lista em [`estudos/SONS-ROBIN-HOOD.md`](estudos/SONS-ROBIN-HOOD.md).
+- Nada mudou no livro: os sons entram depois da escolha. Ninguém escutou os candidatos ainda. Gasto: US$ 0,00.
+
 ## 2026-12-23 — Robin Hood: narração, duas gravuras e inglês conferido
 - Pedido do humano: deixar *Robin Hood* redondo antes da próxima obra. Ele autorizou a API e passar do teto de dezembro em até US$ 0,30.
 - **Narração** (Issues #75, #76, #79, #100, #126, #128): regravadas a Parte 1 `p1`, `p4` e `p7`, que perdiam as últimas palavras, e a Parte 3 `p16`, que dizia o texto antigo.
