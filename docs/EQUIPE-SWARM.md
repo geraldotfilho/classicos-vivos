@@ -175,7 +175,7 @@ Antes de criar qualquer agente, leia:
 2. docs/EQUIPE-SWARM.md (papéis, modelos, matriz de contexto limpo, regras de ouro)
 3. O plano da obra (docs/PLANO-[obra].md), a receita (docs/receitas/[OBRA].md) e as diretrizes
 4. O caderno da parte: docs/cadernos/[obra]-parte-[N].md
-5. O texto puro das partes publicadas (docs/traducao/fonte-[obra]-parte-*.json) e as Issues abertas da parte (npm run revisoes)
+5. O texto puro das partes publicadas (docs/traducao/fonte-[obra]-parte-*.json) e as Issues da parte que eu aprovei pelo número (npm run revisoes só lista; AGENTS.md §2.10)
 
 Trabalhe numa branch própria, uma etapa por vez, mensagens curtas, e pare para a minha aprovação a cada parada da receita.
 Primeiro passo: [uma etapa só].

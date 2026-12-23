@@ -36,4 +36,12 @@ Ponte serverless mínima (zero dependências externas) que recebe:
 ## 4. Como usar
 - **No seu tablet**: abra qualquer livro (ou `sobre.html`), toque no botão de anotação (ou no bloco *Modo Autor* em `sobre.html`) e informe sua `AUTHOR_KEY` uma única vez. A partir daí, o botão abre direto sem trava infantil, suas notas vão como `revisao-autor` e até funcionam offline (ficam na fila até reconectar).
 - **Para moderar comentários**: acesse `https://<sua-url-vercel>/admin` e entre com a mesma `AUTHOR_KEY`.
-- **Com agentes de IA**: abra uma nova sessão e diga *"trate os pedidos de revisão que deixei no site"* (ou rode `npm run revisoes`).
+- **Com agentes de IA**: abra uma nova sessão e diga *"liste os pedidos de revisão do site"*. O agente mostra a lista (`npm run revisoes`), você responde os números que aprova, e só esses são tratados (`docs/arquitetura/IDIOMAS-E-SITE.md` §2.10).
+- **Para desenvolver**: sirva o site e a ponte em `localhost` e abra o livro com `?api=http://localhost:3000/api`. Fora do `localhost` esse parâmetro é ignorado.
+
+## 5. Trocar a `AUTHOR_KEY`
+Faça quando quiser, e sempre que aparecer uma revisão do autor que você não escreveu. A chave antiga para de valer assim que a nova versão entra no ar. O valor nunca vai para o repositório, para uma Issue ou para a conversa com um agente.
+1. **No tablet**, com internet, abra `sobre.html` e feche e abra de novo, para receber a versão atual do site. Se aparecer "Enviar N anotação(ões) da fila offline", toque nele antes de seguir.
+2. **Na Vercel**, projeto da ponte → **Settings → Environment Variables** → `AUTHOR_KEY` → **Edit**: ponha uma chave longa e aleatória (32 caracteres ou mais, criada num gerenciador de senhas) e salve.
+3. **Ainda na Vercel**, em **Deployments**, no mais recente de produção: **⋯ → Redeploy**. Sem isso a chave antiga continua valendo.
+4. **No tablet**, em `sobre.html`, no bloco *Modo Autor*: saia do Modo Autor e entre com a chave nova. Repita em cada aparelho em que ele estava ligado, e no painel `/admin` toque em **Sair** e entre de novo.

@@ -8,7 +8,7 @@
     'use strict';
 
     const API_BASE_PADRAO = 'https://classicos-vivos-api.vercel.app/api';
-    const PREF_API_BASE = 'cv-api-base';
+    const PREF_API_BASE_ANTIGA = 'cv-api-base';   // aposentada: só é apagada (obterApiBase)
     const PREF_AUTOR_CHAVE = 'cv-autor-chave';
     const PREF_DEVICE_ID = 'cv-device-id';
     const PREF_FILA_REVISOES = 'cv-revisoes-fila';
@@ -209,15 +209,24 @@
         return typeof v === 'function' ? v(...args) : v;
     }
 
+    /* Para onde vão a chave do autor e os dados dos leitores: SEMPRE o endereço oficial. Nenhum link nem valor
+       guardado no aparelho pode mudar isso. Só um site aberto em localhost aceita ?api=, só para outro endereço
+       também local, e só naquela visita: nada é guardado. */
+    const ehLocal = (host) => /^(localhost|127\.0\.0\.1|\[::1\])$/.test(host);
+
     function obterApiBase() {
-        const param = new URLSearchParams(window.location.search).get('api');
-        if (param && /^https?:\/\//.test(param)) {
-            const limpa = param.replace(/\/+$/, '');
-            lsSet(PREF_API_BASE, limpa);
-            return limpa;
-        }
-        return (lsGet(PREF_API_BASE) || window.CV_API_BASE || API_BASE_PADRAO).replace(/\/+$/, '');
+        if (!ehLocal(window.location.hostname)) return API_BASE_PADRAO;
+        try {
+            const url = new URL(new URLSearchParams(window.location.search).get('api'));
+            if (/^https?:$/.test(url.protocol) && ehLocal(url.hostname)) {
+                return (url.origin + url.pathname).replace(/\/+$/, '');
+            }
+        } catch {}
+        return API_BASE_PADRAO;
     }
+
+    // Aparelhos que guardaram um endereço na versão antiga: apaga ao carregar
+    lsSet(PREF_API_BASE_ANTIGA, '');
 
     function obterDeviceId() {
         let id = lsGet(PREF_DEVICE_ID);
