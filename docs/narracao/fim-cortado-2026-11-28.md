@@ -10,15 +10,15 @@ Causa, correção e como consertar: `docs/TODO-NARRACAO.md` §10 (Issues #75, #7
 
 | Parte | Página | Esperado (fim) | Ouvido (fim) | Situação |
 | :--- | :--- | :--- | :--- | :--- |
-| P1 | `p1` | …virar de cabeca para baixo | …a vida ia virar de cabeca | a remontar |
-| P1 | `p4` | …em como ajudar mestre tome | …pensar em como ajudar a mestre | a remontar |
-| P1 | `p7` | …tres atravessaram a ponte juntos | …os tres atravessaram a ponte jun | a remontar |
+| P1 | `p1` | …virar de cabeca para baixo | …a vida ia virar de cabeca | regravada em 2026-12-23 |
+| P1 | `p4` | …em como ajudar mestre tome | …pensar em como ajudar a mestre | regravada em 2026-12-23 |
+| P1 | `p7` | …tres atravessaram a ponte juntos | …os tres atravessaram a ponte jun | regravada em 2026-12-23 |
 | P1 | `p10` | …sumido nas folhas de xervedo | …tinham sumido nas folhas de sherwood | falso alarme (nome próprio; o MP3 termina naturalmente) |
-| P2 | `p3` | …ja chamava para o campeonato | …de nottingham ja chamava para o | a remontar |
-| P2 | `p7` | …virado pista para o xerife | …vermelho mais bonito tinha virado pista | a remontar |
-| P2 | `p8` | …procurar as pistas com calma | …primeiro vamos procurar as pistas com | a remontar |
-| P2 | `p10` | …em tudo cochichou joao pequeno | …clara pensa em tudo consistou joao | a remontar |
-| P2 | `p12` | …feito pasteizinhos rindo a toa | …enroladas nos cobertores feito pastazinhos rinda | a remontar |
+| P2 | `p3` | …ja chamava para o campeonato | …de nottingham ja chamava para o | regravada em 2026-11-29 |
+| P2 | `p7` | …virado pista para o xerife | …vermelho mais bonito tinha virado pista | regravada em 2026-11-29 |
+| P2 | `p8` | …procurar as pistas com calma | …primeiro vamos procurar as pistas com | regravada em 2026-11-29 |
+| P2 | `p10` | …em tudo cochichou joao pequeno | …clara pensa em tudo consistou joao | regravada em 2026-11-29 |
+| P2 | `p12` | …feito pasteizinhos rindo a toa | …enroladas nos cobertores feito pastazinhos rinda | regravada em 2026-11-29 |
 
 ## dom-quixote · en (37 de 79 páginas)
 

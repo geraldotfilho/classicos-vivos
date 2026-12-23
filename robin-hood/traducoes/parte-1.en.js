@@ -189,6 +189,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 Mestre Tomé está livre, e o Bando Verde do Grande Carvalho nasceu! Agora uma flecha de ouro espera Robin numa praça cheia de guardas. Descubra na Parte 2 como ele vai vencer sem cair na armadilha!": "🏹 Master Thomas is free, and the Green Band of the Great Oak is born! Now a golden arrow is waiting for Robin in a square full of guards. Find out in Part 2 how he wins without falling into the trap!",
         "Ler Parte 2: A Flecha de Ouro": "Read Part 2: The Golden Arrow",
         "Na clareira ensolarada do Grande Carvalho em Xervedo, Robin Hood, Lady Mariana, João Pequeno e Grilo partilham pães e maçãs": "In a sunny clearing by the Great Oak in Sherwood Forest, Robin Hood, Maid Marian, Little John and Cricket share bread and apples",

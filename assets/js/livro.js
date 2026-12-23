@@ -731,7 +731,7 @@ function montarLivro() {
                     <div class="flex items-center gap-1 min-w-0 overflow-hidden">
                         <span id="parte-rotulo" class="text-[10px] font-extrabold uppercase tracking-wider bg-amber-300 text-amber-950 px-1.5 rounded-full shrink-0">${escapeHtml(rotuloDaParte())}</span>
                         ${RASCUNHO ? `<span class="text-[10px] font-extrabold uppercase tracking-wider bg-rose-500 text-white px-1.5 rounded-full shrink-0" data-ui="rascunho">${escapeHtml(ui('rascunho'))}</span>` : ''}
-                        <span class="hidden xl:inline text-[11px] font-bold text-amber-800 truncate">${escapeHtml(LIVRO.autor || '')}</span>
+                        <span id="autor-obra" class="hidden xl:inline text-[11px] font-bold text-amber-800 truncate">${escapeHtml(t(LIVRO.autor) || '')}</span>
                     </div>
                     <h1 id="titulo-obra" class="text-xs sm:text-base font-display font-bold text-amber-950 leading-tight truncate">${escapeHtml(obraNoIdioma())}</h1>
                 </div>
@@ -4524,6 +4524,7 @@ function traduzirInterface() {
     document.querySelectorAll('[data-ui-aria]').forEach(el => el.setAttribute('aria-label', ui(el.dataset.uiAria)));
     document.getElementById('parte-rotulo').textContent = rotuloDaParte();
     document.getElementById('titulo-obra').textContent = obraNoIdioma();
+    document.getElementById('autor-obra').textContent = t(LIVRO.autor) || '';
     document.getElementById('link-biblioteca').setAttribute('href', enderecoNoIdioma('../index.html'));
     if (!RASCUNHO) document.title = tituloDaAba();
     atualizarContadores();

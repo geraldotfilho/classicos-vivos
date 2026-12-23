@@ -374,6 +374,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 E assim o Bando Verde, a Rainha Leonor e todas as aldeias escreveram um novo combinado de justiça, cuidado e liberdade em Nortigão! Obrigado por acompanhar toda a jornada de Robin Hood, da Floresta de Xervedo até a Casa do Povo!": "🏹 And so the Green Band, Queen Eleanor and all the villages wrote a new agreement of justice, care and freedom in Nottingham! Thank you for following Robin Hood’s whole journey, from Sherwood Forest all the way to the People’s House!",
         "Voltar para a estante": "Back to the Bookshelf",
         "Ao amanhecer na colina de Nortigão, a multidão plural com lanternas e panos verdes canta diante do portão do palácio enquanto uma figura misteriosa de capa simples e capuz desce pelos fundos": "At dawn on Nottingham Hill, a crowd of all sorts of people, with lanterns and strips of green cloth, sings in front of the palace gate, while a mysterious figure in a plain cloak and hood slips down the back way",

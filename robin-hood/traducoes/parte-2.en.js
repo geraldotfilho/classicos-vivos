@@ -258,6 +258,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 Clara Escarlate agora faz parte do Bando Verde, e o ouro da flecha virou comida e cobertor para a vila! Mas o Xerife resolveu encarecer a feira de Nortigão — descubra na Parte 3 o plano maluco de Robin vestido de açougueiro!": "🏹 Clara Scarlet is now part of the Green Band, and the gold from the Golden Arrow has become food and blankets for the village! But the Sheriff has made everything at the Nottingham market cost far too much. Find out in Part 3 about Robin’s daft plan to dress up as a butcher!",
         "Ler Parte 3: O Açougueiro": "Read Part 3: The Butcher",
         "Sob um arco de folhas de Xervedo e uma Flecha de Ouro brilhante, Robin Hood, Lady Mariana, João Pequeno, Grilo e Clara Escarlate sorriem diante da silhueta da Torre Velha": "Beneath an arch of Sherwood leaves and a shining Golden Arrow, Robin Hood, Maid Marian, Little John, Cricket and Clara Scarlet smile in front of the dark outline of the Old Tower",

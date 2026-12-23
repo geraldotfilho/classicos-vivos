@@ -108,3 +108,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-15T19:55,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p15-pano,p14-rei-q1,p14-barao-q1,p14-xerife-q1,p14-guardas-q1,p15-ciranda-q1",6,5,12616,6160,14222,0.1552
 2026-12-15T20:02,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p15-pano,p14-xerife-q1,p14-guardas-q1,p14-rei-q2,p14-rei-q3,p14-barao-q2,p14-barao-q3,p15-ciranda-q2,p15-ciranda-q3",9,9,15210,10640,37105,0.3102
 2026-12-15T20:06,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-parte-6-panoramicas.mjs --ids p14-xerife-q2,p14-xerife-q3,p14-guardas-q2",3,3,3898,3360,9288,0.0882
+2026-12-23T21:18,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-revisoes-2026-12-23.mjs",2,2,4975,2240,6924,0.0633
+2026-12-23T21:22,gemini-nano-banana-3,batch,"--lista tools/arte/robin-hood-revisoes-2026-12-23.mjs --ids p6-p7-maos-guarda-recorte",1,1,1358,1120,2508,0.0272

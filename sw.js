@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-9296fd9529c3';
+const CACHE = 'classicos-vivos-17bd8b0f701f';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -109,11 +109,11 @@ const FILES = [
     ],
     [
         "./assets/js/livro.js",
-        "4aee48e4"
+        "419fb762"
     ],
     [
         "./assets/js/offline-manager.js",
-        "ac8fedde"
+        "e47b2c92"
     ],
     [
         "./assets/js/texto.js",
@@ -1249,7 +1249,7 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-1/p3-real.webp",
-        "4b660514"
+        "f2aa81c4"
     ],
     [
         "./robin-hood/imagens/parte-1/p4-real.webp",
@@ -2173,7 +2173,7 @@ const FILES = [
     ],
     [
         "./robin-hood/imagens/parte-6/p7-real.webp",
-        "4cc7458d"
+        "c8a5dc0a"
     ],
     [
         "./robin-hood/imagens/parte-6/p8-antes.webp",
@@ -2221,27 +2221,27 @@ const FILES = [
     ],
     [
         "./robin-hood/traducoes/parte-1.en.js",
-        "386fda37"
+        "028f475e"
     ],
     [
         "./robin-hood/traducoes/parte-2.en.js",
-        "5b75d0a9"
+        "69c0de46"
     ],
     [
         "./robin-hood/traducoes/parte-3.en.js",
-        "779457bb"
+        "c8fee0a9"
     ],
     [
         "./robin-hood/traducoes/parte-4.en.js",
-        "384979dd"
+        "cd9dfc69"
     ],
     [
         "./robin-hood/traducoes/parte-5.en.js",
-        "80a96e5d"
+        "9fb67b4a"
     ],
     [
         "./robin-hood/traducoes/parte-6.en.js",
-        "914c04e9"
+        "7893cda8"
     ],
     [
         "./sobre.html",

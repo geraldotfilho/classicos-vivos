@@ -284,3 +284,7 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-22T15:03,"--livro robin-hood --idioma en --parte 6 --voz falas --agrupar 1 --sem-qa --lote --autorizado",44,11540,0,0.0525
 2026-12-22T15:03,"--livro robin-hood --idioma en --parte 6 --voz narracao --pagina-inteira --max-letras 1200 --alinhador sphinx --lote --autorizado",38,42357,0,0.1931
 2026-12-22T15:04,"--livro robin-hood --idioma en --voz narracao --pagina-inteira --max-letras 1200 --alinhador sphinx --remontar --parte 5 --paginas 6 --refazer p6-s9 --lote --autorizado",1,371,0,0.0017
+2026-12-23T21:18,"--livro robin-hood --voz narracao --parte 3 --paginas 16 --pagina-inteira --lote --autorizado",1,2087,0,0.0095
+2026-12-23T21:18,"--livro robin-hood --voz narracao --parte 1 --paginas 1,4,7 --pagina-inteira --forcar --lote --autorizado",7,6661,0,0.0305
+2026-12-23T21:22,"--livro robin-hood --voz narracao --parte 1 --paginas 1,4,7 --pagina-inteira --forcar --lote --autorizado",1,245,0,0.0011
+2026-12-23T21:27,"--livro robin-hood --voz narracao --parte 1 --paginas 1,4,7 --pagina-inteira --lote --autorizado",5,11438,0,0.0523

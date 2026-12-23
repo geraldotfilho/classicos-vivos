@@ -1,42 +1,42 @@
 {
   "p16": {
     "arquivo": "p16.mp3",
-    "hash": "c49d3198d2",
+    "hash": "fdca5b4e0d",
     "frases": [
       {
         "id": "p16-s0",
         "ini": 0,
-        "fim": 7.35
+        "fim": 9.9
       },
       {
         "id": "p16-s1",
-        "ini": 7.35,
-        "fim": 18.46
+        "ini": 9.9,
+        "fim": 23.63
       },
       {
         "id": "p16-s2",
-        "ini": 18.46,
-        "fim": 26.56
+        "ini": 23.63,
+        "fim": 33.44
       },
       {
         "id": "p16-s3",
-        "ini": 26.56,
-        "fim": 41
+        "ini": 33.44,
+        "fim": 49.8
       },
       {
         "id": "p16-s4",
-        "ini": 41,
-        "fim": 55.63
+        "ini": 49.8,
+        "fim": 66.36
       },
       {
         "id": "p16-s5",
-        "ini": 55.63,
-        "fim": 65.21
+        "ini": 66.36,
+        "fim": 74.78
       },
       {
         "id": "p16-s6",
-        "ini": 65.21,
-        "fim": 74.36
+        "ini": 74.78,
+        "fim": 83.63
       }
     ]
   },
@@ -124,6 +124,70 @@
     "FERREIRA": {
       "voz": "pt-br-advisor-3",
       "estilo": "strong, good-natured woman blacksmith laughing after a fair match, sporting and generous, clear and hearty"
+    },
+    "CAUA": {
+      "voz": "pt-br-advisor-10",
+      "estilo": "warm, gentle, heartfelt young Brazilian folk singer speaking sincerely with quiet hope and alertness; clear, melodic, approachable tone"
+    },
+    "BARAO": {
+      "voz": "pt-br-advisor-9",
+      "estilo": "arrogant, stingy wealthy baron speaking sharply with pompous pride or fake pitiful whining when scared, comic villain, never scary"
+    },
+    "RAINHA": {
+      "voz": "pt-br-concierge-5",
+      "estilo": "intelligent, dignified and curious queen speaking with grace, poise and sharp observation"
+    },
+    "DONA_ROSA": {
+      "voz": "pt-br-advisor-1",
+      "estilo": "warm, dignified, hardworking village farmer woman speaking with quiet courage, honesty and heartfelt gratitude"
+    },
+    "PREGOEIRO": {
+      "voz": "pt-br-storyteller-8",
+      "estilo": "pompous royal town crier proclaiming a sheriff's notice loudly in the town square, theatrical and comic"
+    },
+    "FEIRANTE": {
+      "voz": "pt-br-assistant-5",
+      "estilo": "amused market woman laughing in disbelief while teasing the town crier, cheerful and lively"
+    },
+    "RAPAZ": {
+      "voz": "pt-br-commercial-6",
+      "estilo": "cheerful young villager laughing and joking in the square, playful and bright"
+    },
+    "DONA_NINA": {
+      "voz": "pt-br-training-8",
+      "estilo": "warm, gentle yet firm village mother in her fifties speaking quietly and honestly with love to her son"
+    },
+    "DAVI": {
+      "voz": "pt-br-tutor-2",
+      "estilo": "young castle gate guard speaking defensively at first, flustered and earnest"
+    },
+    "MESTRA_HELENA": {
+      "voz": "pt-br-storyteller-7",
+      "estilo": "dignified, crisp and trustworthy older goldsmith in her sixties, clear and assured"
+    },
+    "GUARDAS_FITA": {
+      "voz": "pt-br-advisor-11",
+      "estilo": "sheepish, good-natured young guards chuckling awkwardly and speaking earnestly to make amends"
+    },
+    "SEU_JUCA": {
+      "voz": "pt-br-concierge-3",
+      "estilo": "cheerful, resonant older basket-weaver with a warm chuckle and calm courage"
+    },
+    "BASTIAO": {
+      "voz": "pt-br-concierge-9",
+      "estilo": "friendly, warm-hearted prison guard sharing lively news cheerfully"
+    },
+    "DONA_CELESTE": {
+      "voz": "pt-br-storyteller-1",
+      "estilo": "firm, sharp-witted head palace cook in her sixties, calm, confident and quietly amused"
+    },
+    "TAINA": {
+      "voz": "pt-br-storyteller-3",
+      "estilo": "serious, fair-minded young Indigenous guard speaking clearly and respectfully with quiet conviction"
+    },
+    "MAE_PRACA": {
+      "voz": "pt-br-assistant-6",
+      "estilo": "warm, loving mother in the town square speaking gently and firmly to a young guard"
     }
   },
   "qa": "whisper-large-v3-turbo (local)",

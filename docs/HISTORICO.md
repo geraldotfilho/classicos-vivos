@@ -6,6 +6,14 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-23 — Robin Hood: narração, duas gravuras e inglês conferido
+- Pedido do humano: deixar *Robin Hood* redondo antes da próxima obra. Ele autorizou a API e passar do teto de dezembro em até US$ 0,30.
+- **Narração** (Issues #75, #76, #79, #100, #126, #128): regravadas a Parte 1 `p1`, `p4` e `p7`, que perdiam as últimas palavras, e a Parte 3 `p16`, que dizia o texto antigo.
+- **Arte**: o Xerife ficou magro na Parte 1 `p3` (#127); as luvas do guarda da Parte 6 `p7` diminuíram (#123), coladas a partir de um recorte ampliado, porque a edição da cena inteira não mudou nada.
+- **Inglês**: as 92 páginas abriram sem erro em retrato e paisagem, e as 24 atividades se completam. Corrigido o crédito do autor, que aparecia em português no cabeçalho (`livro.js`, `tools/traducoes.mjs`, traduções).
+- **Não conferido**: a naturalidade e as vozes da narração nova (só o Whisper ouviu) e as canções inglesas tocando. Os sons sintetizados das Partes 2 a 5 continuam (M-17). As Issues seguem abertas até o sim do humano.
+- **Gasto**: US$ 0,18 (voz US$ 0,09; imagens US$ 0,09). Cerca de US$ 0,03 da voz foi repetição evitável: `--forcar` com `--lote` muda a divisão em blocos (`TODO-NARRACAO.md` §8.7).
+
 ## 2026-12-23 — Segurança: limite de tentativas da chave do autor
 - Pedido do humano ("Limitar e publicar"). Depois de 5 erros, espera de 1 a 15 minutos, contada por endereço de rede; acertar zera. Vale para o Modo Autor, as anotações com chave e o `/admin` (§2.10; `backend/lib/limite-chave.js`). Usa a tabela `cv_rate_limits`, sem mudança no banco.
 - `colaboracao.js`: anotação da fila offline recusada pela espera fica na fila, não se perde. O `/admin` mostra quanto falta.

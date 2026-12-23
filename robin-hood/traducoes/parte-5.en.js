@@ -314,6 +314,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🌟 O sol nasceu sobre a colina e a canção do povo já passou por cima dos muros, mas o portão do palácio continua fechado! O que o Rei Ricardo vai fazer quando escutar de verdade? Descubra na Parte 6!": "🌟 The sun has risen over the hill and the people’s song has already climbed over the walls, but the palace gate is still shut! What will King Richard do when he really listens? Find out in Part 6!",
         "Parte 6: O Hóspede Encapuzado e as Novas Leis": "Read Part 6: The Hooded Guest and the New Laws",
         "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão": "Maid Marian, in a plain cloak with a little leather pouch at her waist, walks at the head of a long line of lanterns and strips of green cloth winding up the hill towards the palace of Nottingham",

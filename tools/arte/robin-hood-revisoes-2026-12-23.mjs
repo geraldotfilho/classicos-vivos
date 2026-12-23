@@ -26,6 +26,14 @@ the Sheriff (the man in purple in the center, pointing left) becomes a SLIM, thi
             refs: [`${P6}/p7-real.webp`, `${P6}/p7-antes.webp`],
             prompt: `${MANTER}
 the hands of the grey-armored guard on the left, who is pulling the red curtain, become SMALL and natural: each gauntlet no wider than half of his face, in proportion with his forearms, the same hand size as the guard standing on the right side. He still grips the edge of the red curtain with both hands. The curtain, the crying Sheriff in purple and everybody else stay identical. No text.`
+        },
+        // 2ª tentativa da #123: a edição da cena inteira devolveu as mesmas mãos. Só o recorte ampliado (480 × 270 a
+        // partir de x = 200, y = 270 da p7-real); as mãos novas são coladas de volta na gravura, com borda suave.
+        {
+            id: 'p6-p7-maos-guarda-recorte',
+            destino: `${P6}/p7-real.png`,
+            refs: ['.cache-arte/rh-rev/guarda-recorte.png'],
+            prompt: `This is a close-up detail of a paper-craft illustration. Repaint it with the same framing, colors and paper texture, changing ONLY the two grey metal gloves of the armored guard that hold the red curtain. They are far too BIG and bulky. Redraw BOTH gloves about 40% SMALLER: slim, delicate gloved hands, clearly NARROWER than the guard's face, with a slim wrist and a thinner forearm. Where the old big gloves were, paint the continuous folds of the red curtain and the stone wall behind. The guard's face, helmet, chest armor, green armband, the curtain shape, the crying man in purple and the child stay exactly in the same place. No text.`
         }
     ]
 };

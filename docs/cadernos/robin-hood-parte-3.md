@@ -108,7 +108,7 @@ Na trilha das Partes 4 a 6 aprovada com o humano ([plano §2 e §5](../PLANO-ROB
 - "Robin sorriu para os amigos, cheio de esperança: logo o Bando Verde ia espalhar a notícia verdadeira pelo reino inteiro!" → "Robin sorriu, cheio de esperança: **se até as canções já falavam deles, a verdade ia achar um caminho até o rei.**" (quem espalha a fama é Cauã, não o bando; e o que se canta ainda não é prova).
 - **Fica como está** (decidido): a diferença entre "bem fundo na túnica vermelha" (Cap. 39, pág. 13) e "a carta bem guardada no bolso" (Cap. 40, pág. 14). Não se mexe na pág. 13.
 
-🛑 **A narração gravada da pág. 16 (`p16.mp3`) ainda diz as frases antigas** (o frade e as duas acima). Regravar só essa página (e a fala da mensagem final, se houver) precisa de autorização da API (centavos de dólar): `docs/BACKLOG.md` A-16.
+✅ **Narração da pág. 16 (`p16.mp3`) regravada em 2026-12-23** com o texto atual. Falta o humano ouvir.
 
 
 ## 6. Traduções

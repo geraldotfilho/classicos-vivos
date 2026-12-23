@@ -50,77 +50,6 @@
       }
     ]
   },
-  "modelo": "gemini-3.8-flash-tts",
-  "elenco": {
-    "NARRADORA": {
-      "voz": "pt-br-storyteller-9",
-      "estilo": "warm, gentle storyteller reading aloud to young children; calm, clear pace; expressive but not theatrical"
-    },
-    "ROBIN": {
-      "voz": "pt-br-storyteller-6",
-      "estilo": "brave, cheerful young archer speaking up with spirit and warmth; clear, lively and confident, never aggressive"
-    },
-    "MARIANA": {
-      "voz": "pt-br-tutor-11",
-      "estilo": "clever, warm and confident young woman of the forest, calm mentor voice, encouraging and alert"
-    },
-    "JOAO_PEQUENO": {
-      "voz": "pt-br-podcaster-3",
-      "estilo": "big, hearty gentle giant with a booming, warm voice and an easy laugh, friendly and jovial"
-    },
-    "GRILO": {
-      "voz": "pt-br-techagent-4",
-      "estilo": "lively, curious young boy speaking with excitement and affection, playful and bright"
-    },
-    "MESTRE_TOME": {
-      "voz": "pt-br-assistant-2",
-      "estilo": "gentle, honest older village miller, humble and calm, speaking with quiet dignity and love for his son"
-    },
-    "CLARA": {
-      "voz": "pt-br-csagent-12",
-      "estilo": "bright, spirited, creative young craftswoman, cheerful and clever with a playful sparkle"
-    },
-    "XERIFE": {
-      "voz": "pt-br-advisor-6",
-      "estilo": "pompous, grumpy, self-important medieval sheriff barking orders, comic villain, blustery and theatrical, never truly scary"
-    },
-    "REI_RICARDO": {
-      "voz": "pt-br-podcaster-1",
-      "estilo": "jolly, pampered, well-meaning but oblivious king clapping his hands cheerfully, grand and breezy"
-    },
-    "VIZINHOS": {
-      "voz": "pt-br-csagent-8",
-      "estilo": "villagers whispering in agreement together, lively and supportive"
-    },
-    "GUARDA_PRACA": {
-      "voz": "pt-br-tutor-7",
-      "estilo": "alert castle guard shouting an alarm in the square, startled and urgent"
-    },
-    "VIZINHA_FEIRANTE": {
-      "voz": "pt-br-tutor-5",
-      "estilo": "kind older market neighbor whispering worriedly about what she saw, warm and helpful"
-    },
-    "GUARDA_TORRE": {
-      "voz": "pt-br-training-1",
-      "estilo": "sleepy guard letting out a comical sneeze in his sleep"
-    },
-    "VOVO": {
-      "voz": "pt-br-training-11",
-      "estilo": "sweet, playful grandmother chuckling warmly as she peeks at a pile of blankets"
-    },
-    "MENININHO": {
-      "voz": "pt-br-training-7",
-      "estilo": "excited little boy shouting joyfully while pretending to be a hero"
-    },
-    "VIZINHO_VARANDA": {
-      "voz": "pt-br-csagent-9",
-      "estilo": "proud, grateful villager chatting warmly from the porch, cheerful and appreciative"
-    },
-    "PALAVRAS": {
-      "estilo": "literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
-    }
-  },
-  "qa": "whisper-large-v3-turbo (local)",
   "p1": {
     "arquivo": "p1.mp3",
     "hash": "b38ebdfb9c",
@@ -128,92 +57,92 @@
       {
         "id": "p1-s0",
         "ini": 0,
-        "fim": 6.01
+        "fim": 6.16
       },
       {
         "id": "p1-s1",
-        "ini": 6.01,
-        "fim": 11.51
+        "ini": 6.16,
+        "fim": 12.22
       },
       {
         "id": "p1-s2",
-        "ini": 11.51,
-        "fim": 15.23
+        "ini": 12.22,
+        "fim": 14.98
       },
       {
         "id": "p1-s3",
-        "ini": 15.23,
-        "fim": 21.05
+        "ini": 14.98,
+        "fim": 20.6
       },
       {
         "id": "p1-s4",
-        "ini": 21.05,
-        "fim": 25.09
+        "ini": 20.6,
+        "fim": 24.27
       },
       {
         "id": "p1-s5",
-        "ini": 25.09,
-        "fim": 30.95
+        "ini": 24.27,
+        "fim": 29.9
       },
       {
         "id": "p1-s6",
-        "ini": 30.95,
-        "fim": 36.02
+        "ini": 29.9,
+        "fim": 34.25
       },
       {
         "id": "p1-s7",
-        "ini": 36.02,
-        "fim": 42.87
+        "ini": 34.25,
+        "fim": 40.88
       },
       {
         "id": "p1-s8",
-        "ini": 42.87,
-        "fim": 47.71
+        "ini": 40.88,
+        "fim": 45.6
       },
       {
         "id": "p1-s9",
-        "ini": 47.71,
-        "fim": 52.38
+        "ini": 45.6,
+        "fim": 50.23
       },
       {
         "id": "p1-s10",
-        "ini": 52.38,
-        "fim": 56.64
+        "ini": 50.23,
+        "fim": 54.59
       },
       {
         "id": "p1-s11",
-        "ini": 56.64,
-        "fim": 61
+        "ini": 54.59,
+        "fim": 59.39
       },
       {
         "id": "p1-s12",
-        "ini": 61,
-        "fim": 64.89
+        "ini": 59.39,
+        "fim": 63.73
       },
       {
         "id": "p1-s13",
-        "ini": 64.89,
-        "fim": 66.48
+        "ini": 63.73,
+        "fim": 65.67
       },
       {
         "id": "p1-s14",
-        "ini": 66.48,
-        "fim": 67.79
+        "ini": 65.67,
+        "fim": 67.32
       },
       {
         "id": "p1-s15",
-        "ini": 67.79,
-        "fim": 73.37
+        "ini": 67.32,
+        "fim": 72.64
       },
       {
         "id": "p1-s16",
-        "ini": 73.37,
-        "fim": 78.59
+        "ini": 72.64,
+        "fim": 77.15
       },
       {
         "id": "p1-s17",
-        "ini": 78.59,
-        "fim": 84.29
+        "ini": 77.15,
+        "fim": 82.51
       }
     ]
   },
@@ -431,97 +360,97 @@
       {
         "id": "p4-s0",
         "ini": 0,
-        "fim": 6.75
+        "fim": 5.95
       },
       {
         "id": "p4-s1",
-        "ini": 6.75,
-        "fim": 11.56
+        "ini": 5.95,
+        "fim": 10.6
       },
       {
         "id": "p4-s2",
-        "ini": 11.56,
-        "fim": 15.22
+        "ini": 10.6,
+        "fim": 14.04
       },
       {
         "id": "p4-s3",
-        "ini": 15.22,
-        "fim": 20.97
+        "ini": 14.04,
+        "fim": 20.81
       },
       {
         "id": "p4-s4",
-        "ini": 20.97,
-        "fim": 25.29
+        "ini": 20.81,
+        "fim": 24.66
       },
       {
         "id": "p4-s5",
-        "ini": 25.29,
-        "fim": 32.69
+        "ini": 24.66,
+        "fim": 31.34
       },
       {
         "id": "p4-s6",
-        "ini": 32.69,
-        "fim": 37.51
+        "ini": 31.34,
+        "fim": 35.69
       },
       {
         "id": "p4-s7",
-        "ini": 37.51,
-        "fim": 44.51
+        "ini": 35.69,
+        "fim": 41.66
       },
       {
         "id": "p4-s8",
-        "ini": 44.51,
-        "fim": 52.85
+        "ini": 41.66,
+        "fim": 48.85
       },
       {
         "id": "p4-s9",
-        "ini": 52.85,
-        "fim": 58.62
+        "ini": 48.85,
+        "fim": 53.52
       },
       {
         "id": "p4-s10",
-        "ini": 58.62,
-        "fim": 61.62
+        "ini": 53.52,
+        "fim": 56.17
       },
       {
         "id": "p4-s11",
-        "ini": 61.62,
-        "fim": 67.86
+        "ini": 56.17,
+        "fim": 60.63
       },
       {
         "id": "p4-s12",
-        "ini": 67.86,
-        "fim": 70.16
+        "ini": 60.63,
+        "fim": 62.6
       },
       {
         "id": "p4-s13",
-        "ini": 70.16,
-        "fim": 76.4
+        "ini": 62.6,
+        "fim": 67.88
       },
       {
         "id": "p4-s14",
-        "ini": 76.4,
-        "fim": 82.41
+        "ini": 67.88,
+        "fim": 73.11
       },
       {
         "id": "p4-s15",
-        "ini": 82.41,
-        "fim": 86.54
+        "ini": 73.11,
+        "fim": 76.32
       },
       {
         "id": "p4-s16",
-        "ini": 86.54,
-        "fim": 90.19
+        "ini": 76.32,
+        "fim": 79.83
       },
       {
         "id": "p4-s17",
-        "ini": 90.19,
-        "fim": 95.53
+        "ini": 79.83,
+        "fim": 84.84
       },
       {
         "id": "p4-s18",
-        "ini": 95.53,
-        "fim": 99.69
+        "ini": 84.84,
+        "fim": 88.71
       }
     ]
   },
@@ -749,107 +678,107 @@
       {
         "id": "p7-s0",
         "ini": 0,
-        "fim": 6.27
+        "fim": 5.62
       },
       {
         "id": "p7-s1",
-        "ini": 6.27,
-        "fim": 12.28
+        "ini": 5.62,
+        "fim": 11.59
       },
       {
         "id": "p7-s2",
-        "ini": 12.28,
-        "fim": 14.67
+        "ini": 11.59,
+        "fim": 14.33
       },
       {
         "id": "p7-s3",
-        "ini": 14.67,
-        "fim": 18.3
+        "ini": 14.33,
+        "fim": 18.79
       },
       {
         "id": "p7-s4",
-        "ini": 18.3,
-        "fim": 24.05
+        "ini": 18.79,
+        "fim": 24.6
       },
       {
         "id": "p7-s5",
-        "ini": 24.05,
-        "fim": 26.88
+        "ini": 24.6,
+        "fim": 27.62
       },
       {
         "id": "p7-s6",
-        "ini": 26.88,
-        "fim": 32.25
+        "ini": 27.62,
+        "fim": 32.64
       },
       {
         "id": "p7-s7",
-        "ini": 32.25,
-        "fim": 33.99
+        "ini": 32.64,
+        "fim": 34.63
       },
       {
         "id": "p7-s8",
-        "ini": 33.99,
-        "fim": 38.65
+        "ini": 34.63,
+        "fim": 39.94
       },
       {
         "id": "p7-s9",
-        "ini": 38.65,
-        "fim": 44.03
+        "ini": 39.94,
+        "fim": 45.39
       },
       {
         "id": "p7-s10",
-        "ini": 44.03,
-        "fim": 48.32
+        "ini": 45.39,
+        "fim": 50.37
       },
       {
         "id": "p7-s11",
-        "ini": 48.32,
-        "fim": 53.04
+        "ini": 50.37,
+        "fim": 55.23
       },
       {
         "id": "p7-s12",
-        "ini": 53.04,
-        "fim": 60.89
+        "ini": 55.23,
+        "fim": 63.28
       },
       {
         "id": "p7-s13",
-        "ini": 60.89,
-        "fim": 64.06
+        "ini": 63.28,
+        "fim": 66.09
       },
       {
         "id": "p7-s14",
-        "ini": 64.06,
-        "fim": 69.49
+        "ini": 66.09,
+        "fim": 71.59
       },
       {
         "id": "p7-s15",
-        "ini": 69.49,
-        "fim": 73.28
+        "ini": 71.59,
+        "fim": 75.19
       },
       {
         "id": "p7-s16",
-        "ini": 73.28,
-        "fim": 77.07
+        "ini": 75.19,
+        "fim": 78.79
       },
       {
         "id": "p7-s17",
-        "ini": 77.07,
-        "fim": 78.65
+        "ini": 78.79,
+        "fim": 80.23
       },
       {
         "id": "p7-s18",
-        "ini": 78.65,
-        "fim": 81.78
+        "ini": 80.23,
+        "fim": 84.25
       },
       {
         "id": "p7-s19",
-        "ini": 81.78,
-        "fim": 86.51
+        "ini": 84.25,
+        "fim": 88.98
       },
       {
         "id": "p7-s20",
-        "ini": 86.51,
-        "fim": 89.75
+        "ini": 88.98,
+        "fim": 92.61
       }
     ]
   },
@@ -1276,5 +1205,156 @@
         "fim": 90.82
       }
     ]
-  }
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "elenco": {
+    "NARRADORA": {
+      "voz": "pt-br-storyteller-9",
+      "estilo": "warm, gentle storyteller reading aloud to young children; calm, clear pace; expressive but not theatrical"
+    },
+    "ROBIN": {
+      "voz": "pt-br-storyteller-6",
+      "estilo": "brave, cheerful young archer speaking up with spirit and warmth; clear, lively and confident, never aggressive"
+    },
+    "MARIANA": {
+      "voz": "pt-br-tutor-11",
+      "estilo": "clever, warm and confident young woman of the forest, calm mentor voice, encouraging and alert"
+    },
+    "JOAO_PEQUENO": {
+      "voz": "pt-br-podcaster-3",
+      "estilo": "big, hearty gentle giant with a booming, warm voice and an easy laugh, friendly and jovial"
+    },
+    "GRILO": {
+      "voz": "pt-br-techagent-4",
+      "estilo": "lively, curious young boy speaking with excitement and affection, playful and bright"
+    },
+    "MESTRE_TOME": {
+      "voz": "pt-br-assistant-2",
+      "estilo": "gentle, honest older village miller, humble and calm, speaking with quiet dignity and love for his son"
+    },
+    "CLARA": {
+      "voz": "pt-br-csagent-12",
+      "estilo": "bright, spirited, creative young craftswoman, cheerful and clever with a playful sparkle"
+    },
+    "XERIFE": {
+      "voz": "pt-br-advisor-6",
+      "estilo": "pompous, grumpy, self-important medieval sheriff barking orders, comic villain, blustery and theatrical, never truly scary"
+    },
+    "REI_RICARDO": {
+      "voz": "pt-br-podcaster-1",
+      "estilo": "jolly, pampered, well-meaning but oblivious king clapping his hands cheerfully, grand and breezy"
+    },
+    "VIZINHOS": {
+      "voz": "pt-br-csagent-8",
+      "estilo": "villagers whispering in agreement together, lively and supportive"
+    },
+    "GUARDA_PRACA": {
+      "voz": "pt-br-tutor-7",
+      "estilo": "alert castle guard shouting an alarm in the square, startled and urgent"
+    },
+    "VIZINHA_FEIRANTE": {
+      "voz": "pt-br-tutor-5",
+      "estilo": "kind older market neighbor whispering worriedly about what she saw, warm and helpful"
+    },
+    "GUARDA_TORRE": {
+      "voz": "pt-br-training-1",
+      "estilo": "sleepy guard letting out a comical sneeze in his sleep"
+    },
+    "VOVO": {
+      "voz": "pt-br-training-11",
+      "estilo": "sweet, playful grandmother chuckling warmly as she peeks at a pile of blankets"
+    },
+    "MENININHO": {
+      "voz": "pt-br-training-7",
+      "estilo": "excited little boy shouting joyfully while pretending to be a hero"
+    },
+    "VIZINHO_VARANDA": {
+      "voz": "pt-br-csagent-9",
+      "estilo": "proud, grateful villager chatting warmly from the porch, cheerful and appreciative"
+    },
+    "JUIZ": {
+      "voz": "pt-br-podcaster-9",
+      "estilo": "cheerful tournament judge proudly announcing the winner after a drum roll, resonant and festive"
+    },
+    "PALAVRAS": {
+      "estilo": "literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
+    },
+    "BENTO": {
+      "voz": "pt-br-csagent-10",
+      "estilo": "cheerful, warm-hearted neighborhood butcher with a big laugh, generous and friendly, speaking with simple country warmth"
+    },
+    "MARTA": {
+      "voz": "pt-br-training-3",
+      "estilo": "strong, determined and warm head cook in her fifties, calm and confident, firm but kind, with a quiet sense of humor"
+    },
+    "FERREIRA": {
+      "voz": "pt-br-advisor-3",
+      "estilo": "strong, good-natured woman blacksmith laughing after a fair match, sporting and generous, clear and hearty"
+    },
+    "CAUA": {
+      "voz": "pt-br-advisor-10",
+      "estilo": "warm, gentle, heartfelt young Brazilian folk singer speaking sincerely with quiet hope and alertness; clear, melodic, approachable tone"
+    },
+    "BARAO": {
+      "voz": "pt-br-advisor-9",
+      "estilo": "arrogant, stingy wealthy baron speaking sharply with pompous pride or fake pitiful whining when scared, comic villain, never scary"
+    },
+    "RAINHA": {
+      "voz": "pt-br-concierge-5",
+      "estilo": "intelligent, dignified and curious queen speaking with grace, poise and sharp observation"
+    },
+    "DONA_ROSA": {
+      "voz": "pt-br-advisor-1",
+      "estilo": "warm, dignified, hardworking village farmer woman speaking with quiet courage, honesty and heartfelt gratitude"
+    },
+    "PREGOEIRO": {
+      "voz": "pt-br-storyteller-8",
+      "estilo": "pompous royal town crier proclaiming a sheriff's notice loudly in the town square, theatrical and comic"
+    },
+    "FEIRANTE": {
+      "voz": "pt-br-assistant-5",
+      "estilo": "amused market woman laughing in disbelief while teasing the town crier, cheerful and lively"
+    },
+    "RAPAZ": {
+      "voz": "pt-br-commercial-6",
+      "estilo": "cheerful young villager laughing and joking in the square, playful and bright"
+    },
+    "DONA_NINA": {
+      "voz": "pt-br-training-8",
+      "estilo": "warm, gentle yet firm village mother in her fifties speaking quietly and honestly with love to her son"
+    },
+    "DAVI": {
+      "voz": "pt-br-tutor-2",
+      "estilo": "young castle gate guard speaking defensively at first, flustered and earnest"
+    },
+    "MESTRA_HELENA": {
+      "voz": "pt-br-storyteller-7",
+      "estilo": "dignified, crisp and trustworthy older goldsmith in her sixties, clear and assured"
+    },
+    "GUARDAS_FITA": {
+      "voz": "pt-br-advisor-11",
+      "estilo": "sheepish, good-natured young guards chuckling awkwardly and speaking earnestly to make amends"
+    },
+    "SEU_JUCA": {
+      "voz": "pt-br-concierge-3",
+      "estilo": "cheerful, resonant older basket-weaver with a warm chuckle and calm courage"
+    },
+    "BASTIAO": {
+      "voz": "pt-br-concierge-9",
+      "estilo": "friendly, warm-hearted prison guard sharing lively news cheerfully"
+    },
+    "DONA_CELESTE": {
+      "voz": "pt-br-storyteller-1",
+      "estilo": "firm, sharp-witted head palace cook in her sixties, calm, confident and quietly amused"
+    },
+    "TAINA": {
+      "voz": "pt-br-storyteller-3",
+      "estilo": "serious, fair-minded young Indigenous guard speaking clearly and respectfully with quiet conviction"
+    },
+    "MAE_PRACA": {
+      "voz": "pt-br-assistant-6",
+      "estilo": "warm, loving mother in the town square speaking gently and firmly to a young guard"
+    }
+  },
+  "qa": "whisper-large-v3-turbo (local)"
 }

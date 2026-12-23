@@ -360,6 +360,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 O Bando Verde agora tem sete amigos, a carta carimbada do Xerife e o recibo da Flecha de Ouro nas mãos! Na próxima parte, um cantor de feira vai levar a história do Bando Verde pelo reino inteiro.": "🏹 The Green Band now have seven friends, and they’ve got the letter with the Sheriff’s seal and the receipt for the Golden Arrow safe in their hands! In the next part, a market singer will carry the story of the Green Band all across the kingdom.",
         "Ir para a Parte 4: A Canção de Cauã": "Read Part 4: Cauã’s Song",
         "Na feira colorida de Nortigão diante do castelo, Robin Hood de avental branco, João Pequeno de peruca laranja e chapeuzinho minúsculo e Mestra Marta de colher de pau sorriem com cestas e provas": "At Nottingham’s colourful market, in front of the castle, Robin Hood in a white apron, Little John in an orange wig and a teeny-tiny hat, and Mistress Marta with a wooden spoon are all smiling, holding baskets and their proof",

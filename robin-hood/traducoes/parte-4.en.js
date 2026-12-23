@@ -387,6 +387,7 @@
         }
     ],
     textos: {
+        "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🌟 A canção de Cauã já corre o reino inteiro! E, livre na estrada com as três provas guardadas na bolsa, Lady Mariana não vai descansar. Descubra na Parte 5 como a coragem do povo vai crescer de aldeia em aldeia!": "🌟 Cauã’s song is already travelling across the whole kingdom! And Maid Marian, free on the road with the three pieces of proof tucked safely in her pouch, won’t rest. Find out in Part 5 how the people’s courage will grow from village to village!",
         "Parte 5: A Força da Canção": "Read Part 5: The Power of the Song",
         "Emoldurado por folhas do Grande Carvalho, Cauã toca seu alaúde ao lado de Robin Hood e Lady Mariana, enquanto ao fundo aparecem a feira plural, a Rainha Leonor atenta no palácio e o Xerife furioso": "Framed by leaves from the Great Oak, Cauã plays his lute beside Robin Hood and Maid Marian. Behind them we see the bustling market full of all sorts of people, Queen Eleanor watching closely from the palace and the furious Sheriff",

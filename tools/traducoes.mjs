@@ -38,6 +38,8 @@ function textosDoLivro(livro, fonte) {
         if (!textos.has(t)) textos.set(t, new Set());
         textos.get(t).add(onde);
     };
+    // Crédito do cabeçalho: só quando tem palavras a traduzir (nome de pessoa fica igual nos idiomas)
+    if (/ e /.test(livro.autor || '')) add(livro.autor, 'crédito no cabeçalho do livro');
     livro.paginas.forEach((pagina, i) => {
         const cena = pagina.cena || {};
         const c = cena.cartoes || {};
