@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-24 — Viagem ao Centro da Terra: a ciência no centro
+- Decisões do humano: três partes; Axel narra; **foco em ciências da Terra e matemática, não em alfabetização**, com a ficção científica dura de Verne trazida para hoje.
+- Nova [receita da obra](receitas/VIAGEM-CLASSICO.md) (o pacto da ciência, o caderno de Axel, o crivo das atividades, a BNCC) e mapa refeito com a ciência de cada capítulo ([plano](PLANO-VIAGEM-CLASSICO.md) §5).
+- `AGENTS.md` e a receita geral passam a prever obra com outro foco. Nada mudou no site.
+- Não conferido: o texto oficial da BNCC (usado um site de terceiros) e a direção da sombra ao meio-dia no Brasil. Gasto: US$ 0,00.
+
 ## 2026-12-24 — Viagem ao Centro da Terra: primeiro o clássico
 - Decisão do humano: adaptar antes o clássico de Verne, na obra mais curta da coleção; a transposição vira *Uma Nova Viagem ao Centro da Terra* (título provisório) e fica pausada, com aviso nos três documentos dela.
 - Mapa proposto em [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md): três partes, 27 capítulos, ~30 páginas. Fontes no §11 da [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md).

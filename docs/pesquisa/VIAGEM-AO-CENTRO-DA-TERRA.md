@@ -151,7 +151,7 @@ Legenda: ✅ confirmado · ⚠️ corrigido (o agente tinha dito diferente) · �
 
 ## 11. Para a adaptação do clássico (2026-12-24)
 
-Pesquisa do [plano do clássico](../PLANO-VIAGEM-CLASSICO.md). Texto usado: o francês de 1867, [Gutenberg, ebook 4791](https://www.gutenberg.org/ebooks/4791). Lidos na íntegra os caps. IV, V, XVI, XIX a XXI, XXIII, XXVI, XXVIII, XXX, XXXIII, XXXV a XXXVII e XXXIX a XLV; dos outros, só trechos ou o começo e o fim. **Quem escrever cada parte lê os capítulos dela inteiros.**
+Pesquisa do [plano do clássico](../PLANO-VIAGEM-CLASSICO.md). Texto usado: o francês de 1867, [Gutenberg, ebook 4791](https://www.gutenberg.org/ebooks/4791). Lidos na íntegra os caps. IV a VI, XVI, XVIII a XXVI, XXVIII, XXX, XXXI, XXXIII, XXXV a XXXVII e XXXIX a XLV; dos outros, só trechos ou o começo e o fim. **Quem escrever cada parte lê os capítulos dela inteiros.**
 
 | Fato | Situação | Fonte |
 | :--- | :--- | :--- |
@@ -169,6 +169,19 @@ Pesquisa do [plano do clássico](../PLANO-VIAGEM-CLASSICO.md). Texto usado: o fr
 | **Axel tinha razão: o centro é muito quente.** A superfície do núcleo interno tem cerca de 5.700 K, perto da temperatura da superfície do Sol. O furo mais fundo já feito tem 12.262 m, ~0,2% do caminho | ✅ | [Núcleo interno](https://en.wikipedia.org/wiki/Inner_core), [Kola](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole) |
 | Ictiossauros e plesiossauros existiram e eram **répteis marinhos, não dinossauros** | ✅ | [Live Science](https://livescience.com/ichthyosaur-facts), [Museu de Oslo](https://nhm.uio.no/english/research/projects/plesiosaur/animals/plesiosaurs) |
 | Um raio pode magnetizar o ferro de um barco e atrapalhar a bússola | ✅ | [BoatUS](https://www.boatus.com/expert-advice/expert-advice-archive/2011/april/we-have-been-hit) |
+| "La science, mon garçon, est faite d'erreurs, mais d'erreurs qu'il est bon de commettre, car elles mènent peu à peu à la vérité" | ✅ | cap. XXXI |
+| As contas de Verne: 14 descidas de 200 pés; 24 pessoas à mesa; 15 °C medidos contra 81 previstos; 40 s de ida e volta do som; ~5 anos e meio para chegar ao centro no ritmo deles; pausas de 10 minutos na erupção | ✅ | caps. XVII, XIII, XVIII, XXVIII, XXV, XLIII |
+| Boa parte da geologia do livro vem de Louis Figuier, *La Terre avant le déluge* (1863); Verne conhecia o geólogo Charles Sainte-Claire Deville, que descera no Stromboli | ✅ (estudo de Breyer e Butcher; a parte exata do empréstimo é discutida) | [Artigo](https://www.ibiblio.org/julesverne/articles/nothing.pdf), [Smithsonian](https://library.si.edu/exhibition/fantastic-worlds/underworlds) |
+| Perto da superfície dos continentes, esquenta ~25 a 30 °C por quilômetro. Varia muito: no fundo do furo de Kola deram ~180 °C | ✅ | [Gradiente geotérmico](https://en.wikipedia.org/wiki/Geothermal_gradient), [Kola](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole) |
+| Da superfície ao centro são ~6.371 km | ✅ | [Estrutura interna da Terra](https://en.wikipedia.org/wiki/Internal_structure_of_Earth) |
+| **Inge Lehmann**, sismóloga dinamarquesa, propôs em 1936 o núcleo interno sólido, a partir das ondas dos terremotos | ✅ | [APS](https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core), [AMNH](https://www.amnh.org/explore/resource-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core) |
+| Há água entre 410 e 660 km de fundura, **presa dentro do mineral ringwoodita**, não como mar. A quantidade é estimativa | ✅ | [Scientific American](https://www.scientificamerican.com/article/rare-diamond-confirms-that-earths-mantle-holds-an-oceans-worth-of-water/), [Brookhaven](https://www.bnl.gov/newsroom/news.php?a=111648) |
+| ***Prototaxites***, até ~8 m, ~400 milhões de anos: tido como fungo gigante; um estudo de 2026 diz que era de um ramo extinto, e há quem discorde | ✅ que a dúvida está aberta | [Science](https://www.science.org/content/article/bizarre-400-million-year-old-fossil-was-unknown-life-form), [estudo](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12822639/) |
+| Há peixes de caverna sem olhos; por que os perderam ainda se discute | ✅ | [National Geographic](https://www.nationalgeographic.com/animals/article/150911-blind-cavefish-animals-science-vision-evolution) |
+| O campo magnético da Terra já se inverteu; a última vez foi há uns 770 a 780 mil anos, e lavas guardam o registro | ✅ | [Inversão geomagnética](https://en.wikipedia.org/wiki/Geomagnetic_reversal), [ScienceDaily](https://www.sciencedaily.com/releases/2015/07/150707101952.htm) |
+| Ao meio-dia solar, a sombra de uma vara aponta para o norte na Islândia e em Hamburgo. **No Brasil muda com o lugar e a época do ano**: cuidado ao convidar a criança a testar | ❓ raciocínio nosso, conferir antes de usar | — |
+| Do fundo de um poço dá para ver uma estrela com o céu claro, como Axel vê (cap. XVII)? | ❓ suspeita de mito; se for, a cena do cap. 9 muda | — |
+| As habilidades da BNCC citadas na receita da obra | ✅ em site de terceiros (o PDF do MEC não baixou inteiro); reconferir no oficial | [Ciências](https://profez.com.br/bncc/ciencias/4-ano), [Matemática](https://profez.com.br/bncc/matematica/2-ano) |
 | Um raio pode **inverter** a agulha, como em Verne | ❓ só achado em fórum | — |
 | Édouard Riou (1833–1900) ilustrou a edição de 1867, com 56 gravuras | ✅; ❓ conferir a licença de cada arquivo antes de usar | [Wikipedia](https://en.wikipedia.org/wiki/%C3%89douard_Riou) |
 
