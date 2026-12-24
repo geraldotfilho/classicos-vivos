@@ -74,7 +74,7 @@ Projeto de hobby, pago por ele, com teto de **R$ 50 por mês** (desde 2026-10-27
 Resumo; o texto completo está nos arquivos do §7.
 - **Texto** (§3.5): frases curtas, ordem direta, palavras do dia a dia do Brasil, para uma criança de 6 anos.
 - **Proteção da infância** (§3.6): sem violência como eixo, humilhação como piada, conteúdo adulto, medo gratuito, preconceito ou castigo cruel apresentado como justo.
-- **Interação** (§3.3): só a que transforma a cena e ajuda a ler. Sem pontos, relógio ou enfeite. Seja crítico com a gamificação. Exceção: em *Viagem ao Centro da Terra*, o foco é **ciências da Terra e matemática** (decisão do humano, 2026-12-24; `docs/receitas/VIAGEM-CLASSICO.md`).
+- **Interação** (§3.3): só a que transforma a cena e ajuda a ler. Sem pontos, relógio ou enfeite. Seja crítico com a gamificação. Exceção: *Viagem ao Centro da Terra* ensina **ciências da Terra e matemática**, em **laboratórios** (minijogos) separados dos capítulos de texto (decisão do humano, 2026-12-24; `docs/receitas/VIAGEM-CLASSICO.md`).
 - **Sílabas** (§3.2): só nas palavras-chave em maiúsculas do texto, no cartão próprio; nunca dentro do quadro da cena.
 - **Imaginação é recompensa** (§2.5): a lente destrava quando a atividade termina.
 - **Motor único** (§2.5): nunca copie o motor para dentro de um livro. A cena é derivada do estado; não troque `img.src` à mão (§2.2.1).

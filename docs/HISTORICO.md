@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-24 — Viagem ao Centro da Terra: época solta e laboratórios
+- Decisões do humano: a obra não fica presa em 1863 nem em hoje, e não ensina ciência ultrapassada; **capítulos de texto separados de capítulos de atividade**, que viram minijogos imersivos. A história leva ao jogo, e o jogo devolve à história.
+- [Receita da obra](receitas/VIAGEM-CLASSICO.md) reescrita e [mapa](PLANO-VIAGEM-CLASSICO.md) refeito, com nove laboratórios propostos. As notas "Hoje a gente sabe" saíram.
+- Nada mudou no site nem no motor. Não conferido: nenhum jogo foi testado com criança. Gasto: US$ 0,00.
+
 ## 2026-12-24 — Viagem ao Centro da Terra: a ciência no centro
 - Decisões do humano: três partes; Axel narra; **foco em ciências da Terra e matemática, não em alfabetização**, com a ficção científica dura de Verne trazida para hoje.
 - Nova [receita da obra](receitas/VIAGEM-CLASSICO.md) (o pacto da ciência, o caderno de Axel, o crivo das atividades, a BNCC) e mapa refeito com a ciência de cada capítulo ([plano](PLANO-VIAGEM-CLASSICO.md) §5).
