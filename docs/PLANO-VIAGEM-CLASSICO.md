@@ -63,7 +63,7 @@ Um mundo onde os olhos se enganam. Agora é Axel quem tem pressa, e a pressa os 
 | 20 | A bola de fogo | Tempestade! Todos se amarram. Uma bola de luz passeia pela jangada, passa rente à bússola, e a bota de Axel, cheia de pregos, gruda no ferro. O vento os leva sem que saibam para onde. | XXXV |
 | 21 | A bússola diz que voltamos | Chegam a uma praia, e o tio festeja: atravessaram! Mas a ponta vermelha diz que é o mesmo lado de onde saíram. O tio fica furioso. As pedras são parecidas, só que não há nenhuma pegada nem lasca da jangada. Axel anota. | XXXVI–XXXIX |
 | 22 | A floresta sem sombra | Uma floresta sem cor, onde nada faz sombra. Lá dentro, mastodontes vivos! E, bem longe, um vulto parado. Alguém, ou uma árvore? Eles saem de mansinho, e Axel nunca soube. | XXXVII–XXXIX |
-| 23 | No três | Um punhal muito velho e as letras A. S.: Saknussemm passou ali! Mas uma pedra tapa o túnel. Hans amarra uma corda da pedra até a jangada, para o vento puxar de longe. "No três", diz o tio. Axel solta a vela no dois. Tudo desaba, e o mar inteiro escorre pelo buraco com eles. | XXXIX–XLI |
+| 23 | A pressa de Axel | Um punhal muito velho e as letras A. S.: Saknussemm passou ali! Mas uma pedra tapa o túnel. O tio quer examinar com calma; Axel não aguenta esperar: "Vamos explodir logo!" Hans prepara tudo sozinho, e os três esperam longe, na jangada, contando: cinco, quatro, três… BUM! A pedra some, um abismo se abre, e o mar inteiro escorre por ele com a jangada. | XXXIX–XLI |
 | 24 | Que sorte, um vulcão! | "Foi culpa minha", diz Axel. O tio segura a mão dele. Caem, param e começam a subir. Esquenta, esquenta. Axel acha que é um terremoto. O tio lê os sinais e sorri: é um vulcão, e é a saída. | XLI–XLIII |
 | 25 | Que lugar é este? | A bússola dizia norte, e Axel espera neve. Abre os olhos entre uvas, sol e mar azul. O tio pergunta em várias línguas, até uma criança, que lhes oferece uvas, responder: "Stromboli!" Ele olha a fumaça e ri: Axel tinha razão, lá embaixo é quente, tão quente que derrete pedra. E o túnel fresquinho? Isso ninguém explicou ainda. É sábado: Hans recebe, sorri pela primeira vez e diz adeus. | XLIII–XLV |
 | 26 | O segredo da bússola | Em casa, uma pulga atrás da orelha: por que a bússola dizia norte? Axel estranha a agulha. Graüben põe a dela ao lado: as pontas vermelhas apontam para lados contrários! No caderno está a resposta: a bola de fogo virou a agulha. "Então nunca voltamos. Atravessamos o mar! E Saknussemm também!" A página dobrada fica fechada. | XLV |
@@ -99,13 +99,13 @@ São os **lugares** previstos para os laboratórios. O desenho de cada um espera
 - **O sonho de Axel com o começo do mundo (XXXII)**: lindo, mas termina na Terra derretida e entregaria a resposta do calor.
 - **Crânio, corpo humano e discurso sobre raças (XXXVII–XXXVIII)**: mórbido e racista.
 - **A pessoa com lepra, o casal grosseiro, a piada do cachimbo, "selvagens"**: preconceito.
-- **Armas, pólvora, bebida e fumo. O noivado e a fama do tio. As teorias dos sábios da época.**
+- **Armas, bebida e fumo. O noivado e a fama do tio. As teorias dos sábios da época.**
 
 ## 7. O que mudou em relação a Verne
 - **Axel tem uns 13 anos** (em Verne, 19), e Graüben é a melhor amiga, não a noiva.
 - **Graüben tem mais papel**: a ideia de medir, a regra que salva Axel, metade da solução da bússola. O caderno de presente, a regra e a página dobrada são **invenção nossa**; o diário de Axel existe em Verne.
 - **O sábio da Islândia vira a professora**, dona da casa das dezenove crianças.
-- **A pedra cai puxada por corda, sem explosivo.** A culpa continua sendo da pressa de Axel, e ele a reconhece.
+- **Quem cuida da explosão é Hans** (decisão do humano, 2026-12-24: a explosão fica). Em Verne, Axel ajuda a preparar e acende o pavio. A ideia e a pressa continuam sendo dele, e ele reconhece a culpa.
 - **O tio cumpre a palavra e desiste** antes de Hans achar a água.
 - **Os três fazem a jangada.** Em Verne, Hans a faz sozinho.
 - **Os monstros mergulham, em vez de um morrer.**
@@ -121,7 +121,7 @@ São os **lugares** previstos para os laboratórios. O desenho de cada um espera
 - **Tio**: um trovão que não cai em ninguém. Parece só pensar na viagem, para o último gole ser descoberta. A chave no 3 é distração, não castigo. Tropeça nas palavras compridas, e ninguém ri dele.
 - **Hans** é o guia que sabe mais, não um criado. **Islandeses** são gente que lê e recebe bem.
 - **O vulto** do 22 não tem traço de bicho nem resposta.
-- **Nada imitável**: sem fogo na mão de criança; água desconhecida só depois de Hans; caverna e vulcão só com guia e corda.
+- **Nada imitável**: sem fogo na mão de criança; na explosão (23), o texto não mostra material, preparo nem pavio, e Axel está longe desde antes; água desconhecida só depois de Hans; caverna e vulcão só com guia e corda.
 - **Tamanho**: ~200 palavras por capítulo. Os mais cheios são 7, 17, 23, 25 e 26.
 - **Aparência**: ninguém é apresentado pela cor da pele no texto; o elenco se decide na fase da arte (§9).
 
