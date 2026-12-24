@@ -16,7 +16,9 @@ O resto deste arquivo é **proposta do Claude** para cumprir isso.
 ## 2. O coração
 > "A ciência é feita de erros, mas de erros que vale a pena cometer, porque levam pouco a pouco à verdade." (Lidenbrock, cap. XXXI; tradução nossa)
 
-**A pergunta do livro**: *como alguém sabe o que tem no meio da Terra, se ninguém nunca foi lá?*
+**O mistério é o de Verne** (decisão do humano, 2026-12-24): *Saknussemm falou a verdade? Dá para chegar ao centro da Terra?* E, por baixo, *lá dentro é quente ou não?*
+
+**A medida é a cabeça da criança, não a do adulto.** Nós sabemos que a Terra é quente; ela, quase sempre, ainda não. Então é mistério de verdade, e ninguém o estraga.
 
 O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite** (ousa ir ver), **Axel é a dúvida** (mede, compara, e medir acalma o medo dele), **Hans é a observação** (olha, escuta, fala pouco). **A criança é a quarta pessoa da expedição**: nos laboratórios, quem põe a mão é ela.
 
@@ -32,20 +34,20 @@ O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite
 - cada assunto entra por algo que a criança já viveu: areia no pé, sombra no chão, eco no banheiro, ímã na geladeira.
 
 ## 4. A ciência: atual, com uma mentira só
-1. **Os personagens sabem o que se sabe hoje**, dito do jeito deles. Onde Verne envelheceu, corrige-se em silêncio ou com humor (a tabela abaixo).
-2. **A única invenção**: existe um **caminho fresco** até as profundezas, que o bilhete promete, e lá embaixo um mundo perdido. Todos sabem que a Terra é quente por dentro; o mistério é o caminho não ser. É a posição de Verne no fim do livro: a regra vale, mas pode haver um canto que ninguém mediu.
+1. **Ninguém entrega a resposta.** Axel acha uma coisa, o tio acha outra, e os dois têm motivos. Narrador, capa, laboratórios e quadros **não antecipam** o que a história ainda não descobriu.
+2. **As pistas são verdadeiras**: água quente, gêiser, vulcão, fósseis. Quem junta tudo chega à ciência de hoje, e no fim o livro confirma. O palpite do tio é um bom erro, nunca uma lição. **Invenção**: o túnel que não esquenta e o mundo lá embaixo.
 3. **O resto obedece à lógica**: calor, sede, som, peso, tempo.
 4. **Uma ideia por capítulo, e ela muda o que os personagens fazem.** Se só explica, é aula, e sai.
 5. **Dúvida em aberto aparece como dúvida.** Fato só entra com ✅ na pesquisa.
-6. **No fim de cada parte, "O que é de verdade?"**: um quadro curto que separa o real do inventado. No lugar das notas "Hoje a gente sabe", que perderam a razão de ser.
+6. **"O que é de verdade?"** só no fim da Parte 3: um quadro curto que separa o real do inventado. Antes disso, estragaria o mistério.
 
 | Em Verne | Aqui |
 | :--- | :--- |
-| Será que a Terra é fria por dentro? | É quente, e se sabe. Será que existe um caminho fresco? |
+| O calor lá de dentro: Axel e o tio discordam, e Verne não resolve | A discussão fica inteira; as pistas a resolvem no fim |
 | Vê-se uma estrela do fundo do poço | É mito. Vira piada: "Dizem que dá para ver estrelas. Olhei bem. Não dá" |
 | Monstros antigos exagerados | Répteis marinhos como se conhecem hoje |
 | Floresta de cogumelos | Fica, com um parente real: o *Prototaxites* |
-| Ninguém explica como se sabe | Inge Lehmann, que "escutou" terremotos e descobriu o coração sólido da Terra |
+| Só se sabe indo lá | Também se sabe escutando: Inge Lehmann, que "escutou" terremotos e descobriu o coração sólido da Terra |
 
 ## 5. Os laboratórios
 **Por que separar funciona**: juntando 43 estudos, jogos e botões no meio do livro digital **distraem** da história; animação e narração ajudam. E o jogo ensina mais quando o assunto **é** a brincadeira, não uma pergunta fantasiada de jogo (pesquisa §11). É um estudo só, e uma repetição não achou a mesma motivação: vale testar com criança de verdade.
@@ -124,5 +126,6 @@ Para calibrar o nível; não é lista a cumprir.
 ## 8. Diário de lições (mais recente primeiro)
 | Data | Lição | Virou regra em |
 | :--- | :--- | :--- |
+| 2026-12-24 | Para não ensinar ciência velha, o plano fez todo mundo saber de saída que a Terra é quente, e matou um mistério que para a criança é novo. O humano corrigiu: preservar a essência e olhar com a cabeça do público | §2, §4 |
 | 2026-12-24 | Prender os personagens em 1863 obrigava a pôr a ciência atual em notas de rodapé. O humano soltou a época: a adaptação inclui atualizar o que Verne sabia | §3, §4 |
 | 2026-12-24 | O primeiro mapa tratou a geologia de Verne como excesso. O humano corrigiu: a ciência é a alma da obra. Corta-se a aula, não a ciência | §2, §4 |

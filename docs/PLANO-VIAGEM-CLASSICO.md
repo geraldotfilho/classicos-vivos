@@ -26,7 +26,9 @@
 - **O risco do original**: Verne gasta cerca de **40% do livro antes de entrar no buraco**. É a Parte 1 que mais se condensa.
 
 ## 3. A ideia que guia a adaptação
-**Como alguém sabe o que tem no meio da Terra, se ninguém nunca foi lá?** Todos sabem que lá dentro é quente. Mas o bilhete de Saknussemm promete um **caminho fresco**. O tio aposta que existe; Axel aposta que vão virar churrasco. Só há um jeito de saber: descer e medir.
+**O mistério é o de Verne** (decisão do humano, 2026-12-24): *Saknussemm falou a verdade? Dá mesmo para chegar ao centro da Terra?* As pistas dele, "A. S.", puxam a história.
+
+**Por baixo corre a dúvida que divide os dois**: lá dentro é quente ou não? Axel acha que sim; o tio duvida. A criança provavelmente ainda não sabe, e **o livro não entrega**: ela junta as pistas com Axel. No fim vem o último enigma, a bússola.
 
 **E é a história de dois teimosos que se completam.** O tio aprende a cuidar; Axel, que mede para espantar o medo, aprende a coragem que pensa antes. O que segura a leitura são enigmas que se resolvem com pista e raciocínio: abre com letras embaralhadas e fecha com a bússola.
 
@@ -46,7 +48,7 @@ O que precisa sobreviver:
 | **O tio** | Impaciente e engraçado, nunca cruel. Tropeça nas palavras compridas e **ninguém ri dele**: ele respira e diz aos pedacinhos | O tropeço é de Verne (cap. I), onde a plateia zomba. Aqui é graça e carinho com as palavras de ciência |
 | **Hans** | Quase só palavras soltas, com uma ou outra em sua língua | Em Verne, uma palavra dele resolve a cena. Ótimo para quem começa a ler |
 | **Época** | Um tempo de aventura, sem data, com objetos que se pegam na mão | Decisão do humano; como se faz: receita da obra §3 |
-| **Ciência** | A de hoje, com uma invenção só: o caminho fresco e o mundo lá embaixo | Receita da obra §4. Existe um ponto de apoio real: há um túnel de lava visitável e frio na mesma península do vulcão |
+| **Ciência** | As pistas são verdadeiras e levam à ciência de hoje, mas a resposta só se forma no fim. Invenção: o túnel que não esquenta e o mundo lá embaixo | Receita da obra §4. O tio pode errar; o livro não ensina o erro dele como verdade |
 | **Público** | 5 a 8 anos, o padrão da coleção | A faixa de 6 a 10 foi decidida para a transposição. O terceiro degrau dos laboratórios atende os mais velhos |
 | **Tamanho do texto** | O de *Robin Hood*: ~200 palavras por página, 3 ou 4 parágrafos curtos | *Dom Quixote* 5 a 8 chega a 450: longo demais para a obra mais curta |
 
@@ -61,9 +63,9 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | | Título | Verne | O que acontece | Ciência e matemática |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | O papel que caiu do livro | I–III | O tio chega correndo com um livro velho. Cai um bilhete de letras embaralhadas, assinado por Arne Saknussemm | 📖 O museu de pedras do tio: classificar é olhar com cuidado |
-| 2 | De trás para a frente | III–V | Axel se abana com o papel e, sem querer, lê: há um caminho até o centro da Terra! Verdade ou brincadeira? No papel há uns grãozinhos pretos | 📖 Um código: testar jeitos de ler até achar o padrão |
+| 2 | De trás para a frente | III–V | Axel se abana com o papel e, sem querer, lê: alguém diz que foi ao centro da Terra! Verdade ou brincadeira? No papel há uns grãozinhos pretos | 📖 Um código: testar jeitos de ler até achar o padrão |
 | 🧪 **L1** | **O papel misterioso** | ✏️ (a dúvida é de Verne, VI) | **Lupa, ímã e amostras de areia.** De onde vieram os grãos pretos? | Areia de vulcão é escura e parte dela gruda no ímã. O bilhete esteve mesmo num vulcão |
-| 3 | Uma linda viagem | VI–VII | "Foi um vulcão!" O mapa, a **aposta** (churrasco ou caminho fresco?), as malas voando, Graüben e o caderno | 📖 Quanto mais fundo, mais quente: uns 25 a 30 °C por quilômetro |
+| 3 | Uma linda viagem | VI–VII | "Foi um vulcão!" O mapa, a **discussão** ("lá embaixo a gente vira churrasco!" "Quem disse? Alguém foi lá medir?"), as malas voando, Graüben e o caderno | 📖 Dois palpites, dois motivos, nenhuma prova. Ninguém dá a resposta |
 | 4 | Lições de abismo | VIII | A torre com a escada por fora. Axel sobe de gatinhas; no quinto dia, olha | 📖 Altura e distância: lá de cima, as casas parecem achatadinhas |
 | 5 | Hans, o calado | IX–XI | A Islândia. O tio finge que nem liga para o vulcão. Chega o guia que quase não fala. Olha a montanha de bagagem! | 📖 Cada instrumento responde a uma pergunta |
 | 🧪 **L2** | **A mochila de três** | 📖 XI, XVII | **A balança.** O que levar, e como repartir em três mochilas de mesmo peso? | Pesar, comparar, equilibrar, escolher o que é preciso |
@@ -76,12 +78,12 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | | Título | Verne | O que acontece | Ciência e matemática |
 | :--- | :--- | :--- | :--- | :--- |
 | 9 | A corda e a moeda de céu | XVII | Descem pela corda, trecho por trecho. O céu vira uma moedinha. "Dizem que daqui dá para ver estrelas. Olhei bem. Não dá" | 📖 A conta de Verne: 14 vezes a mesma corda. ✏️ O mito da estrela, desmentido |
-| 10 | O túnel que brilha | XVIII | As lanternas acendem as cores da lava. O termômetro está esquisito | 📖 Pela regra, uns 80 graus. O termômetro marca 15 |
-| 🧪 **L4** | **O termômetro das profundezas** | 📖 XVIII | **Desça a sonda** em vários lugares, veja a coluna subir, adivinhe a próxima. Aí, prove o túnel | Achar a regra, prever, e topar com o que foge dela |
-| 11 | Dois caminhos | XIX–XX | "Eu não disse?" O caminho fresco existe! O tio escolhe depressa entre dois túneis. Axel vê conchas na pedra | 📖 Conchas dentro da pedra, embaixo da terra |
+| 10 | O túnel que brilha | XVIII | As lanternas acendem as cores da lava. O termômetro está esquisito | 📖 Pela conta de Axel, deviam ser uns 80 graus. O termômetro marca 15 |
+| 🧪 **L4** | **O termômetro das profundezas** | 📖 XVIII | **Desça a sonda** em vários lugares, veja a coluna subir, adivinhe a próxima. Aí, prove o túnel | Achar a regra (mais fundo, mais quente), prever, e topar com um túnel que não obedece. E agora, quem tem razão? |
+| 11 | Dois caminhos | XIX–XX | "Eu não disse?" Ponto para o tio! Ele escolhe depressa entre dois túneis. Axel vê conchas na pedra | 📖 Conchas dentro da pedra, embaixo da terra |
 | 🧪 **L5** | **O paredão do tempo ⭐** | 📖 XIX–XX | **Pincel e lanterna.** Limpe os fósseis e descubra a ordem das camadas | As pedras são páginas do tempo, e eles andam para o lado errado da história |
 | 12 | O último gole | XX–XXI | Meia-volta! A água acaba. O tio guardou o último gole para Axel. "Só mais um dia" | 📖 Repartir a água que resta |
-| 13 | A parede que canta | XXII–XXIII | Hans encosta o ouvido, bate devagarinho, e a água jorra. Quente! | 📖 O som atravessa a pedra. A Terra é quente, sim |
+| 13 | A parede que canta | XXII–XXIII | Hans encosta o ouvido, bate devagarinho, e a água jorra. Quente! | 📖 O som atravessa a pedra. E quem esquentou essa água? Ponto para Axel |
 | 14 | Um mar no teto | XXIV–XXV | Domingo de descanso debaixo do oceano. O tio desenha o mapa | 📖 Andaram muito mais para o lado do que para baixo. Nesse passo, faltam mais de cinco anos! |
 | 15 | Cadê todo mundo? | XXVI–XXVII | Axel se distrai, e o riacho some. Ele para, respira e encosta o ouvido na parede | 📖 Pensar para se achar |
 | 🧪 **L6** | **A pedra que fala ⭐** | 📖 XXVIII | **Você está com o tio, do outro lado.** Bata na pedra, escute, conte o tempo do som e ache Axel | O som como régua: 40 segundos para ir e voltar, logo 20 para ir |
@@ -95,15 +97,15 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | 19 | A jangada | XXXI–XXXIII | Hans já está martelando. O Porto Graüben, o peixe sem olhos. O ferro da sonda volta **mordido** | 📖 Boia ou afunda? O tio testa a madeira |
 | 🧪 **L7** | **Detetive de gigantes** | 📖 XXXIII | **Marcas de dentes, moldes e ossos.** De quem é essa mordida, e de que tamanho ele é? | Da pista ao bicho inteiro: comparar formas e medidas |
 | 20 | Os gigantes do mar | XXXIII | Eles aparecem! Parecem muitos; são só dois, e seguem o caminho deles | 📖 Répteis do mar, não dinossauros |
-| 21 | A baleia que não era baleia | XXXIV | O jato d'água enorme é um gêiser numa ilha. A Ilha Axel | 📖 Mudar de ideia quando chega a prova |
+| 21 | A baleia que não era baleia | XXXIV | O jato d'água enorme é um gêiser numa ilha. A Ilha Axel | 📖 Mudar de ideia quando chega a prova. Água fervendo: outro ponto para Axel |
 | 22 | A bola de luz | XXXV | A tempestade. Uma bola de fogo passeia pela jangada, e os ferros grudam | 📖 Eletricidade e ímã |
 | 23 | De volta à mesma praia? | XXXVI–XXXIX | A bússola diz que voltaram. O tio esbraveja. Um punhal velho e, na pedra, "A. S." | 📖 A conta diz uma coisa, a bússola diz outra. Em quem confiar? |
 | 24 | A porta fechada | XL–XLI | Uma pedra tapa o túnel. Agora é Axel quem tem pressa. O mar escapa e leva a jangada | ✏️ A água abre caminho e sempre desce |
-| 25 | Para cima! | XLII–XLIII | Sobem, esquenta, a bússola enlouquece. "Um vulcão! Que sorte!" Ele empurra… e para | 📖 As camadas voltam em ordem contrária |
+| 25 | Para cima! | XLII–XLIII | Sobem, esquenta, a bússola enlouquece. "Um vulcão! Que sorte!" Ele empurra… e para | 📖 As camadas voltam em ordem contrária. O calor de baixo aparece com toda a força |
 | 🧪 **L8** | **A respiração do vulcão** | 📖 XLIII | **Encha, feche, solte.** O que faz o vulcão empurrar? Quando vem o próximo empurrão? | Pressão, bolhas e um ritmo que dá para prever |
 | 26 | Que lugar é este? | XLIV | PUF! Sol, uvas, mar azul. Um menino responde: "Stromboli!". Mas a bússola jurava que era o Norte! | 📖 Oliveira, uva e calor são pistas |
 | 🧪 **L9** | **O segredo da bússola ⭐** | 📖 XLV · ✏️ a vara | **Ímãs, agulha e uma vara no chão.** Quem mente: a sombra ou a bússola? | A sombra do laboratório 3 desmente a bússola: a bola de luz virou a agulha |
-| 27 | De quem era a razão | XLV | A festa, a despedida de Hans, o caderno devolvido a Graüben. E a pergunta que fica | 📖 Ninguém foi até o centro. Escutando, medindo e pensando, já se sabe muito |
+| 27 | De quem era a razão | XLV | A festa, a despedida de Hans, o caderno devolvido a Graüben. E a pergunta que fica | 📖 As pistas juntas: lá dentro é quente, sim. E ao centro, ninguém chegou. Será que Saknussemm chegou? |
 
 **Reservas**, se algum laboratório cair: *O estaleiro de Hans* (boia ou afunda, cap. 19); *A mesa cheia* (repartir a sopa, cap. 6); *O poço de Hans* (achar a água pelo som, cap. 13).
 
@@ -116,9 +118,9 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | **O medo de Axel** | 4, a torre; na volta de cada susto, ele mede | 9 (a corda), 15 (o escuro), 24 (coragem demais também atrapalha), 25 |
 | **O carinho do tio** | 1 e 2, só pressa | 12 (o último gole), 16 ("meu menino"), 17 (o abraço) |
 | **Hans escuta e bate devagar** | 7, percebe o redemoinho | 13 (a água), 19 (a jangada), 24 (a pedra), 26 (o sorriso) |
-| **A. S.** | 1, o bilhete | 8 (o nome na pedra), 23 |
 | **O caderno de Graüben** | 3 | 14, 19 (o porto com o nome dela), 27 |
-| **A aposta: churrasco ou caminho fresco?** (o fio científico) | 3 | 10 e L4 (15 graus: o caminho existe!), 13 (água quente), 21 (o gêiser), 25 (quente de verdade), 27 (os dois tinham um pouco de razão) |
+| **Saknussemm falou a verdade?** (o mistério central) | 2, o bilhete; L1, o papel esteve num vulcão | 8 (o nome na pedra), 23 (o punhal e "A. S."), 24 (a porta fechada), 27 (ele andou por lá; se chegou ao centro, ninguém sabe) |
+| **Quente ou não?** (a dúvida científica) | 3, a discussão, sem resposta | L4 e 10 (não esquenta: ponto do tio), 13 (água quente: ponto de Axel), 21 (o gêiser), 25 (o vulcão), 27 (a criança fecha a conta) |
 | **O riacho de Hans** | 13 | 15 (some), 18 (chega ao mar) |
 
 ## 7. Proteção da infância
@@ -135,7 +137,7 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | O doente de lepra mostrado com repulsa (XIII); a piada racista do cachimbo (IV); "selvagens" (XIX); a razão de Graüben não ir (VII) | Saem |
 | Cachimbo, genebra e armas | Saem |
 | O tio puxa a orelha do menino (XLIV) | Ele pergunta em várias línguas, e o menino ri |
-| Descer em vulcão ou caverna | Sempre com guia, corda e lanterna; o quadro "O que é de verdade?" diz que lugares assim só com adulto e guia |
+| Descer em vulcão ou caverna | Sempre com guia, corda e lanterna; a regra de Hans, já na Parte 1: ninguém entra num lugar desses sem guia |
 
 ## 8. O que sai e por quê
 A **aula** que para a história: listas de nomes, citações de sábios, teorias inteiras. A ciência que ela carregava entra em cena, na mão dos personagens. Saem também Copenhague, menos a torre; as autoridades de Reykjavik; o pastor rude de Stapi; o gás da mina; o segundo embarque.
