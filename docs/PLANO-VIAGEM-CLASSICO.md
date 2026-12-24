@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** O enredo abaixo foi escrito em 2026-12-24 por uma equipe de três agentes (especialista em Verne; diversidade, compliance e proteção da infância; beleza literária), em três rodadas de proposta, crítica cruzada e assinatura, e lido no fim por um quarto agente que não viu a discussão. Substitui o mapa anterior.
 
-> **Situação: 🟡 enredo inteiro proposto, à espera do humano** (§9). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+> **Situação: 🟢 enredo aprovado em princípio (2026-12-24); próximo passo, a escaleta da Parte 1**, no [caderno](cadernos/viagem-classico-parte-1.md). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. O que o humano decidiu (2026-12-24)
 - **Primeiro o clássico**, adaptado como *Dom Quixote*. Só depois a transposição (a Antártida), com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O material dela fica guardado e pausado: [plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md), [receita](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md), [caderno](cadernos/viagem-parte-1.md).
@@ -125,18 +125,16 @@ São os **lugares** previstos para os laboratórios. O desenho de cada um espera
 - **Tamanho**: ~200 palavras por capítulo. Os mais cheios são 7, 17, 23, 25 e 26.
 - **Aparência**: ninguém é apresentado pela cor da pele no texto; o elenco se decide na fase da arte (§9).
 
-## 9. O que espera o humano
-1. **O enredo**: aprovar ou mexer.
-2. **Hans ou Hanna**: na viagem de Verne nenhuma mulher aparece em cena entre a subida do vulcão e a volta. A equipe cogitou transformar o guia em mulher e manteve Hans por fidelidade, com Graüben mais presente. É a troca mais importante que ficou de fora.
-3. **Axel e o tio pardos na ilustração**, sem comentário no texto: proposta da especialista em diversidade. Pode esperar a fase da arte.
-
-Podem esperar: o desenho dos laboratórios e o estilo da arte (as gravuras de Riou, de 1867, servem de inspiração de composição, com a licença conferida antes).
+## 9. Respostas do humano e o que falta decidir
+- **Enredo**: "parece bom, a princípio" (2026-12-24). Pode mudar na escaleta.
+- **Explosão no capítulo 23**: volta, feita por Hans.
+- **Hans ou Hanna**: fica Hans. A equipe cogitou uma guia mulher, porque em Verne nenhuma aparece em cena entre a subida do vulcão e a volta; o humano soube da opção e não pediu a troca.
+- **Falta decidir**, na fase da arte: Axel e o tio pardos na ilustração, sem comentário no texto (proposta da especialista em diversidade), e o estilo (as gravuras de Riou, de 1867, servem de inspiração de composição, com a licença conferida antes).
 
 ## 10. Ligação com *Uma Nova Viagem*
 O livro velho que o avô guarda na transposição passa a ser **este**, que a criança já leu. Não gastar aqui o que é da outra: a Antártida, o aquecimento global, a IA e as fotos.
 
 ## 11. Próximos passos
-1. 🛑 O sim ao enredo.
-2. Escaleta detalhada da Parte 1 ✋, com o caderno da parte.
-3. Texto da Parte 1 em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
-4. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.
+1. Escaleta detalhada da Parte 1 ✋, em sessão nova, com a equipe do [caderno](cadernos/viagem-classico-parte-1.md) §2.
+2. Texto da Parte 1 em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
+3. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.

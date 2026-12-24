@@ -23,19 +23,19 @@ Atualizado em **2026-12-24**. Só o que vale hoje: o passado está em [`HISTORIC
 | Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en | pt, en | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está na fase 0 (mapa quase fechado, sem página ainda). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem o enredo aprovado em princípio; falta a escaleta da Parte 1 ([caderno](cadernos/viagem-classico-parte-1.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
 
 ## 2. Próximo passo
 
 **Deixar *Robin Hood* redondo antes da próxima obra** (decisão do humano, 2026-12-23). Narração cortada, texto antigo da Parte 3 e as duas gravuras já foram corrigidos. Falta:
 
 1. **Escolher o acorde** da Parte 4, pág. 17 (`BACKLOG.md` M-17). Os outros 14 sons escolhidos por ele já entraram.
-2. Depois, a próxima frente: ***Viagem ao Centro da Terra***, o clássico (A-20) ou a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
+2. ***Viagem ao Centro da Terra***, o clássico (A-20), já anda em paralelo, só no papel: a próxima sessão faz a **escaleta da Parte 1** ([caderno](cadernos/viagem-classico-parte-1.md)). Depois, a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 
 ## 3. O que espera o humano 🛑
 
 - **Ouvir** as páginas regravadas em 2026-12-23: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
-- **Ler** o enredo inteiro de *Viagem*, 26 capítulos em três partes, e aprovar ou mexer ([`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md) §3 e §9). Depois, a escaleta da Parte 1.
+- **Abrir uma sessão nova** para a escaleta da Parte 1 de *Viagem*, com a frase do §6. Tudo o que ela precisa está no [caderno](cadernos/viagem-classico-parte-1.md).
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).
@@ -59,6 +59,6 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está na fase 0 (m
 
 > Conserte a narração cortada de Dom Quixote (BACKLOG A-12). Autorizo a API do Gemini até US$ X.
 
-> Aprovo o enredo de Viagem ao Centro da Terra. Minhas notas: … Siga para a escaleta da Parte 1.
+> Faça a escaleta da Parte 1 de Viagem ao Centro da Terra, o clássico, seguindo docs/cadernos/viagem-classico-parte-1.md. Pode lançar a equipe do §2 desse caderno. Sem API paga. Pare e me mostre a escaleta.
 
 > Quero uma parte nova de [obra]: siga a receita geral a partir da fase 0.

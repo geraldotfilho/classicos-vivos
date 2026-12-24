@@ -10,6 +10,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - Pedido do humano: o enredo completo antes de qualquer escaleta, escrito por vários especialistas de forma adversarial e colaborativa.
 - Três agentes (Verne; diversidade e proteção; beleza literária) propuseram, criticaram-se e assinaram; um quarto leu sem contexto. Resultado: 26 capítulos em três partes ([plano](PLANO-VIAGEM-CLASSICO.md) §3), que substituem o mapa anterior, e o [romance capítulo a capítulo](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md).
 - Decisão do humano depois de ler: a **explosão volta** no capítulo 23, feita por Hans, com Axel longe (a equipe a tinha trocado por uma corda).
+- A escaleta da Parte 1 fica para uma sessão nova; [caderno](cadernos/viagem-classico-parte-1.md) aberto com a equipe e os pontos a resolver, e o [trabalho da equipe](arquivo/viagem-enredo-equipe-2026-12-24.md) guardado.
 - Ressalva: o agente de Verne abriu sem querer o mapa anterior. Nada mudou no site. Gasto na API: US$ 0,00.
 
 ## 2026-12-24 — Viagem ao Centro da Terra: época solta e laboratórios
