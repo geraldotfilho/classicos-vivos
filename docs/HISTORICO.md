@@ -10,6 +10,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - Decisões do humano: a obra não fica presa em 1863 nem em hoje, e não ensina ciência ultrapassada; **capítulos de texto separados de capítulos de atividade**, que viram minijogos imersivos. A história leva ao jogo, e o jogo devolve à história.
 - [Receita da obra](receitas/VIAGEM-CLASSICO.md) reescrita e [mapa](PLANO-VIAGEM-CLASSICO.md) refeito, com nove laboratórios propostos. As notas "Hoje a gente sabe" saíram.
 - Decisão dele, no mesmo dia: **manter o mistério da obra original** (dá para chegar ao centro? é quente ou não?), sem entregar a resposta, porque a criança ainda não a sabe.
+- Decisão dele: os laboratórios ficam como **marcadores de lugar**. Com o texto pronto, uma equipe de agentes (ciência, ensino para a idade, design de jogos e crítica) pesquisa e desenha um por vez.
 - Nada mudou no site nem no motor. Não conferido: nenhum jogo foi testado com criança. Gasto: US$ 0,00.
 
 ## 2026-12-24 — Viagem ao Centro da Terra: a ciência no centro

@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** Feito em 2026-12-24 com o texto francês de 1867 na mão e refeito duas vezes no mesmo dia: a ciência foi para o centro, e as atividades viraram laboratórios.
 
-> **Situação: 🟡 mapa quase fechado; os laboratórios esperam o sim do humano** (§10). Como a ciência, a época e os jogos funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+> **Situação: 🟡 mapa pronto, à espera do sim final do humano para a escaleta da Parte 1** (§10). Como a ciência, a época e os jogos funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. O que o humano decidiu (2026-12-24)
 - **Primeiro o clássico**, adaptado como *Dom Quixote*. Só depois a transposição (a Antártida), com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O material dela fica guardado e pausado: [plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md), [receita](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md), [caderno](cadernos/viagem-parte-1.md).
@@ -57,7 +57,7 @@ O que precisa sobreviver:
 **Estilo de arte**: a decidir na fase 2. As gravuras de Riou (1867) servem de inspiração de composição, com a licença conferida antes.
 
 ## 5. Mapa: as três partes
-Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** é **laboratório**, com a missão no lugar do enredo. 📖 está em Verne · ✏️ é nosso · ⭐ candidato a protótipo. Títulos provisórios.
+Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** é **laboratório, ainda só um marcador de lugar**: a ideia escrita ali é ponto de partida e será repensada por uma equipe quando o texto do trecho existir (decisão do humano, 2026-12-24; receita da obra §5). 📖 está em Verne · ✏️ é nosso. Títulos provisórios.
 
 ### Parte 1 · O Bilhete Secreto (Verne I–XVI · 8 capítulos + 3 laboratórios + capa)
 | | Título | Verne | O que acontece | Ciência e matemática |
@@ -71,7 +71,7 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | 🧪 **L2** | **A mochila de três** | 📖 XI, XVII | **A balança.** O que levar, e como repartir em três mochilas de mesmo peso? | Pesar, comparar, equilibrar, escolher o que é preciso |
 | 6 | Dezenove crianças e uma sopa | XII–XIV | Mochilas nas costas. Os cavalinhos, o sol que não se põe, a casa cheia, crianças no colo do tio | 📖 A mesa de Verne: 19 crianças, 2 pais, 3 viajantes |
 | 7 | A montanha | XV–XVI | A escada de pedras, o redemoinho de poeira. Lá em cima, **três buracos**. Qual? Dias de nuvem… e o sol abre | 📖 Quanto mais alto, mais frio. O vulcão existe: Snæfellsjökull, 1.446 m |
-| 🧪 **L3** | **O relógio de sol ⭐** | 📖 XVI | **Arraste o sol pelo céu** e veja a sombra do pico andar. Qual buraco ela toca na hora certa? | Sol, sombra e hora. Volta no laboratório 9 |
+| 🧪 **L3** | **O relógio de sol** | 📖 XVI | **Arraste o sol pelo céu** e veja a sombra do pico andar. Qual buraco ela toca na hora certa? | Sol, sombra e hora. Volta no laboratório 9 |
 | 8 | Em frente! | XVI | "É este!" O nome de Saknussemm na pedra, a última olhada no céu | 📖 O pico é o ponteiro de um relógio gigante |
 
 ### Parte 2 · Para Baixo! (Verne XVII–XXX · 9 capítulos + 3 laboratórios + capa)
@@ -81,12 +81,12 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | 10 | O túnel que brilha | XVIII | As lanternas acendem as cores da lava. O termômetro está esquisito | 📖 Pela conta de Axel, deviam ser uns 80 graus. O termômetro marca 15 |
 | 🧪 **L4** | **O termômetro das profundezas** | 📖 XVIII | **Desça a sonda** em vários lugares, veja a coluna subir, adivinhe a próxima. Aí, prove o túnel | Achar a regra (mais fundo, mais quente), prever, e topar com um túnel que não obedece. E agora, quem tem razão? |
 | 11 | Dois caminhos | XIX–XX | "Eu não disse?" Ponto para o tio! Ele escolhe depressa entre dois túneis. Axel vê conchas na pedra | 📖 Conchas dentro da pedra, embaixo da terra |
-| 🧪 **L5** | **O paredão do tempo ⭐** | 📖 XIX–XX | **Pincel e lanterna.** Limpe os fósseis e descubra a ordem das camadas | As pedras são páginas do tempo, e eles andam para o lado errado da história |
+| 🧪 **L5** | **O paredão do tempo** | 📖 XIX–XX | **Pincel e lanterna.** Limpe os fósseis e descubra a ordem das camadas | As pedras são páginas do tempo, e eles andam para o lado errado da história |
 | 12 | O último gole | XX–XXI | Meia-volta! A água acaba. O tio guardou o último gole para Axel. "Só mais um dia" | 📖 Repartir a água que resta |
 | 13 | A parede que canta | XXII–XXIII | Hans encosta o ouvido, bate devagarinho, e a água jorra. Quente! | 📖 O som atravessa a pedra. E quem esquentou essa água? Ponto para Axel |
 | 14 | Um mar no teto | XXIV–XXV | Domingo de descanso debaixo do oceano. O tio desenha o mapa | 📖 Andaram muito mais para o lado do que para baixo. Nesse passo, faltam mais de cinco anos! |
 | 15 | Cadê todo mundo? | XXVI–XXVII | Axel se distrai, e o riacho some. Ele para, respira e encosta o ouvido na parede | 📖 Pensar para se achar |
-| 🧪 **L6** | **A pedra que fala ⭐** | 📖 XXVIII | **Você está com o tio, do outro lado.** Bata na pedra, escute, conte o tempo do som e ache Axel | O som como régua: 40 segundos para ir e voltar, logo 20 para ir |
+| 🧪 **L6** | **A pedra que fala** | 📖 XXVIII | **Você está com o tio, do outro lado.** Bata na pedra, escute, conte o tempo do som e ache Axel | O som como régua: 40 segundos para ir e voltar, logo 20 para ir |
 | 16 | Achei você! | XXVIII–XXIX | A voz do tio pela parede, o escorregão, o abraço | 📖✏️ Inge Lehmann "escutou" terremotos e descobriu o coração sólido da Terra |
 | 17 | O mar! | XXIX–XXX | Uma luz, um barulho de onda, e Axel sai da gruta | 📖 Que luz é essa, sem sol? Água lá no fundo existe mesmo, mas presa dentro das pedras |
 
@@ -104,7 +104,7 @@ Escaleta **preliminar**. Capítulo numerado é **texto**, sem atividade; **L** �
 | 25 | Para cima! | XLII–XLIII | Sobem, esquenta, a bússola enlouquece. "Um vulcão! Que sorte!" Ele empurra… e para | 📖 As camadas voltam em ordem contrária. O calor de baixo aparece com toda a força |
 | 🧪 **L8** | **A respiração do vulcão** | 📖 XLIII | **Encha, feche, solte.** O que faz o vulcão empurrar? Quando vem o próximo empurrão? | Pressão, bolhas e um ritmo que dá para prever |
 | 26 | Que lugar é este? | XLIV | PUF! Sol, uvas, mar azul. Um menino responde: "Stromboli!". Mas a bússola jurava que era o Norte! | 📖 Oliveira, uva e calor são pistas |
-| 🧪 **L9** | **O segredo da bússola ⭐** | 📖 XLV · ✏️ a vara | **Ímãs, agulha e uma vara no chão.** Quem mente: a sombra ou a bússola? | A sombra do laboratório 3 desmente a bússola: a bola de luz virou a agulha |
+| 🧪 **L9** | **O segredo da bússola** | 📖 XLV · ✏️ a vara | **Ímãs, agulha e uma vara no chão.** Quem mente: a sombra ou a bússola? | A sombra do laboratório 3 desmente a bússola: a bola de luz virou a agulha |
 | 27 | De quem era a razão | XLV | A festa, a despedida de Hans, o caderno devolvido a Graüben. E a pergunta que fica | 📖 As pistas juntas: lá dentro é quente, sim. E ao centro, ninguém chegou. Será que Saknussemm chegou? |
 
 **Reservas**, se algum laboratório cair: *O estaleiro de Hans* (boia ou afunda, cap. 19); *A mesa cheia* (repartir a sopa, cap. 6); *O poço de Hans* (achar a água pelo som, cap. 13).
@@ -147,12 +147,12 @@ A **aula** que para a história: listas de nomes, citações de sábios, teorias
 - **Não gastar aqui** o que é da outra: a Antártida, o aquecimento global, a IA e as fotos. A divisão da ciência entre as duas está na receita da obra §7.
 
 ## 10. O que espera o humano
-1. **Nove laboratórios**, três por parte, nesses lugares?
-2. **Um protótipo jogável antes de escrever tudo**: *O relógio de sol*, com arte provisória e sem custo, para ele testar no tablet. Mexe no motor, por isso pede um sim próprio.
+O sim para fechar o mapa e começar a escaleta da Parte 1.
 
-Podem esperar: mastodontes sim ou não, o estilo da arte.
+Podem esperar: o desenho de cada laboratório, mastodontes sim ou não, o estilo da arte.
 
 ## 11. Próximos passos
-1. 🛑 O sim aos laboratórios.
-2. Protótipo de *O relógio de sol*: provar a ponte história → jogo → história num trecho curto. O que ele ensinar entra na receita da obra.
-3. Parte 1, fase 1: ler os caps. I a XVI inteiros, abrir o caderno e mostrar a escaleta ✋. Depois, texto em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
+1. 🛑 O sim ao mapa.
+2. Parte 1, fase 1: ler os caps. I a XVI inteiros, abrir o caderno e mostrar a escaleta ✋, com o lugar e a pergunta de cada laboratório.
+3. Texto da Parte 1 em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
+4. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.

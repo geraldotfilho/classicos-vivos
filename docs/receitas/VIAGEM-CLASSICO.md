@@ -77,9 +77,24 @@ O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite
 - [ ] Nada perigoso de imitar?
 
 ### Ritmo e quantidade
-- **Três por parte, nove na obra**, depois de dois a quatro capítulos de texto. Cada um com uma mecânica diferente.
-- Os lugares saem **junto com a escaleta**, porque agora fazem parte do enredo. O desenho fino é de um especialista em ensino de ciências e matemática para crianças, com o texto aprovado (receita geral, fase 2).
-- **Um protótipo jogável, com arte provisória, antes de produzir os outros.** É a parte nova e arriscada da obra.
+- **Três por parte, nove na obra**, depois de dois a quatro capítulos de texto. É a previsão: a escaleta e o texto podem mudar.
+
+### Quando e quem desenha (decisão do humano, 2026-12-24)
+**Os laboratórios do plano são marcadores de lugar.** Valem a posição e a pergunta que a história deixa; a brincadeira se decide quando o texto daquele trecho existir, para casar bem com ele. Até lá, ninguém desenha nem programa.
+
+Aí, **um laboratório por vez**, uma equipe de agentes trabalha só nele:
+
+| Papel | O que faz | O que entrega |
+| :--- | :--- | :--- |
+| **Pesquisador de ciências** | busca na internet a ciência e experimentos reais para crianças | fatos com fonte na pesquisa da obra, o que simplificar e o que nunca dizer |
+| **Especialista em ensino para 5 a 8 anos** | confere se experimento, explicação e passos servem à idade; erros comuns das crianças sobre o assunto | o que a criança já sabe, o que vai descobrir, a fala de cada passo |
+| **Designer de jogos** | faz o experimento **virar jogo de verdade**: vontade de mexer, surpresa, desafio que cresce, gosto de repetir | a ficha do jogo: ambiente, ação principal, degraus, sons, entrada e volta |
+| **Crítico de contexto limpo** | joga no papel com os olhos de uma criança de 6 anos e passa o crivo acima | o que aborrece, confunde ou está errado |
+
+- Todos leem antes o texto final do trecho e esta receita.
+- O coordenador junta tudo numa ficha curta no caderno da parte. 🛑 **O humano aprova a ficha antes de programar.**
+- O **primeiro** aprovado vira protótipo com arte provisória, para testar no tablet a ida e a volta da história, antes de produzir os outros.
+- Lançar a equipe depende do pedido do humano (`docs/RECEITA-COORDENADOR-CLAUDE.md`).
 
 ### No motor
 Hoje não existe página de jogo. O caminho, a aprovar pelo humano antes de programar:
