@@ -54,7 +54,8 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | :--- | :--- |
 | `docs/PLANO-DOM-QUIXOTE-VOLUME-2.md` | obra publicada; vale como mapa para revisões |
 | `docs/PLANO-ROBIN-HOOD.md` | obra publicada; vale como mapa para revisões |
-| `docs/PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md` | em conversa com o humano (fase 0) |
+| `docs/PLANO-VIAGEM-CLASSICO.md` | *Viagem ao Centro da Terra*, o clássico: proposta à espera do humano (fase 0) |
+| `docs/PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md` | a transposição, *Uma Nova Viagem ao Centro da Terra* (título provisório): pausada até o clássico sair |
 | `docs/pesquisa/ROBIN-HOOD.md`, `docs/pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md` | fontes conferidas |
 | `docs/revisao/FIDELIDADE-VOLUME-2.md` | revisão feita; o que espera decisão está no `BACKLOG.md` |
 | `docs/estudos/EDITORA-CLASSICOS-VIVOS.md` | ideia guardada, sem pedido do humano |

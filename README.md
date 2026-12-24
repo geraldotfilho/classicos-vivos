@@ -26,7 +26,7 @@ Cada livro é construído como uma aplicação web leve e autônoma (HTML5, CSS3
 | **Robin Hood** | [1](./robin-hood/parte-1.html) · [2](./robin-hood/parte-2.html) · [3](./robin-hood/parte-3.html) · [4](./robin-hood/parte-4.html) · [5](./robin-hood/parte-5.html) · [6](./robin-hood/parte-6.html) | português, inglês | português, inglês |
 <!-- situacao:fim -->
 
-Na fila: *Viagem ao Centro da Terra no Século XXI*, a partir de Júlio Verne.
+Na fila: *Viagem ao Centro da Terra*, de Júlio Verne.
 
 ---
 

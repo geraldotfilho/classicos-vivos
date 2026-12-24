@@ -1,5 +1,7 @@
 # 🧊 Plano — Viagem ao Centro da Terra no Século XXI
 
+> ⏸️ **Pausado (decisão do humano, 2026-12-24).** Primeiro sai o clássico de Verne: [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md). Esta transposição vem depois, com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O que está abaixo continua valendo para ela, menos o título antigo.
+
 **Fase 0 da receita geral: o Mapa da Obra.** Versão 2 (2026-11-08), reorganizada depois da conversa com o humano. A versão 1 (proposta inicial do agente, com personagens e divisão já superados) está em [`arquivo/viagem-plano-v1-2026-11-08.md`](arquivo/viagem-plano-v1-2026-11-08.md); a concepção original feita com o Gemini, em [`arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md`](arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md).
 
 > **Situação: 🟡 em discussão.** O argumento da Parte 1 (prólogo) está proposto no caderno [`cadernos/viagem-parte-1.md`](cadernos/viagem-parte-1.md), aguardando a leitura do humano. 🛑 O humano aprova o mapa antes da fase 1.

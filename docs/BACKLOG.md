@@ -10,7 +10,7 @@ Só o que está **aberto**, por prioridade. O que foi feito está em [`HISTORICO
 | :--- | :--- | :--- |
 | A-12 | **Fim das páginas cortado na narração de *Dom Quixote*** 💰 | O filtro antigo apagou a última palavra de muitas páginas gravadas até 28/11/2026. *Robin Hood* está consertado (2026-12-23). Falta *Dom Quixote* pt P5–P8 e en/es/fr. Lista: [`narracao/fim-cortado-2026-11-28.md`](narracao/fim-cortado-2026-11-28.md). Conserto: remontar do cache na máquina que gravou (`--remontar --so-cache`, sem custo) ou regravar com autorização; passo a passo em `TODO-NARRACAO.md` §10. |
 | A-18 | **Issues atendidas, à espera do sim para fechar** 🗣️ | Entregues em 2026-12-23: #75, #76, #79, #100, #126, #128 (narração da Parte 1), #127 (Xerife) e #123 (mãos do guarda). Mais antigas: #80 (empate, desempate e narração da Parte 2) e #83 (fim cortado na Parte 2): resolvidas no texto, na animação e na regravação de 29/11/2026. Falta o humano confirmar para fechar. |
-| A-11 | ***Viagem ao Centro da Terra no Século XXI*** 🗣️ | Fase 0: o argumento da Parte 1 está em [`cadernos/viagem-parte-1.md`](cadernos/viagem-parte-1.md), à espera da leitura do humano. Plano: [`PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md`](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md). Depois do sim, atualizar `acervo.js` (o título lá ainda é o antigo, *A Descida ao Vulcão*) e `i18n-site.js`. |
+| A-20 | ***Viagem ao Centro da Terra***, o clássico 🗣️ | Fase 0: mapa em três partes em [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md), à espera das duas respostas do humano (§10). |
 | A-19 | **Fidelidade do segundo volume a Cervantes** 🗣️ | As correções simples entraram em 13/11/2026. Esperam decisão, com detalhe no §10 dos cadernos das Partes 5 a 8 e em [`revisao/FIDELIDADE-VOLUME-2.md`](revisao/FIDELIDADE-VOLUME-2.md): Sancho já sabe assinar em Cervantes (atividade do cap. 57, "aprende a ler" no cap. 69); a fala digna do derrotado (II-64); "vencedor de si mesmo" (II-73); o perdão de Alonso a Sancho e o final (II-74); o livro falso na oficina (II-62); Cide Hamete "Berenjena" (II-2); e o registro das adaptações ainda não declaradas. |
 
 ## 🟡 Prioridade média
@@ -26,6 +26,7 @@ Só o que está **aberto**, por prioridade. O que foi feito está em [`HISTORICO
 | M-13 | **Retoques da arte de *Dom Quixote* P2** | Sem urgência: fiapos rosados na poeira da pág. 4; na pág. 5 (Realidade), Dom Quixote mais alegre que "abatido"; na pág. 6 da Imaginação, o cavaleiro em pé. |
 | M-10 | **Páginas 1 e 2 de *Dom Quixote* P1 gravadas inteiras** 🗣️ 💰 | Foram gravadas frase por frase. Regravar deixaria o livro uniforme (cerca de US$ 0,03). Só se o humano quiser. |
 | M-18 | **Páginas próprias por obra para o Google** 🗣️ | `robin-hood/` e `dom-quixote/` só redirecionam para a estante. Páginas de verdade poderiam aparecer em buscas como "Robin Hood para crianças". Endereços em francês e espanhol: `AGENTS.md` §2.11. |
+| M-19 | ***Uma Nova Viagem ao Centro da Terra*** (a transposição; antigo A-11) | Pausada até o clássico sair (decisão do humano, 2026-12-24). Título provisório. O argumento da Parte 1 está em [`cadernos/viagem-parte-1.md`](cadernos/viagem-parte-1.md) e o plano em [`PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md`](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md). |
 
 ## 🟢 Prioridade baixa
 

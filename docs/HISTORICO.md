@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-24 — Viagem ao Centro da Terra: primeiro o clássico
+- Decisão do humano: adaptar antes o clássico de Verne, na obra mais curta da coleção; a transposição vira *Uma Nova Viagem ao Centro da Terra* (título provisório) e fica pausada, com aviso nos três documentos dela.
+- Mapa proposto em [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md): três partes, 27 capítulos, ~30 páginas. Fontes no §11 da [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md).
+- Nada mudou no site. Não conferido: se o pico Scartaris existe e se um raio inverte uma bússola. Gasto: US$ 0,00.
+
 ## 2026-12-23 — Robin Hood: sons escolhidos pelo humano
 - Das 23 cenas com som sintetizado, 14 passaram a tocar áudio real CC0, 8 ficaram como estavam por escolha dele e 1 (acorde da Parte 4) espera nova escolha. Lista: [`estudos/SONS-ROBIN-HOOD.md`](estudos/SONS-ROBIN-HOOD.md).
 - `livro.js` ganhou `tocarEfeitoGravado` e `prepararEfeitos`. Saiu a reserva sintetizada do sapo da Parte 5.

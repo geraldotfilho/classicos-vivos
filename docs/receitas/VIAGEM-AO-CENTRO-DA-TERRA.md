@@ -1,5 +1,7 @@
 # 🧊 Receita específica — Viagem ao Centro da Terra (transposição)
 
+> ⏸️ **Pausado (decisão do humano, 2026-12-24).** Primeiro sai o clássico de Verne: [`../PLANO-VIAGEM-CLASSICO.md`](../PLANO-VIAGEM-CLASSICO.md). Esta transposição vem depois, com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O que está abaixo continua valendo para ela, menos o título antigo.
+
 O que vale **só para esta obra**, ou para o tipo de adaptação dela (**transposição**), e que por isso não está na [receita geral](../RECEITA-CLASSICO-VIVO.md). Leia a geral primeiro: esta só acrescenta ou especializa.
 
 > **Situação: 🟡 em discussão.** O humano aprovou o tipo (transposição) e os recursos próprios em 2026-11-08; o enredo ainda está em conversa ([plano](../PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md) §12).

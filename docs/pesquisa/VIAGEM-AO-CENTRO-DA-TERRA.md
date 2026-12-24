@@ -148,3 +148,28 @@ Legenda: ✅ confirmado · ⚠️ corrigido (o agente tinha dito diferente) · �
 - Fungos bioluminescentes (quais existem e onde).
 - Marsupiais na Antártida do Eoceno.
 - Os nomes dos personagens nas edições brasileiras impressas.
+
+## 11. Para a adaptação do clássico (2026-12-24)
+
+Pesquisa do [plano do clássico](../PLANO-VIAGEM-CLASSICO.md). Texto usado: o francês de 1867, [Gutenberg, ebook 4791](https://www.gutenberg.org/ebooks/4791). Lidos na íntegra os caps. IV, V, XVI, XIX a XXI, XXIII, XXVI, XXVIII, XXX, XXXIII, XXXV a XXXVII e XXXIX a XLV; dos outros, só trechos ou o começo e o fim. **Quem escrever cada parte lê os capítulos dela inteiros.**
+
+| Fato | Situação | Fonte |
+| :--- | :--- | :--- |
+| 45 capítulos, ~65 mil palavras. A entrada no vulcão só acontece no fim do cap. XVI, com ~40% do texto passado | ✅ contagem no arquivo | ebook 4791 |
+| O gigante pastor, os mastodontes e a maior parte dos caps. XXXVII a XXXIX **não estavam na 1ª edição** (25/11/1864, sem ilustrações); entraram na de 1867 | ✅ | [Artigo sobre o manuscrito, do tradutor da edição de Oxford](https://www.ibiblio.org/julesverne/articles/longlost.pdf), nota 1 |
+| Axel tem 19 anos: diz ter nascido dezenove anos depois de 1825, e a história é de 1863 | ✅ conta nossa | caps. I e VI |
+| O professor tropeça nas palavras difíceis, e a plateia ri dele | ✅ | cap. I |
+| O bilhete se lê de trás para a frente; Axel descobre ao se abanar com o papel | ✅ | caps. IV e V |
+| Lidenbrock quer desenhar "une sorte de section verticale du globe" | ✅ | cap. XXV |
+| O último gole de água, guardado para Axel | ✅ | cap. XXI |
+| Eles **não chegam ao centro**, e o professor lamenta isso em público | ✅ | cap. XLV |
+| O vulcão é real: Snæfellsjökull, 1.446 m, última erupção por volta do ano 200. Verne fala em 1229 | ✅ ⚠️ | [Wikipedia](https://en.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull); cap. XVIII |
+| O pico Scartaris existe de verdade? | ❓ não confirmado | — |
+| Stromboli é real, tem 924 m e explosões pequenas várias vezes por hora | ✅ (o intervalo exato varia com a fonte) | [VolcanoDiscovery](https://volcanodiscovery.com/stromboli.html), [Guinness](https://www.guinnessworldrecords.com/world-records/longest-continuously-erupting-volcano) |
+| **Axel tinha razão: o centro é muito quente.** A superfície do núcleo interno tem cerca de 5.700 K, perto da temperatura da superfície do Sol. O furo mais fundo já feito tem 12.262 m, ~0,2% do caminho | ✅ | [Núcleo interno](https://en.wikipedia.org/wiki/Inner_core), [Kola](https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole) |
+| Ictiossauros e plesiossauros existiram e eram **répteis marinhos, não dinossauros** | ✅ | [Live Science](https://livescience.com/ichthyosaur-facts), [Museu de Oslo](https://nhm.uio.no/english/research/projects/plesiosaur/animals/plesiosaurs) |
+| Um raio pode magnetizar o ferro de um barco e atrapalhar a bússola | ✅ | [BoatUS](https://www.boatus.com/expert-advice/expert-advice-archive/2011/april/we-have-been-hit) |
+| Um raio pode **inverter** a agulha, como em Verne | ❓ só achado em fórum | — |
+| Édouard Riou (1833–1900) ilustrou a edição de 1867, com 56 gravuras | ✅; ❓ conferir a licença de cada arquivo antes de usar | [Wikipedia](https://en.wikipedia.org/wiki/%C3%89douard_Riou) |
+
+Os fatos da internet vieram de resultados de busca, não da leitura de cada página inteira: reconferir o que entrar no quadro final do livro.
