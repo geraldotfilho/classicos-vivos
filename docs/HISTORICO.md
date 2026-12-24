@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-24 — Viagem ao Centro da Terra: a escaleta da Parte 1
+- Os 8 capítulos da Parte 1, só com o que acontece, no [caderno](cadernos/viagem-classico-parte-1.md) §1, por uma equipe de cinco agentes: Verne, dramaturga, proteção, ciência e um leitor de fora. Espera o sim do humano; o texto do livro não foi começado.
+- O bilhete está resolvido: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI. Lê-se de trás para a frente e pelo avesso, contra a luz.
+- Fatos novos na [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11 (sombra, noite clara, bússola na Islândia, fumaça de vulcão). O plano só muda depois do sim (caderno §2).
+- Não conferido: nenhuma criança leu; parte das fontes foi vista só no resultado da busca. Nada mudou no site. Gasto na API: US$ 0,00.
+
 ## 2026-12-24 — Viagem ao Centro da Terra: o enredo inteiro, por uma equipe
 - Pedido do humano: o enredo completo antes de qualquer escaleta, escrito por vários especialistas de forma adversarial e colaborativa.
 - Três agentes (Verne; diversidade e proteção; beleza literária) propuseram, criticaram-se e assinaram; um quarto leu sem contexto. Resultado: 26 capítulos em três partes ([plano](PLANO-VIAGEM-CLASSICO.md) §3), que substituem o mapa anterior, e o [romance capítulo a capítulo](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md).

@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** O enredo abaixo foi escrito em 2026-12-24 por uma equipe de três agentes (especialista em Verne; diversidade, compliance e proteção da infância; beleza literária), em três rodadas de proposta, crítica cruzada e assinatura, e lido no fim por um quarto agente que não viu a discussão. Substitui o mapa anterior.
 
-> **Situação: 🟢 enredo aprovado em princípio (2026-12-24); próximo passo, a escaleta da Parte 1**, no [caderno](cadernos/viagem-classico-parte-1.md). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+> **Situação: 🟢 enredo aprovado em princípio (2026-12-24); a escaleta da Parte 1 está pronta e espera o sim do humano**, no [caderno](cadernos/viagem-classico-parte-1.md) (§2: o que ela muda neste plano). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. O que o humano decidiu (2026-12-24)
 - **Primeiro o clássico**, adaptado como *Dom Quixote*. Só depois a transposição (a Antártida), com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O material dela fica guardado e pausado: [plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md), [receita](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md), [caderno](cadernos/viagem-parte-1.md).
@@ -135,6 +135,6 @@ São os **lugares** previstos para os laboratórios. O desenho de cada um espera
 O livro velho que o avô guarda na transposição passa a ser **este**, que a criança já leu. Não gastar aqui o que é da outra: a Antártida, o aquecimento global, a IA e as fotos.
 
 ## 11. Próximos passos
-1. Escaleta detalhada da Parte 1 ✋, em sessão nova, com a equipe do [caderno](cadernos/viagem-classico-parte-1.md) §2.
+1. Escaleta da Parte 1 ✋: pronta no [caderno](cadernos/viagem-classico-parte-1.md) §1, à espera do humano. Aprovada, as mudanças do §2 de lá entram aqui (§3 a §5).
 2. Texto da Parte 1 em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
 3. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.
