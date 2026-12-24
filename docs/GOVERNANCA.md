@@ -57,6 +57,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/PLANO-VIAGEM-CLASSICO.md` | *Viagem ao Centro da Terra*, o clássico: em conversa com o humano (fase 0) |
 | `docs/PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md` | a transposição, *Uma Nova Viagem ao Centro da Terra* (título provisório): pausada até o clássico sair |
 | `docs/pesquisa/ROBIN-HOOD.md`, `docs/pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md` | fontes conferidas |
+| `docs/pesquisa/VIAGEM-CLASSICO-ORIGINAL.md` | o romance de Verne, capítulo a capítulo |
 | `docs/revisao/FIDELIDADE-VOLUME-2.md` | revisão feita; o que espera decisão está no `BACKLOG.md` |
 | `docs/estudos/EDITORA-CLASSICOS-VIVOS.md` | ideia guardada, sem pedido do humano |
 

@@ -44,7 +44,7 @@ O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite
 | Em Verne | Aqui |
 | :--- | :--- |
 | O calor lá de dentro: Axel e o tio discordam, e Verne não resolve | A discussão fica inteira; as pistas a resolvem no fim |
-| Vê-se uma estrela do fundo do poço | É mito. Vira piada: "Dizem que dá para ver estrelas. Olhei bem. Não dá" |
+| Vê-se uma estrela do fundo do poço | De dia, é mito. Sai: Axel cobre o céu inteiro com o polegar |
 | Monstros antigos exagerados | Répteis marinhos como se conhecem hoje |
 | Floresta de cogumelos | Fica, com um parente real: o *Prototaxites* |
 | Só se sabe indo lá | Também se sabe escutando: Inge Lehmann, que "escutou" terremotos e descobriu o coração sólido da Terra |
@@ -77,7 +77,7 @@ O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite
 - [ ] Nada perigoso de imitar?
 
 ### Ritmo e quantidade
-- **Três por parte, nove na obra**, depois de dois a quatro capítulos de texto. É a previsão: a escaleta e o texto podem mudar.
+- **Três por parte, nove na obra**, nos lugares do [plano](../PLANO-VIAGEM-CLASSICO.md) §4. É a previsão: a escaleta e o texto podem mudar.
 
 ### Quando e quem desenha (decisão do humano, 2026-12-24)
 **Os laboratórios do plano são marcadores de lugar.** Valem a posição e a pergunta que a história deixa; a brincadeira se decide quando o texto daquele trecho existir, para casar bem com ele. Até lá, ninguém desenha nem programa.
@@ -109,7 +109,7 @@ Hoje não existe página de jogo. O caminho, a aprovar pelo humano antes de prog
 - **Lentes** de *Dom Quixote*: não se usam.
 
 ### Bússola curricular (BNCC, 1º ao 4º ano)
-Para calibrar o nível; não é lista a cumprir.
+Para calibrar o nível; não é lista a cumprir. Os nomes são das primeiras ideias e podem mudar.
 
 | Laboratório | Habilidades próximas |
 | :--- | :--- |
