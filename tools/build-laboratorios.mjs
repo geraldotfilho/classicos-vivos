@@ -15,6 +15,6 @@ for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`too
     const nJs = `jogo-${h(js)}.js`, nCss = `jogo-${h(css)}.css`;
     writeFileSync(`${para}/${nJs}`, js); writeFileSync(`${para}/${nCss}`, css);
     writeFileSync(`${para}/index.html`, readFileSync(`${de}/index.html`, 'utf8').replace('__JS__', nJs).replace('__CSS__', nCss));
-    for (const p of ['img', 'som']) if (existsSync(`${de}/${p}`)) cpSync(`${de}/${p}`, `${para}/${p}`, { recursive: true });
+    for (const p of ['img', 'som', 'pintura']) if (existsSync(`${de}/${p}`)) cpSync(`${de}/${p}`, `${para}/${p}`, { recursive: true });
     console.log(`${para}: ${(js.length / 1e6).toFixed(2)} MB de código, ${(gzipSync(js).length / 1e6).toFixed(2)} MB na rede`);
 }

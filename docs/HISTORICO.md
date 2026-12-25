@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a pintura que se mexe
+- Pedido do humano: gráficos melhores com o Nano Banana 3, mas **animados**. Ele autorizou as 7 imagens (até US$ 0,30) e um teste do Gemini Omni comparado com a alternativa sem ele.
+- A praia agora é pintada e tem profundidade: a câmera anda dentro da ilustração, o mar responde ao dedo, coqueiros e nuvens são camadas soltas. O tio pintado virou **boneco de stop-motion** (cinco poses, quatro caras) e aparece em todas as cenas; o tio em 3D saiu. Como se faz: [receita da obra](receitas/VIAGEM-CLASSICO.md) §5.
+- Omni (`tools/gerar-video.mjs`): um clipe de 4 s em 720p a partir da mesma cena. Fica fora do jogo; a comparação está no artefato privado "Praia viva: duas técnicas". A escolha é dele.
+- Os outros quatro lugares seguem em maquete 3D, à espera do sim dele. Uma entrega de hoje foi para a `main` sem `RETOMADA.md` (a checagem do GitHub acusou por e-mail); corrigida em seguida.
+- Não conferido: tablet de verdade (fluidez da pintura, inclinar para espiar). Gasto na API: US$ 0,46 (imagens US$ 0,18, vídeo US$ 0,28). Dezembro soma ~US$ 15,86.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a assinatura de cada areia
 - Pedido do humano: manter os grãos redondos, mas chamar um especialista em geologia para destacar outras características. O parecer, com fontes, está na [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11 e na ficha do [caderno](cadernos/viagem-classico-parte-1.md) §7.
 - Na lupa: concha e espinho de ouriço na praia, grãos miúdos e iguais na duna, marcas de batida com ferrugem no deserto, mica e várias pedras no rio, furos de verdade no vulcão. No pote, de longe, as cores ficaram ainda mais próximas.

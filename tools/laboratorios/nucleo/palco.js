@@ -99,7 +99,7 @@ export class Palco {
         this.r.setViewport(0, 0, this.w, this.h);
         this.r.setScissorTest(false);
         this.r.clear(true, true, true);
-        this.r.render(this.cena, this.camera);
+        if (this.pintura) this.pintura.desenhar(this.r, dt, t); else this.r.render(this.cena, this.camera);
         for (const p of this.passes) p(this.r, dt, t);
     }
     naTela(v) {

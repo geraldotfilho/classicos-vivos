@@ -47,8 +47,8 @@ function veios() {
 }
 export function criarMesa(tx) {
     const g = new THREE.Group();
-    tx.estante.wrapS = THREE.MirroredRepeatWrapping; tx.estante.repeat.x = 1.77; tx.estante.offset.x = -0.385; tx.estante.needsUpdate = true;
-    const parede = new THREE.Mesh(new THREE.PlaneGeometry(46, 12), new THREE.MeshBasicMaterial({ map: tx.estante, toneMapped: false, color: '#cfc4b8' }));
+    tx.estante.wrapS = THREE.MirroredRepeatWrapping; tx.estante.repeat.x = 1.65; tx.estante.offset.x = -0.325; tx.estante.needsUpdate = true;
+    const parede = new THREE.Mesh(new THREE.PlaneGeometry(46, 12), new THREE.MeshBasicMaterial({ map: tx.estante, toneMapped: false, color: '#d8cdbf' }));
     parede.position.set(0, 3.4, -7.5); g.add(parede);
     const tabuas = new Escultura(290), e = new Escultura(300);
     for (let k = 0; k < 8; k++) tabuas.por(F.caixa(15, 0.36, 1.32, 0.1), ['#8c5630', '#824e2a', '#915b34', '#7d4a27'][k % 4], { p: [0, -0.2, -2.3 + k * 1.33], amassa: 0.045, freq: 1.1 });

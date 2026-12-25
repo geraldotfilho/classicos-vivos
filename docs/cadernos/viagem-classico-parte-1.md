@@ -334,6 +334,7 @@ Pedidos do humano: abrir dentro da moldura do livro; areias que **não** se dist
 - **Simplificado**: os grãos são gigantes e poucos; milhares de anos cabem em dez arrastos; o ímã puxa mais longe do que na vida real.
 - **Erro vira pista**: a etiqueta errada volta com a lembrança do lugar ("Na praia tinha pedacinho de concha. Tem algum aqui?"). "Axel, faz você!" resolve qualquer passo.
 - **O que observar no teste**: os quadros por segundo no canto (só do teste; some com `?medir=0`); se ela entende o gesto sem ajuda; se as cinco viagens cansam antes das etiquetas; se separa praia, duna e deserto sem chutar.
+- **Arte**: `tools/arte/viagem-laboratorio-1.mjs` (7 imagens, US$ 0,18, todas aceitas de primeira). Faltam pintar duna, deserto, rio e vulcão.
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/areias/index.html?fase=viagem&lugar=vulcao` (ou `etiquetas`, `grao`).
 
 ## 6. A noite autônoma: do texto ao rascunho ilustrado

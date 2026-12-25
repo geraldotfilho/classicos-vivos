@@ -103,7 +103,10 @@ Os laboratórios são **um sistema à parte**, não páginas do motor ("quero ab
 - **Onde fica**: fonte em `tools/laboratorios/` (`nucleo/` é comum: massinha, palco e voz; cada jogo tem a sua pasta); resultado em `viagem-ao-centro-da-terra/laboratorios/<nome>/`, que **não se edita à mão**. `npm run build:laboratorios` monta; o nome do arquivo leva o hash, porque o service worker guarda "cache primeiro".
 - **Física e regras sem tela** (`graos.js`), testadas no Node: cada jogo prova que conta a ciência certa (`npm run testar:laboratorios`).
 - **Tablet fraco**: poucas chamadas de desenho (esculturas numa malha só, grãos em instâncias) e cinco níveis de nitidez, que descem sozinhos quando a média passa de 27 ms por quadro. Meta: 30 quadros por segundo no pior aparelho e até 5 MB por jogo na rede.
-- **Personagens e objetos são massinha modelada em código**, a partir das fichas da obra. É provisório: a regra de arte (`AGENTS.md` §3) prevê ilustração, e o humano decide se o 3D fica.
+- **Cenário e personagem são ilustração do Nano Banana 3, animada em tempo real** (`nucleo/pintura.js`; pedido do humano, 2026-12-25). Os objetos que a criança pega (grãos, lupa, ímã, potes) seguem em 3D. As maquetes em código são provisórias.
+  - *Cenário*: um mapa de profundidade, feito no computador e de graça (Depth Anything V2), põe cada ponto da pintura à distância certa. Peças soltas (coqueiro, nuvem) saem por recorte, e o fundo é completado.
+  - *Personagem*: peça todas as poses **num lote só, com o mesmo enquadramento e os pés no mesmo lugar**; as cabeças saem tão iguais que as caras se trocam entre as poses (boca e olhos), como no stop-motion. Montagem: `tools/arte/montar-boneco-lab1.py` e `montar-praia-lab1.py`.
+  - *Vídeo*: `gemini-omni-1.2-flash` anima uma imagem (US$ 0,07 por segundo em 720p; os Veo saíram da API). Não reage ao toque: serve para atuação e cena curta, nunca para o que a criança controla.
 - Sons só reais e CC0; voz do aparelho até a narração ser gravada.
 
 ### Do resto da coleção

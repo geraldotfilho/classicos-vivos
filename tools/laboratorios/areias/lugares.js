@@ -1,5 +1,6 @@
 // As maquetes das cinco viagens. Cada uma devolve { grupo, passar(dt, t), gesto(dx), toque() } e diz onde o tio fica.
 import * as THREE from 'three';
+import { criarPraia } from './praia.js';
 import { Escultura, F, terreno, ruido, sorteio, massa } from '../nucleo/massinha.js';
 
 const L = 8.6, P = 6.2, mix = (a, b, t) => a + (b - a) * t, lim = (v) => Math.min(1, Math.max(0, v)), sv = (t) => { t = lim(t); return t * t * (3 - 2 * t); };
@@ -18,41 +19,10 @@ function agua(largura, fundoZ, cor, nx = 34, nz = 16) {
     m.ondas = (f) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, f(p.getX(i), p.getZ(i))); p.needsUpdate = true; g.computeVertexNormals(); };
     return m;
 }
-function coqueiro(e, x, y, z, tam = 1, inclina = 0.25) {
-    let px = x, py = y;
-    for (let k = 0; k < 7; k++) { const a = inclina * (1 - k / 9); e.por(F.cilindro(0.1 * tam, 0.13 * tam, 0.44 * tam, 12), k % 2 ? '#8a6239' : '#7a5530', { p: [px, py + 0.2 * tam, z], r: [0, 0, -a], amassa: 0.02 }); px += Math.sin(a) * 0.4 * tam; py += Math.cos(a) * 0.4 * tam; }
-    for (let k = 0; k < 8; k++) {
-        const a = k / 8 * 6.283 + 0.3;
-        for (let j = 0; j < 4; j++) { const r = (0.2 + j * 0.3) * tam; e.por(F.bola(0.2 * tam, 10), k % 2 ? '#4f8a3b' : '#3f7633', { p: [px + Math.cos(a) * r, py + (0.22 - (j - 0.7) ** 2 * 0.11) * tam, z + Math.sin(a) * r], r: [0, -a, -0.25 * j], s: [1.25, 0.22, 0.75 - j * 0.12], amassa: 0.02 }); }
-    }
-    for (let k = 0; k < 3; k++) e.por(F.bola(0.1 * tam, 10), '#6b4423', { p: [px + Math.cos(k * 2.1) * 0.13, py - 0.06, z + Math.sin(k * 2.1) * 0.13] });
-}
 function pedra(e, x, y, z, r, cor, n = 1) { e.por(new THREE.IcosahedronGeometry(r, 2), cor, { p: [x, y, z], s: [1.1, 0.75, 0.95], r: [0, x * 3, 0], amassa: r * 0.45, freq: 1.8 / r * 0.6 }); }
 
 export const LUGARES = {
-    praia(tx) {
-        const g = new THREE.Group(); fundo(g, tx.ceu, '#ffffff');
-        const h = (x, z) => 0.35 - passo(-1.2, 2.6, x + z * 0.25) * 0.95 + ruido(x * 0.8, z * 0.8, 3) * 0.07;
-        g.add(terreno({ largura: L, fundo: P, altura: h, cor: (x, z, a, t) => t < 0.9 ? '#b8935c' : (a < 0.0 ? '#c9a56b' : '#e2c48d') }));
-        const e = new Escultura(100); coqueiro(e, -3.6, 0.4, -1.9, 1.15, 0.38); coqueiro(e, -2.5, 0.35, -2.5, 0.85, -0.2);
-        const rnd = sorteio(4);
-        for (let k = 0; k < 9; k++) { const x = -3.4 + rnd() * 3.4, z = 0.4 + rnd() * 2.3; e.por(F.bola(0.09, 10), k % 2 ? '#f3e3d6' : '#eebfae', { p: [x, h(x, z) + 0.03, z], s: [1, 0.5, 0.8], amassa: 0.01 }); }
-        g.add(e.malha());
-        const mar = agua(L, P, '#2f9dbb'); g.add(mar);
-        const espuma = new THREE.InstancedMesh(F.bola(0.13, 10), massa({ vertexColors: false, color: '#fbf8ef' }), 40); g.add(espuma);
-        let onda = 0, vel = 0, m4 = new THREE.Matrix4();
-        return {
-            grupo: g, tio: [-1.75, 0.32, 0.75, 0.5],
-            gesto(dx) { vel += dx * 0.5; },
-            passar(dt, t) {
-                vel -= onda * 3 * dt; vel *= 1 - 1.6 * dt; onda = Math.max(-1.1, Math.min(1.1, onda + vel * dt));
-                const praia = 0.75 + Math.sin(t * 0.8) * 0.18 + onda * 0.75;
-                mar.ondas((x, z) => { const d = x + z * 0.25 - praia; return d < 0 ? -0.9 : -0.12 + Math.sin(d * 2.1 - t * 1.6) * 0.07 * lim(d) + Math.exp(-((d - 0.3) ** 2) * 9) * 0.16 + ruido(x * 1.3, z * 1.3 + t * 0.4, 1) * 0.04; });
-                for (let k = 0; k < 40; k++) { const z = -P / 2 + (k + 0.5) / 40 * P, x = praia - z * 0.25 + 0.1 + Math.sin(k * 2.7) * 0.06; m4.makeScale(1, 0.6 + 0.25 * Math.sin(k * 1.9), 1).setPosition(x, Math.max(h(x, z), -0.1) + 0.02, z); espuma.setMatrixAt(k, m4); }
-                espuma.instanceMatrix.needsUpdate = true;
-            }
-        };
-    },
+    praia: criarPraia,
     duna(tx) {
         const g = new THREE.Group(); fundo(g, tx.ceu, '#fff6e6');
         const crista = (z) => 0.55 + Math.sin(z * 0.7) * 0.4;

@@ -121,3 +121,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-25T02:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p16-braco",1,1,1292,1120,1458,0.0232
 2026-12-25T03:01,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p10-vista,p10-mesa,p13-rocha,p15-pocos,p15-corda",5,5,11627,5600,10830,0.1333
 2026-12-25T11:37,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p1-domingo",1,1,2536,1120,1209,0.0232
+2026-12-25T13:16,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-1.mjs",7,7,15449,7840,13671,0.1805
+2026-12-25T13:26,gemini-omni-1.2-flash,standard,"video 4s 720p omni.mp4",1,1,2373,23168,0,0.2816

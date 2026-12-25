@@ -249,7 +249,7 @@
             if (Laboratorio.janela) return;
             stopReadingPage();
             const j = Laboratorio.janela = document.createElement('iframe');
-            j.className = 'vg-laboratorio'; j.title = 'Laboratório'; j.src = `./laboratorios/${nome}/index.html`; j.allow = 'autoplay; fullscreen';
+            j.className = 'vg-laboratorio'; j.title = 'Laboratório'; j.src = `./laboratorios/${nome}/index.html`; j.allow = 'autoplay; fullscreen; accelerometer; gyroscope';
             document.getElementById('pages-viewport').append(j);
             j.addEventListener('load', () => j.contentWindow && j.contentWindow.focus());
             // Anterior, Próxima, teclado ou marcador: se a página saiu de vista, o laboratório fecha
