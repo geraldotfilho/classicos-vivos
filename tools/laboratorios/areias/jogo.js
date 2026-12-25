@@ -141,7 +141,7 @@ async function faseViagem(t) {
 }
 function gestoDaViagem(dx, dz) {
     if (estado.feito || !lugar || estado.lugar === 'vulcao') return;
-    VIAGENS[estado.lugar].gesto(mundo, dx, dz); lugar.gesto(dx);
+    VIAGENS[estado.lugar].gesto(mundo, dx, dz); lugar.gesto(dx, dz);
 }
 function tocarVulcao() { if (estado.lugar === 'vulcao' && VIAGENS.vulcao.toque(mundo)) { lugar.toque(); palco.tremor = 0.5; } }
 

@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a viagem do rio corrigida
+- O humano jogou no tablet: "ficou ótimo", mas no rio o fundo sumia e a lupa parava de reagir. O primeiro arrasto gerava um número inválido na correnteza; no computador de teste a tela saía normal, e na placa de vídeo do tablet, preta.
+- Corrigido. `partida.cjs` agora procura números inválidos no desenho depois de cada gesto, nas cinco viagens; reprovou a versão com defeito e aprovou a corrigida, em pé e deitado.
+- Não conferido: o tablet dele. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1 pronto para o teste com a criança
 - Decisões do humano: **combinar as técnicas** (cenário em tempo real, atuação do tio pelo Gemini Omni) e gastar **até US$ 1 por laboratório**. Pedido: o jogo pronto no rascunho, para jogar com o filho.
 - As cinco viagens são pinturas vivas: a areia sobe a duna e pula da crista, anda aos pulos no deserto, o rio escorre e desvia das pedras, o vulcão fuma e solta lava. O tio explica e cava com movimento contínuo: um clipe de 5 s virou 48 quadros recortados, que o jogo comanda. As maquetes em 3D saíram.

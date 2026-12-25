@@ -70,7 +70,7 @@ const VIDA = {
         const em = (s) => { const x = lim(s, 0, 0.999) * (leito.length - 1), i = x | 0, f = x - i, a = leito[i], b = leito[Math.min(leito.length - 1, i + 1)]; return [mix(a[0], b[0], f), mix(a[1], b[1], f), mix(a[2], b[2], f)]; };
         g.v.forEach((q) => Object.assign(q, { t: Math.random(), l: Math.random() - 0.5, a: Math.random() }));
         return {
-            gesto(dx, dz) { corre = Math.min(2.6, corre + Math.hypot(dx, dz) * 0.7); },
+            gesto(dx, dz = 0) { corre = Math.min(2.6, corre + Math.hypot(dx, dz) * 0.7); },
             passar(dt) {
                 corre += (0.35 - corre) * dt * 0.9; fase += dt * corre * 0.62; p.u.uFase.value = fase; p.u.uVento.value = 0.1;
                 g.v.forEach((q, k) => {
