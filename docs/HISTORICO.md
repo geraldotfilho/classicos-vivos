@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2, a caixa que não abre, no rascunho
+- O humano disse sim às quatro decisões da ficha e pediu a equipe na revisão, uma experiência distinta do laboratório 1, educativa e divertida. Designer, ensino, ciências e um crítico de contexto limpo lapidaram a ficha; os três primeiros propuseram, separados, a **caixa gêmea**. O que mudou: [caderno](cadernos/viagem-classico-parte-1.md) §7.
+- O jogo está em `?page=8` do rascunho: balançar duas caixas ligadas, comparar o papel que anota as batidas, puxar o cordão; a de Grauben não abre. Código em `tools/laboratorios/caixa/`; a física própria (`fisica.js`) dispensa o Rapier, e o jogo baixa bem menos que o primeiro.
+- Conferido no navegador, em pé e deitado: a partida inteira com toques (`partida.cjs`), com um erro de propósito, e a física no Node. **Não conferido**: tablet de verdade, os sons por ouvido humano e nenhuma criança jogou.
+- Gasto na API: US$ 0,46 (5 pinturas US$ 0,11; clipe de Axel US$ 0,35), do teto de US$ 0,70.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: amostras de voz de Axel e do tio
 - Pedido do humano: narrar pela API, começando pelos laboratórios, e ouvir amostras antes. Cinco vozes para Axel, que também narra o livro, e cinco para o tio, com falas do jogo e do livro, no artefato privado "Vozes de Axel e do tio". A escolha é dele.
 - Issues #129 a #136 fechadas, com o sim dele.

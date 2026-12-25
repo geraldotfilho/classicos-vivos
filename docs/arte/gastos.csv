@@ -125,3 +125,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-25T13:26,gemini-omni-1.2-flash,standard,"video 4s 720p omni.mp4",1,1,2373,23168,0,0.2816
 2026-12-25T13:41,gemini-omni-1.2-flash,standard,"video 5s 720p gestos.mp4",1,1,2391,28960,0,0.3511
 2026-12-25T13:43,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-1.mjs --ids duna-fundo,deserto-fundo,rio-fundo,vulcao-fundo",4,4,6119,4480,6539,0.0963
+2026-12-25T16:06,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-2.mjs",5,5,8038,5600,6063,0.1128
+2026-12-25T16:07,gemini-omni-1.2-flash,standard,"video 5s 720p gestos.mp4",1,1,2408,28960,0,0.3511

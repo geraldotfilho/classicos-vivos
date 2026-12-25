@@ -7,7 +7,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
-| 2 Laboratórios e visual | 🟡 laboratório 1 pronto para teste; ficha do 2 à espera do humano (§7) | 2026-12-25 | ver o Diário da noite |
+| 2 Laboratórios e visual | 🟡 laboratórios 1 e 2 jogáveis no rascunho (§7) | 2026-12-25 | ver o Diário da noite |
 | **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
@@ -337,82 +337,67 @@ Pedidos do humano: abrir dentro da moldura do livro; areias que **não** se dist
 - **Arte**: `tools/arte/viagem-laboratorio-1.mjs` (11 imagens, US$ 0,28, todas aceitas de primeira) e dois clipes do Omni (US$ 0,63; o primeiro foi só a comparação). Total: US$ 0,91.
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/areias/index.html?fase=viagem&lugar=vulcao` (ou `etiquetas`, `grao`).
 
-### Ficha do laboratório 2: a caixa que não abre (✋ espera o sim do humano; nada programado)
-Escrita em 2026-12-25 pela sessão dos laboratórios, sem a equipe de quatro papéis da [receita da obra](../receitas/VIAGEM-CLASSICO.md) §5. Página de anotações: artefato "A caixa que não abre: ficha do laboratório 2".
+### Ficha do laboratório 2: a caixa que não abre (aprovada em 2026-12-25; lapidada pela equipe; no rascunho para teste)
+O humano disse sim às quatro decisões (termina sem resposta; uma caixa vazia; meu tio insinua a Terra; até US$ 0,70 de API) e pediu: revisão da equipe, **experiência distinta do primeiro laboratório**, educativo e divertido. Designer, especialista em ensino e pesquisador de ciências propuseram, cada um por si, a mesma peça central: a **caixa gêmea**.
 
 #### A ideia em três linhas
-- **A criança faz**: inclina, sacode, escuta e pesa caixas fechadas para descobrir o que há dentro.
-- **Descobre**: dá para conhecer uma coisa por dentro sem abrir, juntando pistas. Uma pista só engana; duas ou três quase não deixam dúvida.
-- **O brinquedo é a física**: há um objeto de verdade solto dentro da caixa. Ele rola, escorrega, bate e pesa como bateria na vida real.
+- **A criança faz**: balança duas caixas ligadas, uma fechada e uma gêmea aberta, e põe na gêmea um suspeito para ver se as duas se comportam igual.
+- **Descobre**: um palpite se testa. Se as duas batem juntas, pode ser; se desencontram, não é. E dá para saber muito de uma coisa que ninguém viu.
+- **O brinquedo é a física**: há mesmo um objeto simulado dentro da caixa fechada; só não é desenhado.
 
-#### Os três tempos
-| Tempo | O que a criança faz | O que descobre |
-| :--- | :--- | :--- |
-| **1. Caixas abertas** (~1 min) | meu tio põe um objeto em cada caixa, ainda sem tampa: uma bola, uma chave, uma almofada. Ela inclina e vê e ouve cada um. Depois a tampa fecha, e ela repete | bola rola, chave escorrega e faz tlim, almofada quase nem se mexe |
-| **2. O tio esconde** (~2 min) | Axel tapa os olhos, meu tio esconde. São quatro caixas fechadas e seis desenhos na mesa. Ela investiga e arrasta um desenho até cada caixa; a tampa abre e mostra | nenhuma pista resolve sozinha: é preciso escolher a ferramenta certa |
-| **3. A caixa de Grauben** (~1 min e meio) | a de fita verde. Esta **não abre**. Ela usa tudo o que aprendeu, risca o que não pode ser e guarda um palpite | dá para saber muito sobre uma coisa que ninguém viu |
+#### Por que não é o laboratório 1
+- Lá: cinco viagens calmas, lupa, etiquetas arrastadas até potes. Aqui: uma mesa só, um brinquedo barulhento, rodadas curtas de suspense e uma fita que se puxa.
+- Sem lupa, sem parear tudo com tudo, sem botões de ferramenta: as três pistas saem do mesmo gesto, **balançar**.
 
-#### As três pistas
-- **Inclinar**: arrastar a caixa com o dedo (ou inclinar o tablet). O que rola sai logo; o que escorrega só sai quando a caixa está bem inclinada. E o tempo até bater conta o tamanho: coisa comprida bate logo de um lado e demora do outro.
-- **Escutar**: encostar um copo na caixa, como Axel encosta o ouvido. Metal faz tlim, madeira faz toc, pano faz puf. **Cada batida também vira um desenho na tampa** (pontudo, redondo ou fofo), para quem joga sem som ou não ouve.
-- **Pesar**: a balança de dois pratos da ilustração. Num prato, a caixa; no outro, **uma caixa igual, vazia**, e pedrinhas até equilibrar. Assim ela pesa só o que está dentro. É a conta deste laboratório.
+#### As pistas
+- **Movimento**: a bola sai logo; as chaves só escorregam com a caixa bem inclinada; a almofada fica parada. Rastro contínuo na caixa se rolou, tracinhos se escorregou.
+- **Batida**: cada choque soa e deixa um desenho: estrela pontuda (tlim, chaves), círculo (toc, madeira), círculo grande e escuro (TUM, metal), nuvem (puf, pano). Batida forte empurra a caixa.
+- **Peso**: as caixas ficam nos pratos de uma balança; o lado mais pesado desce.
+- Nenhuma pista existe só no som, e nenhuma fala existe só na voz.
 
-#### O que está escondido
-| Objeto | Inclinar | Escutar | Pedrinhas | Quem confunde |
+#### Os objetos
+| Objeto | Pedrinhas | Atrito | Movimento | Batida |
 | :--- | :--- | :--- | :--- | :--- |
-| Bola de madeira | rola | toc | 2 | a de metal: as duas rolam |
-| Bola de metal | rola | tlim | 6 | a de madeira |
-| Chave | escorrega | tlim | 2 | o livrinho: os dois escorregam |
-| Livrinho | escorrega | toc abafado | 4 | a chave |
-| Almofada | quase não se mexe | puf | 1 | a caixa vazia: as duas parecem mudas |
-| **Nada** | nada | nada | 0 | a almofada; só a balança separa |
+| Bola de madeira | 2 | rola | sai com 2 a 3 graus | toc |
+| Bola de metal | 6 | rola | **junto com a de madeira**: a massa não muda isso | TUM |
+| Molho de chaves | 2 | 0,29 | escorrega com 16 graus | tlim (metal em metal) |
+| Livrinho (só ao jogar de novo) | 4 | 0,47 | escorrega com 25 graus | tof |
+| Almofada, a maior de todas | 1 | 0,67 | parada; só anda sacudindo | puf |
+| Nada | 0 | | | |
+| **A de Grauben** | 1 | 0,36 | escorrega com 20 graus; anda pouco, porque é comprida | toc baixinho |
 
-- São quatro caixas por partida, sorteadas em pares que se confundem: jogar de novo é outro jogo.
-- A **almofada é a maior de todas e a mais leve**, e a bola de metal é pequena e pesada, de propósito: nessa idade, é comum achar que o maior pesa mais.
-
-#### A caixa de Grauben
-- O que há nela se comporta como o que a história revela no capítulo 7: **leve** (1 pedrinha), **comprido**, escorrega, não rola, faz um toc baixinho, e nada de tique-taque.
-- Ela risca da lista: pedra (pesada demais), relógio (tique-taque), bola (rola), chave (tlim). São as mesmas conclusões de Axel na primeira linha do capítulo 7.
-- O palpite: flauta, régua, pincel ou **"outra coisa"**, que ela conta em voz alta para quem está junto. O termômetro **não aparece** entre os desenhos.
-- O jogo não diz se ela acertou. Axel anota o palpite na lista dele, e a história abre a caixa.
-
-#### A ida e a volta
-- **Entrada**: o capítulo 6 termina com Axel de ouvido na tampa. O jogo começa ali: "Encoste o ouvido aqui comigo."
-- **Saída**: Axel conta o que já se sabe: "É leve, é comprido e não é relógio. O resto é palpite!" Meu tio olha para o chão e diz: "Conheço outra coisa que ninguém nunca abriu..."
-- Quem pular lê o capítulo 7 sem perder nada. O texto dos capítulos não muda.
+#### O roteiro (~4 a 5 min)
+1. **O brinquedo.** Caixa aberta com a bola de madeira. Depois de três batidas, a tampa cai: o gesto e o som continuam. A caixa de Grauben está à vista desde aqui.
+2. **Primeira caixa.** Axel tapa os olhos, meu tio esconde (as chaves). Axel põe a bola na gêmea, de propósito errada: "Ih, a minha fez diferente!" É assim que a gêmea se explica.
+3. **Segunda caixa, a que engana.** Dentro, a bola de madeira; suspeitos: bola de metal, chaves, bola de madeira. O peso tira a de metal, o movimento tira as chaves: só as duas pistas juntas resolvem. Ao soltar, as caixas pousam nos pratos, e a mais pesada desce.
+4. **Terceira caixa, a muda.** Suspeitos: a almofada e um cartão vazio, para o "nada" ser uma jogada visível. Está vazia: "Escondi tão bem que esqueci de pôr!"
+5. **A caixa de Grauben**, sem cordão. Um tique-taque: é o relógio no bolso do meu tio; ela o empurra para longe. Depois risca pedra (peso), almofada (movimento; pesa igual) e chaves (som). Por fim, régua, pente ou colher de pau: na segunda que combina, Axel se espanta, porque o teste não decide. Ela guarda um palpite, ou "outra coisa".
+6. **Despedida**: "É leve, é comprido e não é relógio. O resto é palpite!" Meu tio olha para o chão: "Conheço outra coisa que ninguém nunca abriu..."
+- **Outras caixas** muda os segredos (entra o livrinho). **"Agora você esconde"**: a criança escolhe o objeto e passa o tablet a alguém.
+- **O cordão** só aparece depois de balançar as duas caixas com um suspeito dentro: chutar não compensa.
 
 #### Quando ela erra
-- No tempo 2, a tampa abre e a surpresa aparece: "Enganou a gente! As duas rolam. O que é diferente?" A caixa fecha, e ela pode comparar de novo.
-- No tempo 3, não existe erro. Riscar algo que ainda pode ser traz uma pergunta: "Tem certeza? Pese de novo."
+- Puxar a fita com o suspeito errado não abre: meu tio segura a tampa, as duas caixas balançam sozinhas, e a diferença aparece. "As duas rolam. E o barulho, é igual?" No segundo engano, aquele suspeito sai da mesa.
 - "Axel, faz você!" resolve qualquer passo. Sem pontos, relógio ou vidas.
 
 #### O que não pode
 - Mostrar, desenhar ou dizer "termômetro"; falar de quente e frio; dizer como é a Terra por dentro.
-- Usar a piada do martelo: ela é do capítulo 7. Aqui, meu tio só pergunta "Já sabe? Já sabe?".
-- Mostrar Grauben: ela entra em cena no capítulo 7.
-- Animal dentro de caixa, nem na brincadeira.
+- Usar a piada do martelo, que é do capítulo 7; mostrar Grauben; bicho na caixa, nem movimento sozinho que pareça um.
 
-#### Ciência e idade
-- A caixa misteriosa é aula conhecida de como a ciência funciona; a de Berkeley compara com o interior da Terra, que ninguém viu ([Understanding Science](https://undsci.berkeley.edu/lessons/mystery_boxes.html), página aberta). Lá as crianças são de 3ª a 5ª série; por isso o tempo 1, com a tampa aberta, é nosso degrau para os de 5 e 6 anos.
-- Crianças pequenas pensam no peso pelo que sentem na mão e misturam tamanho com peso ([Smith, Carey e Wiser, 1985](https://www.harvardlds.org/wp-content/uploads/2018/05/Smith-On-differentiation-a-case-study-of-the-development-of-size-weight-and-density..pdf), só no resultado da busca).
-- **Simplificado**: as pedrinhas são todas iguais; a caixa não deforma; o som sai mais alto do que sairia.
-- Matemática: comparar massas (EF01MA15), contar pedrinhas, eliminar possibilidades.
+#### Ciência
+- A caixa gêmea é um modelo: criar, prever, testar, conferir. É a sequência das caixas misteriosas do [CERN](https://scoollab.web.cern.ch/mystery-boxes) e de [Berkeley](https://undsci.berkeley.edu/lessons/mystery_boxes.html), que nunca abrem (páginas abertas); Berkeley compara com o interior da Terra.
+- Crianças de 4 a 8 anos sacodem a caixa por mais tempo quando as opções se parecem mais ([Siegel e outros](https://pmc.ncbi.nlm.nih.gov/articles/PMC8203670)); aos 5 anos já sabem que o prato mais pesado desce ([estudo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5390043/)) (páginas abertas).
+- **Simplificado**: o objeto anda num trilho, para lá e para cá; os ângulos são mais afastados que na vida real, na mesma ordem; o som é mais alto; os atritos são estimativa do pesquisador. O prato desce pela massa, sem contar pedrinhas.
+- Matemática: comparar massas (EF01MA15), eliminar possibilidades.
 
-#### Arte, som e custo
-- Técnica do laboratório 1: caixas, objetos e balança em massinha 3D; sala e personagens pintados. O fundo do escritório e os gestos do tio já existem.
-- **A pintar**: Axel (de ouvido na caixa, falando, olhos tapados, animado) e meu tio escondendo algo atrás das costas: 5 imagens, ~US$ 0,14. **Um clipe do Omni**, Axel escutando e falando, 5 s: ~US$ 0,35. Com folga para refazer, até **US$ 0,70**, dentro do US$ 1.
-- **Sons reais (CC0)**: madeira, metal, chave, livro, pano, pedrinha no prato e tique-taque. Faltam todos; o humano escolhe entre candidatos.
+#### Arte e som
+- 5 pinturas (Axel ouvindo, falando, de olhos tapados e espantado; meu tio escondendo algo nas costas) e 1 clipe do Omni (Axel encosta o ouvido, escuta e fala). Sala, mesa e gestos do tio já existem.
+- Custou US$ 0,46 (pinturas US$ 0,11, clipe US$ 0,35). Régua, pente e colher pesam, soam e deslizam igual por decisão de jogo.
+- Sons do Freesound, todos com CC0 lido na página: 535286 (bola de metal, baixada de tom), 547414 (madeira), 432913 (chave), 46626 (livro), 154906 (tique-taque; o autor não autoriza treino de IA). O da almofada vem do laboratório 1. O humano ainda não ouviu.
 
-#### Riscos
-- **O som é metade do jogo**, e o tablet da criança pode estar mudo. O desenho das batidas precisa bastar sozinho: é a primeira coisa a testar.
-- Três ferramentas podem confundir aos 5 anos. Por isso entram uma de cada vez, e as pistas achadas ficam desenhadas ao lado da caixa.
-- Terminar sem resposta pode frustrar. O teste com a criança dirá se a vontade de virar a página vence.
-
-#### Para você decidir
-- **O jogo termina sem dizer o que há na caixa.** Recomendo que sim: quem abre é a história, no capítulo 7, e a vontade de saber leva a criança a virar a página.
-- **Uma das caixas do tio pode estar vazia.** Recomendo que sim: "nada" é a resposta mais divertida, e só a balança a descobre.
-- **No fim, meu tio insinua que a Terra também é uma caixa que não abre.** Recomendo que sim, só com o olhar para o chão e a frase, sem explicar.
-- **Fazer com até US$ 0,70 de API** (5 pinturas e 1 clipe). Só começo com o seu sim.
+#### O que a equipe mudou
+- Designer, ensino e ciências chegaram, separados, à caixa gêmea. Ciências: metal em papelão faz TUM, não tlim; flauta e pincel saíram dos palpites porque rolam. Ensino: o engano mostra a diferença em vez de entregar a resposta. Crítico: na versão anterior a balança resolvia tudo, chutar compensava e o cordão ensinava um gesto que a última caixa proibia.
+- **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo?
 
 ## 6. A noite autônoma: do texto ao rascunho ilustrado
 Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.
@@ -529,7 +514,7 @@ O humano abre outra sessão para planejar os laboratórios, enquanto esta segue 
 | **Pede antes de mexer** | nas páginas 🔬 e no que o texto planta para elas | no texto dos capítulos e em `assets/js/` (a receita da obra §5 pede o sim do humano) |
 
 - **O que o texto planta para os jogos e não pode sumir**: lupa, ímã e cinco potes (2); o grão igual ao do vulcão (3); a caixa de fita verde e o recado (6 e 7); a sombra que muda o dia todo (11) e a mais curta, ao meio-dia (12).
-- **Narrações** (outra sessão, desde 2026-12-25): as falas do laboratório 1 estão em `tools/laboratorios/areias/dados.js` (`FALAS`: quem fala, `tio` ou `axel`, e o texto) e hoje saem pela voz do aparelho, em `tools/laboratorios/nucleo/voz.js`. A sessão dos laboratórios não mexe nesses dois arquivos enquanto isso; se um texto precisar mudar, avisa antes. Depois de mudar qualquer coisa em `tools/laboratorios/`, rode `npm run build:laboratorios` e `partida.cjs`. As falas do laboratório 2 ainda não existem.
+- **Narrações** (outra sessão, desde 2026-12-25): as falas do laboratório 1 estão em `tools/laboratorios/areias/dados.js` (`FALAS`: quem fala, `tio` ou `axel`, e o texto) e hoje saem pela voz do aparelho, em `tools/laboratorios/nucleo/voz.js`. A sessão dos laboratórios não mexe nesses dois arquivos enquanto isso; se um texto precisar mudar, avisa antes. Depois de mudar qualquer coisa em `tools/laboratorios/`, rode `npm run build:laboratorios` e `partida.cjs`. As do laboratório 2 estão em `tools/laboratorios/caixa/dados.js`, no mesmo formato (há falas também dentro de `enganos`, `acertos` e `risca`); espere o teste do humano antes de gravar.
 - **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
 - **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.
 - **Fala de jogo pronta**: a sessão do texto grava as falas de `tools/laboratorios/<jogo>/dados.js`. Mudou uma fala depois da gravação? Avise aqui, para regravar só ela.
