@@ -37,7 +37,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/arquitetura/IDIOMAS-E-SITE.md` | §2.8, §2.10 a §2.12 e §3.4: idiomas, Issues, Google, contador, estante |
 | `docs/arquitetura/PEDAGOGIA-E-ARTE.md` | §3 e §4: linguagem, proteção, sílabas, ilustração |
 | `docs/arquitetura/TESTES-E-ENTREGA.md` | §5 e §6: teste no tablet, Git e publicação |
-| `docs/RECEITA-CLASSICO-VIVO.md` | receita geral: fases, paradas e crivos de qualquer obra; diário de lições no §8 |
+| `docs/RECEITA-CLASSICO-VIVO.md` | receita geral: fases, paradas e crivos de qualquer obra; página de anotações do humano no §7.4; diário de lições no §8 |
 | `docs/receitas/` | uma receita por obra: `DOM-QUIXOTE.md`, `ROBIN-HOOD.md`, `VIAGEM-CLASSICO.md` e, para a transposição pausada, `VIAGEM-AO-CENTRO-DA-TERRA.md` |
 | `docs/DIRETRIZES_ROBIN_HOOD.md`, `docs/DIRETRIZES_VOL2.md` | estilo e regras de *Robin Hood* e do segundo volume de *Dom Quixote* |
 | `docs/ALFABETIZACAO-RECOMENDACOES.md`, `docs/DESAFIOS.md` | atividades da criança que aprende a ler; segunda camada para quem já lê |

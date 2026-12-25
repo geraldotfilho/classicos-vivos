@@ -53,6 +53,7 @@ O trabalho pesado das obras roda no **Swarm do Antigravity** (`docs/EQUIPE-SWARM
 - **Nunca quebre o que está publicado**: obra ou versão nova nasce como **rascunho** (§2.5, §3.4).
 - Outros agentes trabalham **em paralelo**. Trabalhe numa branch e **entregue sempre na `main`**, por merge, ao fim de cada entrega, sem esperar o humano pedir (regra dele, 2026-11-12: é pelo site que ele lê). Antes, traga a `main` do remoto. Conflito sem solução que preserve o trabalho dos dois lados: **pergunte ao humano**.
 - **O repositório é público**: nada de senhas, chaves, tokens ou dados pessoais em arquivo, commit ou Issue.
+- **O que espera a leitura do humano** vai numa página em que ele anota ao lado de cada trecho, não num `.md` (decisão dele, 2026-12-25; receita geral §7.4).
 - **Entrega sem registro não está pronta** (§6).
 
 ## 1. O projeto em um minuto

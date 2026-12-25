@@ -11,7 +11,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: 
 | 3 Revisão humana 🛑 | ⬜ | | |
 
 ## 1. Escaleta
-É só o que acontece; o texto do livro vem depois. Para mudar algo, basta dizer o número: "no 5.3, troque a torre por…".
+É só o que acontece; o texto do livro vem depois. O humano anota no artefato **"Escaleta da Parte 1"** (receita geral §7.4); quem retomar lê as notas de lá antes de mexer aqui.
 
 ### Em meia página
 Axel mora com o tio, um professor de pedras que não sabe esperar. De um livro velho cai um papel em código. Axel descobre como ler e se cala: se o tio souber, vai querer ir. Mas a fome aperta, e ele conta: num vulcão da Islândia, uma sombra mostra o caminho até o centro da Terra.

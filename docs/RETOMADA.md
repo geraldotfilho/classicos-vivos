@@ -1,6 +1,6 @@
 # 🔁 Retomada: onde o trabalho está
 
-Atualizado em **2026-12-24**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
+Atualizado em **2026-12-25**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
 
 ## 1. O que está pronto
 
@@ -35,7 +35,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem o enredo aprov
 ## 3. O que espera o humano 🛑
 
 - **Ouvir** as páginas regravadas em 2026-12-23: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
-- **Ler a escaleta** da Parte 1 de *Viagem* ([caderno](cadernos/viagem-classico-parte-1.md) §1) e responder às duas decisões do começo dela: Axel avisa da sombra no 8? O papel cai com areia de vulcão?
+- **Anotar a escaleta** da Parte 1 de *Viagem* no artefato "Escaleta da Parte 1" (link no chat; cópia no [caderno](cadernos/viagem-classico-parte-1.md) §1), dizer "anotei" e responder às duas decisões: Axel avisa da sombra no 8? O papel cai com areia de vulcão?
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).
@@ -58,6 +58,8 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem o enredo aprov
 > Liste os pedidos de revisão do site. (Depois da lista: pode a 126, a 127 e a 128. [Autorizo a API paga até US$ X para isto.])
 
 > Conserte a narração cortada de Dom Quixote (BACKLOG A-12). Autorizo a API do Gemini até US$ X.
+
+> Anotei a escaleta da Parte 1 de Viagem ao Centro da Terra, o clássico. Leia as notas no artefato "Escaleta da Parte 1" e aplique no caderno.
 
 > A escaleta da Parte 1 de Viagem ao Centro da Terra, o clássico, está aprovada [com estas mudanças: …]. Escreva o texto em rascunho, seguindo docs/cadernos/viagem-classico-parte-1.md. Sem API paga. Pare para eu ler.
 

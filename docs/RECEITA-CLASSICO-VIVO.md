@@ -90,7 +90,7 @@ Cada parte tem um **caderno** (`docs/cadernos/<livro>-parte-N.md`, modelo no §7
 Registre no caderno, em poucas linhas, onde a parte anterior termina e as notas de estilo e continuidade que a parte nova precisa seguir. Na fase 3, o humano confere essa ponte.
 
 **1a. Escaleta** (uma linha por página): página → episódio → trecho do original → o que acontece → que fio planta ou colhe. Mais a lista do que fica de fora (ou do que foi acrescentado) e por quê. **A escaleta é só de enredo: não proponha atividades nela** (regra do humano, 2026-12-01). As atividades são desenhadas numa segunda etapa por um agente especialista em alfabetização (fase 2).
-✋ **Mostre a escaleta ao humano na própria sessão antes de escrever o texto.** Mudar a escaleta custa um minuto; mudar um texto pronto custa uma reescrita e, se já houver, tradução e narração de novo.
+✋ **Mostre a escaleta ao humano, numa página de anotações (§7.4), antes de escrever o texto.** Mudar a escaleta custa um minuto; mudar um texto pronto custa uma reescrita e, se já houver, tradução e narração de novo.
 
 **1b. Texto**, direto no arquivo do livro, em rascunho (§4), e a entrada no `acervo.js` passa a `situacao: 'rascunho'`. O motor funciona sem arte ("Ilustração a caminho" e emojis nas camadas), então o humano já pode ler no tablet.
 - **Capa**: obra + título da parte e um "Nesta parte da história…" de 3 parágrafos curtos, sem estragar surpresas.
@@ -110,7 +110,7 @@ Registre no caderno, em poucas linhas, onde a parte anterior termina e as notas 
 **Lista de arte**: cenas e camadas, referências e o que cada cena deve deixar livre para as camadas. Para a API, já escreva a lista `tools/arte/<livro>-parte-N.mjs` e rode `--seco` para saber o custo.
 
 ### 🛑 Fase 3: Revisão humana do texto e do plano
-O humano lê o rascunho **no tablet, sozinho (sem a criança)**, na voz do aparelho, com o plano da fase 2 ao lado (no caderno), conferindo ritmo, clareza e interações. O filho só entra na obra já ilustrada (fase 5). Roteiro de observação no §7.3. As notas vêm no prompt da sessão seguinte (ou no chat), e o agente as registra no caderno.
+O humano lê o rascunho **no tablet, sozinho (sem a criança)**, na voz do aparelho, com o plano da fase 2 ao lado (no caderno), conferindo ritmo, clareza e interações. O filho só entra na obra já ilustrada (fase 5). Roteiro de observação no §7.3. As notas vêm pela página de anotações (§7.4), no prompt da sessão seguinte ou no chat, e o agente as registra no caderno.
 - Depois dos ajustes, **a estrutura fica congelada**: número de páginas, ordem, numeração dos capítulos e nomes de arquivo. Mudar isso depois da arte gera renomeações em cadeia.
 
 ### Fase 4: Ilustrações e atividades
@@ -305,6 +305,27 @@ Pare na próxima parada 🛑 e me diga o que ler.
 - Na atividade: ela **quis** fazer? Entendeu **sem ajuda**? Ficou **frustrada**? Pediu para **repetir**?
 - A ligação com a parte anterior faz sentido? O estilo é o mesmo das partes já lidas? Algo se repetiu ou ficou incoerente? O fim dá vontade de ler a próxima?
 - Fase 5: as ilustrações **surpreendem**? Alguma imagem contradiz o texto?
+
+---
+
+### 7.4 Página de anotações: como o humano revisa (decisão do humano, 2026-12-25)
+**O que espera a leitura dele não é entregue como `.md`.** O Claude entrega um **artefato** em que ele anota ao lado de cada trecho. Vale para escaleta, texto em rascunho, plano de laboratório ou de arte e qualquer outra parada ✋ ou 🛑 de leitura. O caderno continua sendo o registro; a página é onde ele lê e responde.
+
+**A página tem**:
+- um campo de anotação em **cada** trecho que se possa mudar, e um por capítulo inteiro;
+- as decisões que esperam por ele no começo, com botões de resposta e a recomendação;
+- "Aprovo" por capítulo e uma anotação geral;
+- notas salvas sozinhas **no servidor do artefato** (capacidade `db`, coleção `notas`), nunca só no navegador: ele troca de aparelho sem perder nada;
+- letra grande e botões de 48 px, em celular, tablet e computador.
+
+**O caminho**:
+1. Escreva o conteúdo no caderno. Para escaleta, `python3 tools/anotacoes/gerar-escaleta.py <caderno> <saida.html>` monta a página; para outro material, parta do mesmo `tools/anotacoes/modelo-escaleta.html`.
+2. Crie o artefato **privado**, declare `db` e teste salvar e recarregar.
+3. Entregue o link no chat, com as decisões em uma linha cada. **O link não vai para o repositório**, que é público; para achar a página depois, procure pelo título entre os artefatos dele.
+4. Quando ele disser "anotei", leia **todas** as notas (`db_list` da coleção `notas`), diga o que entendeu, aplique no caderno e registre lá o que mudou.
+5. Versão nova da página: mantenha os identificadores dos trechos que continuam, para as notas não ficarem no lugar errado. **Nunca apague nota dele.**
+
+Agente sem artefatos (o Gemini no Antigravity, por exemplo) usa o melhor meio que tiver para ele anotar por trecho e avisa que faltou a página.
 
 ---
 

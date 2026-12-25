@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Página de anotações: o novo jeito de o humano revisar
+- Decisão do humano: em vez de um `.md`, ele recebe um artefato em que anota ao lado de cada trecho, e isso é padrão do projeto ([receita geral](RECEITA-CLASSICO-VIVO.md) §7.4; citado no `AGENTS.md` §0.4 e no `CLAUDE.md`).
+- A primeira é a da escaleta da Parte 1 de *Viagem*. O gerador e o modelo ficam em `tools/anotacoes/`.
+- Testado no Chromium com um banco de teste, em três tamanhos: salvar, recarregar no meio do salvamento e abrir em outro aparelho. Não conferido: o tablet de verdade e a gravação dentro do claude.ai. Nada mudou no site. Gasto na API: US$ 0,00.
+
 ## 2026-12-24 — Viagem ao Centro da Terra: a escaleta da Parte 1
 - Os 8 capítulos da Parte 1, só com o que acontece, no [caderno](cadernos/viagem-classico-parte-1.md) §1, por uma equipe de cinco agentes: Verne, dramaturga, proteção, ciência e um leitor de fora. Espera o sim do humano; o texto do livro não foi começado.
 - O bilhete está resolvido: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI. Lê-se de trás para a frente e pelo avesso, contra a luz.
