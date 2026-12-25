@@ -17,284 +17,4193 @@
       "id": "p0-s1",
       "pagina": 0,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Eu sou o Axel.",
+      "fala": "Eu sou o Axel.",
+      "hash": "f0e049d444"
+    },
+    {
+      "id": "p0-s2",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Moro com meu tio, que é professor de pedras.",
+      "fala": "Moro com meu tio, que é professor de pedras.",
+      "hash": "c883176083"
+    },
+    {
+      "id": "p0-s3",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Um dia, de um livro muito velho, caiu um PAPEL.",
+      "fala": "Um dia, de um livro muito velho, caiu um papel.",
+      "hash": "4bc5ec04e7"
+    },
+    {
+      "id": "p0-s4",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Tinha letras embaralhadas e uma pitada de areia preta.",
+      "fala": "Tinha letras embaralhadas e uma pitada de areia preta.",
+      "hash": "b5f20f91ce"
+    },
+    {
+      "id": "p0-s5",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Eu devia ter varrido tudo e ido dormir.",
+      "fala": "Eu devia ter varrido tudo e ido dormir.",
+      "hash": "c543ce135f"
+    },
+    {
+      "id": "p0-s6",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Não fui.",
+      "fala": "Não fui.",
+      "hash": "448be2af5e"
+    },
+    {
+      "id": "p0-s7",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "E apareceu uma pergunta que não me largava.",
+      "fala": "E apareceu uma pergunta que não me largava.",
+      "hash": "de8a6feeaa"
+    },
+    {
+      "id": "p0-s8",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Lá embaixo, no meio da TERRA, é quente ou fresco?",
+      "fala": "Lá embaixo, no meio da terra, é quente ou fresco?",
+      "hash": "7849d81b71"
+    },
+    {
+      "id": "p0-s9",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "O tio achava uma coisa, e eu achava outra.",
+      "fala": "O tio achava uma coisa, e eu achava outra.",
+      "hash": "ade9e20de7"
+    },
+    {
+      "id": "p0-s10",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Quer vir com a gente?",
+      "fala": "Quer vir com a gente?",
+      "hash": "41be214c49"
+    },
+    {
+      "id": "p0-s11",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Pode vir de pijama.",
+      "fala": "Pode vir de pijama.",
+      "hash": "e35336b7e0"
+    },
+    {
+      "id": "p0-s12",
+      "pagina": 0,
+      "paragrafo": 1,
+      "texto": "Eu já fui.",
+      "fala": "Eu já fui.",
+      "hash": "62dcc975d7"
     },
     {
       "id": "p1-s0",
       "pagina": 1,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 1. O tio que tinha pressa. Em rascunho",
-      "fala": "Capítulo 1. O tio que tinha pressa. Em rascunho",
-      "hash": "c3b8c46445"
+      "texto": "Capítulo 1. O tio que tinha pressa. Só faltava o domingo",
+      "fala": "Capítulo 1. O tio que tinha pressa. Só faltava o domingo",
+      "hash": "2b4a2c8bd8"
     },
     {
       "id": "p1-s1",
       "pagina": 1,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Eu já andei de trem de PIJAMA.",
+      "fala": "Eu já andei de trem de pijama.",
+      "hash": "eba672412a"
+    },
+    {
+      "id": "p1-s2",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "A culpa foi de um livro.",
+      "fala": "A culpa foi de um livro.",
+      "hash": "9f7a6603bf"
+    },
+    {
+      "id": "p1-s3",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Ele falava de uma pedra azul, num lugar bem longe.",
+      "fala": "Ele falava de uma pedra azul, num lugar bem longe.",
+      "hash": "66b5934957"
+    },
+    {
+      "id": "p1-s4",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Você lê, acha bonito e vai dormir.",
+      "fala": "Você lê, acha bonito e vai dormir.",
+      "hash": "ed835614a5"
+    },
+    {
+      "id": "p1-s5",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Meu tio lê e já vai.",
+      "fala": "Meu tio lê e já vai.",
+      "hash": "2f8659f1af"
+    },
+    {
+      "id": "p1-s6",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Fomos na mesma noite.",
+      "fala": "Fomos na mesma noite.",
+      "hash": "c9d453cb4a"
+    },
+    {
+      "id": "p1-s7",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "No trem, uma senhora perguntou se eu ia para a cama.",
+      "fala": "No trem, uma senhora perguntou se eu ia para a cama.",
+      "hash": "be7474940c"
+    },
+    {
+      "id": "p1-s8",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Bem que eu queria.",
+      "fala": "Bem que eu queria.",
+      "hash": "acd24930cf"
+    },
+    {
+      "id": "p1-s9",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Não conheci meu pai nem minha mãe.",
+      "fala": "Não conheci meu pai nem minha mãe.",
+      "hash": "d35a0a08eb"
+    },
+    {
+      "id": "p1-s10",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Quem me criou foi o tio, e nossa família somos nós dois.",
+      "fala": "Quem me criou foi o tio, e nossa família somos nós dois.",
+      "hash": "4018c436a4"
+    },
+    {
+      "id": "p1-s11",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Ele é professor de pedras e puxa as plantas pelas folhas, para crescerem logo.",
+      "fala": "Ele é professor de pedras e puxa as plantas pelas folhas, para crescerem logo.",
+      "hash": "d407361f60"
+    },
+    {
+      "id": "p1-s12",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Eu gosto da minha cama e de saber o que vem amanhã.",
+      "fala": "Eu gosto da minha cama e de saber o que vem amanhã.",
+      "hash": "127508c30d"
+    },
+    {
+      "id": "p1-s13",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Tenho medo de altura.",
+      "fala": "Tenho medo de altura.",
+      "hash": "b701c04f4f"
+    },
+    {
+      "id": "p1-s14",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "De escuro também, pode contar para todo mundo.",
+      "fala": "De escuro também, pode contar para todo mundo.",
+      "hash": "f625c1fcc3"
+    },
+    {
+      "id": "p1-s15",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Toda noite, a luz do corredor fica acesa.",
+      "fala": "Toda noite, a luz do corredor fica acesa.",
+      "hash": "5f0aa8a731"
+    },
+    {
+      "id": "p1-s16",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "— Esqueci de novo — diz o tio, no café.",
+      "fala": "Esqueci de novo, diz o tio, no café.",
+      "hash": "f862653d5a"
+    },
+    {
+      "id": "p1-s17",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "Eu empurro o pão para perto dele.",
+      "fala": "Eu empurro o pão para perto dele.",
+      "hash": "5979ee190c"
+    },
+    {
+      "id": "p1-s18",
+      "pagina": 1,
+      "paragrafo": 1,
+      "texto": "De comer ele esquece mesmo.",
+      "fala": "De comer ele esquece mesmo.",
+      "hash": "b8cc2f31d2"
+    },
+    {
+      "id": "p1-s19",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Um dia, resolvi ter uma semana inteira sem surpresa.",
+      "fala": "Um dia, resolvi ter uma semana inteira sem surpresa.",
+      "hash": "19bb5edd80"
+    },
+    {
+      "id": "p1-s20",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Segunda, nada.",
+      "fala": "Segunda, nada.",
+      "hash": "7bc5f3ae72"
+    },
+    {
+      "id": "p1-s21",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Terça, nada.",
+      "fala": "Terça, nada.",
+      "hash": "ae6bc7fe61"
+    },
+    {
+      "id": "p1-s22",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Só faltava o domingo.",
+      "fala": "Só faltava o domingo.",
+      "hash": "23a209f9c9"
+    },
+    {
+      "id": "p1-s23",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "Eu punha as PEDRAS em ordem, cada uma com seu nome, quando a porta bateu.",
+      "fala": "Eu punha as pedras em ordem, cada uma com seu nome, quando a porta bateu.",
+      "hash": "927563fe90"
+    },
+    {
+      "id": "p1-s24",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "— Axel, venha!",
+      "fala": "Axel, venha!",
+      "hash": "d156edca17"
+    },
+    {
+      "id": "p1-s25",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "— Eu nem tinha levantado.",
+      "fala": "Eu nem tinha levantado.",
+      "hash": "ceea6d6862"
+    },
+    {
+      "id": "p1-s26",
+      "pagina": 1,
+      "paragrafo": 2,
+      "texto": "— Por que ainda não veio?",
+      "fala": "Por que ainda não veio?",
+      "hash": "a31ea29c18"
+    },
+    {
+      "id": "p1-s27",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "O tio vinha abraçado com um livro velho da Islândia, uma ilha lá no alto do mapa.",
+      "fala": "O tio vinha abraçado com um livro velho da Islândia, uma ilha lá no alto do mapa.",
+      "hash": "d4f9bba59c"
+    },
+    {
+      "id": "p1-s28",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Foi escrito à mão, antes de nascer o avô do avô do meu avô.",
+      "fala": "Foi escrito à mão, antes de nascer o avô do avô do meu avô.",
+      "hash": "6168cd7a28"
+    },
+    {
+      "id": "p1-s29",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Olhei o livro.",
+      "fala": "Olhei o livro.",
+      "hash": "4a713bee1b"
+    },
+    {
+      "id": "p1-s30",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "Olhei o tio, ainda de chapéu.",
+      "fala": "Olhei o tio, ainda de chapéu.",
+      "hash": "554ae24e7b"
+    },
+    {
+      "id": "p1-s31",
+      "pagina": 1,
+      "paragrafo": 3,
+      "texto": "E fui ver onde estava minha CALÇA.",
+      "fala": "E fui ver onde estava minha calça.",
+      "hash": "d17f26c600"
     },
     {
       "id": "p2-s0",
       "pagina": 2,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 2. O papel que caiu do livro. Em rascunho",
-      "fala": "Capítulo 2. O papel que caiu do livro. Em rascunho",
-      "hash": "6aebbcd255"
+      "texto": "Capítulo 2. O papel que caiu do livro. A partir de agora!",
+      "fala": "Capítulo 2. O papel que caiu do livro. A partir de agora!",
+      "hash": "e5b8a8b412"
     },
     {
       "id": "p2-s1",
       "pagina": 2,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Achei a calça e deixei na cadeira, por garantia.",
+      "fala": "Achei a calça e deixei na cadeira, por garantia.",
+      "hash": "1cbe0f2a35"
+    },
+    {
+      "id": "p2-s2",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Mas podia ser só um livro.",
+      "fala": "Mas podia ser só um livro.",
+      "hash": "1a8d3a915b"
+    },
+    {
+      "id": "p2-s3",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "O tio virava as folhas tão depressa que fazia vento.",
+      "fala": "O tio virava as folhas tão depressa que fazia vento.",
+      "hash": "826d668bf8"
+    },
+    {
+      "id": "p2-s4",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "O livro chacoalhou, e lá de dentro caiu um PAPEL, com uma pitada de areia preta.",
+      "fala": "O livro chacoalhou, e lá de dentro caiu um papel, com uma pitada de areia preta.",
+      "hash": "b1a669eae0"
+    },
+    {
+      "id": "p2-s5",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Nele havia letras embaralhadas e um desenho: uma montanha de bico fino, com uma mancha comprida do lado, um sol e a palavra JUNHO.",
+      "fala": "Nele havia letras embaralhadas e um desenho: uma montanha de bico fino, com uma mancha comprida do lado, um sol e a palavra JUNHO.",
+      "hash": "18196fdd29"
+    },
+    {
+      "id": "p2-s6",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "— O que quer dizer? — perguntei.",
+      "fala": "O que quer dizer? perguntei.",
+      "hash": "4d12f3ef97"
+    },
+    {
+      "id": "p2-s7",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "O tio virou o papel de cabeça para baixo.",
+      "fala": "O tio virou o papel de cabeça para baixo.",
+      "hash": "004394c4ad"
+    },
+    {
+      "id": "p2-s8",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Também não ajudou.",
+      "fala": "Também não ajudou.",
+      "hash": "831201fce7"
+    },
+    {
+      "id": "p2-s9",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "De quem seria?",
+      "fala": "De quem seria?",
+      "hash": "77fe634c78"
+    },
+    {
+      "id": "p2-s10",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Fui à estante.",
+      "fala": "Fui à estante.",
+      "hash": "c052b7860a"
+    },
+    {
+      "id": "p2-s11",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "É lá que moram a LUPA, o ímã e os potes de areia, cada um com sua etiqueta: praia, rio, deserto, vulcão.",
+      "fala": "É lá que moram a lupa, o ímã e os potes de areia, cada um com sua etiqueta: praia, rio, deserto, vulcão.",
+      "hash": "814e14bef1"
+    },
+    {
+      "id": "p2-s12",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Passei a lupa num risquinho da capa, menor que uma formiga.",
+      "fala": "Passei a lupa num risquinho da capa, menor que uma formiga.",
+      "hash": "3010c24236"
+    },
+    {
+      "id": "p2-s13",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Ele cresceu e virou letras.",
+      "fala": "Ele cresceu e virou letras.",
+      "hash": "dc9fc39be4"
+    },
+    {
+      "id": "p2-s14",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "Demorei para ler, porque o nome dá nó na língua: Arne Saknussemm.",
+      "fala": "Demorei para ler, porque o nome dá nó na língua: Arne Saknussemm.",
+      "hash": "8818650e19"
+    },
+    {
+      "id": "p2-s15",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "— Um viajante! — gritou o tio.",
+      "fala": "Um viajante! gritou o tio.",
+      "hash": "137311c8ea"
+    },
+    {
+      "id": "p2-s16",
+      "pagina": 2,
+      "paragrafo": 1,
+      "texto": "— De muito, muito tempo atrás!",
+      "fala": "De muito, muito tempo atrás!",
+      "hash": "0c2d7e7021"
+    },
+    {
+      "id": "p2-s17",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Ele mordeu um pão e apontou para as letras.",
+      "fala": "Ele mordeu um pão e apontou para as letras.",
+      "hash": "dd100823e9"
+    },
+    {
+      "id": "p2-s18",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "— Quem escreve em código tem um segredo!",
+      "fala": "Quem escreve em código tem um segredo!",
+      "hash": "ea77ec419c"
+    },
+    {
+      "id": "p2-s19",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Não como e não durmo até ler isto! — disse, de boca cheia.",
+      "fala": "Não como e não durmo até ler isto! disse, de boca cheia.",
+      "hash": "aa610c1268"
+    },
+    {
+      "id": "p2-s20",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Aí se lembrou do pão.",
+      "fala": "Aí se lembrou do pão.",
+      "hash": "926ccac28f"
+    },
+    {
+      "id": "p2-s21",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "Engoliu depressa.",
+      "fala": "Engoliu depressa.",
+      "hash": "89e2d8437c"
+    },
+    {
+      "id": "p2-s22",
+      "pagina": 2,
+      "paragrafo": 2,
+      "texto": "— A partir de agora!",
+      "fala": "A partir de agora!",
+      "hash": "c80d59441e"
+    },
+    {
+      "id": "p2-s23",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Eu conheço meu tio: era promessa de verdade.",
+      "fala": "Eu conheço meu tio: era promessa de verdade.",
+      "hash": "7e033ec789"
+    },
+    {
+      "id": "p2-s24",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "O almoço dele foi esfriando na mesa.",
+      "fala": "O almoço dele foi esfriando na mesa.",
+      "hash": "feac49005e"
+    },
+    {
+      "id": "p2-s25",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Abaixei para juntar a AREIA do chão, e um grão ficou grudado no meu dedo.",
+      "fala": "Abaixei para juntar a areia do chão, e um grão ficou grudado no meu dedo.",
+      "hash": "2e3c3eff9b"
+    },
+    {
+      "id": "p2-s26",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Cheguei perto da janela.",
+      "fala": "Cheguei perto da janela.",
+      "hash": "7ed95365a4"
+    },
+    {
+      "id": "p2-s27",
+      "pagina": 2,
+      "paragrafo": 3,
+      "texto": "Ele era preto e brilhava.",
+      "fala": "Ele era preto e brilhava.",
+      "hash": "d0b820e132"
     },
     {
       "id": "p3-s0",
       "pagina": 3,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Laboratório 1. A mesa das areias. Em rascunho",
-      "fala": "Laboratório 1. A mesa das areias. Em rascunho",
-      "hash": "f45d5e5762"
+      "texto": "Laboratório 1. A mesa das areias. Um grão no dedo",
+      "fala": "Laboratório 1. A mesa das areias. Um grão no dedo",
+      "hash": "5e05110e47"
     },
     {
       "id": "p3-s1",
       "pagina": 3,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Segura a lupa para mim?",
+      "fala": "Segura a lupa para mim?",
+      "hash": "d270a7c63f"
+    },
+    {
+      "id": "p3-s2",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Os potes de areia já estão na mesa.",
+      "fala": "Os potes de areia já estão na mesa.",
+      "hash": "7ca6a8ee7c"
+    },
+    {
+      "id": "p3-s3",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Você olha bem de perto, e eu passo o ímã.",
+      "fala": "Você olha bem de perto, e eu passo o ímã.",
+      "hash": "32a3138c59"
+    },
+    {
+      "id": "p3-s4",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Com qual areia este grão se parece?",
+      "fala": "Com qual areia este grão se parece?",
+      "hash": "b348158622"
+    },
+    {
+      "id": "p3-s5",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "E você, em quais areias já pisou?",
+      "fala": "E você, em quais areias já pisou?",
+      "hash": "4f54618bd4"
+    },
+    {
+      "id": "p3-s6",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Conte para quem está lendo com você.",
+      "fala": "Conte para quem está lendo com você.",
+      "hash": "042934c859"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Eram claras ou escuras?",
+      "fala": "Eram claras ou escuras?",
+      "hash": "a65da22da5"
+    },
+    {
+      "id": "p3-s8",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Fininhas ou grossas?",
+      "fala": "Fininhas ou grossas?",
+      "hash": "15c5cf0e85"
+    },
+    {
+      "id": "p3-s9",
+      "pagina": 3,
+      "paragrafo": 1,
+      "texto": "Alguma queimava o pé?",
+      "fala": "Alguma queimava o pé?",
+      "hash": "1325cee0f2"
     },
     {
       "id": "p4-s0",
       "pagina": 4,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 3. De trás para a frente. Em rascunho",
-      "fala": "Capítulo 3. De trás para a frente. Em rascunho",
-      "hash": "4b576f4eb6"
+      "texto": "Capítulo 3. De trás para a frente. Arretado!",
+      "fala": "Capítulo 3. De trás para a frente. Arretado!",
+      "hash": "a7bfe62bbc"
     },
     {
       "id": "p4-s1",
       "pagina": 4,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "O grão era igual à areia de vulcão do nosso pote.",
+      "fala": "O grão era igual à areia de vulcão do nosso pote.",
+      "hash": "e3406a4043"
+    },
+    {
+      "id": "p4-s2",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "— De vulcão!",
+      "fala": "De vulcão!",
+      "hash": "05400595a2"
+    },
+    {
+      "id": "p4-s3",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "— O tio deu três voltas na mesa, e o almoço lá, esperando.",
+      "fala": "O tio deu três voltas na mesa, e o almoço lá, esperando.",
+      "hash": "cd0249a40b"
+    },
+    {
+      "id": "p4-s4",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Se eu provasse que o papel não dizia nada, ele vinha comer.",
+      "fala": "Se eu provasse que o papel não dizia nada, ele vinha comer.",
+      "hash": "180cbbd019"
+    },
+    {
+      "id": "p4-s5",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Então copiei as letras, bem grandes, numa FOLHA fina.",
+      "fala": "Então copiei as letras, bem grandes, numa folha fina.",
+      "hash": "1313f8bdd7"
+    },
+    {
+      "id": "p4-s6",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "O tio emendou uma linha na outra, com o dedo.",
+      "fala": "O tio emendou uma linha na outra, com o dedo.",
+      "hash": "325f684548"
+    },
+    {
+      "id": "p4-s7",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "— Arretado!",
+      "fala": "Arretado!",
+      "hash": "db0d6372b8"
+    },
+    {
+      "id": "p4-s8",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Quer dizer muito bom!",
+      "fala": "Quer dizer muito bom!",
+      "hash": "407706893e"
+    },
+    {
+      "id": "p4-s9",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Decifrei!",
+      "fala": "Decifrei!",
+      "hash": "a17affef27"
+    },
+    {
+      "id": "p4-s10",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "— E me tirou para dançar.",
+      "fala": "E me tirou para dançar.",
+      "hash": "088474009a"
+    },
+    {
+      "id": "p4-s11",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Mas a palavra estava ali por acaso.",
+      "fala": "Mas a palavra estava ali por acaso.",
+      "hash": "20472a6dff"
+    },
+    {
+      "id": "p4-s12",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Logo depois vinha RTNECO.",
+      "fala": "Logo depois vinha RTNECO.",
+      "hash": "6780129350"
+    },
+    {
+      "id": "p4-s13",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "O tio tentou dizer.",
+      "fala": "O tio tentou dizer.",
+      "hash": "7369a82318"
+    },
+    {
+      "id": "p4-s14",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Tente você também.",
+      "fala": "Tente você também.",
+      "hash": "255676208c"
+    },
+    {
+      "id": "p4-s15",
+      "pagina": 4,
+      "paragrafo": 1,
+      "texto": "Ele ficou vermelho, disse que precisava pensar e saiu para a rua feito bala de canhão.",
+      "fala": "Ele ficou vermelho, disse que precisava pensar e saiu para a rua feito bala de canhão.",
+      "hash": "e4fc409f2b"
+    },
+    {
+      "id": "p4-s16",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Fiquei só com a folha.",
+      "fala": "Fiquei só com a folha.",
+      "hash": "5a96af1095"
+    },
+    {
+      "id": "p4-s17",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Fazia calor.",
+      "fala": "Fazia calor.",
+      "hash": "d77e2f4af5"
+    },
+    {
+      "id": "p4-s18",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Encostei na JANELA e comecei a me abanar com ela.",
+      "fala": "Encostei na janela e comecei a me abanar com ela.",
+      "hash": "a68bf2f747"
+    },
+    {
+      "id": "p4-s19",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Numa dessas, o sol bateu por trás do papel, e eu vi as letras pelo avesso.",
+      "fala": "Numa dessas, o sol bateu por trás do papel, e eu vi as letras pelo avesso.",
+      "hash": "309dae5667"
+    },
+    {
+      "id": "p4-s20",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Estavam viradas, como no ESPELHO.",
+      "fala": "Estavam viradas, como no espelho.",
+      "hash": "45090a47e9"
+    },
+    {
+      "id": "p4-s21",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Mas agora formavam palavras!",
+      "fala": "Mas agora formavam palavras!",
+      "hash": "c1e2c041c6"
+    },
+    {
+      "id": "p4-s22",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Uma delas era SOMBRA.",
+      "fala": "Uma delas era SOMBRA.",
+      "hash": "6bd096bc76"
+    },
+    {
+      "id": "p4-s23",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Virei a folha para o lado certo: ARBMOS.",
+      "fala": "Virei a folha para o lado certo: ARBMOS.",
+      "hash": "4eff44ec31"
+    },
+    {
+      "id": "p4-s24",
+      "pagina": 4,
+      "paragrafo": 2,
+      "texto": "Era só ler do fim para o começo.",
+      "fala": "Era só ler do fim para o começo.",
+      "hash": "c15970b3da"
+    },
+    {
+      "id": "p4-s25",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Pus o dedo na última letra e fui voltando, uma por uma.",
+      "fala": "Pus o dedo na última letra e fui voltando, uma por uma.",
+      "hash": "743127e5b6"
+    },
+    {
+      "id": "p4-s26",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Quando cheguei à primeira, tinha lido a frase inteira.",
+      "fala": "Quando cheguei à primeira, tinha lido a frase inteira.",
+      "hash": "6457e16740"
+    },
+    {
+      "id": "p4-s27",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Entendi tudo e parei de me abanar.",
+      "fala": "Entendi tudo e parei de me abanar.",
+      "hash": "fc57e255ae"
+    },
+    {
+      "id": "p4-s28",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "O calor tinha passado todo.",
+      "fala": "O calor tinha passado todo.",
+      "hash": "627aadeee7"
+    },
+    {
+      "id": "p4-s29",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Se o tio lesse aquilo, ele ia.",
+      "fala": "Se o tio lesse aquilo, ele ia.",
+      "hash": "c11a3f39a6"
+    },
+    {
+      "id": "p4-s30",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Ele sempre vai.",
+      "fala": "Ele sempre vai.",
+      "hash": "43c104033c"
+    },
+    {
+      "id": "p4-s31",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "E eu ia junto, de pijama!",
+      "fala": "E eu ia junto, de pijama!",
+      "hash": "c0b7963979"
+    },
+    {
+      "id": "p4-s32",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "Nisso, o tio entrou.",
+      "fala": "Nisso, o tio entrou.",
+      "hash": "bd1caf5d25"
+    },
+    {
+      "id": "p4-s33",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "— Achou alguma coisa?",
+      "fala": "Achou alguma coisa?",
+      "hash": "787c5074c0"
+    },
+    {
+      "id": "p4-s34",
+      "pagina": 4,
+      "paragrafo": 3,
+      "texto": "— Eu sorri, com a folha escondida nas costas.",
+      "fala": "Eu sorri, com a folha escondida nas costas.",
+      "hash": "1310565ed1"
     },
     {
       "id": "p5-s0",
       "pagina": 5,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 4. A chave. Em rascunho",
-      "fala": "Capítulo 4. A chave. Em rascunho",
-      "hash": "43b6d9ec75"
+      "texto": "Capítulo 4. A chave. Pão com tinta",
+      "fala": "Capítulo 4. A chave. Pão com tinta",
+      "hash": "335879c713"
     },
     {
       "id": "p5-s1",
       "pagina": 5,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "— Que ninguém me atrapalhe!",
+      "fala": "Que ninguém me atrapalhe!",
+      "hash": "983c55f45c"
+    },
+    {
+      "id": "p5-s2",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "— O tio trancou a porta, pôs a CHAVE no bolso e esqueceu dela.",
+      "fala": "O tio trancou a porta, pôs a chave no bolso e esqueceu dela.",
+      "hash": "4ae1ac6a89"
+    },
+    {
+      "id": "p5-s3",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "No jantar, deixei ao lado dele o último pão da casa.",
+      "fala": "No jantar, deixei ao lado dele o último pão da casa.",
+      "hash": "0121007a09"
+    },
+    {
+      "id": "p5-s4",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Ele molhou o pão no tinteiro e tentou escrever.",
+      "fala": "Ele molhou o pão no tinteiro e tentou escrever.",
+      "hash": "7690610e4a"
+    },
+    {
+      "id": "p5-s5",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Lá se foi o pão.",
+      "fala": "Lá se foi o pão.",
+      "hash": "d8f4c96233"
+    },
+    {
+      "id": "p5-s6",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "A luz do corredor ficou apagada.",
+      "fala": "A luz do corredor ficou apagada.",
+      "hash": "207d8d8d5b"
+    },
+    {
+      "id": "p5-s7",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Dessa vez, o tio esqueceu de verdade.",
+      "fala": "Dessa vez, o tio esqueceu de verdade.",
+      "hash": "2858f8d3f3"
+    },
+    {
+      "id": "p5-s8",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Dormi na cadeira, perto dele.",
+      "fala": "Dormi na cadeira, perto dele.",
+      "hash": "c6a7885c42"
+    },
+    {
+      "id": "p5-s9",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "De manhã, a porta continuava trancada.",
+      "fala": "De manhã, a porta continuava trancada.",
+      "hash": "3528a87859"
+    },
+    {
+      "id": "p5-s10",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Sem chave, sem café.",
+      "fala": "Sem chave, sem café.",
+      "hash": "524ee86b47"
+    },
+    {
+      "id": "p5-s11",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "O tio ainda riscava letras, com o nariz quase na mesa.",
+      "fala": "O tio ainda riscava letras, com o nariz quase na mesa.",
+      "hash": "60503a1bc8"
+    },
+    {
+      "id": "p5-s12",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Se eu ficasse calado, ninguém viajava.",
+      "fala": "Se eu ficasse calado, ninguém viajava.",
+      "hash": "3cf3b2f354"
+    },
+    {
+      "id": "p5-s13",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Mas ele não comia nem dormia.",
+      "fala": "Mas ele não comia nem dormia.",
+      "hash": "5a8dd8f33f"
+    },
+    {
+      "id": "p5-s14",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— Tio, a chave!",
+      "fala": "Tio, a chave!",
+      "hash": "842dc0f39d"
+    },
+    {
+      "id": "p5-s15",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— A da porta?",
+      "fala": "A da porta?",
+      "hash": "6997a9fc1d"
+    },
+    {
+      "id": "p5-s16",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— Pensei em dizer que sim.",
+      "fala": "Pensei em dizer que sim.",
+      "hash": "b7e4d09f94"
+    },
+    {
+      "id": "p5-s17",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "Mas código também tem chave: o jeito de ler.",
+      "fala": "Mas código também tem chave: o jeito de ler.",
+      "hash": "db0d0dbd8f"
+    },
+    {
+      "id": "p5-s18",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— Não.",
+      "fala": "Não.",
+      "hash": "f6f13c37e0"
+    },
+    {
+      "id": "p5-s19",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "A do bilhete!",
+      "fala": "A do bilhete!",
+      "hash": "2d7d1af198"
+    },
+    {
+      "id": "p5-s20",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "— Encostei a folha na janela, e lemos juntos: SIGA A SOMBRA ATÉ O CENTRO DA TERRA.",
+      "fala": "Encostei a folha na janela, e lemos juntos: SIGA A SOMBRA ATÉ O CENTRO DA TERRA.",
+      "hash": "503bb05a56"
+    },
+    {
+      "id": "p5-s21",
+      "pagina": 5,
+      "paragrafo": 1,
+      "texto": "EU FUI.",
+      "fala": "EU FUI.",
+      "hash": "2efb5512ed"
+    },
+    {
+      "id": "p5-s22",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— Ele foi! — disse o tio, baixinho.",
+      "fala": "Ele foi! disse o tio, baixinho.",
+      "hash": "e8d61fdbac"
+    },
+    {
+      "id": "p5-s23",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Olhou o desenho.",
+      "fala": "Olhou o desenho.",
+      "hash": "bf17672567"
+    },
+    {
+      "id": "p5-s24",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— Este bico...",
+      "fala": "Este bico...",
+      "hash": "a2771d488b"
+    },
+    {
+      "id": "p5-s25",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "É o Sneffels, um VULCÃO da Islândia!",
+      "fala": "É o Sneffels, um vulcão da Islândia!",
+      "hash": "bb7effcfab"
+    },
+    {
+      "id": "p5-s26",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— Pôs o dedo no bico e foi descendo pela SOMBRA, até a ponta.",
+      "fala": "Pôs o dedo no bico e foi descendo pela sombra, até a ponta.",
+      "hash": "8e20ccefe1"
+    },
+    {
+      "id": "p5-s27",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— Onde ela encostar, é ali que se entra!",
+      "fala": "Onde ela encostar, é ali que se entra!",
+      "hash": "e5db0209d9"
+    },
+    {
+      "id": "p5-s28",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— O dedo pulou para JUNHO.",
+      "fala": "O dedo pulou para JUNHO.",
+      "hash": "75a6491812"
+    },
+    {
+      "id": "p5-s29",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "— A sombra estica e encolhe com a época do ano.",
+      "fala": "A sombra estica e encolhe com a época do ano.",
+      "hash": "04aed7c83a"
+    },
+    {
+      "id": "p5-s30",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "Só chega ao lugar certo perto de junho.",
+      "fala": "Só chega ao lugar certo perto de junho.",
+      "hash": "a0617a7436"
+    },
+    {
+      "id": "p5-s31",
+      "pagina": 5,
+      "paragrafo": 2,
+      "texto": "E maio está acabando!",
+      "fala": "E maio está acabando!",
+      "hash": "43516f628f"
+    },
+    {
+      "id": "p5-s32",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Duas barrigas roncaram juntas.",
+      "fala": "Duas barrigas roncaram juntas.",
+      "hash": "c31fdf7b61"
+    },
+    {
+      "id": "p5-s33",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "— Você não comeu?",
+      "fala": "Você não comeu?",
+      "hash": "1f161315ad"
+    },
+    {
+      "id": "p5-s34",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Que cabeça a minha!",
+      "fala": "Que cabeça a minha!",
+      "hash": "9457efcbe4"
+    },
+    {
+      "id": "p5-s35",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Desculpe.",
+      "fala": "Desculpe.",
+      "hash": "323a8e3287"
+    },
+    {
+      "id": "p5-s36",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "— Correu para a rua e voltou com pão, sopa e uma corda.",
+      "fala": "Correu para a rua e voltou com pão, sopa e uma corda.",
+      "hash": "1cc97439fe"
+    },
+    {
+      "id": "p5-s37",
+      "pagina": 5,
+      "paragrafo": 3,
+      "texto": "Comprida demais para amarrar pão.",
+      "fala": "Comprida demais para amarrar pão.",
+      "hash": "c0b4d9ff3b"
     },
     {
       "id": "p6-s0",
       "pagina": 6,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 5. A Terra é uma sopa. Em rascunho",
-      "fala": "Capítulo 5. A Terra é uma sopa. Em rascunho",
-      "hash": "6a24752691"
+      "texto": "Capítulo 5. A Terra é uma sopa. Ai!",
+      "fala": "Capítulo 5. A Terra é uma sopa. Ai!",
+      "hash": "0bfe850844"
     },
     {
       "id": "p6-s1",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "O tio comia e desenhava a viagem na toalha, com o dedo molhado de sopa.",
+      "fala": "O tio comia e desenhava a viagem na toalha, com o dedo molhado de sopa.",
+      "hash": "f20ab4419e"
+    },
+    {
+      "id": "p6-s2",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "O dedo descia, descia.",
+      "fala": "O dedo descia, descia.",
+      "hash": "6e35f8efc1"
+    },
+    {
+      "id": "p6-s3",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "— Não dá para ir — falei.",
+      "fala": "Não dá para ir, falei.",
+      "hash": "4ea4309e16"
+    },
+    {
+      "id": "p6-s4",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "— Lá embaixo é quente!",
+      "fala": "Lá embaixo é quente!",
+      "hash": "c3aa2dd1f3"
+    },
+    {
+      "id": "p6-s5",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "A gente derrete.",
+      "fala": "A gente derrete.",
+      "hash": "5017212204"
+    },
+    {
+      "id": "p6-s6",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "— O dedo parou.",
+      "fala": "O dedo parou.",
+      "hash": "e00b14e2ba"
+    },
+    {
+      "id": "p6-s7",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "— Como você sabe?",
+      "fala": "Como você sabe?",
+      "hash": "28e22f82ae"
+    },
+    {
+      "id": "p6-s8",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Busquei na estante uma PEDRA preta, cheia de furinhos.",
+      "fala": "Busquei na estante uma pedra preta, cheia de furinhos.",
+      "hash": "1f857225cb"
+    },
+    {
+      "id": "p6-s9",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— Esta saiu de um vulcão, derretida, mole que nem mingau.",
+      "fala": "Esta saiu de um vulcão, derretida, mole que nem mingau.",
+      "hash": "f3d7c80218"
+    },
+    {
+      "id": "p6-s10",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Se ela saiu quente, é porque lá dentro é quente.",
+      "fala": "Se ela saiu quente, é porque lá dentro é quente.",
+      "hash": "3ac498ff9d"
+    },
+    {
+      "id": "p6-s11",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— O tio pôs a pedra ao lado do prato.",
+      "fala": "O tio pôs a pedra ao lado do prato.",
+      "hash": "52ae18a443"
+    },
+    {
+      "id": "p6-s12",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— Boa pista.",
+      "fala": "Boa pista.",
+      "hash": "8ed125d14f"
+    },
+    {
+      "id": "p6-s13",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Tem outra?",
+      "fala": "Tem outra?",
+      "hash": "cae938ebc6"
+    },
+    {
+      "id": "p6-s14",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— E, sem esperar, enfiou a COLHER bem no meio da sopa.",
+      "fala": "E, sem esperar, enfiou a colher bem no meio da sopa.",
+      "hash": "8003a385ad"
+    },
+    {
+      "id": "p6-s15",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "— Ai!",
+      "fala": "Ai!",
+      "hash": "7826ce3a09"
+    },
+    {
+      "id": "p6-s16",
+      "pagina": 6,
+      "paragrafo": 1,
+      "texto": "Queimei a língua!",
+      "fala": "Queimei a língua!",
+      "hash": "294f97b202"
+    },
+    {
+      "id": "p6-s17",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "— Essa é a segunda pista — respondi.",
+      "fala": "Essa é a segunda pista, respondi.",
+      "hash": "bf5d285825"
+    },
+    {
+      "id": "p6-s18",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Provei a minha, bem na beirada.",
+      "fala": "Provei a minha, bem na beirada.",
+      "hash": "76d38f204d"
+    },
+    {
+      "id": "p6-s19",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Já estava morninha.",
+      "fala": "Já estava morninha.",
+      "hash": "8643c2e4d6"
+    },
+    {
+      "id": "p6-s20",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "— A beirada fica do lado de fora.",
+      "fala": "A beirada fica do lado de fora.",
+      "hash": "62d4067cfc"
+    },
+    {
+      "id": "p6-s21",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Esfria primeiro.",
+      "fala": "Esfria primeiro.",
+      "hash": "4f55b8b82a"
+    },
+    {
+      "id": "p6-s22",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "O meio fica lá dentro, com sopa quente por todo lado.",
+      "fala": "O meio fica lá dentro, com sopa quente por todo lado.",
+      "hash": "2330a88103"
+    },
+    {
+      "id": "p6-s23",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Esfria por último.",
+      "fala": "Esfria por último.",
+      "hash": "421a664706"
+    },
+    {
+      "id": "p6-s24",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "A Terra é assim, tio.",
+      "fala": "A Terra é assim, tio.",
+      "hash": "cf9b799ea2"
+    },
+    {
+      "id": "p6-s25",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "A gente mora na beirada.",
+      "fala": "A gente mora na beirada.",
+      "hash": "5f862ef8a7"
+    },
+    {
+      "id": "p6-s26",
+      "pagina": 6,
+      "paragrafo": 2,
+      "texto": "Lá embaixo é o meio.",
+      "fala": "Lá embaixo é o meio.",
+      "hash": "4b62f7a198"
+    },
+    {
+      "id": "p6-s27",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Faltava a terceira.",
+      "fala": "Faltava a terceira.",
+      "hash": "34f962ae05"
+    },
+    {
+      "id": "p6-s28",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Furei o PÃO com o dedo, cada vez mais fundo.",
+      "fala": "Furei o pão com o dedo, cada vez mais fundo.",
+      "hash": "ef3e52ae09"
+    },
+    {
+      "id": "p6-s29",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "— Quem trabalha em mina cava assim.",
+      "fala": "Quem trabalha em mina cava assim.",
+      "hash": "b4bce2c46d"
+    },
+    {
+      "id": "p6-s30",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "E conta que, quanto mais desce, mais calor sente.",
+      "fala": "E conta que, quanto mais desce, mais calor sente.",
+      "hash": "999d4cf57a"
+    },
+    {
+      "id": "p6-s31",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "— Meu dedo saiu de lá quentinho.",
+      "fala": "Meu dedo saiu de lá quentinho.",
+      "hash": "ae06839dd5"
+    },
+    {
+      "id": "p6-s32",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "O tio pensou um tempão, com a língua de fora.",
+      "fala": "O tio pensou um tempão, com a língua de fora.",
+      "hash": "33b03a5c01"
+    },
+    {
+      "id": "p6-s33",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "— São três boas pistas.",
+      "fala": "São três boas pistas.",
+      "hash": "49c41613aa"
+    },
+    {
+      "id": "p6-s34",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "— Eu já escolhia a gaveta onde guardar a corda.",
+      "fala": "Eu já escolhia a gaveta onde guardar a corda.",
+      "hash": "503875ecdb"
+    },
+    {
+      "id": "p6-s35",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "— Mas... — disse ele, e levantou um dedo.",
+      "fala": "Mas... disse ele, e levantou um dedo.",
+      "hash": "d218511cdd"
+    },
+    {
+      "id": "p6-s36",
+      "pagina": 6,
+      "paragrafo": 3,
+      "texto": "Minha colher parou no ar.",
+      "fala": "Minha colher parou no ar.",
+      "hash": "f84d5e5b30"
     },
     {
       "id": "p7-s0",
       "pagina": 7,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 6. A Terra é uma praia. Em rascunho",
-      "fala": "Capítulo 6. A Terra é uma praia. Em rascunho",
-      "hash": "a4a5c9d795"
+      "texto": "Capítulo 6. A Terra é uma praia. Três a três",
+      "fala": "Capítulo 6. A Terra é uma praia. Três a três",
+      "hash": "db0b9a31d5"
     },
     {
       "id": "p7-s1",
       "pagina": 7,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "— Lembra da praia? — perguntou o tio.",
+      "fala": "Lembra da praia? perguntou o tio.",
+      "hash": "614b07c020"
+    },
+    {
+      "id": "p7-s2",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "A areia de cima queimava o pé, e nós dois pulávamos feito pipoca.",
+      "fala": "A areia de cima queimava o pé, e nós dois pulávamos feito pipoca.",
+      "hash": "5898215eba"
+    },
+    {
+      "id": "p7-s3",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Aí cavamos com a mão.",
+      "fala": "Aí cavamos com a mão.",
+      "hash": "620bf65956"
+    },
+    {
+      "id": "p7-s4",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "A AREIA de baixo era fresquinha!",
+      "fala": "A areia de baixo era fresquinha!",
+      "hash": "58b6f4227a"
+    },
+    {
+      "id": "p7-s5",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Enfiei os pés e não quis mais sair.",
+      "fala": "Enfiei os pés e não quis mais sair.",
+      "hash": "cb7004dad6"
+    },
+    {
+      "id": "p7-s6",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Que raiva.",
+      "fala": "Que raiva.",
+      "hash": "2400bb3dc4"
+    },
+    {
+      "id": "p7-s7",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Eu lembrava.",
+      "fala": "Eu lembrava.",
+      "hash": "55e1e305ca"
+    },
+    {
+      "id": "p7-s8",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "— Pois a Terra é assim!",
+      "fala": "Pois a Terra é assim!",
+      "hash": "6f30d33c50"
+    },
+    {
+      "id": "p7-s9",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "O tio virou o prato de boca para baixo e pôs a mão dentro.",
+      "fala": "O tio virou o prato de boca para baixo e pôs a mão dentro.",
+      "hash": "e644d2027b"
+    },
+    {
+      "id": "p7-s10",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "— Caverna!",
+      "fala": "Caverna!",
+      "hash": "3ba4d0959a"
+    },
+    {
+      "id": "p7-s11",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "No verão, quem entra sente frio.",
+      "fala": "No verão, quem entra sente frio.",
+      "hash": "52b7044db1"
+    },
+    {
+      "id": "p7-s12",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "— Depois mergulhou a colher na jarra, até o cabo.",
+      "fala": "Depois mergulhou a colher na jarra, até o cabo.",
+      "hash": "b195209340"
+    },
+    {
+      "id": "p7-s13",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "— Mar!",
+      "fala": "Mar!",
+      "hash": "a258d7d116"
+    },
+    {
+      "id": "p7-s14",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Quem desce bem fundo encontra água gelada.",
+      "fala": "Quem desce bem fundo encontra água gelada.",
+      "hash": "c489840cbb"
+    },
+    {
+      "id": "p7-s15",
+      "pagina": 7,
+      "paragrafo": 1,
+      "texto": "Três pistas também!",
+      "fala": "Três pistas também!",
+      "hash": "efc13b331e"
+    },
+    {
+      "id": "p7-s16",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— E as minas? — perguntei.",
+      "fala": "E as minas? perguntei.",
+      "hash": "3ecb333ce8"
+    },
+    {
+      "id": "p7-s17",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Ele espetou a pontinha do garfo numa MAÇÃ.",
+      "fala": "Ele espetou a pontinha do garfo numa maçã.",
+      "hash": "d298c4b05f"
+    },
+    {
+      "id": "p7-s18",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Se a Terra fosse isto, o buraco mais fundo que já fizeram mal furava a casca.",
+      "fala": "Se a Terra fosse isto, o buraco mais fundo que já fizeram mal furava a casca.",
+      "hash": "ea44580330"
+    },
+    {
+      "id": "p7-s19",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Largou a maçã, e eu dei uma mordida.",
+      "fala": "Largou a maçã, e eu dei uma mordida.",
+      "hash": "c39ae96aed"
+    },
+    {
+      "id": "p7-s20",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Depois outra, bem funda.",
+      "fala": "Depois outra, bem funda.",
+      "hash": "74c3c67359"
+    },
+    {
+      "id": "p7-s21",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— E o miolo, quem já viu?",
+      "fala": "E o miolo, quem já viu?",
+      "hash": "7ab6ea9ba6"
+    },
+    {
+      "id": "p7-s22",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Eu!",
+      "fala": "Eu!",
+      "hash": "a5816b6c2d"
+    },
+    {
+      "id": "p7-s23",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— E o da Terra?",
+      "fala": "E o da Terra?",
+      "hash": "74e11e4809"
+    },
+    {
+      "id": "p7-s24",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Parei de mastigar.",
+      "fala": "Parei de mastigar.",
+      "hash": "c1023cc7dd"
+    },
+    {
+      "id": "p7-s25",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Esse, ninguém.",
+      "fala": "Esse, ninguém.",
+      "hash": "cc3a7230c3"
+    },
+    {
+      "id": "p7-s26",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Então quem tem razão?",
+      "fala": "Então quem tem razão?",
+      "hash": "ea8da3acf6"
+    },
+    {
+      "id": "p7-s27",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "— Não sei! — disse o tio, tão feliz que derrubou o garfo.",
+      "fala": "Não sei! disse o tio, tão feliz que derrubou o garfo.",
+      "hash": "bb2dc33062"
+    },
+    {
+      "id": "p7-s28",
+      "pagina": 7,
+      "paragrafo": 2,
+      "texto": "Eu, quando não sei, fico com dor de barriga.",
+      "fala": "Eu, quando não sei, fico com dor de barriga.",
+      "hash": "3cb9a024c1"
+    },
+    {
+      "id": "p7-s29",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Fiz uma lista.",
+      "fala": "Fiz uma lista.",
+      "hash": "92bc2a3500"
+    },
+    {
+      "id": "p7-s30",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "QUENTE: vulcão, sopa, mina.",
+      "fala": "QUENTE: vulcão, sopa, mina.",
+      "hash": "c39239e5a1"
+    },
+    {
+      "id": "p7-s31",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "FRESCO: praia, caverna, fundo do mar.",
+      "fala": "FRESCO: praia, caverna, fundo do mar.",
+      "hash": "da34c816a7"
+    },
+    {
+      "id": "p7-s32",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Três a três!",
+      "fala": "Três a três!",
+      "hash": "cc4f77b033"
+    },
+    {
+      "id": "p7-s33",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Embaixo, deixei um lugar vazio.",
+      "fala": "Embaixo, deixei um lugar vazio.",
+      "hash": "dbda4071d5"
+    },
+    {
+      "id": "p7-s34",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "É o seu.",
+      "fala": "É o seu.",
+      "hash": "6fd14d4460"
+    },
+    {
+      "id": "p7-s35",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "O que você acha?",
+      "fala": "O que você acha?",
+      "hash": "b0e809aea7"
+    },
+    {
+      "id": "p7-s36",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Guarde bem o palpite.",
+      "fala": "Guarde bem o palpite.",
+      "hash": "c06fffa592"
+    },
+    {
+      "id": "p7-s37",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Pode mudar depois.",
+      "fala": "Pode mudar depois.",
+      "hash": "10ffd3e713"
+    },
+    {
+      "id": "p7-s38",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Bateram à porta.",
+      "fala": "Bateram à porta.",
+      "hash": "418d6c587d"
+    },
+    {
+      "id": "p7-s39",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Abri: ninguém.",
+      "fala": "Abri: ninguém.",
+      "hash": "3cbcbae860"
+    },
+    {
+      "id": "p7-s40",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "No chão havia uma CAIXA fechada, com um recado: “Adivinhem o que tem dentro.",
+      "fala": "No chão havia uma caixa fechada, com um recado: Adivinhem o que tem dentro.",
+      "hash": "c774eabf89"
+    },
+    {
+      "id": "p7-s41",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Sem abrir!",
+      "fala": "Sem abrir!",
+      "hash": "ad91c22317"
+    },
+    {
+      "id": "p7-s42",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Grauben.”",
+      "fala": "Grauben.",
+      "hash": "fb61eedd74"
+    },
+    {
+      "id": "p7-s43",
+      "pagina": 7,
+      "paragrafo": 3,
+      "texto": "Encostei o ouvido na tampa.",
+      "fala": "Encostei o ouvido na tampa.",
+      "hash": "550b96a03f"
     },
     {
       "id": "p8-s0",
       "pagina": 8,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Laboratório 2. A caixa que não abre. Em rascunho",
-      "fala": "Laboratório 2. A caixa que não abre. Em rascunho",
-      "hash": "5f3ffbc615"
+      "texto": "Laboratório 2. A caixa que não abre. Toc, toc, toc",
+      "fala": "Laboratório 2. A caixa que não abre. Toc, toc, toc",
+      "hash": "6b2af116e5"
     },
     {
       "id": "p8-s1",
       "pagina": 8,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Encoste o ouvido aqui comigo.",
+      "fala": "Encoste o ouvido aqui comigo.",
+      "hash": "09e1f9b1c0"
+    },
+    {
+      "id": "p8-s2",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Como saber o que tem dentro sem abrir?",
+      "fala": "Como saber o que tem dentro sem abrir?",
+      "hash": "95987d767a"
+    },
+    {
+      "id": "p8-s3",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Experimente em casa.",
+      "fala": "Experimente em casa.",
+      "hash": "eb18af0488"
+    },
+    {
+      "id": "p8-s4",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Peça a um adulto para esconder uma coisa numa caixa.",
+      "fala": "Peça a um adulto para esconder uma coisa numa caixa.",
+      "hash": "a114d020f5"
+    },
+    {
+      "id": "p8-s5",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Pese na mão.",
+      "fala": "Pese na mão.",
+      "hash": "8a01b2c675"
+    },
+    {
+      "id": "p8-s6",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Sacuda de leve e escute.",
+      "fala": "Sacuda de leve e escute.",
+      "hash": "ede68c7cc9"
+    },
+    {
+      "id": "p8-s7",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Rola ou escorrega?",
+      "fala": "Rola ou escorrega?",
+      "hash": "1ee7bc581c"
+    },
+    {
+      "id": "p8-s8",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Faz tlim ou faz toc?",
+      "fala": "Faz tlim ou faz toc?",
+      "hash": "4365a8d8d1"
+    },
+    {
+      "id": "p8-s9",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Dê o seu palpite.",
+      "fala": "Dê o seu palpite.",
+      "hash": "b646272fea"
+    },
+    {
+      "id": "p8-s10",
+      "pagina": 8,
+      "paragrafo": 1,
+      "texto": "Só depois levante a tampa.",
+      "fala": "Só depois levante a tampa.",
+      "hash": "28f336cfe9"
     },
     {
       "id": "p9-s0",
       "pagina": 9,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 7. Vou medir. Em rascunho",
-      "fala": "Capítulo 7. Vou medir. Em rascunho",
-      "hash": "14546b8775"
+      "texto": "Capítulo 7. Vou medir. É a Terra",
+      "fala": "Capítulo 7. Vou medir. É a Terra",
+      "hash": "3cfb5c24d7"
     },
     {
       "id": "p9-s1",
       "pagina": 9,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Pesei a caixa, sacudi e escutei.",
+      "fala": "Pesei a caixa, sacudi e escutei.",
+      "hash": "b65022a38e"
+    },
+    {
+      "id": "p9-s2",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "O tio já vinha com o martelo.",
+      "fala": "O tio já vinha com o martelo.",
+      "hash": "388dc594e2"
+    },
+    {
+      "id": "p9-s3",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Ainda bem que Grauben entrou.",
+      "fala": "Ainda bem que Grauben entrou.",
+      "hash": "3a39328d26"
+    },
+    {
+      "id": "p9-s4",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Ela é nossa vizinha e minha amiga, e descobre o nome de uma pedra antes de mim.",
+      "fala": "Ela é nossa vizinha e minha amiga, e descobre o nome de uma pedra antes de mim.",
+      "hash": "3847c4f025"
+    },
+    {
+      "id": "p9-s5",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Viu a mesa: sopa, pedra, pão furado, maçã roída.",
+      "fala": "Viu a mesa: sopa, pedra, pão furado, maçã roída.",
+      "hash": "4c9ff395d6"
+    },
+    {
+      "id": "p9-s6",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— Que bagunça é essa?",
+      "fala": "Que bagunça é essa?",
+      "hash": "d2b9127838"
+    },
+    {
+      "id": "p9-s7",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— É a Terra — expliquei.",
+      "fala": "É a Terra, expliquei.",
+      "hash": "28d758c8c2"
+    },
+    {
+      "id": "p9-s8",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Ela puxou a ponta da corda.",
+      "fala": "Ela puxou a ponta da corda.",
+      "hash": "3909339ddb"
+    },
+    {
+      "id": "p9-s9",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— E aonde vocês vão com isto?",
+      "fala": "E aonde vocês vão com isto?",
+      "hash": "60577e3ca0"
+    },
+    {
+      "id": "p9-s10",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— Apontei para baixo.",
+      "fala": "Apontei para baixo.",
+      "hash": "aa99ccbc3d"
+    },
+    {
+      "id": "p9-s11",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— Ao porão?",
+      "fala": "Ao porão?",
+      "hash": "8463c26055"
+    },
+    {
+      "id": "p9-s12",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "— Mais embaixo.",
+      "fala": "Mais embaixo.",
+      "hash": "6645f82271"
+    },
+    {
+      "id": "p9-s13",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Grauben leu minha lista.",
+      "fala": "Grauben leu minha lista.",
+      "hash": "ba4e2db8cc"
+    },
+    {
+      "id": "p9-s14",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "— Está empatada porque vocês só chutaram.",
+      "fala": "Está empatada porque vocês só chutaram.",
+      "hash": "50d7f45212"
+    },
+    {
+      "id": "p9-s15",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Meçam!",
+      "fala": "Meçam!",
+      "hash": "d831f580ef"
+    },
+    {
+      "id": "p9-s16",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "— E abriu a caixa.",
+      "fala": "E abriu a caixa.",
+      "hash": "b4d6444627"
+    },
+    {
+      "id": "p9-s17",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Era um TERMÔMETRO, com um risquinho que sobe quando esquenta e desce quando esfria.",
+      "fala": "Era um termômetro, com um risquinho que sobe quando esquenta e desce quando esfria.",
+      "hash": "2ca7db80dc"
+    },
+    {
+      "id": "p9-s18",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Um presente para mim!",
+      "fala": "Um presente para mim!",
+      "hash": "461816d6c8"
+    },
+    {
+      "id": "p9-s19",
+      "pagina": 9,
+      "paragrafo": 1,
+      "texto": "Fechei a mão nele, e o risquinho subiu.",
+      "fala": "Fechei a mão nele, e o risquinho subiu.",
+      "hash": "9430962661"
+    },
+    {
+      "id": "p9-s20",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "O tio abriu a boca.",
+      "fala": "O tio abriu a boca.",
+      "hash": "651d524c49"
+    },
+    {
+      "id": "p9-s21",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Eu esperei um “Axel, venha!”.",
+      "fala": "Eu esperei um Axel, venha!.",
+      "hash": "d553fdae9e"
+    },
+    {
+      "id": "p9-s22",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "— Você quer ir? — perguntou ele.",
+      "fala": "Você quer ir? perguntou ele.",
+      "hash": "70375a08c6"
+    },
+    {
+      "id": "p9-s23",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "— Pode dizer não.",
+      "fala": "Pode dizer não.",
+      "hash": "e9d194010e"
+    },
+    {
+      "id": "p9-s24",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "— Pensei na altura, no escuro e em virar sopa.",
+      "fala": "Pensei na altura, no escuro e em virar sopa.",
+      "hash": "77fda9a865"
+    },
+    {
+      "id": "p9-s25",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Aí vi o TINTEIRO, com o pão ainda lá dentro.",
+      "fala": "Aí vi o tinteiro, com o pão ainda lá dentro.",
+      "hash": "c72b0fa597"
+    },
+    {
+      "id": "p9-s26",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Se o tio fosse sozinho, quem ia lembrar ele de comer?",
+      "fala": "Se o tio fosse sozinho, quem ia lembrar ele de comer?",
+      "hash": "cb5cc3b26b"
+    },
+    {
+      "id": "p9-s27",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "E tinha a lista.",
+      "fala": "E tinha a lista.",
+      "hash": "220b3f0b4c"
+    },
+    {
+      "id": "p9-s28",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Três a três.",
+      "fala": "Três a três.",
+      "hash": "b36ff7c3e9"
+    },
+    {
+      "id": "p9-s29",
+      "pagina": 9,
+      "paragrafo": 2,
+      "texto": "Aquilo coçava.",
+      "fala": "Aquilo coçava.",
+      "hash": "7307bb86eb"
+    },
+    {
+      "id": "p9-s30",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "— Vou.",
+      "fala": "Vou.",
+      "hash": "7f0a620d17"
+    },
+    {
+      "id": "p9-s31",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Mas para medir.",
+      "fala": "Mas para medir.",
+      "hash": "de1f1e0f2a"
+    },
+    {
+      "id": "p9-s32",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "E, no primeiro bom motivo, a gente volta.",
+      "fala": "E, no primeiro bom motivo, a gente volta.",
+      "hash": "81f542498d"
+    },
+    {
+      "id": "p9-s33",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "— Combinado! — disse o tio, e desta vez esperou eu acabar a sopa.",
+      "fala": "Combinado! disse o tio, e desta vez esperou eu acabar a sopa.",
+      "hash": "c8c837c8ae"
+    },
+    {
+      "id": "p9-s34",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Grauben me deu um caderno, para as medidas.",
+      "fala": "Grauben me deu um caderno, para as medidas.",
+      "hash": "da8395ac89"
+    },
+    {
+      "id": "p9-s35",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Uma das páginas estava dobrada.",
+      "fala": "Uma das páginas estava dobrada.",
+      "hash": "462756fe45"
+    },
+    {
+      "id": "p9-s36",
+      "pagina": 9,
+      "paragrafo": 3,
+      "texto": "Eu já puxava a pontinha, quando li o que ela tinha escrito na dobra: “Abrir quando chegar ao centro.”",
+      "fala": "Eu já puxava a pontinha, quando li o que ela tinha escrito na dobra: Abrir quando chegar ao centro.",
+      "hash": "aeaffe409d"
     },
     {
       "id": "p10-s0",
       "pagina": 10,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 8. Lições de abismo. Em rascunho",
-      "fala": "Capítulo 8. Lições de abismo. Em rascunho",
-      "hash": "0b5ff5b0b3"
+      "texto": "Capítulo 8. Lições de abismo. Bom dia outra vez!",
+      "fala": "Capítulo 8. Lições de abismo. Bom dia outra vez!",
+      "hash": "1cae1ab7b5"
     },
     {
       "id": "p10-s1",
       "pagina": 10,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Grauben também queria ir.",
+      "fala": "Grauben também queria ir.",
+      "hash": "4fd59b22bc"
+    },
+    {
+      "id": "p10-s2",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— Mas, se vocês sumirem, alguém precisa saber onde procurar.",
+      "fala": "Mas, se vocês sumirem, alguém precisa saber onde procurar.",
+      "hash": "620026a9f3"
+    },
+    {
+      "id": "p10-s3",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Eu fico com o mapa.",
+      "fala": "Eu fico com o mapa.",
+      "hash": "c5ad397792"
+    },
+    {
+      "id": "p10-s4",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— Depois tirou do bolso duas BÚSSOLAS iguais.",
+      "fala": "Depois tirou do bolso duas bússolas iguais.",
+      "hash": "908763fe2a"
+    },
+    {
+      "id": "p10-s5",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— Uma para mim, outra para você.",
+      "fala": "Uma para mim, outra para você.",
+      "hash": "538258b9a7"
+    },
+    {
+      "id": "p10-s6",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— Pusemos as duas juntinhas.",
+      "fala": "Pusemos as duas juntinhas.",
+      "hash": "75c50b5dce"
+    },
+    {
+      "id": "p10-s7",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "As pontas vermelhas apontaram para o mesmo lado: o norte.",
+      "fala": "As pontas vermelhas apontaram para o mesmo lado: o norte.",
+      "hash": "4e684c0fc7"
+    },
+    {
+      "id": "p10-s8",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— E não esqueça a regra das nossas brincadeiras: quem se perde, para.",
+      "fala": "E não esqueça a regra das nossas brincadeiras: quem se perde, para.",
+      "hash": "f1cdaf8c27"
+    },
+    {
+      "id": "p10-s9",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "— Repeti baixinho, para guardar: quem se perde, para.",
+      "fala": "Repeti baixinho, para guardar: quem se perde, para.",
+      "hash": "bdd580e9cf"
+    },
+    {
+      "id": "p10-s10",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "O barco só saía em três dias.",
+      "fala": "O barco só saía em três dias.",
+      "hash": "503b397f61"
+    },
+    {
+      "id": "p10-s11",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "Três!",
+      "fala": "Três!",
+      "hash": "14e278ff57"
+    },
+    {
+      "id": "p10-s12",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "O tio andou pelo porto até achar uma TORRE com a escada do lado de fora.",
+      "fala": "O tio andou pelo porto até achar uma torre com a escada do lado de fora.",
+      "hash": "0c8e35300e"
+    },
+    {
+      "id": "p10-s13",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "— É preciso tomar lições de abismo!",
+      "fala": "É preciso tomar lições de abismo!",
+      "hash": "1602232d64"
+    },
+    {
+      "id": "p10-s14",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "— Abismo é um buraco tão fundo que não se vê o fim.",
+      "fala": "Abismo é um buraco tão fundo que não se vê o fim.",
+      "hash": "5b9206cda3"
+    },
+    {
+      "id": "p10-s15",
+      "pagina": 10,
+      "paragrafo": 1,
+      "texto": "E a lição, pelo jeito, era para cima.",
+      "fala": "E a lição, pelo jeito, era para cima.",
+      "hash": "5076755239"
+    },
+    {
+      "id": "p10-s16",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Subi de olhos fechados, agarrado ao corrimão.",
+      "fala": "Subi de olhos fechados, agarrado ao corrimão.",
+      "hash": "3ade0ace65"
+    },
+    {
+      "id": "p10-s17",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "A moça do sino passou por mim.",
+      "fala": "A moça do sino passou por mim.",
+      "hash": "482299e223"
+    },
+    {
+      "id": "p10-s18",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Bom dia!",
+      "fala": "Bom dia!",
+      "hash": "314666c7cb"
+    },
+    {
+      "id": "p10-s19",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Lá no alto, o SINO tocou.",
+      "fala": "Lá no alto, o sino tocou.",
+      "hash": "4e2c148aa6"
+    },
+    {
+      "id": "p10-s20",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Depois ela desceu.",
+      "fala": "Depois ela desceu.",
+      "hash": "8fea3ff470"
+    },
+    {
+      "id": "p10-s21",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Bom dia outra vez!",
+      "fala": "Bom dia outra vez!",
+      "hash": "7f35e5f72e"
+    },
+    {
+      "id": "p10-s22",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Abri os olhos.",
+      "fala": "Abri os olhos.",
+      "hash": "7747644d9d"
+    },
+    {
+      "id": "p10-s23",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "Eu estava no mesmo degrau.",
+      "fala": "Eu estava no mesmo degrau.",
+      "hash": "5504a12a8a"
+    },
+    {
+      "id": "p10-s24",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Para, tio.",
+      "fala": "Para, tio.",
+      "hash": "c57744cffa"
+    },
+    {
+      "id": "p10-s25",
+      "pagina": 10,
+      "paragrafo": 2,
+      "texto": "— Ele parou na hora, e voltamos para o chão.",
+      "fala": "Ele parou na hora, e voltamos para o chão.",
+      "hash": "a1b4662d9b"
+    },
+    {
+      "id": "p10-s26",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "No outro dia, fui eu que quis voltar.",
+      "fala": "No outro dia, fui eu que quis voltar.",
+      "hash": "0ff1501e93"
+    },
+    {
+      "id": "p10-s27",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Contei os degraus para espantar o medo.",
+      "fala": "Contei os degraus para espantar o medo.",
+      "hash": "3ed9f222f1"
+    },
+    {
+      "id": "p10-s28",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Eram quarenta.",
+      "fala": "Eram quarenta.",
+      "hash": "c21068b686"
+    },
+    {
+      "id": "p10-s29",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "No terceiro dia, cheguei lá em cima antes da moça.",
+      "fala": "No terceiro dia, cheguei lá em cima antes da moça.",
+      "hash": "ad2d66b8e4"
+    },
+    {
+      "id": "p10-s30",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "— Bom dia! — gritei para ela.",
+      "fala": "Bom dia! gritei para ela.",
+      "hash": "1dac926010"
+    },
+    {
+      "id": "p10-s31",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "As nuvens pareciam paradas, e a torre parecia correr pelo céu.",
+      "fala": "As nuvens pareciam paradas, e a torre parecia correr pelo céu.",
+      "hash": "7d4e2b6da7"
+    },
+    {
+      "id": "p10-s32",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Não larguei o corrimão.",
+      "fala": "Não larguei o corrimão.",
+      "hash": "4ef54062e0"
+    },
+    {
+      "id": "p10-s33",
+      "pagina": 10,
+      "paragrafo": 3,
+      "texto": "Estiquei o outro braço, fechei um olho, e meu polegar cobriu o barco inteiro.",
+      "fala": "Estiquei o outro braço, fechei um olho, e meu polegar cobriu o barco inteiro.",
+      "hash": "ea086ca55c"
     },
     {
       "id": "p11-s0",
       "pagina": 11,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 9. Hans fala pouco. Em rascunho",
-      "fala": "Capítulo 9. Hans fala pouco. Em rascunho",
-      "hash": "d7fbe827de"
+      "texto": "Capítulo 9. Hans fala pouco. Sábado",
+      "fala": "Capítulo 9. Hans fala pouco. Sábado",
+      "hash": "4b9efba2bd"
     },
     {
       "id": "p11-s1",
       "pagina": 11,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "O mar balançou tanto que o tio chegou à Islândia sem dizer uma palavra.",
+      "fala": "O mar balançou tanto que o tio chegou à Islândia sem dizer uma palavra.",
+      "hash": "df6f903d33"
+    },
+    {
+      "id": "p11-s2",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Foi só pisar em terra firme, e saíram todas juntas.",
+      "fala": "Foi só pisar em terra firme, e saíram todas juntas.",
+      "hash": "87071ab3e2"
+    },
+    {
+      "id": "p11-s3",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Ele explicou a viagem a Hans, o nosso guia: poços, escuridão, perigos, mais poços.",
+      "fala": "Ele explicou a viagem a Hans, o nosso guia: poços, escuridão, perigos, mais poços.",
+      "hash": "2fa2c59f88"
+    },
+    {
+      "id": "p11-s4",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Hans conhecia cada pedra daquela ilha.",
+      "fala": "Hans conhecia cada pedra daquela ilha.",
+      "hash": "96f2512199"
+    },
+    {
+      "id": "p11-s5",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Tinha cara de juízo.",
+      "fala": "Tinha cara de juízo.",
+      "hash": "36472e514f"
+    },
+    {
+      "id": "p11-s6",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Eu torcia por um não.",
+      "fala": "Eu torcia por um não.",
+      "hash": "ff99776133"
+    },
+    {
+      "id": "p11-s7",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Hans pensou, olhou nossas BOTAS e disse: — Sábado.",
+      "fala": "Hans pensou, olhou nossas botas e disse: Sábado.",
+      "hash": "a6a1a26da5"
+    },
+    {
+      "id": "p11-s8",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "— Era o dia em que recebia pelo trabalho.",
+      "fala": "Era o dia em que recebia pelo trabalho.",
+      "hash": "2ea96c993d"
+    },
+    {
+      "id": "p11-s9",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "— Você vai com a gente até lá embaixo? — perguntei.",
+      "fala": "Você vai com a gente até lá embaixo? perguntei.",
+      "hash": "144fc968e6"
+    },
+    {
+      "id": "p11-s10",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "— Sábado.",
+      "fala": "Sábado.",
+      "hash": "36facc8af1"
+    },
+    {
+      "id": "p11-s11",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Fomos jantar na casa da irmã dele, que tinha dezenove filhos.",
+      "fala": "Fomos jantar na casa da irmã dele, que tinha dezenove filhos.",
+      "hash": "d56f7c5c84"
+    },
+    {
+      "id": "p11-s12",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Todos falavam, e todos se apertaram para abrir lugar na MESA.",
+      "fala": "Todos falavam, e todos se apertaram para abrir lugar na mesa.",
+      "hash": "fd9a5fc211"
+    },
+    {
+      "id": "p11-s13",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "O pão passava de mão em mão.",
+      "fala": "O pão passava de mão em mão.",
+      "hash": "620b760001"
+    },
+    {
+      "id": "p11-s14",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Os livros também.",
+      "fala": "Os livros também.",
+      "hash": "f7ec1bda98"
+    },
+    {
+      "id": "p11-s15",
+      "pagina": 11,
+      "paragrafo": 1,
+      "texto": "Hans escutava.",
+      "fala": "Hans escutava.",
+      "hash": "91aea47cc9"
+    },
+    {
+      "id": "p11-s16",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "A irmã era a professora da vila.",
+      "fala": "A irmã era a professora da vila.",
+      "hash": "6d13d2e9e0"
+    },
+    {
+      "id": "p11-s17",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "— Arne Saknussemm existiu mesmo? — perguntei.",
+      "fala": "Arne Saknussemm existiu mesmo? perguntei.",
+      "hash": "6411b89217"
+    },
+    {
+      "id": "p11-s18",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "— Existiu.",
+      "fala": "Existiu.",
+      "hash": "a22dc43f17"
+    },
+    {
+      "id": "p11-s19",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Mas quem mandava naquele tempo tinha medo de ideias novas e não deixava ninguém ler os livros dele.",
+      "fala": "Mas quem mandava naquele tempo tinha medo de ideias novas e não deixava ninguém ler os livros dele.",
+      "hash": "aaee9d83b8"
+    },
+    {
+      "id": "p11-s20",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "— O tio até largou a colher.",
+      "fala": "O tio até largou a colher.",
+      "hash": "86aeb5dd57"
+    },
+    {
+      "id": "p11-s21",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Então era por isso que ele escrevia em código!",
+      "fala": "Então era por isso que ele escrevia em código!",
+      "hash": "b8bf931fe2"
+    },
+    {
+      "id": "p11-s22",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "— E era verdade o que ele contava?",
+      "fala": "E era verdade o que ele contava?",
+      "hash": "4df25f25d5"
+    },
+    {
+      "id": "p11-s23",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "— Não sei.",
+      "fala": "Não sei.",
+      "hash": "844530871c"
+    },
+    {
+      "id": "p11-s24",
+      "pagina": 11,
+      "paragrafo": 2,
+      "texto": "Ninguém pôde perguntar.",
+      "fala": "Ninguém pôde perguntar.",
+      "hash": "71c8431d67"
+    },
+    {
+      "id": "p11-s25",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Fomos deitar quase à meia-noite, e ainda dava para ler na cama.",
+      "fala": "Fomos deitar quase à meia-noite, e ainda dava para ler na cama.",
+      "hash": "8434f4591e"
+    },
+    {
+      "id": "p11-s26",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Lá, no começo do verão, a NOITE não fica escura.",
+      "fala": "Lá, no começo do verão, a noite não fica escura.",
+      "hash": "5bd241bdc7"
+    },
+    {
+      "id": "p11-s27",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "O sol some só um pouquinho.",
+      "fala": "O sol some só um pouquinho.",
+      "hash": "1af04259f5"
+    },
+    {
+      "id": "p11-s28",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Era a noite perfeita para mim.",
+      "fala": "Era a noite perfeita para mim.",
+      "hash": "3096472f74"
+    },
+    {
+      "id": "p11-s29",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Mesmo assim, não preguei o olho.",
+      "fala": "Mesmo assim, não preguei o olho.",
+      "hash": "ffd5898ae1"
+    },
+    {
+      "id": "p11-s30",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "E se fosse verdade?",
+      "fala": "E se fosse verdade?",
+      "hash": "23063a53b6"
+    },
+    {
+      "id": "p11-s31",
+      "pagina": 11,
+      "paragrafo": 3,
+      "texto": "Eu queria me virar, mas havia quatro crianças dormindo em cima de mim.",
+      "fala": "Eu queria me virar, mas havia quatro crianças dormindo em cima de mim.",
+      "hash": "bebdbd055c"
     },
     {
       "id": "p12-s0",
       "pagina": 12,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 10. A montanha que dorme. Em rascunho",
-      "fala": "Capítulo 10. A montanha que dorme. Em rascunho",
-      "hash": "6bb99944d5"
+      "texto": "Capítulo 10. A montanha que dorme. Almoço",
+      "fala": "Capítulo 10. A montanha que dorme. Almoço",
+      "hash": "926ee40641"
     },
     {
       "id": "p12-s1",
       "pagina": 12,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Neve!",
+      "fala": "Neve!",
+      "hash": "4180e14bc4"
+    },
+    {
+      "id": "p12-s2",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "O Sneffels era um vulcão e tinha NEVE no alto.",
+      "fala": "O Sneffels era um vulcão e tinha neve no alto.",
+      "hash": "cc7787b9ad"
+    },
+    {
+      "id": "p12-s3",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Abri o caderno e não soube em que lado da lista pôr aquilo.",
+      "fala": "Abri o caderno e não soube em que lado da lista pôr aquilo.",
+      "hash": "5554a2025f"
+    },
+    {
+      "id": "p12-s4",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Hans ia na frente e empilhava pedras, para marcar o caminho da volta.",
+      "fala": "Hans ia na frente e empilhava pedras, para marcar o caminho da volta.",
+      "hash": "79566f2a35"
+    },
+    {
+      "id": "p12-s5",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Contei todas as pilhas.",
+      "fala": "Contei todas as pilhas.",
+      "hash": "7f5f28cdd8"
+    },
+    {
+      "id": "p12-s6",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "De repente, saiu FUMAÇA do chão, bem perto da minha bota.",
+      "fala": "De repente, saiu fumaça do chão, bem perto da minha bota.",
+      "hash": "c988285ac7"
+    },
+    {
+      "id": "p12-s7",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "— Está acordado!",
+      "fala": "Está acordado!",
+      "hash": "49b4538d7b"
+    },
+    {
+      "id": "p12-s8",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Vamos embora! — gritei, e já desci correndo.",
+      "fala": "Vamos embora! gritei, e já desci correndo.",
+      "hash": "bf67fdece5"
+    },
+    {
+      "id": "p12-s9",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Corri um bom pedaço sozinho.",
+      "fala": "Corri um bom pedaço sozinho.",
+      "hash": "f593fcdd78"
+    },
+    {
+      "id": "p12-s10",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Quando olhei para trás, Hans tinha sentado e aberto a sacola.",
+      "fala": "Quando olhei para trás, Hans tinha sentado e aberto a sacola.",
+      "hash": "a7c0ab572f"
+    },
+    {
+      "id": "p12-s11",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "— Almoço — disse ele.",
+      "fala": "Almoço, disse ele.",
+      "hash": "55e62ce9fc"
+    },
+    {
+      "id": "p12-s12",
+      "pagina": 12,
+      "paragrafo": 1,
+      "texto": "Subi tudo de novo, assobiando, como quem foi só dar uma volta.",
+      "fala": "Subi tudo de novo, assobiando, como quem foi só dar uma volta.",
+      "hash": "27095dc854"
+    },
+    {
+      "id": "p12-s13",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "O tio me passou o queijo.",
+      "fala": "O tio me passou o queijo.",
+      "hash": "17918339bc"
+    },
+    {
+      "id": "p12-s14",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "— Perguntei na vila.",
+      "fala": "Perguntei na vila.",
+      "hash": "0d4d0261d1"
+    },
+    {
+      "id": "p12-s15",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Essa fumaça sai sempre assim.",
+      "fala": "Essa fumaça sai sempre assim.",
+      "hash": "bb4840e5b2"
+    },
+    {
+      "id": "p12-s16",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "É um bom sinal, mas vulcão pode surpreender.",
+      "fala": "É um bom sinal, mas vulcão pode surpreender.",
+      "hash": "ffad8517d1"
+    },
+    {
+      "id": "p12-s17",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "Se ela mudar, a gente volta na hora.",
+      "fala": "Se ela mudar, a gente volta na hora.",
+      "hash": "55ad45676d"
+    },
+    {
+      "id": "p12-s18",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "— E quem vigia?",
+      "fala": "E quem vigia?",
+      "hash": "a309c961fc"
+    },
+    {
+      "id": "p12-s19",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "— Você.",
+      "fala": "Você.",
+      "hash": "afff300051"
+    },
+    {
+      "id": "p12-s20",
+      "pagina": 12,
+      "paragrafo": 2,
+      "texto": "— Comi de frente para a fumaça, piscando o menos possível.",
+      "fala": "Comi de frente para a fumaça, piscando o menos possível.",
+      "hash": "de50ba6e87"
+    },
+    {
+      "id": "p12-s21",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Quando a subida acabou, Hans nos prendeu com uma CORDA, e descemos à cratera, a tigela enorme que o vulcão tem no alto.",
+      "fala": "Quando a subida acabou, Hans nos prendeu com uma corda, e descemos à cratera, a tigela enorme que o vulcão tem no alto.",
+      "hash": "4ec607304b"
+    },
+    {
+      "id": "p12-s22",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "No fundo havia três poços, três buracos que a própria montanha abriu.",
+      "fala": "No fundo havia três poços, três buracos que a própria montanha abriu.",
+      "hash": "d2f41274fa"
+    },
+    {
+      "id": "p12-s23",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "— É este! — disse o tio, e correu.",
+      "fala": "É este! disse o tio, e correu.",
+      "hash": "74393ac2eb"
+    },
+    {
+      "id": "p12-s24",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "— Não, aquele!",
+      "fala": "Não, aquele!",
+      "hash": "dc3b2c63a4"
+    },
+    {
+      "id": "p12-s25",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "— Hans esticou o braço, sem pressa, e segurou o tio pelo casaco.",
+      "fala": "Hans esticou o braço, sem pressa, e segurou o tio pelo casaco.",
+      "hash": "98b913024f"
+    },
+    {
+      "id": "p12-s26",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Da beirada subia um bico de pedra.",
+      "fala": "Da beirada subia um bico de pedra.",
+      "hash": "9ab4be1d97"
+    },
+    {
+      "id": "p12-s27",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "Era a montanha do desenho, igualzinha.",
+      "fala": "Era a montanha do desenho, igualzinha.",
+      "hash": "73ec28755f"
+    },
+    {
+      "id": "p12-s28",
+      "pagina": 12,
+      "paragrafo": 3,
+      "texto": "E, no fundo, os três poços, escuros, um ao lado do outro.",
+      "fala": "E, no fundo, os três poços, escuros, um ao lado do outro.",
+      "hash": "92aeacca4d"
     },
     {
       "id": "p13-s0",
       "pagina": 13,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 11. O nome na pedra. Em rascunho",
-      "fala": "Capítulo 11. O nome na pedra. Em rascunho",
-      "hash": "d6af63973d"
+      "texto": "Capítulo 11. O nome na pedra. A, R, N, E",
+      "fala": "Capítulo 11. O nome na pedra. A, R, N, E",
+      "hash": "d58dab7f2d"
     },
     {
       "id": "p13-s1",
       "pagina": 13,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Três poços, e nenhuma placa.",
+      "fala": "Três poços, e nenhuma placa.",
+      "hash": "0a4338449e"
+    },
+    {
+      "id": "p13-s2",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "As nuvens tinham tapado o sol.",
+      "fala": "As nuvens tinham tapado o sol.",
+      "hash": "3644d31a72"
+    },
+    {
+      "id": "p13-s3",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "— Sem sol não há sombra.",
+      "fala": "Sem sol não há sombra.",
+      "hash": "c69067637d"
+    },
+    {
+      "id": "p13-s4",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Sem sombra, ninguém sabe qual é o poço — falei, muito contente.",
+      "fala": "Sem sombra, ninguém sabe qual é o poço, falei, muito contente.",
+      "hash": "dc000206ce"
+    },
+    {
+      "id": "p13-s5",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "— E a sombra do bico muda de tamanho o dia todo!",
+      "fala": "E a sombra do bico muda de tamanho o dia todo!",
+      "hash": "9aa28c32ff"
+    },
+    {
+      "id": "p13-s6",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Qual delas vale?",
+      "fala": "Qual delas vale?",
+      "hash": "5f67c4e7b4"
+    },
+    {
+      "id": "p13-s7",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "E quem garante que alguém já veio aqui?",
+      "fala": "E quem garante que alguém já veio aqui?",
+      "hash": "f47ef78226"
+    },
+    {
+      "id": "p13-s8",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "O papel pode ser brincadeira.",
+      "fala": "O papel pode ser brincadeira.",
+      "hash": "ed3b4cc1d8"
+    },
+    {
+      "id": "p13-s9",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Areia de vulcão, qualquer um junta.",
+      "fala": "Areia de vulcão, qualquer um junta.",
+      "hash": "60b8b3ae3a"
+    },
+    {
+      "id": "p13-s10",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Encostei numa PEDRA grande, para descansar da minha vitória, e senti uns riscos na mão.",
+      "fala": "Encostei numa pedra grande, para descansar da minha vitória, e senti uns riscos na mão.",
+      "hash": "b44b20dacc"
+    },
+    {
+      "id": "p13-s11",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Segui com o dedo: um A, um R, um N, um E.",
+      "fala": "Segui com o dedo: um A, um R, um N, um E.",
+      "hash": "fa77a98c04"
+    },
+    {
+      "id": "p13-s12",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Li alto, sem pensar: — Arne Saknussemm.",
+      "fala": "Li alto, sem pensar: Arne Saknussemm.",
+      "hash": "4f889b25ed"
+    },
+    {
+      "id": "p13-s13",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "— Que arrependimento!",
+      "fala": "Que arrependimento!",
+      "hash": "727ae84e52"
+    },
+    {
+      "id": "p13-s14",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "Ainda tapei o nome com as costas.",
+      "fala": "Ainda tapei o nome com as costas.",
+      "hash": "fbe6fbc915"
+    },
+    {
+      "id": "p13-s15",
+      "pagina": 13,
+      "paragrafo": 1,
+      "texto": "O tio já vinha correndo.",
+      "fala": "O tio já vinha correndo.",
+      "hash": "74b740b92a"
+    },
+    {
+      "id": "p13-s16",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Ao lado do nome havia um DESENHO.",
+      "fala": "Ao lado do nome havia um desenho.",
+      "hash": "c563ab641e"
+    },
+    {
+      "id": "p13-s17",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Encostei nele o nosso papel.",
+      "fala": "Encostei nele o nosso papel.",
+      "hash": "1330c4e6ff"
+    },
+    {
+      "id": "p13-s18",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Era a mesma montanha.",
+      "fala": "Era a mesma montanha.",
+      "hash": "c6fdd4b41b"
+    },
+    {
+      "id": "p13-s19",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "E o nome era o mesmo da capa do livro.",
+      "fala": "E o nome era o mesmo da capa do livro.",
+      "hash": "207bcdfb86"
+    },
+    {
+      "id": "p13-s20",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Uma coisa sozinha podia ser por acaso.",
+      "fala": "Uma coisa sozinha podia ser por acaso.",
+      "hash": "3adfa0c622"
+    },
+    {
+      "id": "p13-s21",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "As duas juntas, não.",
+      "fala": "As duas juntas, não.",
+      "hash": "854f097bf8"
+    },
+    {
+      "id": "p13-s22",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Então o papel era dele!",
+      "fala": "Então o papel era dele!",
+      "hash": "245e106453"
+    },
+    {
+      "id": "p13-s23",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "E ninguém risca uma pedra de longe.",
+      "fala": "E ninguém risca uma pedra de longe.",
+      "hash": "8e9b0bc57e"
+    },
+    {
+      "id": "p13-s24",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Ele chegou até ali e pôs a mão onde estava a minha.",
+      "fala": "Ele chegou até ali e pôs a mão onde estava a minha.",
+      "hash": "9ff9d3b175"
+    },
+    {
+      "id": "p13-s25",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Não era brincadeira.",
+      "fala": "Não era brincadeira.",
+      "hash": "2384250691"
+    },
+    {
+      "id": "p13-s26",
+      "pagina": 13,
+      "paragrafo": 2,
+      "texto": "Deixei a mão mais um pouco.",
+      "fala": "Deixei a mão mais um pouco.",
+      "hash": "65c946beb4"
+    },
+    {
+      "id": "p13-s27",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Ele chegou ao centro! — gritou o tio.",
+      "fala": "Ele chegou ao centro! gritou o tio.",
+      "hash": "cb3c17d09b"
+    },
+    {
+      "id": "p13-s28",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Não — falei, com o CADERNO na outra mão.",
+      "fala": "Não, falei, com o caderno na outra mão.",
+      "hash": "1c3ea744f8"
+    },
+    {
+      "id": "p13-s29",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— A pedra conta que ele chegou até aqui.",
+      "fala": "A pedra conta que ele chegou até aqui.",
+      "hash": "e9a524e60e"
+    },
+    {
+      "id": "p13-s30",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "Daqui para baixo, ela não conta nada.",
+      "fala": "Daqui para baixo, ela não conta nada.",
+      "hash": "c15456ee76"
+    },
+    {
+      "id": "p13-s31",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Esperei a bronca.",
+      "fala": "Esperei a bronca.",
+      "hash": "7a657a33e2"
+    },
+    {
+      "id": "p13-s32",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Muito bem! — disse o tio.",
+      "fala": "Muito bem! disse o tio.",
+      "hash": "b360b5a0ce"
+    },
+    {
+      "id": "p13-s33",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Então vamos ver o resto!",
+      "fala": "Então vamos ver o resto!",
+      "hash": "86dec6d9d1"
+    },
+    {
+      "id": "p13-s34",
+      "pagina": 13,
+      "paragrafo": 3,
+      "texto": "— Eu ainda segurava o papel na pedra, bico com bico.",
+      "fala": "Eu ainda segurava o papel na pedra, bico com bico.",
+      "hash": "14c7f8888c"
     },
     {
       "id": "p14-s0",
       "pagina": 14,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Laboratório 3. O relógio de sombra. Em rascunho",
-      "fala": "Laboratório 3. O relógio de sombra. Em rascunho",
-      "hash": "ac2ed23016"
+      "texto": "Laboratório 3. O relógio de sombra. Um lápis e uma lanterna",
+      "fala": "Laboratório 3. O relógio de sombra. Um lápis e uma lanterna",
+      "hash": "16e83b67b9"
     },
     {
       "id": "p14-s1",
       "pagina": 14,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "A sombra do bico não para quieta.",
+      "fala": "A sombra do bico não para quieta.",
+      "hash": "457e814cd7"
+    },
+    {
+      "id": "p14-s2",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Quando a sombra fica mais curtinha?",
+      "fala": "Quando a sombra fica mais curtinha?",
+      "hash": "14b570befd"
+    },
+    {
+      "id": "p14-s3",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Ponha um lápis em pé na mesa e apague a luz.",
+      "fala": "Ponha um lápis em pé na mesa e apague a luz.",
+      "hash": "04b2e09ab3"
+    },
+    {
+      "id": "p14-s4",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Peça a um adulto para passear com a lanterna em volta dele, embaixo e no alto.",
+      "fala": "Peça a um adulto para passear com a lanterna em volta dele, embaixo e no alto.",
+      "hash": "dd1fb5cb16"
+    },
+    {
+      "id": "p14-s5",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "A sombra cresce, encolhe, muda de lado.",
+      "fala": "A sombra cresce, encolhe, muda de lado.",
+      "hash": "6da436efc5"
+    },
+    {
+      "id": "p14-s6",
+      "pagina": 14,
+      "paragrafo": 1,
+      "texto": "Onde estava a lanterna quando a sombra ficou bem curtinha?",
+      "fala": "Onde estava a lanterna quando a sombra ficou bem curtinha?",
+      "hash": "4a38a3f892"
     },
     {
       "id": "p15-s0",
       "pagina": 15,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 12. A sombra. Em rascunho",
-      "fala": "Capítulo 12. A sombra. Em rascunho",
-      "hash": "f3834637b1"
+      "texto": "Capítulo 12. A sombra. Na ponta dos pés",
+      "fala": "Capítulo 12. A sombra. Na ponta dos pés",
+      "hash": "1d99545c38"
     },
     {
       "id": "p15-s1",
       "pagina": 15,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "— A sombra muda o dia inteiro — disse o tio.",
+      "fala": "A sombra muda o dia inteiro, disse o tio.",
+      "hash": "193865d39d"
+    },
+    {
+      "id": "p15-s2",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "— Só ao meio-dia ela é a mais curtinha de todas.",
+      "fala": "Só ao meio-dia ela é a mais curtinha de todas.",
+      "hash": "1a6c42b532"
+    },
+    {
+      "id": "p15-s3",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Por isso é essa que conta.",
+      "fala": "Por isso é essa que conta.",
+      "hash": "5f3f4edada"
+    },
+    {
+      "id": "p15-s4",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "— Só faltava o sol.",
+      "fala": "Só faltava o sol.",
+      "hash": "1a3c691432"
+    },
+    {
+      "id": "p15-s5",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "As NUVENS continuaram lá, três dias.",
+      "fala": "As nuvens continuaram lá, três dias.",
+      "hash": "65105045cb"
+    },
+    {
+      "id": "p15-s6",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "O tio brigava com elas, de dedo em pé, e elas nem ligavam.",
+      "fala": "O tio brigava com elas, de dedo em pé, e elas nem ligavam.",
+      "hash": "83db750764"
+    },
+    {
+      "id": "p15-s7",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Hans empilhou pedras e fez um abrigo.",
+      "fala": "Hans empilhou pedras e fez um abrigo.",
+      "hash": "ff9b5d5dfa"
+    },
+    {
+      "id": "p15-s8",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Cabíamos os três, se ninguém se coçasse.",
+      "fala": "Cabíamos os três, se ninguém se coçasse.",
+      "hash": "19280d00b3"
+    },
+    {
+      "id": "p15-s9",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Junho estava acabando.",
+      "fala": "Junho estava acabando.",
+      "hash": "da77406420"
+    },
+    {
+      "id": "p15-s10",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Depois de junho, a sombra do meio-dia vai crescendo, devagarinho, e passa do poço.",
+      "fala": "Depois de junho, a sombra do meio-dia vai crescendo, devagarinho, e passa do poço.",
+      "hash": "96c75eac86"
+    },
+    {
+      "id": "p15-s11",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Aí, só no ano que vem!",
+      "fala": "Aí, só no ano que vem!",
+      "hash": "2ff6d8954e"
+    },
+    {
+      "id": "p15-s12",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Era o bom motivo que eu queria para voltar.",
+      "fala": "Era o bom motivo que eu queria para voltar.",
+      "hash": "55d33530e4"
+    },
+    {
+      "id": "p15-s13",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Abri o caderno para anotar e dei com a lista.",
+      "fala": "Abri o caderno para anotar e dei com a lista.",
+      "hash": "7d46cff099"
+    },
+    {
+      "id": "p15-s14",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "QUENTE, três.",
+      "fala": "QUENTE, três.",
+      "hash": "ac3057ed8c"
+    },
+    {
+      "id": "p15-s15",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "FRESCO, três.",
+      "fala": "FRESCO, três.",
+      "hash": "d13f1f877a"
+    },
+    {
+      "id": "p15-s16",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Continuava empatada.",
+      "fala": "Continuava empatada.",
+      "hash": "b83ed9d41b"
+    },
+    {
+      "id": "p15-s17",
+      "pagina": 15,
+      "paragrafo": 1,
+      "texto": "Fechei sem anotar nada.",
+      "fala": "Fechei sem anotar nada.",
+      "hash": "450760f745"
+    },
+    {
+      "id": "p15-s18",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "No quarto dia, o SOL abriu.",
+      "fala": "No quarto dia, o sol abriu.",
+      "hash": "329caa2bbe"
+    },
+    {
+      "id": "p15-s19",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "O tio, de costas, ainda brigava com a última nuvem.",
+      "fala": "O tio, de costas, ainda brigava com a última nuvem.",
+      "hash": "71731bfadc"
+    },
+    {
+      "id": "p15-s20",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Hans arrumava a sacola.",
+      "fala": "Hans arrumava a sacola.",
+      "hash": "d390c5b212"
+    },
+    {
+      "id": "p15-s21",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Só eu vi, no chão, a sombra fina do bico.",
+      "fala": "Só eu vi, no chão, a sombra fina do bico.",
+      "hash": "ecd6b509fb"
+    },
+    {
+      "id": "p15-s22",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Minhas mãos foram para trás das costas, como no dia em que escondi a folha.",
+      "fala": "Minhas mãos foram para trás das costas, como no dia em que escondi a folha.",
+      "hash": "8e28c840e1"
+    },
+    {
+      "id": "p15-s23",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "Ficaram lá um pouquinho.",
+      "fala": "Ficaram lá um pouquinho.",
+      "hash": "390bc447ff"
+    },
+    {
+      "id": "p15-s24",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "— Tio!",
+      "fala": "Tio!",
+      "hash": "f3d8152358"
+    },
+    {
+      "id": "p15-s25",
+      "pagina": 15,
+      "paragrafo": 2,
+      "texto": "A sombra! — gritei.",
+      "fala": "A sombra! gritei.",
+      "hash": "c84175dc7b"
+    },
+    {
+      "id": "p15-s26",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Ela andava devagar.",
+      "fala": "Ela andava devagar.",
+      "hash": "15a731677b"
+    },
+    {
+      "id": "p15-s27",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "O tio andava junto, na ponta dos pés, para ela não fugir.",
+      "fala": "O tio andava junto, na ponta dos pés, para ela não fugir.",
+      "hash": "3a3a0dd400"
+    },
+    {
+      "id": "p15-s28",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Ao meio-dia, a ponta encostou no POÇO do meio.",
+      "fala": "Ao meio-dia, a ponta encostou no poço do meio.",
+      "hash": "cc49554b30"
+    },
+    {
+      "id": "p15-s29",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "— Onde ela encostar, é ali que se entra — disse ele, baixinho.",
+      "fala": "Onde ela encostar, é ali que se entra, disse ele, baixinho.",
+      "hash": "48f256333f"
+    },
+    {
+      "id": "p15-s30",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "Olhou para mim.",
+      "fala": "Olhou para mim.",
+      "hash": "96f3ec43ed"
+    },
+    {
+      "id": "p15-s31",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "— Vamos?",
+      "fala": "Vamos?",
+      "hash": "ca1d569ca4"
+    },
+    {
+      "id": "p15-s32",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "— Vamos — respondi.",
+      "fala": "Vamos, respondi.",
+      "hash": "d65c56313f"
+    },
+    {
+      "id": "p15-s33",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "— Em frente — disse Hans.",
+      "fala": "Em frente, disse Hans.",
+      "hash": "103fc873d0"
+    },
+    {
+      "id": "p15-s34",
+      "pagina": 15,
+      "paragrafo": 3,
+      "texto": "A ponta da sombra estava na beirada, com três pares de botas ao lado.",
+      "fala": "A ponta da sombra estava na beirada, com três pares de botas ao lado.",
+      "hash": "e95eee9062"
     },
     {
       "id": "p16-s0",
       "pagina": 16,
       "paragrafo": -1,
       "titulo": true,
-      "texto": "Capítulo 13. Para baixo. Em rascunho",
-      "fala": "Capítulo 13. Para baixo. Em rascunho",
-      "hash": "18a1f13d6b"
+      "texto": "Capítulo 13. Para baixo. Já chegamos?",
+      "fala": "Capítulo 13. Para baixo. Já chegamos?",
+      "hash": "7cb3cc6d87"
     },
     {
       "id": "p16-s1",
       "pagina": 16,
       "paragrafo": 0,
-      "texto": "Este texto está sendo escrito.",
-      "fala": "Este texto está sendo escrito.",
-      "hash": "39027dfaf8"
+      "texto": "Hans nos puxou um passo para trás.",
+      "fala": "Hans nos puxou um passo para trás.",
+      "hash": "a18ea332ce"
+    },
+    {
+      "id": "p16-s2",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Ninguém ia espiar o poço sem corda.",
+      "fala": "Ninguém ia espiar o poço sem corda.",
+      "hash": "ee3b828506"
+    },
+    {
+      "id": "p16-s3",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Ele amarrou nós três na mesma CORDA: o tio, eu e ele.",
+      "fala": "Ele amarrou nós três na mesma corda: o tio, eu e ele.",
+      "hash": "f5d28f9f18"
+    },
+    {
+      "id": "p16-s4",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Só então olhei para baixo.",
+      "fala": "Só então olhei para baixo.",
+      "hash": "59080d37ab"
+    },
+    {
+      "id": "p16-s5",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Não devia.",
+      "fala": "Não devia.",
+      "hash": "b1ece8078a"
+    },
+    {
+      "id": "p16-s6",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "O mundo rodou, e a mão de Hans já estava no meu ombro.",
+      "fala": "O mundo rodou, e a mão de Hans já estava no meu ombro.",
+      "hash": "c9c1389a06"
+    },
+    {
+      "id": "p16-s7",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "— E como a gente volta? — perguntei.",
+      "fala": "E como a gente volta? perguntei.",
+      "hash": "d9de961811"
+    },
+    {
+      "id": "p16-s8",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Ele mostrou os degraus na pedra, uns largos, outros tortos.",
+      "fala": "Ele mostrou os degraus na pedra, uns largos, outros tortos.",
+      "hash": "cb104105f5"
+    },
+    {
+      "id": "p16-s9",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "— Por aqui.",
+      "fala": "Por aqui.",
+      "hash": "d4abc0b171"
+    },
+    {
+      "id": "p16-s10",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Fomos descendo, um degrau de cada vez.",
+      "fala": "Fomos descendo, um degrau de cada vez.",
+      "hash": "4aa01c4e23"
+    },
+    {
+      "id": "p16-s11",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Contei as paradas, como tinha contado os DEGRAUS da torre.",
+      "fala": "Contei as paradas, como tinha contado os degraus da torre.",
+      "hash": "2770a11cf1"
+    },
+    {
+      "id": "p16-s12",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Na primeira, o tio perguntou: — Já chegamos?",
+      "fala": "Na primeira, o tio perguntou: Já chegamos?",
+      "hash": "660ea2e1ce"
+    },
+    {
+      "id": "p16-s13",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "— Não — disse Hans.",
+      "fala": "Não, disse Hans.",
+      "hash": "3383d0d9f9"
+    },
+    {
+      "id": "p16-s14",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "Na segunda: — Já chegamos?",
+      "fala": "Na segunda: Já chegamos?",
+      "hash": "fc904dd331"
+    },
+    {
+      "id": "p16-s15",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "— Não.",
+      "fala": "Não.",
+      "hash": "f6f13c37e0"
+    },
+    {
+      "id": "p16-s16",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "— Na quinta, o tio só abriu a boca.",
+      "fala": "Na quinta, o tio só abriu a boca.",
+      "hash": "31e63e6756"
+    },
+    {
+      "id": "p16-s17",
+      "pagina": 16,
+      "paragrafo": 1,
+      "texto": "— Não — disse Hans.",
+      "fala": "Não, disse Hans.",
+      "hash": "3383d0d9f9"
+    },
+    {
+      "id": "p16-s18",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Lá em cima, a boca do poço ia encolhendo.",
+      "fala": "Lá em cima, a boca do poço ia encolhendo.",
+      "hash": "3bccbfe55a"
+    },
+    {
+      "id": "p16-s19",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Primeiro, era uma lagoa de céu.",
+      "fala": "Primeiro, era uma lagoa de céu.",
+      "hash": "18f6d19715"
+    },
+    {
+      "id": "p16-s20",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Depois, um prato.",
+      "fala": "Depois, um prato.",
+      "hash": "192da57d29"
+    },
+    {
+      "id": "p16-s21",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Depois, uma MOEDA.",
+      "fala": "Depois, uma moeda.",
+      "hash": "ef20bd8cf7"
+    },
+    {
+      "id": "p16-s22",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Na parada catorze, o tio já nem perguntava.",
+      "fala": "Na parada catorze, o tio já nem perguntava.",
+      "hash": "cfbbb96ff2"
+    },
+    {
+      "id": "p16-s23",
+      "pagina": 16,
+      "paragrafo": 2,
+      "texto": "Foi Hans quem falou: — Chão.",
+      "fala": "Foi Hans quem falou: Chão.",
+      "hash": "a1c2c276a1"
+    },
+    {
+      "id": "p16-s24",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Tirei o termômetro do bolso para a primeira medida.",
+      "fala": "Tirei o termômetro do bolso para a primeira medida.",
+      "hash": "f2b65d9009"
+    },
+    {
+      "id": "p16-s25",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "O risquinho estava lá em cima.",
+      "fala": "O risquinho estava lá em cima.",
+      "hash": "f7a0b08e42"
+    },
+    {
+      "id": "p16-s26",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "— É o calor do seu bolso — disse o tio.",
+      "fala": "É o calor do seu bolso, disse o tio.",
+      "hash": "78cf20a767"
+    },
+    {
+      "id": "p16-s27",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "— Deixe passar a noite na pedra.",
+      "fala": "Deixe passar a noite na pedra.",
+      "hash": "a37525cbb9"
+    },
+    {
+      "id": "p16-s28",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Amanhã ele conta direito.",
+      "fala": "Amanhã ele conta direito.",
+      "hash": "7c230b546e"
+    },
+    {
+      "id": "p16-s29",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "— Depois deixou a lanterna acesa, bem do meu lado, e se deitou.",
+      "fala": "Depois deixou a lanterna acesa, bem do meu lado, e se deitou.",
+      "hash": "9ea9701cce"
+    },
+    {
+      "id": "p16-s30",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "— Esqueci de novo — resmungou, de olhos fechados.",
+      "fala": "Esqueci de novo, resmungou, de olhos fechados.",
+      "hash": "7823b062a9"
+    },
+    {
+      "id": "p16-s31",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Empurrei o pão para perto dele e deitei de costas.",
+      "fala": "Empurrei o pão para perto dele e deitei de costas.",
+      "hash": "b84b3d68e0"
+    },
+    {
+      "id": "p16-s32",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Lá no alto, a moeda continuava clara.",
+      "fala": "Lá no alto, a moeda continuava clara.",
+      "hash": "7e6252d907"
+    },
+    {
+      "id": "p16-s33",
+      "pagina": 16,
+      "paragrafo": 3,
+      "texto": "Estiquei o braço, fechei um olho, e meu polegar quase cobriu o céu inteiro.",
+      "fala": "Estiquei o braço, fechei um olho, e meu polegar quase cobriu o céu inteiro.",
+      "hash": "9296345495"
     }
   ],
-  "palavras": [],
+  "palavras": [
+    {
+      "slug": "papel",
+      "palavra": "PAPEL",
+      "silabas": "PA • PEL",
+      "fala": "pa... pel... papel!",
+      "hash": "c1fcc05b74"
+    },
+    {
+      "slug": "terra",
+      "palavra": "TERRA",
+      "silabas": "TER • RA",
+      "fala": "ter... ra... terra!",
+      "hash": "0aeb5a3c9c"
+    },
+    {
+      "slug": "pijama",
+      "palavra": "PIJAMA",
+      "silabas": "PI • JA • MA",
+      "fala": "pi... ja... ma... pijama!",
+      "hash": "a0d273a531"
+    },
+    {
+      "slug": "pedras",
+      "palavra": "PEDRAS",
+      "silabas": "PE • DRAS",
+      "fala": "pe... dras... pedras!",
+      "hash": "c37c13c427"
+    },
+    {
+      "slug": "calca",
+      "palavra": "CALÇA",
+      "silabas": "CAL • ÇA",
+      "fala": "cal... ça... calça!",
+      "hash": "afd20b7a6c"
+    },
+    {
+      "slug": "lupa",
+      "palavra": "LUPA",
+      "silabas": "LU • PA",
+      "fala": "lu... pa... lupa!",
+      "hash": "acacfa50b0"
+    },
+    {
+      "slug": "areia",
+      "palavra": "AREIA",
+      "silabas": "A • REI • A",
+      "fala": "a... rei... a... areia!",
+      "hash": "e2f9b000df"
+    },
+    {
+      "slug": "folha",
+      "palavra": "FOLHA",
+      "silabas": "FO • LHA",
+      "fala": "fo... lha... folha!",
+      "hash": "4422dce449"
+    },
+    {
+      "slug": "janela",
+      "palavra": "JANELA",
+      "silabas": "JA • NE • LA",
+      "fala": "ja... ne... la... janela!",
+      "hash": "bbe7f34242"
+    },
+    {
+      "slug": "espelho",
+      "palavra": "ESPELHO",
+      "silabas": "ES • PE • LHO",
+      "fala": "es... pe... lho... espelho!",
+      "hash": "44625caf88"
+    },
+    {
+      "slug": "chave",
+      "palavra": "CHAVE",
+      "silabas": "CHA • VE",
+      "fala": "cha... ve... chave!",
+      "hash": "8aa296e4c1"
+    },
+    {
+      "slug": "vulcao",
+      "palavra": "VULCÃO",
+      "silabas": "VUL • CÃO",
+      "fala": "vul... cão... vulcão!",
+      "hash": "dbfeba54b1"
+    },
+    {
+      "slug": "sombra",
+      "palavra": "SOMBRA",
+      "silabas": "SOM • BRA",
+      "fala": "som... bra... sombra!",
+      "hash": "6f90246e4b"
+    },
+    {
+      "slug": "pedra",
+      "palavra": "PEDRA",
+      "silabas": "PE • DRA",
+      "fala": "pe... dra... pedra!",
+      "hash": "33e255fd2c"
+    },
+    {
+      "slug": "colher",
+      "palavra": "COLHER",
+      "silabas": "CO • LHER",
+      "fala": "co... lher... colher!",
+      "hash": "2c48e1e03f"
+    },
+    {
+      "slug": "pao",
+      "palavra": "PÃO",
+      "silabas": "PÃO",
+      "fala": "pão... pão!",
+      "hash": "ae3e43ec9a"
+    },
+    {
+      "slug": "maca",
+      "palavra": "MAÇÃ",
+      "silabas": "MA • ÇÃ",
+      "fala": "ma... çã... maçã!",
+      "hash": "381cd99325"
+    },
+    {
+      "slug": "caixa",
+      "palavra": "CAIXA",
+      "silabas": "CAI • XA",
+      "fala": "cai... xa... caixa!",
+      "hash": "343bad5274"
+    },
+    {
+      "slug": "termometro",
+      "palavra": "TERMÔMETRO",
+      "silabas": "TER • MÔ • ME • TRO",
+      "fala": "ter... mô... me... tro... termômetro!",
+      "hash": "a86658e17f"
+    },
+    {
+      "slug": "tinteiro",
+      "palavra": "TINTEIRO",
+      "silabas": "TIN • TEI • RO",
+      "fala": "tin... tei... ro... tinteiro!",
+      "hash": "1ec95d349e"
+    },
+    {
+      "slug": "bussolas",
+      "palavra": "BÚSSOLAS",
+      "silabas": "BÚS • SO • LAS",
+      "fala": "bús... so... las... bússolas!",
+      "hash": "7cb45c1f29"
+    },
+    {
+      "slug": "torre",
+      "palavra": "TORRE",
+      "silabas": "TOR • RE",
+      "fala": "tor... re... torre!",
+      "hash": "41feac62a2"
+    },
+    {
+      "slug": "sino",
+      "palavra": "SINO",
+      "silabas": "SI • NO",
+      "fala": "si... no... sino!",
+      "hash": "e255d14092"
+    },
+    {
+      "slug": "botas",
+      "palavra": "BOTAS",
+      "silabas": "BO • TAS",
+      "fala": "bo... tas... botas!",
+      "hash": "0cf26b58a9"
+    },
+    {
+      "slug": "mesa",
+      "palavra": "MESA",
+      "silabas": "ME • SA",
+      "fala": "me... sa... mesa!",
+      "hash": "9c48d7a211"
+    },
+    {
+      "slug": "noite",
+      "palavra": "NOITE",
+      "silabas": "NOI • TE",
+      "fala": "noi... te... noite!",
+      "hash": "dc9ba5cce4"
+    },
+    {
+      "slug": "neve",
+      "palavra": "NEVE",
+      "silabas": "NE • VE",
+      "fala": "ne... ve... neve!",
+      "hash": "97ccd6fedb"
+    },
+    {
+      "slug": "fumaca",
+      "palavra": "FUMAÇA",
+      "silabas": "FU • MA • ÇA",
+      "fala": "fu... ma... ça... fumaça!",
+      "hash": "4b1cc03dcd"
+    },
+    {
+      "slug": "corda",
+      "palavra": "CORDA",
+      "silabas": "COR • DA",
+      "fala": "cor... da... corda!",
+      "hash": "b020f0bafb"
+    },
+    {
+      "slug": "desenho",
+      "palavra": "DESENHO",
+      "silabas": "DE • SE • NHO",
+      "fala": "de... se... nho... desenho!",
+      "hash": "e546589b93"
+    },
+    {
+      "slug": "caderno",
+      "palavra": "CADERNO",
+      "silabas": "CA • DER • NO",
+      "fala": "ca... der... no... caderno!",
+      "hash": "471cd4ecc7"
+    },
+    {
+      "slug": "nuvens",
+      "palavra": "NUVENS",
+      "silabas": "NU • VENS",
+      "fala": "nu... vens... nuvens!",
+      "hash": "fed26024fe"
+    },
+    {
+      "slug": "sol",
+      "palavra": "SOL",
+      "silabas": "SOL",
+      "fala": "sol... sol!",
+      "hash": "5caf62891b"
+    },
+    {
+      "slug": "poco",
+      "palavra": "POÇO",
+      "silabas": "PO • ÇO",
+      "fala": "po... ço... poço!",
+      "hash": "244d70df05"
+    },
+    {
+      "slug": "degraus",
+      "palavra": "DEGRAUS",
+      "silabas": "DE • GRAUS",
+      "fala": "de... graus... degraus!",
+      "hash": "48ed3e4a0b"
+    },
+    {
+      "slug": "moeda",
+      "palavra": "MOEDA",
+      "silabas": "MO • E • DA",
+      "fala": "mo... e... da... moeda!",
+      "hash": "b19701288f"
+    }
+  ],
   "audioFalas": "viagem-ao-centro-da-terra/audio/falas/<id>.mp3",
   "falas": []
 }

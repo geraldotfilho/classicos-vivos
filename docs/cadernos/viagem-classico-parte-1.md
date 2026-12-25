@@ -369,7 +369,11 @@ Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto so
 
 | Hora | O que ficou pronto | Lotes e gasto somado |
 | :--- | :--- | :--- |
-| 23h45 | Etapa 0: rascunho vazio de 17 páginas no ar, entrada no `acervo.js`, cinco lembretes agendados (1h07 a 7h07) | fichas de Axel, Hans, Grauben e professora a caminho |
+| 23h45 | Etapa 0: rascunho vazio de 17 páginas no ar, entrada no `acervo.js`, cinco lembretes agendados (1h07 a 7h07) | fichas de Axel, Hans, Grauben e professora: `batches/lcgod2qepex6ro6xxds8epn8daruggqfv9e7`, US$ 0,10 |
+| 23h38 | Etapa 1: o capítulo 1 em duas vozes; o poeta escolheu a conversada, com três joias da outra | tio e três bancadas: `batches/k2xvptnipjwremv6tfsgh7xfwuqbwm5onyr1`, US$ 0,20 |
+| 23h39 a 23h50 | Etapa 2: os quatro blocos escritos, criticados (nenhum veto) e lapidados | 15 cenas: `batches/ney6qti4qxrxabhiac6bi2gvafhvhyw1rtck`; cratera: `batches/lmu5g7wym8nkh5cermg404kmker7rfoyrryk`; torre e Islândia: ver `lotes.txt` do cache; US$ 0,83 |
+| 23h52 | Etapa 3: um leitor sem contexto leu como criança e como pai; o poeta deu a última demão em nove capítulos; **texto congelado** | cratera, poço, capa e 5 refeitas: `batches/sj0zf4zpr5x3z3lyqc3wmr46jmyqlvld3shq`, US$ 1,27 |
+| 23h58 | Etapa 4: as 17 páginas montadas, com 35 gravuras, letras em HTML, três animações e palavras tocáveis; na `main` | última página: `batches/rr7va2sj60zph6l7a19nfytlnn3opl8yq3md`, US$ 1,33 |
 
 ### Decisões da noite
 O que foi decidido sem o humano, com o motivo e como desfazer.
