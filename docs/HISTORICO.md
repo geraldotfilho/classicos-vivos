@@ -9,7 +9,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 ## 2026-12-25 — Viagem ao Centro da Terra: a noite autônoma da Parte 1 
 - Pedido do humano: uma sessão trabalha sozinha durante a noite e entrega o rascunho completo da Parte 1, com texto e ilustração em massinha.
 - O rascunho está completo em `viagem-ao-centro-da-terra/parte-1.html`: capa, 13 capítulos e três páginas de laboratório, com texto, ilustração, letras em HTML e três animações. Diário e decisões no [caderno](cadernos/viagem-classico-parte-1.md) §6.
-- Equipe: escritora e poeta em conversas únicas, críticos de Verne e ciência, de proteção e de arte, e um leitor sem contexto. Nenhum veto.
+- Equipe: escritora e poeta em conversas únicas, críticos de Verne e ciência, de proteção e de arte, e um leitor sem contexto. Nenhum veto no texto nem nas imagens.
 - O gerador `tools/anotacoes/gerar-texto.mjs` monta a página em que o humano anota ao lado de cada parágrafo e gravura.
 - Uma entrega da noite foi para a `main` sem o registro (a checagem do GitHub acusou); corrigida no envio seguinte.
 - Não conferido: tablet de verdade, a voz de um aparelho de verdade (só simulada) e nenhuma criança leu. Gasto na API: US$ 1,49: 54 imagens geradas, 34 no livro (teto: US$ 2). Dezembro soma ~US$ 15,40.

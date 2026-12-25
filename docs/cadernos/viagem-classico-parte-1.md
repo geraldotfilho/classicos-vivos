@@ -375,6 +375,7 @@ Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto so
 | 23h52 | Etapa 3: um leitor sem contexto leu como criança e como pai; o poeta deu a última demão em nove capítulos; **texto congelado** | cratera, poço, capa e 5 refeitas: `batches/sj0zf4zpr5x3z3lyqc3wmr46jmyqlvld3shq`, US$ 1,27 |
 | 23h58 | Etapa 4: as 17 páginas montadas, com 35 gravuras, letras em HTML, três animações e palavras tocáveis; na `main` | última página: `batches/rr7va2sj60zph6l7a19nfytlnn3opl8yq3md`, US$ 1,33 |
 | 0h02 | Etapa 5: crítico de arte e proteção abriram todas as imagens; 5 refeitas, o braço de Axel em camada; toque, 🔄, virada e leitura em voz alta testados | braço: `batches/ftfbb0xxwakkds7rdbzg4v67aqf2pdu1re94`; correções: `batches/64niynemstpv5wjq0di9liq930yqlyywmpe5`; **US$ 1,49 no total** |
+| 0h06 | Etapa 6: página de anotações criada e testada (artefato privado "Viagem ao Centro da Terra: a Parte 1 para ler"), registros na `main`, lembretes apagados. **A noite terminou** | — |
 
 ### Decisões da noite
 O que foi decidido sem o humano, com o motivo e como desfazer.
