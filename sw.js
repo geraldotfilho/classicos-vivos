@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "cfb5e53c"
+        "79b728e9"
     ],
     [
         "./assets/js/texto.js",
