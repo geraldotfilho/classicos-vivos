@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: as 11 falas novas do laboratório 2 gravadas
+- Autorizado pelo humano. As falas dos degraus, de girar uma caixa de cada vez e de inclinar o aparelho, com as mesmas vozes de Axel e do tio, num lote só. O laboratório 2 está todo gravado (59 falas).
+- Conferidas com o Whisper local, sem rajadas de ruído. Em `separa`, `convite` e `qualCaixa`, a voz parece dizer "Começa", "Toca" e "inclina" em vez de "Comece", "Toque" e "incline"; em `semSensor`, "Não deu" soa como pergunta. O sentido não muda; não foram regravadas.
+- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,0071.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2 sem colisão, com degraus e inclinando o tablet
 - Pedido do humano. **Corrigido**: ao girar, o canto da caixa entrava no prato e no papel; agora ela sobe o que o canto desce, e um teste mede isso em todos os ângulos.
 - **Mais desafiador** (ideia dele: uma caixa de cada vez): a terceira caixa da história já é assim, e "Uma caixa mais difícil" abre quatro degraus, até "uma coisa ou duas?". Regras no [caderno](cadernos/viagem-classico-parte-1.md) §7.
