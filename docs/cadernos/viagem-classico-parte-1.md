@@ -7,7 +7,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
-| 2 Laboratórios e visual | 🟡 os três laboratórios jogáveis no rascunho; o 3 com arte provisória (§7) | 2026-12-25 | ver o Diário da noite |
+| 2 Laboratórios e visual | 🟡 os três laboratórios jogáveis no rascunho, com arte e vozes (§7) | 2026-12-25 | ver o Diário da noite |
 | **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
@@ -415,7 +415,7 @@ Ele pediu um jogo que fique mais desafiador e sugeriu girar uma caixa de cada ve
 - **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo? entende, sem ajuda, que agora é uma caixa de cada vez? em que degrau para? inclinar ajuda ou atrapalha?
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/caixa/index.html?fase=1` a `3` (história), `4` a `7` (degraus 1 a 4), `grauben`, `esconder`.
 
-### Ficha do laboratório 3: o relógio de sombra (aprovada em 2026-12-25; lapidada pela equipe; no rascunho para teste, com arte provisória)
+### Ficha do laboratório 3: o relógio de sombra (aprovada em 2026-12-25; lapidada pela equipe; testada pelo humano no tablet; com arte e vozes)
 Pedido do humano: planejar "muito bem o três, para ser ainda melhor que o primeiro". Ele gostou do 1 porque se encaixa na história e tem espírito científico; achou o 2 posto à força. Aprovou em conversa a linha geral: miniatura da cratera, a sombra que só aparece uma vez, junho.
 
 #### As decisões do humano (2026-12-25, na página de anotações)
@@ -500,10 +500,10 @@ Estão no livro desde 2026-12-25 (`parte-1.html`, capítulos 6, 7, 11 e 12 e a p
 - **Recusado**: aumentar a diferença de tamanho perto do meio-dia (sugestão do designer) fazia uma onda falsa na curva.
 
 #### Arte e som
-- **Hoje, provisória**: no pano só aparecem sombras (meu tio, Hans, a caneca), desenhadas por código; não há personagem pintado, só os retratos da fala. Se o humano gostar do teatro de sombras, a pintura encolhe para o pano, o chão e dois perfis melhores.
-- **Para pintar depois do teste**: o abrigo por dentro, com o pano liso para receber as sombras, e os perfis. Pedrinha, lanterna, cordão e marcas ficam em 3D.
-- **Sons** reais e CC0: vento lá fora, pano, pedrinha pousando, cordão correndo. Você ouve antes de ficarem.
-- **Sons de agora**: três emprestados do laboratório 2. A sombra do bico é desenhada pela conta, e aparece mesmo no tablet mais fraco.
+- **Teatro de sombras**: depois do teste do humano no tablet ("Testei no tablet, pode fazer a arte e as vozes", 2026-12-25), ficou assim de vez. Ninguém aparece pintado: meu tio e Hans são sombras no pano, tiradas do perfil dos bonecos, com o nariz do meu tio esticado para a piada. A sombra dele mexe a boca quando fala.
+- **Pintado** (`tools/arte/viagem-laboratorio-3.mjs`, 7 imagens, todas aceitas de primeira, US$ 0,18): o pano, o chão, os perfis, a mão de Hans, que pousa cada pedrinha, e a gravura da página 14, agora dentro do abrigo. Montagem local: `tools/arte/montar-abrigo-lab3.py`. O clipe de vídeo da estimativa não foi preciso.
+- **Vozes**: 46 falas (US$ 0,02), com Axel e meu tio de sempre. **Hans** ganhou voz para o "Pronto.": `pt-br-podcaster-7`, escolhida pelo Claude; o humano ainda não ouviu.
+- **Sons**: ainda três emprestados do laboratório 2; faltam o vento, o pano e o cordão (CC0, escolha dele). A sombra do bico é desenhada pela conta, e aparece mesmo no tablet mais fraco.
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/sombra/index.html?fase=marcas` (ou `palpite`, `roda`, `epoca`, `gemea`, `trocadas`, `recado`).
 
 #### O que observar no teste

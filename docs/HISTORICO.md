@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3 com arte e vozes
+- O humano testou no tablet e autorizou a arte e as vozes. O teatro de sombras ficou: o pano e o chão são pintados em massinha, as sombras saem do perfil dos bonecos, a do tio fala, e a mão de Hans pousa as pedrinhas. A página 14 ganhou gravura nova, dentro do abrigo.
+- As 46 falas gravadas, com voz nova para Hans. Conferidas com o Whisper local: todas dizem o texto; duas foram regravadas.
+- Conferido no navegador: a história em pé e deitado, a ajuda e os três jogos extras. **Não conferido**: as vozes por ouvido humano e a versão com arte no tablet. Os sons ainda são emprestados do laboratório 2.
+- Gasto na API: US$ 0,20 (arte US$ 0,18; vozes US$ 0,02), do teto de US$ 1.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3, o relógio de sombra, no rascunho
 - O humano aprovou a ficha inteira, com até US$ 1 de API. Quatro agentes a revisaram (ciências, ensino, jogo e um crítico sem contexto); o que mudou está no [caderno](cadernos/viagem-classico-parte-1.md) §7.
 - **O jogo** abre em `?page=14`: a criança leva a lanterna pelo cordão, marca as sombras da manhã, dá o palpite da tarde, aperta a roda até dois cruzamentos virarem um e muda o mês. Para jogar de novo: o par da tarde, as pedrinhas misturadas e o recado para outra pessoa. Código em `tools/laboratorios/sombra/`; a sombra sai da conta do sol no Sneffels (`sol.js`), testada no Node.

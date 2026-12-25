@@ -6,31 +6,9 @@ import { pontaJogo, solJogo, EPOCAS } from './sol.js';
 
 export const PANO = -3.4, BASE = 0.17, H0 = 5;   // H0: o jogo mostra 5 horas para cada lado do meio-dia
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
+/* Desenho de apoio (só o brilho da luz); o resto é pintura: tools/arte/viagem-laboratorio-3.mjs */
 const tela = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
 const liso = (cor, op = {}) => new THREE.MeshBasicMaterial({ color: cor, toneMapped: false, transparent: true, depthWrite: false, ...op });
-
-/* Chão de terra batida e pano de remendos, como o abrigo da gravura do capítulo 12 */
-const terra = () => tela(1024, 1024, (x, w, h) => { const im = x.createImageData(w, h); for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const u = i / w, v = j / h, k = 1 + ruido(u * 7, v * 7, 1) * 0.12 + ruido(u * 40, v * 40, 2) * 0.07 + ruido(u * 210, v * 210, 3) * 0.1 + ruido(u * 420, v * 420, 4) * 0.07; im.data.set([176 * k, 143 * k, 112 * k, 255], (j * w + i) * 4); } x.putImageData(im, 0, 0); });
-const remendos = () => tela(1024, 512, (x, w, h) => {
-    const cores = ['#b99a78', '#a98563', '#c4a987', '#9d7a5c', '#b48f72', '#c9b193']; let k = 0;
-    for (let i = 0; i < 6; i++) for (let j = 0; j < 3; j++) { x.fillStyle = cores[(k * 5 + j * 2) % 6]; k++; x.fillRect(i * w / 6, j * h / 3, w / 6 + 1, h / 3 + 1); }
-    x.globalAlpha = 0.09; for (let y = 0; y < h; y += 3) { x.fillStyle = y % 2 ? '#fff' : '#3a2010'; x.fillRect(0, y, w, 1); } for (let i = 0; i < w; i += 3) { x.fillStyle = i % 2 ? '#fff' : '#3a2010'; x.fillRect(i, 0, 1, h); }
-    x.globalAlpha = 0.65; x.strokeStyle = '#6d4a30'; x.lineWidth = 3; x.setLineDash([11, 8]); for (let i = 1; i < 6; i++) { x.beginPath(); x.moveTo(i * w / 6 + 5, 0); x.lineTo(i * w / 6 + 5, h); x.stroke(); } for (let j = 1; j < 3; j++) { x.beginPath(); x.moveTo(0, j * h / 3 + 5); x.lineTo(w, j * h / 3 + 5); x.stroke(); }
-});
-/* Os perfis que fazem sombra no pano. Só o contorno: quem está do lado de cá da luz não aparece */
-const perfil = (desenho) => { const t = tela(512, 640, (x) => { x.fillStyle = '#000'; x.strokeStyle = '#000'; x.lineCap = x.lineJoin = 'round'; desenho(x); }); return t; };
-const PERFIS = {
-    tio: (x) => {   // cabelo em pé, narigão e bigode, virado para a direita
-        x.beginPath(); x.moveTo(60, 640); x.quadraticCurveTo(70, 535, 185, 500); x.lineTo(196, 440); x.quadraticCurveTo(128, 370, 124, 265); x.quadraticCurveTo(140, 140, 250, 136); x.quadraticCurveTo(334, 142, 338, 214); x.quadraticCurveTo(362, 226, 348, 254); x.bezierCurveTo(372, 268, 446, 300, 440, 340); x.bezierCurveTo(436, 366, 396, 362, 372, 352);
-        x.bezierCurveTo(412, 362, 440, 392, 424, 428); x.bezierCurveTo(408, 408, 388, 404, 366, 404); x.bezierCurveTo(392, 434, 384, 474, 340, 478); x.quadraticCurveTo(306, 480, 300, 486); x.lineTo(304, 508); x.quadraticCurveTo(424, 536, 440, 640); x.fill();
-        for (const [a, b, c, d, e, f] of [[322, 178, 262, 140, 372, 92], [292, 160, 226, 140, 300, 48], [252, 150, 184, 160, 212, 44], [212, 156, 146, 200, 126, 72], [176, 172, 128, 238, 62, 134], [150, 220, 122, 290, 36, 214], [140, 268, 134, 344, 34, 304], [142, 320, 156, 392, 62, 392]]) { x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo((a + e) / 2 + 12, (b + f) / 2 - 8, e, f); x.quadraticCurveTo((c + e) / 2 + 8, (d + f) / 2 + 8, c, d); x.fill(); }
-    },
-    hans: (x) => {  // cabelo comprido, ombros largos e o barbão, virado para a esquerda
-        x.beginPath(); x.moveTo(510, 640); x.quadraticCurveTo(505, 530, 420, 505); x.bezierCurveTo(446, 400, 436, 290, 420, 220); x.quadraticCurveTo(390, 104, 282, 108); x.quadraticCurveTo(186, 116, 180, 210); x.quadraticCurveTo(156, 222, 172, 250); x.bezierCurveTo(150, 268, 116, 292, 126, 308); x.quadraticCurveTo(136, 322, 168, 316);
-        x.bezierCurveTo(112, 326, 78, 372, 84, 430); x.lineTo(68, 470); x.lineTo(92, 476); x.lineTo(86, 520); x.lineTo(114, 514); x.lineTo(118, 556); x.lineTo(146, 538); x.lineTo(162, 572); x.lineTo(184, 540); x.quadraticCurveTo(216, 530, 236, 506); x.quadraticCurveTo(178, 560, 172, 640); x.fill();
-    },
-    caneca: (x) => { x.beginPath(); x.roundRect(120, 330, 210, 270, 24); x.fill(); x.lineWidth = 36; x.beginPath(); x.arc(335, 460, 66, -1.4, 1.4); x.stroke(); }
-};
 
 /* Fita no chão que passa por uma lista de pontos: o caminho da sombra e a roda de cordão */
 class Fita {
@@ -45,10 +23,11 @@ const brilho = () => tela(128, 128, (x) => { const g = x.createRadialGradient(64
 let texBrilho = null;
 const halo = (tam, cor = '#ffffff') => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: texBrilho ||= brilho(), color: cor, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); s.scale.setScalar(tam); s.renderOrder = 6; return s; };
 
-export function criarCena() {
+export function criarCena(tx) {
+    for (const [m, x, y] of [[tx.pano, 1.95, 1.75], [tx.chao, 2.3, 2.3]]) { m.wrapS = m.wrapT = m === tx.pano ? THREE.RepeatWrapping : THREE.MirroredRepeatWrapping; m.repeat.set(x, y); m.offset.set(m === tx.pano ? 0.525 : 0.2, 0); }
     const g = new THREE.Group();
-    const chao = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), new THREE.MeshStandardMaterial({ map: terra(), roughness: 0.95 })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; g.add(chao);
-    const pano = new THREE.Mesh(new THREE.PlaneGeometry(18, 9, 60, 20), new THREE.MeshStandardMaterial({ map: remendos(), roughness: 1, side: THREE.DoubleSide })); { const p = pano.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 2.1) * 0.05 + ruido(p.getX(i), p.getY(i)) * 0.07); pano.geometry.computeVertexNormals(); } pano.position.set(0, 4.5, PANO - 0.12); g.add(pano);
+    const chao = new THREE.Mesh(new THREE.PlaneGeometry(18, 18), new THREE.MeshStandardMaterial({ map: tx.chao, roughness: 0.95 })); chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; g.add(chao);
+    const pano = new THREE.Mesh(new THREE.PlaneGeometry(18, 9, 60, 20), new THREE.MeshStandardMaterial({ map: tx.pano, roughness: 1, side: THREE.DoubleSide })); { const p = pano.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 2.1) * 0.05 + ruido(p.getX(i), p.getY(i)) * 0.07); pano.geometry.computeVertexNormals(); } pano.position.set(0, 4.5, PANO - 0.12); g.add(pano);
     const seixos = new Escultura(610); for (let k = 0; k < 26; k++) { const a = k * 2.4, r = 3.3 + (k % 5) * 0.32; if (Math.abs(Math.cos(a) * r) < 2.9 && Math.sin(a) * r > -2.9) continue; seixos.por(F.bola(0.09 + (k % 4) * 0.05, 9), ['#7f6a58', '#8d7763', '#6e5b4c'][k % 3], { p: [Math.cos(a) * r, 0.03, Math.sin(a) * r * 0.8 + 0.2], s: [1.2, 0.7, 1], amassa: 0.05 }); } g.add(seixos.malha());
 
     // a montanha: fina como um dente, senão ela esconde a própria sombra ao meio-dia. A sombra dela é desenhada pela conta
@@ -82,11 +61,13 @@ export function criarCena() {
 
     // teatro de sombras: cada perfil é um cartão invisível; o desenho é a projeção dele no pano, a partir da lanterna
     const uLuz = { value: V(0, 1, 0) }, uForca = { value: 1 };
-    const projetar = (nome, x, y, z, alt) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(alt * 0.8, alt), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { uLuz, uForca, uMapa: { value: perfil(PERFIS[nome]) } }, vertexShader: `uniform vec3 uLuz; varying vec2 vUv; varying float vK; void main() { vUv = uv; vec3 p = (modelMatrix * vec4(position, 1.0)).xyz; float k = (${(PANO + 0.02).toFixed(2)} - uLuz.z) / (p.z - uLuz.z); vK = k; gl_Position = projectionMatrix * viewMatrix * vec4(uLuz + (p - uLuz) * k, 1.0); }`, fragmentShader: 'uniform sampler2D uMapa; uniform float uForca; varying vec2 vUv; varying float vK; void main() { float a = texture2D(uMapa, vUv, clamp(vK - 0.6, 0.0, 4.0)).a; gl_FragColor = vec4(0.09, 0.045, 0.02, a * 0.8 * uForca); }' })); m.position.set(x, y, z); m.frustumCulled = false; m.renderOrder = 1; g.add(m); return m; };
-    const perfis = { tio: projetar('tio', -0.85, 1.15, -1.9, 1.7), hans: projetar('hans', 0.9, 1.15, -1.9, 1.7), caneca: projetar('caneca', 0.02, 0.62, -2.1, 0.6) };
+    const projetar = (mapa, x, y, z, alt) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(alt * 0.75, alt), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { uLuz, uForca, uMapa: { value: mapa } }, vertexShader: `uniform vec3 uLuz; varying vec2 vUv; varying float vK; void main() { vUv = uv; vec3 p = (modelMatrix * vec4(position, 1.0)).xyz; float k = (${(PANO + 0.02).toFixed(2)} - uLuz.z) / (p.z - uLuz.z); vK = k; gl_Position = projectionMatrix * viewMatrix * vec4(uLuz + (p - uLuz) * k, 1.0); }`, fragmentShader: 'uniform sampler2D uMapa; uniform float uForca; varying vec2 vUv; varying float vK; void main() { float a = texture2D(uMapa, vUv, clamp(vK - 0.6, 0.0, 4.0)).a; gl_FragColor = vec4(0.09, 0.045, 0.02, a * 0.8 * uForca); }' })); m.position.set(x, y, z); m.frustumCulled = false; m.renderOrder = 1; g.add(m); return m; };
+    const perfis = { tio: projetar(tx.tio, -0.98, 1.12, -1.9, 2.1), hans: projetar(tx.hans, 1.05, 1.12, -1.9, 2.1) };
+    // a mão de Hans: vem do lado da criança, pousa a pedrinha e vai embora. `mira`: onde a pedrinha está na pintura
+    const mao = new THREE.Mesh(new THREE.PlaneGeometry(1, 1).translate(0.5 - 0.186, 0.066 - 0.5, 0), new THREE.MeshBasicMaterial({ map: tx.mao, transparent: true, depthTest: false, depthWrite: false, toneMapped: false, color: '#e2bd97' })); mao.scale.set(1.0, 1.0 / (tx.mao.image.width / tx.mao.image.height), 1); mao.renderOrder = 7; mao.visible = false; mao.frustumCulled = false; g.add(mao);
 
     const c = {
-        grupo: g, bico, lanterna, luz, paradas, fantasmas, fios, caminho, dentro, roda, regua, no, cruzes, pe, perfis, raio: 2, dec: EPOCAS.junho, uForca, uLuz,
+        grupo: g, bico, lanterna, luz, paradas, fantasmas, fios, caminho, dentro, roda, regua, no, cruzes, pe, perfis, mao, maos: [tx.mao, tx.vazia], falas: [tx.tio, tx.tioFala], raio: 2, dec: EPOCAS.junho, uForca, uLuz,
         /* onde fica a lanterna na hora h: na linha que passa pela ponta do bico e pela ponta da sombra */
         noArco(h, dec = c.dec) { const s = solJogo(h, dec); return V(s.x * c.raio, 1 + s.y * c.raio, s.z * c.raio); },
         arcoVisivel(v) { arco.visible = v; },

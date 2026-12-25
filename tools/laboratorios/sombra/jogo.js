@@ -58,9 +58,17 @@ const gestoArco = (h) => (t) => { const u = Math.min(1, (t * 0.4 % 1) / 0.75); r
 const CORES = { marca: '#f0dcb4', azul: '#4a9bd6', unica: '#fff6e0' };
 function por(cor, p, cai = true) { const m = cena.pedrinha(CORES[cor], pedras.length + 1); m.position.set(p.x, cai ? 1.1 : 0, p.z); if (cai) pousos.push({ m, v: 0, fim: 0 }); pedras.push(m); return m; }
 function limpar() {
-    for (const m of pedras) { cena.grupo.remove(m); m.geometry.dispose(); } pedras = []; pousos = []; azul = null; acesa = null;
+    for (const m of pedras) { cena.grupo.remove(m); m.geometry.dispose(); } pedras = []; pousos = []; hans = null; azul = null; acesa = null;
     for (const o of [...cena.paradas, ...cena.fantasmas, ...cena.cruzes, cena.caminho.malha, cena.dentro.malha, cena.roda.malha, cena.regua.malha, cena.no, cena.pe]) o.visible = false; for (const f of cena.fios) f.malha.visible = false;
     Object.assign(estado, { r: null, aperta: false, pondo: false, palpite: null, enganos: 0, unica: false, fio: false }); for (const i of ['aqui', 'epocas', 'fim', 'passar']) $(i).hidden = true; $('ajuda').hidden = false;
+}
+/* A mão de Hans traz a pedrinha e a solta; resolve quando ela pousa */
+let hans = null;
+const marcar = (cor, p) => new Promise(fim => { hans = { t: 0, p: V(p.x, 0.1, p.z), solta: () => { por(cor, p, false); som('toc', 0.65); fim(); } }; });
+function moverHans(dt) {
+    const m = cena.mao; if (!hans) { m.visible = false; return; } const h = hans; h.t += dt * (RAPIDO ? 8 : 1); const vem = 0.55, vai = 0.75, fora = h.t < vem ? 1 - h.t / vem : Math.max(0, (h.t - vem - 0.12) / vai);
+    if (h.t >= vem && h.solta) { const f = h.solta; h.solta = null; m.material.map = cena.maos[1]; f(); } else if (h.solta) m.material.map = cena.maos[0];
+    if (fora >= 1 && !h.solta) { hans = null; m.visible = false; return; } const e = fora * fora * (3 - 2 * fora); m.visible = true; m.quaternion.copy(palco.camera.quaternion); m.position.copy(h.p).addScaledVector(V(0.25, -1, 0).applyQuaternion(m.quaternion), e * 5.5);
 }
 const ponta = (h) => pontaJogo(h, estado.dec);
 /* Leva a lanterna sozinha até uma hora */
@@ -88,8 +96,8 @@ async function marcas() {
     for (let k = 0; k < PARADAS.length; k++) {
         const h = PARADAS[k], s = cena.paradas[0]; s.visible = true; s.position.copy(cena.noArco(h)); mao(gestoArco(() => h));
         auto = async () => { auto = null; await levar(h, 1.2, vivo); }; if (k === 0) dizer(FALAS.arco);
-        if (!await ate(() => Math.abs(estado.h - h) < 0.2, vivo)) return; s.visible = false; toque = null; if (!await levar(h, 0.25, vivo)) return;
-        por('marca', ponta(h)); await espera(0.5); if (!vivo()) return; if (k === 0 && !await falas(vivo, 'pronto', 'mais')) return; estado.anda = [-H0, -1.2];
+        if (!await ate(() => Math.abs(estado.h - h) < 0.2, vivo)) return; s.visible = false; toque = null; mao(null); if (!await levar(h, 0.25, vivo)) return;
+        await marcar('marca', ponta(h)); await espera(0.4); if (!vivo()) return; if (k === 0 && !await falas(vivo, 'pronto', 'mais')) return; estado.anda = [-H0, -1.2];
     }
     auto = null; mao(null); estado.anda = null; cena.caminho.malha.visible = true; await animar(1.4, u => cena.caminho.trecho(0, 0.38 * u), vivo); if (!vivo()) return; await falas(vivo, 'caminho'); if (vivo()) palpite();
 }
@@ -108,7 +116,7 @@ async function palpite() {
     const vivo = novaCena(), h = -DO_TIO; estado.fase = 'palpite'; await levar(DO_TIO, 1, vivo); if (!await falas(vivo, 'tioEscolhe')) return; medir(DO_TIO); if (!await falas(vivo, 'medir', 'pergunta')) return;
     const p = await palpitar(vivo, DO_TIO, 'palpite'); if (!p) return; estado.anda = [DO_TIO, H0]; const s = cena.paradas[0]; s.position.copy(cena.noArco(h)); s.visible = true; dizer(FALAS.confira); mao(gestoArco(() => h));
     auto = () => { auto = null; levar(h, 2.2, vivo); }; if (!await ate(() => estado.h > h - 0.2, vivo)) return; auto = null; mao(null); toque = null; s.visible = false; if (!await levar(h, 0.3, vivo)) return;
-    por('marca', ponta(h)); medir(h); await espera(0.6); if (!vivo()) return; if (!await falas(vivo, perto(p, ponta(h), 0.45) ? 'acertou' : 'longe')) return; await animar(1.4, u => cena.caminho.trecho(0, 0.38 + 0.62 * u), vivo); if (vivo()) roda();
+    await marcar('marca', ponta(h)); if (!vivo()) return; medir(h); await espera(0.6); if (!vivo()) return; if (!await falas(vivo, perto(p, ponta(h), 0.45) ? 'acertou' : 'longe')) return; await animar(1.4, u => cena.caminho.trecho(0, 0.38 + 0.62 * u), vivo); if (vivo()) roda();
 }
 
 /* ---------- 5 e 6. A roda de cordão e a sombra sem par ---------- */
@@ -121,7 +129,7 @@ async function roda() {
     auto = null; estado.aperta = false; toque = null; Voz.calar(); await p; const r1 = estado.r; await animar(0.4, u => { estado.r = r1 * (1 - u); }, vivo); if (!vivo()) return;
     estado.r = 0; som('tlim', 0.55); clarao = 1; palco.tremor = 0.25; if (navigator.vibrate) try { navigator.vibrate(30); } catch { /* sem vibração */ } await espera(1.7); if (!vivo()) return;
     estado.cruza = false; estado.unica = true; estado.anda = [-H0, H0]; dizer(FALAS.uma); mao(gestoArco(() => 0)); auto = () => { auto = null; levar(0, 1.6, vivo); };
-    if (!await ate(() => Math.abs(estado.h) < 0.3, vivo)) return; auto = null; mao(null); toque = null; await levar(0, 0.3, vivo); if (!vivo()) return; por('unica', ponta(0)); clarao = 0.7; await espera(0.5); if (!await falas(vivo, 'alto', 'semPar')) return; epoca();
+    if (!await ate(() => Math.abs(estado.h) < 0.3, vivo)) return; auto = null; mao(null); toque = null; await levar(0, 0.3, vivo); if (!vivo()) return; await marcar('unica', ponta(0)); if (!vivo()) return; clarao = 0.7; await espera(0.5); if (!await falas(vivo, 'alto', 'semPar')) return; epoca();
 }
 
 /* ---------- 7. Por que junho ---------- */
@@ -208,7 +216,9 @@ function ligarToques() {
 /* ---------- A cada quadro ---------- */
 const ritmo = [], cor = new THREE.Color();
 function quadro(dt, t) {
-    relogio = t; const k = 1 - Math.exp(-dt * 9), c = cena; estado.h += (estado.alvo - estado.h) * k; teatro += ((estado.livre ? 1 : 0) - teatro) * (1 - Math.exp(-dt * 5)); c.uForca.value = teatro; for (const p of Object.values(c.perfis)) p.visible = teatro > 0.02;
+    relogio = t; const k = 1 - Math.exp(-dt * 9), c = cena; estado.h += (estado.alvo - estado.h) * k; teatro += ((estado.livre ? 1 : 0) - teatro) * (1 - Math.exp(-dt * 5)); c.uForca.value = teatro; for (const p of Object.values(c.perfis)) p.visible = teatro > 0.02; moverHans(dt);
+    // a sombra do meu tio fala junto com a voz
+    if (teatro > 0.02) { const fala = falante === 'tio' && Voz.falando && Math.sin(t * 21) + Math.sin(t * 13.3) > -0.25; c.perfis.tio.material.uniforms.uMapa.value = c.falas[fala ? 1 : 0]; c.perfis.tio.rotation.z = falante === 'tio' && Voz.falando ? Math.sin(t * 5) * 0.03 : 0; }
     // a lanterna: solta no teatro (embaixo, chega perto de quem faz sombra), ou presa ao cordão
     alvoL.z = -0.95 + Math.min(1, Math.max(0, (alvoL.y - 0.35) / 2.4)) * 1.7; const onde = estado.livre ? alvoL : c.noArco(estado.h, estado.dec); L.lerp(onde, estado.livre || L.distanceTo(onde) > 0.6 ? 1 - Math.exp(-dt * 7) : 1);
     const vai = (L.x - ultimo) / Math.max(dt, 0.001); ultimo = L.x; noSol = Math.max(0, noSol - dt * 1.4); c.lanterna.position.copy(L); c.lanterna.rotation.z += (Math.max(-0.35, Math.min(0.35, -vai * 0.07)) + Math.sin(t * 14) * noSol * 0.3 + Math.sin(t * 1.7) * 0.03 - c.lanterna.rotation.z) * Math.min(1, dt * 8);
@@ -237,7 +247,8 @@ function quadro(dt, t) {
 async function comecar() {
     const passo = (f) => { window.arrumando?.(f); return new Promise(r => requestAnimationFrame(() => setTimeout(r))); }; await passo(0.88); await document.fonts.load('600 40px Fredoka').catch(() => {});
     palco = new Palco($('tela'), { nivel: q.has('q') ? Number(q.get('q')) : null }); palco.cena.background = new THREE.Color('#1d110a'); palco.ceu.intensity = 0.42; palco.cena.environmentIntensity = 0.14; Object.assign(palco.sol.shadow.camera, { left: -3.6, right: 3.6, top: 3.6, bottom: -3.6 }); palco.sol.shadow.camera.updateProjectionMatrix(); await passo(0.93);
-    cena = criarCena(); palco.cena.add(cena.grupo); cena.esticar(2, EPOCAS.junho); palco.aoMedir = arrumarTela; arrumarTela(); palco.enquadrar(palco.meta, true); palco.tique.push(quadro);
+    const tex = (n) => new THREE.TextureLoader().loadAsync(`./pintura/${n}.webp`).then(t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }), nomes = { pano: 'pano', chao: 'chao', tio: 'perfil-tio', tioFala: 'perfil-tio-fala', hans: 'perfil-hans', mao: 'mao-hans', vazia: 'mao-vazia' };
+    cena = criarCena(Object.fromEntries(await Promise.all(Object.entries(nomes).map(async ([k, n]) => [k, await tex(n)])))); palco.cena.add(cena.grupo); cena.esticar(2, EPOCAS.junho); palco.aoMedir = arrumarTela; arrumarTela(); palco.enquadrar(palco.meta, true); palco.tique.push(quadro);
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } if (palco.qps) { ritmo.push(palco.qps); if (ritmo.length > 900) ritmo.shift(); } if (q.get('medir') === '1') { $('medida').hidden = false; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel}`; } }, 1000);
     ligarToques(); window.LAB = { estado, get palco() { return palco; }, get cena() { return cena; }, naTela: (x, y, z) => naTela(V(x, y, z)), arco: (h) => naTela(cena.noArco(h, estado.dec)), ponta, ajudar: () => auto && auto() };
     const f = q.get('fase'), pular = () => { limpar(); noChao(); teatro = 0; cena.caminho.malha.visible = true; for (const h of [...PARADAS, -DO_TIO]) por('marca', ponta(h), false); };

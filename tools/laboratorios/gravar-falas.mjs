@@ -16,7 +16,9 @@ setGlobalDispatcher(new EnvHttpProxyAgent({ headersTimeout: 20 * 60e3, bodyTimeo
 const AQUI = dirname(fileURLToPath(import.meta.url)), RAIZ = join(AQUI, '../..');
 const ELENCO = {
     axel: { voz: 'pt-br-training-6', estilo: 'curious, good-humored young teenager playing with a friend; natural, warm, playful, clear unhurried pace' },
-    tio: { voz: 'pt-br-concierge-3', estilo: 'elderly, deep-voiced, playful uncle with a mischievous sense of humor, a rock scientist always in a hurry, almost laughing at his own jokes; warm, never angry; clear pace for young children' }
+    tio: { voz: 'pt-br-concierge-3', estilo: 'elderly, deep-voiced, playful uncle with a mischievous sense of humor, a rock scientist always in a hurry, almost laughing at his own jokes; warm, never angry; clear pace for young children' },
+    // Hans quase não fala: voz escolhida pelo Claude no catálogo (grave, "tranquila e segura"); o humano ainda vai ouvir
+    hans: { voz: 'pt-br-podcaster-7', estilo: 'big calm Icelandic mountain guide, a man of very few words; low, serene, unhurried, matter-of-fact' }
 };
 // Só no pedido, para a voz acertar; a legenda não muda
 const dito = (t) => t.replace(/ATCHIM/g, 'atchim').replace('Sem abrir! Grauben pediu.', 'Sem abrir! A Gráuben pediu.');

@@ -43,7 +43,7 @@
     // Carregamento: baixa o jogo contando os bytes (o tamanho de cada arquivo é escrito pelo build). O que chega
     // fica no cache do navegador, e o jogo abre dali. De 0 a 85% é download; o resto, a montagem do abrigo (jogo.js chama `arrumando`).
     {
-        const ARQUIVOS = [["./jogo-8d3414e9.js",635996],["./img/pedra.webp",48106]], JOGO = './jogo-8d3414e9.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
+        const ARQUIVOS = [["./jogo-1d592748.js",640216],["./img/pedra.webp",40620],["./pintura/pano.webp",97016],["./pintura/chao.webp",72582],["./pintura/perfil-tio.webp",6994],["./pintura/perfil-tio-fala.webp",7100],["./pintura/perfil-hans.webp",4094],["./pintura/mao-hans.webp",87750],["./pintura/mao-vazia.webp",85958]], JOGO = './jogo-1d592748.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
         let feito = 0, maior = 0;
         window.arrumando = (f) => {
             maior = Math.max(maior, Math.min(1, f)); const p = Math.round(maior * 100);
