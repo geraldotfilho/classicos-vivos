@@ -108,6 +108,7 @@ Os laboratórios são **um sistema à parte**, não páginas do motor ("quero ab
   - *Cenário*: um mapa de profundidade, feito no computador e de graça (Depth Anything V2), põe cada ponto da pintura à distância certa. Peças soltas (coqueiro, nuvem) saem por recorte, e o fundo é completado.
   - *Personagem*: peça todas as poses **num lote só, com o mesmo enquadramento e os pés no mesmo lugar**; as cabeças saem tão iguais que as caras se trocam entre as poses (boca e olhos), como no stop-motion. Montagem: `tools/arte/montar-boneco-lab1.py` e `montar-praia-lab1.py`.
   - *Vídeo*: `gemini-omni-1.2-flash` anima uma imagem (US$ 0,07 por segundo em 720p; os Veo saíram da API). Não reage ao toque: serve para a **atuação do personagem**, nunca para o que a criança controla (decisão do humano, 2026-12-25: combinar as duas técnicas). Peça o clipe com a pose pintada sobre magenta no primeiro e no último quadro; `tools/arte/montar-gestos-lab1.py` recorta em quadros, e o jogo entra e sai do gesto sem salto.
+- **Inclinar o aparelho** (`nucleo/inclinar.js`): usa a parte da gravidade que puxa para o lado da tela, e por isso vale em qualquer posição de segurar. É sempre opção ao dedo, ligada por um toque.
 - Sons só reais e CC0; voz do aparelho até a narração ser gravada.
 
 ### Do resto da coleção

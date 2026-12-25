@@ -5,13 +5,32 @@ export const NOMES = { madeira: 'bola de madeira', metal: 'bola de metal', chave
 export const RODADAS = [
     { dentro: 'chaves', suspeitos: ['madeira', 'chaves'], primeiro: 'madeira' },
     { dentro: 'madeira', suspeitos: ['metal', 'chaves', 'madeira'] },
-    { dentro: 'nada', suspeitos: ['almofada', 'nada'] }
+    { dentro: 'nada', suspeitos: ['almofada', 'nada'], separadas: true }
 ];
-/* Jogar de novo: outros segredos, com os pares que se confundem */
-export const OUTRAS = [
-    [{ dentro: 'madeira', suspeitos: ['madeira', 'metal'] }, { dentro: 'metal', suspeitos: ['madeira', 'metal', 'chaves'] }],
-    [{ dentro: 'livro', suspeitos: ['chaves', 'livro', 'madeira'] }, { dentro: 'chaves', suspeitos: ['livro', 'chaves', 'metal'] }],
-    [{ dentro: 'almofada', suspeitos: ['nada', 'almofada', 'livro'] }, { dentro: 'nada', suspeitos: ['almofada', 'nada', 'chaves'] }]
+/* Depois da história, cada caixa é um degrau. Sobe o raciocínio, nunca a pressa: 1, comparar de memória, uma caixa de cada vez;
+   2, duas coisas juntas; 3, as duas ideias ao mesmo tempo; 4, nem o número de coisas se sabe, e a balança empata de propósito.
+   Uma variante de cada, por sorteio. separadas: gira uma de cada vez; cabem: quantas coisas a caixa aberta aceita */
+export const DEGRAUS = [
+    [
+        { dentro: 'livro', suspeitos: ['chaves', 'livro', 'madeira', 'almofada'], separadas: true },
+        { dentro: 'metal', suspeitos: ['madeira', 'livro', 'metal', 'chaves'], separadas: true },
+        { dentro: 'almofada', suspeitos: ['nada', 'livro', 'chaves', 'almofada'], separadas: true }
+    ],
+    [
+        { dentro: 'madeira+chaves', suspeitos: ['metal', 'chaves', 'madeira'], cabem: 2, fala: 'duasCoisas' },
+        { dentro: 'madeira+livro', suspeitos: ['livro', 'chaves', 'madeira'], cabem: 2, fala: 'duasCoisas' },
+        { dentro: 'metal+chaves', suspeitos: ['madeira', 'metal', 'chaves'], cabem: 2, fala: 'duasCoisas' }
+    ],
+    [
+        { dentro: 'metal+chaves', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'duasCoisas' },
+        { dentro: 'chaves+livro', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'duasCoisas' },
+        { dentro: 'madeira+livro', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'duasCoisas' }
+    ],
+    [
+        { dentro: 'metal', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'umaOuDuas' },
+        { dentro: 'madeira+livro', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'umaOuDuas' },
+        { dentro: 'chaves+livro', suspeitos: ['madeira', 'metal', 'chaves', 'livro'], cabem: 2, separadas: true, fala: 'umaOuDuas' }
+    ]
 ];
 export const DE_GRAUBEN = { nao: ['pedra', 'almofada', 'chaves'], sim: ['regua', 'pente', 'colher'] };
 
@@ -32,11 +51,23 @@ export const FALAS = {
     muda: ['axel', 'Não faz barulho nenhum. Será que quebrou?'],
     pratos: ['axel', 'Quando você solta, a caixa mais pesada desce. Olhe!'],
     puxe: ['axel', 'Acha que é isso? Então puxe o cordão!'],
+    separa: ['axel', 'Soltei as duas! Agora, uma de cada vez. Comece pela fechada.'],
+    compara: ['axel', 'Faça igual com a aberta. Depois, compare os papéis!'],
+
+    duasCoisas: ['tio', 'Agora escondi duas coisas. Duas! Quero ver!'],
+    umaOuDuas: ['tio', 'Será uma coisa? Serão duas? Não conto!'],
+    ponhaDuas: ['axel', 'Na caixa aberta cabem duas coisas. Para tirar uma, toque nela.'],
+
+    convite: ['axel', 'Quer segurar a caixa de verdade? Toque no botão que balança, ali em cima!'],
+    incline: ['axel', 'Segure reto. Agora incline devagar: a caixa vai junto!'],
+    qualCaixa: ['axel', 'Toque na caixa que você quer segurar. Depois, incline!'],
+    semSensor: ['axel', 'Não deu. Use o dedo, que também funciona!'],
 
     enganos: {
         peso: ['axel', 'Olhe os pratos: uma desceu mais. Não pesam igual!'],
         anda: ['axel', 'Uma rola, e a outra escorrega. Não é a mesma coisa!'],
-        som: ['axel', 'O barulho é diferente. Olhe os desenhos no papel!']
+        som: ['axel', 'O barulho é diferente. Olhe os desenhos no papel!'],
+        quantas: ['axel', 'Numa tem uma coisa só, e na outra tem duas. Conte os riscos no papel!']
     },
     segura: ['tio', 'Ainda não! Balance mais uma vez e olhe as duas.'],
     acertos: {
@@ -45,7 +76,8 @@ export const FALAS = {
         chaves: ['axel', 'Escorrega e faz tlim. Eram as chaves!'],
         livro: ['axel', 'Escorrega devagar e faz tof. Era o livrinho!'],
         almofada: ['axel', 'Quase muda e quase sem peso: almofada!'],
-        nada: ['axel', 'Nada! Tem um nada aí dentro!']
+        nada: ['axel', 'Nada! Tem um nada aí dentro!'],
+        duas: ['axel', 'As duas coisas, sem espiar! Juntamos todas as pistas!']
     },
     comoSabia: ['tio', 'Como é que você sabia?!'],
     esqueci: ['tio', 'Escondi tão bem que esqueci de pôr!'],

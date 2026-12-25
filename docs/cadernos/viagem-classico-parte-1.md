@@ -371,14 +371,28 @@ O humano disse sim às quatro decisões (termina sem resposta; uma caixa vazia; 
 1. **O brinquedo.** Caixa aberta com a bola de madeira. Depois de três batidas, a tampa cai: o gesto e o som continuam. A caixa de Grauben está à vista desde aqui.
 2. **Primeira caixa.** Axel tapa os olhos, meu tio esconde (as chaves). Axel põe a bola na gêmea, de propósito errada: "Ih, a minha fez diferente!" É assim que a gêmea se explica.
 3. **Segunda caixa, a que engana.** Dentro, a bola de madeira; suspeitos: bola de metal, chaves, bola de madeira. O peso tira a de metal, o movimento tira as chaves: só as duas pistas juntas resolvem. Ao soltar, as caixas pousam nos pratos, e a mais pesada desce.
-4. **Terceira caixa, a muda.** Suspeitos: a almofada e um cartão vazio, para o "nada" ser uma jogada visível. Está vazia: "Escondi tão bem que esqueci de pôr!"
+4. **Terceira caixa, a muda, girando uma de cada vez** (desde 2026-12-25). A vara que une as caixas cai: a criança balança a fechada, depois a aberta, e compara os papéis. Suspeitos: a almofada e um cartão vazio, para o "nada" ser uma jogada visível. Está vazia: "Escondi tão bem que esqueci de pôr!"
 5. **A caixa de Grauben**, sem cordão. Um tique-taque: é o relógio no bolso do meu tio; ela o empurra para longe. Depois risca pedra (peso), almofada (movimento; pesa igual) e chaves (som). Por fim, régua, pente ou colher de pau: na segunda que combina, Axel se espanta, porque o teste não decide. Ela guarda um palpite, ou "outra coisa".
 6. **Despedida**: "É leve, é comprido e não é relógio. O resto é palpite!" Meu tio olha para o chão: "Conheço outra coisa que ninguém nunca abriu..."
-- **Outras caixas** muda os segredos (entra o livrinho). **"Agora você esconde"**: a criança escolhe o objeto e passa o tablet a alguém.
+- **"Uma caixa mais difícil"** abre os degraus, abaixo. **"Agora você esconde"**: a criança escolhe o objeto e passa o tablet a alguém.
 - **O cordão** só aparece depois de balançar as duas caixas com um suspeito dentro: chutar não compensa.
 
+#### Os degraus, depois da história (pedido do humano, 2026-12-25)
+Ele pediu um jogo que fique mais desafiador e sugeriu girar uma caixa de cada vez e usar o giroscópio. Sobe o **raciocínio**, nunca a pressa; um botão no fim de cada caixa oferece a próxima, e parar é sempre possível.
+
+| Degrau | O que muda | O que a criança passa a fazer |
+| :--- | :--- | :--- |
+| 1 | uma caixa de cada vez, quatro suspeitos | repetir o mesmo gesto e comparar com o que ficou no papel |
+| 2 | **duas coisas** na caixa, as duas juntas | separar dois sons e dois riscos, e somar pesos |
+| 3 | duas coisas, uma caixa de cada vez | as duas ideias ao mesmo tempo |
+| 4 | uma coisa ou duas? | sempre há uma escolha errada que **empata na balança**: só o movimento e o som decidem |
+
+- Cada degrau sorteia entre três caixas; o teste prova que cada uma tem uma resposta só. Tocar num objeto da caixa aberta o tira de lá.
+- **Inclinar o aparelho** (botão 📱, desde a primeira caixa; Axel convida no degrau 1): a caixa segue o tablet, com o "reto" medido na hora e corrigido quando a criança muda de posição. Girando uma de cada vez, ela toca na que quer segurar. O iPad pede licença; sem sensor ou sem licença, o dedo faz tudo. Fica como opção, não como degrau: nem todo aparelho tem, e segurar um tablet cansa.
+- **Nada se atravessa**: a caixa sobe o tanto que o canto dela desce ao girar (`levantar`, em `fisica.js`). Antes, o canto entrava no prato e no papel.
+
 #### Quando ela erra
-- Puxar a fita com o suspeito errado não abre: meu tio segura a tampa, as duas caixas balançam sozinhas, e a diferença aparece. "As duas rolam. E o barulho, é igual?" No segundo engano, aquele suspeito sai da mesa.
+- Puxar a fita com o suspeito errado não abre: meu tio segura a tampa, as duas caixas balançam sozinhas, e a diferença aparece. "As duas rolam. E o barulho, é igual?" No segundo engano, um suspeito errado sai da mesa; só então a mãozinha aponta o certo (antes, apontava já no primeiro).
 - "Axel, faz você!" resolve qualquer passo. Sem pontos, relógio ou vidas.
 
 #### O que não pode
@@ -398,7 +412,8 @@ O humano disse sim às quatro decisões (termina sem resposta; uma caixa vazia; 
 
 #### O que a equipe mudou
 - Designer, ensino e ciências chegaram, separados, à caixa gêmea. Ciências: metal em papelão faz TUM, não tlim; flauta e pincel saíram dos palpites porque rolam. Ensino: o engano mostra a diferença em vez de entregar a resposta. Crítico: na versão anterior a balança resolvia tudo, chutar compensava e o cordão ensinava um gesto que a última caixa proibia.
-- **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo?
+- **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo? entende, sem ajuda, que agora é uma caixa de cada vez? em que degrau para? inclinar ajuda ou atrapalha?
+- **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/caixa/index.html?fase=1` a `3` (história), `4` a `7` (degraus 1 a 4), `grauben`, `esconder`.
 
 ## 6. A noite autônoma: do texto ao rascunho ilustrado
 Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.
@@ -518,4 +533,4 @@ O humano abre outra sessão para planejar os laboratórios, enquanto esta segue 
 - **Narrações** (outra sessão, desde 2026-12-25): as falas do laboratório 1 estão em `tools/laboratorios/areias/dados.js` (`FALAS`: quem fala, `tio` ou `axel`, e o texto) e hoje saem pela voz do aparelho, em `tools/laboratorios/nucleo/voz.js`. A sessão dos laboratórios não mexe nesses dois arquivos enquanto isso; se um texto precisar mudar, avisa antes. Depois de mudar qualquer coisa em `tools/laboratorios/`, rode `npm run build:laboratorios` e `partida.cjs`. As do laboratório 2 estão em `tools/laboratorios/caixa/dados.js`, no mesmo formato (há falas também dentro de `enganos`, `acertos` e `risca`); espere o teste do humano antes de gravar.
 - **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
 - **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.
-- **Voz gravada dos jogos** (desde 2026-12-25): `node tools/laboratorios/gravar-falas.mjs <jogo> --seco` diz o que falta; com `--autorizado` (só com o sim do humano), grava em `<jogo>/voz/`. Elenco: Axel `pt-br-training-6`, tio `pt-br-concierge-3`. No jogo, `import GRAVADAS from './voz/indice.json'`, `Voz.gravadas = GRAVADAS` e `Voz.preparar()` depois da abertura; o 🔁 chama `Voz.repetir`. **Mudou uma fala? Avise**, para regravar só ela. Use `--lote`: sem ele, o limite é de 10 pedidos por minuto e 100 por dia. Laboratórios 1 e 2 gravados.
+- **Voz gravada dos jogos** (desde 2026-12-25): `node tools/laboratorios/gravar-falas.mjs <jogo> --seco` diz o que falta; com `--autorizado` (só com o sim do humano), grava em `<jogo>/voz/`. Elenco: Axel `pt-br-training-6`, tio `pt-br-concierge-3`. No jogo, `import GRAVADAS from './voz/indice.json'`, `Voz.gravadas = GRAVADAS` e `Voz.preparar()` depois da abertura; o 🔁 chama `Voz.repetir`. **Mudou uma fala? Avise**, para regravar só ela. Use `--lote`: sem ele, o limite é de 10 pedidos por minuto e 100 por dia. Laboratórios 1 e 2 gravados; no 2, faltam as 11 falas novas dos degraus (~US$ 0,01), que saem na voz do aparelho até o humano autorizar.

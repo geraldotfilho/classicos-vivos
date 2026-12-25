@@ -17,20 +17,31 @@ export const COISAS = {
     colher: { peso: 1, mi: 0.36, meia: 1.18, quique: 0.1, bate: 'toc', forca: 0.4 },
     segredo: { peso: 1, mi: 0.36, meia: 1.15, quique: 0.1, bate: 'toc', forca: 0.4 }   // o que Grauben guardou: o jogo nunca diz
 };
-/* As duas batem, correm e pesam igual? */
+const ORDEM = Object.keys(COISAS);
+/* O que vai na caixa escreve-se assim: null ou 'nada', 'chaves', 'madeira+chaves' */
+export const lista = (k) => !k || k === 'nada' ? [] : k.split('+');
+export const peso = (k) => lista(k).reduce((s, n) => s + COISAS[n].peso, 0);
+const iguais = (a, b) => { const x = COISAS[a], y = COISAS[b]; return !!x.rola === !!y.rola && Math.abs(x.mi - y.mi) < 0.02 && Math.abs(x.meia - y.meia) < 0.08 && x.bate === y.bate && x.peso === y.peso; };
+/* As duas batem, correm e pesam igual? A ordem não importa */
 export const combinam = (a, b) => {
-    if (!a || !b) return a === b;
-    const x = COISAS[a], y = COISAS[b];
-    return !!x.rola === !!y.rola && Math.abs(x.mi - y.mi) < 0.02 && Math.abs(x.meia - y.meia) < 0.08 && x.bate === y.bate && x.peso === y.peso;
+    const x = lista(a), y = lista(b); if (x.length !== y.length) return false;
+    for (const n of x) { const k = y.findIndex(m => iguais(n, m)); if (k < 0) return false; y.splice(k, 1); }
+    return true;
 };
 
-export class Caixa {
-    constructor() { this.por(null); }
-    por(nome) { this.nome = nome; this.c = nome ? COISAS[nome] : null; this.x = 0; this.v = 0; this.giro = 0; }
+/* Medidas de fora da caixa e da balança. Girando, um canto desce: a caixa sobe o que ele desceu e nunca encosta no prato */
+export const FORA = { meia: MEIA + 0.12, alto: 0.62, tampa: 0.75 }, LADO = 2.0, ALT = 1.5, PRATO = 0.77, DESCE = 0.34;
+const QX = FORA.meia + 0.07, QY = FORA.alto + 0.06;
+export const levantar = (ang) => QX * Math.sin(Math.abs(ang)) + QY * Math.cos(ang) - QY;
+/* Os quatro cantos (com a tampa) de uma caixa no lugar `s` (-1 ou 1), para o teste provar que nada se atravessa */
+export const cantos = (s, ang, y, dx = 0) => [[-QX, -QY], [QX, -QY], [QX, FORA.tampa], [-QX, FORA.tampa]].map(([a, b]) => [s * LADO + dx + a * Math.cos(ang) + b * Math.sin(ang), y - a * Math.sin(ang) + b * Math.cos(ang)]);
+
+/* Um objeto solto no trilho */
+class Solto {
+    constructor(nome) { this.nome = nome; this.c = COISAS[nome]; this.x = this.v = this.giro = 0; }
     /* um passo; ang: inclinação; ax: tranco lateral da caixa. Devolve a força da batida (0 a 1) ou 0 */
     passo(dt, ang, ax) {
-        const c = this.c; if (!c) return 0;
-        const puxa = G * Math.sin(ang) - lim(ax, -34, 34), prende = c.mi * G * Math.cos(ang);
+        const c = this.c, puxa = G * Math.sin(ang) - lim(ax, -34, 34), prende = c.mi * G * Math.cos(ang);
         if (Math.abs(this.v) < 0.02 && Math.abs(puxa) <= prende) { this.v = 0; return 0; }
         const s = Math.abs(this.v) < 0.02 ? Math.sign(puxa) : Math.sign(this.v), v = this.v + (c.rola ? puxa * 5 / 7 - this.v * 0.25 : puxa - s * prende) * dt;
         this.v = !c.rola && s * v < 0 ? 0 : v;
@@ -40,22 +51,33 @@ export class Caixa {
         return f > minimo ? lim(f / 8, 0.15, 1) : 0;
     }
 }
+/* A caixa e a mão que a segura: a caixa segue o dedo por uma mola, passa do ponto e volta. Duas coisas dentro correm em
+   trilhos lado a lado (uma na frente, outra atrás) e não se esbarram */
+export class Caixa {
+    constructor() { this.por(null); this.nivelar(); }
+    /* sempre na mesma ordem, para dois papéis iguais ficarem iguais no desenho também */
+    por(k) { this.nome = k; this.itens = lista(k).sort((a, b) => ORDEM.indexOf(a) - ORDEM.indexOf(b)).map(n => new Solto(n)); this.arrumar(); }
+    /* duas coisas partem separadas, para o dedo e o olho não as confundirem; as duas caixas partem iguais */
+    arrumar() { this.itens.forEach((o, i) => { o.v = 0; o.x = this.itens.length > 1 ? (i ? 0.45 : -0.45) : 0; }); }
+    nivelar() { this.alvo = this.ang = this.vel = this.desl = this.vd = 0; this.arrumar(); }
+    passar(h, bateu) {
+        this.vel += ((lim(this.alvo, -ANGULO, ANGULO) - this.ang) * 90 - this.vel * 11) * h; this.ang = lim(this.ang + this.vel * h, -ANGULO * 1.12, ANGULO * 1.12);
+        const ax = (Math.sin(this.alvo) * 1.3 - this.desl) * 48 - this.vd * 9; this.vd += ax * h; this.desl += this.vd * h;
+        for (const o of this.itens) { const f = o.passo(h, this.ang, ax * 0.9); if (f) bateu(Math.sign(o.x), f * o.c.forca, o.c.bate, this.itens.indexOf(o)); }
+    }
+}
 
-/* A mão: a caixa segue o dedo por uma mola, passa do ponto e volta */
+/* As duas caixas e a balança. Juntas, `inclinar` move as duas; separadas, só a que está na mão */
 export class Gangorra {
-    constructor() { this.a = new Caixa(); this.b = new Caixa(); this.alvo = 0; this.ang = 0; this.vel = 0; this.desl = 0; this.vd = 0; this.sobra = 0; this.prato = 0; this.balanca = false; }
-    nivelar() { this.alvo = this.ang = this.vel = this.desl = this.vd = 0; for (const c of [this.a, this.b]) { c.x = c.v = 0; } }
-    /* `bateu(qual, lado, forca)` a cada choque */
+    constructor() { this.a = new Caixa(); this.b = new Caixa(); this.juntas = true; this.sobra = 0; this.prato = 0; this.balanca = false; }
+    inclinar(ang, qual = null) { for (const k of ['a', 'b']) this[k].alvo = this.juntas || !qual || qual === k ? ang : 0; }
+    nivelar(qual = null) { for (const k of ['a', 'b']) if (!qual || qual === k) this[k].nivelar(); }
+    /* `bateu(qual, lado, forca, som, item)` a cada choque */
     passar(dt, bateu = () => {}) {
         this.sobra = Math.min(this.sobra + dt, 0.1);
         const h = 1 / 240;
-        while (this.sobra >= h) {
-            this.sobra -= h;
-            this.vel += ((lim(this.alvo, -ANGULO, ANGULO) - this.ang) * 90 - this.vel * 11) * h; this.ang = lim(this.ang + this.vel * h, -ANGULO * 1.12, ANGULO * 1.12);
-            const ax = ((Math.sin(this.alvo) * 1.3 - this.desl) * 48 - this.vd * 9); this.vd += ax * h; this.desl += this.vd * h;
-            for (const [k, c] of [['a', this.a], ['b', this.b]]) { const f = c.passo(h, this.ang, ax * 0.9); if (f) bateu(k, Math.sign(c.x), f * c.c.forca, c.c.bate); }
-        }
-        const d = this.balanca ? lim(((this.a.c?.peso || 0) - (this.b.c?.peso || 0)) / 5, -1, 1) : 0, alvo = d && Math.abs(d) < 0.45 ? Math.sign(d) * 0.45 : d;
+        while (this.sobra >= h) { this.sobra -= h; for (const k of ['a', 'b']) this[k].passar(h, (...b) => bateu(k, ...b)); }
+        const d = this.balanca ? lim((peso(this.a.nome) - peso(this.b.nome)) / 5, -1, 1) : 0, alvo = d && Math.abs(d) < 0.45 ? Math.sign(d) * 0.45 : d;
         this.prato += (alvo - this.prato) * (1 - Math.exp(-dt * 4));   // positivo: a caixa fechada desce
     }
 }

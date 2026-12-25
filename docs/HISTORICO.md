@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2 sem colisão, com degraus e inclinando o tablet
+- Pedido do humano. **Corrigido**: ao girar, o canto da caixa entrava no prato e no papel; agora ela sobe o que o canto desce, e um teste mede isso em todos os ângulos.
+- **Mais desafiador** (ideia dele: uma caixa de cada vez): a terceira caixa da história já é assim, e "Uma caixa mais difícil" abre quatro degraus, até "uma coisa ou duas?". Regras no [caderno](cadernos/viagem-classico-parte-1.md) §7.
+- **Inclinar o aparelho** move a caixa (botão 📱), em `tools/laboratorios/nucleo/inclinar.js`, comum aos laboratórios.
+- No primeiro engano, a mãozinha não entrega mais a resposta.
+- Conferido no navegador, em pé e deitado: a partida inteira e os quatro degraus, com sensor simulado. **Não conferido**: tablet e giroscópio de verdade, a licença do iPad, e nenhuma criança jogou. As 11 falas novas saem na voz do aparelho até ele autorizar a gravação (~US$ 0,01). Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 2 com voz gravada
 - Pedido do humano. As 48 falas de "A caixa que não abre" gravadas com as mesmas vozes de Axel e do tio, e ligadas ao jogo. O 🔁 agora espera a gravação acabar.
 - `gravar-falas.mjs` ganhou `--lote`: um pedido só, pelo mesmo preço, fora dos limites de 10 por minuto e 100 por dia.

@@ -1,10 +1,9 @@
 // A mesa do laboratório 2: duas caixas gêmeas numa balança, o papel que anota as batidas e os suspeitos, em massinha 3D.
 import * as THREE from 'three';
 import { Escultura, F, massa, sorteio, ruido } from '../nucleo/massinha.js';
-import { MEIA, COISAS } from './fisica.js';
+import { MEIA, COISAS, FORA, LADO, ALT, PRATO } from './fisica.js';
 
-export const LADO = 2.0, ALT = 1.5;           // distância de cada caixa ao meio da mesa; altura do centro delas
-const L = MEIA + 0.12, H = 0.62, P = 0.75;     // meias medidas de fora
+const L = FORA.meia, H = FORA.alto, P = 0.75;     // meias medidas de fora
 const PAPELAO = '#c08a55', PAPELAO2 = '#a87443';
 
 function veios() {
@@ -50,17 +49,20 @@ export class Papel {
         const c = this.c = document.createElement('canvas'); c.width = 512; c.height = 256; this.x = c.getContext('2d'); this.t = new THREE.CanvasTexture(c); this.t.colorSpace = THREE.SRGBColorSpace; this.limpar();
         this.malha = new THREE.Mesh(new THREE.PlaneGeometry(2.9, 1.3), new THREE.MeshStandardMaterial({ map: this.t, roughness: 0.95 })); this.malha.position.set(x, 0.42, 1.62); this.malha.rotation.x = -0.95; this.malha.receiveShadow = true;
     }
-    limpar() { this.lista = []; this.u = null; this.anda = 0; this.pintar(); }
-    /* px: posição do objeto; rola: linha contínua ou tracinhos */
-    passar(dt, px, mexe, rola, tem) {
-        if (!mexe && !this.lista.length) return;
-        if (mexe) { this.anda += dt * 46; for (const q of this.lista) q.y += dt * 46; if (tem && (!this.u || Math.abs(px - this.u.x) > 0.02 || this.anda - this.u.a > 5)) { const parado = this.u && Math.abs(px - this.u.x) < 0.004; this.lista.push({ x: px, y: 26, linha: 1, rola, parado, n: (this.u?.n || 0) + 1 }); this.u = { x: px, a: this.anda, n: (this.u?.n || 0) + 1 }; } this.lista = this.lista.filter(q => q.y < 290); this.pintar(); }
+    limpar() { this.lista = []; this.u = []; this.anda = 0; this.pintar(); }
+    /* itens: os objetos soltos na caixa; cada um risca a sua linha, contínua se rola, em tracinhos se escorrega */
+    passar(dt, itens, mexe) {
+        if (!mexe) return;
+        this.anda += dt * 46; for (const q of this.lista) q.y += dt * 46;
+        itens.forEach((o, i) => { const u = this.u[i]; if (u && Math.abs(o.x - u.x) <= 0.02 && this.anda - u.a <= 5) return; const n = (u?.n || 0) + 1; this.lista.push({ x: o.x, y: 26, linha: 1, i, rola: !!o.c.rola, parado: u && Math.abs(o.x - u.x) < 0.004, n }); this.u[i] = { x: o.x, a: this.anda, n }; });
+        this.lista = this.lista.filter(q => q.y < 290); this.pintar();
     }
-    bater(lado, som, forca) { this.lista.push({ x: lado * MEIA * 0.93, y: 26, som, r: 15 + forca * 20 }); this.pintar(); }
+    /* a batida do segundo objeto fica um pouco para dentro, ao lado da do primeiro */
+    bater(lado, som, forca, item = 0) { this.lista.push({ x: lado * MEIA * (item ? 0.66 : 0.93), y: 26, som, r: 15 + forca * 20 }); this.pintar(); }
     pintar() {
         const x = this.x; x.fillStyle = '#fbf3dc'; x.fillRect(0, 0, 512, 256); x.strokeStyle = '#e4d3a8'; x.lineWidth = 2; for (let k = 0; k < 6; k++) { const y = (this.anda + k * 48) % 288; x.beginPath(); x.moveTo(0, y); x.lineTo(512, y); x.stroke(); }
-        const X = (v) => 256 + v / MEIA * 226; let u = null; x.strokeStyle = '#4a2c14'; x.lineCap = 'round'; x.lineWidth = 8;
-        for (const q of this.lista) if (q.linha) { if (u && q.n === u.n + 1 && (q.rola || Math.floor(q.n / 2) % 2 === 0 || q.parado)) { x.beginPath(); x.moveTo(X(u.x), u.y); x.lineTo(X(q.x), q.y); x.stroke(); } u = q; }
+        const X = (v) => 256 + v / MEIA * 226, ultimo = []; x.strokeStyle = '#4a2c14'; x.lineCap = 'round'; x.lineWidth = 8;
+        for (const q of this.lista) if (q.linha) { const u = ultimo[q.i]; if (u && q.n === u.n + 1 && (q.rola || Math.floor(q.n / 2) % 2 === 0 || q.parado)) { x.beginPath(); x.moveTo(X(u.x), u.y); x.lineTo(X(q.x), q.y); x.stroke(); } ultimo[q.i] = q; }
         for (const q of this.lista) if (q.som) batida(x, q.som, X(q.x), q.y, q.r);
         x.fillStyle = '#d9c79a'; x.fillRect(0, 0, 512, 10); this.t.needsUpdate = true;
     }
@@ -78,7 +80,7 @@ export function criarCaixa({ aberta = false, fita = null }) {
         if (fita) { f.por(F.caixa(0.34, 2 * H - 0.18, 0.05, 0.02), fita, { p: [0, H - 0.1, 0.05], amassa: 0.01 }); t.por(F.caixa(0.34, 0.06, 2 * P + 0.18, 0.02), fita, { p: [0, 0.08, 0], amassa: 0.01 }); for (const s of [-1, 1]) t.por(F.anel(0.2, 0.065), fita, { p: [s * 0.24, 0.24, 0.1], r: [0.3, 0, s * 0.5], s: [1.25, 0.8, 1], amassa: 0.02 }).por(F.caixa(0.13, 0.05, 0.5, 0.02), fita, { p: [s * 0.16, 0.14, 0.42], r: [0.1, s * 0.4, 0], amassa: 0.02 }); t.por(F.bola(0.12, 12), fita, { p: [0, 0.22, 0.12] }); }
         frente.add(f.malha()); tampa.add(t.malha());
     }
-    g.add(frente, tampa); return { g, frente, tampa, abre: 0, alvo: 0, coisa: null, tranco: 0 };
+    g.add(frente, tampa); return { g, frente, tampa, abre: 0, alvo: 0, coisas: [], tranco: 0, solta: 0, cai: 0 };
 }
 
 export function criarCena(tx) {
@@ -89,9 +91,11 @@ export function criarCena(tx) {
     // a balança: pé, travessão que se inclina e dois pratos que ficam sempre nivelados
     const pe = new Escultura(300).por(F.cilindro(0.5, 0.62, 0.16, 24), '#7a4a26', { p: [0, 0.08, -0.2] }).por(F.capsula(0.1, 0.72), '#b98a3c', { p: [0, 0.5, -0.2] }).por(F.bola(0.17, 16), '#d9b04e', { p: [0, 0.98, -0.2] }).malha(); g.add(pe);
     const trave = new THREE.Group(); trave.position.set(0, 0.62, -0.2); trave.add(new Escultura(301).por(F.capsula(0.075, 2 * LADO), '#b98a3c', { r: [0, 0, Math.PI / 2] }).malha()); g.add(trave);
-    const pratos = [-1, 1].map(s => { const p = new Escultura(302 + s).por(F.cilindro(1.05, 0.8, 0.1, 30), '#d3a94c', { s: [1.35, 1, 0.78], amassa: 0.02 }).por(F.capsula(0.07, 0.12), '#b98a3c', { p: [0, -0.12, 0] }).malha(); p.position.set(s * LADO, 0.72, -0.05); g.add(p); return p; });
+    const pratos = [-1, 1].map(s => { const p = new Escultura(302 + s).por(F.cilindro(1.05, 0.8, 0.1, 30), '#d3a94c', { s: [1.35, 1, 0.78], amassa: 0.02 }).por(F.capsula(0.07, 0.12), '#b98a3c', { p: [0, -0.12, 0] }).malha(); p.position.set(s * LADO, PRATO - 0.05, -0.05); g.add(p); return p; });
     const fechada = criarCaixa({ fita: '#c8402f' }), gemea = criarCaixa({ aberta: true }), dela = criarCaixa({ fita: '#4f9a3f' });
     fechada.g.position.set(-LADO, ALT, 0); gemea.g.position.set(LADO, ALT, 0); g.add(fechada.g, gemea.g, dela.g);
     const papeis = [new Papel(-LADO), new Papel(LADO)]; for (const p of papeis) g.add(p.malha);
-    return { grupo: g, trave, pratos, fechada, gemea, dela, papeis };
+    // a vara que prende uma caixa na outra: com ela, as duas giram juntas; sem ela, fica deitada na mesa
+    const vara = new Escultura(306).por(F.capsula(0.07, 2 * LADO - 0.5), '#3f7f8c', { r: [0, 0, Math.PI / 2] }).por(F.bola(0.15, 14), '#e3a51f', {}).malha(); vara.position.set(0, ALT, -P - 0.17); g.add(vara);
+    return { grupo: g, trave, pratos, fechada, gemea, dela, papeis, vara };
 }

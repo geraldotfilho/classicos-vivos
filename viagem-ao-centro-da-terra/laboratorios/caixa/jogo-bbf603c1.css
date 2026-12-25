@@ -55,3 +55,10 @@ body.alcas #fala { bottom: 50px; }
 #escolha button { white-space: nowrap; }
 @media (max-width: 700px) { #escolha button { font-size: 19px; padding: 0 16px; } }
 @media (prefers-reduced-motion: reduce) { #cordao { animation: none; } }
+/* Inclinar o aparelho: o botão balança até ser usado; a mão aberta marca a caixa que está sendo segurada */
+#inclina span { display: inline-block; font-size: 24px; }
+#inclina[aria-pressed="false"] span { animation: inclina 1.6s ease-in-out infinite; }
+#inclina[aria-pressed="true"] { background: #ffd34d; box-shadow: 0 0 18px 4px rgba(255, 211, 77, 0.75); }
+@keyframes inclina { 25% { transform: rotate(-24deg); } 75% { transform: rotate(24deg); } }
+#vez { position: fixed; z-index: 5; left: 0; top: 0; font-size: 40px; line-height: 1; pointer-events: none; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.45)); }
+@media (prefers-reduced-motion: reduce) { #inclina[aria-pressed="false"] span { animation: none; } }
