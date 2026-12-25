@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="robots" content="noindex">
+    <title>A mesa das areias • Laboratório 1 • Viagem ao Centro da Terra</title>
+    <link rel="stylesheet" href="../../../assets/css/fonts.css">
+    <link rel="stylesheet" href="./__CSS__">
+</head>
+<body>
+    <canvas id="tela" aria-label="A mesa das areias: um jogo de investigar grãos de areia com lupa e ímã"></canvas>
+    <div id="abrindo"><div class="grao-abrindo"></div><p>Arrumando a mesa…</p></div>
+    <div id="veu" aria-hidden="true"></div>
+    <div id="mao" aria-hidden="true">👆</div>
+    <div class="topo">
+        <button id="sair" type="button" aria-label="Voltar ao livro" title="Voltar ao livro">✕</button>
+        <span class="vao"></span>
+        <button id="ajuda" type="button" class="largo" hidden>Axel, faz você!</button>
+        <button id="voz" type="button" aria-label="Ligar ou desligar a voz" aria-pressed="true" title="Voz">🔊</button>
+    </div>
+    <button id="ima" type="button" aria-pressed="false" hidden><span aria-hidden="true">🧲</span>Ímã</button>
+    <div id="bandeja" role="group" aria-label="Etiquetas" hidden></div>
+    <button id="confirma" type="button" class="grande" hidden>É esta!</button>
+    <div id="fim" hidden>
+        <button id="seguir" type="button" class="grande">Continuar a história</button>
+        <button id="denovo" type="button" class="grande claro">Brincar de novo</button>
+    </div>
+    <div id="fala" aria-live="polite" hidden><img id="quem" alt=""><p id="texto"></p><button id="repetir" type="button" aria-label="Ouvir de novo">↻</button></div>
+    <output id="medida" hidden></output>
+    <script type="module" src="./__JS__"></script>
+</body>
+</html>

@@ -311,6 +311,29 @@ Pedido do humano (2026-12-25): o livro já nasce com os espaços, pensados em co
 - **Texto**: de 40 a 60 palavras. Axel chama ("Segura a lupa para mim?") e faz a pergunta.
 - **Enquanto o jogo não existe**, a página propõe algo de verdade, com o adulto: 1, lembrar as areias em que já pisou; 2, pôr um objeto numa caixa e adivinhar só sacudindo; 3, fazer a sombra de um lápis crescer e encolher com uma lanterna. Nada de "em construção".
 
+### Ficha do laboratório 1: a mesa das areias (em teste desde 2026-12-25)
+Pedidos do humano: abrir dentro da moldura do livro; areias que **não** se distingam pela cor; antes, o tio colhendo cada amostra e explicando.
+
+| Tempo | O que a criança faz | O que descobre |
+| :--- | :--- | :--- |
+| **1. As viagens** | toca num pote e é a força da natureza: vai e vem da onda, sopro na duna, vento no deserto, correnteza, vulcão e ímã. Na lupa, os grãos mudam; o tio colhe e explica | cada lugar deixa a sua marca no grão |
+| **2. As etiquetas voaram** | o tio espirra, os potes trocam de lugar; ela abre cada um, mexe nos grãos, passa o ímã e devolve a etiqueta | a prova está no grão, não na cor |
+| **3. A areia do livro** | compara os dois lados da lupa e diz com qual pote ela se parece | rio e vulcão são parecidos; o ímã separa |
+
+| Areia | A marca que a lupa mostra | No ímã |
+| :--- | :--- | :--- |
+| Praia | lisinha, brilhante, com pedaços de concha | nada |
+| Duna | miudinha, tudo quase do mesmo tamanho | nada |
+| Deserto | bolinhas foscas | nada |
+| Rio | com pontas e de todo tamanho | um ou outro grão |
+| Vulcão | cacos pretos com furinhos | muitos pulam |
+
+- **Fala de ciência com fonte**: [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11. O jogo nunca diz que toda areia preta é de vulcão: a do rio também é escura, e a comparação é com *aquele* pote.
+- **Simplificado**: os grãos são gigantes e poucos; milhares de anos cabem em dez arrastos; o ímã puxa mais longe do que na vida real.
+- **Erro vira pista**: a etiqueta errada volta com a lembrança do lugar ("Na praia tinha pedacinho de concha. Tem algum aqui?"). "Axel, faz você!" resolve qualquer passo.
+- **O que observar no teste**: os quadros por segundo no canto (só do teste; some com `?medir=0`); se ela entende o gesto sem ajuda; se as cinco viagens cansam antes das etiquetas; se separa praia, duna e deserto sem chutar.
+- **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/areias/index.html?fase=viagem&lugar=vulcao` (ou `etiquetas`, `grao`).
+
 ## 6. A noite autônoma: do texto ao rascunho ilustrado
 Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.
 

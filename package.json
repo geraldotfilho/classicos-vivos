@@ -10,6 +10,8 @@
     "build": "npm run build:fonts && npm run build:icons && npm run build:css && npm run exportar:frases && npm run exportar:traducoes && npm run build:sw",
     "build:enderecos": "node tools/build-enderecos.mjs",
     "build:previas": "python3 tools/previas-de-link.py",
+    "build:laboratorios": "node tools/build-laboratorios.mjs",
+    "testar:laboratorios": "esbuild tools/laboratorios/areias/testar.mjs --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar-areias.mjs --log-level=error && node node_modules/.cache/testar-areias.mjs",
     "build:sw": "npm run build:enderecos && node tools/build-sw.mjs && npm run situacao",
     "build:audio": "node tools/otimizar-audio.mjs",
     "testar:audio": "python3 tools/testar-audio-gate.py",
@@ -27,10 +29,13 @@
   },
   "devDependencies": {
     "@breezystack/lamejs": "^1.2.7",
+    "@dimforge/rapier3d-compat": "^0.21.0",
     "@fontsource/fredoka": "5.1.1",
     "@fontsource/nunito": "5.1.1",
     "@phosphor-icons/core": "2.1.1",
+    "esbuild": "^0.28.2",
     "tailwindcss": "3.4.17",
+    "three": "^0.188.0",
     "undici": "^6.29.1"
   }
 }

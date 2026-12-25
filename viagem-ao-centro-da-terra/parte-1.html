@@ -83,6 +83,12 @@
             .drop-zone-target[data-vg="1"] .vg-alvo { animation: none; opacity: 0.9; }
         }
 
+        /* Laboratório: abre dentro da área das páginas; a moldura e as barras do livro continuam em volta */
+        .vg-porta { display: flex; justify-content: center; padding: 10px 0 4px; }
+        .vg-entrar { display: inline-flex; align-items: center; gap: 10px; min-height: 60px; padding: 0 28px; border-radius: 20px; border: 2px solid #0f766e; background: #14b8a6; color: #fff; font: 600 22px Fredoka, sans-serif; box-shadow: 0 5px 0 #0f766e; }
+        .vg-entrar:active { transform: translateY(4px); box-shadow: 0 1px 0 #0f766e; }
+        .vg-laboratorio { position: absolute; inset: 0; z-index: 60; width: 100%; height: 100%; border: 0; border-radius: 14px; background: #3a2416; }
+
         /* Palavras para tocar na cena: só as do momento que está à vista */
         #drop-zone-1:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
         #drop-zone-1:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
@@ -149,7 +155,7 @@
        VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 1: O PAPEL QUE CAIU DO LIVRO
        Adaptação de Júlio Verne, capítulos I a XVII. Rascunho.
        Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-1.md.
-       As páginas de laboratório (🔬) são de espera: o jogo vem depois (caderno §7).
+       Laboratório 1 (🔬): jogo em teste, em ./laboratorios/areias/; os outros dois são páginas de espera (caderno §7).
        ========================================================================= */
     /* Gravuras em momentos: a página guarda em qual momento está (VG.momento[i]); a cena sai daí (realCena),
        e o motor troca a imagem. Letras, sombra e boca do poço entram por cima, conforme data-vg. */
@@ -235,6 +241,40 @@
         VG.ir(api, n);
         if (VG.aoIr[i] && VG.aoIr[i][n]) VG.aoIr[i][n]();
     });
+    /* Laboratórios: um jogo à parte, numa janela por cima das páginas. Sair ou virar a página o desmonta e libera a memória.
+       Os jogos ficam em ./laboratorios/<nome>/ e nascem de tools/laboratorios/ (npm run build:laboratorios). */
+    const Laboratorio = {
+        janela: null,
+        abrir(nome) {
+            if (Laboratorio.janela) return;
+            stopReadingPage();
+            const j = Laboratorio.janela = document.createElement('iframe');
+            j.className = 'vg-laboratorio'; j.title = 'Laboratório'; j.src = `./laboratorios/${nome}/index.html`; j.allow = 'autoplay; fullscreen';
+            document.getElementById('pages-viewport').append(j);
+            j.addEventListener('load', () => j.contentWindow && j.contentWindow.focus());
+            // Anterior, Próxima, teclado ou marcador: se a página saiu de vista, o laboratório fecha
+            const pagina = document.getElementById(`page-${currentPage}`);
+            Laboratorio.vigia = new MutationObserver(() => { if (pagina.classList.contains('page-hidden')) Laboratorio.fechar(); });
+            Laboratorio.vigia.observe(pagina, { attributes: true, attributeFilter: ['class'] });
+        },
+        fechar() {
+            if (!Laboratorio.janela) return;
+            Laboratorio.vigia.disconnect();
+            Laboratorio.janela.remove();
+            Laboratorio.janela = null;
+        }
+    };
+    if (typeof document !== 'undefined') {
+        document.addEventListener('click', (ev) => {
+            const b = ev.target.closest('[data-laboratorio]');
+            if (b) Laboratorio.abrir(b.dataset.laboratorio);
+        });
+        window.addEventListener('message', (ev) => {
+            if (!Laboratorio.janela || ev.source !== Laboratorio.janela.contentWindow || ev.origin !== location.origin) return;
+            if (ev.data.acao === 'sair') Laboratorio.fechar();
+            if (ev.data.acao === 'seguir') { Laboratorio.fechar(); goToPage(currentPage + 1); }
+        });
+    }
     window.LIVRO = {
         obra: 'Viagem ao Centro da Terra',
         autor: 'Júlio Verne',
@@ -355,9 +395,10 @@
 
                     E você, em quais areias já pisou? Conte para quem está lendo com você. Era clara ou escura? Fininha ou grossa? Alguma estava tão quente que você saiu pulando?`,
                 cena: {
-                    real: 'p3-real.webp', emoji: '🔬',
-                    alt: 'Uma mesa de madeira com cinco potes de areia de cores diferentes, uma lupa, um ímã vermelho e um pires com um pouquinho de areia preta',
-                    legendaReal: 'A mesa das areias'
+                    real: 'p3-mesa.webp', emoji: '🔬',
+                    alt: 'Uma mesa de madeira com cinco potes de areia quase da mesma cor, uma lupa, um ímã vermelho e um pires com um pouquinho de areia preta',
+                    legendaReal: 'A mesa das areias',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="areias"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
                 }
             },
             {

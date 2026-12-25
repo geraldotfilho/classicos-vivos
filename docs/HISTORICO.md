@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: o primeiro laboratório, em teste
+- Pedido do humano: laboratórios como jogos de verdade, com física e gráficos bonitos, em vez de páginas do livro. Ele aprovou testar **Three.js com Rapier** e pediu três coisas: abrir dentro da moldura do livro, areias que não se distingam pela cor e, antes, o tio colhendo e explicando cada amostra.
+- "A mesa das areias" está no rascunho da Parte 1 (`?page=3`, botão "Entrar no laboratório"): cinco viagens, as etiquetas que voaram e a areia do livro. Ficha e o que observar no teste: [caderno](cadernos/viagem-classico-parte-1.md) §7.
+- Código em `tools/laboratorios/`, montado por `npm run build:laboratorios`; `npm run testar:laboratorios` confere no Node se a física conta a ciência certa. Nada mudou em `assets/js/livro.js` nem no texto dos capítulos.
+- A ilustração da página 🔬 agora é uma imagem do próprio jogo; a antiga foi para `viagem-ao-centro-da-terra/imagens/acervo/`.
+- Conferido no navegador, em retrato e paisagem, com toques do começo ao fim. **Não conferido**: tablet de verdade (fluidez, voz, som) e nenhuma criança jogou. Faltam sons de onda e de vento, voz gravada e abrir sem internet antes da primeira visita. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: divisão do trabalho entre duas sessões
 - Pedido do humano: os laboratórios serão planejados em outra sessão, em paralelo com o texto. Quem cuida de quê, o que o texto não pode perder e como entregar: [caderno](cadernos/viagem-classico-parte-1.md) §10.
 - Nada mudou no site. Gasto na API: US$ 0,00.

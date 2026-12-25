@@ -97,12 +97,14 @@ Aí, **um laboratório por vez**, uma equipe de agentes trabalha só nele:
 - O **primeiro** aprovado vira protótipo com arte provisória, para testar no tablet a ida e a volta da história, antes de produzir os outros.
 - Lançar a equipe depende do pedido do humano (`docs/RECEITA-COORDENADOR-CLAUDE.md`).
 
-### No motor
-Hoje não existe página de jogo. O caminho, a aprovar pelo humano antes de programar:
-- um tipo de página "laboratório" no motor único, com uma **moldura comum** (entrar, voz, pular, voltar, guardar o resultado); cada jogo num arquivo próprio, carregado só quando é aberto, como já faz o Modo Desafio (`docs/arquitetura/MOTOR.md` §2.9);
-- o gesto de virar a página fica bloqueado dentro do laboratório;
-- funciona offline, em retrato e paisagem, com alvos de 48 px ou mais;
-- cenário e peças em ilustração de verdade (`AGENTS.md` §3, Arte), com peças soltas em camadas transparentes.
+### A tecnologia (em teste desde 2026-12-25, a pedido do humano)
+Os laboratórios são **um sistema à parte**, não páginas do motor ("quero abrir um sistema realmente novo nesses pontos"): Three.js para o 3D e Rapier para a física. Vale para os outros jogos se o primeiro passar no tablet dele.
+- **Dentro da moldura**: o jogo ocupa a área das páginas, numa janela (`iframe`) que o objeto `Laboratorio` da Parte 1 abre e fecha. Barras do livro em volta; sair, virar a página ou "Continuar a história" desmonta o jogo e libera a memória. O gesto de virar página não chega até ele.
+- **Onde fica**: fonte em `tools/laboratorios/` (`nucleo/` é comum: massinha, palco e voz; cada jogo tem a sua pasta); resultado em `viagem-ao-centro-da-terra/laboratorios/<nome>/`, que **não se edita à mão**. `npm run build:laboratorios` monta; o nome do arquivo leva o hash, porque o service worker guarda "cache primeiro".
+- **Física e regras sem tela** (`graos.js`), testadas no Node: cada jogo prova que conta a ciência certa (`npm run testar:laboratorios`).
+- **Tablet fraco**: poucas chamadas de desenho (esculturas numa malha só, grãos em instâncias) e cinco níveis de nitidez, que descem sozinhos quando a média passa de 27 ms por quadro. Meta: 30 quadros por segundo no pior aparelho e até 5 MB por jogo na rede.
+- **Personagens e objetos são massinha modelada em código**, a partir das fichas da obra. É provisório: a regra de arte (`AGENTS.md` §3) prevê ilustração, e o humano decide se o 3D fica.
+- Sons só reais e CC0; voz do aparelho até a narração ser gravada.
 
 ### Do resto da coleção
 - **Cartões de sílabas**: só apoio de leitura, poucos, nas palavras de ciência.
