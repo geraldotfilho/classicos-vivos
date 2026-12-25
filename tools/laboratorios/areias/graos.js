@@ -37,8 +37,10 @@ export class Mundo {
         const b = this.w.createRigidBody(R.RigidBodyDesc.dynamic().setTranslation(x, y, z)
             .setRotation({ x: q[0] / d, y: q[1] / d, z: q[2] / d, w: q[3] / d }).setLinearDamping(0.35).setAngularDamping(0.9));
         let c;
-        if (g.concha) { const o = centroDoGomo(g.concha, g.r); c = R.ColliderDesc.cuboid(g.r * 0.42, 0.07, g.r * 0.62).setTranslation(o.x, 0.06, o.z); }
-        else if (g.redondo > 0.5 || g.vaiRolar) c = R.ColliderDesc.ball(g.r * 0.96);
+        if (g.concha) { const o = centroDoGomo(g.concha, g.r); c = R.ColliderDesc.cuboid(g.r * 0.42, g.r * 0.21, g.r * 0.62).setTranslation(o.x, g.r * 0.17, o.z); }
+        else if (g.peca === 'espinho') c = R.ColliderDesc.capsule(g.r * 0.72, g.r * 0.2);
+        else if (g.peca === 'mica') c = R.ColliderDesc.cylinder(0.035, g.r * 0.85);
+        else if (g.redondo > 0.5 || g.vaiRolar || g.peca === 'foram') c = R.ColliderDesc.ball(g.r * 0.96);
         else {   // cacos: uma casca de 8 pontas tortas
             const v = [];
             for (const sx of [-1, 1]) for (const sy of [-1, 1]) for (const sz of [-1, 1]) v.push(sx * g.r * (0.5 + rnd() * 0.22), sy * g.r * (0.42 + rnd() * 0.2), sz * g.r * (0.5 + rnd() * 0.22));
@@ -49,19 +51,25 @@ export class Mundo {
         this.graos.push(g);
         return g;
     }
+    /* Um grão de acompanhamento: concha, espinho, mica, quartzo do rio, olivina... */
+    extra(tipo, e, k, x, y, z, rnd, lado = 0) {
+        return this.grao({ tipo, extra: true, peca: e.peca, concha: e.peca === 'concha' ? 1 + k % 3 : 0, r: e.r[0] + rnd() * (e.r[1] - e.r[0]), redondo: 0, fosco: e.fosco || 0, vidro: e.vidro || 0, cor: e.cores[k % e.cores.length], ferro: !!e.ferro, lado }, x, y, z, rnd);
+    }
+    comum(tipo, k, rnd, mais = {}) {
+        const a = AREIAS[tipo], u = rnd();
+        return { tipo, r: a.r[0] + (a.r[1] - a.r[0]) * (tipo === 'rio' ? u * u : u), redondo: a.redondo, fosco: a.fosco, vidro: a.vidro, ferrugem: rnd() < (a.ferrugem || 0) ? 1 : 0, cor: a.cores[Math.floor(rnd() * a.cores.length)], furado: (k * 0.618) % 1 < (a.furado || 0), ferro: k < Math.round(a.n * a.ferro), ...mais };
+    }
     /* Despeja uma areia já pronta (como sai do pote). lado: -1 esquerda, 1 direita, 0 tudo */
     despejar(tipo, { semente = 1, lado = 0, n = null } = {}) {
-        const a = AREIAS[tipo], rnd = sorteio(semente * 97 + tipo.length), total = n ?? a.n, comFerro = Math.round(total * a.ferro);
+        const a = AREIAS[tipo], rnd = sorteio(semente * 97 + tipo.length), total = n ?? a.n, parte = total / a.n;
         for (let k = 0; k < total; k++) {
-            const u = rnd(), r = a.r[0] + (a.r[1] - a.r[0]) * (tipo === 'rio' ? u * u : u);
-            const g = { tipo, r, redondo: a.redondo, fosco: a.fosco, cor: a.cores[Math.floor(rnd() * a.cores.length)], furos: a.furos || 0, ferro: k < comFerro, lado };
-            if (tipo === 'rio' && g.ferro) g.r = 0.16;
             const ang = rnd() * 6.283, d = Math.sqrt(rnd()) * (lado ? 0.75 : 1.7);
-            this.grao(g, Math.cos(ang) * d + lado * 1.15, 1.2 + k * 0.045 * (total > 60 ? 0.6 : 1), Math.sin(ang) * d * (lado ? 1.7 : 1), rnd);
+            this.grao(this.comum(tipo, k, rnd, { lado, ferro: k < Math.round(total * a.ferro) }), Math.cos(ang) * d + lado * 1.15, 1.2 + k * 0.045 * (total > 60 ? 0.6 : 1), Math.sin(ang) * d * (lado ? 1.7 : 1), rnd);
         }
-        const m = lado ? Math.ceil((a.conchas || 0) * 0.6) : a.conchas || 0;
-        for (let k = 0; k < m; k++) this.grao({ tipo, r: 0.42, concha: 1 + k % 3, redondo: 0.5, fosco: 0.2, cor: ['#f4e7dc', '#eec9b8', '#e9d6c2'][k % 3], furos: 0, ferro: false, lado },
-            (rnd() - 0.5) * (lado ? 1 : 2.6) + lado * 1.15, 3.2 + k * 0.2, (rnd() - 0.5) * 2.6, rnd);
+        let q = 0;
+        for (const e of a.extras) for (let k = 0; k < Math.ceil(e.n * (lado ? Math.min(1, parte * 1.1) : 1)); k++) e.peca === 'mica' && !lado
+            ? this.extra(tipo, e, k, Math.cos(k * 1.05 + 0.4) * 1.75, 3.4, Math.sin(k * 1.05 + 0.4) * 1.75, rnd)
+            : this.extra(tipo, e, k, (rnd() - 0.5) * (lado ? 1.2 : 2.8) + lado * 1.15, 2.4 + q++ * 0.14, (rnd() - 0.5) * 2.8, rnd, lado);
     }
     /* Empurrão com o dedo (perto dele) ou da natureza (em todos). `leve`: quanto menor o grão, mais o vento o leva */
     empurrar(dx, dz, { x = null, z = null, alcance = 1, leve = false, sobe = 0 } = {}) {
@@ -127,11 +135,12 @@ export const VIAGENS = {
     praia: {
         iniciar(m) {
             const a = AREIAS.praia, rnd = sorteio(11);
-            for (let k = 0; k < a.n; k++) m.grao({ tipo: 'praia', r: a.r[0] + rnd() * 0.08, redondo: 0.02, vaiRolar: true, fosco: 0.5, cor: a.cores[k % 5], furos: 0, ferro: false },
+            for (let k = 0; k < a.n; k++) m.grao(m.comum('praia', k, rnd, { redondo: 0.02, vaiRolar: true, fosco: 0.6, vidro: 0.2 }),
                 (rnd() - 0.5) * 3.2, 0.8 + k * 0.07, (rnd() - 0.5) * 3.2, rnd);
+            for (let k = 0; k < 2; k++) m.extra('praia', a.extras[1], k, k ? 1.2 : -1.2, 2 + k, 0.2, rnd);
             this.juntas = [];
             for (const [x, z] of [[-0.9, 0.7], [1, -0.7]]) {   // duas conchas inteiras: três gomos presos, que a onda solta
-                const g = [1, 2, 3].map((c) => m.grao({ tipo: 'praia', r: 0.5, concha: c, redondo: 0.5, fosco: 0.2, cor: x < 0 ? '#f4e7dc' : '#eec9b8', furos: 0, ferro: false }, x, 1.6, z, () => 0.5 + 1e-4 * c));
+                const g = [1, 2, 3].map((c) => m.grao({ tipo: 'praia', r: 0.5, concha: c, redondo: 0.5, fosco: 0.2, cor: x < 0 ? '#f4e7dc' : '#eec9b8', ferro: false }, x, 1.6, z, () => 0.5 + 1e-4 * c));
                 for (const o of g) o.b.setRotation({ x: 0, y: 0, z: 0, w: 1 }, true);
                 for (const [i, o] of [[g[1], g[0]], [g[1], g[2]], [g[0], g[2]]]) { const j = m.w.createImpulseJoint(m.R.JointData.fixed({ x: 0, y: 0, z: 0 }, { x: 0, y: 0, z: 0, w: 1 }, { x: 0, y: 0, z: 0 }, { x: 0, y: 0, z: 0, w: 1 }), i.b, o.b, true); j.setContactsEnabled(false); this.juntas.push(j); }
             }
@@ -142,7 +151,7 @@ export const VIAGENS = {
             this.p = Math.min(1, this.p + Math.hypot(dx, dz) / 26);
             if (this.p > 0.45 && this.juntas.length) { for (const j of this.juntas) m.w.removeImpulseJoint(j, true); this.juntas = []; }
             const a = AREIAS.praia;
-            for (const g of m.graos) if (!g.concha) { g.redondo = a.redondo * this.p; g.fosco = 0.5 * (1 - this.p); } else g.r = 0.5 - 0.08 * this.p;
+            for (const g of m.graos) if (!g.extra && !g.concha) { g.redondo = a.redondo * this.p; g.fosco = 0.6 * (1 - this.p); g.vidro = 0.2 + (a.vidro - 0.2) * this.p; } else if (g.concha) g.r = 0.5 - 0.08 * this.p;
         },
         progresso() { return this.p; }
     },
@@ -150,8 +159,8 @@ export const VIAGENS = {
         iniciar(m) {
             m.morrinho();
             const rnd = sorteio(5), a = AREIAS.duna;
-            for (let k = 0; k < 46; k++) m.grao({ tipo: 'duna', r: a.r[0] + rnd() * 0.02, redondo: a.redondo, fosco: a.fosco, cor: a.cores[k % 4], furos: 0, ferro: false }, -1.5 + (rnd() - 0.5) * 0.9, 0.5 + k * 0.05, (rnd() - 0.5) * 2.4, rnd);
-            for (let k = 0; k < 9; k++) m.grao({ tipo: 'duna', grande: true, r: 0.36 + rnd() * 0.1, redondo: 0.7, fosco: a.fosco, cor: a.cores[k % 4], furos: 0, ferro: false }, -1.5 + (rnd() - 0.5) * 0.8, 1 + k * 0.35, (rnd() - 0.5) * 2.4, rnd);
+            for (let k = 0; k < 46; k++) m.grao(m.comum('duna', k, rnd), -1.5 + (rnd() - 0.5) * 0.9, 0.5 + k * 0.05, (rnd() - 0.5) * 2.4, rnd);
+            for (let k = 0; k < 9; k++) m.grao(m.comum('duna', k, rnd, { grande: true, r: 0.36 + rnd() * 0.1 }), -1.5 + (rnd() - 0.5) * 0.8, 1 + k * 0.35, (rnd() - 0.5) * 2.4, rnd);
         },
         gesto(m, dx, dz) { const f = Math.max(0, dx); m.empurrar(f * 1.7, dz * 0.15, { leve: true, sobe: f * 1.5 }); },
         progresso(m) { const p = m.graos.filter(g => !g.grande); return Math.min(1, p.filter(g => g.b.translation().x > 0.1).length / (p.length * 0.7)); }
@@ -159,29 +168,34 @@ export const VIAGENS = {
     deserto: {
         iniciar(m) {
             const a = AREIAS.deserto, rnd = sorteio(23);
-            for (let k = 0; k < a.n; k++) m.grao({ tipo: 'deserto', r: a.r[0] + rnd() * 0.08, redondo: 0.1, vaiRolar: true, fosco: 0, cor: AREIAS.praia.cores[k % 5], corFim: a.cores[k % 4], furos: 0, ferro: false },
+            for (let k = 0; k < a.n; k++) m.grao(m.comum('deserto', k, rnd, { redondo: 0.1, vaiRolar: true, fosco: 0, vidro: 0.8, cor: AREIAS.praia.cores[k % 4], corFim: a.cores[k % 3] }),
                 (rnd() - 0.5) * 3.2, 0.8 + k * 0.07, (rnd() - 0.5) * 3.2, rnd);
             this.p = 0;
         },
         gesto(m, dx, dz) {
             m.empurrar(dx * 2, dz * 2, { sobe: Math.hypot(dx, dz) * 0.8 });
             this.p = Math.min(1, this.p + Math.hypot(dx, dz) / 28);
-            for (const g of m.graos) { g.redondo = 0.1 + 0.9 * this.p; g.fosco = this.p; g.tinge = this.p; }
+            for (const g of m.graos) { g.redondo = 0.1 + 0.9 * this.p; g.fosco = this.p; g.vidro = 0.8 * (1 - this.p); g.tinge = this.p; }
         },
         progresso() { return this.p; }
     },
     rio: {
-        iniciar(m) { this.rnd = sorteio(31); this.k = 0; this.p = 0; for (let i = 0; i < 7; i++) this.chega(m); },
+        iniciar(m) {
+            this.rnd = sorteio(31); this.k = 0; this.p = 0;
+            const a = AREIAS.rio;   // fila de chegada: as rochas escuras com os outros minerais espalhados no meio
+            this.fila = Array.from({ length: a.n }, (_, k) => ({ k, o: k + 0.5 }));
+            let q = 0; for (const e of a.extras) for (let k = 0; k < e.n; k++) this.fila.push({ e, k, o: (q++ * 0.618 % 1) * a.n });
+            this.fila.sort((x, y) => x.o - y.o);
+            for (let i = 0; i < 8; i++) this.chega(m);
+        },
         chega(m) {
-            const a = AREIAS.rio, u = this.rnd(), ferro = this.k === 9 || this.k === 22;
-            m.grao({ tipo: 'rio', r: ferro ? 0.16 : a.r[0] + (a.r[1] - a.r[0]) * u * u, redondo: a.redondo, fosco: a.fosco, cor: a.cores[Math.floor(this.rnd() * 6)], furos: 0, ferro },
-                -1.6 + this.rnd() * 0.5, 1.2 + this.rnd(), (this.rnd() - 0.5) * 1.8, this.rnd).b.setLinvel({ x: 3, y: 0, z: 0 }, true);
-            this.k++;
+            const f = this.fila[this.k++], r = this.rnd, x = -1.6 + r() * 0.5, y = 1.2 + r(), z = (r() - 0.5) * 1.8;
+            (f.e ? m.extra('rio', f.e, f.k, x, y, z, r) : m.grao(m.comum('rio', f.k, r), x, y, z, r)).b.setLinvel({ x: 3, y: 0, z: 0 }, true);
         },
         gesto(m, dx, dz) {
             m.empurrar(dx * 0.9, dz * 0.9, { sobe: Math.abs(dx) * 0.15 });
             this.p = Math.min(1, this.p + Math.hypot(dx, dz) / 22);
-            while (this.k < 7 + this.p * (AREIAS.rio.n - 7)) this.chega(m);
+            while (this.k < Math.floor(8 + this.p * (this.fila.length - 8))) this.chega(m);
         },
         progresso() { return this.p; }
     },
@@ -202,8 +216,9 @@ export const VIAGENS = {
                 const a = AREIAS.vulcao;
                 for (let k = 0; k < 15; k++) {
                     const ang = this.rnd() * 6.283;
-                    m.grao({ tipo: 'vulcao', r: a.r[0] + this.rnd() * 0.17, redondo: 0, fosco: a.fosco, cor: a.cores[Math.floor(this.rnd() * 5)], furos: 1, ferro: k < 7, brasa: 1 },
-                        c.x + Math.cos(ang) * 0.35, 0.5 + this.rnd() * 0.5, c.z + Math.sin(ang) * 0.35, this.rnd)
+                    const e = k > 13 ? a.extras[1] : k > 12 ? a.extras[0] : null;   // um caco de vidro cor de mel e uma olivina por gota
+                    (e ? m.extra('vulcao', e, 0, c.x + Math.cos(ang) * 0.35, 0.7, c.z + Math.sin(ang) * 0.35, this.rnd)
+                        : m.grao(m.comum('vulcao', k, this.rnd, { ferro: k < 7, furado: k % 2 === 0, brasa: 1 }), c.x + Math.cos(ang) * 0.35, 0.5 + this.rnd() * 0.5, c.z + Math.sin(ang) * 0.35, this.rnd))
                         .b.setLinvel({ x: Math.cos(ang) * 3.2, y: 2 + this.rnd() * 2.5, z: Math.sin(ang) * 3.2 }, true);
                 }
                 caiu.push(c);

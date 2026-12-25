@@ -26,6 +26,12 @@ console.log('  ímã:', Object.entries(pega).map(([t, v]) => `${t} ${(v * 100).t
 ok(pega.praia + pega.duna + pega.deserto === 0, 'praia, duna e deserto não ligam para o ímã');
 ok(pega.vulcao > 0.2 && pega.rio < 0.09 && pega.vulcao > pega.rio * 3, 'o vulcão pula no ímã, e o rio quase nada');
 
+/* Mineral certo no lugar certo: olivina e vidro cor de mel não pulam; a duna é parelha, e o rio é misturado */
+m.novo(); m.despejar('vulcao'); ok(m.graos.filter(g => g.extra).every(g => !g.ferro), 'vulcão: olivina e vidro não vão ao ímã');
+const faixa = (t) => { m.novo(); m.despejar(t); const r = m.graos.filter(g => !g.peca).map(g => g.r); return Math.max(...r) / Math.min(...r); };
+ok(faixa('duna') < 1.15 && faixa('rio') > 2.5, 'duna parelha, rio de todo tamanho');
+for (const [t, p] of [['praia', 'concha'], ['praia', 'espinho'], ['rio', 'mica']]) ok(ORDEM.every(o => { m.novo(); m.despejar(o); return m.graos.some(g => g.peca === p) === (o === t); }), `${p}: só na areia da ${t}`);
+
 /* Duna: com vento de sobra, os miúdos passam e nenhum grandão passa */
 m.novo(); VIAGENS.duna.iniciar(m); rodar(2);
 for (let s = 0; s < 14; s++) rodar(0.9, (k) => { if (k < 18) VIAGENS.duna.gesto(m, 0.22, 0); });

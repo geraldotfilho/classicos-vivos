@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a assinatura de cada areia
+- Pedido do humano: manter os grãos redondos, mas chamar um especialista em geologia para destacar outras características. O parecer, com fontes, está na [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11 e na ficha do [caderno](cadernos/viagem-classico-parte-1.md) §7.
+- Na lupa: concha e espinho de ouriço na praia, grãos miúdos e iguais na duna, marcas de batida com ferrugem no deserto, mica e várias pedras no rio, furos de verdade no vulcão. No pote, de longe, as cores ficaram ainda mais próximas.
+- Ferramenta nova: a **lanterna**, que faz a mica piscar e mostra quem tem brilho. Falas corrigidas (não eram "riscos", são batidas; quem gruda no ímã é a magnetita).
+- Não conferido: tablet de verdade. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, os potes que não abriam
 - O humano jogou no Redmi Pad 2: 57 quadros por segundo, e gostou das viagens. Depois delas, tocar nos potes não fazia nada: a última viagem deixava o jogo marcado como resolvido. Corrigido.
 - O defeito passou porque cada fase tinha sido testada em separado. Agora `tools/laboratorios/areias/partida.cjs` joga a partida inteira, em sequência, só com toques; passou em pé e deitado.

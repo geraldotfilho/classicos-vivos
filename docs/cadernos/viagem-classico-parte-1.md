@@ -320,14 +320,16 @@ Pedidos do humano: abrir dentro da moldura do livro; areias que **não** se dist
 | **2. As etiquetas voaram** | o tio espirra, os potes trocam de lugar; ela abre cada um, mexe nos grãos, passa o ímã e devolve a etiqueta | a prova está no grão, não na cor |
 | **3. A areia do livro** | compara os dois lados da lupa e diz com qual pote ela se parece | rio e vulcão são parecidos; o ímã separa |
 
-| Areia | A marca que a lupa mostra | No ímã |
-| :--- | :--- | :--- |
-| Praia | lisinha, brilhante, com pedaços de concha | nada |
-| Duna | miudinha, tudo quase do mesmo tamanho | nada |
-| Deserto | bolinhas foscas | nada |
-| Rio | com pontas e de todo tamanho | um ou outro grão |
-| Vulcão | cacos pretos com furinhos | muitos pulam |
+| Areia | Assinatura na lupa | Com a lanterna | No ímã |
+| :--- | :--- | :--- | :--- |
+| Praia | lisa e transparente, com concha, espinho de ouriço e uma casquinha em caracol | pontinho de luz em cada grão | nada |
+| Duna (da beira da praia) | miudinha, toda igual, sem nada junto | brilho fraco | nada |
+| Deserto | bolinha fosca, com marcas de batida e ferrugem dentro delas | clareia por igual, sem ponto de luz | nada |
+| Rio | pontas, vários tipos de pedra e tamanhos, mica | a mica acende inteira e apaga | um ou outro grão preto |
+| Vulcão | cacos pretos com furos de bolha; vidro cor de mel e olivina | lascas de luz | muitos pulam |
 
+- **Exageros assumidos** (parecer de geologia, 2026-12-25): as marcas de batida estão ~10 vezes maiores; mica, espinhos e olivina são mais fartos que numa amostra comum; a parte que o ímã puxa é decisão de jogo. Duna de deserto também é redonda e fosca: por isso o pote é o da **duna da beira da praia**.
+- **Ficou de fora**: a gota de vinagre na concha (borbulha), boa ideia para depois; em casa, só com adulto.
 - **Fala de ciência com fonte**: [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11. O jogo nunca diz que toda areia preta é de vulcão: a do rio também é escura, e a comparação é com *aquele* pote.
 - **Simplificado**: os grãos são gigantes e poucos; milhares de anos cabem em dez arrastos; o ímã puxa mais longe do que na vida real.
 - **Erro vira pista**: a etiqueta errada volta com a lembrança do lugar ("Na praia tinha pedacinho de concha. Tem algum aqui?"). "Axel, faz você!" resolve qualquer passo.

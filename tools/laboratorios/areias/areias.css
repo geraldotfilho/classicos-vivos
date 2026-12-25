@@ -17,8 +17,10 @@ button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
 .vao { flex: 1; }
 .grande { font-size: 22px; min-height: 60px; padding: 0 28px; background: #ffb733; }
 .claro { background: #fff3d6; }
-#ima { position: fixed; z-index: 6; display: flex; align-items: center; gap: 8px; min-height: 58px; transform: translate(-50%, -50%); }
-#ima span { font-size: 26px; }
+.ferramenta { position: fixed; z-index: 6; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 66px; height: 66px; padding: 0; font-size: 15px; line-height: 1.1; transform: translate(-50%, -50%); }
+.ferramenta span { font-size: 27px; line-height: 1.1; }
+.ferramenta:active { transform: translate(-50%, calc(-50% + 3px)); }
+#lanterna[aria-pressed="true"] { background: #ffd34d; box-shadow: 0 0 18px 4px rgba(255, 211, 77, 0.75); }
 #ima[aria-pressed="true"] { background: #d8402f; color: #fff; border-color: #8f2318; box-shadow: 0 1px 0 #8f2318; }
 #confirma, #fim { position: fixed; z-index: 7; transform: translate(-50%, -50%); }
 #fim { left: 50%; top: 45%; display: flex; flex-direction: column; gap: 16px; }

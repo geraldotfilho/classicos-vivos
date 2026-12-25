@@ -26,8 +26,8 @@ export function desenharEtiqueta(tipo, w = 256, h = 184) {
 function texturaDeAreia(tipo) {
     const a = AREIAS[tipo], N = 256, c = document.createElement('canvas'); c.width = c.height = N;
     const x = c.getContext('2d'), rnd = sorteio(tipo.length * 31);
-    x.fillStyle = a.cores[0]; x.fillRect(0, 0, N, N);
-    for (let k = 0; k < 9000; k++) { x.fillStyle = a.cores[Math.floor(rnd() * a.cores.length)]; x.globalAlpha = 0.55 + rnd() * 0.45; const r = 0.8 + rnd() * 1.4; x.fillRect(rnd() * N, rnd() * N, r, r); }
+    x.fillStyle = a.pote[0]; x.fillRect(0, 0, N, N);
+    for (let k = 0; k < 9000; k++) { x.fillStyle = a.pote[Math.floor(rnd() * a.pote.length)]; x.globalAlpha = 0.55 + rnd() * 0.45; const r = 0.8 + rnd() * 1.4; x.fillRect(rnd() * N, rnd() * N, r, r); }
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 1);
     return t;
 }
@@ -68,7 +68,7 @@ export function criarMesa(tx) {
     g.add(e.malha());
     const lente = new THREE.Mesh(new THREE.CircleGeometry(0.48, 32).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#cfe6ea', transparent: true, opacity: 0.28, roughness: 0.04, envMapIntensity: 1.6 })); lente.position.set(-2.35, 0.1, 1.35); g.add(lente);
     const monte = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.028, 0), new THREE.MeshStandardMaterial({ roughness: 0.4 }), 130), m4 = new THREE.Matrix4(), rnd = sorteio(77), cor = new THREE.Color();
-    for (let k = 0; k < 130; k++) { const a = rnd() * 6.283, r = Math.sqrt(rnd()) * 0.32; m4.makeScale(1, 0.8, 1).setPosition(Math.cos(a) * r, 0.09 + (0.32 - r) * 0.38 * rnd(), 1.45 + Math.sin(a) * r); monte.setMatrixAt(k, m4); monte.setColorAt(k, cor.set(AREIAS.vulcao.cores[k % 5])); }
+    for (let k = 0; k < 130; k++) { const a = rnd() * 6.283, r = Math.sqrt(rnd()) * 0.32; m4.makeScale(1, 0.8, 1).setPosition(Math.cos(a) * r, 0.09 + (0.32 - r) * 0.38 * rnd(), 1.45 + Math.sin(a) * r); monte.setMatrixAt(k, m4); monte.setColorAt(k, cor.set(AREIAS.vulcao.pote[k % 4])); }
     monte.castShadow = true; g.add(monte);
 
     // potes
