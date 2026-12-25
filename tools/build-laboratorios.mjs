@@ -14,7 +14,7 @@ for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`too
     rmSync(para, { recursive: true, force: true }); mkdirSync(para, { recursive: true });
     const nJs = `jogo-${h(js)}.js`, nCss = `jogo-${h(css)}.css`;
     writeFileSync(`${para}/${nJs}`, js); writeFileSync(`${para}/${nCss}`, css);
-    for (const p of ['img', 'som', 'pintura']) if (existsSync(`${de}/${p}`)) cpSync(`${de}/${p}`, `${para}/${p}`, { recursive: true });
+    for (const p of ['img', 'som', 'voz', 'pintura']) if (existsSync(`${de}/${p}`)) cpSync(`${de}/${p}`, `${para}/${p}`, { recursive: true, filter: f => !f.endsWith('indice.json') });
     // O que precisa chegar antes da primeira tela (abertura.json: lista de arquivos), com o tamanho, para a barra de progresso
     const abertura = existsSync(`${de}/abertura.json`) ? JSON.parse(readFileSync(`${de}/abertura.json`, 'utf8')) : [];
     const arquivos = [nJs, ...abertura].map(f => [`./${f}`, statSync(`${para}/${f}`).size]);

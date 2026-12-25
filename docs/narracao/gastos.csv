@@ -289,3 +289,6 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-23T21:22,"--livro robin-hood --voz narracao --parte 1 --paginas 1,4,7 --pagina-inteira --forcar --lote --autorizado",1,245,0,0.0011
 2026-12-23T21:27,"--livro robin-hood --voz narracao --parte 1 --paginas 1,4,7 --pagina-inteira --lote --autorizado",5,11438,0,0.0523
 2026-12-25T14:47,"amostras de vozes de Axel e do tio (Viagem), 10 vozes, Flex",10,3733,0,0.0168
+2026-12-25T16:18,"falas do laboratório areias (Viagem)",17,2334,0,0.0124
+2026-12-25T16:30,"falas do laboratório areias (Viagem), 4 do tio, interrompido",4,575,0,0.0026
+2026-12-25T16:33,"amostras: duas vozes novas para o tio (Viagem), Flex",2,863,0,0.0039

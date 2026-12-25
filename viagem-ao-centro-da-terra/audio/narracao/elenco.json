@@ -1,0 +1,19 @@
+{
+  "codigoVoz": "pt-BR",
+  "amostra": "Olá! Eu sou o Axel. Quer vir comigo? Vire a página quando quiser!",
+  "nomes": "Axel, Grauben, Hans, Arne Saknussemm, Sneffels, Islândia, arretado, geólogo",
+  "elenco": {
+    "NARRADORA": {
+      "voz": "pt-br-training-6",
+      "estilo": "curious, good-humored young teenager telling his own adventure to a friend; natural, warm, a little shy, clear unhurried pace"
+    },
+    "TIO": {
+      "voz": "pt-br-podcaster-1",
+      "estilo": "eager, warm and funny uncle, a rock scientist always in a hurry and delighted by everything; never angry; clear pace for young children"
+    },
+    "PALAVRAS": {
+      "voz": "pt-br-training-6",
+      "estilo": "literacy teacher: each syllable slowly and clearly separated with short pauses, then the whole word joyfully"
+    }
+  }
+}

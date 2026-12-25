@@ -11,6 +11,7 @@ import { criarTio, carregarTio } from './tio.js';
 import { abrirLugar, adiantar, textura } from './lugares.js';
 import { criarMesa, desenharEtiqueta } from './mesa.js';
 import { ORDEM, FALAS, NOMES, AREIAS } from './dados.js';
+import GRAVADAS from './voz/indice.json';
 
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search);
 const espera = (s) => new Promise(r => setTimeout(r, RAPIDO ? Math.min(60, s * 100) : s * 1000));
@@ -23,6 +24,7 @@ for (const s of ['ondas', 'correnteza', 'tchibum', 'pof', 'rolha']) { const a = 
 const som = (s, v = 0.7) => { if (!Voz.ligada) return; const a = sons[s]; a.volume = v; try { a.currentTime = 0; } catch { /* ainda carregando */ } a.play().catch(() => {}); };
 const calarSons = () => Object.values(sons).forEach(a => a.pause());
 
+Voz.gravadas = GRAVADAS;
 Voz.aoFalar = (quem, texto) => {
     $('fala').hidden = false; $('texto').textContent = texto;
     const i = $('quem'); i.src = `./img/${quem}.webp`; i.alt = quem === 'tio' ? 'Meu tio' : 'Axel';
@@ -284,19 +286,13 @@ function ligarToques() {
     $('ima').onclick = () => ligarIma(!imaLigado);
     $('ajuda').onclick = () => { if (auto) auto(); };
     $('confirma').onclick = confirmar;
-    $('repetir').onclick = () => { if (falaAtual) { const f = falaAtual; Voz.aoFalar(...f); if (!Voz.ligada) return; repetir(f); } };
+    $('repetir').onclick = () => { if (falaAtual) { const f = falaAtual; Voz.aoFalar(...f); if (Voz.ligada) Voz.repetir(...f); } };
     $('voz').onclick = () => { const l = Voz.alternar(); $('voz').textContent = l ? '🔊' : '🔇'; $('voz').setAttribute('aria-pressed', String(l)); if (!l) calarSons(); };
     $('sair').onclick = () => { Voz.calar(); calarSons(); if (parent !== window) avisar('sair'); else location.href = '../../parte-1.html?page=3'; };
     $('seguir').onclick = () => { Voz.calar(); if (parent !== window) avisar('seguir'); else location.href = '../../parte-1.html?page=4'; };
     $('denovo').onclick = () => location.reload();
     $('medida').onclick = null;
 }
-/* Repetir fala de novo sem mexer na espera de quem está contando a história */
-function repetir([quem, texto]) {
-    if (!('speechSynthesis' in window) || speechSynthesis.speaking) return;
-    const u = new SpeechSynthesisUtterance(texto); u.lang = 'pt-BR'; u.pitch = quem === 'tio' ? 0.75 : 1.25; speechSynthesis.speak(u);
-}
-
 /* ---------- Começo ---------- */
 async function comecar() {
     // Cada passo pesado avisa a barra e cede um quadro, para ela andar de verdade
@@ -339,6 +335,7 @@ async function comecar() {
     else if (f === 'grao') { estado.vistos = [...ORDEM]; faseGrao(true); }
     else faseMesa(true);
     setTimeout(() => adiantar(ORDEM), 2500);
+    setTimeout(() => Voz.preparar(), 5000);
     await passo(0.98);
     requestAnimationFrame(() => requestAnimationFrame(() => { window.arrumando?.(1); $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
 }
