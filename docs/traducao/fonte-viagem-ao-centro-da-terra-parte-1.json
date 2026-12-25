@@ -1,0 +1,334 @@
+{
+  "obra": "Viagem ao Centro da Terra",
+  "autor": "Júlio Verne",
+  "parte": 1,
+  "traducao": "viagem-ao-centro-da-terra/traducoes/parte-1.<idioma>.js",
+  "paginas": [
+    {
+      "indice": 0,
+      "hash": "b27a9b530b",
+      "capa": true,
+      "titulo": "Parte 1: O papel que caiu do livro",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 1,
+      "hash": "81f4d9b997",
+      "capitulo": "🎒 Capítulo 1 • O tio que tinha pressa",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 2,
+      "hash": "0b85a76efe",
+      "capitulo": "📜 Capítulo 2 • O papel que caiu do livro",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 3,
+      "hash": "f818f87790",
+      "capitulo": "🔬 Laboratório 1 • A mesa das areias",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 4,
+      "hash": "16fe9ee459",
+      "capitulo": "🪟 Capítulo 3 • De trás para a frente",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 5,
+      "hash": "8dd8cce01a",
+      "capitulo": "🗝️ Capítulo 4 • A chave",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 6,
+      "hash": "a30cb6180a",
+      "capitulo": "🍲 Capítulo 5 • A Terra é uma sopa",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 7,
+      "hash": "40e95d6acb",
+      "capitulo": "🏖️ Capítulo 6 • A Terra é uma praia",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 8,
+      "hash": "3b2199e3af",
+      "capitulo": "🔬 Laboratório 2 • A caixa que não abre",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 9,
+      "hash": "fa8524d219",
+      "capitulo": "🌡️ Capítulo 7 • Vou medir",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 10,
+      "hash": "c6eaa18839",
+      "capitulo": "🔔 Capítulo 8 • Lições de abismo",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 11,
+      "hash": "67fe1c7481",
+      "capitulo": "🧶 Capítulo 9 • Hans fala pouco",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 12,
+      "hash": "e73a58f8da",
+      "capitulo": "🏔️ Capítulo 10 • A montanha que dorme",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 13,
+      "hash": "168708e0e3",
+      "capitulo": "🪨 Capítulo 11 • O nome na pedra",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 14,
+      "hash": "fa77558397",
+      "capitulo": "🔬 Laboratório 3 • O relógio de sombra",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 15,
+      "hash": "48af58c4d7",
+      "capitulo": "☀️ Capítulo 12 • A sombra",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    },
+    {
+      "indice": 16,
+      "hash": "c670e165f5",
+      "capitulo": "🔦 Capítulo 13 • Para baixo",
+      "titulo": "Em rascunho",
+      "texto": "Este texto está sendo escrito."
+    }
+  ],
+  "textos": [
+    {
+      "texto": "Capa",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O papel que caiu do livro",
+      "onde": [
+        "página 0: selo da Lente da Realidade",
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎒 Capítulo 1 • O tio que tinha pressa",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O tio que tinha pressa",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📜 Capítulo 2 • O papel que caiu do livro",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔬 Laboratório 1 • A mesa das areias",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A mesa das areias",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🪟 Capítulo 3 • De trás para a frente",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "De trás para a frente",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🗝️ Capítulo 4 • A chave",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A chave",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🍲 Capítulo 5 • A Terra é uma sopa",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A Terra é uma sopa",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🏖️ Capítulo 6 • A Terra é uma praia",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A Terra é uma praia",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🔬 Laboratório 2 • A caixa que não abre",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A caixa que não abre",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🌡️ Capítulo 7 • Vou medir",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Vou medir",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🔔 Capítulo 8 • Lições de abismo",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Lições de abismo",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🧶 Capítulo 9 • Hans fala pouco",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Hans fala pouco",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🏔️ Capítulo 10 • A montanha que dorme",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A montanha que dorme",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🪨 Capítulo 11 • O nome na pedra",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O nome na pedra",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🔬 Laboratório 3 • O relógio de sombra",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O relógio de sombra",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "☀️ Capítulo 12 • A sombra",
+      "onde": [
+        "página 15: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A sombra",
+      "onde": [
+        "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🔦 Capítulo 13 • Para baixo",
+      "onde": [
+        "página 16: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Para baixo",
+      "onde": [
+        "página 16: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🌋 Fim da Parte 1! Os três estão no fundo do poço, e Axel ainda não fez a primeira medida. Lá embaixo é quente ou é fresco? Guarde o seu palpite para a Parte 2.",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    }
+  ]
+}

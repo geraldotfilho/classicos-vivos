@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: a noite autônoma da Parte 1 (em andamento)
+- Pedido do humano: uma sessão trabalha sozinha durante a noite e entrega o rascunho completo da Parte 1, com texto e ilustração em massinha.
+- O livro já abre como rascunho em `viagem-ao-centro-da-terra/parte-1.html` (capa, 13 capítulos e três páginas de laboratório); as páginas se enchem ao longo da noite. Diário e decisões no [caderno](cadernos/viagem-classico-parte-1.md) §6.
+- Não conferido: ainda em produção. Gasto na API: em `docs/arte/gastos.csv`; teto de US$ 2.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: provas de estilo e o plano da noite autônoma
 - Nove provas no Nano Banana 3, as mesmas três cenas em xilogravura, giz e massinha, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/` (só referência, fora do livro). O humano autorizou na sessão, mesmo com o teto de dezembro passado, e **escolheu a massinha**.
 - Outras decisões dele: um poeta na equipe da noite, no lugar do crítico que o imitaria; teto de US$ 2; laboratórios depois; Axel e o tio são pardos na ilustração.

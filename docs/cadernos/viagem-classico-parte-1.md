@@ -365,7 +365,13 @@ Texto e arte andam ao mesmo tempo. **Ao fim de cada etapa: build, `npm run confe
 - **Para tudo**, com o que estiver pronto entregue, só se faltar o teto da API, se a `main` tiver conflito que apague trabalho alheio ou se algo pedir mexer fora desta obra.
 
 ### Diário da noite
-Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto somado.
+Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto somado. Horas de Brasília; a noite começou às 23h35 de 24/12.
+
+| Hora | O que ficou pronto | Lotes e gasto somado |
+| :--- | :--- | :--- |
+| 23h45 | Etapa 0: rascunho vazio de 17 páginas no ar, entrada no `acervo.js`, cinco lembretes agendados (1h07 a 7h07) | fichas de Axel, Hans, Grauben e professora a caminho |
 
 ### Decisões da noite
 O que foi decidido sem o humano, com o motivo e como desfazer.
+
+1. **Grauben é uma menina negra, de óculos e duas tranças, com um macacão verde cheio de pedras nos bolsos.** O texto não comenta, como o humano pediu para Axel e o tio. Para mudar: a ficha dela em `tools/arte/viagem-classico-parte-1.mjs` e as imagens em que aparece.

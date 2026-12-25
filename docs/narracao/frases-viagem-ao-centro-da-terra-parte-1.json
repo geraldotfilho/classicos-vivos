@@ -1,0 +1,300 @@
+{
+  "obra": "Viagem ao Centro da Terra",
+  "parte": 1,
+  "audio": "viagem-ao-centro-da-terra/audio/<voz>/parte-1/<id>.mp3",
+  "audioPalavras": "viagem-ao-centro-da-terra/audio/palavras/<slug>.mp3",
+  "frases": [
+    {
+      "id": "p0-s0",
+      "pagina": 0,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Viagem ao Centro da Terra. Parte 1: O papel que caiu do livro",
+      "fala": "Viagem ao Centro da Terra. Parte 1: O papel que caiu do livro",
+      "hash": "9769d76bfa"
+    },
+    {
+      "id": "p0-s1",
+      "pagina": 0,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p1-s0",
+      "pagina": 1,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 1. O tio que tinha pressa. Em rascunho",
+      "fala": "Capítulo 1. O tio que tinha pressa. Em rascunho",
+      "hash": "c3b8c46445"
+    },
+    {
+      "id": "p1-s1",
+      "pagina": 1,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p2-s0",
+      "pagina": 2,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 2. O papel que caiu do livro. Em rascunho",
+      "fala": "Capítulo 2. O papel que caiu do livro. Em rascunho",
+      "hash": "6aebbcd255"
+    },
+    {
+      "id": "p2-s1",
+      "pagina": 2,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p3-s0",
+      "pagina": 3,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Laboratório 1. A mesa das areias. Em rascunho",
+      "fala": "Laboratório 1. A mesa das areias. Em rascunho",
+      "hash": "f45d5e5762"
+    },
+    {
+      "id": "p3-s1",
+      "pagina": 3,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p4-s0",
+      "pagina": 4,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 3. De trás para a frente. Em rascunho",
+      "fala": "Capítulo 3. De trás para a frente. Em rascunho",
+      "hash": "4b576f4eb6"
+    },
+    {
+      "id": "p4-s1",
+      "pagina": 4,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p5-s0",
+      "pagina": 5,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 4. A chave. Em rascunho",
+      "fala": "Capítulo 4. A chave. Em rascunho",
+      "hash": "43b6d9ec75"
+    },
+    {
+      "id": "p5-s1",
+      "pagina": 5,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p6-s0",
+      "pagina": 6,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 5. A Terra é uma sopa. Em rascunho",
+      "fala": "Capítulo 5. A Terra é uma sopa. Em rascunho",
+      "hash": "6a24752691"
+    },
+    {
+      "id": "p6-s1",
+      "pagina": 6,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p7-s0",
+      "pagina": 7,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 6. A Terra é uma praia. Em rascunho",
+      "fala": "Capítulo 6. A Terra é uma praia. Em rascunho",
+      "hash": "a4a5c9d795"
+    },
+    {
+      "id": "p7-s1",
+      "pagina": 7,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p8-s0",
+      "pagina": 8,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Laboratório 2. A caixa que não abre. Em rascunho",
+      "fala": "Laboratório 2. A caixa que não abre. Em rascunho",
+      "hash": "5f3ffbc615"
+    },
+    {
+      "id": "p8-s1",
+      "pagina": 8,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p9-s0",
+      "pagina": 9,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 7. Vou medir. Em rascunho",
+      "fala": "Capítulo 7. Vou medir. Em rascunho",
+      "hash": "14546b8775"
+    },
+    {
+      "id": "p9-s1",
+      "pagina": 9,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p10-s0",
+      "pagina": 10,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 8. Lições de abismo. Em rascunho",
+      "fala": "Capítulo 8. Lições de abismo. Em rascunho",
+      "hash": "0b5ff5b0b3"
+    },
+    {
+      "id": "p10-s1",
+      "pagina": 10,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p11-s0",
+      "pagina": 11,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 9. Hans fala pouco. Em rascunho",
+      "fala": "Capítulo 9. Hans fala pouco. Em rascunho",
+      "hash": "d7fbe827de"
+    },
+    {
+      "id": "p11-s1",
+      "pagina": 11,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p12-s0",
+      "pagina": 12,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 10. A montanha que dorme. Em rascunho",
+      "fala": "Capítulo 10. A montanha que dorme. Em rascunho",
+      "hash": "6bb99944d5"
+    },
+    {
+      "id": "p12-s1",
+      "pagina": 12,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p13-s0",
+      "pagina": 13,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 11. O nome na pedra. Em rascunho",
+      "fala": "Capítulo 11. O nome na pedra. Em rascunho",
+      "hash": "d6af63973d"
+    },
+    {
+      "id": "p13-s1",
+      "pagina": 13,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p14-s0",
+      "pagina": 14,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Laboratório 3. O relógio de sombra. Em rascunho",
+      "fala": "Laboratório 3. O relógio de sombra. Em rascunho",
+      "hash": "ac2ed23016"
+    },
+    {
+      "id": "p14-s1",
+      "pagina": 14,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p15-s0",
+      "pagina": 15,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 12. A sombra. Em rascunho",
+      "fala": "Capítulo 12. A sombra. Em rascunho",
+      "hash": "f3834637b1"
+    },
+    {
+      "id": "p15-s1",
+      "pagina": 15,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    },
+    {
+      "id": "p16-s0",
+      "pagina": 16,
+      "paragrafo": -1,
+      "titulo": true,
+      "texto": "Capítulo 13. Para baixo. Em rascunho",
+      "fala": "Capítulo 13. Para baixo. Em rascunho",
+      "hash": "18a1f13d6b"
+    },
+    {
+      "id": "p16-s1",
+      "pagina": 16,
+      "paragrafo": 0,
+      "texto": "Este texto está sendo escrito.",
+      "fala": "Este texto está sendo escrito.",
+      "hash": "39027dfaf8"
+    }
+  ],
+  "palavras": [],
+  "audioFalas": "viagem-ao-centro-da-terra/audio/falas/<id>.mp3",
+  "falas": []
+}
