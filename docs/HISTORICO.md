@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 1 com voz gravada
+- Vozes escolhidas pelo humano, de ouvido: **Axel** `pt-br-training-6` (que também vai narrar o livro) e o **tio** `pt-br-concierge-3`, "mais velha e mais grave", com humor (a mesma voz de Dom Quixote, com outro jeito). A primeira voz do tio, `pt-br-podcaster-1`, foi trocada a pedido dele.
+- As 45 falas do laboratório 1 gravadas, por `tools/laboratorios/gravar-falas.mjs`. O jogo procura a gravação pelo texto: fala mudada volta à voz do aparelho até ser regravada, e o mesmo vale se o arquivo não tocar.
+- Conferidas com o Whisper local: todas dizem o texto; a transcrição só tropeçou em interjeições e numa fala ("um monte pula no ímã"). A partida inteira passou, em pé e deitado.
+- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,07 com as amostras (teto de US$ 0,50).
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, pausa no fim de cada viagem
 - Pedido do humano: ao terminar, a viagem não volta sozinha para a mesa; espera a criança repetir o experimento ou olhar o resultado. Agora ela mexe nos grãos, usa a lanterna e o ímã, e escolhe "De novo" ou "Guardar".
 - Corrigido: desligar a voz durante a fala final podia travar a viagem. As falas não mudaram.
