@@ -323,7 +323,7 @@ Pare na próxima parada 🛑 e me diga o que ler.
 2. Crie o artefato **privado**, declare `db` e teste salvar e recarregar.
 3. Entregue o link no chat, com as decisões em uma linha cada. **O link não vai para o repositório**, que é público; para achar a página depois, procure pelo título entre os artefatos dele.
 4. Quando ele disser "anotei", leia **todas** as notas (`db_list` da coleção `notas`), diga o que entendeu, aplique no caderno e registre lá o que mudou.
-5. Versão nova da página: mantenha os identificadores dos trechos que continuam, para as notas não ficarem no lugar errado. **Nunca apague nota dele.**
+5. Versão nova da página: mesmo artefato e mesmo link, com a resposta a **cada** nota no começo ("Suas notas e o que mudou"). As notas novas vão para outra coleção (`notas-v2`, `notas-v3`…; o gerador recebe o número da versão), para as antigas não caírem no trecho errado. **Nunca apague nota dele.**
 
 Agente sem artefatos (o Gemini no Antigravity, por exemplo) usa o melhor meio que tiver para ele anotar por trecho e avisa que faltou a página.
 

@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: escaleta da Parte 1, versão 2
+- O humano deixou seis notas na página de anotações. Resposta a cada uma, e a escaleta reescrita, no [caderno](cadernos/viagem-classico-parte-1.md) §1: a fome sem contradição, a relação de Axel e do tio, a discussão do calor em três capítulos, um capítulo para o nome na pedra e outro humor na torre.
+- De 8 para **13 capítulos** (proposta; espera o sim dele). O gerador da página aceita versões: as notas de cada uma ficam guardadas em separado.
+- Não conferido: nenhuma criança leu. Nada mudou no site. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Página de anotações: o novo jeito de o humano revisar
 - Decisão do humano: em vez de um `.md`, ele recebe um artefato em que anota ao lado de cada trecho, e isso é padrão do projeto ([receita geral](RECEITA-CLASSICO-VIVO.md) §7.4; citado no `AGENTS.md` §0.4 e no `CLAUDE.md`).
 - A primeira é a da escaleta da Parte 1 de *Viagem*. O gerador e o modelo ficam em `tools/anotacoes/`.

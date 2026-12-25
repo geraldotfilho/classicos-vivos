@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escaleta da Parte 1</title>
-<meta name="claude:search" content="Escaleta da Parte 1 de Viagem ao Centro da Terra, o clássico, em oito capítulos, com um campo de anotação em cada acontecimento. Quem revisa responde a duas decisões, aprova capítulos e escreve comentários, salvos sozinhos. Página amarela com um bilhete em código que se vira contra a luz. Também: roteiro para anotar, revisão de enredo.">
+<meta name="claude:search" content="Escaleta da Parte 1 de Viagem ao Centro da Terra, o clássico, em capítulos curtos, com um campo de anotação em cada acontecimento. Quem revisa responde às decisões, aprova capítulos e escreve comentários, salvos sozinhos. Página amarela com um bilhete em código que se vira contra a luz. Também: roteiro para anotar, revisão de enredo.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Vollkorn:wght@700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#18171b);--ink:light-dark(#1e1b22,#f1eee8);--dim:light-dark(#5d5863,#b5afbb);--sol:light-dark(#f6d02f,#4b3f08);--post:light-dark(#fff3b0,#37310f);--linha:light-dark(#ddd8e0,#3b3841);--lava:light-dark(#c22d14,#ff8a6b);--sobre:light-dark(#fff,#1e1b22);--pap:light-dark(#fff,#ece7dc)}
@@ -16,11 +16,11 @@ h1,h2,h3{font-family:Vollkorn,Georgia,serif;line-height:1.1;margin:0;text-wrap:b
 button{font:600 16px Figtree,system-ui,sans-serif;color:var(--ink);background:none;border:1.5px solid currentColor;border-radius:8px;min-height:44px;padding:8px 16px;cursor:pointer}
 button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--lava);outline-offset:2px}
 .op[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--linha);padding:8px max(5vw,16px)}nav>div{display:flex;gap:4px;align-items:center}
-nav a{flex:1;max-width:58px;height:44px;display:grid;place-items:center;position:relative;color:var(--ink);text-decoration:none;font:700 19px Vollkorn,Georgia,serif;border-radius:8px}nav a.ap{background:var(--sol)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--linha);padding:8px max(5vw,16px)}nav>div{display:flex;align-items:center}.cs{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+nav a{flex:1 0 44px;max-width:52px;height:44px;display:grid;place-items:center;position:relative;color:var(--ink);text-decoration:none;font:700 18px Figtree,system-ui,sans-serif;border-radius:8px}nav a.ap{background:var(--sol)}
 nav a i{position:absolute;top:2px;right:2px;font:700 13px/18px Figtree,sans-serif;min-width:18px;border-radius:9px;background:var(--lava);color:var(--sobre);text-align:center}nav a i:empty{display:none}
-#tot{margin-left:auto;font-size:14px;color:var(--dim);text-align:right;line-height:1.25;padding-left:8px}
-.decs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:20px}.esc{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#tot{margin-left:auto;flex:none;max-width:9.5em;font-size:14px;color:var(--dim);text-align:right;line-height:1.25;padding-left:8px}
+.decs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,4vw,56px);margin-top:20px}.esc{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:start;padding:12px 0;border-bottom:1px solid var(--linha)}.it p{margin:.2em 0}
 .it>.nota{grid-column:1/-1}.an{border:0;color:var(--lava);padding:8px 6px;font-size:15px;margin-top:-8px}.an:hover{text-decoration:underline}.topo .an{color:var(--ink);text-decoration:underline}
 .nota{background:var(--post);padding:10px 12px 8px;border-radius:4px}.nota[hidden]{display:none}.nota label{font-size:14px;font-weight:600;display:block}
@@ -28,12 +28,13 @@ textarea{display:block;width:100%;min-height:58px;font:16px/1.5 Figtree,system-u
 small{font-size:13px;color:var(--dim);display:block;min-height:1.4em}
 ol,ul{list-style:none;padding:0;margin:0}.num{color:var(--lava);margin-right:4px}
 .cap{padding:clamp(28px,4vw,48px) 0}.cap+.cap{border-top:3px solid var(--ink)}
-.cap header{display:flex;gap:18px;align-items:center;margin-bottom:14px}.cap header span{font:800 64px/1 Vollkorn,Georgia,serif;color:var(--lava);min-width:.7em}.cap header p{margin:4px 0 0;color:var(--dim)}
+.cap header{display:flex;gap:18px;align-items:center;margin-bottom:14px}.cap header span{font:700 60px/1 Figtree,system-ui,sans-serif;letter-spacing:-.04em;color:var(--lava);min-width:.7em}.cap header p{margin:4px 0 0;color:var(--dim)}
 .col{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .lab{background:var(--sol);padding:16px 18px;margin-top:22px;border:0}.lab h4{color:inherit}.lab .perg{font:700 22px/1.25 Vollkorn,Georgia,serif}.lab .an{color:var(--ink);text-decoration:underline}
 .fim{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end}
 #av{background:var(--lava);color:var(--sobre);padding:12px max(5vw,16px);font-weight:600}#av[hidden]{display:none}
 @media(max-width:820px){.topo>div,.decs,.col,.fim{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){nav>div{display:block}#tot{display:block;max-width:none;text-align:left;padding:0}html{scroll-padding-top:96px}}
 @media(max-width:480px){.folha{padding:16px;gap:10px}nav a{font-size:17px}nav a i{font-size:0;min-width:9px;height:9px;top:3px;right:1px}#tot{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
@@ -49,14 +50,14 @@ ORTNECO
 ARBMOS
 AAGIS</pre><svg viewBox="0 0 200 190" role="img" aria-label="Montanha de bico fino com a sombra dela, o sol e a palavra junho"><g fill="none" stroke="#1e1b22" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><circle cx="158" cy="38" r="15"/><path d="M158 12v-7M184 38h7M176 20l5-5M176 56l5 5M140 20l-5-5M158 64v7M132 38h-7"/><path d="M44 142 78 92 90 98 98 40 108 100 122 94 164 142Z"/></g><path d="M98 142 26 170 104 150Z" fill="#1e1b22"/><text x="138" y="180" text-anchor="middle" font-family="Vollkorn,Georgia,serif" font-weight="700" font-size="22" fill="#1e1b22">JUNHO</text></svg></div>
 <p style="margin-top:20px"><button type="button" id="virar" aria-pressed="false">Ver pelo avesso, contra a luz</button></p></div></div></div>
-<nav aria-label="Capítulos"><div>{{NAV}}<span id="tot" role="status">Carregando suas notas…</span></div></nav>
-<main><section class="b" id="decisoes"><h2>Duas decisões para você</h2><div class="decs">{{DEC}}</div></section>
+<nav aria-label="Capítulos"><div><div class="cs">{{NAV}}</div><span id="tot" role="status">Carregando suas notas…</span></div></nav>
+<main>{{RESP}}<section class="b" id="decisoes"><h2>{{NDEC}} para você</h2><div class="decs">{{DEC}}</div></section>
 <section class="b" style="padding-top:0">{{RES}}</section>
 <div class="b" style="padding-top:0"><div>{{CAPS}}</div></div>
 <section class="b" id="mudancas" style="padding-top:0"><h2>O que mudou em relação ao plano</h2>{{MUD}}</section>
 <section class="b topo" id="geral"><h2>Para terminar</h2><section style="display:block;margin-top:16px">{{GERAL}}<p style="margin-top:16px"><button type="button" id="copiar">Copiar todas as notas</button></p></section></section></main>
 <script>{
-const $=i=>document.getElementById(i),K='escaleta-v1:',T=[...document.querySelectorAll('textarea')],S={},hora=()=>new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+const $=i=>document.getElementById(i),K='escaleta-v{{VER}}:',T=[...document.querySelectorAll('textarea')],S={},hora=()=>new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
 let db=null,pronto=false;
 for(const e of T)S[e.dataset.i]={e,base:'',r:'',rb:'',sujo:false,indo:false,t:0,quando:0};
 const diz=(i,x)=>{$('s-'+i).textContent=x};
@@ -64,13 +65,13 @@ const ajusta=e=>{if(!CSS.supports('field-sizing','content')){e.style.height='aut
 const abre=(i,foco)=>{const n=$('n-'+i),b=document.querySelector(`[data-abre="${i}"]`);n.hidden=false;if(b){b.setAttribute('aria-expanded','true');b.textContent=S[i].e.value.trim()?'Anotado':'Fechar'}ajusta(S[i].e);if(foco)S[i].e.focus()};
 const fecha=i=>{const b=document.querySelector(`[data-abre="${i}"]`);$('n-'+i).hidden=true;b.setAttribute('aria-expanded','false');b.textContent='Anotar'};
 const marca=i=>document.querySelectorAll(`[data-r="${i}"]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S[i].r));
-const conta=()=>{const c={};let n=0,ap=0;for(const i in S){const m=i.match(/^c(\d)/),s=S[i];if(s.e.value.trim()){n++;if(m)c[m[1]]=(c[m[1]]||0)+1}if(/^c\d$/.test(i)&&s.r==='sim')ap++}
+const conta=()=>{const c={};let n=0,ap=0;for(const i in S){const m=i.match(/^c(\d+)/),s=S[i];if(s.e.value.trim()){n++;if(m)c[m[1]]=(c[m[1]]||0)+1}if(/^c\d+$/.test(i)&&s.r==='sim')ap++}
  document.querySelectorAll('nav a').forEach(a=>{a.querySelector('i').textContent=c[a.dataset.cap]||'';a.classList.toggle('ap',S['c'+a.dataset.cap].r==='sim')});
  if(pronto)$('tot').textContent=(n===1?'1 nota':n+' notas')+(ap?`, ${ap} de ${document.querySelectorAll('nav a').length} aprovados`:'')};
 const guarda=i=>{const s=S[i];try{s.sujo?localStorage.setItem(K+i,JSON.stringify({texto:s.e.value,r:s.r,base:s.base,rb:s.rb})):localStorage.removeItem(K+i)}catch{}};
 const salva=async i=>{const s=S[i];clearTimeout(s.t);if(!s.sujo||s.indo)return;if(!db||!pronto){diz(i,'Guardado só neste aparelho por enquanto');return}
  s.indo=true;const texto=s.e.value,r=s.r;diz(i,'Salvando…');let ok=false;
- try{await db.doc('notas/'+i).set({texto,resposta:r,trecho:s.e.dataset.rot,quando:Date.now()});ok=true}catch{}
+ try{await db.doc('{{COL}}/'+i).set({texto,resposta:r,trecho:s.e.dataset.rot,quando:Date.now()});ok=true}catch{}
  s.indo=false;if(!ok){diz(i,'Não salvou. Vou tentar de novo.');s.t=setTimeout(()=>salva(i),5000);return}
  s.base=texto;s.rb=r;s.sujo=s.e.value!==texto||s.r!==r;guarda(i);if(s.sujo)salva(i);else diz(i,'Salvo às '+hora())};
 const mexeu=(i,ja)=>{const s=S[i];s.sujo=true;guarda(i);conta();clearTimeout(s.t);s.t=setTimeout(()=>salva(i),ja?0:800)};
@@ -91,7 +92,7 @@ $('virar').addEventListener('click',e=>{const v=$('folha').classList.toggle('v')
 $('copiar').addEventListener('click',async e=>{const t=T.filter(x=>x.value.trim()||S[x.dataset.i].r).map(x=>{const r=S[x.dataset.i].r;return `${x.dataset.rot}: ${r?'['+({sim:'sim',nao:'não',duvida:'quero pensar'})[r]+'] ':''}${x.value.trim()}`}).join('\n')||'Nenhuma nota ainda.';let ok=1;try{await navigator.clipboard.writeText(t)}catch{ok=0}e.target.textContent=ok?'Copiado':'O navegador não deixou copiar';setTimeout(()=>e.target.textContent='Copiar todas as notas',2500)});
 addEventListener('pagehide',()=>{for(const i in S)salva(i)});
 const inicio=async d=>{for(const i in S){const x=d?.[i]||rasc(i);if(x){const s=S[i];s.base=x.base||'';s.rb=x.rb||'';s.sujo=true;poe(i,x.texto||'',x.r||'')}}conta();
- try{db=await window.claude?.use?.('db')??null}catch{db=null}if(!db){clearTimeout(relogio);falha();return}db.collection('notas').onSnapshot(chegou,falha)};
+ try{db=await window.claude?.use?.('db')??null}catch{db=null}if(!db){clearTimeout(relogio);falha();return}db.collection('{{COL}}').onSnapshot(chegou,falha)};
 const h=window.claude?.hot;h?.snapshot?.(()=>Object.fromEntries(Object.entries(S).filter(([,s])=>s.sujo).map(([i,s])=>[i,{texto:s.e.value,r:s.r,base:s.base,rb:s.rb}])));
 h?.ready?h.ready(inicio):inicio(h?.data);
 }</script></body></html>

@@ -1,26 +1,35 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 1: O papel que caiu do livro
 
-Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: caps. I a XVII · Nossos capítulos: 1 a 8
+Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13 (proposta; eram 8)
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
-| **1a Escaleta** | 🟡 **pronta (§1); espera o humano ✋** | 2026-12-24 | US$ 0,00 |
+| **1a Escaleta** | 🟡 **versão 2 (§1), com as notas do humano; espera o sim dele ✋** | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ⬜ (só depois do sim à escaleta) | | |
 | 2 Laboratórios e visual | ⬜ (espera o texto) | | |
 | 3 Revisão humana 🛑 | ⬜ | | |
 
-## 1. Escaleta
+## 1. Escaleta (versão 2)
 É só o que acontece; o texto do livro vem depois. O humano anota no artefato **"Escaleta da Parte 1"** (receita geral §7.4); quem retomar lê as notas de lá antes de mexer aqui.
 
+### Suas notas e o que mudou
+1. **"Essa história da fome está estranha e incoerente."** Você tem razão. Axel não come mais escondido. Agora os dois ficam sem comer pelo mesmo motivo: o tio jurou que não come nem dorme enquanto não ler o papel, e trancou a porta sem perceber. Axel conta porque só assim o tio para (capítulo 4).
+2. **"Isso realmente vai funcionar contra a luz? É invenção ou está no original?"** Funciona, com um detalhe: as palavras aparecem na ordem certa, mas com as letras viradas, como no espelho. Dá para ver no botão "Ver pelo avesso". **A ideia é de Verne**: Axel se abana com a folha e vê, pelo avesso, duas palavras em latim. **A frase em português é nossa**, e fomos nós que pusemos uma palavra ou duas em cada linha, para elas aparecerem inteiras.
+3. **"O leitor precisa entender a relação dos dois, por que Axel não quer ir e por que já sabe que o tio vai. Não precisamos de mais capítulos?"** Precisamos. O capítulo 1 agora é só sobre os dois: o tio lê e já vai, e uma vez levou Axel de pijama. O papel cai no 2.
+4. **"Precisamos melhorar esse humor."** Saiu o pé do tio. Na torre, Axel sobe de olhos fechados, e a moça do sino passa por ele duas vezes no mesmo degrau (capítulo 8).
+5. **"Precisamos explicar bem essa descoberta."** Ganhou um capítulo só dela, o 11. Axel compara a pedra com o papel e entende, passo a passo, o que aquilo prova e o que não prova.
+6. **"Capítulos extras para discutir se a Terra é quente, para o leitor dar palpites."** Agora são três: o 5 é a vez de Axel, o 6 é a vez do tio, e no 7 Grauben resolve como tirar a dúvida. Cada um usa coisas que a criança conhece: a sopa, a areia da praia, o fundo do mar. O 6 termina empatado, e Axel pede o palpite de quem lê.
+
 ### Em meia página
-Axel mora com o tio, um professor de pedras que não sabe esperar. De um livro velho cai um papel em código. Axel descobre como ler e se cala: se o tio souber, vai querer ir. Mas a fome aperta, e ele conta: num vulcão da Islândia, uma sombra mostra o caminho até o centro da Terra.
+Axel mora com o tio, um professor de pedras que não sabe esperar: lê sobre um lugar e já vai. Axel é o contrário. De um livro velho cai um papel em código. Axel descobre como ler e se cala, porque sabe o que vai acontecer. Mas o tio não come nem dorme, e ele acaba contando: uma sombra, num vulcão da Islândia, mostra o caminho até o centro da Terra.
 
-Axel aceita ir para medir se lá embaixo é quente. Vai de má vontade: no primeiro bom motivo, eles voltam. No vulcão há três poços, e as nuvens escondem o sol. Quando a sombra aparece, só Axel a vê. Podia se calar, como da outra vez. Ele grita.
+Lá embaixo é quente como o meio da sopa ou fresco como a areia de baixo, na praia? Ninguém sabe. Axel vai, com medo, para medir. No vulcão há três poços, e as nuvens escondem o sol. Quando a sombra aparece, só Axel a vê. Podia se calar, como da outra vez. Ele grita.
 
-### Duas decisões para você
-1. **Axel muda de lado no 8?** No plano, ele torce contra a viagem até o fim da parte. Aqui, no fim, é ele quem avisa da sombra. *Recomendo que sim*: no 2 ele se calou; no 8, escolhe falar.
-2. **O papel cai com uma pitada de areia de vulcão?** É invenção nossa. Com ela, o primeiro laboratório é de ciência da Terra, e não um jogo de letras. *Recomendo que sim.*
+### Três decisões para você
+1. **A Parte 1 pode ter 13 capítulos, em vez de 8?** São cinco a mais: a relação dos dois, dois da discussão, o nome na pedra e a descida. *Recomendo que sim*: *Robin Hood* tem de 12 a 18 páginas por parte. As Partes 2 e 3 ficam como estão.
+2. **Axel muda de lado no 12?** No plano, ele torce contra a viagem até o fim da parte. Aqui, é ele quem avisa da sombra. *Recomendo que sim*: no 3 ele se calou; no 12, escolhe falar.
+3. **O papel cai com uma pitada de areia de vulcão?** É invenção nossa. Com ela, o primeiro laboratório é de ciência da Terra, e não um jogo de letras. *Recomendo que sim.*
 
 ### O papel
 Do jeito que a criança o vê, com o desenho ao lado: uma montanha de bico fino, a sombra dela, o sol e a palavra JUNHO.
@@ -35,80 +44,119 @@ A A G I S
 ```
 
 Lê-se da última letra para a primeira: **SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI.**
-- Contra a luz, pelo avesso, cada linha vira palavras inteiras: DA TERRA, O CENTRO, SOMBRA. É o mesmo susto do Axel de Verne.
+- Contra a luz, pelo avesso, as letras ficam viradas como no espelho, mas as palavras aparecem inteiras: DA TERRA, O CENTRO, SOMBRA. É o mesmo susto do Axel de Verne.
 - Por acaso, no meio das letras aparece ARRETADO, e o tio acha que decifrou.
-- Dá para fazer em casa, com uma folha e uma janela. O truque também funciona em inglês, espanhol e francês.
+- Dá para fazer em casa, com folha fina, caneta grossa e uma janela. O truque também funciona em inglês, espanhol e francês.
 
 ### 1. O tio que tinha pressa
-**Axel quer** almoçar em paz.
-1. O tio puxa as plantas para crescerem logo. "Não conheci meu pai nem minha mãe. Quem me criou foi o tio. Nossa família somos nós dois."
-2. O tio chega correndo com um livro velho da Islândia. "Axel, venha! Por que ainda não veio?"
-3. Na pressa, sacode o livro. Por isso cai um papel, com uma pitada de areia preta.
-4. No papel há letras embaralhadas e um desenho que ninguém entende.
-5. Axel passa a lupa num risquinho do livro. É um nome: Arne Saknussemm. "Não como nem durmo enquanto não ler isto!", diz o tio.
+**Axel quer** uma semana inteira sem surpresa.
+1. "Não conheci meu pai nem minha mãe. Quem me criou foi o tio. Nossa família somos nós dois." O tio é professor de pedras e puxa as plantas para crescerem logo.
+2. O tio não só lê: lê e já vai. Uma vez leu sobre uma pedra azul, e os dois viajaram na mesma noite. Axel foi de pijama.
+3. Axel é o contrário. Gosta da cama dele, das pedras em ordem e de saber o que vem amanhã. Tem medo de altura e de escuro, e não esconde.
+4. Mas um cuida do outro. Axel lembra o tio de comer. O tio deixa a luz do corredor acesa e finge que esqueceu.
+5. Um dia, o tio chega correndo com um livro velho da Islândia. "Axel, venha! Por que ainda não veio?"
 
-- **Assombro**: o risquinho vira um nome. **Risada**: "Por que ainda não veio?"
+- **Assombro**: um livro escrito à mão, mais velho que o avô do avô do avô. **Risada**: a viagem de pijama.
+- **Ciência**: Axel põe as pedras em ordem, cada uma com seu nome.
+- **Planta**: o tio que lê e vai, os medos de Axel, a luz do corredor.
+- **Última imagem**: Axel olha o livro, olha o tio e vai conferir onde está a calça.
+
+### 2. O papel que caiu do livro
+**Axel quer** que seja só um livro, e mais nada.
+1. O tio vira as folhas tão depressa que o livro chacoalha. Por isso cai um papel, com uma pitada de areia preta.
+2. No papel há letras embaralhadas e um desenho que ninguém entende.
+3. De quem é? Axel passa a lupa num risquinho da capa. São letrinhas: Arne Saknussemm, um viajante de muito tempo atrás.
+4. "Quem escreve em código tem um segredo! Não como nem durmo enquanto não ler isto!", diz o tio, com a boca cheia de pão. Ele engole depressa. "A partir de agora!"
+5. Axel conhece o tio: é promessa de verdade. O prato dele esfria na mesa.
+
+- **Assombro**: o risquinho vira um nome. **Risada**: "A partir de agora!"
 - **Ciência**: a lupa mostra o que o olho não via.
-- **Planta**: a pressa do tio, Saknussemm, o desenho, a areia.
+- **Planta**: Saknussemm, o desenho, a areia, a promessa do tio.
 - **Última imagem**: um grão preto brilha no dedo de Axel.
 
 🔬 **Laboratório 1**: "Com qual areia este grão se parece?"
 
-### 2. De trás para a frente
+### 3. De trás para a frente
 **Axel quer** provar que o papel não diz nada, para o tio vir comer.
-1. O grão é igual à areia de vulcão da coleção do tio, que fica ainda mais aflito.
+1. O grão é igual à areia de vulcão da coleção. O tio fica ainda mais aflito.
 2. Axel copia as letras numa folha fina. O tio emenda duas linhas, acha ARRETADO e festeja. Mas depois vem RTNECO, que ninguém consegue dizer.
-3. O tio sai para pensar, feito bala de canhão. Axel come o almoço dos dois e o resto da despensa.
-4. Com calor, ele se abana com a folha. Contra a luz, as letras aparecem de costas e formam palavras. É só ler do fim para o começo! Ele lê e gela. "Meu tio não pode saber! Ele ia me levar junto!"
-5. O tio volta, tranca a porta e, distraído, põe a chave no bolso.
+3. O tio sai para pensar na rua, feito bala de canhão. Axel fica só com a folha.
+4. Faz calor, e ele se abana com ela perto da janela. Contra a luz, vê o avesso: as letras estão viradas, como no espelho, mas formam palavras. É só ler do fim para o começo!
+5. Ele lê e gela. "Se o tio ler isto, ele vai. Ele sempre vai. E eu vou junto, de pijama!"
 
 - **Assombro**: as letras viram palavras. **Risada**: "Arretado!"
-- **Ciência**: a luz atravessa o papel e entrega o segredo.
-- **Planta**: a chave, a despensa vazia, o silêncio de Axel. **Colhe**: a areia.
-- **Última imagem**: Axel sorri para o tio, com a folha escondida nas costas.
+- **Ciência**: a luz atravessa a folha fina e mostra o outro lado.
+- **Planta**: o silêncio de Axel. **Colhe**: a areia, o pijama.
+- **Última imagem**: o tio volta, e Axel sorri, com a folha escondida nas costas.
 
-### 3. A chave
+### 4. A chave
 **Axel quer** guardar o segredo.
-1. O tio passa a noite trocando letras de lugar. De manhã não há comida, e a porta está trancada.
-2. Axel é um herói até o meio-dia. A barriga ronca. Mas dói mais ver o tio tão cansado que nem lembra de ficar bravo.
-3. "Tio, a chave!" "A da porta?" Axel podia dizer que sim. "Não. A do bilhete!" E os dois leem juntos: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI.
-4. O tio reconhece o desenho: é o Sneffels, um vulcão da Islândia. Ele põe o dedo na ponta da sombra: "Onde ela encostar, é ali que se entra!" A sombra só fica curta o bastante perto de junho. E maio está acabando!
-5. A barriga ronca de novo. "Tranquei você sem comida? Que cabeça a minha! Desculpe." O tio corre à padaria e volta com um pão e uma corda. "Faça a minha mala! E a sua!"
+1. "Que ninguém me atrapalhe!", diz o tio. Tranca a porta, põe a chave no bolso, esquece dela e volta às letras. Não janta. Axel deixa ao lado dele o último pão da casa.
+2. O tio, distraído, molha o pão no tinteiro e tenta escrever com ele. Lá se foi o pão.
+3. De manhã, os dois têm fome, e a porta está trancada. O tio está pálido, com os olhos quase fechando, e continua. Axel entende: enquanto não ler o papel, ele não vai parar. Calado, Axel não viaja. Mas o tio não come nem dorme.
+4. "Tio, a chave!" "A da porta?" Axel podia dizer que sim. "Não. A do bilhete!" E os dois leem juntos: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI.
+5. O tio reconhece o desenho: é o Sneffels, um vulcão da Islândia. Ele põe o dedo na ponta da sombra: "Onde ela encostar, é ali que se entra!" Só perto de junho, e maio está acabando. Aí as duas barrigas roncam juntas. "Você não comeu? Que cabeça a minha! Desculpe." Ele corre à rua e volta com pão, sopa e uma corda.
 
-- **Assombro**: "Eu fui." **Risada**: o pão e a corda.
+- **Assombro**: "Eu fui." **Risada**: o pão no tinteiro.
 - **Ciência**: a sombra muda com a época do ano; por isso há pressa.
-- **Planta**: a sombra, o prazo. **Colhe**: a chave, o desenho.
-- **Última imagem**: Axel parado, com o pão a caminho da boca aberta.
+- **Planta**: a sombra, o prazo. **Colhe**: a promessa do tio, o desenho.
+- **Última imagem**: Axel olha o pão, olha a sopa e olha a corda.
 
-### 4. Quente ou não?
-**Axel quer** tirar essa ideia da cabeça do tio.
-1. Grauben, a vizinha e amiga que entende de pedras, tropeça nas cordas. "Aonde vocês vão?" Axel aponta para baixo. "Ao porão?" "Mais embaixo."
-2. Axel dá seu melhor motivo: vulcão cospe pedra derretida; então lá dentro é um forno.
-3. O tio mostra uma maçã. "Se a Terra fosse isto, o buraco mais fundo que já fizeram mal furava a casca. Quem viu o miolo?" "Eu", diz Axel, que comeu a maçã. "E o da Terra?" Ninguém.
-4. "Não chutem. Meçam", diz Grauben, com o termômetro na mão. O tio pergunta: "Você quer ir? Pode dizer não."
-5. Axel imagina o tio sozinho, fazendo tudo correndo. "Vou, mas para medir. E, no primeiro bom motivo, a gente volta." Grauben lhe dá um caderno, com uma página dobrada.
+### 5. A Terra é uma sopa
+**Axel quer** provar que a viagem é impossível.
+1. Os dois comem, enfim. "Não dá para ir, tio. Lá embaixo é quente! A gente derrete." "Como você sabe?"
+2. Primeira pista de Axel: vulcão cospe pedra derretida. Se ela sai quente, lá dentro é quente.
+3. Segunda pista: a sopa. O tio, com pressa, enfia a colher bem no meio. "Ai!" "Viu? A beirada já esfriou, e o meio ainda queima. A Terra é assim."
+4. Terceira pista: quem trabalha em mina conta que, quanto mais fundo cava, mais calor sente.
+5. O tio pensa, com a língua de fora. "São três boas pistas." Axel já se sente em casa. "Mas…", diz o tio.
+
+- **Assombro**: dá para pensar na Terra inteira olhando um prato de sopa. **Risada**: a língua do tio.
+- **Ciência**: Axel não diz só o que acha; mostra por que acha.
+- **Planta**: "quente ou não?". **Colhe**: a pressa do tio.
+- **Última imagem**: o tio levanta um dedo, e a colher de Axel para no ar.
+
+### 6. A Terra é uma praia
+**Axel quer** que o tio não tenha resposta.
+1. "Lembra da praia?", diz o tio. A areia de cima queimava o pé. Eles cavaram com a mão, e a de baixo era fresquinha. Axel lembra. Que raiva: é verdade.
+2. E tem mais. Quem entra numa caverna, no verão, sente frio. E quem desce bem fundo no mar encontra água gelada. Três pistas também!
+3. "Mas e as minas?" O tio pega uma maçã. "Se a Terra fosse isto, o buraco mais fundo que já fizeram mal furava a casca. Quem viu o miolo?" "Eu", diz Axel, que comeu a maçã. "E o da Terra?" Ninguém.
+4. "Então quem tem razão?" "Não sei!", diz o tio, feliz da vida. Axel não entende: como alguém fica feliz por não saber?
+5. Axel faz uma lista. QUENTE: vulcão, sopa, mina. FRESCO: praia, caverna, fundo do mar. Três a três! Ele pergunta a quem lê: "E você, o que acha? Guarde o seu palpite. Pode mudar depois."
 
 - **Assombro**: ninguém nunca viu o miolo da Terra. **Risada**: o miolo da maçã.
-- **Ciência**: um palpite não vence o outro; é preciso medir.
-- **Planta**: "quente ou não?", o caderno, a página dobrada.
-- **Última imagem**: na dobra está escrito: "Abrir quando chegar ao centro."
+- **Ciência**: duas pessoas espertas, com boas pistas, podem discordar.
+- **Planta**: o placar da dúvida, que segue pela obra toda.
+- **Última imagem**: a lista empatada, com um lugar vazio para mais um palpite.
 
 🔬 **Laboratório 2**: "Como saber o que tem dentro sem abrir?"
 
-### 5. Lições de abismo
-**Axel quer** ficar com os pés no chão.
-1. Dá para saber sem abrir: juntando pistas. É isso que ele vai fazer. Grauben queria ir também. "Mas, se vocês sumirem, alguém precisa saber onde procurar. Eu fico com o mapa."
-2. Ela tem duas bússolas iguais e dá uma a ele. As duas pontas vermelhas apontam para o mesmo lado: o norte. E lembra a regra das brincadeiras deles: quem se perde, para.
-3. O barco só sai em três dias. O tio não sabe esperar; por isso escolhe uma torre com escada por fora. "É preciso tomar lições de abismo!"
-4. Há corrimão, e o tio vai logo atrás. No décimo degrau, Axel diz: "Para!" O tio para na hora. Só o pé dele continua batendo. Os dois descem.
-5. No outro dia, é Axel quem quer voltar. Conta os degraus para espantar o medo: quarenta. No terceiro, chega ao alto.
+### 7. Vou medir
+**Axel quer** não ir. E quer saber. As duas coisas ao mesmo tempo.
+1. Grauben, a vizinha e amiga que entende de pedras, acha sopa, areia e uma maçã roída na mesa. "Que bagunça é essa?" "É a Terra." "E aonde vocês vão?" Axel aponta para baixo. "Ao porão?" "Mais embaixo."
+2. Ela olha a lista. "Está empatada porque vocês só chutaram. Meçam!" E põe um termômetro na mão de Axel.
+3. O tio, desta vez, não manda. Pergunta: "Você quer ir? Pode dizer não."
+4. Axel pensa. Tem medo de altura, de escuro e de virar sopa. Mas olha o tinteiro, com o pão dentro. Se o tio for sozinho, quem vai lembrar ele de comer? E ele, Axel, também quer saber quem tem razão.
+5. "Vou, mas para medir. E, no primeiro bom motivo, a gente volta." Grauben lhe dá um caderno, com uma página dobrada.
 
-- **Assombro**: lá em cima, as nuvens parecem paradas, e a torre parece correr. **Risada**: o pé do tio.
+- **Assombro**: um termômetro pequeno pode responder a uma pergunta enorme. **Risada**: "É a Terra."
+- **Ciência**: palpite empata; medida desempata.
+- **Planta**: o termômetro, o caderno, a página dobrada. **Colhe**: os medos de Axel, a lista.
+- **Última imagem**: na dobra está escrito: "Abrir quando chegar ao centro."
+
+### 8. Lições de abismo
+**Axel quer** ficar com os pés no chão.
+1. Grauben queria ir também. "Mas, se vocês sumirem, alguém precisa saber onde procurar. Eu fico com o mapa." Ela tem duas bússolas iguais e dá uma a ele. As duas pontas vermelhas apontam para o mesmo lado: o norte. E lembra a regra das brincadeiras deles: quem se perde, para.
+2. O barco só sai em três dias. O tio não sabe esperar; por isso escolhe uma torre com escada por fora. "É preciso tomar lições de abismo!" Abismo é um buraco tão fundo que não se vê o fim.
+3. Axel sobe de olhos fechados, agarrado ao corrimão. A moça do sino passa por ele: "Bom dia!" Lá no alto, o sino toca. Na volta, ela passa de novo: "Bom dia outra vez!" Axel abre os olhos. Está no mesmo degrau.
+4. "Para, tio." O tio para na hora, e os dois descem. No outro dia, é Axel quem quer voltar. Conta os degraus para espantar o medo: quarenta.
+5. No terceiro dia, chega ao alto antes da moça. "Bom dia!", diz ele, lá de cima.
+
+- **Assombro**: do alto, as nuvens parecem paradas, e a torre parece correr. **Risada**: "Bom dia outra vez!"
 - **Ciência**: contar os degraus ajuda Axel a subir.
-- **Planta**: a regra, o mapa, o polegar e as duas bússolas, que no 26 vão discordar.
+- **Planta**: a regra, o mapa, o polegar e as duas bússolas, que no último capítulo da obra vão discordar.
 - **Última imagem**: com uma mão no corrimão, Axel cobre o barco inteiro com o polegar da outra.
 
-### 6. Hans fala pouco
+### 9. Hans fala pouco
 **Axel quer** achar alguém de juízo que diga "não vão".
 1. Na Islândia, o tio explica a viagem ao guia Hans: poços, escuridão, perigos. Fala sem parar. Axel torce por um não.
 2. Hans pensa e diz: "Sábado." É o dia em que ele recebe pelo trabalho. "Até lá embaixo?" "Sábado."
@@ -121,55 +169,88 @@ Lê-se da última letra para a primeira: **SIGA A SOMBRA ATÉ O CENTRO DA TERRA.
 - **Planta**: Hans e o sábado. **Colhe**: o motivo do código.
 - **Última imagem**: Axel de olhos abertos, com quatro crianças dormindo em cima dele.
 
-### 7. A montanha que dorme
+### 10. A montanha que dorme
 **Axel quer** um bom motivo para voltar.
-1. Hans vai na frente e empilha pedras para marcar a volta. Sai fumaça do chão. "Está acordado! Vamos embora!", grita Axel.
-2. Hans confere: a fumaça está como sempre. É um bom sinal, mas vulcão pode surpreender. "Se ela mudar, a gente volta na hora", promete o tio.
-3. "Mas vulcão queima!" "Aqui em cima, quando acorda. E lá no fundo, quem viu?"
-4. Descem à cratera, a tigela enorme do alto do vulcão, presos à corda de Hans. No chão há três poços. O tio corre de um para outro.
-5. "Três! Sem sol, ninguém vai saber qual é", alegra-se Axel. Encosta numa pedra, sente riscos na mão e lê alto, sem pensar: "Arne Saknussemm." Que arrependimento!
+1. O Sneffels tem neve no alto. Um vulcão com neve! Axel não sabe em que lado da lista pôr isso.
+2. Hans vai na frente e empilha pedras para marcar a volta. De repente, sai fumaça do chão! "Está acordado! Vamos embora!", grita Axel, e já desce correndo.
+3. Hans olha a fumaça com calma. Senta e abre a sacola. "Almoço", diz ele. Axel volta, sem graça.
+4. O tio explica: a fumaça está como sempre. É um bom sinal, mas vulcão pode surpreender. "Se ela mudar, a gente volta na hora." Axel passa a vigiar a fumaça: é o trabalho dele.
+5. Com corda, descem à cratera, a tigela enorme do alto do vulcão. No fundo há três poços. "É este!", diz o tio, e corre. "Não, aquele!" Hans, sem pressa, segura o tio pelo casaco.
 
-- **Assombro**: o nome está ali, na pedra. **Risada**: Axel acha a prova que não queria achar.
+- **Assombro**: neve em cima de um vulcão. **Risada**: "Almoço."
 - **Ciência**: é a fumaça que decide se eles ficam ou vão embora.
-- **Planta**: a fumaça que avisa. **Colhe**: Saknussemm, o desenho.
+- **Planta**: a fumaça que avisa. **Colhe**: o desenho.
 - **Última imagem**: no alto, o bico igual ao do papel; no chão, três bocas escuras.
+
+### 11. O nome na pedra
+**Axel quer** acreditar que o papel é só uma brincadeira.
+1. "Sem sol não há sombra, e sem sombra ninguém sabe qual é o poço", alegra-se Axel. "E quem garante que alguém já veio aqui? O papel pode ser uma brincadeira! Areia de vulcão, qualquer um junta."
+2. Ele se encosta numa pedra grande e sente riscos na mão. Segue os riscos com o dedo: A, R, N, E. E lê alto, sem pensar: "Arne Saknussemm." Que arrependimento!
+3. Ao lado do nome há um desenho. Axel abre o papel e põe junto: é a mesma montanha, com o mesmo bico.
+4. Então quem fez o papel esteve ali e pôs a mão naquela pedra. Não era brincadeira.
+5. "Ele chegou ao centro!", grita o tio. "Não", diz Axel, com o caderno na mão. "Isto prova que ele chegou até aqui. O resto, não prova." "Muito bem! Então vamos ver o resto!"
+
+- **Assombro**: a mão de Axel no mesmo lugar da mão de Saknussemm. **Risada**: Axel acha a prova que não queria achar.
+- **Ciência**: comparar duas coisas para descobrir quem fez; saber o que uma prova prova.
+- **Colhe**: Saknussemm, o desenho, "Eu fui".
+- **Última imagem**: o papel ao lado da pedra, as duas montanhas iguais.
 
 🔬 **Laboratório 3**: "Quando a sombra fica mais curtinha?"
 
-### 8. A sombra
+### 12. A sombra
 **Axel quer** que o sol não apareça. Ou acha que quer.
 1. A sombra fica mais curta ao meio-dia: é essa que conta. Mas o céu fecha por três dias. O tio briga com as nuvens. Hans faz um abrigo para os três.
-2. Amanhã já é julho. Axel devia estar contente. Mas abre o caderno: "Quente ou não?" Nenhuma resposta.
-3. O sol abre. O tio só olha para as nuvens. Axel vê a sombra no chão. Podia se calar, como da outra vez. "Tio! A sombra!" E o tio passa a girar junto com ela.
-4. Ao meio-dia, a ponta da sombra encosta no poço do meio, como um ponteiro. O tio pergunta de novo: "Vamos?" Agora Axel nem pensa: "Vamos." "Em frente", diz Hans.
-5. Hans amarra os três antes de alguém olhar para baixo. A pedra tem degraus. A cada parada, a boca do poço fica menor.
+2. Junho está acabando. Depois, a sombra fica comprida demais e passa do poço: só no ano que vem. Axel devia estar contente. Mas abre o caderno: a lista continua empatada. Se voltar agora, não vai saber.
+3. O sol abre. O tio só olha para as nuvens. Axel vê a sombra no chão. Podia se calar, como da outra vez. "Tio! A sombra!"
+4. A sombra anda devagar, e o tio anda junto, na ponta dos pés, como se ela pudesse fugir. Ao meio-dia, a ponta encosta no poço do meio.
+5. O tio pergunta de novo: "Vamos?" Desta vez, Axel nem pensa: "Vamos." "Em frente", diz Hans.
 
-- **Assombro**: uma montanha inteira vira ponteiro. **Risada**: o tio gira com a sombra.
+- **Assombro**: uma montanha inteira vira ponteiro. **Risada**: o tio na ponta dos pés atrás da sombra.
 - **Ciência**: a sombra escolhe o poço por eles.
-- **Colhe**: a sombra, o silêncio do 2, a torre, o polegar.
+- **Colhe**: a sombra, o silêncio do 3, a lista empatada.
+- **Última imagem**: a ponta da sombra na beira do poço, e três pares de botas ao lado.
+
+### 13. Para baixo
+**Axel quer** não olhar para baixo.
+1. Hans amarra os três antes de alguém chegar à beira. Axel fica tonto, e a mão de Hans já está no ombro dele.
+2. "E como a gente volta?" A pedra tem degraus, e Hans mostra: "Por aqui."
+3. Axel conta as paradas, como contou os degraus da torre. Em cada uma, o tio pergunta: "Já chegamos?" Hans responde: "Não."
+4. Lá em cima, a boca do poço vai encolhendo: uma lagoa, um prato, uma moeda. Na parada catorze, Hans diz: "Chão."
+5. Axel pega o termômetro para a primeira medida. Está escuro demais para ler. "Amanhã", diz o tio. E deixa uma lanterna acesa, fingindo que esqueceu.
+
+- **Assombro**: o céu do tamanho de uma moeda. **Risada**: "Já chegamos?"
+- **Ciência**: quanto mais longe, menor parece.
+- **Planta**: a primeira medida, que abre a Parte 2. **Colhe**: a torre, o polegar, a luz do corredor.
 - **Última imagem**: deitado no fundo, Axel estica o braço, e o polegar quase cobre o céu inteiro.
 
 ## 2. O que mudou em relação ao plano
-Com o sim do humano, estas mudanças vão para o [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5.
-- **Bússola**: do 7 para o 5, e agora são **duas iguais**. No 26, as mesmas duas apontam para lados contrários. Também alivia o 7.
-- **Axel avisa da sombra** (8) e **acha o nome na pedra** (7): ele age, em vez de só ser levado.
-- **A areia** no papel (1) é nova. O laboratório 1 deixa de ser "que letras são estas?".
-- **O laboratório 3** pergunta a hora, não o poço, para não estragar o 8.
+Com o sim do humano, estas mudanças vão para o [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, e os capítulos das Partes 2 e 3 ganham números novos.
+- **De 8 para 13 capítulos**: os novos são o 1 (os dois), o 5 e o 6 (a discussão), o 11 (o nome na pedra) e o 13 (a descida).
+- **Um motivo só para Axel contar o segredo**: o tio não come nem dorme enquanto não ler o papel. Em Verne, Axel conta por fome.
+- **A dúvida do calor tem um placar**, no caderno de Axel, e o leitor dá palpites. Ninguém diz a resposta.
+- **Bússola**: do vulcão para a despedida (8), e agora são **duas iguais**. No último capítulo da obra, as mesmas duas apontam para lados contrários.
+- **Axel acha o nome na pedra** (11) e **avisa da sombra** (12): ele age, em vez de só ser levado.
+- **A areia** no papel (2) é nova. O laboratório 1 deixa de ser "que letras são estas?".
+- **O laboratório 3** pergunta a hora, não o poço, para não estragar o 12.
 - **A professora é irmã de Hans**: um personagem a menos para apresentar.
-- **A descida é por degraus de pedra**: a volta continua possível, como o 12 pede.
+- **A descida é por degraus de pedra**: a volta continua possível, como a Parte 2 pede.
 - **O tio pergunta a Axel se ele quer ir**, duas vezes, e pede desculpa pela porta trancada.
 - **Nomes**: Grauben, sem trema; Sneffels, como em Verne; a cidade de Axel não tem nome.
 
 ## 3. Para quem escrever o texto
-- **Capítulos cheios**: 6 e 8. Se o 8 passar de ~230 palavras, vire dois, com o corte depois de "Em frente".
-- **Sombra**: é a regra mais difícil para a criança. Mostre-a com o dedo no desenho (3.4) e use as mesmas palavras no 8.
+- **Capítulos cheios**: 4 e 8. Corte antes de apertar.
+- **A discussão (5 a 7) é conversa**: mantenha as mãos ocupadas (colher, areia, maçã), falas curtas, e ninguém ganha. O narrador não diz quem tem razão.
+- **O que a pedra prova (11)**: devagar, um passo por frase. É o pedido do humano.
+- **Sombra**: é a regra mais difícil para a criança. Mostre-a com o dedo no desenho (4.5) e use as mesmas palavras no 12.
 - **Fatos conferidos**, com fonte na [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11. Diga "**mal** furava a casca", "**quase** cobre o céu", "a noite não fica escura" (nunca "o sol não se põe") e "**na nossa bússola**, a ponta vermelha". A fumaça é bom sinal, nunca garantia. A sombra é curta **perto de** junho; não muda de um dia para o outro.
 - **Desenho**: o sol da Islândia fica a meia altura, mesmo ao meio-dia; o Sneffels tem gelo no alto. As letras contra a luz aparecem viradas.
-- **Hans não sorri**: o primeiro sorriso é no 25.
+- **Hans não sorri**: o primeiro sorriso é na despedida, em Stromboli.
 - **Leitura em voz alta**: Saknussemm, Sneffels e Grauben fazem o adulto tropeçar. Poucas vezes por página.
 
-## 4. Como a equipe trabalhou (2026-12-24)
-Verne deu as notas, a dramaturga escreveu, Verne, proteção e ciência criticaram (nenhum veto), a dramaturga reescreveu, e um leitor de fora leu como criança de 6 anos e como pai. Os ajustes finais são do coordenador.
+## 4. Como a equipe trabalhou
+**Versão 2 (2026-12-25)**: reescrita pelo coordenador a partir das seis notas do humano (§1). Um leitor de fora achou o lado FRESCO fraco, a porta trancada sem motivo e o capítulo do vulcão parado; os três foram corrigidos.
+
+**Versão 1 (2026-12-24, 8 capítulos; os números abaixo são os dela)**: Verne deu as notas, a dramaturga escreveu, Verne, proteção e ciência criticaram (nenhum veto), a dramaturga reescreveu, e um leitor de fora leu como criança de 6 anos e como pai. Os ajustes finais são do coordenador.
 
 | Quem | O que mudou por causa dele |
 | :--- | :--- |
