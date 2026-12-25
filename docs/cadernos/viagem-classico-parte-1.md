@@ -416,3 +416,15 @@ O humano leu as duas primeiras páginas, deixou oito Issues e pediu que o livro 
 | #136 | já está de calça na gravura; falta o motivo; "parece um resumo"; qualidade literária acima da concisão | Axel está de pijama no domingo (gravura refeita) e corre porque, na outra viagem, não deu tempo de trocar de roupa; **todos os capítulos ganharam motivo e cena, e dobraram de tamanho** |
 
 Também mudou, pelo mesmo critério: a chave do bilhete é explicada (4); por que o tio fica feliz sem saber (6); a regra de Grauben diz o que fazer (8); Axel vigia a fumaça porque presta atenção (10); a prova da pedra em dois passos (11); por que só o meio-dia vale (12); o tio espera (12 e 13). Nenhum acontecimento da escaleta mudou.
+
+## 10. Duas sessões em paralelo (desde 2026-12-25)
+O humano abre outra sessão para planejar os laboratórios, enquanto esta segue com o texto e a arte da Parte 1. As duas entregam na `main`.
+
+| | Sessão do texto | Sessão dos laboratórios |
+| :--- | :--- | :--- |
+| **Cuida de** | capítulos e gravuras em `viagem-ao-centro-da-terra/parte-1.html`; §1 a §6, §8 e §9 deste caderno; Issues #129 a #136 | §7 deste caderno e a ficha de cada jogo; as três páginas 🔬 (`?page=3`, `8` e `14`) |
+| **Pede antes de mexer** | nas páginas 🔬 e no que o texto planta para elas | no texto dos capítulos e em `assets/js/` (a receita da obra §5 pede o sim do humano) |
+
+- **O que o texto planta para os jogos e não pode sumir**: lupa, ímã e cinco potes (2); o grão igual ao do vulcão (3); a caixa de fita verde e o recado (6 e 7); a sombra que muda o dia todo (11) e a mais curta, ao meio-dia (12).
+- **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
+- **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.

@@ -6,6 +6,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: divisão do trabalho entre duas sessões
+- Pedido do humano: os laboratórios serão planejados em outra sessão, em paralelo com o texto. Quem cuida de quê, o que o texto não pode perder e como entregar: [caderno](cadernos/viagem-classico-parte-1.md) §10.
+- Nada mudou no site. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: o texto da Parte 1 reescrito a partir da leitura do autor
 - O humano leu a capa e o capítulo 1, deixou oito Issues (#129 a #136) e pediu a revisão do livro todo com base nelas. A maior: "parece um resumo para quem já leu o texto completo"; qualidade literária vale mais que concisão.
 - Os treze capítulos foram reescritos, com o motivo de cada gesto e a preparação de cada piada, e dobraram de tamanho (~450 palavras). "Meu tio" no lugar de "o tio", QUENTE e FRIO, geólogo explicado, Islândia perto do Polo Norte. Nenhum acontecimento da escaleta mudou. Quadro no [caderno](cadernos/viagem-classico-parte-1.md) §9; regras novas na [receita da obra](receitas/VIAGEM-CLASSICO.md) §6 e na [geral](RECEITA-CLASSICO-VIVO.md) §6.1.
