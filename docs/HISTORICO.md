@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 2 com voz gravada
+- Pedido do humano. As 48 falas de "A caixa que não abre" gravadas com as mesmas vozes de Axel e do tio, e ligadas ao jogo. O 🔁 agora espera a gravação acabar.
+- `gravar-falas.mjs` ganhou `--lote`: um pedido só, pelo mesmo preço, fora dos limites de 10 por minuto e 100 por dia.
+- Conferidas com o Whisper local. A partida inteira passou, em pé e deitado.
+- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,03 (narração de *Viagem*: US$ 0,09 do teto de US$ 0,50).
+
 ## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 1 com voz gravada
 - Vozes escolhidas pelo humano, de ouvido: **Axel** `pt-br-training-6` (que também vai narrar o livro) e o **tio** `pt-br-concierge-3`, "mais velha e mais grave", com humor (a mesma voz de Dom Quixote, com outro jeito). A primeira voz do tio, `pt-br-podcaster-1`, foi trocada a pedido dele.
 - As 45 falas do laboratório 1 gravadas, por `tools/laboratorios/gravar-falas.mjs`. O jogo procura a gravação pelo texto: fala mudada volta à voz do aparelho até ser regravada, e o mesmo vale se o arquivo não tocar.

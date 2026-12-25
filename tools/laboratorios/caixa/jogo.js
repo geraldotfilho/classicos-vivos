@@ -9,6 +9,7 @@ import { criarTio, carregarTio } from '../areias/tio.js';
 import { Gangorra, COISAS, combinam, ANGULO, MEIA } from './fisica.js';
 import { criarCena, coisa, LADO, ALT } from './cena.js';
 import { RODADAS, OUTRAS, DE_GRAUBEN, FALAS } from './dados.js';
+import GRAVADAS from './voz/indice.json';
 
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search);
 const espera = (s) => new Promise(r => setTimeout(r, RAPIDO ? Math.min(50, s * 100) : s * 1000));
@@ -20,6 +21,7 @@ const sons = {};
 for (const s of ['toc', 'tum', 'tlim', 'tof', 'puf', 'tique', 'abre']) { const a = new Audio(`./som/${s}.mp3`); a.preload = 'auto'; sons[s] = [a, a.cloneNode()]; }
 const som = (s, v = 0.7) => { if (!Voz.ligada) return; const par = sons[s], a = par[0].paused ? par[0] : par[1]; a.volume = Math.min(1, Math.max(0, v)); try { a.currentTime = 0; } catch { /* ainda carregando */ } a.play().catch(() => {}); };
 
+Voz.gravadas = GRAVADAS;
 Voz.aoFalar = (quem, texto) => {
     $('fala').hidden = false; $('texto').textContent = texto; const i = $('quem'); i.src = `./img/${quem}.webp`; i.alt = quem === 'tio' ? 'Meu tio' : 'Axel';
     i.classList.remove('fala'); void i.offsetWidth; i.classList.add('fala'); if (tio) { tio.falar(quem === 'tio'); axel.falar(quem === 'axel'); }
@@ -198,7 +200,7 @@ function ligarToques() {
     c.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') puxar(); });
     $('ajuda').onclick = () => { if (auto) auto(); }; $('guardar').onclick = () => palpite(false); $('outra').onclick = () => palpite(true);
     $('esconder').onclick = voceEsconde; $('denovo').onclick = () => { if (fechada === cena.dela) { fechada.vem = 0; encher(fechada, g.a, null); fechada = cena.fechada; fechada.g.visible = true; } rodada(0, OUTRAS[Math.floor(Math.random() * OUTRAS.length)]); $('fim').hidden = true; $('ajuda').hidden = false; };
-    $('repetir').onclick = () => { if (falaAtual && !(window.speechSynthesis && speechSynthesis.speaking)) dizer(falaAtual); };
+    $('repetir').onclick = () => { if (falaAtual && !Voz.falando) dizer(falaAtual); };
     $('voz').onclick = () => { const l = Voz.alternar(); $('voz').textContent = l ? '🔊' : '🔇'; $('voz').setAttribute('aria-pressed', String(l)); };
     $('sair').onclick = () => { Voz.calar(); if (parent !== window) avisar('sair'); else location.href = '../../parte-1.html?page=8'; };
     $('seguir').onclick = () => { Voz.calar(); if (parent !== window) avisar('seguir'); else location.href = '../../parte-1.html?page=9'; };
@@ -259,6 +261,7 @@ async function comecar() {
     ligarToques(); $('ajuda').hidden = false;
     window.LAB = { estado, g, get palco() { return palco; }, get mesa() { return mesa; }, get cena() { return cena; }, axel, tio, porNaGemea, puxar, naTela, ajudar: () => auto && auto(), LADO, ALT, MEIA };
     const f = q.get('fase'); if (['1', '2', '3'].includes(f)) rodada(Number(f) - 1, RODADAS); else if (f === 'grauben') grauben(); else if (f === 'esconder') voceEsconde(); else brinquedo();
+    setTimeout(() => Voz.preparar(), 5000);
     await passo(0.98); requestAnimationFrame(() => requestAnimationFrame(() => { window.arrumando?.(1); $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
 }
 comecar().catch((e) => { console.error(e); $('abrindo').innerHTML = '<p>Este aparelho não consegue abrir o laboratório.</p>'; const b = document.createElement('button'); b.textContent = 'Voltar ao livro'; b.onclick = () => parent !== window ? avisar('sair') : history.back(); $('abrindo').append(b); });
