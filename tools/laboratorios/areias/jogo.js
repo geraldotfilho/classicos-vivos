@@ -38,7 +38,7 @@ const alcas = () => { try { return parent !== window && parent.document.body.cla
 function arrumarTela() {
     const folga = alcas() ? 40 : 0; document.body.classList.toggle('alcas', !!folga);
     const { w, emPe } = palco, h = palco.h - folga, base = h - 100;
-    const comBandeja = estado.fase === 'etiquetas' || estado.fase === 'grao';
+    const comBandeja = estado.fase === 'etiquetas' || estado.fase === 'grao' || estado.livre;
     if (emPe) lupa.posicao(w / 2, comBandeja ? h * 0.565 : h * 0.63, Math.min(w * 0.4, h * (comBandeja ? 0.19 : 0.215)));
     else lupa.posicao(w * 0.765, base * 0.53 + 8, Math.min(w * 0.2, base * 0.37));
     if (palco.pintura) {
@@ -46,8 +46,8 @@ function arrumarTela() {
         palco.pintura.enquadrar(w, palco.h, px, emPe ? w * 0.5 + px * 0.10 : w / 2, emPe ? px * 0.475 : px * 0.5 - (px - palco.h) * 0.5);
     }
     const poe = (el, x, y) => { el.style.left = `${x}px`; el.style.top = `${y}px`; };
-    if (emPe) { poe($('ima'), w * 0.085 + 6, lupa.cy + lupa.raio * 0.98); poe($('lanterna'), w * 0.085 + 6, lupa.cy + lupa.raio * 0.98 - 78); poe($('bandeja'), w / 2, h - 172); poe($('confirma'), w / 2, h - 172); }
-    else { poe($('ima'), w - 42, lupa.cy + lupa.raio * 0.42); poe($('lanterna'), w - 42, lupa.cy + lupa.raio * 0.42 - 78); poe($('bandeja'), w * 0.29, base - 34); poe($('confirma'), w * 0.62, base - 34); }
+    if (emPe) { poe($('ima'), w * 0.085 + 6, lupa.cy + lupa.raio * 0.98); poe($('lanterna'), w * 0.085 + 6, lupa.cy + lupa.raio * 0.98 - 78); poe($('bandeja'), w / 2, h - 172); poe($('confirma'), w / 2, h - 172); poe($('pausa'), w / 2, h - 140); }
+    else { poe($('ima'), w - 42, lupa.cy + lupa.raio * 0.42); poe($('lanterna'), w - 42, lupa.cy + lupa.raio * 0.42 - 78); poe($('bandeja'), w * 0.29, base - 34); poe($('confirma'), w * 0.62, base - 34); poe($('pausa'), w * 0.29, base - 34); }
     document.documentElement.style.setProperty('--et', `${Math.min(108, (emPe ? w * 0.94 : w * 0.55) / 5 - 12)}px`);
 }
 const QUADROS = {
@@ -96,6 +96,7 @@ async function faseViagem(t) {
     som('rolha', 0.6); mesa.potes[t].pulo = 1; Voz.calar(); $('ajuda').hidden = true;
     await espera(0.35); if (!vivo()) return;
     const f = FALAS[t], v = VIAGENS[t], chegando = abrirLugar(t);
+    const preparar = () => { mundo.novo(); lupa.arrumar({ morro: t === 'duna', agua: t === 'praia' || t === 'rio' ? 1 : t === 'vulcao' ? 0.6 : 0 }); v.iniciar(mundo); };
     $('veu').style.background = AREIAS[t].cores[0]; $('veu').classList.add('sim');
     const novo = await chegando; if (!vivo()) return novo.soltar();
     await veu(AREIAS[t].cores[0], () => {
@@ -103,13 +104,13 @@ async function faseViagem(t) {
         mesa.grupo.visible = false;
         lugar = novo; tio = tioViagem; tio.fazer(null); tio.cor(AREIAS[t].pote[0]); tio.boneco.u.uLuz.value.set(lugar.luz);
         palco.pintura = lugar.pintura; lugar.pintura.pisar(tio.boneco, ...lugar.tio);
-        mundo.novo(); lupa.arrumar({ morro: t === 'duna', agua: t === 'praia' || t === 'rio' ? 1 : t === 'vulcao' ? 0.6 : 0 }); v.iniciar(mundo);
-        arrumarTela(); lupa.abrir();
+        preparar(); arrumarTela(); lupa.abrir();
     });
     if (!vivo()) return;
     if (t === 'rio') { sons.correnteza.loop = true; som('correnteza', 0.35); }
     if (t === 'praia' || t === 'vulcao') { sons.ondas.loop = true; som('ondas', t === 'praia' ? 0.55 : 0.25); }
     $('ajuda').hidden = false;
+    for (;;) {
     let meio = false;
     const dizendo = dizer(f.chegada, vivo);
     if (t === 'vulcao') {
@@ -131,13 +132,27 @@ async function faseViagem(t) {
     estado.feito = true; auto = null; mao(null); $('ajuda').hidden = true;
     if (t === 'duna') lupa.zoom = 1; else if (t !== 'vulcao') { lupa.agua = 0; lupa.lanterna.on = true; passeio = performance.now(); }
     await espera(0.7); if (!vivo()) return;
-    if (!await dizer(f.fim, vivo)) return;
+    await dizer(f.fim, vivo); if (!vivo()) return;
     tio.cavar(); await espera(0.9); if (!vivo()) return; som('pof', 0.5);
-    if (!await dizer(f.guardar, vivo)) return;
-    await espera(0.5); if (!vivo()) return;
+    await dizer(f.guardar, vivo); if (!vivo()) return;
+    // Pausa (pedido do humano, 2026-12-25): a viagem não volta sozinha para a mesa. A criança mexe nos grãos, usa a lanterna e
+    // o ímã, repete o experimento ou guarda a areia, quando quiser
+    const escolha = await pausa(vivo); if (!vivo()) return;
+    if (escolha !== 'repetir') break;
+    estado.feito = false; ligarIma(false); ligarLuz(false); tio.fazer(null); preparar(); $('ajuda').hidden = false;
+    }
     estado.vistos.push(t); mesa.potes[t].visto = true;
     await veu(AREIAS[t].cores[0], () => { if (vivo()) { ligarIma(false); irParaMesa(true); mesa.potes[t].pulo = 1; } });
     if (vivo()) faseMesa();
+}
+function pausa(vivo) {
+    estado.livre = true; ligarLuz(estado.lugar !== 'vulcao'); if (estado.lugar === 'vulcao') ligarIma(true); arrumarTela();
+    $('pausa').hidden = $('ima').hidden = $('lanterna').hidden = false;
+    return new Promise((fim) => {
+        const sair = (o) => { clearInterval(vigia); estado.livre = false; $('pausa').hidden = $('ima').hidden = $('lanterna').hidden = true; if (vivo()) arrumarTela(); fim(o); };
+        const vigia = setInterval(() => { if (!vivo()) sair(null); }, 200);
+        $('repetir-viagem').onclick = () => sair('repetir'); $('guardar-areia').onclick = () => sair('guardar');
+    });
 }
 function gestoDaViagem(dx, dz) {
     if (estado.feito || !lugar || estado.lugar === 'vulcao') return;
@@ -149,7 +164,7 @@ function tocarVulcao() { if (estado.lugar === 'vulcao' && VIAGENS.vulcao.toque(m
 const TROCA = ['deserto', 'vulcao', 'praia', 'rio', 'duna'];
 async function faseEtiquetas(direto = false) {
     const vivo = novaCena(); estado.fase = 'mesa'; estado.lugar = null; estado.feito = false; estado.certas = []; estado.aberto = null; irParaMesa(direto);
-    if (!direto) { $('ajuda').hidden = true; await espera(0.5); if (!vivo()) return; tioMesa.fazer('espirro'); espirrou = relogio + 5; if (!vivo() || !await dizer(FALAS.espirro, vivo)) return; }
+    if (!direto) { $('ajuda').hidden = true; await espera(0.5); if (!vivo()) return; tioMesa.fazer('espirro'); espirrou = relogio + 5; await dizer(FALAS.espirro, vivo); if (!vivo()) return; }
     palco.tremor = 1; som('pof', 0.8);
     for (const t of ORDEM) { mesa.potes[t].etiquetado = false; mesa.potes[t].pulo = 1; }
     mesa.embaralhar(TROCA);
@@ -259,7 +274,8 @@ function ligarToques() {
         const esc = 2.6 / lupa.raio;
         if (imaLigado) { if (toque.lupa) mundo.porIma(...lupa.noChao(x, y - 34, 1)); return; }
         if (luzLigada) { if (toque.lupa) apontar(x, y); return; }
-        if (estado.fase === 'viagem') return gestoDaViagem(dx * esc * 0.9, dy * esc * 0.9);
+        if (estado.livre && !toque.lupa) return lugar.gesto(dx * esc * 0.9, dy * esc * 0.9);   // na pausa, a paisagem continua viva
+        if (estado.fase === 'viagem' && !estado.livre) return gestoDaViagem(dx * esc * 0.9, dy * esc * 0.9);
         if (toque.lupa && lupa.aberta) { const [a, b] = lupa.noChao(x, y); mundo.empurrar(dx * esc * 3.2, dy * esc * 3.2, { x: a, z: b, alcance: 0.75, sobe: 0.12 }); }
     });
     const solta = (e) => {
@@ -324,7 +340,7 @@ async function comecar() {
             if (caiu.length) { som('tchibum', 0.5); palco.tremor = 0.7; }
             lupa.lavas.forEach((l, k) => { const g = VIAGENS.vulcao.caindo[k]; l.visible = !!g; if (g) { l.position.set(g.x, g.y, g.z); l.rotation.x += dt * 5; } });
         } else lupa.lavas.forEach(l => { l.visible = false; });
-        if (estado.fase === 'viagem' && estado.feito && lupa.lanterna.on) { const a = (performance.now() - passeio) / 1000; lupa.lanterna.x = Math.sin(a * 1.1) * 2; lupa.lanterna.z = 0.4 + Math.cos(a * 0.7) * 1.4; }
+        if (estado.fase === 'viagem' && estado.feito && !estado.livre && lupa.lanterna.on) { const a = (performance.now() - passeio) / 1000; lupa.lanterna.x = Math.sin(a * 1.1) * 2; lupa.lanterna.z = 0.4 + Math.cos(a * 0.7) * 1.4; }
         moverMao(t);
     });
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } }, 700);

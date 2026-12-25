@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex">
     <title>A mesa das areias • Laboratório 1 • Viagem ao Centro da Terra</title>
     <link rel="stylesheet" href="../../../assets/css/fonts.css">
-    <link rel="stylesheet" href="./jogo-489f0d14.css">
+    <link rel="stylesheet" href="./jogo-e7a768f3.css">
 </head>
 <body>
     <canvas id="tela" aria-label="A mesa das areias: um jogo de investigar grãos de areia com lupa e ímã"></canvas>
@@ -27,6 +27,10 @@
     <button id="ima" class="ferramenta" type="button" aria-pressed="false" hidden><span aria-hidden="true">🧲</span>Ímã</button>
     <div id="bandeja" role="group" aria-label="Etiquetas" hidden></div>
     <button id="confirma" type="button" class="grande" hidden>É esta!</button>
+    <div id="pausa" hidden>
+        <button id="repetir-viagem" type="button" class="grande claro"><span aria-hidden="true">🔄</span> De novo</button>
+        <button id="guardar-areia" type="button" class="grande"><span aria-hidden="true">🫙</span> Guardar</button>
+    </div>
     <div id="fim" hidden>
         <button id="seguir" type="button" class="grande">Continuar a história</button>
         <button id="denovo" type="button" class="grande claro">Brincar de novo</button>
@@ -38,7 +42,7 @@
     // Carregamento: baixa o jogo e o tio contando os bytes (o tamanho de cada arquivo é escrito pelo build). O que chega
     // fica no cache do navegador, e o jogo abre dali. De 0 a 85% é download; o resto, a montagem da mesa (jogo.js chama `arrumando`).
     {
-        const ARQUIVOS = [["./jogo-1667ab22.js",5020921],["./img/estante.webp",25170],["./pintura/tio-cava-relevo.webp",1314],["./pintura/tio-cava.webp",52688],["./pintura/tio-espirro-relevo.webp",1316],["./pintura/tio-espirro.webp",56656],["./pintura/tio-fala-caras.webp",56622],["./pintura/tio-fala-relevo.webp",1174],["./pintura/tio-fala.webp",53528],["./pintura/tio-filme-relevo.webp",18978],["./pintura/tio-filme.webp",838766],["./pintura/tio-ouve-caras.webp",56870],["./pintura/tio-ouve-relevo.webp",1118],["./pintura/tio-ouve.webp",51284],["./pintura/tio-pote-caras.webp",58994],["./pintura/tio-pote-relevo.webp",1330],["./pintura/tio-pote.webp",51906]], JOGO = './jogo-1667ab22.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
+        const ARQUIVOS = [["./jogo-7671c587.js",5021609],["./img/estante.webp",25170],["./pintura/tio-cava-relevo.webp",1314],["./pintura/tio-cava.webp",52688],["./pintura/tio-espirro-relevo.webp",1316],["./pintura/tio-espirro.webp",56656],["./pintura/tio-fala-caras.webp",56622],["./pintura/tio-fala-relevo.webp",1174],["./pintura/tio-fala.webp",53528],["./pintura/tio-filme-relevo.webp",18978],["./pintura/tio-filme.webp",838766],["./pintura/tio-ouve-caras.webp",56870],["./pintura/tio-ouve-relevo.webp",1118],["./pintura/tio-ouve.webp",51284],["./pintura/tio-pote-caras.webp",58994],["./pintura/tio-pote-relevo.webp",1330],["./pintura/tio-pote.webp",51906]], JOGO = './jogo-7671c587.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
         let feito = 0, maior = 0;
         window.arrumando = (f) => {
             maior = Math.max(maior, Math.min(1, f)); const p = Math.round(maior * 100);

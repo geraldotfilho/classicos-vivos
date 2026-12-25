@@ -48,3 +48,6 @@ body.alcas .topo { top: 42px; }
 body.alcas #medida { top: 44px; }
 body.alcas #fala { bottom: 50px; }
 #ritmo { text-align: center; font: 600 13px Nunito, sans-serif; color: #fff3d6; text-shadow: 0 1px 3px #000; }
+#pausa { position: fixed; z-index: 7; transform: translate(-50%, -50%); display: flex; gap: 12px; }
+#pausa button { white-space: nowrap; padding: 0 20px; }
+@media (max-width: 460px) { #pausa button { font-size: 18px; padding: 0 12px; } }
