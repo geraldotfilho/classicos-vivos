@@ -4,7 +4,7 @@
 //
 // Lê FALAS de tools/laboratorios/<jogo>/dados.js e grava uma fala por arquivo em <jogo>/voz/<id>-<hash>.mp3, com <jogo>/voz/indice.json
 // ({ texto: arquivo }). O jogo procura pelo TEXTO: fala mudada e ainda não regravada volta sozinha para a voz do aparelho.
-// Só pede o que falta. Vozes escolhidas pelo humano em 2026-12-25, entre dez amostras. Flex (metade do preço); gasto em gastos.csv.
+// Só pede o que falta. Vozes escolhidas pelo humano em 2026-12-25 (o tio: "mais velha e mais grave", com humor). Flex (metade do preço); gasto em gastos.csv.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync, renameSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -16,7 +16,7 @@ setGlobalDispatcher(new EnvHttpProxyAgent({ headersTimeout: 20 * 60e3, bodyTimeo
 const AQUI = dirname(fileURLToPath(import.meta.url)), RAIZ = join(AQUI, '../..');
 const ELENCO = {
     axel: { voz: 'pt-br-training-6', estilo: 'curious, good-humored young teenager playing with a friend; natural, warm, playful, clear unhurried pace' },
-    tio: { voz: 'pt-br-podcaster-1', estilo: 'eager, warm and funny uncle, a rock scientist delighted by everything; never angry; clear pace for young children' }
+    tio: { voz: 'pt-br-concierge-3', estilo: 'elderly, deep-voiced, playful uncle with a mischievous sense of humor, a rock scientist always in a hurry, almost laughing at his own jokes; warm, never angry; clear pace for young children' }
 };
 const [jogo, ...resto] = process.argv.slice(2);
 const tem = (x) => resto.includes(x), so = tem('--so') ? resto[resto.indexOf('--so') + 1].split(',') : null;
