@@ -154,6 +154,7 @@ Só com autorização no prompt da sessão (`TODO-NARRACAO.md`):
 ### 6.1 Texto
 - Uma ideia por frase. Verbos concretos, imagens vivas ("como um rio vermelho"), diminutivos e humor cabem.
 - Evite arcaísmos e palavras de livro antigo (vossa mercê, donzela, estalagem, desventurada, carmesim), ênclises e mesóclises rebuscadas e adjetivos empilhados.
+- **Qualidade literária antes da concisão** (decisão do humano, 2026-12-25): o texto não pode parecer um resumo para quem já conhece a história. Se o motivo de um gesto ou a graça de uma piada só existe na cabeça de quem escreveu, falta texto.
 - Todo evento responde a três perguntas da criança: **por que** aconteceu, **o que** aconteceu e **o que mudou** depois.
 - Histórias dentro da história quase sempre saem; quando ficam, saem resumidas numa fala curta e **com o conteúdo do autor** (se no original ela é fantasia, continua fantasia: nada de explicações "realistas" inventadas).
 - **A segunda metade da parte merece o mesmo cuidado da primeira.** Na nova Parte 4 de Dom Quixote, o humano sentiu a qualidade cair do meio para o fim ("cansativa"). Antes de entregar, releia as últimas páginas como se fossem as primeiras: cada uma com uma graça própria, sem lição de moral pendurada no fim, sem explicar o que a cena já mostra. Uma página que passa de 5 parágrafos provavelmente são **duas** (e ganha uma ilustração a mais).

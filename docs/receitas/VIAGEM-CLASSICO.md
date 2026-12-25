@@ -126,7 +126,10 @@ Para calibrar o nível; não é lista a cumprir. Os nomes são das primeiras ide
 
 ## 6. Como escrever
 - Axel conta depois da volta, com humor sobre os próprios medos. Uma voz narradora só dele, na fase 6.
-- ~200 palavras por página, 3 ou 4 parágrafos curtos, para 6 anos (`AGENTS.md` §3.5).
+- **Qualidade literária antes da concisão** (decisão do humano, 2026-12-25, Issue #136): "às vezes fico com a sensação que estamos escrevendo um resumo para quem já leu um texto completo". Escreva a cena inteira para quem não sabe nada: por que cada um faz o que faz, onde está, o que sente vontade de fazer. Sem teto de palavras; a Parte 1 tem de 380 a 510 por capítulo, em 5 a 7 parágrafos. Frase curta e simples continua valendo (`AGENTS.md` §3.5).
+- **A piada precisa da preparação dela.** "Puxa as plantas pelas folhas" só tem graça depois de "é tão apressado que" (Issue #133).
+- **"Meu tio", nunca "o tio"**; ele é **geólogo**, com explicação; o placar é **QUENTE e FRIO**, nunca "fresco" (Issues #129, #130, #132 e #133).
+- **Lugar tem referência no mundo, não só no mapa**: a Islândia fica "no norte do mundo, já perto do Polo Norte" (Issue #135).
 - **Mostre a medida em cena**. Nunca "sabia que…?" na narração.
 - Uma palavra de ciência nova por página, explicada por uma comparação.
 - Cada capítulo tem **um assombro e uma risada**.
@@ -142,6 +145,7 @@ Para calibrar o nível; não é lista a cumprir. Os nomes são das primeiras ide
 ## 8. Diário de lições (mais recente primeiro)
 | Data | Lição | Virou regra em |
 | :--- | :--- | :--- |
+| 2026-12-25 | A noite autônoma escreveu com teto de 230 palavras e a ordem de "não explicar"; saiu bonito e truncado, e o humano parou de ler no capítulo 1. Os treze capítulos foram reescritos com o dobro do tamanho | §6 |
 | 2026-12-25 | Letras, desenhos e o que se mexe entram em SVG ou camada por cima da massinha; o modelo só pinta papel e pedra em branco. "Polegar na frente de algo" sai como sinal de "legal": peça o ponto de vista de quem olha | caderno da Parte 1 §8 |
 | 2026-12-24 | Para não ensinar ciência velha, o plano fez todo mundo saber de saída que a Terra é quente, e matou um mistério que para a criança é novo. O humano corrigiu: preservar a essência e olhar com a cabeça do público | §2, §4 |
 | 2026-12-24 | Prender os personagens em 1863 obrigava a pôr a ciência atual em notas de rodapé. O humano soltou a época: a adaptação inclui atualizar o que Verne sabia | §3, §4 |

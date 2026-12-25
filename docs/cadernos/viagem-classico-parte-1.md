@@ -8,7 +8,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
 | 2 Laboratórios e visual | 🟡 ilustrações e páginas de espera prontas; os jogos, depois (§7) | 2026-12-25 | ver o Diário da noite |
-| **3 Revisão humana 🛑** | ⬜ **próximo passo: ler com o filho e anotar** | | |
+| **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
 É só o que acontece; o texto do livro vem depois. Mudança de enredo agora precisa de um sim do humano.
@@ -251,7 +251,7 @@ Já está no [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, com os capítulos d
 
 **A voz de Axel**
 - Primeira pessoa, no passado: um rapazinho de uns 13 anos que já voltou e ri dos próprios medos. Fala com quem lê, sem voz de bebê.
-- ~200 palavras por capítulo, 3 ou 4 parágrafos curtos. Uma ideia por frase. Falas com travessão.
+- Sem teto de palavras: a cena inteira, com o motivo de cada gesto ([receita da obra](../receitas/VIAGEM-CLASSICO.md) §6; decisão do humano, 2026-12-25). Uma ideia por frase. Falas com travessão.
 - O carinho aparece no que eles fazem, nunca explicado. O narrador não tira a moral.
 - Ele conta depois da viagem, mas **não entrega nada**: nem o mar, nem o calor, nem se chegaram.
 - Cada capítulo começa com vontade e termina na última imagem da escaleta.
@@ -401,3 +401,18 @@ O que foi decidido sem o humano, com o motivo e como desfazer.
 - **Letra e desenho por cima da arte, em SVG**, resolvem o que o modelo erra e podem se mexer: a folha vira, o dedo desce pela sombra.
 - **Peça o ponto de vista, não o gesto**: "polegar na frente do céu" sempre vira "legal"; "pelos olhos dele" acerta.
 - **Uma imagem dentro dela mesma** (quatro cópias, cada uma com metade do tamanho) faz a boca do poço encolher sem emenda.
+
+## 9. Revisão do autor (2026-12-25): da capa ao capítulo 1, aplicada ao livro todo
+O humano leu as duas primeiras páginas, deixou oito Issues e pediu que o livro inteiro fosse revisto a partir delas. O texto dos treze capítulos foi reescrito.
+
+| Issue | O que ele disse | O que mudou |
+| :--- | :--- | :--- |
+| #129 | "Frio é melhor que fresco" | QUENTE e FRIO no texto, na lista desenhada, na capa e no fim |
+| #130, #132 | "o tio" soa estranho; "meu tio" | "meu tio" no livro todo; o capítulo 1 se chama *Meu tio tem pressa* |
+| #131 | não se entende que ele queria ir aonde o livro falava | "Quando ele lê sobre um lugar, quer ir até lá, e quer ir na mesma hora" |
+| #133 | dizer geólogo; explicar a piada das folhas | as duas coisas, na capa e no 1 |
+| #134 | pensa tanto em experimentos que se esquece de comer | no 1; volta no 2, no 4 e no 7 |
+| #135 | referência geográfica, não só cartográfica | "no norte do mundo, já perto do Polo Norte" |
+| #136 | já está de calça na gravura; falta o motivo; "parece um resumo"; qualidade literária acima da concisão | Axel está de pijama no domingo (gravura refeita) e corre porque, na outra viagem, não deu tempo de trocar de roupa; **todos os capítulos ganharam motivo e cena, e dobraram de tamanho** |
+
+Também mudou, pelo mesmo critério: a chave do bilhete é explicada (4); por que o tio fica feliz sem saber (6); a regra de Grauben diz o que fazer (8); Axel vigia a fumaça porque presta atenção (10); a prova da pedra em dois passos (11); por que só o meio-dia vale (12); o tio espera (12 e 13). Nenhum acontecimento da escaleta mudou.

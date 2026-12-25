@@ -31,12 +31,12 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em
 **Deixar *Robin Hood* redondo antes da próxima obra** (decisão do humano, 2026-12-23). Narração cortada, texto antigo da Parte 3 e as duas gravuras já foram corrigidos. Falta:
 
 1. **Escolher o acorde** da Parte 4, pág. 17 (`BACKLOG.md` M-17). Os outros 14 sons escolhidos por ele já entraram.
-2. ***Viagem ao Centro da Terra***, o clássico (A-20): a **Parte 1 está em rascunho completo** (noite de 2026-12-25). Próximo: aplicar as notas do humano; depois, o jogo do primeiro laboratório (caderno §7), um por vez, com a ficha aprovada por ele antes. Depois, a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
+2. ***Viagem ao Centro da Terra***, o clássico (A-20): a **Parte 1 está em rascunho completo**, com o texto reescrito em 2026-12-25 a partir das Issues #129 a #136. Próximo: ele reler do capítulo 1 em diante; depois, o jogo do primeiro laboratório (caderno §7), um por vez, com a ficha aprovada por ele antes. Depois, a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 
 ## 3. O que espera o humano 🛑
 
 - **Ouvir** as páginas regravadas em 2026-12-23: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
-- **Ler a Parte 1 de *Viagem* com o filho** (`sobre.html` → Livros em produção → "Mostrar os rascunhos") e anotar no artefato "Viagem ao Centro da Terra: a Parte 1 para ler", que começa com quatro decisões: Grauben, os botões das gravuras, o cabelo de Axel (~US$ 0,70 para refazer) e o pão no fim do 13.
+- **Reler a Parte 1 de *Viagem*, já reescrita**, com o filho, e dizer se as Issues #129 a #136 podem ser fechadas (`sobre.html` → Livros em produção → "Mostrar os rascunhos") e anotar no artefato "Viagem ao Centro da Terra: a Parte 1 para ler", que começa com quatro decisões: Grauben, os botões das gravuras, o cabelo de Axel (~US$ 0,70 para refazer) e o pão no fim do 13.
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).

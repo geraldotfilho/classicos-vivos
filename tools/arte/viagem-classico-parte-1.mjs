@@ -1,5 +1,5 @@
 // Ilustrações de Viagem ao Centro da Terra, o clássico, Parte 1 (massinha; docs/cadernos/viagem-classico-parte-1.md §6).
-// Teto autorizado pelo humano na sessão de 2026-12-25: US$ 2 (gasto: US$ 1,49). Pedidos com o mesmo destino: vale o último. O bilhete e qualquer letra NUNCA são pintados: entram em HTML.
+// Teto autorizado pelo humano na sessão de 2026-12-25: US$ 2 (gasto: US$ 1,51). Pedidos com o mesmo destino: vale o último. O bilhete e qualquer letra NUNCA são pintados: entram em HTML.
 const PROVA = 'viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/';
 const FICHA = 'viagem-ao-centro-da-terra/biblioteca/referencias/personagens/';
 const CENARIO = 'viagem-ao-centro-da-terra/biblioteca/referencias/cenarios/';
@@ -248,6 +248,12 @@ const PEDIDOS = [
     {
         id: 'p15-corda', destino: CENA + 'p15-botas.webp', refs: [CENA + 'p15-botas.webp'],
         prompt: `Repaint the reference image with the same ground, light and the same long triangular shadow whose sharp tip touches exactly the edge of the hole. CHANGES: 1. the three pairs of boots stand FARTHER BACK from the hole, at the top right of the picture, smaller, well away from the edge, with empty safe ground between them and the hole; 2. the middle pair (teal coat) has clearly LONGER legs than the small pair on the right (brick-red jacket), and the pair with grey fur cuffs is the biggest. Exactly SIX boots. No faces, no hands.`
+    },
+
+    // Revisão do autor (Issue #136): no domingo de manhã Axel ainda está de pijama, e por isso corre atrás da calça
+    {
+        id: 'p1-domingo', destino: CENA + 'p1-real.webp', refs: [CENA + 'p1-real.webp', CENA + 'p1-pijama.webp'],
+        prompt: `Repaint the FIRST reference image EXACTLY as it is: same camera, room, door, uncle with hat and book, rug and row of stones. ONLY ONE CHANGE: the boy sitting on the rug is wearing his PAJAMAS: the same light-blue striped pajama shirt AND striped pajama trousers and the soft grey slippers he wears in the SECOND reference image. NO red jacket, NO yellow scarf, NO dark trousers, NO boots on the boy. Same face, same surprised look, same pose. Exactly TWO characters.`
     }
 ];
 

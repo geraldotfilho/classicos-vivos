@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: o texto da Parte 1 reescrito a partir da leitura do autor
+- O humano leu a capa e o capítulo 1, deixou oito Issues (#129 a #136) e pediu a revisão do livro todo com base nelas. A maior: "parece um resumo para quem já leu o texto completo"; qualidade literária vale mais que concisão.
+- Os treze capítulos foram reescritos, com o motivo de cada gesto e a preparação de cada piada, e dobraram de tamanho (~450 palavras). "Meu tio" no lugar de "o tio", QUENTE e FRIO, geólogo explicado, Islândia perto do Polo Norte. Nenhum acontecimento da escaleta mudou. Quadro no [caderno](cadernos/viagem-classico-parte-1.md) §9; regras novas na [receita da obra](receitas/VIAGEM-CLASSICO.md) §6 e na [geral](RECEITA-CLASSICO-VIVO.md) §6.1.
+- Gravura do capítulo 1 refeita: Axel de pijama no domingo. Um leitor sem contexto leu a versão nova e apontou furos de lógica, já corrigidos.
+- Não conferido: tablet de verdade; nenhuma criança leu. As Issues seguem abertas até o sim do humano. Gasto na API: US$ 0,02 (Parte 1: US$ 1,51 do teto de US$ 2).
+
 ## 2026-12-25 — Viagem ao Centro da Terra: a noite autônoma da Parte 1 
 - Pedido do humano: uma sessão trabalha sozinha durante a noite e entrega o rascunho completo da Parte 1, com texto e ilustração em massinha.
 - O rascunho está completo em `viagem-ao-centro-da-terra/parte-1.html`: capa, 13 capítulos e três páginas de laboratório, com texto, ilustração, letras em HTML e três animações. Diário e decisões no [caderno](cadernos/viagem-classico-parte-1.md) §6.
