@@ -7,7 +7,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
-| 2 Laboratórios e visual | 🟡 laboratórios 1 e 2 jogáveis no rascunho (§7) | 2026-12-25 | ver o Diário da noite |
+| 2 Laboratórios e visual | 🟡 laboratórios 1 e 2 jogáveis no rascunho; ficha do 3 à espera do sim do humano (§7) | 2026-12-25 | ver o Diário da noite |
 | **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
@@ -414,6 +414,111 @@ Ele pediu um jogo que fique mais desafiador e sugeriu girar uma caixa de cada ve
 - Designer, ensino e ciências chegaram, separados, à caixa gêmea. Ciências: metal em papelão faz TUM, não tlim; flauta e pincel saíram dos palpites porque rolam. Ensino: o engano mostra a diferença em vez de entregar a resposta. Crítico: na versão anterior a balança resolvia tudo, chutar compensava e o cordão ensinava um gesto que a última caixa proibia.
 - **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo? entende, sem ajuda, que agora é uma caixa de cada vez? em que degrau para? inclinar ajuda ou atrapalha?
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/caixa/index.html?fase=1` a `3` (história), `4` a `7` (degraus 1 a 4), `grauben`, `esconder`.
+
+### Ficha do laboratório 3: o relógio de sombra (proposta de 2026-12-25; espera o sim do humano; nada programado)
+Pedido do humano: planejar "muito bem o três, para ser ainda melhor que o primeiro". Ele gostou do 1 porque se encaixa na história e tem espírito científico; achou o 2 posto à força. Aprovou em conversa a linha geral: miniatura da cratera, a sombra que só aparece uma vez, junho.
+
+#### Para você decidir
+- **1. O jogo é a cratera em miniatura, com o cordão que procura a sombra única?** Recomendo que sim: é a resposta de que Axel e meu tio precisam para descer.
+- **2. Posso mudar o fim do 11 e o começo do 12, como está na parte "Frases novas"?** Recomendo que sim. Sem isso, o laboratório fica solto, e meu tio conta a resposta sozinho.
+- **3. Posso mudar também o fim do 6 e uma frase do 7, para o laboratório 2 nascer da conversa?** Recomendo que sim. O jogo 2 não muda.
+- **4. A ideia da miniatura é de Axel?** Recomendo que sim: ele não queria descer, e é ele quem acha o jeito. Prepara o "Tio! A sombra!" do 12.
+- **5. Antes de programar, a equipe revisa a ficha (ciências, ensino, jogo e um crítico sem contexto)?** Recomendo que sim, como no 2. Usa a cota do Claude, não a API paga.
+- **6. Quando for programar, até US$ 0,70 de API para arte e vozes?** É estimativa: umas 8 a 10 pinturas (~US$ 0,20 a 0,25), um clipe de atuação (~US$ 0,35) e as vozes (~US$ 0,03). Dezembro já passou do teto de R$ 50. Pode esperar janeiro, mas a tabela prevê vozes pelo dobro do preço a partir do dia 1º.
+
+#### A ideia em três linhas
+- **A criança faz**: carrega uma lanterna em volta de uma pedrinha de bico fino e marca, com pedrinhas, por onde passa a ponta da sombra.
+- **Descobre**: todo tamanho de sombra aparece duas vezes no dia, de manhã e de tarde. Só a mais curta aparece uma vez. Por isso é a única que serve de recado sem hora.
+- **O brinquedo é a luz**: a sombra é calculada de verdade, com o caminho do sol da Islândia. Nada é animação pronta.
+
+#### Por que nasce da história
+- **Os personagens precisam da resposta**: há três poços, a sombra passeia pelo chão o dia todo, e o bilhete não diz a hora. Sem escolher a sombra, ninguém desce.
+- **O lugar pede o jogo**: o céu está fechado. Sem sol de verdade, só resta fazer um sol de mentira.
+- **O jogo não estraga o capítulo 12**: ensina qual sombra vale, mas não qual é o poço. Isso só o sol de verdade mostra, e aí esperar pelas nuvens vira suspense.
+- **É ciência de verdade**: quando não dá para mexer na montanha, o cientista faz um modelo pequeno e pergunta a ele.
+
+#### Por que não é o laboratório 1 nem o 2
+- No 1, a criança olha de perto e compara. No 2, balança e escuta. Aqui, ela move a luz e acha uma regra no desenho que as marcas formam.
+- É o mais calmo e o mais bonito: escuro, uma luz só, sombras enormes no pano. Sem lupa, balança, etiquetas ou suspeitos.
+
+#### O roteiro (~4 a 5 min)
+1. **As sombras no pano.** A lanterna já está acesa, e o dedo a leva. Perto do chão, a sombra do nariz do meu tio cobre o abrigo inteiro; no alto, tudo encolhe. A caneca, a bota e a barba de Hans também fazem sombra. Nada a acertar.
+2. **A montanha de bolso.** Axel põe a pedrinha de bico fino no chão. "Faz de conta que é a montanha. E a lanterna é o sol." Hans estica um cordão em arco, e a lanterna corre por ele: nasce, sobe, desce.
+3. **O caminho da sombra.** Cada vez que a criança para a lanterna, Hans pousa uma pedrinha na ponta da sombra. Com cinco ou seis, aparece uma curva no chão. "A sombra desenhou um arco!"
+4. **O palpite.** Meu tio, apressado, escolhe uma sombra comprida da manhã: "É esta! Vamos descer!" Axel pergunta: "E de tarde, ela volta a ter esse tamanho?" A criança põe uma pedrinha onde acha que vai ser, e só depois leva a lanterna para ver.
+5. **O cordão.** Hans faz com o cordão uma roda em volta da montanha, do tamanho da sombra que meu tio escolheu. A roda cruza o caminho em **dois** lugares. "Dois lugares? Então são dois poços diferentes!"
+6. **A sombra única.** A criança aperta a roda com o dedo. Os dois cruzamentos andam um para o outro, mais perto, mais perto, e viram **um só**. É a sombra mais curta, com o sol no ponto mais alto. Este é o assombro do jogo.
+7. **Por que junho.** Axel lembra a palavra do bilhete. Um botão com o desenho do sol muda a época: em agosto, o sol passa mais baixo, e a menor sombra do dia já fica bem mais comprida e passa da marca. Em dezembro, o sol mal aparece, e a sombra atravessa o abrigo e sobe pela perna do meu tio.
+8. **Despedida.** "Qual dos três é o poço certo?", pergunta meu tio, já de pé. Axel olha a pedrinha: "Esta aqui não sabe. Só a montanha de verdade." Lá fora, as nuvens continuam no lugar.
+
+#### Os degraus, para jogar de novo
+| Degrau | O que muda | O que a criança passa a fazer |
+| :--- | :--- | :--- |
+| 1. A gêmea da tarde | mostra-se uma marca da manhã, sem a curva | prever onde cai a sombra do mesmo tamanho, à tarde, e conferir |
+| 2. Marcas trocadas | cinco marcas fora de ordem | pôr a lanterna no lugar que faz cada sombra: da sombra ao sol, ao contrário |
+| 3. O recado | a criança esconde uma pedrinha numa marca e escolhe a época | passar o tablet a alguém, que tem de achar o sol que aponta para ela |
+
+- Sobe o raciocínio, nunca a pressa. Parar é sempre possível.
+
+#### Quando ela erra
+- Se aponta uma sombra que não é a mais curta, ninguém diz "errado": Hans põe a roda de cordão naquele tamanho, e aparecem os dois cruzamentos.
+- Se o palpite da tarde cai longe, a pedrinha dela fica ali, e a sombra passa ao lado: "Foi mais para cá!" Ela pode tentar outra marca.
+- "Axel, faz você!" resolve qualquer passo. Sem pontos, relógio ou vidas.
+
+#### Frases novas: capítulo 11, o fim
+- **Hoje, termina em** "tinha acabado de achar o melhor motivo do mundo para continuar". Essas frases ficam, e o texto continua assim:
+- Só que ainda eram três poços. — A sombra mostra qual é! — disse meu tio. — Mas qual sombra, tio? A da manhã, a do meio do dia ou a da tarde? — perguntei. Meu tio abriu a boca, e não saiu nada.
+- De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um ABRIGO. Cabíamos os três lá dentro, desde que ninguém se coçasse. Lá fora, o céu continuava claro, mas debaixo do pano ficou bem escurinho. Meu tio acendeu a lanterna para pensar melhor, e a sombra do nariz dele subiu pelo pano, grande como uma montanha.
+- Grande como uma montanha! Foi aí que eu tive uma ideia. Procurei no chão uma pedrinha de bico fino e a pus bem na frente da luz.
+
+#### Frases novas: a página do laboratório
+- **Hoje** é "Um lápis e uma lanterna" e só propõe a experiência em casa. Passaria a ser "Uma pedrinha e uma lanterna":
+- Faz de conta que esta pedrinha é a montanha e que a lanterna é o sol. A sombra dela não para quieta. Saknussemm deixou um recado e não disse a hora. Qual sombra ele escolheu? Leve o sol para mim, que eu marco o chão.
+- A experiência do lápis continua na página, para fazer com um adulto depois do jogo.
+
+#### Frases novas: capítulo 12, o começo
+- **Hoje**, meu tio abre o capítulo com "Já sei qual é a sombra que vale!" e explica tudo sozinho. Passaria a ser:
+- De manhã, a pedrinha de bico fino ainda estava no chão do abrigo, com as nossas marcas em volta. Foi ela que nos ensinou. Quando o sol está baixo, a sombra é comprida. Ele vai subindo, e ela vai encolhendo. Ao meio-dia, com o sol no ponto mais alto, a sombra fica a mais curta de todas, e depois começa a crescer outra vez.
+- — Todos os tamanhos aparecem duas vezes no dia, um de manhã e outro de tarde — falei. — Só a mais curta aparece uma vez. — Então é essa que conta! — disse meu tio. — Saknussemm nem precisava escrever a hora!
+- Agora só faltava o sol. (Daqui em diante, igual a hoje, sem a construção do abrigo, que passou para o 11.)
+
+#### Frases novas: capítulos 6 e 7, para o laboratório 2
+- **Capítulo 6**, entre "não faz mal nenhum" e a batida na porta: Fiquei olhando o que tinha sobrado da maçã. A maçã a gente abre e olha. Mas ninguém pode abrir a Terra! — Tio, dá para saber o que tem dentro de uma coisa sem abrir? — perguntei. Meu tio adorou a pergunta. Já ia responder, quando bateram à porta.
+- **Capítulo 6**, depois do recado de Grauben: Parecia até que ela tinha escutado a nossa conversa.
+- **Capítulo 7**, depois de "então relógio também não era": Eu não sabia o que era, mas já sabia duas coisas que não era. E sem abrir!
+- Assim, a caixa responde a uma pergunta que Axel acabou de fazer, e a comparação com a Terra vem antes do jogo, não só no fim dele.
+
+#### A prova da costura
+- **Quem joga** chega ao 12 e reconhece as próprias marcas em volta da pedrinha.
+- **Quem pula** lê o 11 e o 12 seguidos: a pergunta, a pedrinha na frente da luz e, de manhã, o que ela ensinou. Nenhuma frase diz "você descobriu".
+- **O que a criança achou** vai para o caderno de Axel: a curva, a roda de cordão e a marca única.
+
+#### O que não pode
+- Mostrar ou insinuar que é o poço do meio. Os três poços não aparecem na miniatura: ninguém mediu a montanha.
+- Mandar olhar para o sol. A experiência de casa é sempre com lanterna.
+- Chama perto do pano: a lanterna é fechada, sem fogo à mostra.
+- Falar de quente e frio lá embaixo, ou dizer que Saknussemm chegou ao centro.
+- Dizer que "ao meio-dia não há sombra": na Islândia há sempre.
+
+#### Ciência
+- **Conta nossa**, para a latitude do Sneffels (64,8° N), em 21 de junho: ao meio-dia, a sombra mede 0,9 vez a altura da montanha; duas horas antes ou depois, 1,0; quatro horas, 1,5; seis horas, 2,6. As duas metades do dia são iguais, como num espelho.
+- **Junho**: a menor sombra do dia mede 0,9 em junho, 1,05 no fim de julho, 1,5 no fim de agosto e mais de 30 em dezembro. Um dia depois do outro, quase não muda.
+- **O meio-dia é o do sol**, não o do relógio: no Sneffels, cai por volta das 13h35 do relógio de hoje. O jogo diz "o sol no ponto mais alto".
+- Marcar a sombra de uma vara ao longo do dia é atividade escolar conhecida ([União Astronômica Internacional](https://astroedu.iau.org/activities/suns-shadow/), [Harvard](https://hea-www.cfa.harvard.edu/ECT/pdf/Stick.pdf)). Só vi o resumo na busca; a equipe abre as páginas antes de programar.
+- Erro comum: achar que o tamanho da sombra depende só do objeto ([Science Learning Hub](https://www.sciencelearn.org.nz/resources/2783-alternative-conceptions-about-light-and-shadows), visto só na busca). Por isso o jogo começa com o nariz do meu tio.
+- **Simplificado**: a lanterna de perto espalharia a luz, e o jogo faz a sombra como a do sol; o arco mostra só parte do dia, porque em junho o sol fica no céu quase 22 horas; perto do meio-dia o tamanho muda pouco, e a roda aumenta essa diferença para dar para ver.
+- Escola: sombra de uma vara ao longo do dia (EF02CI07, EF04CI09), comparar comprimentos e ver simetria.
+
+#### Arte e som
+- **Pinturas**: o abrigo por dentro, vazio, com o pano liso para receber as sombras; Axel, meu tio e Hans sentados, com poucas trocas de rosto. Pedrinha, lanterna, cordão e marcas em 3D, que fazem sombra de verdade.
+- **Sons** reais e CC0: vento lá fora, pano, pedrinha pousando, cordão correndo. Você ouve antes de ficarem.
+- **Risco técnico**: sombra em tempo real pesa em tablet fraco. Começo por um protótipo só da sombra e do cordão, com arte provisória, para você testar antes de gastar com pintura.
+
+#### O que observar no teste
+- Ela entende sozinha que a lanterna é o sol?
+- Faz o palpite da tarde antes de olhar?
+- Reage quando os dois cruzamentos viram um?
+- No capítulo 12, sabe por que a sombra curta é a que conta e conta isso com as palavras dela?
 
 ## 6. A noite autônoma: do texto ao rascunho ilustrado
 Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.

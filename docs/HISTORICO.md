@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: ficha do laboratório 3, para o humano aprovar
+- Ele achou o laboratório 1 bem encaixado na história e o 2 posto à força, e pediu o 3 "ainda melhor que o primeiro". A ficha de "O relógio de sombra" está no [caderno](cadernos/viagem-classico-parte-1.md) §7 e numa página de anotações privada: a cratera em miniatura, e o cordão que mostra que só a sombra mais curta aparece uma vez no dia.
+- Propõe frases novas para os capítulos 11 e 12 e, para o laboratório 2 nascer da conversa, para o 6 e o 7. **Nenhuma entrou no livro**, e nada foi programado.
+- Conferido: as medidas de sombra, por conta nossa; a página, em três tamanhos de tela. **Não conferido**: as páginas citadas na ficha foram vistas só no resumo da busca, e a equipe ainda não revisou. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: as 11 falas novas do laboratório 2 gravadas
 - Autorizado pelo humano. As falas dos degraus, de girar uma caixa de cada vez e de inclinar o aparelho, com as mesmas vozes de Axel e do tio, num lote só. O laboratório 2 está todo gravado (59 falas).
 - Conferidas com o Whisper local, sem rajadas de ruído. Em `separa`, `convite` e `qualCaixa`, a voz parece dizer "Começa", "Toca" e "inclina" em vez de "Comece", "Toque" e "incline"; em `semSensor`, "Não deu" soa como pergunta. O sentido não muda; não foram regravadas.
