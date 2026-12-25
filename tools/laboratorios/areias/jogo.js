@@ -35,8 +35,10 @@ const novaCena = () => { const c = ++cena; auto = null; mao(null); return () => 
 async function dizer(f, vivo) { falaAtual = f; const ok = await Voz.falar(...f); if (tio) tio.falar(false); return ok && (!vivo || vivo()); }
 
 /* ---------- Enquadramento: retrato e paisagem ---------- */
+const alcas = () => { try { return parent !== window && parent.document.body.classList.contains('barras-auto'); } catch { return false; } };
 function arrumarTela() {
-    const { w, h, emPe } = palco, base = h - 100;
+    const folga = alcas() ? 40 : 0; document.body.classList.toggle('alcas', !!folga);
+    const { w, emPe } = palco, h = palco.h - folga, base = h - 100;
     const comBandeja = estado.fase === 'etiquetas' || estado.fase === 'grao';
     if (emPe) lupa.posicao(w / 2, comBandeja ? h * 0.565 : h * 0.63, Math.min(w * 0.4, h * (comBandeja ? 0.19 : 0.215)));
     else lupa.posicao(w * 0.765, base * 0.53 + 8, Math.min(w * 0.2, base * 0.37));
@@ -67,7 +69,7 @@ const noMundo = (v) => palco.naTela(new THREE.Vector3(...v));
 
 async function veu(cor, troca) {
     $('veu').style.background = cor; $('veu').classList.add('sim'); await espera(0.4);
-    troca(); await espera(0.12); $('veu').classList.remove('sim');
+    troca(); palco.respirar(); await espera(0.12); $('veu').classList.remove('sim');
 }
 
 /* ---------- 1. A mesa e as viagens ---------- */
@@ -81,7 +83,7 @@ function irParaMesa(ja) {
 const soltar = (g) => g.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); if (o.material && o.material !== Escultura_.padrao() && !o.material.map) o.material.dispose(); });
 
 async function faseMesa(ja = false) {
-    const vivo = novaCena(); estado.fase = 'mesa'; estado.lugar = null; arrumarTela(); irParaMesa(ja);
+    const vivo = novaCena(); estado.fase = 'mesa'; estado.lugar = null; estado.feito = false; arrumarTela(); irParaMesa(ja);
     const faltam = ORDEM.filter(t => !estado.vistos.includes(t));
     if (!faltam.length) return faseEtiquetas();
     auto = () => faseViagem(faltam[0]);
@@ -146,12 +148,12 @@ function tocarVulcao() { if (estado.lugar === 'vulcao' && VIAGENS.vulcao.toque(m
 /* ---------- 2. As etiquetas que voaram ---------- */
 const TROCA = ['deserto', 'vulcao', 'praia', 'rio', 'duna'];
 async function faseEtiquetas(direto = false) {
-    const vivo = novaCena(); estado.fase = 'mesa'; estado.certas = []; estado.aberto = null; irParaMesa(direto);
+    const vivo = novaCena(); estado.fase = 'mesa'; estado.lugar = null; estado.feito = false; estado.certas = []; estado.aberto = null; irParaMesa(direto);
     if (!direto) { $('ajuda').hidden = true; await espera(0.5); if (!vivo() || !await dizer(FALAS.espirro, vivo)) return; }
     palco.tremor = 1; som('pof', 0.8);
     for (const t of ORDEM) { mesa.potes[t].etiquetado = false; mesa.potes[t].pulo = 1; }
     mesa.embaralhar(TROCA);
-    estado.fase = 'etiquetas'; arrumarTela(); enquadrar('investigar', direto); $('ajuda').hidden = false;
+    estado.fase = 'etiquetas'; arrumarTela(); enquadrar(palco.emPe ? 'mesa' : 'investigar', direto); $('ajuda').hidden = false;
     montarBandeja();
     mao((t) => { if (estado.aberto) return null; const p = mesa.potes[TROCA[0]].grupo.position, [x, y] = noMundo([p.x, 0.6, p.z]); return [x, y + Math.abs(Math.sin(t * 3)) * 14]; });
     auto = () => {   // Axel resolve um pote por vez
@@ -187,7 +189,7 @@ function poteEm(x, y, folga) {
 let explicou = false;
 function abrirPote(t) {
     if (estado.aberto === t) return;
-    estado.aberto = t; som('rolha', 0.5); mao(null);
+    estado.aberto = t; som('rolha', 0.5); mao(null); enquadrar('investigar');
     ligarIma(false); mundo.novo(); $('ima').hidden = false;
     if (estado.fase === 'grao') {
         mundo.muro(); lupa.arrumar({ divisa: true });
@@ -300,6 +302,7 @@ async function comecar() {
         } else lupa.lavas.forEach(l => { l.visible = false; });
         moverMao(t);
     });
+    let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } }, 700);
     if (q.get('medir') !== '0') setInterval(() => { $('medida').hidden = !palco.qps; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel}`; }, 1000);
     ligarToques();
     window.LAB = { estado, get palco() { return palco; }, get mundo() { return mundo; }, get lupa() { return lupa; }, mesa, VIAGENS, faseViagem, abrirPote, porEtiqueta, confirmar, ligarIma, noMundo, ajudar: () => auto && auto() };

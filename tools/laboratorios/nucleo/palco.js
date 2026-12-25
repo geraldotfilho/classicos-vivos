@@ -31,7 +31,7 @@ export class Palco {
         this.cena.add(this.sol, this.sol.target, this.ceu);
 
         this.fixo = nivel !== null; this.nivel = nivel ?? 0;
-        this.passes = []; this.tique = []; this.quadros = 0; this.tempos = []; this.qps = 0;
+        this.tregua = performance.now() + 3000; this.passes = []; this.tique = []; this.quadros = 0; this.tempos = []; this.qps = 0;
         this.agora = { alvo: new THREE.Vector3(), dir: new THREE.Vector3(0, 0.5, 1), d: 12, cx: 0.5, cy: 0.5 };
         this.meta = null; this.tremor = 0;
         this.medir();
@@ -55,14 +55,19 @@ export class Palco {
         if (this.aoMedir) this.aoMedir();
         if (this.meta) this.enquadrar(this.meta, true);
     }
-    /* Se a média de 45 quadros passar de 27 ms, desce um degrau de nitidez; o último desliga as sombras */
+    respirar(ms = 1500) { this.tregua = performance.now() + ms; this.tempos.length = 0; }
+    /* Se a média de 45 quadros passar de 27 ms, desce um degrau de nitidez; o último desliga as sombras. `respirar` ignora o engasgo de montar uma cena */
     vigiar(ms) {
         if (ms > 250) return;
         this.tempos.push(ms);
         if (this.tempos.length < 45) return;
         const media = this.tempos.reduce((a, b) => a + b) / this.tempos.length;
         this.tempos.length = 0; this.qps = Math.round(1000 / media);
-        if (!this.fixo && media > 27 && this.nivel < NIVEIS.length - 1) { this.nivel++; this.medir(); }
+        if (this.fixo || performance.now() < this.tregua) return;
+        if (media > 27 && this.nivel < NIVEIS.length - 1) { this.folga = 0; if (this.subiu) this.teto = this.nivel + 1; this.subiu = false; this.nivel++; this.medir(); return; }
+        // Com folga por uns 4 segundos, tenta um degrau acima; se engasgar, volta e não insiste mais nele
+        this.folga = media < 19 ? (this.folga || 0) + 1 : 0;
+        if (this.folga >= 5 && this.nivel > (this.teto || 0)) { this.folga = 0; this.subiu = true; this.nivel--; this.medir(); }
     }
     /* Enquadra `largura` × `altura` do mundo num pedaço da tela: centro (cx, cy) e fração (rw, rh) */
     enquadrar(m, ja = false) {

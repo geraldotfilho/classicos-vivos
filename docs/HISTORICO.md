@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, os potes que não abriam
+- O humano jogou no Redmi Pad 2: 57 quadros por segundo, e gostou das viagens. Depois delas, tocar nos potes não fazia nada: a última viagem deixava o jogo marcado como resolvido. Corrigido.
+- O defeito passou porque cada fase tinha sido testada em separado. Agora `tools/laboratorios/areias/partida.cjs` joga a partida inteira, em sequência, só com toques; passou em pé e deitado.
+- Com os botões do livro escondidos, o jogo se afasta das alças e das setas. A nitidez volta a subir quando o tablet tem folga (antes, o engasgo da abertura a rebaixava para sempre).
+- Não conferido: a nitidez nova no tablet dele. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: o primeiro laboratório, em teste
 - Pedido do humano: laboratórios como jogos de verdade, com física e gráficos bonitos, em vez de páginas do livro. Ele aprovou testar **Three.js com Rapier** e pediu três coisas: abrir dentro da moldura do livro, areias que não se distingam pela cor e, antes, o tio colhendo e explicando cada amostra.
 - "A mesa das areias" está no rascunho da Parte 1 (`?page=3`, botão "Entrar no laboratório"): cinco viagens, as etiquetas que voaram e a areia do livro. Ficha e o que observar no teste: [caderno](cadernos/viagem-classico-parte-1.md) §7.

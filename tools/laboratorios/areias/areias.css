@@ -38,3 +38,6 @@ button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
 #medida { position: fixed; z-index: 6; left: 72px; top: 12px; font: 600 12px monospace; color: #fff; background: rgba(0, 0, 0, 0.45); padding: 3px 6px; border-radius: 6px; pointer-events: none; }
 @media (max-width: 700px) { #texto { font-size: 18px; } button { font-size: 17px; } }
 @media (prefers-reduced-motion: reduce) { #quem.fala, .grao-abrindo { animation: none; } }
+body.alcas .topo { top: 42px; }
+body.alcas #medida { top: 44px; }
+body.alcas #fala { bottom: 50px; }
