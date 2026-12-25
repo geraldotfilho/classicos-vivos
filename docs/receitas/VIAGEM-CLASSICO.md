@@ -97,16 +97,17 @@ Aí, **um laboratório por vez**, uma equipe de agentes trabalha só nele:
 - O **primeiro** aprovado vira protótipo com arte provisória, para testar no tablet a ida e a volta da história, antes de produzir os outros.
 - Lançar a equipe depende do pedido do humano (`docs/RECEITA-COORDENADOR-CLAUDE.md`).
 
-### A tecnologia (em teste desde 2026-12-25, a pedido do humano)
+### A tecnologia (decisão do humano, 2026-12-25; até US$ 1 de API por laboratório)
 Os laboratórios são **um sistema à parte**, não páginas do motor ("quero abrir um sistema realmente novo nesses pontos"): Three.js para o 3D e Rapier para a física. Vale para os outros jogos se o primeiro passar no tablet dele.
 - **Dentro da moldura**: o jogo ocupa a área das páginas, numa janela (`iframe`) que o objeto `Laboratorio` da Parte 1 abre e fecha. Barras do livro em volta; sair, virar a página ou "Continuar a história" desmonta o jogo e libera a memória. O gesto de virar página não chega até ele.
 - **Onde fica**: fonte em `tools/laboratorios/` (`nucleo/` é comum: massinha, palco e voz; cada jogo tem a sua pasta); resultado em `viagem-ao-centro-da-terra/laboratorios/<nome>/`, que **não se edita à mão**. `npm run build:laboratorios` monta; o nome do arquivo leva o hash, porque o service worker guarda "cache primeiro".
 - **Física e regras sem tela** (`graos.js`), testadas no Node: cada jogo prova que conta a ciência certa (`npm run testar:laboratorios`).
 - **Tablet fraco**: poucas chamadas de desenho (esculturas numa malha só, grãos em instâncias) e cinco níveis de nitidez, que descem sozinhos quando a média passa de 27 ms por quadro. Meta: 30 quadros por segundo no pior aparelho e até 5 MB por jogo na rede.
-- **Cenário e personagem são ilustração do Nano Banana 3, animada em tempo real** (`nucleo/pintura.js`; pedido do humano, 2026-12-25). Os objetos que a criança pega (grãos, lupa, ímã, potes) seguem em 3D. As maquetes em código são provisórias.
+- **Cenário e personagem são ilustração do Nano Banana 3, animada em tempo real** (`nucleo/pintura.js`; pedido do humano, 2026-12-25). Os objetos que a criança pega (grãos, lupa, ímã, potes) seguem em 3D.
+  - *Composição*: a lupa cobre o terço da direita (deitado) ou a metade de baixo (em pé). Assunto no centro-esquerda, chão livre à esquerda para o personagem, céu sem nuvens (elas entram soltas).
   - *Cenário*: um mapa de profundidade, feito no computador e de graça (Depth Anything V2), põe cada ponto da pintura à distância certa. Peças soltas (coqueiro, nuvem) saem por recorte, e o fundo é completado.
   - *Personagem*: peça todas as poses **num lote só, com o mesmo enquadramento e os pés no mesmo lugar**; as cabeças saem tão iguais que as caras se trocam entre as poses (boca e olhos), como no stop-motion. Montagem: `tools/arte/montar-boneco-lab1.py` e `montar-praia-lab1.py`.
-  - *Vídeo*: `gemini-omni-1.2-flash` anima uma imagem (US$ 0,07 por segundo em 720p; os Veo saíram da API). Não reage ao toque: serve para atuação e cena curta, nunca para o que a criança controla.
+  - *Vídeo*: `gemini-omni-1.2-flash` anima uma imagem (US$ 0,07 por segundo em 720p; os Veo saíram da API). Não reage ao toque: serve para a **atuação do personagem**, nunca para o que a criança controla (decisão do humano, 2026-12-25: combinar as duas técnicas). Peça o clipe com a pose pintada sobre magenta no primeiro e no último quadro; `tools/arte/montar-gestos-lab1.py` recorta em quadros, e o jogo entra e sai do gesto sem salto.
 - Sons só reais e CC0; voz do aparelho até a narração ser gravada.
 
 ### Do resto da coleção

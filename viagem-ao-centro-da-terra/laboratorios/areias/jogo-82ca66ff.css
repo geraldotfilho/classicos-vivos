@@ -43,3 +43,4 @@ button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
 body.alcas .topo { top: 42px; }
 body.alcas #medida { top: 44px; }
 body.alcas #fala { bottom: 50px; }
+#ritmo { text-align: center; font: 600 13px Nunito, sans-serif; color: #fff3d6; text-shadow: 0 1px 3px #000; }

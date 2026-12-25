@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1 pronto para o teste com a criança
+- Decisões do humano: **combinar as técnicas** (cenário em tempo real, atuação do tio pelo Gemini Omni) e gastar **até US$ 1 por laboratório**. Pedido: o jogo pronto no rascunho, para jogar com o filho.
+- As cinco viagens são pinturas vivas: a areia sobe a duna e pula da crista, anda aos pulos no deserto, o rio escorre e desvia das pedras, o vulcão fuma e solta lava. O tio explica e cava com movimento contínuo: um clipe de 5 s virou 48 quadros recortados, que o jogo comanda. As maquetes em 3D saíram.
+- Som de ondas (CC0, [freesound 376796](https://freesound.org/s/376796/), amholma), provisório até ele ouvir. A partida inteira passou no navegador, em pé e deitado.
+- Não conferido: tablet de verdade; nenhuma criança jogou. Faltam som de vento, voz gravada e a primeira abertura sem internet. Gasto na API: US$ 0,45 (pinturas US$ 0,10, vídeo US$ 0,35); **o laboratório 1 soma US$ 0,91**. Dezembro soma ~US$ 16,31.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a pintura que se mexe
 - Pedido do humano: gráficos melhores com o Nano Banana 3, mas **animados**. Ele autorizou as 7 imagens (até US$ 0,30) e um teste do Gemini Omni comparado com a alternativa sem ele.
 - A praia agora é pintada e tem profundidade: a câmera anda dentro da ilustração, o mar responde ao dedo, coqueiros e nuvens são camadas soltas. O tio pintado virou **boneco de stop-motion** (cinco poses, quatro caras) e aparece em todas as cenas; o tio em 3D saiu. Como se faz: [receita da obra](receitas/VIAGEM-CLASSICO.md) §5.

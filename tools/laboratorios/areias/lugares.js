@@ -1,129 +1,135 @@
-// As maquetes das cinco viagens. Cada uma devolve { grupo, passar(dt, t), gesto(dx), toque() } e diz onde o tio fica.
+// As cinco viagens: pinturas vivas (Nano Banana 3; tools/arte/viagem-laboratorio-1.mjs). Cada lugar diz onde o tio pisa,
+// para onde aponta a mãozinha e o que o gesto da criança mexe. As texturas entram ao chegar e saem ao partir.
 import * as THREE from 'three';
-import { criarPraia } from './praia.js';
-import { Escultura, F, terreno, ruido, sorteio, massa } from '../nucleo/massinha.js';
+import { Pintura, lerPixels } from '../nucleo/pintura.js';
+import { massa, F } from '../nucleo/massinha.js';
 
-const L = 8.6, P = 6.2, mix = (a, b, t) => a + (b - a) * t, lim = (v) => Math.min(1, Math.max(0, v)), sv = (t) => { t = lim(t); return t * t * (3 - 2 * t); };
-const passo = (a, b, x) => sv((x - a) / (b - a));
+const mix = (a, b, t) => a + (b - a) * t, lim = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const PASTA = './pintura/';
+const FICHAS = {
+    praia: { agua: 'mar', mapa: true, tio: [0.415, 0.745, 0.55], nuvens: true, coqueiros: true },
+    duna: { agua: 'mar', azul: 'planta', mapa: true, horizonte: 0.548, tio: [0.2, 0.75, 0.55], nuvens: true },
+    deserto: { tio: [0.16, 0.75, 0.55] },
+    rio: { agua: 'rio', azul: 'planta', mapa: true, tio: [0.19, 0.745, 0.55], nuvens: true },
+    vulcao: { agua: 'mar', azul: 'brilho', mapa: true, horizonte: 0.597, tio: [0.14, 0.75, 0.55], luz: '#e4e6ec' }
+};
+export const textura = (n, cor = true) => new THREE.TextureLoader().loadAsync(PASTA + n).then(t => { if (cor) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; });
 
-function fundo(grupo, textura, cor) {
-    // céu pintado das ilustrações do livro, curvado por trás da maquete
-    const g = new THREE.CylinderGeometry(15, 15, 13, 32, 1, true, Math.PI * 0.62, Math.PI * 0.76);
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: textura, color: cor, side: THREE.BackSide, toneMapped: false }));
-    m.scale.x = -1; m.position.set(0, 3.6, 2); grupo.add(m);
+/* Adianta o download das próximas viagens, sem ocupar a memória da placa de vídeo */
+export const adiantar = (nomes) => nomes.forEach(n => [`${n}-fundo.webp`, `${n}-relevo.png`, ...(FICHAS[n].mapa ? [`${n}-mapa.png`] : [])].forEach(f => fetch(PASTA + f).catch(() => {})));
+
+/* Grãozinhos soltos no ar da pintura */
+function graos(p, n, cor, r, forma = [1, 1, 1]) {
+    const m = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(r, 1), new THREE.MeshBasicMaterial({ color: cor, toneMapped: false }), n), M = new THREE.Matrix4();
+    m.frustumCulled = false; m.renderOrder = 5; p.cena.add(m);
+    return { v: Array.from({ length: n }, () => ({ t: 9 })), por(k, q, s = 1) { M.makeScale(s * forma[0], s * forma[1], s * forma[2]); if (q) M.setPosition(q); m.setMatrixAt(k, M); }, pronto() { m.instanceMatrix.needsUpdate = true; } };
 }
-/* Folha de água ondulada, com relevo refeito a cada quadro (poucos pontos) */
-function agua(largura, fundoZ, cor, nx = 34, nz = 16) {
-    const g = new THREE.PlaneGeometry(largura, fundoZ, nx, nz).rotateX(-Math.PI / 2), m = new THREE.Mesh(g, massa({ vertexColors: false, color: cor, roughness: 0.22, envMapIntensity: 0.9, transparent: true, opacity: 0.93 }));
-    m.receiveShadow = true;
-    m.ondas = (f) => { const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, f(p.getX(i), p.getZ(i))); p.needsUpdate = true; g.computeVertexNormals(); };
-    return m;
-}
-function pedra(e, x, y, z, r, cor, n = 1) { e.por(new THREE.IcosahedronGeometry(r, 2), cor, { p: [x, y, z], s: [1.1, 0.75, 0.95], r: [0, x * 3, 0], amassa: r * 0.45, freq: 1.8 / r * 0.6 }); }
 
-export const LUGARES = {
-    praia: criarPraia,
-    duna(tx) {
-        const g = new THREE.Group(); fundo(g, tx.ceu, '#fff6e6');
-        const crista = (z) => 0.55 + Math.sin(z * 0.7) * 0.4;
-        const h = (x, z) => { const c = crista(z); return (x < c ? 1.95 * passo(-3.6, c, x) ** 1.35 : 1.95 * (1 - passo(c, c + 1.75, x))) + 0.1 + Math.sin(x * 6 + z * 1.2) * 0.022; };
-        g.add(terreno({ largura: L, fundo: P, nx: 80, altura: h, cor: (x, z, a, t) => t < 0.9 ? '#c09a63' : (x > crista(z) ? '#d6b680' : '#ead09c') }));
-        const e = new Escultura(140), rnd = sorteio(8);
-        for (let k = 0; k < 26; k++) { const m = k % 4, x = [-3.7, 3.4, 2.9, -3.1][m] + rnd() * 0.5, z = [-1.8, 1.9, -1.9, 2.4][m] + rnd() * 0.5; e.por(F.cone(0.035, 0.55 + rnd() * 0.35, 5), k % 3 ? '#7f9a4a' : '#69863c', { p: [x, h(x, z) + 0.24, z], r: [(rnd() - 0.5) * 0.6, 0, -0.35 - rnd() * 0.3], amassa: 0.02 }); }
-        g.add(e.malha());
-        const N = 90, po = new THREE.InstancedMesh(F.bola(0.034, 6), massa({ vertexColors: false, color: '#f0dbab' }), N), v = Array.from({ length: N }, () => ({ t: 9, z: 0, v: 1 })); g.add(po);
-        let vento = 0; const m4 = new THREE.Matrix4();
+const VIDA = {
+    praia(p) {
+        let onda = 0, vel = 0;
+        return { gesto(dx) { vel -= dx * 0.55; }, passar(dt) { vel -= onda * 5 * dt; vel *= 1 - 1.7 * dt; onda = lim(onda + vel * dt, -0.55, 1.15); p.u.uOnda.value = onda; } };
+    },
+    duna(p) {   // o vento empurra a areia ladeira acima; na crista, ela pula e cai do outro lado
+        const g = graos(p, 150, '#f3dcae', 0.02); let vento = 0.12;
         return {
-            grupo: g, tio: [-1.55, 0, 1.7, 0.55], altura: h,
-            gesto(dx) { vento = Math.min(1.6, vento + Math.max(0, dx) * 0.9); },
+            gesto(dx) { vento = Math.min(1.7, vento + Math.max(0, dx) * 0.8); },
             passar(dt) {
-                vento *= 1 - 1.4 * dt;
-                for (let k = 0; k < N; k++) {
-                    const q = v[k]; q.t += dt * q.v * 0.75;
-                    if (q.t > 1.15 && Math.random() < vento * 0.09) { q.t = 0; q.z = (Math.random() - 0.5) * 5.4; q.v = 0.8 + Math.random() * 0.7; q.y = Math.random() * 0.35; }
-                    const x = -2.6 + q.t * 5, some = q.t > 1.1; m4.makeScale(some ? 0 : 1, some ? 0 : 1, some ? 0 : 1).setPosition(x, some ? -5 : h(x, q.z) + 0.07 + q.y * Math.sin(lim(q.t) * 3.14), q.z); po.setMatrixAt(k, m4);
-                }
-                po.instanceMatrix.needsUpdate = true;
+                vento += (0.12 - vento) * dt * 1.3; p.u.uVento.value = vento;
+                g.v.forEach((q, k) => {
+                    q.t += dt * (q.v || 1) * (0.35 + vento * 0.55);
+                    if (q.t > 1.02 && Math.random() < vento * 0.10) Object.assign(q, { t: 0, s: Math.random(), v: 0.7 + Math.random() * 0.8, a: Math.random() });
+                    if (q.t > 1) return g.por(k, null, 0);
+                    const s = q.s, x0 = 0.09 + s * 0.08, y0 = 0.47 + s * 0.17, xc = 0.445 - 0.115 * s, yc = 0.385 + 0.23 * s, a = Math.min(1, q.t / 0.62), b = Math.max(0, (q.t - 0.62) / 0.38);
+                    const u = mix(x0, xc, a) + b * (0.13 + q.a * 0.09), v = mix(y0, yc, a ** 0.85) + b * (0.13 * b + 0.02) - Math.sin(b * Math.PI) * 0.035 - Math.abs(Math.sin(a * 11 + k)) * 0.010 * (1 - b);
+                    g.por(k, p.ponto(u, v, p.dist(mix(x0, xc, a), mix(y0, yc, a ** 0.85) + 0.012) * 0.985), 0.6 + q.a * 0.7);
+                });
+                g.pronto();
             }
         };
     },
-    deserto(tx) {
-        const g = new THREE.Group(); fundo(g, tx.ceu, '#ffd9a8');
-        const h = (x, z) => 0.2 + Math.sin(x * 1.1 + z * 0.5) * 0.2 + Math.sin((x + z * 0.35 + ruido(x * 0.5, z * 0.5) * 0.6) * 7) * 0.045;
-        g.add(terreno({ largura: L, fundo: P, nx: 90, altura: h, cor: (x, z, a, t) => t < 0.9 ? '#a8683a' : (Math.sin((x + z * 0.35) * 7) > 0 ? '#d99a58' : '#e2aa69') }));
-        const e = new Escultura(170);
-        // arco de pedra gasto pelo vento
-        e.por(F.anel(1.15, 0.36, Math.PI, 22), '#b8643a', { p: [1.6, 0.55, -1.7], r: [0, 0.35, 0], s: [1, 1.3, 1.15], amassa: 0.16, freq: 1.4 });
-        for (const [x, s] of [[0.5, 1], [2.7, 1.25]]) e.por(F.cilindro(0.42 * s, 0.6 * s, 0.9, 14), '#a95833', { p: [x, 0.45, x < 1 ? -1.3 : -2.1], amassa: 0.14, freq: 1.6 });
-        pedra(e, -3.3, 0.3, -1.9, 0.6, '#b8643a'); pedra(e, -2.5, 0.25, -2.3, 0.38, '#a95833'); pedra(e, 3.5, 0.3, 1.6, 0.36, '#b8643a');
-        e.por(F.bola(0.62, 24), '#ffd34d', { p: [-2.6, 4.7, -6], amassa: 0.03 });
-        g.add(e.malha());
-        const N = 70, po = new THREE.InstancedMesh(F.bola(0.035, 6), massa({ vertexColors: false, color: '#f1c78b' }), N), v = Array.from({ length: N }, () => ({ t: 2, z: 0, y: 0, v: 1 })); g.add(po);
-        let vento = 0; const m4 = new THREE.Matrix4();
+    deserto(p) {   // a areia anda aos pulos, rente ao chão, para onde o dedo soprar
+        const g = graos(p, 170, '#f6d49a', 0.02); let vento = 0;
         return {
-            grupo: g, tio: [-1.6, 0.2, 0.8, 0.5],
-            gesto(dx) { vento = Math.max(-1.6, Math.min(1.6, vento + dx * 0.8)); },
+            gesto(dx) { vento = lim(vento + dx * 0.8, -1.8, 1.8); },
             passar(dt) {
-                vento *= 1 - 1.2 * dt; const s = vento < 0 ? -1 : 1;
-                for (let k = 0; k < N; k++) {
-                    const q = v[k]; q.t += dt * q.v;
-                    if (q.t > 1 && Math.random() < 0.004 + Math.abs(vento) * 0.12) { q.t = 0; q.s = s; q.z = (Math.random() - 0.5) * 5.6; q.v = 0.6 + Math.random() * 0.8; q.y = Math.random(); }
-                    const some = q.t > 1, x = (q.s || 1) * (-4 + q.t * 8); m4.makeScale(some ? 0 : 1, some ? 0 : 1, some ? 0 : 1).setPosition(x, some ? -5 : h(x, q.z) + 0.1 + q.y * 0.9 * Math.abs(Math.sin(q.t * 9)), q.z); po.setMatrixAt(k, m4);
-                }
-                po.instanceMatrix.needsUpdate = true;
+                vento *= 1 - 1.1 * dt; const lado = vento < 0 ? -1 : 1;
+                g.v.forEach((q, k) => {
+                    q.t += dt * (q.v || 1) * (0.25 + Math.abs(vento) * 0.45);
+                    if (q.t > 1 && Math.random() < 0.012 + Math.abs(vento) * 0.12) Object.assign(q, { t: 0, lado, chao: 0.60 + Math.random() ** 1.4 * 0.36, v: 0.6 + Math.random() * 0.8, a: Math.random(), de: Math.random() * 0.5 });
+                    if (q.t > 1) return g.por(k, null, 0);
+                    const u = q.lado > 0 ? q.de + q.t * 0.6 : 1 - q.de - q.t * 0.6;
+                    g.por(k, p.ponto(u, q.chao - Math.abs(Math.sin(q.t * 9 + q.a * 6)) * (0.015 + 0.05 * q.a) * (0.4 + Math.min(1, Math.abs(vento))), p.dist(u, q.chao) * 0.99), 0.5 + q.a * 0.8);
+                });
+                g.pronto();
             }
         };
     },
-    rio(tx) {
-        const g = new THREE.Group(); fundo(g, tx.ceu, '#e6f2ee');
-        const leito = (x) => 0.55 + Math.sin(x * 0.85) * 0.55, queda = (x) => 1.25 - passo(-4.2, 3.6, x) * 1.25;
-        const h = (x, z) => { const d = Math.abs(z - leito(x)), m = passo(0.65, 1.25, d); return queda(x) + mix(-0.42, 0.18 + passo(1.2, 3.4, leito(x) - z) * 1.1, m) + ruido(x, z, 2) * 0.08; };
-        g.add(terreno({ largura: L, fundo: P, nx: 70, nz: 54, altura: h, cor: (x, z, a, t) => { const d = Math.abs(z - leito(x)); return t < 0.9 ? '#7a5b3c' : d < 0.85 ? '#7d7263' : d < 1.15 ? '#9a8a6c' : ruido(x * 2, z * 2, 9) > 0.1 ? '#7a9a4c' : '#6b8c43'; } }));
-        const e = new Escultura(200), rnd = sorteio(6);
-        for (let k = 0; k < 20; k++) { const x = -4 + rnd() * 8, s = rnd() > 0.5 ? 1 : -1, z = leito(x) + s * (0.55 + rnd() * 0.5); if (Math.abs(z) < 2.9) pedra(e, x, h(x, z) + 0.08, z, 0.1 + rnd() * 0.2, ['#7d7263', '#696055', '#918069', '#a59b8a'][k % 4]); }
-        for (const [x, z, s] of [[-3.4, -2.1, 1.1], [-2.2, -2.5, 0.85], [2.2, -2.2, 1], [3.5, -1.7, 0.8], [0.4, -2.5, 0.7]]) {
-            const y = h(x, z); e.por(F.cilindro(0.09 * s, 0.13 * s, 0.7 * s), '#6e4a2b', { p: [x, y + 0.3 * s, z] });
-            for (let k = 0; k < 4; k++) e.por(F.bola(0.46 * s, 14), ['#4d7f3a', '#5a8f42', '#437034', '#639a49'][k], { p: [x + Math.cos(k * 1.9) * 0.27 * s, y + (0.95 + (k % 2) * 0.28) * s, z + Math.sin(k * 1.9) * 0.24 * s], amassa: 0.09 });
-        }
-        g.add(e.malha());
-        const N = 60, NZ = 5, geo = new THREE.PlaneGeometry(1, 1, N, NZ), m = new THREE.Mesh(geo, massa({ vertexColors: false, color: '#4aa3b5', roughness: 0.18, envMapIntensity: 1 })); m.receiveShadow = true; g.add(m);
-        const esp = new THREE.InstancedMesh(F.bola(0.055, 8), massa({ vertexColors: false, color: '#f4f8f4' }), 26), m4 = new THREE.Matrix4(); g.add(esp);
-        let corre = 0.5, fase = 0;
+    rio(p, { leito, agua }) {   // a pintura escorre; a espuma desce com ela e desvia das pedras
+        const g = graos(p, 46, '#f1f7f4', 0.03, [1.9, 0.5, 1]); let corre = 0.35, fase = 0;
+        const em = (s) => { const x = lim(s, 0, 0.999) * (leito.length - 1), i = x | 0, f = x - i, a = leito[i], b = leito[Math.min(leito.length - 1, i + 1)]; return [mix(a[0], b[0], f), mix(a[1], b[1], f), mix(a[2], b[2], f)]; };
+        g.v.forEach((q) => Object.assign(q, { t: Math.random(), l: Math.random() - 0.5, a: Math.random() }));
         return {
-            grupo: g, tio: [-1.3, 0, -0.75, 0.35], altura: h,
-            gesto(dx) { corre = Math.min(3.2, corre + Math.abs(dx) * 0.8); },
+            gesto(dx, dz) { corre = Math.min(2.6, corre + Math.hypot(dx, dz) * 0.7); },
             passar(dt) {
-                corre += (0.5 - corre) * dt * 0.8; fase += dt * corre;
-                const p = geo.attributes.position;
-                for (let i = 0; i <= N; i++) for (let j = 0; j <= NZ; j++) { const x = -L / 2 + i / N * L, q = j / NZ - 0.5; p.setXYZ(j * (N + 1) + i, x, queda(x) - 0.12 + Math.sin(x * 5 - fase * 6 + q * 3) * 0.035 + ruido(x * 2 - fase * 2, q * 4, 4) * 0.05, leito(x) + q * 1.9); }
-                p.needsUpdate = true; geo.computeVertexNormals();
-                for (let k = 0; k < 26; k++) { const u = (k / 26 + fase * 0.09) % 1, x = -L / 2 + u * L, z = leito(x) + Math.sin(k * 5.1) * 0.6; m4.makeScale(1.8, 0.5, 0.8).setPosition(x, queda(x) - 0.07, z); esp.setMatrixAt(k, m4); }
-                esp.instanceMatrix.needsUpdate = true;
+                corre += (0.35 - corre) * dt * 0.9; fase += dt * corre * 0.62; p.u.uFase.value = fase; p.u.uVento.value = 0.1;
+                g.v.forEach((q, k) => {
+                    q.t += dt * corre * (0.10 + 0.10 * q.t); if (q.t > 1) Object.assign(q, { t: 0.08, l: Math.random() - 0.5 });
+                    const [x, y, l] = em(q.t), u = x + q.l * l * 0.72, molhada = agua(u, y) > 0.55;
+                    q.some = mix(q.some ?? 0, molhada ? 1 : 0, 1 - Math.exp(-dt * 12));
+                    g.por(k, p.ponto(u, y, p.dist(u, y) * 0.992), q.some * (0.5 + q.a * 0.7));
+                });
+                g.pronto();
             }
         };
     },
-    vulcao(tx) {
-        const g = new THREE.Group(); fundo(g, tx.ceu, '#c3cfdd');
-        const cx = 0.9, cz = -0.75, h = (x, z) => { const d = Math.hypot(x - cx, z - cz) * (1 + ruido(x * 1.1, z * 1.1, 6) * 0.13), cone = 3.1 * Math.exp(-d * 0.92) * 1.2; return Math.min(cone, 2.35 - passo(0.42, 0.05, d) * 0.55) + 0.12 - passo(1.5, 2.7, z + x * 0.12) * 0.65 + ruido(x * 1.8, z * 1.8, 5) * 0.07; };
-        g.add(terreno({ largura: L, fundo: P, nx: 84, nz: 62, altura: h, cor: (x, z, a, t) => t < 0.9 ? '#2c2a2b' : a > 1.62 && ruido(x * 3, z * 3, 8) > -0.45 && Math.hypot(x - cx, z - cz) > 0.3 ? '#e9edf0' : ruido(x * 2, z * 2, 3) > 0.15 ? '#4b4745' : '#3b3837' }));
-        const e = new Escultura(230); for (const [x, z, r] of [[-3.4, -1.9, 0.5], [-2.7, 1.5, 0.22], [3.6, 0.6, 0.35], [-3.6, 0.4, 0.28], [3.1, -2.2, 0.45]]) pedra(e, x, h(x, z) + r * 0.3, z, r, '#454140');
-        g.add(e.malha());
-        const lago = new THREE.Mesh(F.bola(0.36, 18), new THREE.MeshStandardMaterial({ color: '#5a1405', emissive: '#ff5312', emissiveIntensity: 1.6 })); lago.scale.y = 0.3; lago.position.set(cx, 1.93, cz); g.add(lago);
-        const mar = agua(L, 2.2, '#3b7f9c', 34, 8); mar.position.z = 2.05; g.add(mar);
-        const bolas = [0, 1, 2].map(() => { const b = new THREE.Mesh(new THREE.IcosahedronGeometry(0.17, 2), lago.material); b.visible = false; b.t = 2; g.add(b); return b; });
-        const N = 26, fum = new THREE.InstancedMesh(F.bola(0.2, 10), massa({ vertexColors: false, color: '#d5d3d0' }), N), f = Array.from({ length: N }, (_, k) => ({ t: k / N, x: cx, y: 2.3, z: cz, a: k })), m4 = new THREE.Matrix4(); g.add(fum);
-        let forca = 0;
+    vulcao(p) {   // fumaça, gotas de lava e vapor em massinha 3D, dentro da pintura
+        const BOCA = [0.343, 0.212], MAR = [0.605, 0.605], db = p.dist(0.343, 0.36), dm = p.dist(...MAR) * 0.98, N = 34;
+        const luz = new THREE.DirectionalLight('#fff1dc', 2.6); luz.position.set(-5, 7, 9); const ceu = new THREE.HemisphereLight('#f2f6fb', '#a39a98', 2.6), braseiro = new THREE.PointLight('#ff6a22', 0, 8, 1.2);
+        braseiro.position.copy(p.ponto(BOCA[0], BOCA[1] - 0.03, db)); p.cena.add(luz, ceu, braseiro);
+        const fumo = new THREE.InstancedMesh(F.bola(0.3, 14), massa({ vertexColors: false, color: '#dcdad8', envMapIntensity: 0 }), N), M = new THREE.Matrix4(); fumo.frustumCulled = false; fumo.renderOrder = 6; p.cena.add(fumo);
+        const f = Array.from({ length: N }, (_, k) => ({ t: k / N, a: k * 2.4, onde: 0 })), quente = massa({ vertexColors: false, color: '#ff8a2e', emissive: '#d63a06', emissiveIntensity: 0.55, roughness: 0.5, envMapIntensity: 0 });
+        const gotas = [0, 1, 2].map(() => { const b = new THREE.Mesh(new THREE.IcosahedronGeometry(0.24, 3), quente); b.visible = false; b.renderOrder = 7; b.t = 2; p.cena.add(b); return b; });
+        const pb = p.ponto(...BOCA, db), pm = p.ponto(...MAR, dm); let forca = 0;
         return {
-            grupo: g, tio: [-1.7, 0.1, 0.65, 0.5], altura: h,
+            alvo: [0.343, 0.40],
             gesto() {},
-            toque() { const b = bolas.find(q => !q.visible) || bolas[0]; b.visible = true; b.t = 0; b.fx = -0.6 + Math.random() * 2.2; forca = 1; },
+            toque() { const b = gotas.find(q => !q.visible) || gotas[0]; b.visible = true; b.t = 0; b.d = (Math.random() - 0.3) * 0.9; forca = 1; },
             passar(dt, t) {
-                forca *= 1 - 0.8 * dt; lago.material.emissiveIntensity = 1.5 + Math.sin(t * 3) * 0.25 + forca * 1.3;
-                mar.ondas((x, z) => -0.2 + Math.sin(x * 2 + t * 1.2) * 0.045 + ruido(x, z * 1.4 + t * 0.4, 1) * 0.05);
-                for (const b of bolas) if (b.visible) { b.t += dt / 1.05; const u = b.t; b.position.set(mix(cx, b.fx, u), 2.2 + 5.2 * u - 7.6 * u * u, mix(cz, 2.2, u)); b.rotation.x += dt * 6; if (u >= 1) { b.visible = false; for (let k = 0; k < 9; k++) { const q = f[(k * 3) % N]; Object.assign(q, { t: Math.random() * 0.15, x: b.fx, y: 0, z: 2.2 }); } } }
-                for (let k = 0; k < N; k++) { const q = f[k]; q.t += dt * 0.3; if (q.t > 1) { Object.assign(q, { t: 0, x: cx, y: 2.25, z: cz, a: Math.random() * 6 }); } const s = (0.35 + q.t * 1.7) * (1 - q.t ** 3) * (0.55 + forca * 0.7); m4.makeScale(s, s * 0.9, s).setPosition(q.x + Math.cos(q.a) * q.t * 0.5 - q.t * 0.7, q.y + q.t * 1.9, q.z + Math.sin(q.a) * q.t * 0.4); fum.setMatrixAt(k, m4); }
-                fum.instanceMatrix.needsUpdate = true;
+                forca *= 1 - 0.9 * dt; p.u.uBrilho.value = forca * 1.3; braseiro.intensity = 1.2 + Math.sin(t * 3) * 0.4 + forca * 12;
+                for (const b of gotas) if (b.visible) {
+                    b.t += dt / 1.05; const u = Math.min(1, b.t); b.position.lerpVectors(pb, pm, u); b.position.x += b.d * u; b.position.y += Math.sin(u * Math.PI) * 1.5; b.rotation.x += dt * 6;
+                    if (u >= 1) { b.visible = false; for (let k = 0; k < 10; k++) Object.assign(f[(k * 3 + 1) % N], { t: Math.random() * 0.12, onde: 1, x: b.d + (Math.random() - 0.5) * 0.5 }); }
+                }
+                f.forEach((q, k) => {
+                    q.t += dt * (q.onde ? 0.5 : 0.17 + forca * 0.12); if (q.t > 1) Object.assign(q, { t: 0, onde: 0, a: Math.random() * 6.3 });
+                    const s = (q.onde ? 0.5 : 0.65) * (0.5 + q.t * 1.7) * Math.min(1, q.t * 8) * (1 - q.t ** 2.5) * (1 + forca * 0.5), o = q.onde ? pm : pb;
+                    M.makeScale(s, s * 0.92, s).setPosition(o.x + (q.onde ? q.x : 0) + Math.cos(q.a) * q.t * 0.45 + q.t * q.t * 0.9, o.y + q.t * (q.onde ? 1.2 : 2.3), o.z + Math.sin(q.a) * 0.3); fumo.setMatrixAt(k, M);
+                });
+                fumo.instanceMatrix.needsUpdate = true;
             }
         };
     }
 };
+
+export async function abrirLugar(nome) {
+    const f = FICHAS[nome], [fundo, fundura, mapa, agua, leito, nuvem0, nuvem1, coqueiros] = await Promise.all([
+        textura(`${nome}-fundo.webp`), lerPixels(`${PASTA}${nome}-relevo.png`), f.mapa ? textura(`${nome}-mapa.png`, false) : null,
+        nome === 'rio' ? lerPixels(`${PASTA}rio-mapa.png`) : null, nome === 'rio' ? fetch(`${PASTA}rio-leito.json`).then(r => r.json()) : null,
+        f.nuvens ? textura('praia-nuvem0.webp') : null, f.nuvens ? textura('praia-nuvem1.webp') : null, f.coqueiros ? textura('praia-coqueiros.webp') : null
+    ]);
+    const p = new Pintura({ textura: fundo, fundura, mapa, agua: f.agua, azul: f.azul, horizonte: f.horizonte });
+    // As nuvens recortadas da praia servem a todo céu; atrás das montanhas, passam mais longe
+    const alto = nome === 'praia' ? 0 : -0.035, esq = nome === 'rio' ? 0.12 : 0;
+    if (nuvem0) p.camada(nuvem0, [0.2604 + esq, 0.0741 + alto, 0.4983 + esq, 0.2002 + alto], { d: 26, anda: 1.6, ordem: -9 });
+    if (nuvem1) p.camada(nuvem1, [0.6623, 0.1262 + alto, 0.8993, 0.2674 + alto], { d: 24, anda: -1.3, ordem: -8 });
+    if (coqueiros) p.camada(coqueiros, [0, 0.0938, 0.3342, 0.6574], { d: p.dist(0.1, 0.645), balanca: 0.16, ordem: -2 });
+    const vida = VIDA[nome](p, { leito, agua: agua && ((u, v) => agua(u, v, 0)) });
+    return {
+        pintura: p, tio: f.tio, luz: f.luz || '#ffffff', alvo: null, toque() {}, ...vida,
+        soltar() {
+            for (const t of [fundo, mapa, nuvem0, nuvem1, coqueiros]) if (t) t.dispose();
+            p.cena.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); if (o.material) o.material.dispose(); });
+        }
+    };
+}

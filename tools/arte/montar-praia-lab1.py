@@ -77,4 +77,4 @@ mar = (rot == max(range(1, n), key=lambda k: st[k, 4])).astype(np.uint8)
 chao = 1 - mar; n, rot, st, _ = cv2.connectedComponentsWithStats(chao); mar[np.isin(rot, [k for k in range(1, n) if st[k, 4] < 4000])] = 1
 dist = cv2.distanceTransform(mar, cv2.DIST_L2, 5) - cv2.distanceTransform(1 - mar, cv2.DIST_L2, 5)
 mapa = np.dstack([cv2.GaussianBlur(mar.astype(np.float32), (0, 0), 2) * 255, np.clip(.5 + dist / 160, 0, 1) * 255, np.zeros((H, W))]).astype(np.uint8)
-Image.fromarray(mapa).resize((576, 432), Image.LANCZOS).save(DESTINO + 'praia-mar.png')
+Image.fromarray(mapa).resize((576, 432), Image.LANCZOS).save(DESTINO + 'praia-mapa.png')

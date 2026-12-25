@@ -154,10 +154,10 @@ export class Lupa {
         this.lotes.espinho = this.lote(espinho(), opaco, 4); this.lotes.foram = this.lote(caracol(), opaco, 4);
         this.lotes.mica = this.lote(lamina(), materialDeMica(this.ponto), 8);
 
-        const gm = new THREE.PlaneGeometry(2.2, 5.4, 26, 14).rotateX(-Math.PI / 2), pm = gm.attributes.position;
-        for (let i = 0; i < pm.count; i++) pm.setY(i, 0.6 * Math.max(0, 1 - Math.abs(pm.getX(i)) / 0.85) ** 1.15 - 0.02);
+        const gm = new THREE.PlaneGeometry(2.6, 7.4, 40, 40).rotateX(-Math.PI / 2), pm = gm.attributes.position;
+        for (let i = 0; i < pm.count; i++) { const x = pm.getX(i), z = pm.getZ(i), a = Math.abs(x - Math.sin(z * 1.1) * 0.07) / 0.95; pm.setY(i, a < 1 ? 0.62 * (1 - a) ** 1.25 * (1 + 0.05 * Math.sin(z * 5 + x * 3)) + Math.sin(x * 17 + z * 1.5) * 0.012 * (1 - a) - 0.01 : -0.03); }
         gm.computeVertexNormals();
-        this.morro = new THREE.Mesh(gm, new THREE.MeshStandardMaterial({ color: '#8fb0aa', roughness: 0.95, normalMap: relevoDeDedo(), envMapIntensity: 0.5 }));
+        this.morro = new THREE.Mesh(gm, new THREE.MeshStandardMaterial({ color: '#cfae78', roughness: 0.95, normalMap: relevoDeDedo(), normalScale: new THREE.Vector2(0.8, 0.8), envMapIntensity: 0.5 }));
         this.divisa = new Escultura(5).por(F.caixa(0.12, 0.8, 5.4, 0.06), '#e9dcc0', { p: [0, 0.3, 0] }).malha(massa(), false);
         this.ima = this.fazerIma(); this.cena.add(this.morro, this.divisa, this.ima);
         this.mar = new THREE.Mesh(new THREE.CircleGeometry(4, 40).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#4fb0c6', roughness: 0.12, transparent: true, opacity: 0, normalMap: relevoDeDedo().clone(), normalScale: new THREE.Vector2(0.7, 0.7), depthWrite: false }));

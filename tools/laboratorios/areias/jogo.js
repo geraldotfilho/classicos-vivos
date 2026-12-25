@@ -8,20 +8,18 @@ import { Voz, RAPIDO } from '../nucleo/voz.js';
 import { Mundo, VIAGENS } from './graos.js';
 import { Lupa } from './lupa.js';
 import { criarTio, carregarTio } from './tio.js';
-import { lerPixels } from '../nucleo/pintura.js';
-import { LUGARES } from './lugares.js';
+import { abrirLugar, adiantar, textura } from './lugares.js';
 import { criarMesa, desenharEtiqueta } from './mesa.js';
 import { ORDEM, FALAS, NOMES, AREIAS } from './dados.js';
-import { Escultura as Escultura_ } from '../nucleo/massinha.js';
 
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search);
 const espera = (s) => new Promise(r => setTimeout(r, RAPIDO ? Math.min(60, s * 100) : s * 1000));
 const estado = { fase: 'abrindo', lugar: null, vistos: [], aberto: null, certas: [], feito: false };
-let palco, mundo, lupa, mesa, tio, tioMesa, tx, lugar = null, cena = 0, toque = null, auto = null, maoAte = null, falaAtual = null, imaLigado = false, luzLigada = false;
+let palco, mundo, lupa, mesa, tio, tioMesa, tioViagem, tx, lugar = null, cena = 0, toque = null, auto = null, maoAte = null, falaAtual = null, imaLigado = false, luzLigada = false;
 
-/* Sons reais (CC0) que a coleção já tem; ondas e vento ainda não existem */
+/* Sons reais (CC0): ondas, freesound.org/s/376796 (amholma); os outros, de docs/estudos/SONS-ROBIN-HOOD.md. O vento ainda falta */
 const sons = {};
-for (const s of ['correnteza', 'tchibum', 'pof', 'rolha']) { const a = new Audio(`./som/${s}.mp3`); a.preload = 'auto'; sons[s] = a; }
+for (const s of ['ondas', 'correnteza', 'tchibum', 'pof', 'rolha']) { const a = new Audio(`./som/${s}.mp3`); a.preload = 'auto'; sons[s] = a; }
 const som = (s, v = 0.7) => { if (!Voz.ligada) return; const a = sons[s]; a.volume = v; try { a.currentTime = 0; } catch { /* ainda carregando */ } a.play().catch(() => {}); };
 const calarSons = () => Object.values(sons).forEach(a => a.pause());
 
@@ -54,8 +52,6 @@ function arrumarTela() {
 }
 const QUADROS = {
     mesa: (p) => ({ alvo: [0, 0.35, -0.1], dir: [0, 0.52, 1], largura: p.emPe ? 7.6 : 8.6, altura: 4.4, cx: 0.5, cy: p.emPe ? 0.46 : 0.5, rh: 0.86 }),
-    lugar: (p) => p.emPe ? { alvo: [0, 0.8, 0], dir: [0.12, 0.42, 1], largura: 8.3, altura: 5.4, cx: 0.5, cy: 0.24, rh: 0.4 }
-        : { alvo: [0, 0.75, 0], dir: [0.12, 0.42, 1], largura: 7.2, altura: 5, cx: 0.29, cy: 0.45, rw: 0.62, rh: 0.86 },
     investigar: (p) => p.emPe ? { alvo: [0, 0.75, -0.2], dir: [0, 0.4, 1], largura: 6.9, altura: 3, cx: 0.5, cy: 0.23, rh: 0.36 }
         : { alvo: [0, 0.7, -0.2], dir: [0, 0.42, 1], largura: 6.8, altura: 3, cx: 0.285, cy: 0.4, rw: 0.56, rh: 0.6 }
 };
@@ -79,13 +75,12 @@ async function veu(cor, troca) {
 
 /* ---------- 1. A mesa e as viagens ---------- */
 function irParaMesa(ja) {
-    if (lugar) { if (lugar.grupo) palco.cena.remove(lugar.grupo); soltar(lugar.grupo || lugar.pintura.cena); lugar = null; tio = null; palco.pintura = null; }
+    if (lugar) { tio.grupo.removeFromParent(); lugar.soltar(); lugar = null; tio = null; palco.pintura = null; }
     calarSons();
     mesa.grupo.visible = true; palco.cena.background.set('#2a1a10'); palco.sol.intensity = 2.2;
     lupa.fechar(); mundo.tirarIma(); $('ajuda').hidden = false; $('ima').hidden = $('lanterna').hidden = true; ligarLuz(false);
     enquadrar('mesa', ja);
 }
-const soltar = (g) => g.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); if (o.material && o.material !== Escultura_.padrao()) o.material.dispose(); });
 
 async function faseMesa(ja = false) {
     const vivo = novaCena(); estado.fase = 'mesa'; estado.lugar = null; estado.feito = false; arrumarTela(); irParaMesa(ja);
@@ -100,29 +95,25 @@ async function faseViagem(t) {
     const vivo = novaCena(); estado.fase = 'viagem'; estado.lugar = t; estado.feito = false;
     som('rolha', 0.6); mesa.potes[t].pulo = 1; Voz.calar(); $('ajuda').hidden = true;
     await espera(0.35); if (!vivo()) return;
-    const f = FALAS[t], v = VIAGENS[t];
+    const f = FALAS[t], v = VIAGENS[t], chegando = abrirLugar(t);
+    $('veu').style.background = AREIAS[t].cores[0]; $('veu').classList.add('sim');
+    const novo = await chegando; if (!vivo()) return novo.soltar();
     await veu(AREIAS[t].cores[0], () => {
-        if (!vivo()) return;
+        if (!vivo()) return novo.soltar();
         mesa.grupo.visible = false;
-        lugar = LUGARES[t](tx); tio = criarTio();
-        tio.cor(AREIAS[t].pote[0]);
-        if (lugar.pintura) { palco.pintura = lugar.pintura; lugar.pintura.pisar(tio.boneco, 0.415, 0.745, 0.55); }
-        else {
-            const [x, y, z] = lugar.tio; tio.grupo.position.set(x, (lugar.altura ? lugar.altura(x, z) : y) - 0.02, z); tio.grupo.scale.setScalar(2.85); tio.boneco.chao(new THREE.Vector3(0.2, 0, -1), new THREE.Vector3(1, 0, 0));
-            lugar.grupo.add(tio.grupo); palco.cena.add(lugar.grupo);
-        }
-        palco.cena.background.set({ praia: '#8fc4dc', duna: '#a9cfdf', deserto: '#f0c68c', rio: '#b5d3d6', vulcao: '#8e9aa8' }[t]);
-        palco.sol.intensity = t === 'vulcao' ? 2.2 : 2.6;
+        lugar = novo; tio = tioViagem; tio.fazer(null); tio.cor(AREIAS[t].pote[0]); tio.boneco.u.uLuz.value.set(lugar.luz);
+        palco.pintura = lugar.pintura; lugar.pintura.pisar(tio.boneco, ...lugar.tio);
         mundo.novo(); lupa.arrumar({ morro: t === 'duna', agua: t === 'praia' || t === 'rio' ? 1 : t === 'vulcao' ? 0.6 : 0 }); v.iniciar(mundo);
-        arrumarTela(); enquadrar('lugar', true); lupa.abrir();
+        arrumarTela(); lupa.abrir();
     });
     if (!vivo()) return;
     if (t === 'rio') { sons.correnteza.loop = true; som('correnteza', 0.35); }
+    if (t === 'praia' || t === 'vulcao') { sons.ondas.loop = true; som('ondas', t === 'praia' ? 0.55 : 0.25); }
     $('ajuda').hidden = false;
     let meio = false;
     const dizendo = dizer(f.chegada, vivo);
     if (t === 'vulcao') {
-        mao((k) => { const [x, y] = noMundo([0.9, 1.6, -0.6]); return [x, y + Math.abs(Math.sin(k * 3)) * 16]; });
+        mao((k) => { const p = lugar.pintura, [x, y] = p.naTela(p.ponto(...lugar.alvo), palco.w, palco.h); return [x, y + Math.abs(Math.sin(k * 3)) * 16]; });
         auto = () => { auto = null; (async () => { while (vivo() && v.gotas < 3) { tocarVulcao(); await espera(0.7); } })(); };
         while (v.gotas < 3 || v.caindo.length) { await espera(0.1); if (!vivo()) return; }
         mao(null); await dizendo; await dizer(f.meio, vivo); if (!vivo()) return;
@@ -196,6 +187,7 @@ function poteEm(x, y, folga) {
     for (const t of ORDEM) { const p = mesa.potes[t].grupo.position, [a, b] = noMundo([p.x, 0.65, p.z]), d = Math.hypot(a - x, (b - y) * 0.7); if (d < folga && (!m || d < m.d)) m = { t, d }; }
     return m && m.t;
 }
+const ritmo = [];
 let explicou = false, passeio = 0, espirrou = 0, relogio = 0;
 function abrirPote(t) {
     if (estado.aberto === t) return;
@@ -240,6 +232,7 @@ async function confirmar() {
     estado.feito = true; auto = null; $('confirma').hidden = true; $('ajuda').hidden = true; mesa.potes.vulcao.pulo = 1; som('rolha', 0.8);
     if (!await dizer(FALAS.achou) || c !== cena) { if (c !== cena) return; }
     dizer(FALAS.volta); lupa.fechar(); ligarIma(false); ligarLuz(false); $('ima').hidden = $('lanterna').hidden = true; enquadrar('mesa'); $('fim').hidden = false; estado.fase = 'fim';
+    if (ritmo.length) { const o = [...ritmo].sort((a, b) => a - b); $('ritmo').textContent = `teste: ${o[o.length >> 1]} quadros por segundo; no pior momento, ${o[Math.floor(o.length * 0.05)]}; nitidez ${palco.nivel}`; }
     avisar('feito');
 }
 
@@ -307,21 +300,18 @@ function repetir([quem, texto]) {
 /* ---------- Começo ---------- */
 async function comecar() {
     const carregar = (u) => new THREE.TextureLoader().loadAsync(u).then(t => { t.colorSpace = THREE.SRGBColorSpace; return t; });
-    const [ceu, estante] = await Promise.all([carregar('./img/ceu.webp'), carregar('./img/estante.webp'), RAPIER.init(), document.fonts.load('600 40px Fredoka').catch(() => {})]);
-    ceu.wrapS = THREE.MirroredRepeatWrapping; tx = { ceu, estante };
-    const pintado = (n, cor = true) => new THREE.TextureLoader().loadAsync(`./pintura/${n}`).then(t => { if (cor) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; });
-    const [fundo, mar, coqueiros, nuvem0, nuvem1, fundura] = await Promise.all([pintado('praia-fundo.webp'), pintado('praia-mar.png', false), pintado('praia-coqueiros.webp'), pintado('praia-nuvem0.webp'), pintado('praia-nuvem1.webp'), lerPixels('./pintura/praia-relevo.png'), carregarTio(pintado)]);
-    tx.praia = { fundo, mar, coqueiros, nuvem0, nuvem1, fundura };
+    const [estante] = await Promise.all([carregar('./img/estante.webp'), carregarTio(textura), RAPIER.init(), document.fonts.load('600 40px Fredoka').catch(() => {})]);
+    tx = { estante };
     palco = new Palco($('tela'), { nivel: q.has('q') ? Number(q.get('q')) : null });
     palco.cena.background = new THREE.Color('#2a1a10');
     mundo = new Mundo(RAPIER); lupa = new Lupa(palco, mundo); mesa = criarMesa(tx); palco.cena.add(mesa.grupo);
-    tioMesa = criarTio(); tioMesa.grupo.scale.setScalar(5.1); tioMesa.grupo.position.set(-0.15, -2.62, -3.35); tioMesa.boneco.sombra.visible = false; tioMesa.boneco.u.uLuz.value.set('#f3dcc0'); mesa.grupo.add(tioMesa.grupo);
+    tioViagem = criarTio(); tioMesa = criarTio(); tioMesa.grupo.scale.setScalar(5.1); tioMesa.grupo.position.set(-0.15, -2.62, -3.35); tioMesa.boneco.sombra.visible = false; tioMesa.boneco.u.uLuz.value.set('#f3dcc0'); mesa.grupo.add(tioMesa.grupo);
     palco.aoMedir = arrumarTela; arrumarTela();
     palco.tique.push((dt, t) => {
         if (mesa.grupo.visible) mesa.passar(dt, t, { chamar: estado.fase === 'mesa' ? ORDEM.filter(k => !estado.vistos.includes(k)) : estado.fase === 'etiquetas' && !estado.aberto ? ORDEM : [], aberto: estado.fase === 'mesa' ? null : estado.aberto });
-        if (lugar) { lugar.passar(dt, t); tio.passar(dt, t); if (!lugar.pintura) tio.grupo.rotation.y = Math.atan2(palco.camera.position.x - tio.grupo.position.x, palco.camera.position.z - tio.grupo.position.z); }
+        if (lugar) { lugar.passar(dt, t); tio.passar(dt, t); lugar.pintura.tremor = palco.tremor; }
         else {   // na mesa, o tio espia por trás dela; some quando a lupa abre
-            const alvo = estado.fase === 'mesa' || estado.fase === 'fim' ? -2.62 : espirrou > t ? -2.62 : -6.6, g = tioMesa.grupo;
+            const alvo = estado.fase === 'mesa' ? -2.62 : espirrou > t ? -2.62 : -6.6, g = tioMesa.grupo;
             g.position.y += (alvo - g.position.y) * (1 - Math.exp(-dt * 5)); g.visible = g.position.y > -6.4; tioMesa.passar(dt, t); relogio = t;
         }
         if (estado.lugar === 'vulcao' && lugar) {
@@ -333,7 +323,9 @@ async function comecar() {
         moverMao(t);
     });
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } }, 700);
-    if (q.get('medir') !== '0') setInterval(() => { $('medida').hidden = !palco.qps; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel}`; }, 1000);
+    // Quadros por segundo: no canto com ?medir=1; no jogo, só o resumo, na tela final do rascunho
+    setInterval(() => { if (palco.qps) { ritmo.push(palco.qps); if (ritmo.length > 900) ritmo.shift(); } }, 1000);
+    if (q.get('medir') === '1') setInterval(() => { $('medida').hidden = !palco.qps; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel}`; }, 1000);
     ligarToques();
     window.LAB = { estado, get palco() { return palco; }, get mundo() { return mundo; }, get lupa() { return lupa; }, mesa, VIAGENS, faseViagem, abrirPote, porEtiqueta, confirmar, ligarIma, ligarLuz, tio: () => tio, lugarAtual: () => lugar, espirrar: () => faseMesa(), noMundo, ajudar: () => auto && auto() };
     const f = q.get('fase');
@@ -341,6 +333,7 @@ async function comecar() {
     else if (f === 'etiquetas') { estado.vistos = [...ORDEM]; faseEtiquetas(true); }
     else if (f === 'grao') { estado.vistos = [...ORDEM]; faseGrao(true); }
     else faseMesa(true);
+    setTimeout(() => adiantar(ORDEM), 2500);
     requestAnimationFrame(() => requestAnimationFrame(() => { $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
 }
 comecar().catch((e) => {   // tablet sem WebGL 2: o livro continua

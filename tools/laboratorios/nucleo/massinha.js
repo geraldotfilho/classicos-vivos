@@ -125,20 +125,3 @@ export class Escultura {
     }
     static padrao() { return (Escultura._m ||= massa()); }
 }
-
-/* Bloco de terreno: altura e cor por função; os lados aparecem, como numa maquete */
-export function terreno({ largura, fundo, nx = 60, nz = 44, base = 1.1, altura, cor }) {
-    const g = new THREE.BoxGeometry(largura, 1, fundo, nx, 3, nz), p = g.attributes.position, c = new Float32Array(p.count * 3), k = new THREE.Color();
-    for (let i = 0; i < p.count; i++) {
-        const x = p.getX(i), z = p.getZ(i), t = p.getY(i) + 0.5, h = altura(x, z);
-        p.setY(i, mix(-base, h, t));
-        k.set(cor(x, z, h, t)); k.toArray(c, i * 3);
-    }
-    g.setAttribute('color', new THREE.BufferAttribute(c, 3));
-    const uv = g.attributes.uv;
-    for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) * 0.35, (p.getZ(i) + p.getY(i)) * 0.35);
-    alisar(g);
-    const m = new THREE.Mesh(g, Escultura.padrao());
-    m.receiveShadow = m.castShadow = true;
-    return m;
-}
