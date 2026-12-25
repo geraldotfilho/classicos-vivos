@@ -11,6 +11,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - Issues #129 a #136 fechadas, com o sim dele.
 - Não conferido: a naturalidade, que só o ouvido dele julga. Nada mudou no site. Gasto na API: US$ 0,02.
 
+## 2026-12-25 — Viagem ao Centro da Terra: barra de carregamento e a ficha do laboratório 2
+- O humano confirmou que a viagem do rio funciona. A pedido dele, a tela "Arrumando a mesa" ganhou uma barra de progresso: um tubo que se enche de areia conforme os bytes chegam, com aviso e "Tentar de novo" se faltar internet. O que se baixa na abertura está em `tools/laboratorios/areias/abertura.json`.
+- Ficha do laboratório 2, "A caixa que não abre", no [caderno](cadernos/viagem-classico-parte-1.md) §7, à espera do sim dele numa página de anotações com uma amostra que já se inclina. Nada foi programado. `tools/anotacoes/gerar-ficha.mjs` monta a página a partir do caderno e serve aos próximos laboratórios.
+- As narrações ficam com outra sessão. Onde estão as falas do laboratório 1: caderno §10.
+- Não conferido: a barra no tablet. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a viagem do rio corrigida
 - O humano jogou no tablet: "ficou ótimo", mas no rio o fundo sumia e a lupa parava de reagir. O primeiro arrasto gerava um número inválido na correnteza; no computador de teste a tela saía normal, e na placa de vídeo do tablet, preta.
 - Corrigido. `partida.cjs` agora procura números inválidos no desenho depois de cada gesto, nas cinco viagens; reprovou a versão com defeito e aprovou a corrigida, em pé e deitado.

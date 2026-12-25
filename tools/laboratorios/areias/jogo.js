@@ -299,11 +299,16 @@ function repetir([quem, texto]) {
 
 /* ---------- Começo ---------- */
 async function comecar() {
+    // Cada passo pesado avisa a barra e cede um quadro, para ela andar de verdade
+    const passo = (f) => { window.arrumando?.(f); return new Promise(r => requestAnimationFrame(() => setTimeout(r))); };
+    await passo(0.87);
     const carregar = (u) => new THREE.TextureLoader().loadAsync(u).then(t => { t.colorSpace = THREE.SRGBColorSpace; return t; });
     const [estante] = await Promise.all([carregar('./img/estante.webp'), carregarTio(textura), RAPIER.init(), document.fonts.load('600 40px Fredoka').catch(() => {})]);
     tx = { estante };
+    await passo(0.91);
     palco = new Palco($('tela'), { nivel: q.has('q') ? Number(q.get('q')) : null });
     palco.cena.background = new THREE.Color('#2a1a10');
+    await passo(0.94);
     mundo = new Mundo(RAPIER); lupa = new Lupa(palco, mundo); mesa = criarMesa(tx); palco.cena.add(mesa.grupo);
     tioViagem = criarTio(); tioMesa = criarTio(); tioMesa.grupo.scale.setScalar(5.1); tioMesa.grupo.position.set(-0.15, -2.62, -3.35); tioMesa.boneco.sombra.visible = false; tioMesa.boneco.u.uLuz.value.set('#f3dcc0'); mesa.grupo.add(tioMesa.grupo);
     palco.aoMedir = arrumarTela; arrumarTela();
@@ -334,7 +339,8 @@ async function comecar() {
     else if (f === 'grao') { estado.vistos = [...ORDEM]; faseGrao(true); }
     else faseMesa(true);
     setTimeout(() => adiantar(ORDEM), 2500);
-    requestAnimationFrame(() => requestAnimationFrame(() => { $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
+    await passo(0.98);
+    requestAnimationFrame(() => requestAnimationFrame(() => { window.arrumando?.(1); $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
 }
 comecar().catch((e) => {   // tablet sem WebGL 2: o livro continua
     console.error(e); $('abrindo').innerHTML = '<p>Este aparelho não consegue abrir o laboratório.</p>';
