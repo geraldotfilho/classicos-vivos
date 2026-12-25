@@ -9,6 +9,7 @@ O que vale **só para esta obra**. Leia antes a [receita geral](../RECEITA-CLASS
 - **As atividades são minijogos**: laboratórios de experimentos, bem imersivos, com ambiente próprio.
 - **A história leva ao jogo, e o jogo devolve à história.**
 - A obra precisa ser interessante, emocionante, divertida e científica, tudo junto.
+- **A arte é em massinha** (2026-12-25), como um cenário de filme de animação: massa fosca, marcas de dedo, luz de estúdio. Escolhida entre três provas: "O mais bonito e diferente. E vai ficar ótimo nos jogos e animações." Vale para as cenas e, depois, para os laboratórios. Referências: `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/massinha-*.webp`; nunca papel recortado, que é de *Robin Hood*.
 - Três partes; Axel conta em primeira pessoa, como um rapazinho de uns 13 anos.
 
 O resto deste arquivo é **proposta do Claude** para cumprir isso.

@@ -7,8 +7,8 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 ---
 
 ## 2026-12-25 — Viagem ao Centro da Terra: provas de estilo e o plano da noite autônoma
-- Nove provas no Nano Banana 3, as mesmas três cenas em xilogravura, giz e massinha, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/` (só referência, fora do livro). O humano autorizou na sessão, mesmo com o teto de dezembro passado, e vai escolher.
-- Decisão dele: Axel e o tio são pardos na ilustração.
+- Nove provas no Nano Banana 3, as mesmas três cenas em xilogravura, giz e massinha, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/` (só referência, fora do livro). O humano autorizou na sessão, mesmo com o teto de dezembro passado, e **escolheu a massinha**.
+- Outras decisões dele: um poeta na equipe da noite, no lugar do crítico que o imitaria; teto de US$ 2; laboratórios depois; Axel e o tio são pardos na ilustração.
 - [Caderno](cadernos/viagem-classico-parte-1.md) §6: o roteiro de uma sessão que trabalha sozinha à noite e entrega de manhã o rascunho ilustrado, com equipe, etapas, arte, limites e como retomar.
 - Não conferido: a noite ainda não rodou. Gasto na API: US$ 0,24 (previsto: US$ 0,17). Dezembro soma ~US$ 13,90.
 

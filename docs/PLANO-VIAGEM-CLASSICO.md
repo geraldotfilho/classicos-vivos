@@ -138,7 +138,7 @@ São os **lugares** previstos para os laboratórios. O desenho de cada um espera
 - **Enredo**: "parece bom, a princípio" (2026-12-24). **Escaleta da Parte 1**: "Sim para tudo. Aprovado." (2026-12-25).
 - **Explosão no capítulo 28**: volta, feita por Hans.
 - **Hans ou Hanna**: fica Hans. A equipe cogitou uma guia mulher, porque em Verne nenhuma aparece em cena entre a subida do vulcão e a volta; o humano soube da opção e não pediu a troca.
-- **Falta decidir**, na fase da arte: Axel e o tio pardos na ilustração, sem comentário no texto (proposta da especialista em diversidade), e o estilo (as gravuras de Riou, de 1867, servem de inspiração de composição, com a licença conferida antes).
+- **Arte**: massinha, com Axel e o tio pardos, sem comentário no texto (2026-12-25; [receita da obra](receitas/VIAGEM-CLASSICO.md) §1). **Falta decidir**: uma cor que manda em cada parte (ele quer pensar).
 
 ## 10. Ligação com *Uma Nova Viagem*
 O livro velho que o avô guarda na transposição passa a ser **este**, que a criança já leu. Não gastar aqui o que é da outra: a Antártida, o aquecimento global, a IA e as fotos.

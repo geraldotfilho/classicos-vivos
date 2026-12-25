@@ -35,7 +35,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem o enredo e a e
 ## 3. O que espera o humano 🛑
 
 - **Ouvir** as páginas regravadas em 2026-12-23: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
-- **Escolher o estilo de arte** de *Viagem* no artefato "Viagem: provas e noite" (nove provas de verdade; recomendação: xilogravura, com a massinha quase empatada) e responder às duas perguntas da noite autônoma. Depois, abrir a sessão da noite com a frase do §6.
+- **Abrir a sessão da noite autônoma** de *Viagem* com a frase do §6. Tudo decidido: massinha, teto de US$ 2, laboratórios depois.
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
 - **Dizer** se as Issues #80 e #83 podem ser fechadas (A-18) e decidir os pontos de fidelidade a Cervantes (A-19).
@@ -61,6 +61,6 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem o enredo e a e
 
 > Escreva o texto da Parte 1 de Viagem ao Centro da Terra, o clássico, seguindo docs/cadernos/viagem-classico-parte-1.md §3. Comece pelo capítulo 1 e pare para eu ler. Sem API paga.
 
-> Comande a noite autônoma da Parte 1 de Viagem ao Centro da Terra, o clássico, seguindo docs/cadernos/viagem-classico-parte-1.md §6. Vou dormir: não me pergunte nada, decida, anote e entregue o rascunho completo na main até de manhã. Pode lançar a equipe de agentes do §6 e agendar os lembretes para você mesma continuar. Autorizo a API paga do Gemini até US$ 2 para as ilustrações da Parte 1, no estilo registrado no caderno, mesmo com o teto de dezembro estourado.
+> Comande a noite autônoma da Parte 1 de Viagem ao Centro da Terra, o clássico, seguindo docs/cadernos/viagem-classico-parte-1.md §6. Vou dormir: não me pergunte nada, decida, anote e entregue o rascunho completo na main até de manhã. Pode lançar a equipe de agentes do §6 e agendar os lembretes para você mesma continuar. Autorizo a API paga do Gemini até US$ 2 para as ilustrações da Parte 1, em massinha, mesmo com o teto de dezembro estourado.
 
 > Quero uma parte nova de [obra]: siga a receita geral a partir da fase 0.
