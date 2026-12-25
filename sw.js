@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-d26eb79af31d';
+const CACHE = 'classicos-vivos-80b4d7905557';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -2320,6 +2320,10 @@ const FILES = [
         "74daacd7"
     ],
     [
+        "./viagem-ao-centro-da-terra/imagens/parte-1/camadas/p16-braco.webp",
+        "86be91e4"
+    ],
+    [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p0-real.webp",
         "bbee3b46"
     ],
@@ -2332,16 +2336,16 @@ const FILES = [
         "8734a9a7"
     ],
     [
-        "./viagem-ao-centro-da-terra/imagens/parte-1/p10-alto.webp",
-        "aef11959"
-    ],
-    [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p10-bussolas.webp",
-        "56e1aa9e"
+        "a10ed5bb"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p10-real.webp",
         "1e973e0e"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-1/p10-vista.webp",
+        "f02d1ed6"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p11-mesa.webp",
@@ -2369,7 +2373,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p13-real.webp",
-        "97311d37"
+        "5c61f7fc"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p14-real.webp",
@@ -2377,11 +2381,11 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p15-botas.webp",
-        "aed2d876"
+        "0ffeb2d4"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p15-nuvens.webp",
-        "1551ce26"
+        "ba249d42"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p15-real.webp",
@@ -2398,10 +2402,6 @@ const FILES = [
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p16-fundo.webp",
         "b6730159"
-    ],
-    [
-        "./viagem-ao-centro-da-terra/imagens/parte-1/p16-real.webp",
-        "64887565"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/p2-bilhete.webp",
@@ -2461,7 +2461,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "0e29048a"
+        "9e94b850"
     ]
 ];
 

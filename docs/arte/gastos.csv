@@ -118,3 +118,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-25T02:47,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p10-a,p10-real,p10-b,p11-real,p11-a,p11-b,p16-boca",7,7,21424,8400,13596,0.1931
 2026-12-25T02:51,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p1-feliz,p7-botas,p10-polegar,p11-mesa2,p11-noite2,p12-real,p12-b,p13-real,p13-b,p15-a,p15-real,p15-b,p16-a,p16-real,p0-real",15,15,59726,16800,37496,0.4374
 2026-12-25T02:54,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p16-olhos,p16-fundo2",2,2,5195,2240,6348,0.0613
+2026-12-25T02:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p16-braco",1,1,1292,1120,1458,0.0232
+2026-12-25T03:01,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-1.mjs --ids p10-vista,p10-mesa,p13-rocha,p15-pocos,p15-corda",5,5,11627,5600,10830,0.1333

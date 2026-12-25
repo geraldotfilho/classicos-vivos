@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** O enredo abaixo foi escrito em 2026-12-24 por uma equipe de três agentes (especialista em Verne; diversidade, compliance e proteção da infância; beleza literária), em três rodadas de proposta, crítica cruzada e assinatura, e lido no fim por um quarto agente que não viu a discussão. Substitui o mapa anterior.
 
-> **Situação: 🟢 enredo e escaleta da Parte 1 aprovados pelo humano (2026-12-25); próximo passo, o texto da Parte 1 em rascunho**, pelo [caderno](cadernos/viagem-classico-parte-1.md) §3. Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+> **Situação: 🟢 enredo e escaleta da Parte 1 aprovados pelo humano (2026-12-25); Parte 1 em rascunho completo, à espera da leitura dele** ([caderno](cadernos/viagem-classico-parte-1.md) §6). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. O que o humano decidiu (2026-12-24)
 - **Primeiro o clássico**, adaptado como *Dom Quixote*. Só depois a transposição (a Antártida), com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O material dela fica guardado e pausado: [plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md), [receita](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md), [caderno](cadernos/viagem-parte-1.md).
@@ -145,5 +145,5 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 
 ## 11. Próximos passos
 1. ✅ Escaleta da Parte 1 (2026-12-25).
-2. Texto da Parte 1 em rascunho e a entrada em `assets/js/acervo.js` (o título de lá, *A Descida ao Vulcão*, é antigo).
+2. ✅ Texto e ilustrações da Parte 1 em rascunho (2026-12-25); espera a leitura do humano.
 3. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.

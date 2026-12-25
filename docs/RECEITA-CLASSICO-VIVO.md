@@ -319,7 +319,7 @@ Pare na próxima parada 🛑 e me diga o que ler.
 - letra grande e botões de 48 px, em celular, tablet e computador.
 
 **O caminho**:
-1. Escreva o conteúdo no caderno. Para escaleta, `python3 tools/anotacoes/gerar-escaleta.py <caderno> <saida.html>` monta a página; para outro material, parta do mesmo `tools/anotacoes/modelo-escaleta.html`.
+1. Escreva o conteúdo no caderno. Para escaleta, `python3 tools/anotacoes/gerar-escaleta.py <caderno> <saida.html>` monta a página; para uma parte com texto e gravuras, `node tools/anotacoes/gerar-texto.mjs`; para outro material, parta do mesmo `tools/anotacoes/modelo-escaleta.html`.
 2. Crie o artefato **privado**, declare `db` e teste salvar e recarregar.
 3. Entregue o link no chat, com as decisões em uma linha cada. **O link não vai para o repositório**, que é público; para achar a página depois, procure pelo título entre os artefatos dele.
 4. Quando ele disser "anotei", leia **todas** as notas (`db_list` da coleção `notas`), diga o que entendeu, aplique no caderno e registre lá o que mudou.

@@ -142,6 +142,7 @@ Para calibrar o nível; não é lista a cumprir. Os nomes são das primeiras ide
 ## 8. Diário de lições (mais recente primeiro)
 | Data | Lição | Virou regra em |
 | :--- | :--- | :--- |
+| 2026-12-25 | Letras, desenhos e o que se mexe entram em SVG ou camada por cima da massinha; o modelo só pinta papel e pedra em branco. "Polegar na frente de algo" sai como sinal de "legal": peça o ponto de vista de quem olha | caderno da Parte 1 §8 |
 | 2026-12-24 | Para não ensinar ciência velha, o plano fez todo mundo saber de saída que a Terra é quente, e matou um mistério que para a criança é novo. O humano corrigiu: preservar a essência e olhar com a cabeça do público | §2, §4 |
 | 2026-12-24 | Prender os personagens em 1863 obrigava a pôr a ciência atual em notas de rodapé. O humano soltou a época: a adaptação inclui atualizar o que Verne sabia | §3, §4 |
 | 2026-12-24 | O primeiro mapa tratou a geologia de Verne como excesso. O humano corrigiu: a ciência é a alma da obra. Corta-se a aula, não a ciência | §2, §4 |

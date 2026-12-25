@@ -67,12 +67,18 @@
 
         /* Pág. 16: a boca do poço encolhe (lagoa, prato, moeda): a mesma arte dentro dela mesma */
         .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #14161b; }
-        .drop-zone-target[data-vg="1"] .vg-boca { opacity: 1; }
+        .drop-zone-target[data-vg="1"] .vg-boca, .drop-zone-target[data-vg="3"] .vg-boca { opacity: 1; }
         .vg-boca img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; will-change: transform;
             -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); }
 
+        /* Págs. 10 e 16: o braço de Axel sobe, e o polegar cobre o barco e, depois, o céu */
+        .vg-braco { position: absolute; left: 50%; z-index: 6; pointer-events: none; opacity: 0; transform: translate(-37.4%, 60%); transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.25s, opacity 0.3s ease 0.2s; }
+        .vg-braco img { display: block; width: 100%; height: auto; }
+        .drop-zone-target[data-vg="3"] .vg-braco[data-q="3"],
+        .drop-zone-target[data-vg="2"] .vg-braco[data-q="2"] { opacity: 1; transform: translate(-37.4%, 0); }
+
         @media (prefers-reduced-motion: reduce) {
-            .vg-letras, .vg-lado, .vg-boca { transition: none; }
+            .vg-letras, .vg-lado, .vg-boca, .vg-braco { transition: none; }
             .drop-zone-target[data-vg="1"] .vg-dedo { animation: none; transform: translate(845px, 626px); }
             .drop-zone-target[data-vg="1"] .vg-alvo { animation: none; opacity: 0.9; }
         }
@@ -210,7 +216,7 @@
         /* Botões das gravuras que fazem mais do que trocar a cena */
         aoIr: {
             15: { 1: () => VG.animar(15, 7, VG.sombra) },
-            16: { 1: () => { VG.bocaAgora = 3; VG.boca(0.27, 5); } }
+            16: { 1: () => { VG.bocaAgora = 3; VG.boca(0.27, 5); }, 3: () => VG.boca(0.27, 0.1, true) }
         }
     };
     if (typeof document !== 'undefined') document.addEventListener('click', (ev) => {
@@ -254,6 +260,10 @@
                 VG.ir(api, 1);
                 if (ctx.ponto.escala === 3) VG.bocaAgora = 3;
                 VG.boca(ctx.ponto.escala, ctx.ponto.escala === 3 ? 0.1 : 1.6, ctx.instantaneo);
+            },
+            polegar: (api) => {
+                VG.boca(0.27, 0.1, true);
+                VG.ir(api, 3);
             }
         },
         paginas: [
@@ -304,7 +314,7 @@
                 titulo: 'A partir de agora!',
                 texto: `Achei a calça e deixei na cadeira, por garantia. Mas podia ser só um livro. O tio virava as folhas tão depressa que fazia vento. O livro chacoalhou, e lá de dentro caiu um {{PAPEL|PA • PEL|📜}}, com uma pitada de areia preta. Nele havia letras embaralhadas e um desenho: uma montanha de bico fino, com uma mancha comprida do lado, um sol e a palavra JUNHO. — O que quer dizer? — perguntei. O tio virou o papel de cabeça para baixo. Também não ajudou.
 
-                    De quem seria? Fui à estante. É lá que moram a {{LUPA|LU • PA|🔍}}, o ímã e os potes de areia, cada um com sua etiqueta: praia, rio, deserto, vulcão. Passei a lupa num risquinho da capa, menor que uma formiga. Ele cresceu e virou letras. Demorei para ler, porque o nome dá nó na língua: Arne Saknussemm. — Um viajante! — gritou o tio. — De muito, muito tempo atrás!
+                    De quem seria? Fui à estante. É lá que moram a {{LUPA|LU • PA|🔍}}, o ímã e os potes de areia, cada um com sua etiqueta: praia, duna, deserto, rio, vulcão. Passei a lupa num risquinho da capa, menor que uma formiga. Ele cresceu e virou letras. Demorei para ler, porque o nome dá nó na língua: Arne Saknussemm. — Um viajante! — gritou o tio. — De muito, muito tempo atrás!
 
                     Ele mordeu um pão e apontou para as letras. — Quem escreve em código tem um segredo! Não como e não durmo até ler isto! — disse, de boca cheia. Aí se lembrou do pão. Engoliu depressa. — A partir de agora!
 
@@ -508,8 +518,9 @@
                         { x: 48, y: 0, w: 10, h: 12, palavra: 'SINO', emoji: '🔔' },
                         { x: 24, y: 14, w: 24, h: 40, palavra: 'TORRE', emoji: '🗼' }
                     ],
-                    realCena: VG.pagina(10, [{ src: 'p10-bussolas.webp', legenda: 'Duas bússolas iguais' }, { src: 'p10-real.webp', legenda: 'Bom dia!' }, { src: 'p10-alto.webp', legenda: 'Um barco do tamanho do polegar' }]),
-                    precarregar: ['p10-real.webp', 'p10-alto.webp'],
+                    realCena: VG.pagina(10, [{ src: 'p10-bussolas.webp', legenda: 'Duas bússolas iguais' }, { src: 'p10-real.webp', legenda: 'Bom dia!' }, { src: 'p10-vista.webp', legenda: 'Um barco do tamanho do polegar' }]),
+                    precarregar: ['p10-real.webp', 'p10-vista.webp'],
+                    extra: `<div class="vg-braco" data-q="2" aria-hidden="true" style="top:43.5%;width:29%"><img src="./imagens/parte-1/camadas/p16-braco.webp" alt="" draggable="false"></div>`,
                     extraAbaixo: `<div class="vg-momentos" data-vg-pagina="10" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🧭</span>As bússolas</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🔔</span>A torre</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">👍</span>Lá no alto</button></div>`,
                     narracaoAcoes: [
                         { em: { paragrafo: 3, palavra: 'Subi de olhos fechados' }, acao: 'momento', momento: 1, tocavel: true },
@@ -590,13 +601,13 @@
                     alt: 'Axel encosta o dedo numa pedra enorme em que estão riscados o nome Arne Saknussemm e uma montanha de bico fino, e o tio vem correndo; depois, o papel ao lado da pedra, com a mesma montanha nos dois',
                     legendaReal: 'Arne Saknussemm',
                     hotspots: [
-                        { x: 45, y: 12, w: 28, h: 72, palavra: 'PEDRA', emoji: '🪨' },
-                        { x: 11, y: 34, w: 24, h: 42, palavra: 'DESENHO', emoji: '✏️' },
+                        { x: 40, y: 33, w: 37, h: 54, palavra: 'PEDRA', emoji: '🪨' },
+                        { x: 30, y: 34, w: 20, h: 34, palavra: 'DESENHO', emoji: '✏️' },
                         { x: 53, y: 12, w: 23, h: 76, palavra: 'DESENHO', emoji: '✏️' }
                     ],
                     realCena: VG.pagina(13, [{ src: 'p13-real.webp', legenda: 'Arne Saknussemm' }, { src: 'p13-prova.webp', legenda: 'A mesma montanha, bico com bico' }]),
                     precarregar: ['p13-prova.webp'],
-                    extra: `<svg class="vg-letras " data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="790" y="215" font-size="52" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="277" font-size="52" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="790" y="215" font-size="52" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="277" font-size="52" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(620 300) scale(2.1)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(620 300) scale(2.1)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g></svg><svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="330" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="330" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="330" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="330" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(165 255) scale(2.2)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(165 255) scale(2.2)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(733 236) scale(1.95)"><g fill="none" stroke="#3B2314" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="124" cy="30" r="12"/><path d="M141.0 30.0L148.0 30.0"/><path d="M136.0 42.0L141.0 47.0"/><path d="M124.0 47.0L124.0 54.0"/><path d="M112.0 42.0L107.0 47.0"/><path d="M107.0 30.0L100.0 30.0"/><path d="M112.0 18.0L107.0 13.1"/><path d="M124.0 13.0L123.9 6.0"/><path d="M136.0 17.9L140.9 13.0"/><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z"/></g><path class="vg-sombra-papel" d="M66 118 L82 118 L150 146 Z" fill="#3B2314"/><text x="36" y="151" font-size="24" text-anchor="middle" fill="#3B2314">JUNHO</text></g></svg>`,
+                    extra: `<svg class="vg-letras " data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="790" y="375" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="427" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="790" y="375" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="427" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(690 440) scale(1.25)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(690 440) scale(1.25)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g></svg><svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="500" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="500" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="500" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="500" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(382 262) scale(1.95)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(382 262) scale(1.95)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(733 236) scale(1.95)"><g fill="none" stroke="#3B2314" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="124" cy="30" r="12"/><path d="M141.0 30.0L148.0 30.0"/><path d="M136.0 42.0L141.0 47.0"/><path d="M124.0 47.0L124.0 54.0"/><path d="M112.0 42.0L107.0 47.0"/><path d="M107.0 30.0L100.0 30.0"/><path d="M112.0 18.0L107.0 13.1"/><path d="M124.0 13.0L123.9 6.0"/><path d="M136.0 17.9L140.9 13.0"/><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z"/></g><path class="vg-sombra-papel" d="M66 118 L82 118 L150 146 Z" fill="#3B2314"/><text x="36" y="151" font-size="24" text-anchor="middle" fill="#3B2314">JUNHO</text></g></svg>`,
                     extraAbaixo: `<div class="vg-momentos" data-vg-pagina="13" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🪨</span>O nome</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📜</span>O papel</button></div>`,
                     narracaoAcoes: [
                         { em: { paragrafo: 3, palavra: 'Encostei nele o nosso papel' }, acao: 'momento', momento: 1, tocavel: true }
@@ -665,16 +676,16 @@
                         { x: 17, y: 60, w: 60, h: 34, palavra: 'DEGRAUS', emoji: '🪜' },
                         { x: 42, y: 36, w: 16, h: 28, palavra: 'MOEDA', emoji: '🪙' }
                     ],
-                    realCena: VG.pagina(16, [{ src: 'p16-descida.webp', legenda: 'Já chegamos?' }, { src: 'p16-boca.webp', legenda: 'Uma lagoa, um prato, uma moeda' }, { src: 'p16-fundo.webp', legenda: 'Esqueci de novo' }, { src: 'p16-real.webp', legenda: 'O céu inteiro, quase' }]),
-                    precarregar: ['p16-boca.webp', 'p16-fundo.webp', 'p16-real.webp'],
-                    extra: `<div class="vg-boca" aria-hidden="true"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(24)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(12)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(6)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(3)"></div>`,
+                    realCena: VG.pagina(16, [{ src: 'p16-descida.webp', legenda: 'Já chegamos?' }, { src: 'p16-boca.webp', legenda: 'Uma lagoa, um prato, uma moeda' }, { src: 'p16-fundo.webp', legenda: 'Esqueci de novo' }, { src: 'p16-boca.webp', legenda: 'O céu inteiro, quase' }]),
+                    precarregar: ['p16-boca.webp', 'p16-fundo.webp', 'p16-boca.webp'],
+                    extra: `<div class="vg-boca" aria-hidden="true"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(24)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(12)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(6)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(3)"></div><div class="vg-braco" data-q="3" aria-hidden="true" style="top:46.2%;width:15.5%"><img src="./imagens/parte-1/camadas/p16-braco.webp" alt="" draggable="false"></div>`,
                     extraAbaixo: `<div class="vg-momentos" data-vg-pagina="16" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🪜</span>Os degraus</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🪙</span>A boca do poço</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🔦</span>A lanterna</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">👍</span>O polegar</button></div>`,
                     narracaoAcoes: [
                         { em: { paragrafo: 3, palavra: 'uma lagoa' }, acao: 'boca', escala: 3, tocavel: true },
                         { em: { paragrafo: 3, palavra: 'um prato' }, acao: 'boca', escala: 1, tocavel: true },
                         { em: { paragrafo: 3, palavra: 'moeda' }, acao: 'boca', escala: 0.27 },
                         { em: { paragrafo: 4, palavra: 'Tirei o termômetro' }, acao: 'momento', momento: 2, tocavel: true },
-                        { em: { paragrafo: 4, palavra: 'Estiquei o braço' }, acao: 'momento', momento: 3, tocavel: true }
+                        { em: { paragrafo: 4, palavra: 'Estiquei o braço' }, acao: 'polegar', tocavel: true }
                     ],
                     aoReiniciar: (api) => VG.reiniciar(api)
                 }

@@ -1,7 +1,8 @@
 // Ilustrações de Viagem ao Centro da Terra, o clássico, Parte 1 (massinha; docs/cadernos/viagem-classico-parte-1.md §6).
-// Teto autorizado pelo humano na sessão de 2026-12-25: US$ 2. O bilhete e qualquer letra NUNCA são pintados: entram em HTML.
+// Teto autorizado pelo humano na sessão de 2026-12-25: US$ 2 (gasto: US$ 1,49). Pedidos com o mesmo destino: vale o último. O bilhete e qualquer letra NUNCA são pintados: entram em HTML.
 const PROVA = 'viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/';
 const FICHA = 'viagem-ao-centro-da-terra/biblioteca/referencias/personagens/';
+const CENARIO = 'viagem-ao-centro-da-terra/biblioteca/referencias/cenarios/';
 const CENA = 'viagem-ao-centro-da-terra/imagens/parte-1/';
 
 const ESTILO = `ART STYLE: a children's picture-book illustration that is a photograph of a handmade PLASTICINE (modeling clay) miniature set, like a frame of a stop-motion film. EVERYTHING, including skin, hair, bread, cloth, snow and rock, is modeled in matte clay with visible fingerprints, thumb dents and small tool marks; nothing looks like real skin, real food or real stone. Soft studio light, shallow miniature depth. Rounded, simple, friendly shapes; clean expressive faces with simple bead-like eyes. Rich but calm colors. NOT paper cut-out, no paper-craft, no outlines, never glossy plastic, not a smooth 3D render.
@@ -126,7 +127,7 @@ const PEDIDOS = [
         prompt: `SCENE (funny): the outside of a tall white-and-stone church TOWER with a wooden STAIRCASE with a solid HANDRAIL winding around the OUTSIDE, in a sunny little harbor town. [AXEL] stands on one of the FIRST LOW steps, just above the ground, eyes squeezed SHUT, hugging the handrail with both arms, knees bent, as if he were very high up. Passing by him on the same stairs, going down lightly, the bell-ringer [SINEIRA] waves hello to him, smiling. Higher up the stairs, [TIO] has stopped and looks back down at Axel with patience. The bell is visible at the top of the tower. Exactly THREE characters.`
     },
     {
-        id: 'p10-b', destino: CENA + 'p10-alto.webp', refs: [FICHA + 'axel.webp', FICHA + 'tio.webp'],
+        id: 'p10-b', destino: CENARIO + 'torre-de-costas.webp', refs: [FICHA + 'axel.webp', FICHA + 'tio.webp'],
         prompt: `SCENE (wonder): on the high platform of the tower, with a solid chest-high wooden railing. [AXEL], in the foreground on the left, seen from behind and slightly from the side, one hand firmly on the railing, the other arm stretched straight out toward the sea, one eye closed, his raised THUMB (upright, back of the hand toward him) exactly covering a tiny sailing SHIP far below in the harbor: only the tip of a mast shows above the thumb. Below: tiny red roofs, the little harbor, blue clay sea. Big soft clay clouds. [TIO] stands behind him to the right, delighted, coat blowing in the wind. Exactly TWO characters.`
     },
     {
@@ -157,7 +158,7 @@ const PEDIDOS = [
         prompt: `Repaint the reference image EXACTLY as it is: same camera, beach, sky, sea, boy and uncle. ONLY ONE CHANGE: the boots on the left are exactly TWO PAIRS, FOUR boots in total: one pair of big boots and, next to it, one pair of small boots, neatly side by side, clearly separate and easy to count.`
     },
     {
-        id: 'p10-polegar', destino: CENA + 'p10-alto.webp', refs: [CENA + 'p10-alto.webp', FICHA + 'tio-feliz.webp'],
+        id: 'p10-polegar', destino: CENARIO + 'torre-de-costas.webp', refs: [CENARIO + 'torre-de-costas.webp', FICHA + 'tio-feliz.webp'],
         prompt: `Repaint the FIRST reference image with the same tower railing, harbor town, sea, clouds and characters, with THREE CHANGES: 1. The camera is now right BEHIND THE BOY'S SHOULDER, close to his line of sight: we see the back of his curly head on the left and his arm stretched straight out AWAY from us toward the sea. His fist is closed with the thumb pointing UP, and we see the BACK of the thumb. 2. The ship is tiny and very far away, and the thumb is exactly IN FRONT of it: the thumb hides the ship almost completely; only the tips of the sails and a bit of the hull peek out on each side of the thumb. There is no other ship. 3. The uncle, on the right, is delighted, laughing with his mouth open as in the SECOND reference image, his hair and coat blown by the wind. Exactly TWO characters. The boy keeps his other hand on the railing.`
     },
     {
@@ -213,7 +214,7 @@ const PEDIDOS = [
 
     // A última página: o polegar tem de cobrir o céu, e não fazer sinal de "legal". Resolvido pelos olhos de Axel
     {
-        id: 'p16-olhos', destino: CENA + 'p16-real.webp', refs: [CENA + 'p16-boca.webp', FICHA + 'axel.webp'],
+        id: 'p16-olhos', destino: CENARIO + 'polegar-e-ceu.webp', refs: [CENA + 'p16-boca.webp', FICHA + 'axel.webp'],
         prompt: `FIRST-PERSON VIEW, as if the camera were the boy's own eyes while he lies on his back at the bottom of the shaft of the FIRST reference image, looking STRAIGHT UP. Keep the same dark lava walls in one-point perspective, but deeper, so that the disc of pale blue sky in the EXACT CENTER of the picture is much smaller: only about one eighth of the picture height, like a coin. From the bottom border of the picture rises the boy's OWN forearm (brick-red clay jacket sleeve) and his closed medium-brown clay hand, seen from the back, close to the camera, with the THUMB stretched up. The tip of the THUMB is exactly IN FRONT of the disc of sky and covers almost ALL of it: only a thin bright crescent of blue light peeks out around the nail. A soft warm golden glow from a lantern lights the arm and the lower left of the rock. No face, no other people.`
     },
     {
@@ -223,8 +224,30 @@ const PEDIDOS = [
 
     // O braço de Axel como camada: por cima da boca do poço animada, o polegar cobre o céu no tamanho certo
     {
-        id: 'p16-braco', destino: CENA + 'camadas/p16-braco.webp', camada: true, refs: [CENA + 'p16-real.webp'], proporcao: '9:16',
+        id: 'p16-braco', destino: CENA + 'camadas/p16-braco.webp', camada: true, refs: [CENARIO + 'polegar-e-ceu.webp'], proporcao: '9:16',
         prompt: `Repaint ONLY the boy's forearm and hand of the reference image: the brick-red clay jacket sleeve coming up from the bottom border, and the closed medium-brown clay fist with the THUMB stretched straight UP, same pose, same clay with fingerprints, with a soft warm light from the lower left. It is vertical, centered, and fills most of the height of the picture. Behind it, everything is pure flat magenta #FF00FF: no rock, no sky, no shadow.`
+    },
+
+    // Correções do crítico de arte e da proteção
+    {
+        id: 'p10-vista', destino: CENA + 'p10-vista.webp', refs: [CENA + 'p10-real.webp', CENARIO + 'torre-de-costas.webp'],
+        prompt: `SCENE, NO PEOPLE: the view from the top of the high tower, straight ahead over the harbor of the reference images, as seen by somebody standing there. In the EXACT CENTER of the picture, far away on the calm blue clay sea, ONE single tiny sailing ship with white sails, only about one tenth of the picture height, floating clearly on the water BELOW the horizon line. Below: tiny red roofs and the little harbor, very far down. Big soft white clay clouds in a blue sky. At the very bottom border, a thick wooden handrail crosses the whole picture. No other ships or boats near the center. No hands, no people.`
+    },
+    {
+        id: 'p10-mesa', destino: CENA + 'p10-bussolas.webp', refs: [CENA + 'p10-bussolas.webp', CENA + 'p8-real.webp'],
+        prompt: `Repaint the FIRST reference image EXACTLY as it is: same girl and boy, poses, table, map and the two identical compasses with both red tips pointing up. ONLY ONE CHANGE: the plain grey background becomes the cozy STUDY of the SECOND reference image, softly out of focus in warm daylight: wooden shelves with books and crystals, a plant, a window. Exactly TWO characters.`
+    },
+    {
+        id: 'p13-rocha', destino: CENA + 'p13-real.webp', refs: [CENA + 'p13-real.webp', CENA + 'p12-pocos.webp'],
+        prompt: `Repaint the FIRST reference image with the same crater, pointed peak, grey sky, and the same two characters in the same poses. CHANGE THE ROCK: it must NOT look like a gravestone or a cut slab. It is now a huge NATURAL BOULDER of dark grey lava, WIDER than tall, irregular and rounded, leaning a little, half sunk in the ground, with bumps, ledges and a jagged top, higher than the boy. Its face toward the camera is fairly flat and smooth in the middle, COMPLETELY EMPTY: NO carving, NO marks, NO letters. The boy's fingertip touches it. In the ground between the boy and the background there are the THREE natural dark holes of the SECOND reference image, partly visible.`
+    },
+    {
+        id: 'p15-pocos', destino: CENA + 'p15-nuvens.webp', refs: [CENA + 'p15-nuvens.webp', CENA + 'p12-pocos.webp'],
+        prompt: `Repaint the FIRST reference image EXACTLY as it is: same clouds, crater, uncle on the rock scolding the clouds, stone shelter with the big red-haired man and the boy. ONLY TWO CHANGES: 1. add the THREE natural jagged dark holes of the SECOND reference image on the crater floor, small, in the background and on the left, far from the characters; 2. add the single sharp POINTED PEAK of the SECOND reference image on the far rim, on the left. Exactly THREE characters.`
+    },
+    {
+        id: 'p15-corda', destino: CENA + 'p15-botas.webp', refs: [CENA + 'p15-botas.webp'],
+        prompt: `Repaint the reference image with the same ground, light and the same long triangular shadow whose sharp tip touches exactly the edge of the hole. CHANGES: 1. the three pairs of boots stand FARTHER BACK from the hole, at the top right of the picture, smaller, well away from the edge, with empty safe ground between them and the hole; 2. the middle pair (teal coat) has clearly LONGER legs than the small pair on the right (brick-red jacket), and the pair with grey fur cuffs is the biggest. Exactly SIX boots. No faces, no hands.`
     }
 ];
 

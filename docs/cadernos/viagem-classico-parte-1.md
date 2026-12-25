@@ -1,14 +1,14 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 1: O papel que caiu do livro
 
-Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13
+Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
-| **1b Texto em rascunho** | ⬜ **próximo passo, em sessão nova (§3)** | | |
-| 2 Laboratórios e visual | ⬜ (espera o texto) | | |
-| 3 Revisão humana 🛑 | ⬜ | | |
+| 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
+| 2 Laboratórios e visual | 🟡 ilustrações e páginas de espera prontas; os jogos, depois (§7) | 2026-12-25 | ver o Diário da noite |
+| **3 Revisão humana 🛑** | ⬜ **próximo passo: ler com o filho e anotar** | | |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
 É só o que acontece; o texto do livro vem depois. Mudança de enredo agora precisa de um sim do humano.
@@ -371,11 +371,32 @@ Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto so
 | :--- | :--- | :--- |
 | 23h45 | Etapa 0: rascunho vazio de 17 páginas no ar, entrada no `acervo.js`, cinco lembretes agendados (1h07 a 7h07) | fichas de Axel, Hans, Grauben e professora: `batches/lcgod2qepex6ro6xxds8epn8daruggqfv9e7`, US$ 0,10 |
 | 23h38 | Etapa 1: o capítulo 1 em duas vozes; o poeta escolheu a conversada, com três joias da outra | tio e três bancadas: `batches/k2xvptnipjwremv6tfsgh7xfwuqbwm5onyr1`, US$ 0,20 |
-| 23h39 a 23h50 | Etapa 2: os quatro blocos escritos, criticados (nenhum veto) e lapidados | 15 cenas: `batches/ney6qti4qxrxabhiac6bi2gvafhvhyw1rtck`; cratera: `batches/lmu5g7wym8nkh5cermg404kmker7rfoyrryk`; torre e Islândia: ver `lotes.txt` do cache; US$ 0,83 |
+| 23h39 a 23h50 | Etapa 2: os quatro blocos escritos, criticados (nenhum veto) e lapidados | 15 cenas: `batches/ney6qti4qxrxabhiac6bi2gvafhvhyw1rtck`; cratera: `batches/lmu5g7wym8nkh5cermg404kmker7rfoyrryk`; torre e Islândia: `batches/bxc4zvbdwmktfyyu8hg30f57y088bmk54cpb`; US$ 0,83 |
 | 23h52 | Etapa 3: um leitor sem contexto leu como criança e como pai; o poeta deu a última demão em nove capítulos; **texto congelado** | cratera, poço, capa e 5 refeitas: `batches/sj0zf4zpr5x3z3lyqc3wmr46jmyqlvld3shq`, US$ 1,27 |
 | 23h58 | Etapa 4: as 17 páginas montadas, com 35 gravuras, letras em HTML, três animações e palavras tocáveis; na `main` | última página: `batches/rr7va2sj60zph6l7a19nfytlnn3opl8yq3md`, US$ 1,33 |
+| 0h02 | Etapa 5: crítico de arte e proteção abriram todas as imagens; 5 refeitas, o braço de Axel em camada; toque, 🔄, virada e leitura em voz alta testados | braço: `batches/ftfbb0xxwakkds7rdbzg4v67aqf2pdu1re94`; correções: `batches/64niynemstpv5wjq0di9liq930yqlyywmpe5`; **US$ 1,49 no total** |
 
 ### Decisões da noite
 O que foi decidido sem o humano, com o motivo e como desfazer.
 
-1. **Grauben é uma menina negra, de óculos e duas tranças, com um macacão verde cheio de pedras nos bolsos.** O texto não comenta, como o humano pediu para Axel e o tio. Para mudar: a ficha dela em `tools/arte/viagem-classico-parte-1.mjs` e as imagens em que aparece.
+1. **Grauben é uma menina negra, de óculos e duas tranças, com um macacão verde cheio de pedras nos bolsos.** O texto não comenta, como o humano pediu para Axel e o tio. Para mudar: a ficha dela em `tools/arte/viagem-classico-parte-1.mjs` e as duas gravuras em que aparece (págs. 9 e 10).
+2. **Cada capítulo tem de uma a quatro gravuras, com botões de momento** embaixo da cena e palavras tocáveis no texto; a narração também as troca. Não é atividade: só passa de um momento da história a outro. Para tirar, basta apagar `extraAbaixo` da página.
+3. **O capítulo 1 abre pela viagem de pijama**, antes de apresentar a família (na escaleta, é o segundo acontecimento). É uma lembrança; nenhum fato muda.
+4. **No fim do 13, Axel empurra o pão para perto do tio**, como no café do capítulo 1: a lanterna "esquecida" e o pão rimam. O gesto é nosso.
+5. **O termômetro espera a noite porque veio quente do bolso de Axel**, e não porque está escuro: com a lanterna acesa, a criança perguntaria por que não ler.
+6. **O tio promete "Não como e não durmo até ler isto!"**, no lugar de "Não como nem durmo enquanto não ler isto!": o pai tropeçava na voz alta.
+7. **A professora diz quem proibia os livros**: "quem mandava naquele tempo tinha medo de ideias novas". O leitor de fora perguntou.
+8. **Por que o meio-dia**: "A sombra muda o dia inteiro. Só ao meio-dia ela é a mais curtinha de todas."
+9. **O polegar é visto pelos olhos de Axel** (8 e 13): em duas tentativas, o modelo de imagem fez sinal de "legal". Agora é uma camada que sobe por cima da cena e cobre mesmo o barco e o céu.
+10. **O coordenador fez a direção de arte**, em vez de um agente, porque já tinha o texto e as provas na cabeça.
+11. **Tolerado**, para não gastar com pouco: umas 15 crianças à mesa, e não 19; o pão pinga no papel em vez de estar dentro do tinteiro; o bico da bancada do laboratório 3 fica no meio da cratera.
+
+**Espera o humano**: o cabelo de Axel é feito de bolinhas de massa, como nas provas que ele escolheu. O agente de proteção avisou que, de costas, isso lembra uma caricatura antiga do cabelo crespo. Tiramos a única cena de costas. Trocar por cachos em rolinhos no livro todo pede refazer umas 25 imagens (~US$ 0,70).
+
+**O roteiro da leitura** está na página de anotações: parar no fim do 7 e recomeçar no 8; guardar o palpite do 6; ver se a criança reconta a prova do 11 e a sombra do 12.
+
+## 8. Lições
+- **Escritora e poeta em conversas únicas** deram uma voz só. Os críticos quase não acharam nada; quem achou foi o leitor sem contexto (9 trechos).
+- **Letra e desenho por cima da arte, em SVG**, resolvem o que o modelo erra e podem se mexer: a folha vira, o dedo desce pela sombra.
+- **Peça o ponto de vista, não o gesto**: "polegar na frente do céu" sempre vira "legal"; "pelos olhos dele" acerta.
+- **Uma imagem dentro dela mesma** (quatro cópias, cada uma com metade do tamanho) faz a boca do poço encolher sem emenda.
