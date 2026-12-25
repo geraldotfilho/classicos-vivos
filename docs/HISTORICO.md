@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: provas de estilo e o plano da noite autônoma
+- Nove provas no Nano Banana 3, as mesmas três cenas em xilogravura, giz e massinha, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/` (só referência, fora do livro). O humano autorizou na sessão, mesmo com o teto de dezembro passado, e vai escolher.
+- Decisão dele: Axel e o tio são pardos na ilustração.
+- [Caderno](cadernos/viagem-classico-parte-1.md) §6: o roteiro de uma sessão que trabalha sozinha à noite e entrega de manhã o rascunho ilustrado, com equipe, etapas, arte, limites e como retomar.
+- Não conferido: a noite ainda não rodou. Gasto na API: US$ 0,24 (previsto: US$ 0,17). Dezembro soma ~US$ 13,90.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: escaleta aprovada, pronta para o texto
 - O humano aprovou a escaleta da Parte 1 e as três decisões ("Sim para tudo. Aprovado."). O [plano](PLANO-VIAGEM-CLASSICO.md) foi atualizado: 31 capítulos (13 + 8 + 10), com as Partes 2 e 3 renumeradas.
 - O [caderno](cadernos/viagem-classico-parte-1.md) §3 diz como escrever: leituras, passos, a voz de Axel e os cuidados. Começa pelo capítulo 1, que ele lê antes dos outros.

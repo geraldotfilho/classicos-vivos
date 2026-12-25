@@ -282,5 +282,63 @@ Já está no [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, com os capítulos d
 
 ## 5. Decisões que valem aqui
 - Hans continua Hans (confirmado pelo humano, 2026-12-24).
-- Axel e o tio pardos na ilustração: proposta, a decidir na fase da arte.
+- **Axel e o tio são pardos** na ilustração, com o mesmo ar de família; o texto não comenta (decisão do humano, 2026-12-25).
+- Uma cor que manda em cada parte da obra: ele quer pensar. Não aplicar até ele decidir.
 - Os laboratórios são só lugar e pergunta até o texto existir.
+
+## 6. A noite autônoma: do texto ao rascunho ilustrado
+Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.
+
+### O que entrega de manhã
+1. **O livro no site**, como rascunho: capa e 13 capítulos, com texto e ilustração, testado nos dois tamanhos de tablet. Abre por `sobre.html` → Livros em produção → "Mostrar os rascunhos".
+2. **Uma página de anotações** (receita geral §7.4) com cada capítulo, a ilustração e as decisões que a noite tomou por ele.
+3. **Meia página para a leitura com o filho**: onde parar no meio (do 1 ao 7; do 8 ao 13), o que observar e o palpite do capítulo 6 para guardar.
+
+**Fica de fora**: laboratórios, narração gravada, traduções, publicação na estante, Partes 2 e 3, mudança em `assets/js/` ou em outra obra.
+
+### A equipe
+A sessão principal **coordena, decide e é a única que escreve no repositório**. Os agentes devolvem texto; nenhum usa git nem a API paga. As proibições vão na mensagem que abre cada um.
+
+| Papel | Modelo | Trabalho | Recebe |
+| :--- | :--- | :--- | :--- |
+| **Escritora** (uma só, do começo ao fim) | o mais forte | escreve e reescreve os 13 capítulos, na mesma conversa, para a voz não mudar | §1 a §3 deste caderno, receita da obra §2 a §4 e §6, Verne I a XVII |
+| **Crítico no papel do humano** | o mais forte | lê como ele leria: cobra clareza, coerência, humor de verdade e a relação dos dois | o texto e as notas dele (§1, "Suas notas") |
+| **Verne e ciência** | médio | confere fatos, continuidade e o mistério que não pode vazar | o texto, o plano §5 e §8, a pesquisa §11 |
+| **Proteção e diversidade** | médio | medo na medida, nada imitável, ninguém diminuído; no fim, olha **todas** as imagens | o texto, o plano §7 e §8, as imagens |
+| **Diretor de arte** | médio | escreve a lista de pedidos, com fichas, enquadramentos e continuidade | o texto fechado, as provas do estilo, `docs/ARTE-PELA-API.md` |
+| **Crítico de arte** (sem contexto) | médio | abre cada imagem: contagem de pessoas, roupa, pele, mãos, texto espúrio, bate com o texto? | as imagens e o texto de cada uma |
+| **Criança e pai** (sem contexto) | médio | lê o livro pronto e diz onde se perde, onde ri e onde cansa | só o texto e as imagens |
+
+### As etapas
+Texto e arte andam ao mesmo tempo. **Ao fim de cada etapa: build, `npm run conferir`, commit e entrega na `main`**, para sempre haver algo bom para ler, mesmo que a noite pare no meio.
+
+| | Etapa | Pronto quando | Enquanto isso |
+| :--- | :--- | :--- | :--- |
+| 0 | Ler tudo, montar `parte-1.html` como rascunho vazio e a entrada no `acervo.js` | o rascunho abre no navegador | — |
+| 1 | **A voz**: a escritora faz o capítulo 1 de dois jeitos; o crítico escolhe e diz por quê | um capítulo 1 que o crítico leria para o filho | fichas de personagem, uma imagem de cada, no estilo escolhido |
+| 2 | Capítulos 2 a 4 · 5 a 7 · 8 a 10 · 11 a 13: escrever, criticar (três críticos juntos), reescrever | nenhum veto e no máximo duas voltas por bloco | as cenas do bloco que já fechou |
+| 3 | Leitura da parte inteira: criança e pai, e o crítico | texto congelado | refazer só as imagens reprovadas |
+| 4 | Montagem: imagens, toques na cena, palavras-chave, capa | as 14 páginas completas | — |
+| 5 | Teste em 800 × 1280 e 1280 × 800, página por página, com capturas olhadas uma a uma | nenhum texto cortado, nenhum erro | — |
+| 6 | Página de anotações, roteiro da leitura, `HISTORICO.md`, `RETOMADA.md` e este caderno | tudo na `main` | — |
+
+### A arte
+- **Conta**: 5 fichas, capa e 13 cenas, umas 6 gravuras extras e 10 refeitas: ~35 imagens, por volta de **US$ 1,00**. As provas custaram US$ 0,027 cada, acima da tabela, porque o modelo raciocinou mais. **Teto da noite: o que o humano escrever na frase de abertura.** Some depois de cada lote e pare antes de passar.
+- **Âncora**: as provas do estilo escolhido, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/`, e a lista `tools/arte/viagem-classico-provas.mjs`.
+- **Corrigir em relação às provas**: o tio saiu mais claro que Axel (os dois são pardos, com a mesma pele); os poços parecem poços de tijolo (são buracos naturais na lava); o polegar de Axel deve cobrir o céu, e não fazer sinal de "legal"; na xilogravura, mais cor e sem moldura.
+- **O bilhete nunca é pintado pelo modelo**, que erra letras: a imagem traz o papel em branco, e as letras entram por cima, em HTML.
+- Três momentos em que a cena muda, só com o que o motor já faz: o papel visto pelo avesso (3), a sombra que anda até o poço (12) e a boca do poço que encolhe (13). Se um der trabalho, fica parado.
+- Imagem aceita entra no repositório **na hora**, em `.webp`: o cache some com a máquina. Anote aqui o número de cada lote, para poder buscar de novo.
+
+### Como ela não para no meio
+- **Nada de pergunta ao humano.** Na dúvida, escolhe o mais simples e fácil de desfazer, segue a escaleta e anota em "Decisões da noite".
+- **As paradas ✋** do §3 (capítulo 1) e da fase 3 ficam, só nesta noite, com o crítico no papel do humano. O sim de verdade é dele, de manhã.
+- **Se a cota acabar ou a máquina reiniciar**: no começo, a sessão agenda lembretes para si mesma, de hora e meia em hora e meia, até de manhã: "leia o Diário da noite e continue de onde parou". Quem acorda lê o diário e o `git log`, e não refaz o que está pronto. No fim, apaga os lembretes que sobrarem.
+- **Se algo travar**: duas tentativas; depois, segue sem aquilo e anota. Ordem do que se sacrifica: gravuras extras, animações, toques na cena. Texto bom e uma ilustração por capítulo não se sacrificam.
+- **Para tudo**, com o que estiver pronto entregue, só se faltar o teto da API, se a `main` tiver conflito que apague trabalho alheio ou se algo pedir mexer fora desta obra.
+
+### Diário da noite
+Uma linha por etapa: hora, o que ficou pronto, commit, lote de imagens, gasto somado.
+
+### Decisões da noite
+O que foi decidido sem o humano, com o motivo e como desfazer.
