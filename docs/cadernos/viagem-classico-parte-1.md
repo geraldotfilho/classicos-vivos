@@ -502,6 +502,7 @@ Estão no livro desde 2026-12-25 (`parte-1.html`, capítulos 6, 7, 11 e 12 e a p
 #### Arte e som
 - **Teatro de sombras**: depois do teste do humano no tablet ("Testei no tablet, pode fazer a arte e as vozes", 2026-12-25), ficou assim de vez. Ninguém aparece pintado: meu tio e Hans são sombras no pano, tiradas do perfil dos bonecos, com o nariz do meu tio esticado para a piada. A sombra dele mexe a boca quando fala.
 - **Pintado** (`tools/arte/viagem-laboratorio-3.mjs`, 7 imagens, todas aceitas de primeira, US$ 0,18): o pano, o chão, os perfis, a mão de Hans, que pousa cada pedrinha, e a gravura da página 14, agora dentro do abrigo. Montagem local: `tools/arte/montar-abrigo-lab3.py`. O clipe de vídeo da estimativa não foi preciso.
+- **Capítulo 11**: gravura do abrigo (`p13-abrigo`, US$ 0,02), com a mesma sombra do jogo no pano; quem vira a página reconhece o lugar.
 - **Vozes**: 46 falas (US$ 0,02), com Axel e meu tio de sempre. **Hans** ganhou voz para o "Pronto.": `pt-br-podcaster-7`, escolhida pelo Claude; o humano ainda não ouviu.
 - **Sons**: ainda três emprestados do laboratório 2; faltam o vento, o pano e o cordão (CC0, escolha dele). A sombra do bico é desenhada pela conta, e aparece mesmo no tablet mais fraco.
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/sombra/index.html?fase=marcas` (ou `palpite`, `roda`, `epoca`, `gemea`, `trocadas`, `recado`).

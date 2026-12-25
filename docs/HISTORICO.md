@@ -6,6 +6,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: gravura do abrigo no capítulo 11
+- Autorizada pelo humano. Terceiro momento da página 13 ("O abrigo"), que a leitura também aciona. O modelo pintou a cena sem a sombra do nariz; ela foi posta depois, de graça, com a mesma silhueta do laboratório 3 (`tools/arte/montar-gravura-abrigo.py`).
+- Conferido no navegador, em pé e deitado: botão, palavra tocável e recomeçar. Não conferido: tablet. Gasto na API: US$ 0,02.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3 com arte e vozes
 - O humano testou no tablet e autorizou a arte e as vozes. O teatro de sombras ficou: o pano e o chão são pintados em massinha, as sombras saem do perfil dos bonecos, a do tio fala, e a mão de Hans pousa as pedrinhas. A página 14 ganhou gravura nova, dentro do abrigo.
 - As 46 falas gravadas, com voz nova para Hans. Conferidas com o Whisper local: todas dizem o texto; duas foram regravadas.

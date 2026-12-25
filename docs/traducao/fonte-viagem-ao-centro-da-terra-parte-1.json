@@ -427,7 +427,7 @@
       ]
     },
     {
-      "texto": "Axel encosta o dedo numa pedra enorme em que estão riscados o nome Arne Saknussemm e uma montanha de bico fino, e o tio de Axel vem correndo; depois, o papel ao lado da pedra, com a mesma montanha nos dois",
+      "texto": "Axel encosta o dedo numa pedra enorme em que estão riscados o nome Arne Saknussemm e uma montanha de bico fino, e o tio de Axel vem correndo; depois, o papel ao lado da pedra, com a mesma montanha nos dois; por fim, de noite, os três sentados no abrigo de pedras, com a lanterna acesa, e a sombra do narigão do tio enorme no pano",
       "onde": [
         "página 13: descrição da ilustração (leitor de tela)"
       ]
@@ -587,6 +587,12 @@
     },
     {
       "texto": "A mesma montanha, bico com bico",
+      "onde": [
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "Grande como uma montanha",
       "onde": [
         "selo da cena (calculado pelo estado)"
       ]
