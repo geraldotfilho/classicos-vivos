@@ -81,7 +81,7 @@ O trio é o jeito de fazer ciência, em três pessoas: **Lidenbrock é o palpite
 - **Três por parte, nove na obra**, nos lugares do [plano](../PLANO-VIAGEM-CLASSICO.md) §4. É a previsão: a escaleta e o texto podem mudar.
 
 ### Quando e quem desenha (decisão do humano, 2026-12-24)
-**Os laboratórios do plano são marcadores de lugar.** Valem a posição e a pergunta que a história deixa; a brincadeira se decide quando o texto daquele trecho existir, para casar bem com ele. Até lá, ninguém desenha nem programa.
+**Cada laboratório nasce em conceito junto com a escaleta, e o livro já traz a página dele** (decisão do humano, 2026-12-25; antes, eram só marcadores de lugar): lugar, pergunta, o que a criança faz numa frase, o que o texto planta antes e usa depois. Modelo: [caderno da Parte 1](../cadernos/viagem-classico-parte-1.md) §7. O jogo em si se desenha e programa quando o texto daquele trecho existir.
 
 Aí, **um laboratório por vez**, uma equipe de agentes trabalha só nele:
 

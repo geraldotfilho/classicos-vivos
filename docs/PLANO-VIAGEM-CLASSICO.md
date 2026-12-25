@@ -74,7 +74,7 @@ Um mundo onde os olhos se enganam. Agora é Axel quem tem pressa, e a pressa os 
 | 31 | O segredo da bússola | Em casa, uma pulga atrás da orelha: por que a bússola dizia norte? Axel estranha a agulha. Grauben põe a dela ao lado: as pontas vermelhas apontam para lados contrários! No caderno está a resposta: a bola de fogo virou a agulha. "Então nunca voltamos. Atravessamos o mar! E Saknussemm também!" A página dobrada fica fechada. | XLV |
 
 ## 4. Onde a história deixa uma pergunta no ar
-São os **lugares** previstos para os laboratórios. O desenho de cada um espera o texto (receita da obra §5).
+São os **lugares** dos laboratórios. Os da Parte 1 já têm conceito ([caderno](cadernos/viagem-classico-parte-1.md) §7); o jogo de cada um espera o texto (receita da obra §5).
 
 | Parte 1 | Parte 2 | Parte 3 |
 | :--- | :--- | :--- |

@@ -128,14 +128,14 @@ Lê-se da última letra para a primeira: **SIGA A SOMBRA ATÉ O CENTRO DA TERRA.
 - **Assombro**: ninguém nunca viu o miolo da Terra. **Risada**: o miolo da maçã.
 - **Ciência**: duas pessoas espertas, com boas pistas, podem discordar.
 - **Planta**: o placar da dúvida, que segue pela obra toda.
-- **Última imagem**: a lista empatada, com um lugar vazio para mais um palpite.
+- **Última imagem**: a lista empatada, com um lugar vazio para mais um palpite. Na porta, uma caixa fechada e um recado: "Adivinhem o que tem dentro. Sem abrir! Grauben."
 
 🔬 **Laboratório 2**: "Como saber o que tem dentro sem abrir?"
 
 ### 7. Vou medir
 **Axel quer** não ir. E quer saber. As duas coisas ao mesmo tempo.
 1. Grauben, a vizinha e amiga que entende de pedras, acha sopa, areia e uma maçã roída na mesa. "Que bagunça é essa?" "É a Terra." "E aonde vocês vão?" Axel aponta para baixo. "Ao porão?" "Mais embaixo."
-2. Ela olha a lista. "Está empatada porque vocês só chutaram. Meçam!" E põe um termômetro na mão de Axel.
+2. Ela olha a lista. "Está empatada porque vocês só chutaram. Meçam!" E abre a caixa: dentro há um termômetro, para Axel.
 3. O tio, desta vez, não manda. Pergunta: "Você quer ir? Pode dizer não."
 4. Axel pensa. Tem medo de altura, de escuro e de virar sopa. Mas olha o tinteiro, com o pão dentro. Se o tio for sozinho, quem vai lembrar ele de comer? E ele, Axel, também quer saber quem tem razão.
 5. "Vou, mas para medir. E, no primeiro bom motivo, a gente volta." Grauben lhe dá um caderno, com uma página dobrada.
@@ -246,7 +246,7 @@ Já está no [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, com os capítulos d
 1. Escreva o **capítulo 1** e mostre ao humano ✋, numa página de anotações (receita geral §7.4). É ele que fixa a voz de Axel. Só depois do sim, os outros doze.
 2. Escreva do 2 ao 13 em ordem, relendo sempre o fim do anterior.
 3. Um crítico sem contexto lê a parte inteira, como criança de 6 anos e como pai. Equipe só se o humano pedir ([método](../RECEITA-COORDENADOR-CLAUDE.md)).
-4. Monte `viagem-ao-centro-da-terra/parte-1.html` como **rascunho**, só com conteúdo, a partir de uma parte publicada de *Robin Hood*; mude a entrada em `assets/js/acervo.js` (situação `rascunho`; o título de lá, *A Descida ao Vulcão*, é antigo: use *O papel que caiu do livro*). Laboratório entra só como lugar marcado no caderno, não no livro.
+4. Monte `viagem-ao-centro-da-terra/parte-1.html` como **rascunho**, só com conteúdo, a partir de uma parte publicada de *Robin Hood*; mude a entrada em `assets/js/acervo.js` (situação `rascunho`; o título de lá, *A Descida ao Vulcão*, é antigo: use *O papel que caiu do livro*). Os três laboratórios entram como páginas de espera (§7).
 5. Build, teste em retrato e paisagem, entrega e **parada 🛑** para ele ler.
 
 **A voz de Axel**
@@ -284,7 +284,32 @@ Já está no [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, com os capítulos d
 - Hans continua Hans (confirmado pelo humano, 2026-12-24).
 - **Axel e o tio são pardos** na ilustração, com o mesmo ar de família; o texto não comenta (decisão do humano, 2026-12-25).
 - Uma cor que manda em cada parte da obra: ele quer pensar. Não aplicar até ele decidir.
-- Os laboratórios são só lugar e pergunta até o texto existir.
+- Os laboratórios têm lugar e conceito desde já (§7); o jogo se desenha depois, um por vez, com aprovação do humano (decisão dele, 2026-12-25).
+
+## 7. Os laboratórios: conceito e lugar
+Pedido do humano (2026-12-25): o livro já nasce com os espaços, pensados em conceito, para os jogos ficarem dentro da história. Aqui está **a ideia**; regras, degraus e programação vêm depois ([receita da obra](../receitas/VIAGEM-CLASSICO.md) §5).
+
+**A regra da costura**
+- O capítulo de antes põe os objetos em cena e termina na pergunta. O de depois começa usando a resposta, numa frase.
+- **Prova**: tire a página do laboratório e leia os dois capítulos seguidos. Tem de fazer sentido, sem "você descobriu". Quem jogou sente que ajudou; quem pulou não perde nada.
+- O que a criança acha vai para o **caderno de Axel** (antes do 7, para a lista dele).
+
+| | 1. A mesa das areias | 2. A caixa que não abre | 3. O relógio de sombra |
+| :--- | :--- | :--- | :--- |
+| **Lugar** | entre o 2 e o 3 | entre o 6 e o 7 | entre o 11 e o 12 |
+| **Pergunta** | Com qual areia este grão se parece? | Como saber o que tem dentro sem abrir? | Quando a sombra fica mais curtinha? |
+| **O que a criança faz** | passa a lupa e o ímã por potinhos de areia e compara com o grão do papel | sacode, pesa, escuta e encosta a mão na caixa de Grauben, e dá um palpite | arrasta o sol pelo céu e vê a sombra de um bico esticar e encolher |
+| **O que descobre** | a areia do vulcão é escura, e parte dela pula no ímã | dá para conhecer por dentro juntando pistas | a sombra é mais curta quando o sol está no ponto mais alto |
+| **Antes, o texto planta** | no 2: a lupa, o ímã e os potes de areia com nome, na estante | no fim do 6: a caixa na porta, com o recado | no 11: Axel lembra que a sombra do bico muda de tamanho o dia todo |
+| **Depois, o texto usa** | no 3: "O grão era igual à areia de vulcão." | no 7: a caixa se abre, e é um termômetro | no 12: "Ao meio-dia a sombra é mais curta: é essa que conta." |
+| **Serve à obra** | o ímã prepara o segredo da bússola, no último capítulo | é o jeito de estudar a Terra: ninguém a abre | a criança entende a pista do bilhete antes de Axel gritar |
+| **Não pode** | dizer que toda areia preta é de vulcão | mostrar o que há na caixa, nem falar do calor da Terra | mostrar qual é o poço |
+
+**A página de espera, no rascunho**
+- Uma página comum do motor, logo depois do capítulo: `capitulo: '🔬 Laboratório 1 • A mesa das areias'`. Não conta na numeração dos capítulos e não pede mudança em `assets/js/`.
+- **Imagem**: a bancada em massinha, com os objetos à mão e sem personagens, enquadrada de cima ou de frente e com espaço livre, para servir de cenário ao jogo.
+- **Texto**: de 40 a 60 palavras. Axel chama ("Segura a lupa para mim?") e faz a pergunta.
+- **Enquanto o jogo não existe**, a página propõe algo de verdade, com o adulto: 1, lembrar as areias em que já pisou; 2, pôr um objeto numa caixa e adivinhar só sacudindo; 3, fazer a sombra de um lápis crescer e encolher com uma lanterna. Nada de "em construção".
 
 ## 6. A noite autônoma: do texto ao rascunho ilustrado
 Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e entrega, de manhã, um rascunho completo para ele testar com o filho. Esta seção é o roteiro dela.
@@ -292,18 +317,18 @@ Pedido do humano (2026-12-25): uma sessão trabalha sozinha durante a noite e en
 ### O que entrega de manhã
 O humano aprovou o teto de **US$ 2** e que os **laboratórios fiquem para depois** (2026-12-25).
 
-1. **O livro no site**, como rascunho: capa e 13 capítulos, com texto e ilustração, testado nos dois tamanhos de tablet. Abre por `sobre.html` → Livros em produção → "Mostrar os rascunhos".
+1. **O livro no site**, como rascunho: capa, 13 capítulos e **três páginas de laboratório** (§7), com texto e ilustração, testado nos dois tamanhos de tablet. Abre por `sobre.html` → Livros em produção → "Mostrar os rascunhos".
 2. **Uma página de anotações** (receita geral §7.4) com cada capítulo, a ilustração e as decisões que a noite tomou por ele.
 3. **Meia página para a leitura com o filho**: onde parar no meio (do 1 ao 7; do 8 ao 13), o que observar e o palpite do capítulo 6 para guardar.
 
-**Fica de fora**: laboratórios, narração gravada, traduções, publicação na estante, Partes 2 e 3, mudança em `assets/js/` ou em outra obra.
+**Fica de fora**: os jogos dos laboratórios (as páginas deles entram, §7), narração gravada, traduções, publicação na estante, Partes 2 e 3, mudança em `assets/js/` ou em outra obra.
 
 ### A equipe
 A sessão principal **coordena, decide e é a única que escreve no repositório**. Os agentes devolvem texto; nenhum usa git nem a API paga. As proibições vão na mensagem que abre cada um.
 
 | Papel | Modelo | Trabalho | Recebe |
 | :--- | :--- | :--- | :--- |
-| **Escritora** (uma só, do começo ao fim) | o mais forte | escreve e reescreve os 13 capítulos, na mesma conversa, para a voz não mudar | §1 a §3 deste caderno, receita da obra §2 a §4 e §6, Verne I a XVII |
+| **Escritora** (uma só, do começo ao fim) | o mais forte | escreve e reescreve os 13 capítulos, na mesma conversa, para a voz não mudar | §1 a §3 e §7 deste caderno, receita da obra §2 a §4 e §6, Verne I a XVII |
 | **Poeta** | o mais forte | dá a beleza literária: ritmo na voz alta, imagem viva, a palavra certa, o silêncio certo. Devolve o capítulo lapidado, sem mudar fatos nem engrossar o texto: beleza com palavras simples, para 6 anos | o bloco escrito, os capítulos já fechados, a receita da obra §2 e §6, `docs/arquitetura/PEDAGOGIA-E-ARTE.md` §3.5 |
 | **Verne e ciência** | médio | confere fatos, continuidade e o mistério que não pode vazar | o texto, o plano §5 e §8, a pesquisa §11 |
 | **Proteção e diversidade** | médio | medo na medida, nada imitável, ninguém diminuído; no fim, olha **todas** as imagens | o texto, o plano §7 e §8, as imagens |
@@ -320,12 +345,12 @@ Texto e arte andam ao mesmo tempo. **Ao fim de cada etapa: build, `npm run confe
 | 1 | **A voz**: a escritora faz o capítulo 1 de dois jeitos; o poeta escolhe, diz por quê e lapida | um capítulo 1 que dá gosto de ler em voz alta | fichas de personagem, uma imagem de cada, em massinha |
 | 2 | Capítulos 2 a 4 · 5 a 7 · 8 a 10 · 11 a 13: a escritora escreve · Verne e ciência, e proteção, criticam juntos · ela corrige · **o poeta lapida por último** · o coordenador confere que nenhum fato mudou e que as seis notas do humano (§1) foram atendidas | nenhum veto e no máximo duas voltas por bloco | as cenas do bloco que já fechou |
 | 3 | Leitura da parte inteira: criança e pai; a escritora conserta o que não se entendeu, o poeta dá a última demão | texto congelado | refazer só as imagens reprovadas |
-| 4 | Montagem: imagens, toques na cena, palavras-chave, capa | as 14 páginas completas | — |
+| 4 | Montagem: imagens, toques na cena, palavras-chave, capa | as 17 páginas completas | — |
 | 5 | Teste em 800 × 1280 e 1280 × 800, página por página, com capturas olhadas uma a uma | nenhum texto cortado, nenhum erro | — |
 | 6 | Página de anotações, roteiro da leitura, `HISTORICO.md`, `RETOMADA.md` e este caderno | tudo na `main` | — |
 
 ### A arte
-- **Conta**: 5 fichas, capa e 13 cenas, umas 6 gravuras extras e 10 refeitas: ~35 imagens, por volta de **US$ 1,00**. As provas custaram US$ 0,027 cada, acima da tabela, porque o modelo raciocinou mais. **Teto da noite: o que o humano escrever na frase de abertura.** Some depois de cada lote e pare antes de passar.
+- **Conta**: 5 fichas, capa e 13 cenas, 3 bancadas de laboratório, umas 6 gravuras extras e 10 refeitas: ~38 imagens, por volta de **US$ 1,05**. As provas custaram US$ 0,027 cada, acima da tabela, porque o modelo raciocinou mais. **Teto da noite: o que o humano escrever na frase de abertura.** Some depois de cada lote e pare antes de passar.
 - **Estilo: massinha** (decisão do humano, 2026-12-25; [receita da obra](../receitas/VIAGEM-CLASSICO.md) §1). **Âncora**: as três `massinha-*.webp` de `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/`, como referência em todo pedido, e o texto do estilo e das fichas em `tools/arte/viagem-classico-provas.mjs`.
 - **Corrigir em relação às provas**: o tio saiu mais claro que Axel (os dois são pardos, com a mesma pele); os poços parecem poços de tijolo (são buracos naturais na lava); o polegar de Axel deve cobrir o céu, e não fazer sinal de "legal"; a pele e o pão têm de parecer massinha, com marca de dedo, e não pele e pão de verdade.
 - **O bilhete nunca é pintado pelo modelo**, que erra letras: a imagem traz o papel em branco, e as letras entram por cima, em HTML.
