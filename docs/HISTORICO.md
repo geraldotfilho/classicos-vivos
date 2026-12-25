@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, pausa no fim de cada viagem
+- Pedido do humano: ao terminar, a viagem não volta sozinha para a mesa; espera a criança repetir o experimento ou olhar o resultado. Agora ela mexe nos grãos, usa a lanterna e o ímã, e escolhe "De novo" ou "Guardar".
+- Corrigido: desligar a voz durante a fala final podia travar a viagem. As falas não mudaram.
+- Conferido no navegador, em pé e deitado, com uma viagem repetida; falta o tablet. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2, a caixa que não abre, no rascunho
 - O humano disse sim às quatro decisões da ficha e pediu a equipe na revisão, uma experiência distinta do laboratório 1, educativa e divertida. Designer, ensino, ciências e um crítico de contexto limpo lapidaram a ficha; os três primeiros propuseram, separados, a **caixa gêmea**. O que mudou: [caderno](cadernos/viagem-classico-parte-1.md) §7.
 - O jogo está em `?page=8` do rascunho: balançar duas caixas ligadas, comparar o papel que anota as batidas, puxar o cordão; a de Grauben não abre. Código em `tools/laboratorios/caixa/`; a física própria (`fisica.js`) dispensa o Rapier, e o jogo baixa bem menos que o primeiro.

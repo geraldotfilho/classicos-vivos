@@ -330,6 +330,7 @@ Pedidos do humano: abrir dentro da moldura do livro; areias que **não** se dist
 
 - **Exageros assumidos** (parecer de geologia, 2026-12-25): as marcas de batida estão ~10 vezes maiores; mica, espinhos e olivina são mais fartos que numa amostra comum; a parte que o ímã puxa é decisão de jogo. Duna de deserto também é redonda e fosca: por isso o pote é o da **duna da beira da praia**.
 - **Ficou de fora**: a gota de vinagre na concha (borbulha), boa ideia para depois; em casa, só com adulto.
+- **Cada viagem termina em pausa** (decisão do humano, 2026-12-25): nada volta sozinho para a mesa. A criança analisa com lanterna, ímã e dedo, e escolhe "De novo" ou "Guardar".
 - **Fala de ciência com fonte**: [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11. O jogo nunca diz que toda areia preta é de vulcão: a do rio também é escura, e a comparação é com *aquele* pote.
 - **Simplificado**: os grãos são gigantes e poucos; milhares de anos cabem em dez arrastos; o ímã puxa mais longe do que na vida real.
 - **Erro vira pista**: a etiqueta errada volta com a lembrança do lugar ("Na praia tinha pedacinho de concha. Tem algum aqui?"). "Axel, faz você!" resolve qualquer passo.
