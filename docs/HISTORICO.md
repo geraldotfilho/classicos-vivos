@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: amostras de voz de Axel e do tio
+- Pedido do humano: narrar pela API, começando pelos laboratórios, e ouvir amostras antes. Cinco vozes para Axel, que também narra o livro, e cinco para o tio, com falas do jogo e do livro, no artefato privado "Vozes de Axel e do tio". A escolha é dele.
+- Issues #129 a #136 fechadas, com o sim dele.
+- Não conferido: a naturalidade, que só o ouvido dele julga. Nada mudou no site. Gasto na API: US$ 0,02.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a viagem do rio corrigida
 - O humano jogou no tablet: "ficou ótimo", mas no rio o fundo sumia e a lupa parava de reagir. O primeiro arrasto gerava um número inválido na correnteza; no computador de teste a tela saía normal, e na placa de vídeo do tablet, preta.
 - Corrigido. `partida.cjs` agora procura números inválidos no desenho depois de cada gesto, nas cinco viagens; reprovou a versão com defeito e aprovou a corrigida, em pé e deitado.

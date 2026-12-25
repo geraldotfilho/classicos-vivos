@@ -448,9 +448,10 @@ O humano abre outra sessão para planejar os laboratórios, enquanto esta segue 
 
 | | Sessão do texto | Sessão dos laboratórios |
 | :--- | :--- | :--- |
-| **Cuida de** | capítulos e gravuras em `viagem-ao-centro-da-terra/parte-1.html`; §1 a §6, §8 e §9 deste caderno; Issues #129 a #136 | §7 deste caderno e a ficha de cada jogo; as três páginas 🔬 (`?page=3`, `8` e `14`) |
+| **Cuida de** | a narração gravada, inclusive a dos jogos (pedido do humano, 2026-12-25); capítulos e gravuras em `viagem-ao-centro-da-terra/parte-1.html`; §1 a §6, §8 e §9 deste caderno| §7 deste caderno e a ficha de cada jogo; as três páginas 🔬 (`?page=3`, `8` e `14`) |
 | **Pede antes de mexer** | nas páginas 🔬 e no que o texto planta para elas | no texto dos capítulos e em `assets/js/` (a receita da obra §5 pede o sim do humano) |
 
 - **O que o texto planta para os jogos e não pode sumir**: lupa, ímã e cinco potes (2); o grão igual ao do vulcão (3); a caixa de fita verde e o recado (6 e 7); a sombra que muda o dia todo (11) e a mais curta, ao meio-dia (12).
 - **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
 - **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.
+- **Fala de jogo pronta**: a sessão do texto grava as falas de `tools/laboratorios/<jogo>/dados.js`. Mudou uma fala depois da gravação? Avise aqui, para regravar só ela.
