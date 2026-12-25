@@ -1,0 +1,28 @@
+<canvas id="cx" width="1040" height="620" role="img" aria-label="Uma caixa fechada que se inclina. As batidas do que está dentro viram desenhos na tampa."></canvas>
+<label for="inc" style="display:block;font-weight:600;margin-top:10px">Incline a caixa para lá e para cá. O que tem dentro?</label>
+<input type="range" id="inc" min="-32" max="32" value="0" step="0.5">
+<div class="esc"><button type="button" id="cx-abre">Abrir para conferir</button><button type="button" id="cx-outra">Outra caixa</button></div>
+<p id="cx-diz" role="status" style="min-height:1.6em"></p>
+<script>{
+// Amostra da ideia, não é o jogo: um objeto de verdade solto numa caixa fechada. atrito: quanto precisa inclinar para sair; largura: meio comprimento
+const O=[{n:'uma bola de metal',rola:1,at:.01,l:34,som:'agudo'},{n:'um livrinho',at:.3,l:78,som:'cheio'},{n:'uma almofada',at:.5,l:112,som:'fofo'},{n:'uma chave',at:.2,l:50,som:'agudo'},{n:'nada! A caixa estava vazia',nada:1,at:9,l:1}];
+const c=document.getElementById('cx'),g=c.getContext('2d'),r=document.getElementById('inc'),d=document.getElementById('cx-diz'),ab=document.getElementById('cx-abre'),W=1040,H=620,L=330,A=150;
+let k=0,x=0,v=0,rot=0,ang=0,aberta=0,abre=false,ond=[],de=null,t0=0;
+const forma=(o,cx,cy,q,f)=>{g.save();g.translate(cx,cy);g.globalAlpha=1-f;g.lineWidth=9*(1-f)+2;g.strokeStyle='#fff6d8';for(let j=0;j<3;j++){const R=(26+j*26)*(.4+f)*(.6+q);g.beginPath();for(let a=0;a<=60;a++){const w=a/60*6.2832,p=o==='agudo'?1+.24*Math.sign(Math.sin(w*9)):o==='fofo'?1+.13*Math.abs(Math.sin(w*3)):1;g[a?'lineTo':'moveTo'](Math.cos(w)*R*p,Math.sin(w)*R*p*.8)}g.stroke()}g.restore()};
+const quadro=t=>{const dt=Math.min(.03,(t-t0)/1000||0);t0=t;const o=O[k];ang+=(r.value*Math.PI/180-ang)*Math.min(1,dt*9);
+ if(!o.nada){const s=Math.sin(ang),G=1500,at=o.at*Math.cos(ang);if(Math.abs(v)<4&&Math.abs(s)<at)v=0;else{v+=G*s*(o.rola?.71:1)*dt;const f=at*G*dt;v=Math.abs(v)>f?v-Math.sign(v)*f:0}
+  x+=v*dt;rot+=v*dt/34;const m=L-22-o.l;if(Math.abs(x)>m){const q=Math.min(1,Math.abs(v)/700);x=Math.sign(x)*m;if(q>.06)ond.push({x:Math.sign(x)*(L-60),q,t:0,s:o.som});v*=o.som==='fofo'?0:-.22;if(Math.abs(v)<30)v=0}}
+ aberta+=((abre?1:0)-aberta)*Math.min(1,dt*7);
+ g.clearRect(0,0,W,H);g.fillStyle='#2f6d78';g.fillRect(0,0,W,H);g.fillStyle='#8c5630';g.fillRect(0,470,W,150);g.fillStyle='#7a4826';g.fillRect(0,470,W,12);g.fillStyle='#0003';g.beginPath();g.ellipse(W/2,500,L*1.06,30,0,0,7);g.fill();
+ g.save();g.translate(W/2,330-Math.abs(Math.sin(ang))*70);g.rotate(ang);
+ g.fillStyle='#6d4222';g.beginPath();g.roundRect(-L,-A,2*L,2*A,18);g.fill();
+ if(!o.nada){g.save();g.translate(x,A-14);if(o.som==='fofo'){g.fillStyle='#d9617a';g.beginPath();g.roundRect(-112,-96,224,96,44);g.fill()}else if(o.rola){g.translate(0,-34);g.rotate(rot);g.fillStyle='#c3cad0';g.beginPath();g.arc(0,0,34,0,7);g.fill();g.fillStyle='#8d979f';g.beginPath();g.arc(12,-12,8,0,7);g.fill()}else if(o.som==='cheio'){g.fillStyle='#a63d33';g.beginPath();g.roundRect(-78,-40,156,40,7);g.fill();g.fillStyle='#f3e6c6';g.fillRect(-70,-31,150,22)}else{g.strokeStyle='#d9a93a';g.lineWidth=13;g.beginPath();g.arc(-28,-24,17,0,7);g.moveTo(-10,-14);g.lineTo(48,-14);g.moveTo(34,-14);g.lineTo(34,-32);g.stroke()}g.restore()}
+ g.globalAlpha=1-aberta*.93;g.fillStyle='#c08a55';g.beginPath();g.roundRect(-L,-A,2*L,2*A,18);g.fill();g.fillStyle='#a87443';g.fillRect(-L,-A+46,2*L,7);g.fillStyle='#b8402f';g.fillRect(-24,-A,48,2*A);g.globalAlpha=1;
+ g.fillStyle='#d4553f';for(const s of[-1,1]){g.beginPath();g.ellipse(s*46,-A-14,46,22,s*.35,0,7);g.fill()}g.fillStyle='#8f2b1e';g.beginPath();g.arc(0,-A-10,17,0,7);g.fill();
+ ond=ond.filter(q=>(q.t+=dt*1.5)<1);for(const q of ond)forma(q.s,q.x,40,q.q,q.t);
+ g.restore();requestAnimationFrame(quadro)};
+const outra=()=>{k=(k+1+Math.floor(Math.random()*(O.length-1)))%O.length;x=0;v=0;abre=false;ab.textContent='Abrir para conferir';d.textContent=''};
+ab.onclick=()=>{abre=!abre;ab.textContent=abre?'Fechar':'Abrir para conferir';d.textContent=abre?'Era '+O[k].n+'.':''};document.getElementById('cx-outra').onclick=outra;
+c.addEventListener('pointerdown',e=>{c.setPointerCapture(e.pointerId);de=[e.clientX,+r.value]});c.addEventListener('pointermove',e=>{if(de)r.value=de[1]+(e.clientX-de[0])*.22});c.addEventListener('pointerup',()=>de=null);c.addEventListener('pointercancel',()=>de=null);
+requestAnimationFrame(quadro);
+}</script>

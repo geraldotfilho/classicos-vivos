@@ -3,7 +3,7 @@
 // buscar a versão nova. Quem lê o livro não precisa de build: o resultado fica versionado. Uso: npm run build:laboratorios
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 
 for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`tools/laboratorios/${n}/jogo.js`))) {
@@ -14,7 +14,10 @@ for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`too
     rmSync(para, { recursive: true, force: true }); mkdirSync(para, { recursive: true });
     const nJs = `jogo-${h(js)}.js`, nCss = `jogo-${h(css)}.css`;
     writeFileSync(`${para}/${nJs}`, js); writeFileSync(`${para}/${nCss}`, css);
-    writeFileSync(`${para}/index.html`, readFileSync(`${de}/index.html`, 'utf8').replace('__JS__', nJs).replace('__CSS__', nCss));
     for (const p of ['img', 'som', 'pintura']) if (existsSync(`${de}/${p}`)) cpSync(`${de}/${p}`, `${para}/${p}`, { recursive: true });
+    // O que precisa chegar antes da primeira tela (abertura.json: lista de arquivos), com o tamanho, para a barra de progresso
+    const abertura = existsSync(`${de}/abertura.json`) ? JSON.parse(readFileSync(`${de}/abertura.json`, 'utf8')) : [];
+    const arquivos = [nJs, ...abertura].map(f => [`./${f}`, statSync(`${para}/${f}`).size]);
+    writeFileSync(`${para}/index.html`, readFileSync(`${de}/index.html`, 'utf8').replaceAll('__JS__', nJs).replace('__CSS__', nCss).replace('__ARQUIVOS__', JSON.stringify(arquivos)));
     console.log(`${para}: ${(js.length / 1e6).toFixed(2)} MB de código, ${(gzipSync(js).length / 1e6).toFixed(2)} MB na rede`);
 }
