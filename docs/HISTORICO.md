@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: escaleta aprovada, pronta para o texto
+- O humano aprovou a escaleta da Parte 1 e as três decisões ("Sim para tudo. Aprovado."). O [plano](PLANO-VIAGEM-CLASSICO.md) foi atualizado: 31 capítulos (13 + 8 + 10), com as Partes 2 e 3 renumeradas.
+- O [caderno](cadernos/viagem-classico-parte-1.md) §3 diz como escrever: leituras, passos, a voz de Axel e os cuidados. Começa pelo capítulo 1, que ele lê antes dos outros.
+- Estilo de arte: três propostas numa página de anotações, com esboços em código. Espera a escolha dele.
+- Não conferido: nenhuma arte de verdade foi gerada. Nada mudou no site. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: escaleta da Parte 1, versão 2
 - O humano deixou seis notas na página de anotações. Resposta a cada uma, e a escaleta reescrita, no [caderno](cadernos/viagem-classico-parte-1.md) §1: a fome sem contradição, a relação de Axel e do tio, a discussão do calor em três capítulos, um capítulo para o nome na pedra e outro humor na torre.
 - De 8 para **13 capítulos** (proposta; espera o sim dele). O gerador da página aceita versões: as notas de cada uma ficam guardadas em separado.

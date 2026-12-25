@@ -1,19 +1,21 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 1: O papel que caiu do livro
 
-Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13 (proposta; eram 8)
+Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
-| **1a Escaleta** | 🟡 **versão 2 (§1), com as notas do humano; espera o sim dele ✋** | 2026-12-25 | US$ 0,00 |
-| 1b Texto em rascunho | ⬜ (só depois do sim à escaleta) | | |
+| 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
+| **1b Texto em rascunho** | ⬜ **próximo passo, em sessão nova (§3)** | | |
 | 2 Laboratórios e visual | ⬜ (espera o texto) | | |
 | 3 Revisão humana 🛑 | ⬜ | | |
 
-## 1. Escaleta (versão 2)
-É só o que acontece; o texto do livro vem depois. O humano anota no artefato **"Escaleta da Parte 1"** (receita geral §7.4); quem retomar lê as notas de lá antes de mexer aqui.
+## 1. Escaleta (aprovada em 2026-12-25)
+É só o que acontece; o texto do livro vem depois. Mudança de enredo agora precisa de um sim do humano.
 
 ### Suas notas e o que mudou
+As notas do humano à versão 1, de 8 capítulos, e a resposta de cada uma. Quem escreve o texto lê: elas dizem o que ele quer ver.
+
 1. **"Essa história da fome está estranha e incoerente."** Você tem razão. Axel não come mais escondido. Agora os dois ficam sem comer pelo mesmo motivo: o tio jurou que não come nem dorme enquanto não ler o papel, e trancou a porta sem perceber. Axel conta porque só assim o tio para (capítulo 4).
 2. **"Isso realmente vai funcionar contra a luz? É invenção ou está no original?"** Funciona, com um detalhe: as palavras aparecem na ordem certa, mas com as letras viradas, como no espelho. Dá para ver no botão "Ver pelo avesso". **A ideia é de Verne**: Axel se abana com a folha e vê, pelo avesso, duas palavras em latim. **A frase em português é nossa**, e fomos nós que pusemos uma palavra ou duas em cada linha, para elas aparecerem inteiras.
 3. **"O leitor precisa entender a relação dos dois, por que Axel não quer ir e por que já sabe que o tio vai. Não precisamos de mais capítulos?"** Precisamos. O capítulo 1 agora é só sobre os dois: o tio lê e já vai, e uma vez levou Axel de pijama. O papel cai no 2.
@@ -26,10 +28,10 @@ Axel mora com o tio, um professor de pedras que não sabe esperar: lê sobre um 
 
 Lá embaixo é quente como o meio da sopa ou fresco como a areia de baixo, na praia? Ninguém sabe. Axel vai, com medo, para medir. No vulcão há três poços, e as nuvens escondem o sol. Quando a sombra aparece, só Axel a vê. Podia se calar, como da outra vez. Ele grita.
 
-### Três decisões para você
-1. **A Parte 1 pode ter 13 capítulos, em vez de 8?** São cinco a mais: a relação dos dois, dois da discussão, o nome na pedra e a descida. *Recomendo que sim*: *Robin Hood* tem de 12 a 18 páginas por parte. As Partes 2 e 3 ficam como estão.
-2. **Axel muda de lado no 12?** No plano, ele torce contra a viagem até o fim da parte. Aqui, é ele quem avisa da sombra. *Recomendo que sim*: no 3 ele se calou; no 12, escolhe falar.
-3. **O papel cai com uma pitada de areia de vulcão?** É invenção nossa. Com ela, o primeiro laboratório é de ciência da Terra, e não um jogo de letras. *Recomendo que sim.*
+### Decisões do humano (2026-12-25)
+1. **13 capítulos**, em vez de 8. As Partes 2 e 3 ficam como estavam, com números novos.
+2. **Axel avisa da sombra** no 12: no 3 ele se calou; no 12, escolhe falar.
+3. **O papel cai com uma pitada de areia de vulcão**, que abre o primeiro laboratório.
 
 ### O papel
 Do jeito que a criança o vê, com o desenho ao lado: uma montanha de bico fino, a sombra dela, o sol e a palavra JUNHO.
@@ -224,7 +226,7 @@ Lê-se da última letra para a primeira: **SIGA A SOMBRA ATÉ O CENTRO DA TERRA.
 - **Última imagem**: deitado no fundo, Axel estica o braço, e o polegar quase cobre o céu inteiro.
 
 ## 2. O que mudou em relação ao plano
-Com o sim do humano, estas mudanças vão para o [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, e os capítulos das Partes 2 e 3 ganham números novos.
+Já está no [plano](../PLANO-VIAGEM-CLASSICO.md) §3 a §5, com os capítulos das Partes 2 e 3 renumerados.
 - **De 8 para 13 capítulos**: os novos são o 1 (os dois), o 5 e o 6 (a discussão), o 11 (o nome na pedra) e o 13 (a descida).
 - **Um motivo só para Axel contar o segredo**: o tio não come nem dorme enquanto não ler o papel. Em Verne, Axel conta por fome.
 - **A dúvida do calor tem um placar**, no caderno de Axel, e o leitor dá palpites. Ninguém diz a resposta.
@@ -237,7 +239,24 @@ Com o sim do humano, estas mudanças vão para o [plano](../PLANO-VIAGEM-CLASSIC
 - **O tio pergunta a Axel se ele quer ir**, duas vezes, e pede desculpa pela porta trancada.
 - **Nomes**: Grauben, sem trema; Sneffels, como em Verne; a cidade de Axel não tem nome.
 
-## 3. Para quem escrever o texto
+## 3. Para escrever o texto (fase 1b)
+**Leia nesta ordem**: §1 e §2 deste caderno · [receita da obra](../receitas/VIAGEM-CLASSICO.md) §2 a §4 e §6 · [plano](../PLANO-VIAGEM-CLASSICO.md) §5, §7 e §8 · [receita geral](../RECEITA-CLASSICO-VIVO.md) §6.1 · `docs/arquitetura/PEDAGOGIA-E-ARTE.md` §3.5 e §3.6. O original de Verne: `https://www.gutenberg.org/cache/epub/4791/pg4791.txt`, caps. I a XVII, pelo humor e pelos detalhes. É a primeira parte da obra: não há parte anterior a reler.
+
+**O passo a passo**
+1. Escreva o **capítulo 1** e mostre ao humano ✋, numa página de anotações (receita geral §7.4). É ele que fixa a voz de Axel. Só depois do sim, os outros doze.
+2. Escreva do 2 ao 13 em ordem, relendo sempre o fim do anterior.
+3. Um crítico sem contexto lê a parte inteira, como criança de 6 anos e como pai. Equipe só se o humano pedir ([método](../RECEITA-COORDENADOR-CLAUDE.md)).
+4. Monte `viagem-ao-centro-da-terra/parte-1.html` como **rascunho**, só com conteúdo, a partir de uma parte publicada de *Robin Hood*; mude a entrada em `assets/js/acervo.js` (situação `rascunho`; o título de lá, *A Descida ao Vulcão*, é antigo: use *O papel que caiu do livro*). Laboratório entra só como lugar marcado no caderno, não no livro.
+5. Build, teste em retrato e paisagem, entrega e **parada 🛑** para ele ler.
+
+**A voz de Axel**
+- Primeira pessoa, no passado: um rapazinho de uns 13 anos que já voltou e ri dos próprios medos. Fala com quem lê, sem voz de bebê.
+- ~200 palavras por capítulo, 3 ou 4 parágrafos curtos. Uma ideia por frase. Falas com travessão.
+- O carinho aparece no que eles fazem, nunca explicado. O narrador não tira a moral.
+- Ele conta depois da viagem, mas **não entrega nada**: nem o mar, nem o calor, nem se chegaram.
+- Cada capítulo começa com vontade e termina na última imagem da escaleta.
+
+**Cuidados**
 - **Capítulos cheios**: 4 e 8. Corte antes de apertar.
 - **A discussão (5 a 7) é conversa**: mantenha as mãos ocupadas (colher, areia, maçã), falas curtas, e ninguém ganha. O narrador não diz quem tem razão.
 - **O que a pedra prova (11)**: devagar, um passo por frase. É o pedido do humano.
