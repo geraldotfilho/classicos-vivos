@@ -155,7 +155,7 @@
        VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 1: O PAPEL QUE CAIU DO LIVRO
        Adaptação de Júlio Verne, capítulos I a XVII. Rascunho.
        Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-1.md.
-       Laboratório 1 (🔬): jogo em teste, em ./laboratorios/areias/; os outros dois são páginas de espera (caderno §7).
+       Laboratórios 1 e 2 (🔬): jogos em teste, em ./laboratorios/; o 3 é página de espera (caderno §7).
        ========================================================================= */
     /* Gravuras em momentos: a página guarda em qual momento está (VG.momento[i]); a cena sai daí (realCena),
        e o motor troca a imagem. Letras, sombra e boca do poço entram por cima, conforme data-vg. */
@@ -534,7 +534,8 @@
                 cena: {
                     real: 'p8-real.webp', emoji: '🔬',
                     alt: 'Uma caixa fechada com fita verde em cima da mesa, ao lado de uma balança de dois pratos, um copo e uma almofada',
-                    legendaReal: 'A caixa que não abre'
+                    legendaReal: 'A caixa que não abre',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="caixa"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
                 }
             },
             {
