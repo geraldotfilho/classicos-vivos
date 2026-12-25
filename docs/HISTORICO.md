@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3, o relógio de sombra, no rascunho
+- O humano aprovou a ficha inteira, com até US$ 1 de API. Quatro agentes a revisaram (ciências, ensino, jogo e um crítico sem contexto); o que mudou está no [caderno](cadernos/viagem-classico-parte-1.md) §7.
+- **O jogo** abre em `?page=14`: a criança leva a lanterna pelo cordão, marca as sombras da manhã, dá o palpite da tarde, aperta a roda até dois cruzamentos virarem um e muda o mês. Para jogar de novo: o par da tarde, as pedrinhas misturadas e o recado para outra pessoa. Código em `tools/laboratorios/sombra/`; a sombra sai da conta do sol no Sneffels (`sol.js`), testada no Node.
+- **O livro**: frases novas no fim do 6, no 7, no fim do 11 e no começo do 12, e na página do laboratório. O abrigo de Hans passou do 12 para o 11.
+- Conferido no navegador, em pé e deitado, só com toques: a história inteira com um palpite errado, os três jogos extras e tudo pela ajuda; e o jogo dentro do livro. **Não conferido**: tablet de verdade, e nenhuma criança jogou. Arte e sons são provisórios, e a voz é a do aparelho, até ele testar. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: ficha do laboratório 3, para o humano aprovar
 - Ele achou o laboratório 1 bem encaixado na história e o 2 posto à força, e pediu o 3 "ainda melhor que o primeiro". A ficha de "O relógio de sombra" está no [caderno](cadernos/viagem-classico-parte-1.md) §7 e numa página de anotações privada: a cratera em miniatura, e o cordão que mostra que só a sombra mais curta aparece uma vez no dia.
 - Propõe frases novas para os capítulos 11 e 12 e, para o laboratório 2 nascer da conversa, para o 6 e o 7. **Nenhuma entrou no livro**, e nada foi programado.

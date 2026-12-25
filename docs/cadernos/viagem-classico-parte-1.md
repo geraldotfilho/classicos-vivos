@@ -7,7 +7,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
 | 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
-| 2 Laboratórios e visual | 🟡 laboratórios 1 e 2 jogáveis no rascunho; ficha do 3 à espera do sim do humano (§7) | 2026-12-25 | ver o Diário da noite |
+| 2 Laboratórios e visual | 🟡 os três laboratórios jogáveis no rascunho; o 3 com arte provisória (§7) | 2026-12-25 | ver o Diário da noite |
 | **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
@@ -415,16 +415,12 @@ Ele pediu um jogo que fique mais desafiador e sugeriu girar uma caixa de cada ve
 - **Observar no teste**: ela entende a gêmea sem ajuda? compara os papéis? aceita terminar sem resposta? dá para jogar no mudo? entende, sem ajuda, que agora é uma caixa de cada vez? em que degrau para? inclinar ajuda ou atrapalha?
 - **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/caixa/index.html?fase=1` a `3` (história), `4` a `7` (degraus 1 a 4), `grauben`, `esconder`.
 
-### Ficha do laboratório 3: o relógio de sombra (proposta de 2026-12-25; espera o sim do humano; nada programado)
+### Ficha do laboratório 3: o relógio de sombra (aprovada em 2026-12-25; lapidada pela equipe; no rascunho para teste, com arte provisória)
 Pedido do humano: planejar "muito bem o três, para ser ainda melhor que o primeiro". Ele gostou do 1 porque se encaixa na história e tem espírito científico; achou o 2 posto à força. Aprovou em conversa a linha geral: miniatura da cratera, a sombra que só aparece uma vez, junho.
 
-#### Para você decidir
-- **1. O jogo é a cratera em miniatura, com o cordão que procura a sombra única?** Recomendo que sim: é a resposta de que Axel e meu tio precisam para descer.
-- **2. Posso mudar o fim do 11 e o começo do 12, como está na parte "Frases novas"?** Recomendo que sim. Sem isso, o laboratório fica solto, e meu tio conta a resposta sozinho.
-- **3. Posso mudar também o fim do 6 e uma frase do 7, para o laboratório 2 nascer da conversa?** Recomendo que sim. O jogo 2 não muda.
-- **4. A ideia da miniatura é de Axel?** Recomendo que sim: ele não queria descer, e é ele quem acha o jeito. Prepara o "Tio! A sombra!" do 12.
-- **5. Antes de programar, a equipe revisa a ficha (ciências, ensino, jogo e um crítico sem contexto)?** Recomendo que sim, como no 2. Usa a cota do Claude, não a API paga.
-- **6. Quando for programar, até US$ 0,70 de API para arte e vozes?** É estimativa: umas 8 a 10 pinturas (~US$ 0,20 a 0,25), um clipe de atuação (~US$ 0,35) e as vozes (~US$ 0,03). Dezembro já passou do teto de R$ 50. Pode esperar janeiro, mas a tabela prevê vozes pelo dobro do preço a partir do dia 1º.
+#### As decisões do humano (2026-12-25, na página de anotações)
+- **Sim às seis, e a todas as partes**: a cratera em miniatura com o cordão; as frases novas no 11 e no 12, e no 6 e no 7; a ideia é de Axel; a equipe revisa; gasto na API: "Até 1 dólar é justo."
+- **Ordem combinada**: jogo com arte provisória, teste dele, e só depois pintura e voz gravada.
 
 #### A ideia em três linhas
 - **A criança faz**: carrega uma lanterna em volta de uma pedrinha de bico fino e marca, com pedrinhas, por onde passa a ponta da sombra.
@@ -465,28 +461,12 @@ Pedido do humano: planejar "muito bem o três, para ser ainda melhor que o prime
 - Se o palpite da tarde cai longe, a pedrinha dela fica ali, e a sombra passa ao lado: "Foi mais para cá!" Ela pode tentar outra marca.
 - "Axel, faz você!" resolve qualquer passo. Sem pontos, relógio ou vidas.
 
-#### Frases novas: capítulo 11, o fim
-- **Hoje, termina em** "tinha acabado de achar o melhor motivo do mundo para continuar". Essas frases ficam, e o texto continua assim:
-- Só que ainda eram três poços. — A sombra mostra qual é! — disse meu tio. — Mas qual sombra, tio? A da manhã, a do meio do dia ou a da tarde? — perguntei. Meu tio abriu a boca, e não saiu nada.
-- De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um ABRIGO. Cabíamos os três lá dentro, desde que ninguém se coçasse. Lá fora, o céu continuava claro, mas debaixo do pano ficou bem escurinho. Meu tio acendeu a lanterna para pensar melhor, e a sombra do nariz dele subiu pelo pano, grande como uma montanha.
-- Grande como uma montanha! Foi aí que eu tive uma ideia. Procurei no chão uma pedrinha de bico fino e a pus bem na frente da luz.
-
-#### Frases novas: a página do laboratório
-- **Hoje** é "Um lápis e uma lanterna" e só propõe a experiência em casa. Passaria a ser "Uma pedrinha e uma lanterna":
-- Faz de conta que esta pedrinha é a montanha e que a lanterna é o sol. A sombra dela não para quieta. Saknussemm deixou um recado e não disse a hora. Qual sombra ele escolheu? Leve o sol para mim, que eu marco o chão.
-- A experiência do lápis continua na página, para fazer com um adulto depois do jogo.
-
-#### Frases novas: capítulo 12, o começo
-- **Hoje**, meu tio abre o capítulo com "Já sei qual é a sombra que vale!" e explica tudo sozinho. Passaria a ser:
-- De manhã, a pedrinha de bico fino ainda estava no chão do abrigo, com as nossas marcas em volta. Foi ela que nos ensinou. Quando o sol está baixo, a sombra é comprida. Ele vai subindo, e ela vai encolhendo. Ao meio-dia, com o sol no ponto mais alto, a sombra fica a mais curta de todas, e depois começa a crescer outra vez.
-- — Todos os tamanhos aparecem duas vezes no dia, um de manhã e outro de tarde — falei. — Só a mais curta aparece uma vez. — Então é essa que conta! — disse meu tio. — Saknussemm nem precisava escrever a hora!
-- Agora só faltava o sol. (Daqui em diante, igual a hoje, sem a construção do abrigo, que passou para o 11.)
-
-#### Frases novas: capítulos 6 e 7, para o laboratório 2
-- **Capítulo 6**, entre "não faz mal nenhum" e a batida na porta: Fiquei olhando o que tinha sobrado da maçã. A maçã a gente abre e olha. Mas ninguém pode abrir a Terra! — Tio, dá para saber o que tem dentro de uma coisa sem abrir? — perguntei. Meu tio adorou a pergunta. Já ia responder, quando bateram à porta.
-- **Capítulo 6**, depois do recado de Grauben: Parecia até que ela tinha escutado a nossa conversa.
-- **Capítulo 7**, depois de "então relógio também não era": Eu não sabia o que era, mas já sabia duas coisas que não era. E sem abrir!
-- Assim, a caixa responde a uma pergunta que Axel acabou de fazer, e a comparação com a Terra vem antes do jogo, não só no fim dele.
+#### As frases novas
+Estão no livro desde 2026-12-25 (`parte-1.html`, capítulos 6, 7, 11 e 12 e a página do laboratório). A equipe mudou cinco delas depois da aprovação:
+- **7**: "Mas já sabia que não era pedra nem relógio, e sem abrir!" (a outra tropeçava na voz alta).
+- **11**: "a noite continuava clara", e não "o céu", que estava coberto de nuvens.
+- **12**: diz de onde vieram as marcas, para quem pulou o jogo; "Toda sombra da manhã volta de tarde, do mesmo tamanho, só que do outro lado. Todas têm um par. Só a mais curta não tem."
+- **Laboratório**: "Hans marca o chão", como no jogo; em casa, a lanterna fica a um passo da mesa e sobe "sem chegar mais perto", porque a distância também muda a sombra.
 
 #### A prova da costura
 - **Quem joga** chega ao 12 e reconhece as próprias marcas em volta da pedrinha.
@@ -502,17 +482,29 @@ Pedido do humano: planejar "muito bem o três, para ser ainda melhor que o prime
 
 #### Ciência
 - **Conta nossa**, para a latitude do Sneffels (64,8° N), em 21 de junho: ao meio-dia, a sombra mede 0,9 vez a altura da montanha; duas horas antes ou depois, 1,0; quatro horas, 1,5; seis horas, 2,6. As duas metades do dia são iguais, como num espelho.
-- **Junho**: a menor sombra do dia mede 0,9 em junho, 1,05 no fim de julho, 1,5 no fim de agosto e mais de 30 em dezembro. Um dia depois do outro, quase não muda.
+- **Junho**: a menor sombra do dia mede 0,9 em junho, 1,05 no fim de julho, 1,5 no fim de agosto e cerca de 30 perto do Natal. Um dia depois do outro, quase não muda.
 - **O meio-dia é o do sol**, não o do relógio: no Sneffels, cai por volta das 13h35 do relógio de hoje. O jogo diz "o sol no ponto mais alto".
-- Marcar a sombra de uma vara ao longo do dia é atividade escolar conhecida ([União Astronômica Internacional](https://astroedu.iau.org/activities/suns-shadow/), [Harvard](https://hea-www.cfa.harvard.edu/ECT/pdf/Stick.pdf)). Só vi o resumo na busca; a equipe abre as páginas antes de programar.
-- Erro comum: achar que o tamanho da sombra depende só do objeto ([Science Learning Hub](https://www.sciencelearn.org.nz/resources/2783-alternative-conceptions-about-light-and-shadows), visto só na busca). Por isso o jogo começa com o nariz do meu tio.
-- **Simplificado**: a lanterna de perto espalharia a luz, e o jogo faz a sombra como a do sol; o arco mostra só parte do dia, porque em junho o sol fica no céu quase 22 horas; perto do meio-dia o tamanho muda pouco, e a roda aumenta essa diferença para dar para ver.
+- Marcar a sombra de uma vara ao longo do dia é atividade escolar conhecida ([União Astronômica Internacional](https://astroedu.iau.org/activities/suns-shadow/), [Harvard](https://hea-www.cfa.harvard.edu/ECT/pdf/Stick.pdf)). Páginas abertas pela equipe; Harvard avisa que, até o 2º ano, a relação de comprimento é difícil: por isso o cordão. **A roda tem fonte**: é o "círculo indiano" ([Yano, 1986](https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_1986.pdf)), a corda em volta da vara e a marca de onde a ponta entra de manhã e sai de tarde.
+- Erro comum: achar que o tamanho da sombra depende só do objeto ([Science Learning Hub](https://www.sciencelearn.org.nz/resources/2783-alternative-conceptions-about-light-and-shadows), página aberta). Por isso o jogo começa com o nariz do meu tio.
+- **Simplificado**: a lanterna de perto espalharia a luz, e o jogo faz a sombra como a do sol; o arco mostra só parte do dia, porque em junho o sol fica no céu quase 22 horas. A sombra e a roda seguem a conta verdadeira, sem exagero.
 - Escola: sombra de uma vara ao longo do dia (EF02CI07, EF04CI09), comparar comprimentos e ver simetria.
 
+#### O que a equipe mudou no jogo
+- **Olha-se para o sul**: o sol nasce à esquerda, fica alto no alto da tela, e a sombra vem para a criança.
+- **Só a manhã é marcada antes do palpite**, em três luzinhas do cordão: com a curva inteira, a resposta da tarde já estaria no chão.
+- **Por que a sombra única**: o recado não diz a hora, e qualquer outra sombra obrigaria a dizer se é de manhã ou de tarde. É meu tio quem reclama disso.
+- **O encontro**: cada cruzamento tem o seu sol no cordão e um raio que passa pelo bico. Apertando, os dois sóis se juntam com os cruzamentos; silêncio; e a criança ainda procura, com a lanterna, o sol daquela sombra.
+- **A roda de junho fica no chão** quando muda o mês: vê-se a sombra escapar dela.
+- **O recado (degrau 3)**: a pedrinha fica à vista, e quem recebe o tablet procura o mês e o sol. Só junho e agosto.
+- **A pedrinha é fina**: larga, esconderia a própria sombra ao meio-dia.
+- **Recusado**: aumentar a diferença de tamanho perto do meio-dia (sugestão do designer) fazia uma onda falsa na curva.
+
 #### Arte e som
-- **Pinturas**: o abrigo por dentro, vazio, com o pano liso para receber as sombras; Axel, meu tio e Hans sentados, com poucas trocas de rosto. Pedrinha, lanterna, cordão e marcas em 3D, que fazem sombra de verdade.
+- **Hoje, provisória**: no pano só aparecem sombras (meu tio, Hans, a caneca), desenhadas por código; não há personagem pintado, só os retratos da fala. Se o humano gostar do teatro de sombras, a pintura encolhe para o pano, o chão e dois perfis melhores.
+- **Para pintar depois do teste**: o abrigo por dentro, com o pano liso para receber as sombras, e os perfis. Pedrinha, lanterna, cordão e marcas ficam em 3D.
 - **Sons** reais e CC0: vento lá fora, pano, pedrinha pousando, cordão correndo. Você ouve antes de ficarem.
-- **Risco técnico**: sombra em tempo real pesa em tablet fraco. Começo por um protótipo só da sombra e do cordão, com arte provisória, para você testar antes de gastar com pintura.
+- **Sons de agora**: três emprestados do laboratório 2. A sombra do bico é desenhada pela conta, e aparece mesmo no tablet mais fraco.
+- **Atalhos**: `viagem-ao-centro-da-terra/laboratorios/sombra/index.html?fase=marcas` (ou `palpite`, `roda`, `epoca`, `gemea`, `trocadas`, `recado`).
 
 #### O que observar no teste
 - Ela entende sozinha que a lanterna é o sol?
@@ -634,7 +626,7 @@ O humano abre outra sessão para planejar os laboratórios, enquanto esta segue 
 | **Cuida de** | a narração gravada, inclusive a dos jogos (pedido do humano, 2026-12-25); capítulos e gravuras em `viagem-ao-centro-da-terra/parte-1.html`; §1 a §6, §8 e §9 deste caderno| §7 deste caderno e a ficha de cada jogo; as três páginas 🔬 (`?page=3`, `8` e `14`) |
 | **Pede antes de mexer** | nas páginas 🔬 e no que o texto planta para elas | no texto dos capítulos e em `assets/js/` (a receita da obra §5 pede o sim do humano) |
 
-- **O que o texto planta para os jogos e não pode sumir**: lupa, ímã e cinco potes (2); o grão igual ao do vulcão (3); a caixa de fita verde e o recado (6 e 7); a sombra que muda o dia todo (11) e a mais curta, ao meio-dia (12).
+- **O que o texto planta para os jogos e não pode sumir**: lupa, ímã e cinco potes (2); o grão igual ao do vulcão (3); a caixa de fita verde e o recado (6 e 7); a sombra que muda o dia todo, a pergunta "qual sombra?" e a pedrinha na frente da lanterna (11); as marcas no chão do abrigo e a sombra sem par (12).
 - **Narrações** (outra sessão, desde 2026-12-25): as falas do laboratório 1 estão em `tools/laboratorios/areias/dados.js` (`FALAS`: quem fala, `tio` ou `axel`, e o texto) e hoje saem pela voz do aparelho, em `tools/laboratorios/nucleo/voz.js`. A sessão dos laboratórios não mexe nesses dois arquivos enquanto isso; se um texto precisar mudar, avisa antes. Depois de mudar qualquer coisa em `tools/laboratorios/`, rode `npm run build:laboratorios` e `partida.cjs`. As do laboratório 2 estão em `tools/laboratorios/caixa/dados.js`, no mesmo formato (há falas também dentro de `enganos`, `acertos` e `risca`); espere o teste do humano antes de gravar.
 - **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
 - **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.
