@@ -218,7 +218,7 @@ async function palpite() {
 const FINAL = ACHADOS.map(a => a.y - ACHADOS[0].y);
 function montarTunel() {
     limpar(); cena.rio.visible = cena.bloco.visible = cena.areia.visible = false; cena.tunel.visible = cena.fundo.visible = true; for (const o of cena.coisas) o.visible = false; cena.tunel.position.y = -FINAL[2] / 2; estado.desloc = [0, 0, 0]; cena.inteira.u.uAlfa.value = 0; cena.inteira.malha.visible = false; cena.inteira.u.uAcesa.value = -1;
-    cena.pedacos.forEach((o, n) => { o.corte.u.uAcesa.value = o.corte.u.uAcesa2.value = -1; o.corte.u.uLuz.value = n === 2 ? 0.45 : 1; o.trio.visible = o.atras.visible = true; o.trio.position.set(0.4, -0.6, 0.24); o.trio.material.opacity = 1; o.achado.u.uAceso.value = 0; }); for (const p of cena.pontos) p.visible = false; ver('tunel', true);
+    cena.pedacos.forEach((o, n) => { o.corte.u.uAcesa.value = o.corte.u.uAcesa2.value = -1; o.corte.u.uLuz.value = n === 2 ? 0.45 : 1; o.trio.visible = o.atras.visible = true; o.trio.position.set(0.35, -0.6, 0.24); o.trio.material.opacity = 1; o.achado.u.uAceso.value = 0; }); for (const p of cena.pontos) p.visible = false; ver('tunel', true);
 }
 async function juntar(vivo, n) {
     estado.movel = n; const o = cena.pedacos[n]; mao(vaiAte(() => V(o.x0, cena.tunel.position.y + estado.desloc[n], 0.1), () => V(o.x0, cena.tunel.position.y + FINAL[n], 0.1), 0.35)); auto = () => { auto = null; const de = estado.desloc[n]; animar(1.4, u => { estado.desloc[n] = de + (FINAL[n] - de) * u; }, vivo); };
@@ -230,10 +230,10 @@ async function parede() {
     dizer('emenda'); if (!await juntar(vivo, 1)) return; animar(0.6, u => { p[2].corte.u.uLuz.value = 0.45 + 0.55 * u; }, vivo); dizer('combinou'); if (!await juntar(vivo, 2)) return; $('ajuda').hidden = true;
     cena.inteira.malha.visible = true; animar(1.6, u => { cena.inteira.u.uAlfa.value = u; if (u > 0.9) for (const o of p) o.atras.visible = false; }, vivo); if (!await falas(vivo, 'tioDesce', 'olhe')) return;
     // os bonequinhos sobem pelo caminho, de achado em achado
-    const y0 = cena.tunel.position.y, em = (u) => { const a = Math.min(1.999, u * 2), k = Math.floor(a), f = a - k; return V((k - 1 + f) * LARGO + 0.4, FINAL[k] + (FINAL[k + 1] - FINAL[k]) * f - 0.6, 0.26); }; for (const n of [1, 2]) p[n].trio.visible = false; const t = p[0].trio; cena.tunel.attach(t);
+    const y0 = cena.tunel.position.y, em = (u) => { const a = Math.min(1.999, u * 2), k = Math.floor(a), f = a - k; return V((k - 1 + f) * LARGO + 0.35, FINAL[k] + (FINAL[k + 1] - FINAL[k]) * f - 0.6, 0.26); }; for (const n of [1, 2]) p[n].trio.visible = false; const t = p[0].trio; cena.tunel.attach(t);
     await animar(4.2, u => { t.position.copy(em(u)); t.position.y += Math.abs(Math.sin(u * 34)) * 0.06; cena.pontos.forEach((o, k) => { const v = k / (cena.pontos.length - 1); o.visible = u >= v; o.position.copy(em(v)).add(V(0, -0.05, -0.03)); }); p.forEach((o, n) => { o.achado.u.uAceso.value = u >= n / 2 - 0.02 ? 1 : 0; }); }, vivo); if (!vivo()) { p[0].add(t); return; }
     som('tlim', 0.5); clarao = 0.5; dizer('velho'); for (let n = 0; n < 3; n++) { for (const o of [...p.map(k => k.corte), cena.inteira]) o.u.uAcesa.value = ACHADOS[n].i; som('toc', 0.4); await espera(1.25); if (!vivo()) { p[0].add(t); return; } } await calma(vivo); for (const o of [...p.map(k => k.corte), cena.inteira]) o.u.uAcesa.value = -1;
-    const ok = await falas(vivo, 'subindo', 'hansSobe', 'contar'); p[0].add(t); if (!ok) return; t.position.set(0.4 + 2 * LARGO, FINAL[2] - 0.6, 0.26); fim(true);
+    const ok = await falas(vivo, 'subindo', 'hansSobe', 'contar'); p[0].add(t); if (!ok) return; t.position.set(0.35 + 2 * LARGO, FINAL[2] - 0.6, 0.26); fim(true);
 }
 
 /* ---------- Jogar de novo ---------- */

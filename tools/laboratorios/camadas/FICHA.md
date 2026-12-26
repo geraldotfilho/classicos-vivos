@@ -1,11 +1,9 @@
 # Laboratório 5: O bolo de pedra (entre o 15 e o 16)
 
 ## Onde parei
-- [x] Pesquisa, roteiro e crivo no papel
-- [ ] Núcleo sem tela (`camadas.js`) e testes no Node
-- [ ] Jogo do começo ao fim, com arte provisória
-- [ ] Partida inteira por toques, em pé e deitado
-- [ ] Arte (teto US$ 0,45) · [ ] Polimento · [ ] Vozes (o coordenador grava)
+Pronto para teste no tablet, com arte. **Falta**: gravar as vozes (`dados.js`, 43 falas; quem grava é o coordenador) e o teste com a criança.
+- [x] Pesquisa, roteiro e crivo · [x] Núcleo sem tela e testes · [x] Jogo inteiro e três degraus · [x] Arte · [x] Partida por toques, em pé e deitado
+- **Não conferido**: quadros por segundo no Redmi Pad 2 (aparecem na tela final; no canto, com `?medir=1`); os sons, emprestados dos laboratórios 1 e 2; a vibração.
 
 ## A ideia em três linhas
 - **A criança faz**: é o rio. Despeja areias e lamas numa água de faz de conta, solta cascas, ossinhos e folhas, aperta até virar pedra e **corta** com um fio.
@@ -61,6 +59,17 @@ Dizer que o túnel acaba numa parede; falar da falta de água; dizer se o centro
 - *Confundia*: tanque de água na véspera da sede. **Mudou**: água de faz de conta, dita na segunda fala.
 - *Cansava*: esperar assentar. **Mudou**: três segundos por areia, e nada bloqueia a próxima.
 - *Fácil demais*: "sempre o mais alto" venceria o degrau 2. **Mudou**: numa das três rodadas, o mais velho está mesmo embaixo.
+
+## Arte e som
+- **Pintado** (`tools/arte/viagem-laboratorio-5.mjs`, 6 imagens, todas aceitas de primeira, US$ 0,15): as quatro areias, as quatro coisas, o túnel listrado, meu tio dormindo, Hans sentado, os três bonequinhos. Recorte: `montar-arte.py`, aqui.
+- **Em 3D, calculado na hora**: a areia, as listras do corte, a dobra, a água, as cuias e o fio. Nada é animação pronta.
+- **Sons emprestados** dos laboratórios 1 e 2 (CC0): correnteza, tchibum, pof, toc, tof, tum, abre, tlim. Falta um de areia caindo.
+
+## O que observar no teste
+- Ela diz "cadê?" quando a areia cobre a concha?
+- Dá um palpite antes de voltar o tempo? Brinca de ir e voltar?
+- Junta as listras sem ajuda, e reage à escada dos bonequinhos?
+- No capítulo 16, conta por que estavam subindo com as palavras dela?
 
 ## Atalhos de teste
 `viagem-ao-centro-da-terra/laboratorios/camadas/index.html?fase=corte` (ou `palpite`, `parede`, `igual`, `dobra`, `secreto`, `fim`), `?q=0..4`, `?rapido=1`, `?medir=1`.
