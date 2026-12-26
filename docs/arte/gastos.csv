@@ -129,3 +129,4 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-25T16:07,gemini-omni-1.2-flash,standard,"video 5s 720p gestos.mp4",1,1,2408,28960,0,0.3511
 2026-12-25T22:17,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-3.mjs",7,7,13321,7840,14043,0.1803
 2026-12-25T23:13,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-3.mjs --ids p13-abrigo",1,1,5163,1120,733,0.0234
+2026-12-26T00:44,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids tunel-de-lava,parede-listrada,tunel-escuro,p1-raio,p5-real,p10-abraco",6,6,17096,6720,11299,0.1560
