@@ -138,7 +138,7 @@ Para ocupar a cabeça, fui contar os botões do casaco. Meu tio, quando para de 
 
 No meu quarto, até de noite sobra um pouquinho de luz debaixo da porta. Ali não sobrava nada. Mas, sem os olhos, eu ainda tinha os ouvidos. O que Hans faria? Encostei a {{ORELHA|O • RE • LHA|👂}} na pedra. Tum, tum, tum. Era só o meu coração. Mudei de lugar, como ele faz, e escutei de novo. Nada. Mudei outra vez. E então ouvi um fiozinho de som, tão fino que prendi a respiração, para não atrapalhar. Era uma palavra. Era o meu nome!
 
-— Tio! — gritei para a parede. E esperei, contando. Ninguém respondeu. Contei mais. Será que eu tinha inventado aquela voz? Continuei contando. Aí a parede falou, pequenininha, bem no meu ouvido: — Axel! Você está aí! — Eu ri sozinho, no escuro, com o rosto grudado na pedra. Era ele! Só não entendi uma coisa. Meu tio responde antes de a gente acabar a pergunta. Por que será que, desta vez, ele demorou tanto?
+— Tio! — gritei para a parede. E esperei, contando nas pedrinhas do chão, uma para cada segundo. Ninguém respondeu. Contei mais. Será que eu tinha inventado aquela voz? Continuei contando. Aí a parede falou, pequenininha, bem no meu ouvido: — Axel! Você está aí! — Eu ri sozinho, no escuro, com o rosto grudado na pedra. Era ele! Só não entendi uma coisa. Meu tio responde antes de a gente acabar a pergunta. Por que será que, desta vez, ele demorou tanto?
 
 ## Laboratório 6. A voz que viaja
 

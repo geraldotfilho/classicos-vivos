@@ -8,7 +8,7 @@ const semChave = (t) => t.replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '$1');
 const js = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 /* Cada página: gravuras (m), pontos de toque (h: momento, palavra, emoji, x, y, w, h em %), gatilhos da narração (a: frase, momento ou ação) */
-const PRONTOS = [];   // laboratórios que já podem abrir pelo livro
+const PRONTOS = ['eco'];   // laboratórios que já podem abrir pelo livro
 const LAB = (n, nome, pasta, sub, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt, sub });
 const P = [
     { sec: 'Capa', titulo: 'Parte 2: Por dentro da pedra', emoji: '🔦', m: [['p0-real', 'Lá embaixo é quente ou frio?']], alt: 'Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente', h: [[0, 'TERMÔMETRO', '🌡️', 50, 53, 9, 18]] },
@@ -44,8 +44,8 @@ const P = [
       extra: 'luz' },
     LAB(6, 'A voz que viaja', 'eco', null, 'p9-real', 'Uma gruta escura, de pedra azulada; círculos de luz se espalham pela parede e acendem os cristais'),
     { sec: '20.', cap: '🗣️ Capítulo 20 • A voz na parede', cor: 'text-emerald-700', emoji: '🗣️', m: [['p10-real', 'Metade para ir, metade para voltar', '🗣️', 'A voz'], ['p10-luz', 'Uma moeda, um prato, uma lagoa', '💡', 'A luz'], ['p10-abraco', 'Meu tio, não', '🤗', 'Os braços']],
-      alt: 'Um corte na montanha mostra muitos túneis que se juntam como galhos; numa ponta, Axel, pequenininho, escuta a pedra; na outra, muito longe, o tio dele chama com as mãos em volta da boca; depois, uma luz dourada cresce no fundo do túnel; por fim, o tio, ajoelhado, abraça Axel, ao lado da lanterna acesa',
-      h: [[0, 'GALHOS', '🌳', 40, 28, 28, 30], [1, 'LUZ', '💡', 42, 34, 16, 32]],
+      alt: 'Um corte na montanha mostra túneis que se juntam como os galhos de uma árvore; numa ponta, Axel, pequenininho, escuta a pedra; na outra, muito longe, o tio dele chama com as mãos em volta da boca; depois, uma luz dourada cresce no fundo do túnel; por fim, o tio, ajoelhado, abraça Axel, ao lado da lanterna acesa',
+      h: [[0, 'GALHOS', '🌳', 38, 10, 32, 52], [1, 'LUZ', '💡', 42, 34, 16, 32]],
       a: [['a minha voz foi, e a dele voltou', 'voz'], ['Era do tamanho de uma moeda', 'crescer', null, null, 0.27], ['a moeda virou um prato', 'crescer', null, null, 1], ['o prato virou uma lagoa', 'crescer', null, null, 3], ['Caí bem nos braços dele', 'momento', 2]],
       extra: 'voz' },
     { sec: '21.', cap: '🍃 Capítulo 21 • Que barulho é esse?', cor: 'text-rose-700', emoji: '🍃', m: [['p11-acorda', 'Que nada, acabei de chegar', '🥖', 'O pão'], ['p11-beliscao', 'Ai!', '🤏', 'O beliscão'], ['p11-saida', 'Um olho só, como na torre', '👁️', 'A saída'], ['p11-mar', 'O outro olho', '👀', 'O outro olho']],
@@ -62,7 +62,7 @@ const EXTRA = {
     vapor: `<svg class="vg-letras vg-vapor" data-q="2" viewBox="0 0 1344 756" aria-hidden="true">${[[1010, 640], [1070, 600], [1110, 650]].map(([x, y], k) => `<ellipse style="animation-delay:${k * 0.9}s" cx="${x}" cy="${y}" rx="44" ry="30"/>`).join('')}</svg><svg class="vg-letras vg-vapor" data-q="3" viewBox="0 0 1344 756" aria-hidden="true">${[[448, 525], [462, 525], [672, 520], [686, 520], [902, 530], [916, 530]].map(([x, y], k) => `<ellipse style="animation-delay:${(k * 0.7).toFixed(1)}s" cx="${x}" cy="${y}" rx="20" ry="34"/>`).join('')}</svg>`,
     corte: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="${img('p7-real')}" alt="" draggable="false" loading="lazy"></div>`,
     luz: `<svg class="vg-letras" data-q="1" viewBox="0 0 1344 756" aria-hidden="true">${['Abrir', 'quando', 'chegar', 'ao centro.'].map((t, k) => `<text x="758" y="${332 + k * 46}" font-size="30" text-anchor="middle" fill="#3B2314">${t}</text>`).join('')}</svg><div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
-    voz: `<svg class="vg-letras vg-voz" data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><path class="vg-caminho" d="M1085 215 C1040 240 985 235 945 245 C900 262 880 300 820 306 C740 318 690 340 640 372 C590 410 560 440 500 452 C450 462 400 480 330 505" fill="none"/><g class="vg-bola" style="opacity:0"><circle r="34" fill="#FDE68A" opacity=".22"/><circle r="20" fill="#FDE68A" opacity=".5"/><circle r="9" fill="#FFFBEB"/></g></svg><div class="vg-boca" aria-hidden="true">${[8, 4, 2, 1].map(k => `<img src="${img('p10-luz')}" alt="" draggable="false" loading="lazy" style="transform:scale(${(k * 0.27).toFixed(3)})">`).join('')}</div>`,
+    voz: `<svg class="vg-letras vg-voz" data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><path class="vg-caminho" d="M1106 280 C1070 284 1040 280 1008 292 C970 308 930 334 896 350 C850 374 820 392 784 406 C740 428 710 446 672 462 C630 484 590 500 546 514 C500 532 460 542 420 553 C390 562 330 574 270 580" fill="none"/><g class="vg-bola" style="opacity:0"><circle r="34" fill="#FDE68A" opacity=".22"/><circle r="20" fill="#FDE68A" opacity=".5"/><circle r="9" fill="#FFFBEB"/></g></svg><div class="vg-boca" aria-hidden="true">${[8, 4, 2, 1].map(k => `<img src="${img('p10-luz')}" alt="" draggable="false" loading="lazy" style="transform:scale(${(k * 0.27).toFixed(3)})">`).join('')}</div>`,
     olhos: `<div class="vg-camada vg-olhos" data-q="3" aria-hidden="true"></div>`
 };
 const regras = []; const paginas = P.map((p, i) => {
