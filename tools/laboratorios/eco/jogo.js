@@ -100,7 +100,7 @@ const pose = (n) => { cena.bonecos.axel.pose = ['ouve', 'grita', 'alegre'].index
 async function pedra() {
     const vivo = novaCena(); limpar(); estado.fase = 'pedra'; estado.achou = []; estado.toques = 0; caverna(); pose('ouve'); await espera(0.5); if (!vivo()) return;
     const chega = () => { const b = cena.boca(2); cena.anel(b.x, b.y, COR.tio, { f: 1.5, vel: Math.max(cena.w, cena.h) * 0.4, alcance: Math.max(cena.w, cena.h) * 0.8 }); noFundo(2, 0.05, COR.tio); setTimeout(() => { voando = null; }, 900); som('tlim', 0.4, 0.8); };
-    chega(); if (!await falas(vivo, 'chega')) return; pose('alegre'); if (estado.toques === 0 && !await falas(vivo, 'luz')) return; if (estado.toques === 0) dizer('toque');
+    chega(); if (!await falas(vivo, 'chega')) return; pose('alegre'); if (!await falas(vivo, 'luz')) return; if (estado.toques === 0) dizer('toque');
     const alvo = () => { const n = ['cristal', 'pingos', 'lanterna'].find(x => !estado.achou.includes(x)); return n ? cena.coisa(n) : { x: cena.w / 2, y: cena.h / 2 }; }; mao(bate(alvo)); auto = () => { const p = alvo(); estado.toques++; bater(p.x + 40, p.y + 30); };
     for (let k = 0; k < 3; k++) { let desde = performance.now(); const n = estado.toques; if (!await ate(() => estado.achou.length > k || estado.toques > n + 3 && performance.now() - desde > 7000 && k > 0, vivo)) return; if (estado.achou.length <= k) break; mao(null); pose('ouve'); await dizer(estado.achou[k]); if (!vivo()) return; mao(bate(alvo)); }
     mao(null); auto = null; await espera(0.8); if (vivo()) bocas();

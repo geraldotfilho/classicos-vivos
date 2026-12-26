@@ -1,6 +1,6 @@
 # Ficha do laboratório 6: a voz que viaja
 
-**Onde parei**: arte toda no lugar; `partida.cjs` passa em 1280x800, 800x1280, 1280x672 e 800x1130. Falta: última olhada nas capturas, fechar a ficha (arte, gasto, o que observar).
+**Onde parei**: pronto para o teste do humano, menos as vozes (26/12). O coordenador grava com `node tools/laboratorios/gravar-falas.mjs eco`; até lá, fala a voz do aparelho.
 
 Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho de equipe; o humano ainda vai ler.
 
@@ -56,4 +56,24 @@ Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho d
 - **Túneis do mesmo tamanho por fora**: com bocas diferentes, ela responderia pelo olho.
 - **Uma espera longa só.** As outras contas são curtas (2, 6) ou aceleradas.
 - **A dobra ganhou um motivo**: antes era um truque ("divida por dois"); agora a ponta volta a Axel porque a voz voltou a Axel.
-- **As pedrinhas nunca saem de cena**: as mesmas 24 voam da caverna para o túnel, dobram e se agrupam.
+- **As pedrinhas nunca saem de cena**: as mesmas 24 vão da caverna para o túnel, dobram e se agrupam.
+
+## Arte e som
+- **Pintado** (`tools/arte/viagem-laboratorio-6.mjs`, Nano Banana 3 em lote): a caverna e o túnel, cada um deitado e em pé, e seis bonecos (Axel escutando, gritando e entendendo; meu tio escutando e acenando; Hans com a pedra). 11 imagens geradas, 10 em uso; só a caverna deitada foi refeita, porque as bocas pareciam canos. Os rostos da legenda, a toca e os dois botões da batida saem de recortes, de graça.
+- **A luz é calculada**: as pinturas vêm claras e iguais, e o jogo as escurece. `montar.py` tira da pintura o relevo da pedra, e o anel ilumina cada marca de dedo pelo lado de onde vem.
+- **Mudou a pintura?** `python3 tools/laboratorios/eco/montar.py` e conferir as posições em `lugares.js`. `esboco/` guarda o desenho de posição mandado à API.
+- **Sons**: os dos laboratórios 2 e 3, com o tom mudado; o eco é o mesmo som, mais baixo e mais tarde. Depois da gravação, o "Oi!" volta com a voz de Axel.
+
+## Testes
+- `node tools/laboratorios/eco/testar.mjs`: a conta da voz, a dobra, as duas batidas, as rodadas e as falas.
+- `node tools/laboratorios/eco/partida.cjs 1280 800 historia` (ou `tocas`, `bater`, `esconder`, `ajuda`): só toques, com erros de propósito. Passa também em 800x1280, 1280x672 e 800x1130.
+- **Atalhos**: `?fase=bocas`, `conta`, `palpite`, `dobra`, `tres`, `tocas`, `bater`, `esconder`; `?medir=1` mostra os quadros por segundo.
+- **Não conferido**: o tablet de verdade (velocidade, brilho da tela no claro), o som com caixa ou fone, e uma criança jogando.
+
+## O que observar no teste com a criança
+- Ela bate na pedra por gosto, antes de Axel pedir?
+- Conta junto as 24, ou a espera cansa?
+- Onde põe meu tio da primeira vez? Quando a voz não volta a tempo, ela mesma o traz para perto?
+- Na dobra, diz alguma coisa ("é metade!", "foi e voltou!") antes de Axel?
+- Nas três tocas, dobra o cordão, faz a conta de cabeça ou chuta?
+- Depois do capítulo 20, sabe contar por que a voz demorava?
