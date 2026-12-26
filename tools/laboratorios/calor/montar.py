@@ -43,6 +43,9 @@ for n in ('tio-mede', 'tio-contente', 'tio-espera'):
 if quer('axel-sorri'):   # a caixa das poses do laboratório 2, para as caras se trocarem
     q = recorte('axel-sorri', False)[60:1100, 150:790]; ys, xs = np.where(q[..., 3] > 127); print('axel-sorri', xs.min() / 640, ys.min() / 1040, xs.max() / 640, ys.max() / 1040); Image.fromarray(q).resize((512, 832), Image.LANCZOS).save(f'{DESTINO}axel-sorri.webp', quality=88, method=6)
 for n, lado in (('tio-dorme', 820), ('axel-deita', 820), ('hans', 640), ('mao', 560)):
-    if quer(n): salvar(recorte(n), n, lado)
+    if quer(n):
+        q = recorte(n)
+        if n == 'mao': q[..., 3] = (q[..., 3] * np.clip(np.arange(q.shape[0]) / (q.shape[0] * .2), 0, 1)[:, None]).astype(np.uint8)   # a manga some no alto
+        salvar(q, n, lado)
 json.dump(sorted('pintura/' + f for f in os.listdir(DESTINO)) + ['img/axel.webp', 'img/tio.webp', 'img/hans.webp'], open('tools/laboratorios/calor/abertura.json', 'w'), indent=0)
 print('total', sum(os.path.getsize(DESTINO + f) for f in os.listdir(DESTINO)) // 1024, 'KB')

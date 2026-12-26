@@ -19,6 +19,7 @@ button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
 .grande { font-size: 22px; min-height: 60px; padding: 0 28px; background: #ffb733; }
 .claro { background: #fff3d6; }
 #fim { position: fixed; z-index: 7; transform: translate(-50%, -50%); }
+#fim button { white-space: nowrap; }
 #fim { left: 50%; top: 45%; display: flex; flex-direction: column; gap: 16px; }
 #fala { position: fixed; z-index: 5; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(900px, calc(100% - 24px)); min-height: 76px; display: flex; align-items: center; gap: 14px; padding: 8px 10px 8px 84px; background: #fffaf0; border: 3px solid #e0a94e; border-radius: 22px; box-shadow: 0 5px 14px rgba(40, 20, 5, 0.35); }
 #quem { position: absolute; left: 4px; bottom: 2px; width: 72px; height: 72px; border-radius: 50%; border: 3px solid #e0a94e; background: #cdbfae; object-fit: cover; }

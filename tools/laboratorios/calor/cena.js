@@ -7,7 +7,8 @@ const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia'
 export const carregar = (aviso) => { let n = 0; return Promise.all(NOMES.map(nome => new Promise(fim => { const i = new Image(), ok = () => { aviso(++n / NOMES.length); fim(); }; i.onload = () => { IMG[nome] = i; (i.decode ? i.decode() : Promise.resolve()).then(ok, ok); }; i.onerror = ok; i.src = `./pintura/${nome}.webp`; }))); };
 
 /* prop: largura ÷ altura; alt: altura na tela (em U); boca: onde a pontinha encosta, do pé para cima e do centro para o lado (fração da altura); borda: a beirada
-   da frente, que cobre a pontinha mergulhada (de, até, altura dos lados e puxada do meio, em frações da pintura); cor: a forma provisória; raio: até onde vale encostar */
+   da frente, que cobre a pontinha mergulhada (de, até, altura dos lados e puxada do meio, em frações da pintura); incl: quanto o termômetro se deita para não
+   tapar o rosto; cor: a forma provisória */
 export const COISAS = {
     cha: { alt: 150, boca: [0.14, 0.74], borda: [0.3, 1, 0.13, 0.42], cor: '#b0633a' },
     pedra: { alt: 104, boca: [0, 0.86], cor: '#4b4654' },
@@ -17,9 +18,9 @@ export const COISAS = {
     meia: { alt: 112, boca: [0, 0.5], cor: '#d3b98a' },
     panela: { alt: 172, boca: [0, 0.68], borda: [0.12, 0.87, 0.2, 0.58], cor: '#51545c' },
     lanterna: { alt: 170, boca: [0, 0.5], cor: '#8a6a3a' },
-    tio: { img: 'tio-dorme', alt: 176, boca: [-0.35, 0.45], cor: '#1f7f82', gente: true },
-    hans: { img: 'hans', alt: 310, boca: [0, 0.5], cor: '#8fb7cc', gente: true },
-    axel: { img: 'axel-deita', alt: 164, boca: [0.4, 0.45], cor: '#a63d2c', gente: true }
+    tio: { img: 'tio-dorme', alt: 176, boca: [-0.52, 0.34], incl: 0.75, cor: '#1f7f82', gente: true },
+    hans: { img: 'hans', alt: 310, boca: [-0.19, 0.27], incl: -0.62, cor: '#8fb7cc', gente: true },
+    axel: { img: 'axel-deita', alt: 164, boca: [0.26, 0.52], incl: -0.7, cor: '#a63d2c', gente: true }
 };
 const prop = (n, reserva = 1) => { const i = IMG[n]; return i ? i.naturalWidth / i.naturalHeight : reserva; };
 export const medidasDe = (nome, U) => { const o = COISAS[nome], h = o.alt * U; return { h, w: h * prop(o.img || nome, o.gente && nome !== 'hans' ? 1.9 : 1) }; };
@@ -38,6 +39,8 @@ export function frente(c, nome, x, y, U) {
     const [x0, x1, yb, yc] = o.borda, a = x - w / 2, e = y - h; c.save(); c.beginPath(); c.moveTo(a, y); c.lineTo(a, e + h * yb); c.lineTo(a + w * x0, e + h * yb); c.quadraticCurveTo(a + w * (x0 + x1) / 2, e + h * yc, a + w * x1, e + h * yb); c.lineTo(a + w, y); c.closePath(); c.clip();
     if (i) c.drawImage(i, x - w / 2, y - h, w, h); else { c.fillStyle = o.cor; c.fillRect(x - w / 2, y - h, w, h); } c.restore();
 }
+/* O que está na panela: cor de chá ou de água, conforme as canecas */
+export function caldo(c, x, y, U, chas, n) { const { w, h } = medidasDe('panela', U), cor = [[96, 140, 168], [158, 84, 30]], m = cor[0].map((v, k) => Math.round(v + (cor[1][k] - v) * chas)), e = 0.72 + 0.035 * Math.min(8, n); c.fillStyle = `rgb(${m})`; c.beginPath(); c.ellipse(x, y - h * (0.6 + 0.018 * Math.min(8, n)), w * 0.33 * e, h * 0.15 * e, 0, 0, 7); c.fill(); c.fillStyle = 'rgba(255,240,215,0.28)'; c.beginPath(); c.ellipse(x - w * 0.09, y - h * (0.625 + 0.018 * Math.min(8, n)), w * 0.12 * e, h * 0.04 * e, 0, 0, 7); c.fill(); }
 export function tunel(c, w, h, zoom = 1, tinta = null) {
     const i = IMG[h > w ? 'tunel-p' : 'tunel-d'];
     if (i) { const e = Math.max(w / i.naturalWidth, h / i.naturalHeight) * zoom, a = i.naturalWidth * e, b = i.naturalHeight * e; c.drawImage(i, (w - a) / 2, h - b + (b - h) * 0.42, a, b); }

@@ -38,7 +38,7 @@ const py = (fy) => fundoChao() + (base() - fundoChao()) * fy, fyDe = (y) => (y -
 const lugar = (o) => [o.x * tela.w, py(o.y)];
 const R = (p, d) => tela.emPe ? p : d;
 const ALT = () => R(540, 430) * U();                            // altura dos bonecos em pé
-const AXEL = () => [tela.w * R(0.19, 0.17), py(R(0.42, 0.55))], TIO = () => [tela.w * R(0.83, 0.84), py(R(0.42, 0.55))];
+const AXEL = () => [tela.w * R(0.19, 0.17), py(R(0.42, 0.55))], TIO = () => [tela.w * (tioPose === 'tio-mede' ? R(0.75, 0.82) : R(0.83, 0.84)), py(R(0.42, 0.55))];
 /* O punho do meu tio, na pose de medir: segura a tábua do termômetro pelo meio */
 const punho = () => { const [x, y] = TIO(), a = ALT() * 0.969, i = C.IMG['tio-mede'], l = a * (i ? i.naturalWidth / i.naturalHeight : 0.73); return [x - l * 0.43, y - a * 0.545 + 178 * U()]; };
 const palma = () => { const [x, y] = AXEL(), a = ALT(); return [x + a * 0.6154 * 0.29, y - a * 0.505]; };
@@ -187,13 +187,13 @@ async function esconder() {
     estado.escuro = 1; estado.ferramenta = 'termo'; estado.t = TUNEL; estado.p = COMECO(); if (!await ate(() => pegou, vivo)) return; $('passar').hidden = true; $('ajuda').hidden = false; dizer(FALAS.regra); if (!await buscar(vivo, null)) return; estado.ferramenta = null; await animar(1.4, u => { estado.escuro = 1 - u; }, vivo); if (await falas(vivo, 'tres')) fim(false);
 }
 const ritmo = [];
-function fim(historia) { novaCena(); estado.fase = 'fim'; estado.preso = true; $('ajuda').hidden = $('aqui').hidden = true; $('fim').hidden = false; $('fim').style.left = livro && !tela.emPe ? '78%' : '50%'; $('fim').style.top = livro ? (tela.emPe ? '72%' : '47%') : '45%'; if (livro || estado.fase !== 'fim') estado.ferramenta = null; tioX = 0; if (historia) avisar('feito'); const o = [...ritmo].sort((a, b) => a - b); if (o.length) $('ritmo').textContent = `teste: ${o[o.length >> 1]} quadros por segundo; no pior momento, ${o[Math.floor(o.length * 0.05)]}; nitidez ${tela.nivel}`; }
+function fim(historia) { novaCena(); estado.fase = 'fim'; estado.preso = true; $('ajuda').hidden = $('aqui').hidden = true; $('fim').hidden = false; $('fim').style.left = livro && !tela.emPe ? '78%' : '50%'; $('fim').style.top = livro ? (tela.emPe ? '72%' : '47%') : '45%'; estado.ferramenta = null; tioX = 0; if (historia) avisar('feito'); const o = [...ritmo].sort((a, b) => a - b); if (o.length) $('ritmo').textContent = `teste: ${o[o.length >> 1]} quadros por segundo; no pior momento, ${o[Math.floor(o.length * 0.05)]}; nitidez ${tela.nivel}`; }
 
 /* ---------- Toques ---------- */
 const avisar = (o) => { if (parent !== window) parent.postMessage({ laboratorio: 'calor', acao: o }, location.origin); };
 /* O dedo segura o termômetro pelo meio: a pontinha fica livre, abaixo dele */
 const PEGA = () => estado.ferramenta === 'mao' ? 30 * U() : 170 * U();
-const noTermo = (x, y) => { const [a, b] = estado.p, u = U() * esc; return estado.ferramenta === 'mao' ? Math.hypot(x - a, y - b) < 90 * u : Math.abs(x - a) < 62 * u && y > b - 372 * u && y < b + 40 * u; };
+const noTermo = (x, y) => { const [a, b] = estado.p, u = U() * esc; return estado.ferramenta === 'mao' ? Math.hypot(x - a, y - b) < 90 * u : ((X, Y) => Math.abs(X) < 62 * u && Y > -372 * u && Y < 40 * u)((x - a) * Math.cos(giro) + (y - b) * Math.sin(giro), (y - b) * Math.cos(giro) - (x - a) * Math.sin(giro)); };
 function marcaAzul(y) { estado.azul = Math.max(0.6, Math.min(8.4, ((estado.p[1] - y) / (U() * esc) - 66) / 29)); $('aqui').hidden = false; mao(null); }
 function bolinhas(x, y) { const L = quadroLivro(), k = livro.pede, r = C.raioBola(L); if (x < L.x - 20 || x > L.x + L.w + 20 || y < L.y || y > L.y + L.h) return false; let n = 1; for (let i = 1; i <= C.MAX; i++) if (y < C.alturaBola(L, i) + r * 1.09) n = i; if (livro.azuis[k] !== n) som('toc', 0.4); livro.azuis[k] = n; $('aqui').hidden = false; mao(null); return true; }
 function ligarToques() {
@@ -233,8 +233,8 @@ const longeDe = (o) => { const [x, y] = lugar(o), { w, h } = C.medidasDe(o.nome,
 function calor(dt, t) {
     const antes = estado.p.slice(), v = estado.vai;
     if (v) { const a = v.nome ? (v.nome === 'mao' || achar(v.nome) ? ponta(v.nome) : estado.p) : v.p, k = 1 - Math.exp(-dt * (v.dedo ? 26 : 9)); estado.p = [estado.p[0] + (a[0] - estado.p[0]) * k, estado.p[1] + (a[1] - estado.p[1]) * k]; if (Math.hypot(a[0] - estado.p[0], a[1] - estado.p[1]) < 1 && !v.nome && !v.dedo) estado.vai = null; }
-    const anda = Math.hypot(estado.p[0] - antes[0], estado.p[1] - antes[1]) / Math.max(dt, 0.001); quieto = anda < 60 * U() ? quieto + dt : 0; giro += (Math.max(-0.22, Math.min(0.22, (estado.p[0] - antes[0]) / Math.max(dt, 0.001) * 0.00016)) - giro) * Math.min(1, dt * 9);
-    if (estado.ferramenta === null || estado.pondo || escAlvo !== 1) { estado.contato = null; return; }
+    const anda = Math.hypot(estado.p[0] - antes[0], estado.p[1] - antes[1]) / Math.max(dt, 0.001); quieto = anda < 60 * U() ? quieto + dt : 0; const deita = estado.busca && estado.contato && C.COISAS[estado.contato]?.incl; giro += ((deita || Math.max(-0.22, Math.min(0.22, (estado.p[0] - antes[0]) / Math.max(dt, 0.001) * 0.00016))) - giro) * Math.min(1, dt * (deita ? 5 : 9));
+    if (estado.ferramenta === null || estado.pondo || estado.naMao || escAlvo !== 1) { estado.contato = null; return; }
     // o que ela toca: uma coisa, ou o chão de pedra, quando fica parada nele. No escuro, só vale como encostar se ela parar ali
     const voando = v && v.nome && Math.hypot(ponta(v.nome)[0] - estado.p[0], ponta(v.nome)[1] - estado.p[1]) > 16 * U(); let o = voando ? null : sob(...estado.p, estado.busca ? 0 : 6);
     if (estado.busca && quieto < 0.12 && !estado.achados.includes(o?.nome)) o = null; if (!o && estado.fase !== 'mistura' && !livro && quieto > 0.25 && !toque && estado.p[1] > fundoChao()) o = estado.busca ? null : { nome: 'chao', t: TUNEL };
@@ -242,7 +242,7 @@ function calor(dt, t) {
     if (nome !== estado.contato) { if (estado.contato && estado.faz > 0.25 && estado.alvoT !== undefined && Math.abs(estado.alvoT - estado.t) > FOLGA && !estado.preso && estado.contato === estado.pede) { estado.cedos++; faltou = estado.alvoT; faltouAte = t + 2.6; } estado.contato = nome; estado.faz = 0; if (nome && !estado.parados.has(nome) && estado.ferramenta === 'termo') som(nome === 'cha' || nome === 'cantil' || nome === 'panela' ? 'puf' : 'toc', 0.25); }
     const ddt = dt * (RAPIDO ? 9 : 1); estado.faz += ddt; const T0 = estado.t;
     if (estado.ferramenta === 'mao') {   // a mão sente a pressa com que o calor vai embora
-        const f = nome && nome !== 'chao' ? PELE - tato(nome) : 0; estado.frio = f / 24; if (f) { faiscas.soltar(dt, -f * 1.5, estado.p, [estado.p[0], estado.p[1] + 40 * U()], 26 * U()); if (nome === 'martelo') arrepio = 1; if (estado.faz > 1.1 && !estado.parados.has(nome)) { estado.parados.add(nome); som('toc', 0.4); } } return;
+        const f = nome && nome !== 'chao' ? PELE - tato(nome) : 0; estado.frio = f / 24; if (f) { faiscas.soltar(dt, -f * 1.3, [estado.p[0], estado.p[1] - 46 * U()], [estado.p[0] + (Math.random() - 0.5) * 210 * U(), estado.p[1] + (10 + Math.random() * 45) * U()], 22 * U()); if (nome === 'martelo') arrepio = 1; if (estado.faz > 0.8 && !estado.parados.has(nome)) { estado.parados.add(nome); som('toc', 0.4); } } return;
     }
     if (nome) {
         estado.alvoT = o.t; estado.t = passo(estado.t, o.t, ddt); const q = fluxo(T0, o.t), dentro = [estado.p[0], estado.p[1] + 26 * U()];
@@ -257,7 +257,7 @@ const falando = (quem) => falante === quem && Voz.falando && Math.sin(relogio * 
 function coisasEm(c, so = null) { for (const o of [...estado.coisas].sort((a, b) => a.y - b.y)) if (!o.fora && (!so || so(o))) C.coisa(c, o.nome, ...lugar(o), UO(o)); }
 function pinturaDoTermo(c) {
     const [x, y] = estado.p, u = U();
-    if (estado.ferramenta === 'mao') { const i = C.IMG.mao, tr = arrepio * Math.sin(relogio * 60) * 3 * u, h = 250 * u, w = h * (i ? i.naturalWidth / i.naturalHeight : 0.6); if (i) { c.drawImage(i, x - w / 2 + tr, y - h + 40 * u, w, h); } else { c.fillStyle = '#a9714b'; c.beginPath(); c.arc(x + tr, y, 34 * u, 0, 7); c.fill(); } if (estado.frio > 0.3 && estado.contato) { c.globalAlpha = Math.min(0.75, estado.frio * 0.8); const r = 80 * u; c.drawImage(mancha('90,170,255'), x - r + tr, y - r, r * 2, r * 2); c.globalAlpha = 1; } return; }
+    if (estado.ferramenta === 'mao') { const i = C.IMG.mao, tr = arrepio * Math.sin(relogio * 60) * 3 * u, h = 380 * u, w = h * (i ? i.naturalWidth / i.naturalHeight : 0.6); if (i) { c.drawImage(i, x - w / 2 + tr, y - h + 40 * u, w, h); } else { c.fillStyle = '#a9714b'; c.beginPath(); c.arc(x + tr, y, 34 * u, 0, 7); c.fill(); } if (estado.frio > 0.3 && estado.contato) { c.globalAlpha = Math.min(0.5, estado.frio * 0.55); const r = 88 * u; c.drawImage(mancha('90,170,255'), x - r + tr, y - r - 40 * u, r * 2, r * 2); c.globalAlpha = 1; } return; }
     C.termometro(c, x, y + (estado.contato || toque || estado.preso ? 0 : Math.sin(relogio * 2.2) * 3 * u), estado.t, u, { esc, medidas: estado.medidas, azul: estado.azul, pulso, faltou: relogio < faltouAte ? faltou : null, giro });
 }
 function desenhar(c, dt, t) {
@@ -276,6 +276,7 @@ function desenhar(c, dt, t) {
             } else if (tioX > 0) C.boneco(c, tioPose, w * (1.25 - 0.4 * tioX), py(R(1, 0.85)), alt * R(0.76, 0.86), null, (1 - tioX) * 0.5 + (Voz.falando ? Math.sin(t * 6) * 0.018 : 0));
             coisasEm(c);
         }
+        if (estado.canecas?.length) { const n = estado.canecas.length; C.caldo(c, ...lugar(achar('panela')), u, estado.canecas.filter(k => k === 'cha').length / n, n); }
         const cha = achar('cha'); if (cha && !cha.fora && cha.t > 40) { const [x, y] = lugar(cha); C.fumaca(c, x, y - 140 * u, u, t); } const P = achar('panela'); if (P && P.t > 20) { const [x, y] = lugar(P); C.fumaca(c, x, y - 150 * u, u, t, (P.t - TUNEL) / 56); }
         if (estado.escolhe || estado.escolhido) for (const o of estado.coisas) { if (!estado.escolhido || estado.escolhido === o.nome) { const [x, y] = lugar(o), r = (estado.escolhido ? 92 : 84 + Math.sin(t * 5) * 6) * u; c.strokeStyle = '#2f8fd8'; c.lineWidth = 6 * u; c.beginPath(); c.ellipse(x, y - 4 * u, r, r * 0.34, 0, 0, 7); c.stroke(); } }
         if (estado.esconde) for (const o of estado.coisas) if (C.COISAS[o.nome].gente) { const [x, y] = lugar(o), r = (110 + Math.sin(t * 4) * 6) * u; c.strokeStyle = 'rgba(255,220,120,0.85)'; c.lineWidth = 5 * u; c.setLineDash([14 * u, 12 * u]); c.beginPath(); c.ellipse(x, y - 6 * u, r, r * 0.3, 0, 0, 7); c.stroke(); c.setLineDash([]); }
@@ -293,7 +294,7 @@ function desenhar(c, dt, t) {
         if (estado.busca && folego > 12) { const o = estado.coisas.filter(p => C.COISAS[p.nome].gente && !estado.achados.includes(p.nome)).sort((a, b) => longeDe(a) - longeDe(b))[0]; if (o) { const [x, y] = lugar(o); C.fumaca(c, x, y - C.medidasDe(o.nome, UO(o)).h * 0.7, u, t, 0.5 + 0.5 * Math.sin(t * 1.5)); } }
     }
     if (livro) C.caderno(c, quadroLivro(), { ...livro, t });
-    if (estado.canecas?.length) { const [x, y] = lugar(achar('panela')), n = estado.canecas.length, l = 40 * u; estado.canecas.forEach((k, i) => C.icone(c, k, x + (i - (n - 1) / 2) * l * 1.08, y + 20 * u - 0 * l, l)); }
+    if (estado.canecas?.length) { const [x, y] = lugar(achar('panela')), n = estado.canecas.length, l = Math.min(44, 190 / n) * u; estado.canecas.forEach((k, i) => C.icone(c, k, x + (i - (n - 1) / 2) * l * 0.9, y - 52 * u, l)); }
     if (estado.ferramenta && !estado.naMao) pinturaDoTermo(c);
     // a frente da caneca, por cima da pontinha mergulhada
     const f = estado.contato && achar(estado.contato); if (f && !f.fora && C.COISAS[f.nome].borda && !estado.escuro && estado.ferramenta === 'termo') C.frente(c, f.nome, ...lugar(f), u);
