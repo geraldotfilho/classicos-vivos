@@ -11,7 +11,6 @@
  "Olhe as pedrinhas. Qual dos dois túneis é o mais comprido?": "qual-287d1357.mp3",
  "Isso! A voz demorou mais, porque foi mais longe.": "compridoSim-72dff025.mp3",
  "É o outro! Lá a voz demorou mais, porque foi mais longe.": "compridoNao-63b17f25.mp3",
- "Meu tio está neste túnel aqui. Toque, que eu chamo!": "grande-0b111731.mp3",
  "Tio!": "grito-21b8e6a5.mp3",
  "Conte comigo: uma pedrinha de cada vez, até ele responder.": "conta-f828d8ca.mp3",
  "Como vai longe esta voz...": "ainda-01f14caf.mp3",
@@ -39,10 +38,11 @@
  "Uma batida só, e eu ouvi duas vezes!": "duas-450909e7.mp3",
  "Conte da primeira batida até a segunda. Em qual toca Hans está?": "ondeHans-d3850a7f.mp3",
  "Aqui.": "hansAqui-1c195723.mp3",
- "Desta vez eu não dobrei: o som só veio, não foi!": "semDobrar-08cbf2a8.mp3",
  "Daí, a segunda batida chega em outra pedrinha. Olhe!": "hansNao-8dc02408.mp3",
  "Agora é a sua vez! Esconda meu tio no túnel.": "esconda-713e0b2e.mp3",
  "Passe para alguém. Quem pegar tem de achar meu tio!": "passe-e61aa728.mp3",
  "Toque em mim e conte. Onde ele está?": "ache-6967b71b.mp3",
- "Achado! E eu nem respirei!": "achado-ce548b76.mp3"
+ "Achado! E eu nem respirei!": "achado-ce548b76.mp3",
+ "Meu tio está neste túnel aqui. Toque, que eu chamo!": "grande-6466cbe4.mp3",
+ "Desta vez eu não dobrei: o som fez uma viagem só!": "semDobrar-73de1085.mp3"
 }

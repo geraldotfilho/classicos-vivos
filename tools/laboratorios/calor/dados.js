@@ -22,7 +22,7 @@ export const FALAS = {
     longe: ['axel', 'Olhe onde parou! Entre a pedra e o chá.'],
     bom: ['axel', 'Sobe no quente, desce no frio. Ele não quebrou!'],
 
-    dormir: ['tio', 'Então, cama! Hans, apague a luz!'],
+    dormir: ['tio', 'Então, vamos dormir! Hans, apague a luz!'],
     pronto: ['hans', 'Pronto.'],
     jogo: ['axel', 'Estou sem sono. Vamos brincar de está quente, está frio?'],
     regra: ['axel', 'Ache a coisa mais quente do túnel. Vá pelo risquinho!'],

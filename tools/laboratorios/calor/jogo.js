@@ -37,17 +37,18 @@ const fundoChao = () => tela.h * (tela.emPe ? 0.56 : 0.5);     // onde o chão c
 const py = (fy) => fundoChao() + (base() - fundoChao()) * fy, fyDe = (y) => (y - fundoChao()) / (base() - fundoChao());
 const lugar = (o) => [o.x * tela.w, py(o.y)];
 const R = (p, d) => tela.emPe ? p : d;
-const ALT = () => R(540, 430) * U();                            // altura dos bonecos em pé
-const AXEL = () => [tela.w * R(0.19, 0.17), py(R(0.42, 0.55))], TIO = () => [tela.w * (tioPose === 'tio-mede' ? R(0.75, 0.82) : R(0.83, 0.84)), py(R(0.42, 0.55))];
+const ALT = () => R(540, 450) * U();                            // altura dos bonecos em pé
+const AXEL = () => [tela.w * R(0.19, 0.17), py(R(0.42, 0.76))], TIO = () => [tela.w * (tioPose === 'tio-mede' ? R(0.75, 0.82) : R(0.83, 0.84)), py(R(0.42, 0.76))];
 /* O punho do meu tio, na pose de medir: segura a tábua do termômetro pelo meio */
 const punho = () => { const [x, y] = TIO(), a = ALT() * 0.969, i = C.IMG['tio-mede'], l = a * (i ? i.naturalWidth / i.naturalHeight : 0.73); return [x - l * 0.43, y - a * 0.545 + 178 * U()]; };
 const palma = () => { const [x, y] = AXEL(), a = ALT(); return [x + a * 0.6154 * 0.29, y - a * 0.505]; };
 const achar = (nome) => estado.coisas.find(o => o.nome === nome);
 /* longe: quem está no fundo do túnel aparece menor */
 const UO = (o) => U() * (o.longe ? 0.72 + 0.28 * o.y : 1);
-const por = (lista, longe = false) => { estado.coisas = lista.map(([nome, x, y, t = TUNEL]) => ({ nome, x, y, t, luz: 0, longe })); };
-const DIA = () => por(R([['cha', 0.22, 0.95, CHA], ['pedra', 0.5, 1], ['cantil', 0.78, 0.96]], [['cha', 0.33, 0.97, CHA], ['pedra', 0.5, 1], ['cantil', 0.67, 0.97]]));
-const NOITE_EM = () => R([['tio', 0.27, 0.24], ['hans', 0.81, 0.3], ['axel', 0.5, 1], ['cha', 0.52, 0.44], ['manta', 0.83, 0.74], ['cantil', 0.12, 0.66], ['martelo', 0.33, 0.64]], [['tio', 0.17, 0.5], ['hans', 0.81, 0.5], ['axel', 0.52, 1], ['cha', 0.39, 0.36], ['manta', 0.64, 0.34], ['cantil', 0.92, 0.97], ['martelo', 0.2, 0.98]]).map(([n, x, y]) => [n, x, y, n === 'cha' ? depois(CHA, NOITE) : C.COISAS[n].gente ? depois(PELE, NOITE, true) : TUNEL]);
+let refazer = null;   // a mesma cena para a outra posição do tablet
+const por = (lista, longe = false) => { refazer = lista; estado.coisas = lista().map(([nome, x, y, t = TUNEL]) => ({ nome, x, y, t, luz: 0, longe })); };
+const DIA = () => por(() => R([['cha', 0.22, 0.95, CHA], ['pedra', 0.5, 1], ['cantil', 0.78, 0.96]], [['cha', 0.33, 0.97, CHA], ['pedra', 0.5, 1], ['cantil', 0.67, 0.97]]));
+const NOITE_EM = () => R([['tio', 0.27, 0.24], ['hans', 0.81, 0.3], ['axel', 0.5, 1], ['cha', 0.52, 0.44], ['manta', 0.83, 0.74], ['cantil', 0.12, 0.66], ['martelo', 0.33, 0.64]], [['tio', 0.17, 0.5], ['hans', 0.81, 0.5], ['axel', 0.52, 1], ['cha', 0.39, 0.36], ['manta', 0.64, 0.34], ['cantil', 0.77, 0.97], ['martelo', 0.2, 0.98]]).map(([n, x, y]) => [n, x, y, n === 'cha' ? depois(CHA, NOITE) : C.COISAS[n].gente ? depois(PELE, NOITE, true) : TUNEL]);
 const COMECO = () => [tela.w * R(0.6, 0.51), py(0.02)];      // de onde a busca no escuro parte: longe de todo mundo
 const quadroLivro = () => tela.emPe ? { x: tela.w * 0.5 - 330 * U(), y: 88 + folga() * 0.4, w: 660 * U(), h: Math.min(tela.h * 0.42, 560 * U()) } : { x: tela.w * 0.035, y: 86 + folga() * 0.4, w: tela.w * 0.5, h: base() - 104 };
 
@@ -100,7 +101,7 @@ async function pressa() {
 /* ---------- 3. O palpite ---------- */
 /* A criança prende a marca azul no vidro, onde acha que o risquinho vai parar */
 async function palpitar(vivo, r, fala) {
-    estado.preso = true; toque = null; estado.azul = null; voar([tela.w * 0.5, tela.h * R(0.68, 0.76)]); escAlvo = R(1.55, 1.25); estado.t = Math.min(estado.t, graus(2)); if (fala) dizer(FALAS[fala]); await espera(0.5); if (!vivo()) return null;
+    estado.preso = true; toque = null; estado.azul = null; voar([tela.w * 0.5, tela.h * R(0.68, 0.6)]); escAlvo = R(1.55, 1.1); estado.t = Math.min(estado.t, graus(2)); if (fala) dizer(FALAS[fala]); await espera(0.5); if (!vivo()) return null;
     estado.pondo = true; let ok = false; $('aqui').onclick = () => { if (estado.azul !== null) ok = true; }; auto = () => { auto = null; estado.azul = r; ok = true; };
     mao((t) => { const u = 0.5 + 0.5 * Math.sin(t * 1.4); return [estado.p[0] - 50 * U() * esc, estado.p[1] + C.T.Y(1 + u * 6) * U() * esc]; });
     if (!await ate(() => ok, vivo)) return null; estado.pondo = false; $('aqui').hidden = true; mao(null); auto = null; som('toc', 0.5); escAlvo = 1; return estado.azul;
@@ -131,7 +132,7 @@ async function buscar(vivo, reage) {
 }
 async function escuro() {
     const vivo = novaCena(), direto = estado.fase !== 'palpite'; if (direto) { limpar(); DIA(); estado.p = descanso(); } estado.fase = 'escuro'; estado.preso = true; estado.medidas = []; estado.azul = null; tioPose = 'tio-contente'; estado.t = TUNEL;
-    if (!await falas(vivo, 'dormir', 'pronto')) return; som('toc', 0.5); await animar(1.1, u => { veu = u; }, vivo); if (!vivo()) return; por(NOITE_EM(), true); estado.escuro = 1; estado.p = COMECO(); estado.vai = null; await animar(1, u => { veu = 1 - u; }, vivo);
+    if (!await falas(vivo, 'dormir', 'pronto')) return; som('toc', 0.5); await animar(1.1, u => { veu = u; }, vivo); if (!vivo()) return; por(NOITE_EM, true); estado.escuro = 1; estado.p = COMECO(); estado.vai = null; await animar(1, u => { veu = 1 - u; }, vivo);
     if (!await falas(vivo, 'jogo')) return; dizer(FALAS.regra); if (!await buscar(vivo, { cha: 'chaFrio', manta: 'manta' })) return;
     estado.ferramenta = null; som('tlim', 0.5); await animar(1.6, u => { estado.escuro = 1 - u; }, vivo); if (!vivo()) return; if (!await falas(vivo, 'tres')) return; await espera(0.8); if (!vivo()) return; await animar(0.6, u => { veu = u; }, vivo); if (vivo()) descida();
 }
@@ -139,7 +140,7 @@ async function escuro() {
 /* ---------- 5. A descida ---------- */
 const TINTAS = [null, 'rgba(60,150,120,0.55)', 'rgba(50,120,190,0.6)', 'rgba(130,80,210,0.55)'];
 async function descida() {
-    const vivo = novaCena(); limpar(); estado.fase = 'descida'; por(R([['pedra', 0.5, 1]], [['pedra', 0.77, 1]])); livro = { azuis: [], vermelhas: [], vez: 0, pede: null, linhas: 0 }; veu = 1; const bolso = () => { estado.t = graus(3.4); const [x, y] = descanso(); estado.p = [x, y - 150 * U()]; }; bolso();
+    const vivo = novaCena(); limpar(); estado.fase = 'descida'; por(() => R([['pedra', 0.5, 1]], [['pedra', 0.77, 1]])); livro = { azuis: [], vermelhas: [], vez: 0, pede: null, linhas: 0 }; veu = 1; const bolso = () => { estado.t = graus(3.4); const [x, y] = descanso(); estado.p = [x, y - 150 * U()]; }; bolso();
     await animar(0.6, u => { veu = 1 - u; }, vivo); if (!await falas(vivo, 'descer')) return; const fala = dizer(FALAS.acho); await animar(0.5, () => {}, vivo);
     for (let k = 0; k < 4; k++) {
         livro.vez = k; const certo = palpiteDeAxel(k + 1);
@@ -157,8 +158,8 @@ async function descida() {
 
 /* ---------- Jogar de novo ---------- */
 async function maoEngana() {
-    const vivo = novaCena(); limpar(); estado.fase = 'mao'; animado = true; por(R([['pedra', 0.2, 0.96], ['martelo', 0.5, 1], ['meia', 0.8, 0.96]], [['pedra', 0.34, 1], ['martelo', 0.52, 1], ['meia', 0.7, 1]])); estado.ferramenta = 'mao'; axelPose = 'axel-ouve'; estado.p = [tela.w * 0.5, py(0.35)]; estado.preso = false;
-    dizer(FALAS.maoToque); const tres = ['martelo', 'meia', 'pedra'], falta = () => tres.find(n => !estado.parados.has(n)); mao(() => falta() ? ponta(falta()) : null); auto = () => voar(falta()); if (!await ate(() => !falta(), vivo)) return; await espera(0.8);
+    const vivo = novaCena(); limpar(); estado.fase = 'mao'; animado = true; por(() => R([['pedra', 0.2, 0.96], ['martelo', 0.5, 1], ['meia', 0.8, 0.96]], [['pedra', 0.34, 1], ['martelo', 0.52, 1], ['meia', 0.7, 1]])); estado.ferramenta = 'mao'; axelPose = 'axel-ouve'; estado.p = [tela.w * 0.5, py(0.35)]; estado.preso = false;
+    dizer(FALAS.maoToque); const tres = ['martelo', 'meia', 'pedra'], falta = () => tres.find(n => !estado.parados.has(n)); mao(() => falta() ? ponta(falta()) : null); auto = () => { const n = falta(); if (n) voar(n); }; if (!await ate(() => !falta(), vivo)) return; await espera(0.8);
     if (!vivo()) return; mao(null); estado.escolhe = true; dizer(FALAS.maoQual); auto = () => { estado.escolhido = 'martelo'; }; if (!await ate(() => estado.escolhido, vivo)) return; estado.escolhe = false; auto = null; som('toc', 0.5); await espera(0.5);
     estado.ferramenta = 'termo'; estado.t = PELE; estado.p = [tela.w * 0.5, py(0.2)]; estado.contato = null; dizer(FALAS.maoAgora); for (const n of [estado.escolhido, ...tres.filter(n => n !== estado.escolhido)]) if (!await pedir(vivo, n)) return;
     estado.preso = true; axelPose = 'axel-espanto'; if (!await falas(vivo, 'maoEmpate')) return; axelPose = 'axel-ouve'; estado.ferramenta = 'mao'; voar('martelo'); const f = dizer(FALAS.maoFerro); await espera(2.6); if (!vivo()) return; voar('meia'); await f; await espera(1.2); if (vivo()) fim(false);
@@ -170,7 +171,7 @@ async function despejar(vivo, nome) {
     estado.canecas.push(nome); P.t = mistura(estado.canecas.filter(n => n === 'cha').length, estado.canecas.filter(n => n === 'cantil').length); await espera(0.25); await animar(0.35, u => { Object.assign(tCaneca, { x: alvo[0] + (x0 - alvo[0]) * u, y: alvo[1] + (y0 - alvo[1]) * u, g: -lado * 1.5 * (1 - u) }); }, vivo); tCaneca = null; o.fora = false; return vivo();
 }
 async function chaApressado() {
-    const vivo = novaCena(); limpar(); estado.fase = 'mistura'; animado = true; por(R([['cha', 0.17, 0.96, CHA], ['panela', 0.5, 1], ['cantil', 0.83, 0.96]], [['cha', 0.33, 1, CHA], ['panela', 0.5, 1], ['cantil', 0.67, 1]])); axelPose = 'axel-ouve'; tioPose = 'tio-contente'; estado.p = [tela.w * 0.5, py(0.1)]; estado.t = TUNEL; estado.canecas = []; const P = achar('panela');
+    const vivo = novaCena(); limpar(); estado.fase = 'mistura'; animado = true; por(() => R([['cha', 0.17, 0.96, CHA], ['panela', 0.5, 1], ['cantil', 0.83, 0.96]], [['cha', 0.33, 1, CHA], ['panela', 0.5, 1], ['cantil', 0.67, 1]])); axelPose = 'axel-ouve'; tioPose = 'tio-contente'; estado.p = [tela.w * 0.5, py(0.1)]; estado.t = TUNEL; estado.canecas = []; const P = achar('panela');
     if (!await falas(vivo, 'chaPressa')) return; tioPose = 'tio-espera';
     for (const [canecas, onde, fala] of [[['cha', 'cantil'], 'chaOnde', 'chaMeio'], [['cha', 'cantil', 'cantil'], 'chaDuas', 'chaPerto']]) {
         estado.canecas = []; P.t = TUNEL; estado.medidas = []; estado.azul = null; estado.contato = null; estado.preso = true; voar([tela.w * 0.5, py(0.1)]); const f = dizer(FALAS[onde]); for (const n of canecas) if (!await despejar(vivo, n)) return; await f; if (!vivo()) return;
@@ -182,7 +183,7 @@ async function chaApressado() {
     if (!await ate(() => !ocupado && estado.canecas.length && Math.abs(P.t - estado.alvo) < 0.5 && empatou(estado.t, P.t), vivo)) return; estado.serve = false; auto = null; mao(null); pulso = 1; som('tlim', 0.5); tioPose = 'tio-contente'; if (!await falas(vivo, 'chaSim')) return; fim(false);
 }
 async function esconder() {
-    const vivo = novaCena(); limpar(); estado.fase = 'esconder'; por(NOITE_EM(), true); estado.ferramenta = null; estado.esconde = true; estado.preso = false; $('ajuda').hidden = true; let ok = false; $('aqui').hidden = false; $('aqui').textContent = 'Esconder!'; $('aqui').onclick = () => { ok = true; }; dizer(FALAS.esconda);
+    const vivo = novaCena(); limpar(); estado.fase = 'esconder'; por(NOITE_EM, true); estado.ferramenta = null; estado.esconde = true; estado.preso = false; $('ajuda').hidden = true; let ok = false; $('aqui').hidden = false; $('aqui').textContent = 'Esconder!'; $('aqui').onclick = () => { ok = true; }; dizer(FALAS.esconda);
     mao((t) => { const [x, y] = ponta('tio'), u = 0.5 + 0.5 * Math.sin(t * 1.6); return [x + u * 160 * U(), y + u * 90 * U()]; }); if (!await ate(() => ok, vivo)) return; $('aqui').hidden = true; $('aqui').textContent = 'É aqui!'; estado.esconde = false; mao(null); $('passar').hidden = false; dizer(FALAS.passe); let pegou = false; $('peguei').onclick = () => { pegou = true; };
     estado.escuro = 1; estado.ferramenta = 'termo'; estado.t = TUNEL; estado.p = COMECO(); if (!await ate(() => pegou, vivo)) return; $('passar').hidden = true; $('ajuda').hidden = false; dizer(FALAS.regra); if (!await buscar(vivo, null)) return; estado.ferramenta = null; await animar(1.4, u => { estado.escuro = 1 - u; }, vivo); if (await falas(vivo, 'tres')) fim(false);
 }
@@ -269,7 +270,7 @@ function desenhar(c, dt, t) {
         if (dorme) coisasEm(c);
         else {
             const alt = ALT(); if (!livro) {
-                if (estado.fase !== 'mistura' && estado.fase !== 'mao') C.coisa(c, 'hans', w * R(0.5, 0.67), py(R(0, 0.2)), u * R(0.72, 0.8));
+                if (estado.fase !== 'mistura' && estado.fase !== 'mao') C.coisa(c, 'hans', w * R(0.5, 0.595), py(R(0, 0.36)), u * R(0.72, 0.74));
                 C.boneco(c, axelPose, ...AXEL(), alt, falando('axel') ? 'axel-fala' : axelPose === 'axel-espanto' ? 'axel-espanto' : animado ? 'axel-sorri' : 'axel-ouve', falante === 'axel' && Voz.falando ? Math.sin(t * 4) * 0.008 : 0);
                 if (estado.naMao) pinturaDoTermo(c);
                 C.boneco(c, tioPose, ...TIO(), alt * 1.02, null, falante === 'tio' && Voz.falando ? Math.sin(t * 6) * 0.018 : 0);
@@ -279,7 +280,7 @@ function desenhar(c, dt, t) {
         if (estado.canecas?.length) { const n = estado.canecas.length; C.caldo(c, ...lugar(achar('panela')), u, estado.canecas.filter(k => k === 'cha').length / n, n); }
         const cha = achar('cha'); if (cha && !cha.fora && cha.t > 40) { const [x, y] = lugar(cha); C.fumaca(c, x, y - 140 * u, u, t); } const P = achar('panela'); if (P && P.t > 20) { const [x, y] = lugar(P); C.fumaca(c, x, y - 150 * u, u, t, (P.t - TUNEL) / 56); }
         if (estado.escolhe || estado.escolhido) for (const o of estado.coisas) { if (!estado.escolhido || estado.escolhido === o.nome) { const [x, y] = lugar(o), r = (estado.escolhido ? 92 : 84 + Math.sin(t * 5) * 6) * u; c.strokeStyle = '#2f8fd8'; c.lineWidth = 6 * u; c.beginPath(); c.ellipse(x, y - 4 * u, r, r * 0.34, 0, 0, 7); c.stroke(); } }
-        if (estado.esconde) for (const o of estado.coisas) if (C.COISAS[o.nome].gente) { const [x, y] = lugar(o), r = (110 + Math.sin(t * 4) * 6) * u; c.strokeStyle = 'rgba(255,220,120,0.85)'; c.lineWidth = 5 * u; c.setLineDash([14 * u, 12 * u]); c.beginPath(); c.ellipse(x, y - 6 * u, r, r * 0.3, 0, 0, 7); c.stroke(); c.setLineDash([]); }
+        if (estado.esconde) for (const o of estado.coisas) if (C.COISAS[o.nome].gente) { const [x, y] = lugar(o), r = C.medidasDe(o.nome, UO(o)).w * 0.56 + Math.sin(t * 4) * 5 * u; c.strokeStyle = 'rgba(255,220,120,0.85)'; c.lineWidth = 5 * u; c.setLineDash([14 * u, 12 * u]); c.beginPath(); c.ellipse(x, y - 14 * u, r, r * 0.24, 0, 0, 7); c.stroke(); c.setLineDash([]); }
     }
     // o túnel no escuro: a mesma pintura quase apagada, o mapa do calor e quem já foi achado
     if (estado.escuro > 0) {
@@ -305,7 +306,7 @@ function desenhar(c, dt, t) {
 }
 function arrumar() {
     document.body.classList.toggle('alcas', !!folga()); $('aqui').style.top = `${tela.h - folga() - 176}px`; if (estado.fase === 'abrindo') return;
-    const d = arrumar.antes; if (d && (d[0] !== tela.w || d[1] !== tela.h)) { estado.p = [estado.p[0] * tela.w / d[0], estado.p[1] * tela.h / d[1]]; estado.vai = estado.contato && (estado.contato === 'mao' || achar(estado.contato)) ? { nome: estado.contato } : null; mapa.limpar(tela.w, tela.h); if (estado.pondo) voar([tela.w * 0.5, tela.h * R(0.68, 0.76)]); } arrumar.antes = [tela.w, tela.h];
+    const d = arrumar.antes; if (d && (d[0] !== tela.w || d[1] !== tela.h)) { if (d[0] > d[1] !== tela.w > tela.h && refazer && estado.fase !== 'esconder') for (const [nome, x, y] of refazer()) { const o = achar(nome); if (o) Object.assign(o, { x, y }); } if (escAlvo !== 1) escAlvo = R(1.55, 1.1); estado.p = [estado.p[0] * tela.w / d[0], estado.p[1] * tela.h / d[1]]; estado.vai = estado.naMao ? { p: punho() } : estado.contato && (estado.contato === 'mao' || achar(estado.contato)) ? { nome: estado.contato } : livro ? { nome: 'pedra' } : null; mapa.limpar(tela.w, tela.h); if (estado.pondo) voar([tela.w * 0.5, tela.h * R(0.68, 0.6)]); } arrumar.antes = [tela.w, tela.h];
 }
 
 /* ---------- Abrir ---------- */

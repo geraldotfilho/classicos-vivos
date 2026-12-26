@@ -43,7 +43,11 @@ export function frente(c, nome, x, y, U) {
 export function caldo(c, x, y, U, chas, n) { const { w, h } = medidasDe('panela', U), cor = [[96, 140, 168], [158, 84, 30]], m = cor[0].map((v, k) => Math.round(v + (cor[1][k] - v) * chas)), e = 0.72 + 0.035 * Math.min(8, n); c.fillStyle = `rgb(${m})`; c.beginPath(); c.ellipse(x, y - h * (0.6 + 0.018 * Math.min(8, n)), w * 0.33 * e, h * 0.15 * e, 0, 0, 7); c.fill(); c.fillStyle = 'rgba(255,240,215,0.28)'; c.beginPath(); c.ellipse(x - w * 0.09, y - h * (0.625 + 0.018 * Math.min(8, n)), w * 0.12 * e, h * 0.04 * e, 0, 0, 7); c.fill(); }
 export function tunel(c, w, h, zoom = 1, tinta = null) {
     const i = IMG[h > w ? 'tunel-p' : 'tunel-d'];
-    if (i) { const e = Math.max(w / i.naturalWidth, h / i.naturalHeight) * zoom, a = i.naturalWidth * e, b = i.naturalHeight * e; c.drawImage(i, (w - a) / 2, h - b + (b - h) * 0.42, a, b); }
+    if (i) {
+        const e = Math.max(w / i.naturalWidth, h / i.naturalHeight) * zoom, a = i.naturalWidth * e, b = i.naturalHeight * e, x = (w - a) / 2, y = h - b + (b - h) * 0.42;
+        if (h > w) c.drawImage(i, x, y, a, b);
+        else { const W = i.naturalWidth, H = i.naturalHeight; c.drawImage(i, 0, 0, W, H * 0.68, x, y, a, b * 0.575 + 1); c.drawImage(i, 0, H * 0.68, W, H * 0.32, x, y + b * 0.575, a, b * 0.425); }   // deitado: estica o chão, para caber gente e coisas em cima dele
+    }
     else { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#5c4a66'); g.addColorStop(0.45, '#8a5f4a'); g.addColorStop(1, '#4b3a3c'); c.fillStyle = g; c.fillRect(0, 0, w, h); }
     if (tinta) { c.globalCompositeOperation = 'soft-light'; c.fillStyle = tinta; c.fillRect(0, 0, w, h); c.globalCompositeOperation = 'source-over'; }
 }

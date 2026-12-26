@@ -55,6 +55,6 @@ writeFileSync(`${saida}/index.html`, `<!DOCTYPE html><html lang="pt-BR"><head><m
 <main><section class="b" id="decisoes"><h2>O que a noite decidiu por você</h2><div class="decs">${decs}</div></section>
 <section class="b" id="leitura" style="padding-top:0"><h2>Para ler com o seu filho</h2><div class="guia">${D.leitura.join('')}</div></section>
 <div class="b" style="padding-top:0"><div>${caps}</div></div>
-<section class="b topo" id="geral"><h2>Para terminar</h2><section style="display:block;margin-top:16px">${campo('geral', 'Anotação geral, sobre a Parte 1 toda', true, 'Qualquer coisa que não coube acima')}<p style="margin-top:16px"><button type="button" id="copiar">Copiar todas as notas</button></p></section></section></main>
+<section class="b topo" id="geral"><h2>Para terminar</h2><section style="display:block;margin-top:16px">${campo('geral', 'Anotação geral, sobre a Parte ${L.parte} toda', true, 'Qualquer coisa que não coube acima')}<p style="margin-top:16px"><button type="button" id="copiar">Copiar todas as notas</button></p></section></section></main>
 <script>${js}</script></body></html>`);
 console.log(`${saida}/index.html: ${L.paginas.length} páginas`);

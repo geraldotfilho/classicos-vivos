@@ -45,7 +45,7 @@ export const FALAS = {
     duas: ['axel', 'Uma batida só, e eu ouvi duas vezes!'],
     ondeHans: ['axel', 'Conte da primeira batida até a segunda. Em qual toca Hans está?'],
     hansAqui: ['hans', 'Aqui.'],
-    semDobrar: ['axel', 'Desta vez eu não dobrei: o som só veio, não foi!'],
+    semDobrar: ['axel', 'Desta vez eu não dobrei: o som fez uma viagem só!'],
     hansNao: ['axel', 'Daí, a segunda batida chega em outra pedrinha. Olhe!'],
 
     esconda: ['axel', 'Agora é a sua vez! Esconda meu tio no túnel.'],

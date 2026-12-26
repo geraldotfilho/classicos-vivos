@@ -11,7 +11,7 @@
     "build:enderecos": "node tools/build-enderecos.mjs",
     "build:previas": "python3 tools/previas-de-link.py",
     "build:laboratorios": "node tools/build-laboratorios.mjs",
-    "testar:laboratorios": "esbuild tools/laboratorios/areias/testar.mjs --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar-areias.mjs --log-level=error && node node_modules/.cache/testar-areias.mjs && node --no-warnings tools/laboratorios/caixa/testar.mjs && node --no-warnings tools/laboratorios/sombra/testar.mjs",
+    "testar:laboratorios": "esbuild tools/laboratorios/areias/testar.mjs --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar-areias.mjs --log-level=error && node node_modules/.cache/testar-areias.mjs && node --no-warnings tools/laboratorios/caixa/testar.mjs && node --no-warnings tools/laboratorios/sombra/testar.mjs && node --no-warnings tools/laboratorios/calor/testar.mjs && node --no-warnings tools/laboratorios/camadas/testar.mjs && node --no-warnings tools/laboratorios/eco/testar.mjs",
     "build:sw": "npm run build:enderecos && node tools/build-sw.mjs && npm run situacao",
     "build:audio": "node tools/otimizar-audio.mjs",
     "testar:audio": "python3 tools/testar-audio-gate.py",
