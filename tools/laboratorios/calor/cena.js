@@ -3,24 +3,23 @@ import { mancha, corAos, redondo } from './tela.js';
 import { risco, RISCOS } from './calor.js';
 
 export const IMG = {};
-const NOMES = ['tunel', 'cha', 'agua', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'lanterna', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'tio-ouve', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
+const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'lanterna', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'tio-ouve', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
 export const carregar = (aviso) => { let n = 0; return Promise.all(NOMES.map(nome => new Promise(fim => { const i = new Image(), ok = () => { aviso(++n / NOMES.length); fim(); }; i.onload = () => { IMG[nome] = i; (i.decode ? i.decode() : Promise.resolve()).then(ok, ok); }; i.onerror = ok; i.src = `./pintura/${nome}.webp`; }))); };
 
-/* prop: largura ÷ altura; alt: altura na tela (em U); boca: onde a pontinha encosta, do pé para cima e do centro para o lado (fração da altura); fundo: o que
-   fica na frente da pontinha (canecas); cor: a forma provisória; raio: até onde vale encostar */
+/* prop: largura ÷ altura; alt: altura na tela (em U); boca: onde a pontinha encosta, do pé para cima e do centro para o lado (fração da altura); borda: a beirada
+   da frente, que cobre a pontinha mergulhada (de, até, altura dos lados e puxada do meio, em frações da pintura); cor: a forma provisória; raio: até onde vale encostar */
 export const COISAS = {
-    cha: { alt: 150, boca: [0, 0.62], borda: 0.72, cor: '#b0633a' },
-    agua: { alt: 135, boca: [0, 0.6], borda: 0.72, cor: '#5b8fb0' },
+    cha: { alt: 150, boca: [0.14, 0.74], borda: [0.3, 1, 0.13, 0.42], cor: '#b0633a' },
     pedra: { alt: 104, boca: [0, 0.86], cor: '#4b4654' },
     cantil: { alt: 150, boca: [0, 0.5], cor: '#7a5a34' },
-    manta: { alt: 110, boca: [0, 0.72], cor: '#b08a7a' },
+    manta: { alt: 116, boca: [0, 0.6], cor: '#b08a7a' },
     martelo: { alt: 96, boca: [0, 0.5], cor: '#8a8f98' },
     meia: { alt: 112, boca: [0, 0.5], cor: '#d3b98a' },
-    panela: { alt: 170, boca: [0, 0.5], borda: 0.74, cor: '#51545c' },
+    panela: { alt: 172, boca: [0, 0.68], borda: [0.12, 0.87, 0.2, 0.58], cor: '#51545c' },
     lanterna: { alt: 170, boca: [0, 0.5], cor: '#8a6a3a' },
-    tio: { img: 'tio-dorme', alt: 190, boca: [0, 0.5], cor: '#1f7f82', gente: true },
-    hans: { img: 'hans', alt: 330, boca: [0, 0.5], cor: '#8fb7cc', gente: true },
-    axel: { img: 'axel-deita', alt: 200, boca: [0, 0.5], cor: '#a63d2c', gente: true }
+    tio: { img: 'tio-dorme', alt: 176, boca: [-0.35, 0.45], cor: '#1f7f82', gente: true },
+    hans: { img: 'hans', alt: 310, boca: [0, 0.5], cor: '#8fb7cc', gente: true },
+    axel: { img: 'axel-deita', alt: 164, boca: [0.4, 0.45], cor: '#a63d2c', gente: true }
 };
 const prop = (n, reserva = 1) => { const i = IMG[n]; return i ? i.naturalWidth / i.naturalHeight : reserva; };
 export const medidasDe = (nome, U) => { const o = COISAS[nome], h = o.alt * U; return { h, w: h * prop(o.img || nome, o.gente && nome !== 'hans' ? 1.9 : 1) }; };
@@ -35,27 +34,28 @@ export function coisa(c, nome, x, y, U, sombra = true) {
 }
 /* A frente da caneca, por cima da pontinha mergulhada: tudo abaixo da curva da beirada */
 export function frente(c, nome, x, y, U) {
-    const o = COISAS[nome]; if (!o.borda) return; const { w, h } = medidasDe(nome, U), b = y - h * o.borda, i = IMG[nome];
-    c.save(); c.beginPath(); c.moveTo(x - w / 2, b); c.quadraticCurveTo(x, b + h * 0.2, x + w / 2, b); c.lineTo(x + w / 2, y); c.lineTo(x - w / 2, y); c.closePath(); c.clip();
+    const o = COISAS[nome]; if (!o.borda) return; const { w, h } = medidasDe(nome, U), i = IMG[nome];
+    const [x0, x1, yb, yc] = o.borda, a = x - w / 2, e = y - h; c.save(); c.beginPath(); c.moveTo(a, y); c.lineTo(a, e + h * yb); c.lineTo(a + w * x0, e + h * yb); c.quadraticCurveTo(a + w * (x0 + x1) / 2, e + h * yc, a + w * x1, e + h * yb); c.lineTo(a + w, y); c.closePath(); c.clip();
     if (i) c.drawImage(i, x - w / 2, y - h, w, h); else { c.fillStyle = o.cor; c.fillRect(x - w / 2, y - h, w, h); } c.restore();
 }
 export function tunel(c, w, h, zoom = 1, tinta = null) {
-    const i = IMG.tunel;
+    const i = IMG[h > w ? 'tunel-p' : 'tunel-d'];
     if (i) { const e = Math.max(w / i.naturalWidth, h / i.naturalHeight) * zoom, a = i.naturalWidth * e, b = i.naturalHeight * e; c.drawImage(i, (w - a) / 2, h - b + (b - h) * 0.42, a, b); }
     else { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#5c4a66'); g.addColorStop(0.45, '#8a5f4a'); g.addColorStop(1, '#4b3a3c'); c.fillStyle = g; c.fillRect(0, 0, w, h); }
     if (tinta) { c.globalCompositeOperation = 'soft-light'; c.fillStyle = tinta; c.fillRect(0, 0, w, h); c.globalCompositeOperation = 'source-over'; }
 }
 /* Boneco em pé: caixa de 512 × 832. As caras do Axel saem iguais nas poses: a de falar entra por cima da outra, como em stop-motion */
-export function boneco(c, pose, x, y, alt, cara = null, balanco = 0) {
-    const i = IMG[pose], w = alt * 512 / 832; c.save(); c.translate(x, y); c.rotate(balanco);
-    c.globalAlpha = 0.5; c.drawImage(mancha('8,6,14', 0.1), -w * 0.42, -alt * 0.05, w * 0.84, alt * 0.09); c.globalAlpha = 1;
-    if (i) { c.drawImage(i, -w / 2, -alt, w, alt); const k = cara && cara !== pose && IMG[cara]; if (k) c.drawImage(k, 0, 0, k.naturalWidth, k.naturalHeight * 0.262, -w / 2, -alt, w, alt * 0.262); }
+export function boneco(c, pose, x, y, alt, cara = null, balanco = 0, espelho = false) {
+    const i = IMG[pose], w = alt * 512 / 832; c.save(); c.translate(x, y); c.rotate(balanco); if (espelho) c.scale(-1, 1);
+    c.globalAlpha = 0.5; c.drawImage(mancha('8,6,14', 0.1), -w * 0.46, -alt * 0.075, w * 0.84, alt * 0.09); c.globalAlpha = 1;
+    if (i && Math.abs(i.naturalWidth / i.naturalHeight - 512 / 832) > 0.004) { const a = alt * 0.95, l = a * i.naturalWidth / i.naturalHeight; c.drawImage(i, -l / 2, -a - alt * 0.025, l, a); }   // recorte justo: pés no meio
+    else if (i) { c.drawImage(i, -w / 2, -alt, w, alt); const k = cara && cara !== pose && IMG[cara]; if (k) c.drawImage(k, 0, 0, k.naturalWidth, k.naturalHeight * 0.262, -w / 2, -alt, w, alt * 0.262); }
     else { c.fillStyle = pose.startsWith('axel') ? '#a63d2c' : '#1f7f82'; redondo(c, -w * 0.24, -alt * 0.7, w * 0.48, alt * 0.7, w * 0.12); c.fill(); c.fillStyle = '#a9714b'; c.beginPath(); c.arc(0, -alt * 0.8, alt * 0.11, 0, 7); c.fill(); }
     c.restore();
 }
 
 /* O termômetro, com a origem no centro da pontinha. Y(r): a altura do risco r, em U */
-export const T = { Y: (r) => -(66 + r * 29), topo: 356, meia: 39 };
+export const T = { Y: (r) => -(66 + r * 29), caixa: [-45, -362, 90, 334] };
 export function termometro(c, x, y, t, U, { esc = 1, medidas = [], azul = null, pulso = 0, faltou = null, giro = 0 } = {}) {
     const u = U * esc; c.save(); c.translate(x, y); c.rotate(giro); c.scale(u, u);
     const i = IMG.termometro;
@@ -66,6 +66,7 @@ export function termometro(c, x, y, t, U, { esc = 1, medidas = [], azul = null, 
     const topo = T.Y(Math.max(-0.6, Math.min(8.6, risco(t))));
     c.fillStyle = '#e02d25'; c.beginPath(); c.arc(0, 0, 14.5, 0, 7); c.fill(); redondo(c, -5, topo, 10, -topo, 5); c.fill();
     c.fillStyle = 'rgba(255,255,255,0.75)'; c.beginPath(); c.arc(-5, -5, 4, 0, 7); c.fill(); redondo(c, -7, -330, 2.6, 312, 1.3); c.fill();
+    if (i) for (const g of [0.217, 0.735]) c.drawImage(i, i.naturalWidth * 0.2, i.naturalHeight * g, i.naturalWidth * 0.6, i.naturalHeight * 0.036, T.caixa[0] + T.caixa[2] * 0.2, T.caixa[1] + T.caixa[3] * g, T.caixa[2] * 0.6, T.caixa[3] * 0.036);   // as presilhas, por cima do vidro
     c.strokeStyle = '#fff1d2'; c.lineCap = 'round'; c.lineWidth = 3.4; for (let r = 1; r <= RISCOS; r++) { const g = T.Y(r); c.beginPath(); c.moveTo(14, g); c.lineTo(28, g); c.moveTo(-14, g); c.lineTo(-28, g); c.stroke(); }
     if (pulso > 0) { c.globalAlpha = pulso; c.drawImage(mancha('255,226,140'), -46, topo - 46, 92, 92); c.globalAlpha = 1; }
     if (faltou !== null) { const g = T.Y(risco(faltou)); c.setLineDash([4, 6]); c.strokeStyle = '#e02d25'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, topo); c.lineTo(0, g); c.stroke(); c.setLineDash([]); }

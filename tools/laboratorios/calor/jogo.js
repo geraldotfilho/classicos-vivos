@@ -42,7 +42,7 @@ const AXEL = () => [tela.w * R(0.19, 0.17), py(R(0.42, 0.55))], TIO = () => [tel
 const palma = () => { const [x, y] = AXEL(), a = ALT(); return [x + a * 0.6154 * 0.29, y - a * 0.505]; };
 const achar = (nome) => estado.coisas.find(o => o.nome === nome);
 const por = (lista) => { estado.coisas = lista.map(([nome, x, y, t = TUNEL]) => ({ nome, x, y, t, luz: 0 })); };
-const DIA = () => por(R([['cha', 0.22, 0.95, CHA], ['pedra', 0.5, 1], ['agua', 0.78, 0.96]], [['cha', 0.36, 0.97, CHA], ['pedra', 0.5, 1], ['agua', 0.64, 0.97]]));
+const DIA = () => por(R([['cha', 0.22, 0.95, CHA], ['pedra', 0.5, 1], ['cantil', 0.78, 0.96]], [['cha', 0.36, 0.97, CHA], ['pedra', 0.5, 1], ['cantil', 0.64, 0.97]]));
 const NOITE_EM = () => R([['tio', 0.27, 0.2], ['hans', 0.77, 0.3], ['axel', 0.52, 0.98], ['cha', 0.5, 0.42], ['manta', 0.83, 0.74], ['cantil', 0.13, 0.62], ['martelo', 0.42, 0.66]], [['tio', 0.2, 0.42], ['hans', 0.79, 0.5], ['axel', 0.52, 0.98], ['cha', 0.42, 0.42], ['manta', 0.62, 0.38], ['cantil', 0.86, 0.96], ['martelo', 0.22, 0.95]]).map(([n, x, y]) => [n, x, y, n === 'cha' ? depois(CHA, NOITE) : C.COISAS[n].gente ? depois(PELE, NOITE, true) : TUNEL]);
 const quadroLivro = () => tela.emPe ? { x: tela.w * 0.5 - 330 * U(), y: 88 + folga() * 0.4, w: 660 * U(), h: Math.min(tela.h * 0.42, 560 * U()) } : { x: tela.w * 0.035, y: 86 + folga() * 0.4, w: tela.w * 0.5, h: base() - 104 };
 
@@ -82,7 +82,7 @@ async function encostar() {
     const vivo = novaCena(); limpar(); estado.fase = 'encostar'; DIA(); estado.t = TUNEL; estado.p = descanso(); tela.respirar();
     if (!await falas(vivo, 'convite')) return; if (!await pedir(vivo, 'cha', { fala: 'cha' }) || !await falas(vivo, 'parou')) return;
     if (!await pedir(vivo, 'pedra', { fala: 'pedra' }) || !await falas(vivo, 'desceu')) return;
-    if (!await pedir(vivo, 'agua', { fala: 'agua' }) || !await falas(vivo, 'empate')) return; await espera(0.4); if (vivo()) pressa();
+    if (!await pedir(vivo, 'cantil', { fala: 'agua' }) || !await falas(vivo, 'empate')) return; await espera(0.4); if (vivo()) pressa();
 }
 /* ---------- 2. A pressa do meu tio ---------- */
 async function pressa() {
@@ -101,7 +101,7 @@ async function palpitar(vivo, r, fala) {
     if (!await ate(() => ok, vivo)) return null; estado.pondo = false; $('aqui').hidden = true; mao(null); auto = null; som('toc', 0.5); escAlvo = 1; return estado.azul;
 }
 async function palpite() {
-    const vivo = novaCena(); if (estado.fase !== 'pressa') { limpar(); DIA(); estado.p = descanso(); for (const [n, r] of [['cha', 8], ['pedra', 1], ['agua', 1]]) estado.medidas.push({ nome: n, r }); } estado.fase = 'palpite'; estado.t = TUNEL;
+    const vivo = novaCena(); if (estado.fase !== 'pressa') { limpar(); DIA(); estado.p = descanso(); for (const [n, r] of [['cha', 8], ['pedra', 1], ['cantil', 1]]) estado.medidas.push({ nome: n, r }); } estado.fase = 'palpite'; estado.t = TUNEL;
     const p = await palpitar(vivo, 4.5, 'pergunta'); if (p === null) return; estado.maoAberta = true; voar([tela.w * 0.5, py(0.6)]); if (!await pedir(vivo, 'mao', { fala: 'confira' })) return;
     if (!await falas(vivo, Math.abs(p - risco(PELE)) < 0.9 ? 'acertou' : 'longe')) return; axelPose = 'axel-espanto'; estado.maoAberta = false; estado.preso = true; voar(descanso()); if (!await falas(vivo, 'bom')) return; escuro();
 }
@@ -162,18 +162,18 @@ async function maoEngana() {
 async function despejar(vivo, nome) {
     const o = achar(nome), [x0, y0] = lugar(o), P = achar('panela'), [px, pyy] = lugar(P), h = C.medidasDe('panela', U()).h, lado = nome === 'cha' ? -1 : 1, alvo = [px + lado * h * 0.62, pyy - h * 0.72]; o.fora = true;
     tCaneca = { nome, x: x0, y: y0, g: 0 }; await animar(0.45, u => { Object.assign(tCaneca, { x: x0 + (alvo[0] - x0) * u, y: y0 + (alvo[1] - y0) * u - Math.sin(u * 3.14) * 60 * U() }); }, vivo); await animar(0.35, u => { tCaneca.g = -lado * u * 1.5; }, vivo); som('tchibum', 0.35);
-    estado.canecas.push(nome); P.t = mistura(estado.canecas.filter(n => n === 'cha').length, estado.canecas.filter(n => n === 'agua').length); await espera(0.25); await animar(0.35, u => { Object.assign(tCaneca, { x: alvo[0] + (x0 - alvo[0]) * u, y: alvo[1] + (y0 - alvo[1]) * u, g: -lado * 1.5 * (1 - u) }); }, vivo); tCaneca = null; o.fora = false; return vivo();
+    estado.canecas.push(nome); P.t = mistura(estado.canecas.filter(n => n === 'cha').length, estado.canecas.filter(n => n === 'cantil').length); await espera(0.25); await animar(0.35, u => { Object.assign(tCaneca, { x: alvo[0] + (x0 - alvo[0]) * u, y: alvo[1] + (y0 - alvo[1]) * u, g: -lado * 1.5 * (1 - u) }); }, vivo); tCaneca = null; o.fora = false; return vivo();
 }
 async function chaApressado() {
-    const vivo = novaCena(); limpar(); estado.fase = 'mistura'; por(R([['cha', 0.17, 0.96, CHA], ['panela', 0.5, 1], ['agua', 0.83, 0.96]], [['cha', 0.33, 1, CHA], ['panela', 0.5, 1], ['agua', 0.67, 1]])); axelPose = 'axel-ouve'; tioPose = 'tio-contente'; estado.p = [tela.w * 0.5, py(0.1)]; estado.t = TUNEL; estado.canecas = []; const P = achar('panela');
+    const vivo = novaCena(); limpar(); estado.fase = 'mistura'; por(R([['cha', 0.17, 0.96, CHA], ['panela', 0.5, 1], ['cantil', 0.83, 0.96]], [['cha', 0.33, 1, CHA], ['panela', 0.5, 1], ['cantil', 0.67, 1]])); axelPose = 'axel-ouve'; tioPose = 'tio-contente'; estado.p = [tela.w * 0.5, py(0.1)]; estado.t = TUNEL; estado.canecas = []; const P = achar('panela');
     if (!await falas(vivo, 'chaPressa')) return; tioPose = 'tio-ouve';
-    for (const [canecas, onde, fala] of [[['cha', 'agua'], 'chaOnde', 'chaMeio'], [['cha', 'agua', 'agua'], 'chaDuas', 'chaPerto']]) {
+    for (const [canecas, onde, fala] of [[['cha', 'cantil'], 'chaOnde', 'chaMeio'], [['cha', 'cantil', 'cantil'], 'chaDuas', 'chaPerto']]) {
         estado.canecas = []; P.t = TUNEL; estado.medidas = []; estado.azul = null; estado.contato = null; estado.preso = true; voar([tela.w * 0.5, py(0.1)]); const f = dizer(FALAS[onde]); for (const n of canecas) if (!await despejar(vivo, n)) return; await f; if (!vivo()) return;
         estado.t = TUNEL; const p = await palpitar(vivo, risco(P.t), null); if (p === null) return; if (!await pedir(vivo, 'panela', { anota: false }) || !await falas(vivo, fala)) return; await espera(0.7); if (!vivo()) return;
     }
     const receitas = [[2, 1], [1, 3], [3, 1]], [a, b] = estado.receita = receitas[Math.floor(Math.random() * 3)]; estado.canecas = []; P.t = TUNEL; estado.alvo = mistura(a, b); estado.azul = risco(estado.alvo); voar('panela'); estado.preso = true; tioPose = 'tio-mede'; dizer(FALAS.chaAlvo); estado.serve = true; let ocupado = false;
     estado.servir = async (n) => { if (ocupado || !estado.serve) return; ocupado = true; if (estado.canecas.length >= 8) { tioPose = 'tio-contente'; som('puf', 0.5); estado.canecas = []; P.t = TUNEL; await espera(0.6); } await despejar(vivo, n); ocupado = false; };
-    const chas = () => estado.canecas.filter(n => n === 'cha').length, aguas = () => estado.canecas.length - chas(); mao(() => estado.canecas.length ? null : ponta('cha')); auto = async () => { if (ocupado) return; if (chas() * b > a * aguas() || (!aguas() && chas() >= a)) await estado.servir('agua'); else await estado.servir('cha'); };
+    const chas = () => estado.canecas.filter(n => n === 'cha').length, aguas = () => estado.canecas.length - chas(); mao(() => estado.canecas.length ? null : ponta('cha')); auto = async () => { if (ocupado) return; if (chas() * b > a * aguas() || (!aguas() && chas() >= a)) await estado.servir('cantil'); else await estado.servir('cha'); };
     if (!await ate(() => !ocupado && estado.canecas.length && Math.abs(P.t - estado.alvo) < 0.5 && empatou(estado.t, P.t), vivo)) return; estado.serve = false; auto = null; mao(null); pulso = 1; som('tlim', 0.5); tioPose = 'tio-contente'; if (!await falas(vivo, 'chaSim')) return; fim(false);
 }
 async function esconder() {
@@ -197,7 +197,7 @@ function ligarToques() {
         if (toque) return; const x = e.clientX, y = e.clientY; if (maoAte) maoAte.desde = performance.now(); try { c.setPointerCapture(e.pointerId); } catch { /* toque simulado */ } const T = { id: e.pointerId, x, y, andou: false };
         if (estado.pondo) { toque = { ...T, que: 'azul' }; marcaAzul(y); return; }
         if (livro && livro.pede !== null && bolinhas(x, y)) { toque = { ...T, que: 'bolas' }; return; }
-        if (estado.serve) { const o = sob(x, y, 24); if (o && (o.nome === 'cha' || o.nome === 'agua')) estado.servir(o.nome); return; }
+        if (estado.serve) { const o = sob(x, y, 24); if (o && (o.nome === 'cha' || o.nome === 'cantil')) estado.servir(o.nome); return; }
         if (estado.esconde) { const o = sob(x, y, 8); if (o) toque = { ...T, que: 'gente', o, dx: o.x * tela.w - x, dy: lugar(o)[1] - y }; return; }
         if (estado.escolhe) { const o = sob(x, y, 24); if (o) estado.escolhido = o.nome; return; }
         if (estado.preso) return; const perto = noTermo(x, y); toque = { ...T, que: 'termo', perto, dx: perto ? estado.p[0] - x : 0, dy: perto ? estado.p[1] - y : PEGA() };
@@ -234,7 +234,7 @@ function calor(dt, t) {
     const voando = v && v.nome && Math.hypot(ponta(v.nome)[0] - estado.p[0], ponta(v.nome)[1] - estado.p[1]) > 16 * U(); let o = voando ? null : sob(...estado.p, estado.busca ? 0 : 6);
     if (estado.busca && quieto < 0.12 && !estado.achados.includes(o?.nome)) o = null; if (!o && estado.fase !== 'mistura' && !livro && quieto > 0.25 && !toque && estado.p[1] > fundoChao()) o = estado.busca ? null : { nome: 'chao', t: TUNEL };
     const nome = o && estado.fase === 'mistura' && o.nome !== 'panela' ? null : o?.nome === 'chao' && achar('pedra') && estado.fase !== 'mao' ? 'pedra' : o?.nome || null;
-    if (nome !== estado.contato) { if (estado.contato && estado.faz > 0.25 && estado.alvoT !== undefined && Math.abs(estado.alvoT - estado.t) > 5 && !estado.preso && estado.contato === estado.pede) { estado.cedos++; faltou = estado.alvoT; faltouAte = t + 2.6; } estado.contato = nome; estado.faz = 0; if (nome && !estado.parados.has(nome) && estado.ferramenta === 'termo') som(nome === 'cha' || nome === 'agua' || nome === 'panela' ? 'puf' : 'toc', 0.25); }
+    if (nome !== estado.contato) { if (estado.contato && estado.faz > 0.25 && estado.alvoT !== undefined && Math.abs(estado.alvoT - estado.t) > 5 && !estado.preso && estado.contato === estado.pede) { estado.cedos++; faltou = estado.alvoT; faltouAte = t + 2.6; } estado.contato = nome; estado.faz = 0; if (nome && !estado.parados.has(nome) && estado.ferramenta === 'termo') som(nome === 'cha' || nome === 'cantil' || nome === 'panela' ? 'puf' : 'toc', 0.25); }
     const ddt = dt * (RAPIDO ? 9 : 1); estado.faz += ddt; const T0 = estado.t;
     if (estado.ferramenta === 'mao') {   // a mão sente a pressa com que o calor vai embora
         const f = nome && nome !== 'chao' ? PELE - tato(nome) : 0; estado.frio = f / 24; if (f) { faiscas.soltar(dt, -f * 1.5, estado.p, [estado.p[0], estado.p[1] + 40 * U()], 26 * U()); if (nome === 'martelo') arrepio = 1; if (estado.faz > 1.1 && !estado.parados.has(nome)) { estado.parados.add(nome); som('toc', 0.4); } } return;
@@ -264,9 +264,9 @@ function desenhar(c, dt, t) {
         if (dorme) coisasEm(c);
         else {
             const alt = ALT(); if (!livro) {
-                if (C.IMG.hans && estado.fase !== 'mistura' && estado.fase !== 'mao' && tela.emPe === false) C.coisa(c, 'hans', w * 0.655, py(0.2), u * 0.8);
+                if (estado.fase !== 'mistura' && estado.fase !== 'mao') C.coisa(c, 'hans', w * R(0.5, 0.67), py(R(0, 0.2)), u * R(0.72, 0.8));
                 C.boneco(c, axelPose, ...AXEL(), alt, falando('axel') ? 'axel-fala' : axelPose === 'axel-espanto' ? 'axel-espanto' : 'axel-ouve', falante === 'axel' && Voz.falando ? Math.sin(t * 4) * 0.008 : 0);
-                C.boneco(c, tioPose, ...TIO(), alt * 1.02, null, falante === 'tio' && Voz.falando ? Math.sin(t * 6) * 0.018 : 0);
+                C.boneco(c, tioPose, ...TIO(), alt * 1.02, null, falante === 'tio' && Voz.falando ? Math.sin(t * 6) * 0.018 : 0, tioPose === 'tio-ouve');
             } else if (tioX > 0) C.boneco(c, tioPose, w * (1.25 - 0.4 * tioX), py(R(0.8, 0.75)), alt * 0.9, null, (1 - tioX) * 0.5 + (Voz.falando ? Math.sin(t * 6) * 0.018 : 0));
             coisasEm(c);
         }

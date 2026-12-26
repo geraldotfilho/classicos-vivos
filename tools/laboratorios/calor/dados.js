@@ -6,8 +6,8 @@ export const FALAS = {
     parou: ['axel', 'Parou! Agora ele está tão quente quanto o chá.'],
     pedra: ['axel', 'E na pedra do túnel?'],
     desceu: ['axel', 'Desceu! O calor foi embora para a pedra.'],
-    agua: ['axel', 'Agora a água, que dormiu aqui com a gente.'],
-    empate: ['axel', 'Nem se mexeu! A água e a pedra empataram.'],
+    agua: ['axel', 'E no cantil, que dormiu aqui com a gente?'],
+    empate: ['axel', 'Nem se mexeu! O cantil e a pedra empataram.'],
 
     tioPressa: ['tio', 'Deixe comigo! Eu meço muito mais rápido!'],
     tioErro: ['tio', 'Pronto! Meu chá está frio. Quebrou!'],
@@ -41,7 +41,7 @@ export const FALAS = {
     quantas: ['axel', 'Quantas bolinhas ponho agora no meu palpite?'],
     umaMais: ['axel', 'Uma a mais em cada parada. Assim, ó!'],
     escada: ['axel', 'Meu palpite virou uma escada. A medida ficou no chão!'],
-    estranho: ['axel', 'O termômetro está certo. Então o estranho é o túnel!'],
+    estranho: ['axel', 'O termômetro está certo. Esquisito é o túnel!'],
     tioPonto: ['tio', 'Ponto para mim! Vamos, vamos, vamos!'],
     porque: ['axel', 'Mas por que ele não esquenta? Isso eu ainda não sei.'],
 
@@ -52,9 +52,9 @@ export const FALAS = {
     maoFerro: ['axel', 'O ferro puxa o calor da mão depressa. A lã, bem devagar.'],
 
     chaPressa: ['tio', 'Não aguento esperar esfriar! Ponho água fria no chá!'],
-    chaOnde: ['axel', 'Um chá e uma água. Onde o risquinho vai parar?'],
+    chaOnde: ['axel', 'Uma caneca de chá, uma de água. Onde o risquinho vai parar?'],
     chaMeio: ['axel', 'Bem no meio! O calor do chá se dividiu.'],
-    chaDuas: ['axel', 'E com um chá e duas águas?'],
+    chaDuas: ['axel', 'E uma de chá com duas de água?'],
     chaPerto: ['axel', 'Mais perto da água, porque tem mais água.'],
     chaAlvo: ['tio', 'Quero o meu bem na marca azul! Vá pondo as canecas!'],
     chaSim: ['tio', 'Perfeito! E eu nem precisei esperar!'],
