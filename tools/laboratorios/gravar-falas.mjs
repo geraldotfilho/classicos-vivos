@@ -21,7 +21,9 @@ const ELENCO = {
     hans: { voz: 'pt-br-podcaster-7', estilo: 'big calm Icelandic mountain guide, a man of very few words; low, serene, unhurried, matter-of-fact' }
 };
 // Só no pedido, para a voz acertar; a legenda não muda
-const dito = (t) => t.replace(/ATCHIM/g, 'atchim').replace('Sem abrir! Grauben pediu.', 'Sem abrir! A Gráuben pediu.');
+const dito = (t) => t.replace(/ATCHIM/g, 'atchim').replace(/^Zzz\.\.\./, 'Hmmm...').replace(/ *Zzz\.\.\.$/, '').replace('Sem abrir! Grauben pediu.', 'Sem abrir! A Gráuben pediu.');
+// Quem fala dormindo ("Zzz...") muda de jeito, não de voz
+const estiloDe = (f) => ELENCO[f.quem].estilo + (/Zzz/.test(f.texto) ? '; TALKING IN HIS SLEEP: drowsy, slow, mumbling happily, half asleep, soft' : '');
 const [jogo, ...resto] = process.argv.slice(2);
 const tem = (x) => resto.includes(x), so = tem('--so') ? resto[resto.indexOf('--so') + 1].split(',') : null;
 const { FALAS } = await import(pathToFileURL(join(AQUI, jogo, 'dados.js')).href);
@@ -56,7 +58,7 @@ function guardar(f, b, preco) {
     console.log(`  ✅ ${f.id} (${f.quem})`);
 }
 async function gravar(f) {
-    const { voz, estilo } = ELENCO[f.quem];
+    const { voz } = ELENCO[f.quem], estilo = estiloDe(f);
     for (let t = 0, cheio = 0; t < 2; t++) {   // a 2ª tentativa vai no Standard
         const r = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
             method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -81,7 +83,7 @@ async function gravarEmLote(falas) {
     let nome = existsSync(arq) ? readFileSync(arq, 'utf8') : '';
     if (!nome) {
         const requests = falas.map(f => ({ metadata: { key: f.id }, request: {
-            contents: [{ role: 'user', parts: [{ text: dito(f.texto), speechMetadata: { style: ELENCO[f.quem].estilo } }] }],
+            contents: [{ role: 'user', parts: [{ text: dito(f.texto), speechMetadata: { style: estiloDe(f) } }] }],
             generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: ELENCO[f.quem].voz } } } }
         } }));
         nome = (await json(`${API}/models/gemini-3.8-flash-tts:batchGenerateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ batch: { display_name: `classicos-vivos laboratorio ${jogo}`, input_config: { requests: { requests } } } }) })).name;

@@ -52,7 +52,7 @@ Concha é coisa de praia. Como é que ela foi parar ali? Só se aquela parede, m
 
 No dia seguinte, achei peixes. Um deles saiu inteiro numa lasca de pedra, com todas as espinhas no lugar. — Tio, um peixe! — Depois, Axel! — No outro, a parede ficou preta, eu me encostei para descansar, e a minha mão ficou preta também. Era {{CARVÃO|CAR • VÃO|⚫}}, que um dia já foi floresta. Numa lasca dele havia o desenho de uma folha, fininho como se fosse a lápis. Cocei o nariz, de tão espantado. Depois segurei meu tio pelo queixo, para ele olhar de uma vez. — Depois, Axel, depois! — disse ele, e foi embora com cinco dedos pretos na cara. Achei melhor não contar. Ele olhou para o meu nariz e também não contou. Hans olhou para nós dois e não disse nada, mas isso, com Hans, é normal.
 
-Quando paramos para dormir, Hans sacudiu o cantil perto do ouvido. Fez um barulhinho curto: chec. O meu cantil e o do meu tio já estavam vazios.
+Quando paramos para dormir, Hans sacudiu o cantil perto do ouvido. Fez um barulhinho curto: chec. O meu cantil e o do meu tio já estavam vazios. Meu tio nem ouviu: já dormia, de botas, para não perder tempo de manhã.
 
 As minhas pernas doíam de um jeito esquisito. Pus os três achados em fila, no chão, perto da lanterna: o tatuzinho, o peixe e a folha. Aquela parede queria me contar uma história, e eu não sabia nem por onde ela começava. Por cima ou por baixo?
 
