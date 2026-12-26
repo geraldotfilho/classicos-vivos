@@ -50,4 +50,4 @@ body.alcas #fala { bottom: 50px; }
 #passar { position: fixed; inset: 0; z-index: 9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; background: #1b1526; color: #fff3d6; font: 600 34px Fredoka, sans-serif; text-align: center; }
 #passar p { margin: 0; }
 @media (orientation: landscape) { #fim { left: 78%; } }
-@media (orientation: portrait) { #fim { top: 69%; } #caminhos { left: 56%; top: 62%; } }
+@media (orientation: portrait) { #fim { top: 69%; } #caminhos { left: 50%; top: 73%; } }

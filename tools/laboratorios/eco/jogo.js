@@ -270,7 +270,7 @@ function quadro(dt, t) {
     // as pedrinhas do cordão
     const R = noMapa ? raioTunel() : raioArco(), pts = []; if (estado.livreCresce) estado.ponta = estado.conta;
     for (let i = 0; i < 24; i++) { const p = P[i], ha = i < estado.conta; p.te = ha ? R : 0; if (!ha) continue; const z = noMapa ? noCordao(i) : noArco(i); p.tx = z.x; p.ty = z.y; if (i < estado.conta - 1 || Math.hypot(p.x - z.x, p.y - z.y) < R * 1.5) pts.push(p); }
-    if (pts.length) { if (noMapa) { const n = estado.conta, d = cordao(n, estado.ponta); if (estado.ponta < n - 0.2) { const k = Math.min(n - 1, Math.max(0, Math.round(d.dobra))); pts.splice(k, 0, emTunel(d.dobra)); } pts.unshift(emTunel(0)); if (estado.ponta < n) pts.push(emTunel(estado.ponta, raioTunel() * 1.08)); } else pts.unshift({ x: a.x + a.alt * 0.12, y: a.y - a.alt * 0.42 }); }
+    if (pts.length) { if (noMapa) { const n = estado.conta, d = cordao(n, estado.ponta); if (estado.ponta < n - 0.2) { const k = Math.min(n - 1, Math.max(0, Math.round(d.dobra))); pts.splice(k, 0, emTunel(d.dobra)); } pts.unshift(emTunel(0)); if (estado.ponta < n) pts.push(emTunel(estado.ponta, raioTunel() * 1.08)); } else pts.unshift(c.o === 'p' ? { x: a.x - a.alt * 0.13, y: a.y - a.alt * 0.4 } : { x: a.x + a.alt * 0.12, y: a.y - a.alt * 0.42 }); }
     c.cordao(pts, R * 0.5);
     // as pedrinhas das duas bocas
     for (const k of [0, 1]) { const b = c.boca(k), n = estado.bocaConta?.[k] || 0; for (let i = 0; i < 8; i++) { const p = P[24 + k * 8 + i], ha = i < n; p.te = ha ? Math.max(10, b.r * 0.15) : 0; if (!ha) { p.x = b.x; p.y = b.y; } p.tx = b.x + (i - (n - 1) / 2) * Math.max(24, b.r * 0.36); p.ty = b.y + b.r * 1.42; } }
