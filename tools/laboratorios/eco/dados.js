@@ -1,0 +1,55 @@
+// Falas do laboratório 6 (ficha: ./FICHA.md). [quem, texto]: a narração lê daqui.
+export const FALAS = {
+    chega: ['tio', 'Axel! Estou ouvindo você!'],
+    luz: ['axel', 'É meu tio! No escuro, eu imagino a voz como uma luz.'],
+    toque: ['axel', 'Bata na pedra com o dedo. A sua batida também corre!'],
+    cristal: ['axel', 'Cristais! A batida bate neles e volta para mim.'],
+    pingos: ['axel', 'Pingos de pedra! Este teto já foi lava.'],
+    lanterna: ['axel', 'Minha lanterna apagou. Mas o som não precisa de luz!'],
+
+    bocas: ['axel', 'Dois túneis iguaizinhos. Toque num, que eu grito lá dentro.'],
+    oi: ['axel', 'Oi!'],
+    fundo: ['axel', 'A parede do fundo devolveu o meu oi! Agora o outro.'],
+    qual: ['axel', 'Olhe as pedrinhas. Qual dos dois túneis é o mais comprido?'],
+    compridoSim: ['axel', 'Isso! A voz demorou mais, porque foi mais longe.'],
+    compridoNao: ['axel', 'É o outro! Lá a voz demorou mais, porque foi mais longe.'],
+
+    grande: ['axel', 'Meu tio está neste túnel aqui. Toque, que eu chamo!'],
+    grito: ['axel', 'Tio!'],
+    conta: ['axel', 'Conte comigo: uma pedrinha de cada vez, até ele responder.'],
+    ainda: ['axel', 'Como vai longe esta voz...'],
+    demora: ['tio', 'Estou aqui! Por que você demorou tanto?'],
+    eu: ['axel', 'Eu? Foi o senhor que demorou! Vinte e quatro pedrinhas!'],
+
+    mapa: ['axel', 'Imagine o túnel assim. Eu fico nesta ponta.'],
+    palpite: ['axel', 'E meu tio, onde está? Ponha ele no túnel.'],
+    teste: ['axel', 'Vou gritar de novo. Olhe a voz andando!'],
+    tarde: ['axel', 'Acabaram as pedrinhas, e a resposta ainda está no caminho!'],
+    cedo: ['axel', 'A resposta já voltou, e ainda sobrou pedrinha!'],
+    outra: ['axel', 'Então ele não está aí. Experimente outro lugar!'],
+    bem: ['axel', 'Voltou junto com a última pedrinha! É aí mesmo!'],
+    voltou: ['axel', 'A voz foi... e voltou! Então o cordão também tem que voltar.'],
+    dobre: ['axel', 'Puxe a ponta do cordão até mim.'],
+    doze: ['axel', 'Doze para ir, doze para voltar! Meu tio está na dobra!'],
+    tres: ['axel', 'A cada três pedrinhas, um quilômetro, como no trovão. Separe de três em três!'],
+    quatro: ['axel', 'Um, dois, três, quatro. Quatro quilômetros!'],
+    andar: ['axel', 'É longe. Mas quatro quilômetros eu consigo andar!'],
+
+    tocas: ['axel', 'Faz de conta: meu tio se escondeu numa toca. Toque em mim, que eu chamo!'],
+    ondeTio: ['axel', 'Contou? Em qual toca ele está?'],
+    tocaSim: ['axel', 'Achou! Metade para ir, metade para voltar.'],
+    tioAchado: ['tio', 'Como você me achou no escuro?'],
+
+    hansBate: ['axel', 'Hans vai bater. Por onde chega primeiro: pela pedra ou pelo túnel?'],
+    pedraGanha: ['axel', 'Pela pedra! Nela o som corre muito mais depressa.'],
+    duas: ['axel', 'Uma batida só, e eu ouvi duas vezes!'],
+    ondeHans: ['axel', 'Conte da primeira batida até a segunda. Em qual toca Hans está?'],
+    hansAqui: ['hans', 'Aqui.'],
+    semDobrar: ['axel', 'Desta vez eu não dobrei: o som só veio, não foi!'],
+    hansNao: ['axel', 'Daí, a segunda batida chega em outra pedrinha. Olhe!'],
+
+    esconda: ['axel', 'Agora é a sua vez! Esconda meu tio no túnel.'],
+    passe: ['axel', 'Passe para alguém. Quem pegar tem de achar meu tio!'],
+    ache: ['axel', 'Toque em mim e conte. Onde ele está?'],
+    achado: ['tio', 'Achado! E eu nem respirei!']
+};

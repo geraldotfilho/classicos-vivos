@@ -1,6 +1,6 @@
 # Ficha do laboratório 6: a voz que viaja
 
-**Onde parei**: ficha escrita e crivo passado (26/12, 00h55 UTC). Próximo: núcleo jogável com arte provisória (`onda.js` → `cena.js` → `jogo.js`), testes, arte, polimento.
+**Onde parei**: jogo inteiro escrito com arte provisória (`onda.js`, `cena.js`, `jogo.js`), a caverna já acende com o som (01h00 UTC). Próximo: conferir cada fase por captura, `partida.cjs`, arte, polimento.
 
 Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho de equipe; o humano ainda vai ler.
 

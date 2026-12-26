@@ -1,0 +1,50 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0912; font-family: Nunito, system-ui, sans-serif; color: #3b2314; user-select: none; -webkit-user-select: none; touch-action: none; overscroll-behavior: none; }
+[hidden] { display: none !important; }
+#tela { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+#veu { position: fixed; inset: 0; background: #0b0912; opacity: 0; pointer-events: none; transition: opacity 0.38s ease; }
+#veu.sim { opacity: 1; }
+#abrindo { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: #fff3d6; font: 600 26px Fredoka, sans-serif; text-shadow: 0 2px 6px rgba(20, 8, 0, 0.8); text-align: center; background: linear-gradient(rgba(16, 11, 26, 0.35), rgba(16, 11, 26, 0.72)), url(./img/pedra.webp) center / cover #1b1526; transition: opacity 0.5s; }
+#abrindo.pronto { opacity: 0; pointer-events: none; }
+#abrindo p { margin: 0; padding: 0 16px; }
+#quanto { font-size: 20px; font-variant-numeric: tabular-nums; }
+/* A barra se enche de luz */
+.tubo { position: relative; width: min(460px, 76%); height: 44px; border-radius: 22px; overflow: hidden; background: rgba(230, 243, 242, 0.24); border: 4px solid rgba(240, 250, 250, 0.72); box-shadow: 0 6px 16px rgba(20, 8, 0, 0.5); }
+.tubo::after { content: ''; position: absolute; left: 14px; right: 14px; top: 5px; height: 7px; border-radius: 4px; background: rgba(255, 255, 255, 0.5); }
+.areia { position: absolute; inset: 0; transform: translateX(-100%); transition: transform 0.45s ease-out; background: repeating-linear-gradient(115deg, #e8a33a 0 16px, #ffc765 16px 32px); }
+button { font: 600 18px Fredoka, sans-serif; color: #4a2c14; border: 2px solid #c98f3a; background: #fff3d6; border-radius: 16px; min-width: 52px; min-height: 52px; padding: 0 14px; box-shadow: 0 4px 0 #c98f3a; cursor: pointer; touch-action: manipulation; }
+button:active { transform: translateY(3px); box-shadow: 0 1px 0 #c98f3a; }
+button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
+.topo { position: fixed; z-index: 6; top: 10px; left: 10px; right: 10px; display: flex; gap: 10px; pointer-events: none; }
+.topo button { pointer-events: auto; }
+.vao { flex: 1; }
+.grande { font-size: 22px; min-height: 60px; padding: 0 28px; background: #ffb733; }
+.claro { background: #fff3d6; }
+#fim { position: fixed; z-index: 7; transform: translate(-50%, -50%); }
+#fim { position: fixed; z-index: 7; transform: translate(-50%, -50%); }
+#fim { left: 50%; top: 45%; display: flex; flex-direction: column; gap: 16px; }
+#fala { position: fixed; z-index: 5; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(900px, calc(100% - 24px)); min-height: 76px; display: flex; align-items: center; gap: 14px; padding: 8px 10px 8px 84px; background: #fffaf0; border: 3px solid #e0a94e; border-radius: 22px; box-shadow: 0 5px 14px rgba(40, 20, 5, 0.35); }
+#quem { position: absolute; left: 4px; bottom: 2px; width: 72px; height: 72px; border-radius: 50%; border: 3px solid #e0a94e; background: #cdbfae; object-fit: cover; }
+#quem.fala { animation: fala 0.5s ease-in-out 3; }
+@keyframes fala { 50% { transform: translateY(-4px) rotate(-3deg); } }
+#texto { flex: 1; margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; }
+#repetir { flex: none; font-size: 24px; }
+#mao { position: fixed; z-index: 8; left: 0; top: 0; font-size: 54px; opacity: 0; pointer-events: none; transition: opacity 0.3s; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.45)); }
+#medida { position: fixed; z-index: 6; left: 72px; top: 12px; font: 600 12px monospace; color: #fff; background: rgba(0, 0, 0, 0.45); padding: 3px 6px; border-radius: 6px; pointer-events: none; }
+@media (max-width: 700px) { #texto { font-size: 18px; } button { font-size: 17px; } }
+@media (prefers-reduced-motion: reduce) { #quem.fala { animation: none; } .areia { transition: none; } }
+body.alcas .topo { top: 42px; }
+body.alcas #medida { top: 44px; }
+body.alcas #fala { bottom: 50px; }
+#ritmo { text-align: center; font: 600 13px Nunito, sans-serif; color: #fff3d6; text-shadow: 0 1px 3px #000; }
+#aqui { position: fixed; z-index: 7; transform: translate(-50%, 0); }
+#caminhos { position: fixed; z-index: 7; left: 50%; top: 18%; transform: translateX(-50%); display: flex; gap: 22px; }
+#caminhos button { width: 150px; min-height: 112px; font-size: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#caminhos span { font-size: 44px; line-height: 1.15; }
+.toca, .marco, #conta { position: fixed; left: 0; top: 0; z-index: 4; pointer-events: none; display: flex; align-items: center; justify-content: center; font: 600 28px Fredoka, sans-serif; }
+.toca { width: 64px; height: 64px; border-radius: 50%; color: #ffe0a8; background: radial-gradient(circle at 50% 60%, #120d1c 0 52%, #3b3146 70%, #8d7c93 100%); box-shadow: 0 0 0 3px rgba(20, 14, 28, 0.6), 0 0 22px rgba(255, 200, 110, 0.5); font-style: normal; }
+.marco { width: 48px; height: 48px; border-radius: 46% 54% 50% 50%; color: #4a2c14; background: #fff0cf; box-shadow: inset -4px -5px 0 rgba(150, 110, 60, 0.35), 0 4px 8px rgba(0, 0, 0, 0.5); animation: nasce 0.35s ease-out; }
+@keyframes nasce { from { opacity: 0; } }
+#conta { width: 52px; height: 52px; color: #ffe9bd; font-size: 40px; text-shadow: 0 2px 6px #000, 0 0 14px rgba(255, 180, 80, 0.8); }
+#passar { position: fixed; inset: 0; z-index: 9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; background: #1b1526; color: #fff3d6; font: 600 34px Fredoka, sans-serif; text-align: center; }
+#passar p { margin: 0; }
