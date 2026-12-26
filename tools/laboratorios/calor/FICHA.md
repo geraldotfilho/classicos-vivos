@@ -1,6 +1,6 @@
 # Ficha do laboratório 4: Está quente, está frio
 
-**Onde parei**: ficha pronta e passada no crivo; começo a programar (física sem tela primeiro).
+**Onde parei**: jogo inteiro com formas provisórias (história e três degraus), física provada e partida por toques nos dois tamanhos. Falta: arte, polimento, capturas.
 
 Lugar: entre os capítulos 14 e 15 · Pasta: `tools/laboratorios/calor/` · Atalhos: `?fase=encostar` (ou `pressa`, `palpite`, `escuro`, `descida`, `mao`, `mistura`, `esconder`), `&rapido=1`
 
