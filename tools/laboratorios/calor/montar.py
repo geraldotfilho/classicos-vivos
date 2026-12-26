@@ -36,10 +36,12 @@ if quer('coisas'):
     for k, nome in zip(ps, ['cha', 'cantil', 'pedra', 'panela', 'manta', 'martelo', 'meia']):
         r = q.copy(); r[rot != k, 3] = 0; ys, xs = np.where(r[..., 3] > 20); salvar(r[ys.min():ys.max() + 1, xs.min():xs.max() + 1], nome, 420)
 if quer('termometro'): salvar(recorte('termometro'), 'termometro', 900)
-for n in ('tio-mede', 'tio-contente'):
+for n in ('tio-mede', 'tio-contente', 'tio-espera'):
     if quer(n):   # a mesma caixa dos bonecos do laboratório 2: 640 × 1040 da pintura, pés no mesmo lugar
         q = recorte(n, False); ys, xs = np.where(q[..., 3] > 127); print(n, 'caixa', xs.min(), ys.min(), xs.max(), ys.max(), q.shape)
         pe = ys.max(); alt = pe - ys.min(); cx = int(np.median(xs[ys > pe - alt * .12])); w = max(cx - xs.min(), xs.max() - cx) + 14; j = q[ys.min():pe + 1, max(0, cx - w):cx + w]; salvar(j, n, 900)
+if quer('axel-sorri'):   # a caixa das poses do laboratório 2, para as caras se trocarem
+    q = recorte('axel-sorri', False)[60:1100, 150:790]; ys, xs = np.where(q[..., 3] > 127); print('axel-sorri', xs.min() / 640, ys.min() / 1040, xs.max() / 640, ys.max() / 1040); Image.fromarray(q).resize((512, 832), Image.LANCZOS).save(f'{DESTINO}axel-sorri.webp', quality=88, method=6)
 for n, lado in (('tio-dorme', 820), ('axel-deita', 820), ('hans', 640), ('mao', 560)):
     if quer(n): salvar(recorte(n), n, lado)
 json.dump(sorted('pintura/' + f for f in os.listdir(DESTINO)) + ['img/axel.webp', 'img/tio.webp', 'img/hans.webp'], open('tools/laboratorios/calor/abertura.json', 'w'), indent=0)

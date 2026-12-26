@@ -3,7 +3,7 @@ import { mancha, corAos, redondo } from './tela.js';
 import { risco, RISCOS } from './calor.js';
 
 export const IMG = {};
-const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'lanterna', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'tio-ouve', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
+const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'lanterna', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'axel-sorri', 'tio-espera', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
 export const carregar = (aviso) => { let n = 0; return Promise.all(NOMES.map(nome => new Promise(fim => { const i = new Image(), ok = () => { aviso(++n / NOMES.length); fim(); }; i.onload = () => { IMG[nome] = i; (i.decode ? i.decode() : Promise.resolve()).then(ok, ok); }; i.onerror = ok; i.src = `./pintura/${nome}.webp`; }))); };
 
 /* prop: largura ÷ altura; alt: altura na tela (em U); boca: onde a pontinha encosta, do pé para cima e do centro para o lado (fração da altura); borda: a beirada
@@ -66,7 +66,6 @@ export function termometro(c, x, y, t, U, { esc = 1, medidas = [], azul = null, 
     const topo = T.Y(Math.max(-0.6, Math.min(8.6, risco(t))));
     c.fillStyle = '#e02d25'; c.beginPath(); c.arc(0, 0, 14.5, 0, 7); c.fill(); redondo(c, -5, topo, 10, -topo, 5); c.fill();
     c.fillStyle = 'rgba(255,255,255,0.75)'; c.beginPath(); c.arc(-5, -5, 4, 0, 7); c.fill(); redondo(c, -7, -330, 2.6, 312, 1.3); c.fill();
-    if (i) for (const g of [0.217, 0.735]) c.drawImage(i, i.naturalWidth * 0.2, i.naturalHeight * g, i.naturalWidth * 0.6, i.naturalHeight * 0.036, T.caixa[0] + T.caixa[2] * 0.2, T.caixa[1] + T.caixa[3] * g, T.caixa[2] * 0.6, T.caixa[3] * 0.036);   // as presilhas, por cima do vidro
     c.strokeStyle = '#fff1d2'; c.lineCap = 'round'; c.lineWidth = 3.4; for (let r = 1; r <= RISCOS; r++) { const g = T.Y(r); c.beginPath(); c.moveTo(14, g); c.lineTo(28, g); c.moveTo(-14, g); c.lineTo(-28, g); c.stroke(); }
     if (pulso > 0) { c.globalAlpha = pulso; c.drawImage(mancha('255,226,140'), -46, topo - 46, 92, 92); c.globalAlpha = 1; }
     if (faltou !== null) { const g = T.Y(risco(faltou)); c.setLineDash([4, 6]); c.strokeStyle = '#e02d25'; c.lineWidth = 5; c.beginPath(); c.moveTo(0, topo); c.lineTo(0, g); c.stroke(); c.setLineDash([]); }
@@ -92,20 +91,20 @@ export class Faiscas {
     }
 }
 /* Fumacinha do chá: três fiapos que sobem */
-export function fumaca(c, x, y, U, t, forca = 1) { const m = mancha('255,250,240'); for (let k = 0; k < 6; k++) { const u = (t * 0.28 + k / 6) % 1, r = (12 + u * 26) * U; c.globalAlpha = Math.sin(u * 3.14) * 0.34 * forca; c.drawImage(m, x + Math.sin(u * 5 + k * 2.1 + t * 0.7) * 13 * U - r, y - u * 120 * U - r, r * 2, r * 2); } c.globalAlpha = 1; }
+export function fumaca(c, x, y, U, t, forca = 1) { const m = mancha('255,250,240'); for (let k = 0; k < 6; k++) { const u = (t * 0.28 + k / 6) % 1, r = (12 + u * 26) * U; c.globalAlpha = Math.sin(u * 3.14) * 0.5 * forca; c.drawImage(m, x + Math.sin(u * 5 + k * 2.1 + t * 0.7) * 13 * U - r, y - u * 120 * U - r, r * 2, r * 2); } c.globalAlpha = 1; }
 
 /* O mapa do calor: por onde a pontinha passa, fica a cor do que ela sentiu. Uma tela pequena, esticada de uma vez */
 export class Mapa {
     constructor() { this.k = document.createElement('canvas'); this.c = this.k.getContext('2d'); }
     limpar(w, h) { this.e = 1 / 6; this.k.width = Math.ceil(w * this.e); this.k.height = Math.ceil(h * this.e); this.ux = null; }
     marcar(x, y, u, U) { if (this.ux !== null && Math.hypot(x - this.ux, y - this.uy) < 14 * U && Math.abs(u - this.uu) < 0.05) return; this.ux = x; this.uy = y; this.uu = u; const r = 62 * U * this.e; this.c.globalAlpha = 0.5; this.c.drawImage(mancha(corAos(u), 0.2), x * this.e - r, y * this.e - r, r * 2, r * 2); }
-    pintar(c, w, h) { c.globalAlpha = 0.75; c.imageSmoothingEnabled = true; c.drawImage(this.k, 0, 0, w, h); c.globalAlpha = 1; }
+    pintar(c, w, h) { c.globalAlpha = 0.95; c.imageSmoothingEnabled = true; c.drawImage(this.k, 0, 0, w, h); c.globalAlpha = 1; }
 }
 
 /* O caderno de Axel: quatro paradas; bolinhas azuis (palpite) e vermelhas (medida). q: { x, y, w, h } */
 export const MAX = 5;
 export const colunas = (q) => Array.from({ length: 4 }, (_, k) => { const passo = q.w * 0.215, x = q.x + q.w * 0.18 + k * passo; return { azul: x - passo * 0.19, verm: x + passo * 0.21, x, passo }; });
-export const raioBola = (q) => Math.min(q.w * 0.036, q.h * 0.052);
+export const raioBola = (q) => Math.min(q.w * 0.041, q.h * 0.06);
 export const alturaBola = (q, n) => q.y + q.h * 0.73 - (n - 0.5) * raioBola(q) * 2.18;
 export function caderno(c, q, { azuis, vermelhas, vez, pede, linhas = 0, t = 0 }) {
     const R = raioBola(q); c.fillStyle = 'rgba(10,6,4,0.45)'; redondo(c, q.x - 6, q.y + 6, q.w + 16, q.h + 12, 24); c.fill(); c.fillStyle = '#9c4034'; redondo(c, q.x - 12, q.y - 12, q.w + 24, q.h + 24, 24); c.fill();

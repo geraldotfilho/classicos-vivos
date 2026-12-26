@@ -145,3 +145,4 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-26T01:01,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-4.mjs --ids tio-espera,axel-sorri",2,2,3982,2240,3812,0.0509
 2026-12-26T01:02,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-5.mjs",6,6,14361,6720,9949,0.1489
 2026-12-26T01:04,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-6.mjs --ids caverna-p",1,1,2690,1120,1424,0.0242
+2026-12-26T01:05,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-4.mjs --ids tio-espera",1,1,2545,1120,1083,0.0228
