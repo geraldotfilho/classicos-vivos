@@ -6,6 +6,9 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-26 — Teto da API de dezembro aumentado
+- Decisão do humano: R$ 50 livres a contar de hoje, além do já gasto no mês. Registrado em `RETOMADA.md` §5. Gasto na API: US$ 0,00.
+
 ## 2026-12-25 — Viagem ao Centro da Terra: gravura do abrigo no capítulo 11
 - Autorizada pelo humano. Terceiro momento da página 13 ("O abrigo"), que a leitura também aciona. O modelo pintou a cena sem a sombra do nariz; ela foi posta depois, de graça, com a mesma silhueta do laboratório 3 (`tools/arte/montar-gravura-abrigo.py`).
 - Conferido no navegador, em pé e deitado: botão, palavra tocável e recomeçar. Não conferido: tablet. Gasto na API: US$ 0,02.
