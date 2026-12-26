@@ -1,4 +1,4 @@
-**Onde parei**: tudo escrito, da capa à mensagem do fim. Em releitura e polimento.
+**Onde parei**: texto completo, relido e polido uma vez. Próximo passo: aplicar as notas do leitor de fora.
 
 # Viagem ao Centro da Terra, Parte 2: Por dentro da pedra (texto)
 
@@ -18,7 +18,7 @@ Traga um cachecol e deixe um copo de água por perto. Esta parte dá sede.
 
 Um risco de sol veio descendo pelo poço, batendo de parede em parede, e acabou bem no meu nariz. Abri os olhos e me lembrei do termômetro! Fui até ele engatinhando. Eu queria ver o risquinho lá no alto. Aí eu ganhava a discussão, e nós três podíamos voltar para casa antes do almoço.
 
-O risquinho estava lá embaixo. A pedra era fria. — Ponto para mim! — gritou meu tio, que só estava esperando eu olhar. — Não vale! — falei. — A gente ainda nem entrou, e o frio da neve cai neste poço a noite toda! — É justo — disse ele. Combinamos, então, medir em cada parada, e marcar ponto só quando a gente estivesse bem lá dentro. No pé da parede havia um buraco escuro, da altura de uma porta. Antes de entrar, olhei para cima e dei tchau para a moeda de céu, bem depressa, para ninguém ver.
+O risquinho estava lá embaixo. A pedra era fria. — Ponto para mim! — gritou meu tio, que só estava esperando eu olhar. — Não vale! — falei. — A gente ainda nem entrou, e o frio da neve cai neste poço a noite toda! — É justo — disse ele. Combinamos medir em cada parada e marcar ponto só lá no fundo. No pé da parede havia um buraco escuro, da altura de uma porta. Antes de entrar, olhei para cima e dei tchau para a moeda de céu, bem depressa, para ninguém ver.
 
 Hans tirou duas {{LANTERNAS|LAN • TER • NAS|🔦}} da sacola. Ficou com uma e me deu a outra. Meu tio esticou a mão para receber a dele. — Não — disse Hans, que já conhecia meu tio. Depois entrou na frente e levantou a luz. E as paredes se acenderam! Eram vermelhas, marrons e amarelas, lisas como azulejo. No teto havia pingos de vidro pendurados, que iam acendendo quando a gente chegava e apagando quando a gente passava. Parecia que alguém estava esperando visita. Só bem mais adiante notei que eu estava num lugar escuro, debaixo de uma montanha, e que tinha me esquecido de ficar com medo.
 
@@ -44,13 +44,13 @@ Em casa, peça a um adulto três vasilhas com {{ÁGUA|Á • GUA|💧}}: uma fri
 
 O termômetro estava ótimo. Encostado na caneca de chá, o risquinho subiu. Encostado na pedra, desceu. E a coisa mais quente daquele túnel, tirando o chá, éramos nós três! Esquisito era o túnel. Abri o caderno e escrevi mais uma pista do lado do FRIO. Quatro a três para o meu tio. Escrevi com uma letra tão pequena que ele precisou da lupa para ler.
 
-No outro dia, o caminho se abriu em dois. Dois buracos escuros, um de cada lado, e nenhuma sombra para mostrar qual era o certo. Eu ainda estava levantando a lanterna, e meu tio já tinha entrado no da direita. — Por aqui! — gritou ele. — Como o senhor sabe? — perguntei. Meu tio tossiu. Tossiu muito, para quem não estava resfriado. — Venha, menino, que o caminho é comprido! — disse. Aí eu entendi. Ele não sabia. Só não aguentava ficar parado, escolhendo. Hans empilhou três pedras na entrada, para marcar o lugar, e foi atrás dele.
+No outro dia, o caminho se abriu em dois. Dois buracos escuros, um de cada lado. O bilhete não falava nada disso, e ali não havia sombra para ajudar. Eu ainda estava levantando a lanterna, e meu tio já tinha entrado no da direita. — Por aqui! — gritou ele. — Como o senhor sabe? — perguntei. Meu tio tossiu. Tossiu muito, para quem não estava resfriado. — Venha, menino, que o caminho é comprido! — disse. Aí eu entendi. Ele não sabia. Só não aguentava ficar parado, escolhendo. Hans empilhou três pedras na entrada, para marcar o lugar, e foi atrás dele.
 
 As paredes mudaram. Acabaram as cores e os pingos de vidro. Agora elas eram listradas, uma camada em cima da outra, como um bolo cortado ao meio. Fui passando a mão pelas listras, até que senti uma coisinha redonda, cheia de risquinhos. Era uma {{CONCHA|CON • CHA|🐚}}. De pedra! — Tio, tem concha dentro da montanha! — gritei. — Depois, Axel, depois! — respondeu ele, lá da curva.
 
 Concha é coisa de praia. Como é que ela foi parar ali? Só se aquela parede, muito tempo atrás, tivesse sido o fundo de um mar. Continuei procurando, com o nariz quase na pedra. Mais adiante, soltei com a unha um bichinho do tamanho do meu polegar, todo dobradinho, parecido com um tatu-bola de jardim. Ele também era de pedra. Isso se chama {{FÓSSIL|FÓS • SIL|🦴}}: um bicho ou uma planta que a lama cobriu e que, depois de um tempo enorme, virou pedra também. É como uma fotografia tirada pela Terra. Daquele tatuzinho, só existe a fotografia. Vivo, ninguém nunca viu nenhum. Guardei no bolso.
 
-No segundo dia, achei peixes. Um deles saiu inteiro numa lasca de pedra, com todas as espinhas no lugar. — Tio, um peixe! — Depois, Axel! — No terceiro dia, a parede ficou preta, eu me encostei para descansar, e a minha mão ficou preta também. Era {{CARVÃO|CAR • VÃO|⚫}}, que um dia já foi floresta. Numa lasca dele havia o desenho de uma folha, fininho como se fosse a lápis. Cocei o nariz, de tão espantado. Depois segurei meu tio pelo queixo, para ele olhar de uma vez. — Depois, Axel, depois! — disse ele, e foi embora com cinco dedos pretos na cara. Achei melhor não contar. Ele olhou para o meu nariz e também não contou. Hans olhou para nós dois e não disse nada, mas isso, com Hans, é normal.
+No dia seguinte, achei peixes. Um deles saiu inteiro numa lasca de pedra, com todas as espinhas no lugar. — Tio, um peixe! — Depois, Axel! — No outro, a parede ficou preta, eu me encostei para descansar, e a minha mão ficou preta também. Era {{CARVÃO|CAR • VÃO|⚫}}, que um dia já foi floresta. Numa lasca dele havia o desenho de uma folha, fininho como se fosse a lápis. Cocei o nariz, de tão espantado. Depois segurei meu tio pelo queixo, para ele olhar de uma vez. — Depois, Axel, depois! — disse ele, e foi embora com cinco dedos pretos na cara. Achei melhor não contar. Ele olhou para o meu nariz e também não contou. Hans olhou para nós dois e não disse nada, mas isso, com Hans, é normal.
 
 Quando paramos para dormir, Hans sacudiu o cantil perto do ouvido. Fez um barulhinho curto: chec. O meu cantil e o do meu tio já estavam vazios.
 
@@ -68,19 +68,19 @@ Em casa, use um {{COPO|CO • PO|🥛}} transparente. Com um adulto, ponha uma c
 
 *Subtítulo*: Ninguém veio abrir
 
-Parede começa a história por baixo. É como bolo: não dá para pôr a camada de baixo por último. Então a de baixo é a mais velha, e a de cima é a mais nova. Peguei os meus três achados e fui dizendo em voz alta: — Primeiro eu achei o tatuzinho, lá na camada de baixo. Depois, o peixe, numa camada mais alta. Depois, a folha, mais alta ainda... — Parei. E as minhas pernas, que doíam como na {{ESCADA|ES • CA • DA|🪜}} da torre? — Tio! A gente está subindo!
+É por baixo que a parede começa a história. Num bolo, ninguém consegue pôr a camada de baixo por último. Então a de baixo é a mais velha, e a de cima, a mais nova. Peguei os meus três achados e pensei em voz alta: — Primeiro veio o tatuzinho, lá na camada de baixo. No outro dia, o peixe, numa camada mais alta. Depois, a folha, mais alta ainda... — Parei. Cada dia, uma camada mais alta! E as minhas pernas, que doíam como na {{ESCADA|ES • CA • DA|🪜}} da torre? — Tio! A gente está subindo!
 
-Desta vez, meu tio não disse “depois”. Voltou, chegou perto da parede e ficou um tempão olhando. — Pode ser — disse ele. — Mas certeza, certeza mesmo, só no fim do túnel. — O fim do túnel chegou antes do almoço. Era uma parede. Meu tio bateu nela, toc, toc, toc, e esperou, como quem está na porta de alguém. Ninguém veio abrir.
+Desta vez, meu tio não disse “depois”. Voltou, chegou perto da parede e ficou um tempão olhando. — Pode ser — disse ele. — Mas certeza mesmo, só no fim do túnel. — O fim do túnel chegou antes do almoço. Era uma parede. Meu tio bateu nela, toc, toc, toc, e esperou, como quem está na porta de alguém. Ninguém veio abrir.
 
 — Ótimo! — disse ele. — Agora eu tenho certeza. Escolhi errado. — Depois ficou sem graça e se abaixou, até ficar do meu tamanho. — Você me avisou, e eu não quis ouvir. Lá na entrada, eu nem sabia qual era o caminho certo e não contei para ninguém. Me desculpe, Axel. — Eu estava com o meu “eu avisei” prontinho na ponta da língua. Tive de engolir.
 
-Eram três dias de volta, e a água só dava para um. Era um golinho para cada um, e bem de vez em quando. Hans entregou o {{CANTIL|CAN • TIL|💧}} ao meu tio, para ele tomar conta. Naquela tarde, vi meu tio sacudir o cantil perto do ouvido. Ele olhou para um lado, olhou para o outro e guardou o cantil dentro do casaco, bem no fundo. Achou que ninguém tinha visto. Eu vi. Meu tio estava escondendo a água para ele! Andei o resto do dia sem falar com ninguém, e não era só por causa da boca seca.
+Eram três dias de volta, e a água só dava para um. Só bebíamos um golinho de vez em quando. Hans entregou o {{CANTIL|CAN • TIL|💧}} ao meu tio, para ele tomar conta. Naquela tarde, vi meu tio sacudir o cantil perto do ouvido. Ele olhou para um lado, olhou para o outro e guardou o cantil dentro do casaco, bem no fundo. Achou que ninguém tinha visto. Eu vi. Meu tio estava escondendo a água para ele! Andei o resto do dia sem falar com ninguém, e não era só por causa da boca seca.
 
 No terceiro dia, a minha língua parecia um pedaço de pano, e as minhas pernas, macarrão. Já dava para ver, lá longe, as três pedras que Hans tinha empilhado. Sentei só um pouquinho. Quando quis levantar, não consegui.
 
 Meu tio se ajoelhou do meu lado e pôs a minha cabeça no colo dele. Abriu o casaco e tirou o cantil lá do fundo. — Beba — disse. — É o último gole. Guardei para você. — Eu bebi. Era água morna, com gosto de cantil, e nunca bebi nada tão bom. Só então olhei para a boca do meu tio. Estava tão seca quanto a minha. — E o senhor? — perguntei. — Eu? Eu não estou com sede — disse ele. Fingi que acreditei. E segurei a mão dele até as pernas voltarem.
 
-— Vamos para casa, tio — pedi, quando consegui falar. — Lá em cima tem neve, e neve é água. — Meu tio olhou na direção do outro túnel, o da esquerda. — Aquele desce, Axel. E a água sempre corre para baixo. Me dê só mais um dia. Um! Se a gente não achar água, eu mesmo levo você para casa. Prometo. — Quando meu tio promete, cumpre. Mesmo assim, conferi se ele não estava com pão na boca. Não estava.
+— Vamos para casa, tio — pedi. — Lá em cima tem neve, e neve é água. — Meu tio olhou na direção do outro túnel, o da esquerda. — Aquele desce, Axel. E a água sempre corre para baixo. Me dê só mais um dia. Um! Se a gente não achar água, eu mesmo levo você para casa. Prometo. — Quando meu tio promete, cumpre. Mesmo assim, conferi se ele não estava com pão na boca. Não estava.
 
 Hans me levantou do chão e me deu a mão. Meu tio pegou a outra. Andamos até as três pedras e paramos na frente do {{TÚNEL|TÚ • NEL|🕳️}} da esquerda, tentando enxergar alguma coisa lá dentro.
 
@@ -88,19 +88,19 @@ Hans me levantou do chão e me deu a mão. Meu tio pegou a outra. Andamos até a
 
 *Subtítulo*: Já esfriou?
 
-O túnel da esquerda descia de verdade. A pedra ali era escura e cheia de pontinhos brilhantes, que piscavam quando a lanterna passava. Parecia um céu de noite, só que perto o bastante para pôr a mão. Nem deu para aproveitar. Em cada rachadura, meu tio enfiava o dedo, para ver se estava molhada. Seca. A outra, também. Eu queria que aquele dia acabasse logo, para a gente ir para casa. E queria que não acabasse, porque aí meu tio ia perder.
+O túnel da esquerda descia de verdade. A pedra ali era escura e cheia de pontinhos brilhantes, que piscavam quando a lanterna passava. Parecia um céu de noite, só que perto o bastante para pôr a mão. Em cada rachadura, meu tio enfiava o dedo, para ver se estava molhada. Seca. A outra, também. Eu queria que aquele dia acabasse logo, para a gente ir para casa. E queria que não acabasse, porque aí meu tio ia perder.
 
-Ele foi falando cada vez menos. No fim do dia, não falava mais nada. Olhou o relógio, tirou o casaco e dobrou. Meu tio nunca dobra o casaco. Dobrou, desdobrou e dobrou de novo, bem devagar. — Eu prometi — disse, por fim. — Amanhã a gente volta. — Era tudo o que eu queria ouvir. E não fiquei nem um pouquinho contente.
+Ele foi falando cada vez menos. No fim do dia, olhou o relógio, tirou o casaco e dobrou. Meu tio nunca dobra o casaco. Dobrou, desdobrou e dobrou de novo, bem devagar. — Eu prometi — disse, por fim. — Amanhã a gente volta. — Era tudo o que eu queria ouvir. E não fiquei nem um pouquinho contente.
 
 De noite, acordei com a luz indo embora. Hans tinha se levantado, pegado a lanterna dele e estava sumindo no túnel. Primeiro pensei uma coisa feia: ele foi embora sem a gente! Depois pensei de novo, mais devagar. Quem foge quer chegar à saída, e a saída ficava lá para cima. A luz de Hans ia para baixo. Ninguém foge para baixo! Então ele não estava fugindo. Estava procurando.
 
 Acendi a minha lanterna e esperei. Quando Hans voltou, pôs a mão no ombro do meu tio e disse uma palavra: — Água. — Meu tio vestiu o casaco do avesso e saiu correndo. Lá embaixo, encostei a mão na parede, e ela estava tremendo. Dentro dela alguma coisa roncava, sem parar, como um trem que nunca acaba de passar. — É um {{RIO|RI • O|🏞️}}! — gritou meu tio. — Do outro lado da pedra!
 
-Ele já estava com o martelo no alto. Hans segurou o braço dele. — Devagar — disse. Se a parede caísse, o rio vinha todo para cima de nós. Hans encostou o {{OUVIDO|OU • VI • DO|👂}} na pedra e escutou. Mudou de lugar e escutou de novo. Perto do chão, ele parou. Pegou um ferro fino e começou a bater de leve, toc, toc, toc, sempre no mesmo lugar, sempre com a mesma força. Demorou tanto que meu tio se sentou em cima das próprias mãos, para elas ficarem quietas.
+Ele já estava com o martelo no alto. Hans segurou o braço dele. — Devagar — disse. Se a parede caísse, o rio vinha todo para cima de nós. Hans encostou o {{OUVIDO|OU • VI • DO|👂}} na pedra e escutou. Mudou de lugar e escutou de novo. Perto do chão, ele parou. Pegou um ferro fino e começou a bater de leve, toc, toc, toc, sempre no mesmo lugar. Demorou tanto que meu tio se sentou em cima das próprias mãos, para elas ficarem quietas.
 
 De repente, um fio de água pulou da pedra: psssss! Meu tio enfiou o dedo. — Ai! — gritou ele. Primeiro a língua, agora o dedo! A água estava fervendo. — Fervendo, tio! — gritei. — Ponto para mim! Quatro a quatro! — E dancei em volta dele, com a língua grudada no céu da boca.
 
-Enchemos as canecas. — Espera — disse Hans. E lá ficamos nós três, com a maior sede do mundo, olhando para três canecas cheias que soltavam {{FUMAÇA|FU • MA • ÇA|💨}}. Meu tio soprou a dele. — Já esfriou? — perguntou. — Não — disse Hans. — E agora? — Não. — Foi o minuto mais comprido da vida do meu tio. Por fim, Hans provou da caneca dele, pensou e fez que sim com a cabeça. Tinha gosto de colher. Bebi três canecas.
+Enchemos as canecas. — Espera — disse Hans. E lá ficamos nós três, com a maior sede do mundo, olhando para três canecas cheias que soltavam {{FUMAÇA|FU • MA • ÇA|💨}}. Meu tio soprou a dele. — Já esfriou? — perguntou. — Não — disse Hans. — E agora? — Não. — Foi o minuto mais comprido da vida do meu tio. Por fim, Hans provou da caneca dele, pensou e fez que sim com a cabeça. A água tinha gosto de colher. Bebi três canecas.
 
 O fio de água virou um riacho, que foi escorrendo túnel abaixo, como se quisesse ir com a gente. — Vai se chamar Riacho do Hans! — falei. Hans olhou para o riacho dele. Pensou bastante. — Bom — disse. Em voltar para casa, ninguém falou mais. Dormimos os três ali do lado, e a noite inteira eu escutei a água passar.
 
@@ -110,7 +110,7 @@ O fio de água virou um riacho, que foi escorrendo túnel abaixo, como se quises
 
 O riacho era um ótimo companheiro de viagem. Descia quando a gente descia, virava quando a gente virava e nunca perguntava se já tínhamos chegado. Fomos atrás dele dias e dias, em voltas, como numa escada de caracol sem fim. Uma tarde, Hans parou, estendeu a mão aberta e disse: — Sábado. — Meu tio contou nos dedos. Era sábado mesmo! Pagou. Hans guardou a {{MOEDA|MO • E • DA|🪙}} no bolso e abotoou o bolso, para não perder. Fazia semanas que a gente não via ninguém, quanto mais uma loja.
 
-Sábado também era dia de descanso. Tirei as botas, e meu tio foi fazer contas no chão, com uma lasca de carvão. De repente, ele parou e ficou olhando para cima. Olhei também. Era um teto de pedra, como todos os outros. — Axel, sabe o que tem em cima da nossa cabeça? — perguntou ele. — A Islândia — respondi. — Já não é mais. A gente andou tanto para o lado que saiu de baixo da ilha. — E apontou para o alto com o dedo preto. — Em cima de nós, agora, está o {{OCEANO|O • CE • A • NO|🌊}}.
+Sábado também era dia de descanso. Tirei as botas, e meu tio foi fazer contas no chão, com uma lasca de carvão. De repente, ele parou e ficou olhando para cima. Olhei também. Era um teto de pedra, como todos os outros. — Axel, sabe o que tem em cima da nossa cabeça? — perguntou ele. — A Islândia — respondi. — Não está mais, Axel. A gente andou tanto para o lado que saiu de baixo dela. — E apontou para o alto com o dedo preto. — Em cima de nós, agora, está o {{OCEANO|O • CE • A • NO|🌊}}.
 
 O mar inteiro, em cima da gente! Com os peixes, com os navios, com as ondas. Uma {{BALEIA|BA • LEI • A|🐋}} podia estar passando bem naquela hora sobre a minha cabeça, sem nem desconfiar. — E esse teto aguenta? — perguntei. — Aguenta desde antes de existir baleia — disse meu tio. Achei bom saber. Mesmo assim, comi o resto do meu pão sem tirar os olhos do teto.
 
@@ -170,9 +170,9 @@ Mais para baixo, a moeda virou um prato. Mais para baixo ainda, o prato virou um
 
 *Subtítulo*: Três coisas que não podem
 
-Devo ter dormido ali mesmo, porque não me lembro de mais nada. Quando acordei, estava deitado num chão macio, enrolado no casaco do meu tio. Ele estava sentado do meu lado. Não tinha livro, não tinha papel e nem olhava para o relógio. — Faz tempo que o senhor está aí? — perguntei. — Que nada, acabei de chegar — disse meu tio. — Muito — disse Hans, lá do canto dele. Meu tio ficou vermelho. Ao lado dele havia um {{PÃO|PÃO|🥖}} inteirinho, sem nem uma mordida. Empurrei o pão para perto dele.
+Devo ter dormido ali mesmo, porque não me lembro de mais nada. Quando acordei, estava deitado numa gruta de chão macio, enrolado no casaco do meu tio. Ele estava sentado do meu lado. Não tinha livro, não tinha papel e nem olhava para o relógio. — Faz tempo que o senhor está aí? — perguntei. — Que nada, acabei de chegar — disse meu tio. — Muito — disse Hans, lá do canto dele. Meu tio ficou vermelho. Ao lado dele havia um {{PÃO|PÃO|🥖}} inteirinho, sem nem uma mordida. Empurrei o pão para perto dele.
 
-Meu tio foi comendo, e eu fui escutando. Porque havia um barulho ali. Chuá... Depois parava. Chuá... Não era o riacho, que nunca para. E uma coisa leve passava no meu rosto e mexia no meu cabelo. Era {{VENTO|VEN • TO|🍃}}! Só então reparei na lanterna: estava apagada. E eu estava vendo tudo, meu tio, o pão, as migalhas no colo dele!
+Meu tio foi comendo, e eu fui escutando. Porque havia um barulho ali. Chuá... Depois parava. Chuá... Não era o riacho, que nunca para. E uma coisa leve passava no meu rosto e mexia no meu cabelo. Era {{VENTO|VEN • TO|🍃}}! Só então reparei na lanterna: estava apagada. E eu estava vendo tudo: meu tio, o pão, as migalhas no colo dele!
 
 — Tio, eu acho que bati a cabeça — falei. — Está doendo? — perguntou ele, assustado. — Não. Mas estou ouvindo {{ONDAS|ON • DAS|🌊}}. — Aí meu tio fez uma cara que eu conheço. É a cara de quem está com um presente escondido atrás das costas. — Você precisa descansar, Axel — disse ele. — Amanhã a gente embarca. — Embarca?! — gritei, e me sentei. — Eu falei embarca? — perguntou meu tio. — Falou — disse Hans.
 
@@ -180,7 +180,7 @@ Peguei o caderno e fiz uma lista, que é o que eu faço quando não entendo uma 
 
 Meu tio cruzou as pernas. Descruzou. Olhou para o teto, olhou para mim. Ele nunca soube guardar segredo: todo ano, me conta qual é o meu presente uma semana antes do aniversário. — Quer ver? — perguntou, de uma vez só, e tapou a boca com a mão. Mas ficou ali sentado, esperando a minha resposta. Eu não sabia o que era. Procurei a minha dor de barriga, aquela de quando eu não sei uma coisa. Não achei. — Quero — falei.
 
-Calcei as botas e enrolei o cachecol no pescoço. A claridade entrava por uma abertura na pedra, do outro lado da gruta. Fui andando para lá, com uma mão na parede. O chão era de areia clara e fininha. Chuá, fazia o barulho, cada vez mais perto. Chuá! Meu tio vinha logo atrás de mim. Pela primeira vez na vida, ele não passou na frente.
+Calcei as botas e enrolei o cachecol no pescoço. A claridade entrava por uma abertura na pedra, do outro lado da gruta. Fui andando, com uma mão na parede. O chão era de areia clara e fininha. Chuá, fazia o barulho, cada vez mais perto. Chuá! Meu tio vinha logo atrás de mim. Pela primeira vez na vida, ele não passou na frente.
 
 Saí. Depois de tantos dias de lanterna, a luz era tanta que fechei os olhos. Fiquei parado, com o vento batendo na cara. Aí abri um {{OLHO|O • LHO|👁️}}, só um, como na torre, para espiar. Depois abri o outro.
 
