@@ -8,6 +8,7 @@ const semChave = (t) => t.replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '$1');
 const js = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 /* Cada página: gravuras (m), pontos de toque (h: momento, palavra, emoji, x, y, w, h em %), gatilhos da narração (a: frase, momento ou ação) */
+const PRONTOS = [];   // laboratórios que já podem abrir pelo livro
 const LAB = (n, nome, pasta, sub, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt, sub });
 const P = [
     { sec: 'Capa', titulo: 'Parte 2: Por dentro da pedra', emoji: '🔦', m: [['p0-real', 'Lá embaixo é quente ou frio?']], alt: 'Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente', h: [[0, 'TERMÔMETRO', '🌡️', 50, 53, 9, 18]] },
@@ -80,7 +81,7 @@ const regras = []; const paginas = P.map((p, i) => {
         C.push(`extraAbaixo: \`<div class="vg-momentos" data-vg-pagina="${i}" role="group" aria-label="Os momentos desta página">${p.m.map(([, , e, b], k) => `<button type="button" class="vg-momento" data-vg-ir="${k}" aria-pressed="${k === 0}"><span aria-hidden="true">${e}</span>${b}</button>`).join('')}</div>\`,`);
         C.push(`narracaoAcoes: [\n${p.a.filter(a => a[3] !== 1).map(([f, ac, m, , esc]) => `                        { em: { paragrafo: ${achar(f)}, palavra: ${js(f)} }, acao: '${ac}'${m != null ? `, momento: ${m}` : ''}${esc ? `, escala: ${esc}` : ''}, tocavel: true }`).join(',\n')}\n                    ],`, 'aoReiniciar: (api) => VG.reiniciar(api)');
     }
-    if (p.lab) C.push(`extraAbaixo: \`<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="${p.lab}"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>\``);
+    if (PRONTOS.includes(p.lab)) C.push(`extraAbaixo: \`<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="${p.lab}"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>\``);
     C[C.length - 1] = C[C.length - 1].replace(/,$/, '');
     return `            {\n${L.map(l => T + l).join('\n')}\n${C.map(l => T + '    ' + l).join('\n')}\n${T}}\n            }`;
 }).join(',\n');

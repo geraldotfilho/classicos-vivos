@@ -175,7 +175,9 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 
 | Hora | O que ficou pronto | Gasto somado |
 | :--- | :--- | :--- |
-| 21h55 | Teto registrado, cinco retomadas agendadas (23h40, 1h15, 2h45, 4h40, 6h10), escaleta e plano da equipe | US$ 0,00 |
+| 21h38 | Teto registrado, cinco retomadas agendadas (23h40, 1h15, 2h45, 4h40, 6h10), escaleta e plano da equipe | US$ 0,00 |
+| 21h46 | Texto completo pela escritora; fichas dos três laboratórios | US$ 0,16 |
+| 21h53 | 37 cenas e cenários pintados (6 refeitos para casar com o texto); leitor de fora leu, e a escritora aplicou as 20 notas; `parte-2.html` montada com seis animações | US$ 1,22 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes de capítulo (§2) entram aqui.

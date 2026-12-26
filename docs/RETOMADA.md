@@ -22,6 +22,7 @@ Atualizado em **2026-12-26**. Só o que vale hoje: o passado está em [`HISTORIC
 | Robin Hood | [5. A Força da Canção](../robin-hood/parte-5.html) | 13 | ✅ publicada | pt, en | pt, en | não |
 | Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en | pt, en | não |
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | 📝 rascunho | pt | voz do aparelho | não |
+| Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | 📝 rascunho | pt | voz do aparelho | não |
 <!-- situacao:fim -->
 
 Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em rascunho, completa**, com texto e ilustração, e espera a leitura do humano ([caderno](cadernos/viagem-classico-parte-1.md) §6). A **Parte 2 está em produção** desde 2026-12-26 ([caderno](cadernos/viagem-classico-parte-2.md), que abre com o estado e tem o diário da noite). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
