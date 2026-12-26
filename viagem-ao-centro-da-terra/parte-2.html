@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#7C2D12">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
+    <title>Viagem ao Centro da Terra, Parte 2: Por dentro da pedra — Clássicos Vivos</title>
+    <meta name="description" content="Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel…">
+    <meta name="robots" content="noindex">
+    <!-- Prévia do link no WhatsApp, redes sociais etc. (Open Graph); a imagem precisa de endereço absoluto -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Clássicos Vivos">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-2.html">
+    <meta property="og:title" content="Viagem ao Centro da Terra, Parte 2: Por dentro da pedra — Clássicos Vivos">
+    <meta property="og:description" content="Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel…">
+    <meta property="og:image" content="https://geraldotfilho.github.io/classicos-vivos/assets/icones/compartilhar-viagem-ao-centro-da-terra.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vistos de dentro de um buraco na rocha, o tio de Axel, de cabelo branco em pé, ri e aponta para baixo, e Axel, de cachecol amarelo, espia preocupado com um papel velho na mão">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- enderecos:fim -->
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* Letras e desenhos por cima da ilustração: o modelo de imagem nunca pinta texto (caderno §6, A arte) */
+        .vg-letras { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; }
+        .vg-letras text { font-family: 'Fredoka', sans-serif; font-weight: 700; }
+        .drop-zone-target[data-vg="0"] .vg-letras[data-q="0"],
+        .drop-zone-target[data-vg="1"] .vg-letras[data-q="1"],
+        .drop-zone-target[data-vg="2"] .vg-letras[data-q="2"] { opacity: 1; }
+        .drop-zone-target[data-vg="3"] .vg-letras[data-q="3"] { opacity: 1; }
+        .drop-zone-target:not([data-vg]) .vg-letras[data-q="0"] { opacity: 1; }
+
+        /* Botões das gravuras: uma página, dois ou três momentos (cena.extraAbaixo) */
+        .vg-momentos { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 4px; }
+        .vg-momento { display: inline-flex; align-items: center; gap: 7px; min-height: 48px; padding: 6px 14px; border-radius: 9999px;
+            background: #FFFBEB; border: 2px solid #D97706; color: #78350F; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: clamp(0.82rem, 1.5vw, 0.96rem); cursor: pointer; }
+        .vg-momento[aria-pressed="true"] { background: #B45309; border-color: #B45309; color: #FFFBEB; }
+
+
+        /* Véus e cópias da cena que se mexem: só no momento deles */
+        .vg-camada { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; visibility: hidden; contain: strict; }
+        .drop-zone-target[data-vg="1"] .vg-camada[data-q="1"], .drop-zone-target[data-vg="3"] .vg-camada[data-q="3"] { visibility: visible; }
+
+        /* Pág. 1: o túnel no escuro, e os pingos de vidro que piscam depois que a luz sobe */
+        .vg-escuro { opacity: 0; background: radial-gradient(circle at 43% 52%, rgba(6,5,12,0.35) 0%, rgba(6,5,12,0.97) 34%); }
+        .drop-zone-target:not([data-vg="1"]) .vg-brilhos { visibility: hidden; }
+        .vg-brilhos path { animation: vgPisca 2.6s ease-in-out infinite; }
+        @keyframes vgPisca { 0%, 100% { transform: scale(0.2); opacity: 0.1; } 50% { transform: scale(1); opacity: 1; } }
+
+        /* Pág. 6: vapor da água fervendo e das canecas; --forca cai enquanto a água esfria */
+        .vg-vapor { --forca: 1; }
+        .vg-vapor ellipse { fill: #fff; filter: blur(9px); opacity: 0; transform-box: fill-box; transform-origin: center; animation: vgVapor 3.6s ease-out infinite; }
+        @keyframes vgVapor { 0% { opacity: 0; transform: translateY(20px) scale(0.6); } 30% { opacity: calc(0.55 * var(--forca)); } 100% { opacity: 0; transform: translateY(-110px) scale(1.7); } }
+
+        /* Pág. 7: a câmera começa na gruta e sobe até o mar que está em cima */
+        .vg-corte img { width: 100%; height: 100%; object-fit: cover; display: block; will-change: transform; }
+
+        /* Pág. 8: a luz da lanterna encolhe */
+        .vg-luz { --luz: 1; background: radial-gradient(circle at 62% 66%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
+
+        /* Pág. 10: a luz lá embaixo cresce: a mesma arte dentro dela mesma */
+        .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #10141d; }
+        .drop-zone-target[data-vg="1"] .vg-boca { opacity: 1; }
+        .vg-boca img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; will-change: transform;
+            -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); }
+        .vg-caminho { stroke: none; }
+
+        /* Pág. 11: os olhos de Axel, que se abrem para o que está lá fora */
+        .vg-olhos { --abre: 0; background: radial-gradient(ellipse calc(62% + var(--abre) * 60%) calc(var(--abre) * 78%) at 50% 52%, transparent 58%, #2a1712 100%); }
+
+        @media (prefers-reduced-motion: reduce) {
+            .vg-letras, .vg-boca { transition: none; }
+            .vg-brilhos path, .vg-vapor ellipse { animation: none; }
+        }
+
+        /* Laboratório: abre dentro da área das páginas; a moldura e as barras do livro continuam em volta */
+        .vg-porta { display: flex; justify-content: center; padding: 10px 0 4px; }
+        .vg-entrar { display: inline-flex; align-items: center; gap: 10px; min-height: 60px; padding: 0 28px; border-radius: 20px; border: 2px solid #0f766e; background: #14b8a6; color: #fff; font: 600 22px Fredoka, sans-serif; box-shadow: 0 5px 0 #0f766e; }
+        .vg-entrar:active { transform: translateY(4px); box-shadow: 0 1px 0 #0f766e; }
+        .vg-laboratorio { position: absolute; inset: 0; z-index: 60; width: 100%; height: 100%; border: 0; border-radius: 14px; background: #3a2416; }
+
+        /* Palavras para tocar na cena: só as do momento que está à vista */
+        #drop-zone-1:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-1:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-3:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-3:not([data-vg="2"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-3:not([data-vg="3"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-5:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-5:not([data-vg="2"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-5:not([data-vg="3"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-6:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-6:not([data-vg="2"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-6:not([data-vg="3"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-7:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-7:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-7:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-8:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-8:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-8:not([data-vg="3"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-10:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-10:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-11:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-11:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-11:not([data-vg="2"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-11:not([data-vg="3"]) [data-hotspot="3"] { display: none; }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><!-- sem-script:fim -->
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+
+    <script>
+    /* =========================================================================
+       VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 2: POR DENTRO DA PEDRA
+       Adaptação de Júlio Verne, capítulos XVIII a XXX. Rascunho.
+       Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-2.md.
+       Laboratórios 4, 5 e 6 (🔬): jogos em ./laboratorios/ (fichas em tools/laboratorios/<nome>/FICHA.md).
+       ========================================================================= */
+    /* Gravuras em momentos: a página guarda em qual momento está (VG.momento[i]); a cena sai daí (realCena),
+       e o motor troca a imagem. Letras, véus e o que se mexe entram por cima, conforme data-vg. O mesmo desenho da Parte 1. */
+    const VG = {
+        momento: {},
+        quadros: {},
+        pagina(i, quadros) {
+            VG.quadros[i] = quadros;
+            return () => quadros[VG.momento[i] || 0];
+        },
+        zona: (i) => document.getElementById(`drop-zone-${i}`),
+        ir(api, n) {
+            const i = api.pagina, z = VG.zona(i);
+            if (!z) return;
+            const mudou = (VG.momento[i] || 0) !== n;
+            VG.momento[i] = n;
+            z.dataset.vg = n;
+            document.querySelectorAll(`#page-${i} [data-vg-ir]`).forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.vgIr) === n)));
+            if (mudou) api.renderizar();
+        },
+        reiniciar(api) {
+            VG.pararAnimacao(api.pagina);
+            VG.ir(api, 0);
+        },
+        quadroDaVez: {},
+        pararAnimacao(i) { cancelAnimationFrame(VG.quadroDaVez[i]); },
+        /* passo(t) de 0 a 1 em `seg` segundos; sem movimento (ou entrada instantânea), vai direto ao fim */
+        animar(i, seg, passo, instantaneo) {
+            VG.pararAnimacao(i);
+            if (instantaneo || matchMedia('(prefers-reduced-motion: reduce)').matches) return passo(1);
+            const inicio = performance.now();
+            const quadro = (agora) => {
+                const t = Math.min(1, Math.max(0, (agora - inicio) / (seg * 1000)));
+                passo(t);
+                if (t < 1) VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+            };
+            passo(0);
+            VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+        },
+        suave: (t) => t * t * (3 - 2 * t),
+        q: (s) => document.querySelector(s),
+        /* Pág. 1: a lanterna de Hans sobe e as paredes acendem */
+        acender(seg = 3.2, instantaneo) {
+            const v = VG.q('#page-1 .vg-escuro'), b = VG.q('#page-1 .vg-brilhos');
+            VG.animar(1, seg, (t) => { const e = VG.suave(t); v.style.opacity = (0.9 * (1 - e)).toFixed(3); b.style.opacity = Math.max(0, e * 1.6 - 0.6).toFixed(3); }, instantaneo);
+        },
+        /* Pág. 6: o vapor das canecas vai sumindo, até a água ficar boa de beber */
+        esfriar(seg = 9, instantaneo) {
+            const v = VG.q('#page-6 .vg-vapor[data-q="3"]');
+            VG.animar(6, seg, (t) => { v.style.setProperty('--forca', (1 - 0.92 * t).toFixed(3)); }, instantaneo);
+        },
+        /* Pág. 7: a câmera sobe da gruta, atravessa a pedra e chega ao mar que está em cima */
+        subir(seg = 6, instantaneo) {
+            const m = VG.q('#page-7 .vg-corte img'), Z = 2.4;
+            VG.animar(7, seg, (t) => {
+                const sobe = VG.suave(Math.min(1, t / 0.62)), abre = VG.suave(Math.max(0, (t - 0.66) / 0.34));
+                const z = Z + (1 - Z) * abre, y = 100 * (1 - sobe);
+                m.style.transformOrigin = `50% ${y.toFixed(2)}%`;
+                m.style.transform = `scale(${z.toFixed(4)})`;
+            }, instantaneo);
+        },
+        /* Pág. 8: a luz da lanterna encolhe em volta do caderno */
+        encolherLuz(ate, seg = 5, instantaneo) {
+            const v = VG.q('#page-8 .vg-luz'), de = VG.luzAgora;
+            VG.animar(8, seg, (t) => { VG.luzAgora = de + (ate - de) * VG.suave(t); v.style.setProperty('--luz', VG.luzAgora.toFixed(3)); }, instantaneo);
+        },
+        luzAgora: 1,
+        /* Pág. 10: a voz corre pelos túneis, de Axel a meu tio e de volta; o caminho é o mesmo na ida e na volta */
+        voz(vezes = 1, seg = 8, instantaneo) {
+            const c = VG.q('#page-10 .vg-caminho'), p = VG.q('#page-10 .vg-bola');
+            const L = c.getTotalLength();
+            VG.animar(10, seg * vezes, (t) => {
+                const u = (t * vezes) % 1, k = t >= 1 ? 0 : (u < 0.5 ? u * 2 : 2 - u * 2), a = c.getPointAtLength(L * k);
+                p.setAttribute('transform', `translate(${a.x.toFixed(1)} ${a.y.toFixed(1)})`);
+                p.style.opacity = t >= 1 ? 0 : 1;
+            }, instantaneo);
+        },
+        /* Pág. 10: a luz lá embaixo cresce (moeda, prato, lagoa), o contrário da boca do poço da Parte 1: quatro cópias da
+           mesma arte, cada uma com a metade do tamanho da de trás */
+        luzinha: 0.27,
+        crescer(alvo, seg, instantaneo) {
+            const copias = document.querySelectorAll('#page-10 .vg-boca img'), de = VG.luzinha;
+            VG.animar(10, seg, (t) => {
+                const e = VG.luzinha = de * Math.pow(alvo / de, VG.suave(t));
+                copias.forEach((c, k) => { c.style.transform = `scale(${(e * 2 ** (copias.length - 1 - k)).toFixed(4)})`; });
+            }, instantaneo);
+        },
+        /* Pág. 11: Axel abre um olho, depois o outro */
+        olhos(seg = 5, instantaneo) {
+            const v = VG.q('#page-11 .vg-olhos');
+            VG.animar(11, seg, (t) => {
+                const abre = t < 0.28 ? 0.34 * VG.suave(t / 0.28) : t < 0.44 ? 0.34 - 0.16 * VG.suave((t - 0.28) / 0.16) : 0.18 + 1.82 * VG.suave((t - 0.44) / 0.56);
+                v.style.setProperty('--abre', abre.toFixed(3)); v.style.opacity = t >= 1 ? 0 : 1;
+            }, instantaneo);
+        },
+        /* Botões das gravuras que fazem mais do que trocar a cena */
+        aoIr: {
+            1: { 1: () => VG.acender() },
+            6: { 3: () => VG.esfriar() },
+            7: { 1: () => VG.subir() },
+            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.42); } },
+            10: { 0: () => VG.voz(2), 1: () => { VG.luzinha = 0.27; VG.crescer(3, 6); } },
+            11: { 3: () => VG.olhos() }
+        }
+    };
+    if (typeof document !== 'undefined') document.addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-vg-ir]');
+        if (!b) return;
+        const i = Number(b.closest('[data-vg-pagina]').dataset.vgPagina), api = apiDaPagina(i);
+        if (api.ocupada()) return;
+        api.som('wordPop');
+        const n = Number(b.dataset.vgIr);
+        VG.ir(api, n);
+        if (VG.aoIr[i] && VG.aoIr[i][n]) VG.aoIr[i][n]();
+    });
+    /* Laboratórios: um jogo à parte, numa janela por cima das páginas. Sair ou virar a página o desmonta e libera a memória.
+       Os jogos ficam em ./laboratorios/<nome>/ e nascem de tools/laboratorios/ (npm run build:laboratorios). */
+    const Laboratorio = {
+        janela: null,
+        abrir(nome) {
+            if (Laboratorio.janela) return;
+            stopReadingPage();
+            const j = Laboratorio.janela = document.createElement('iframe');
+            j.className = 'vg-laboratorio'; j.title = 'Laboratório'; j.src = `./laboratorios/${nome}/index.html`; j.allow = 'autoplay; fullscreen; accelerometer; gyroscope';
+            document.getElementById('pages-viewport').append(j);
+            j.addEventListener('load', () => j.contentWindow && j.contentWindow.focus());
+            // Anterior, Próxima, teclado ou marcador: se a página saiu de vista, o laboratório fecha
+            const pagina = document.getElementById(`page-${currentPage}`);
+            Laboratorio.vigia = new MutationObserver(() => { if (pagina.classList.contains('page-hidden')) Laboratorio.fechar(); });
+            Laboratorio.vigia.observe(pagina, { attributes: true, attributeFilter: ['class'] });
+        },
+        fechar() {
+            if (!Laboratorio.janela) return;
+            Laboratorio.vigia.disconnect();
+            Laboratorio.janela.remove();
+            Laboratorio.janela = null;
+        }
+    };
+    if (typeof document !== 'undefined') {
+        document.addEventListener('click', (ev) => {
+            const b = ev.target.closest('[data-laboratorio]');
+            if (b) Laboratorio.abrir(b.dataset.laboratorio);
+        });
+        window.addEventListener('message', (ev) => {
+            if (!Laboratorio.janela || ev.source !== Laboratorio.janela.contentWindow || ev.origin !== location.origin) return;
+            if (ev.data.acao === 'sair') Laboratorio.fechar();
+            if (ev.data.acao === 'seguir') { Laboratorio.fechar(); goToPage(currentPage + 1); }
+        });
+    }
+    window.LIVRO = {
+        obra: 'Viagem ao Centro da Terra',
+        autor: 'Júlio Verne',
+        parte: 2,
+        totalPartes: 3,
+        rascunho: true,
+        imagens: './imagens/parte-2/',
+        fim: {
+            mensagem: '🌊 Fim da Parte 2! Um mar, debaixo da terra? O placar está cinco a quatro para o FRIO, e o centro ainda está longe. Se você quiser mudar de palpite, ainda dá tempo. A gente se encontra na praia, na Parte 3.'
+        },
+        acoes: {
+            // Vai para um momento da página, pela palavra do texto ou pela narração
+            momento: (api, ctx) => VG.ir(api, ctx.ponto.momento),
+            acender: (api, ctx) => { VG.ir(api, 1); VG.acender(3.2, ctx.instantaneo); },
+            esfriar: (api, ctx) => {
+                VG.ir(api, 3);
+                const falta = ctx.tempoAte && ctx.tempoAte({ paragrafo: 7, palavra: 'Por fim' });
+                VG.esfriar(falta > 2 ? Math.min(falta, 30) : 9, ctx.instantaneo);
+            },
+            subir: (api, ctx) => { VG.ir(api, 1); VG.subir(8, ctx.instantaneo); },
+            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.42, 7, ctx.instantaneo); },
+            voz: (api, ctx) => { VG.ir(api, 0); VG.voz(1, 7, ctx.instantaneo); },
+            crescer: (api, ctx) => {
+                VG.ir(api, 1);
+                if (ctx.ponto.escala === 0.27) VG.luzinha = 0.27;
+                VG.crescer(ctx.ponto.escala, ctx.ponto.escala === 0.27 ? 0.1 : 2.4, ctx.instantaneo);
+            },
+            olhos: (api, ctx) => { VG.ir(api, 3); VG.olhos(5, ctx.instantaneo); }
+        },
+        paginas: [
+            {
+                capa: true,
+                titulo: 'Parte 2: Por dentro da pedra',
+                texto: `Se você está chegando agora, eu conto depressa. Eu me chamo Axel. De dentro de um livro velho caiu um {{BILHETE|BI • LHE • TE|📜}} em código, e nele um viajante de muito tempo atrás dizia que tinha ido até o centro da Terra. Meu tio, que é geólogo e não sabe esperar, quis ir também. Eu fui junto, para medir. Grauben, a minha melhor amiga, me deu um caderno com uma página dobrada, que só posso abrir quando chegar lá. Entramos num {{VULCÃO|VUL • CÃO|🌋}} adormecido e descemos, amarrados numa corda, até o fundo de um poço.
+
+                    É lá que a gente está agora: meu tio, eu e Hans, o nosso guia, que só fala uma palavra por vez. Falta descobrir uma coisa. No meio da Terra é quente ou é frio? Eu digo que é quente. Meu tio diz que é frio. Está empatado, três a três, e o {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}} passou a noite em cima da pedra, para começar a resolver a briga.
+
+                    Traga um cachecol e deixe um copo de água por perto. Esta parte dá sede.`,
+                cena: {
+                    real: 'p0-real.webp', emoji: '🔦',
+                    alt: 'Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente',
+                    legendaReal: 'Lá embaixo é quente ou frio?',
+                    hotspots: [
+                        { x: 50, y: 53, w: 9, h: 18, palavra: 'TERMÔMETRO', emoji: '🌡️' }
+                    ]
+                }
+            },
+            {
+                capitulo: '✨ Capítulo 14 • O túnel que brilha', corCapitulo: 'text-amber-700',
+                titulo: 'Em segundo lugar',
+                texto: `Um risco de sol veio descendo pelo poço, batendo de parede em parede, e acabou bem no meu nariz. Abri os olhos e me lembrei do termômetro! Fui até ele engatinhando. Eu queria ver o risquinho lá no alto. Aí eu ganhava a discussão, e nós três podíamos voltar para casa antes do almoço.
+
+                    O risquinho estava lá embaixo. A pedra era fria. — Ponto para mim! — gritou meu tio, que só estava esperando eu olhar. — Não vale! — falei. — A gente ainda nem entrou, e o frio da neve cai neste poço a noite toda! — É justo — disse ele. Combinamos medir em cada parada e marcar ponto só lá no fundo. No pé da parede havia um buraco escuro, da altura de uma porta. Antes de entrar, dei tchau, escondido, para a boca do poço, que lá no alto parecia uma moeda de céu.
+
+                    Hans tirou duas {{LANTERNAS|LAN • TER • NAS|🔦}} da sacola. Ficou com uma e me deu a outra. Meu tio esticou a mão para receber a dele. — Não — disse Hans, que já conhecia meu tio. Depois entrou na frente e levantou a luz. E as paredes se acenderam! Eram vermelhas, marrons e amarelas, lisas como azulejo. No teto havia pingos de vidro pendurados, que iam acendendo quando a gente chegava e apagando quando a gente passava. Parecia que alguém estava esperando visita. Só bem mais adiante notei que eu estava num lugar escuro, debaixo de uma montanha, e que tinha me esquecido de ficar com medo.
+
+                    — Por aqui passou {{LAVA|LA • VA|🌋}}, Axel, que é pedra derretida — contou meu tio. — Ela correu aqui dentro como água num cano. Na beirada, endureceu logo. No meio, continuou correndo, até ir embora. Sobrou o cano. — Igual à sopa! — falei. — A beirada esfria primeiro. — Meu tio não disse nada. Foi no meio daquela sopa que ele queimou a língua.
+
+                    O chão foi ficando liso e inclinado. — Devagar — disse Hans, lá da frente. Mas devagar demora muito. Meu tio se sentou, pôs no colo a pasta onde guarda os papéis e tomou impulso com as mãos. Só que a pasta era mais lisa que a calça dele. Pulou do colo e saiu na frente. — Volte aqui! — gritava meu tio, escorregando atrás dela. Hans ouviu o barulho e encostou na parede. Deixou passar a pasta. Depois deixou passar meu tio. Quando cheguei lá embaixo, meu tio estava sentado no chão, ao lado da pasta. — Cheguei! — disse ele. — Em segundo lugar — falei.
+
+                    Em cada parada, eu pendurava o termômetro numa ponta de pedra, longe de mim, e esperava. Nas minas é assim: quanto mais fundo, mais quente. Era para o risquinho subir, subir, subir. E nada! Descemos o dia inteiro, e o meu cachecol continuava gostoso no pescoço. — Que friozinho bom, não é, Axel? — dizia meu tio, com as mãos nos bolsos. — Eu devia ter trazido luvas! — Ele estava insuportável.
+
+                    De noite, sentei num canto para pensar. Ou a Terra era mesmo fria, e meu tio tinha razão, ou o termômetro tinha quebrado. Gostei mais da segunda ideia. Sacudi o termômetro de leve e encostei no ouvido. Não sei o que eu esperava ouvir. Hans ferveu um tiquinho de água, porque a nossa era pouca, e pôs uma caneca de chá do meu lado. Olhei para a caneca, que soltava fumaça. Olhei para o termômetro.`,
+                cena: {
+                    real: 'p1-raio.webp', emoji: '✨',
+                    alt: 'No fundo do poço, um raio de sol desce até Axel, ajoelhado diante do termômetro, enquanto o tio dança de alegria e Hans enrola a manta; depois, Hans levanta a lanterna num túnel de paredes vermelhas e douradas; o tio de Axel escorrega atrás da própria pasta; por fim, Axel encosta o termômetro no ouvido, ao lado de uma caneca de chá',
+                    legendaReal: 'Um raio de sol no fundo do poço',
+                    hotspots: [
+                        { x: 38, y: 44, w: 10, h: 18, palavra: 'LANTERNAS', emoji: '🔦' },
+                        { x: 4, y: 24, w: 24, h: 56, palavra: 'LAVA', emoji: '🌋' }
+                    ],
+                    realCena: VG.pagina(1, [{ src: 'p1-raio.webp', legenda: 'Um raio de sol no fundo do poço' }, { src: 'p1-real.webp', legenda: 'As paredes se acenderam!' }, { src: 'p1-escorrega.webp', legenda: 'Volte aqui!' }, { src: 'p1-caneca.webp', legenda: 'Será que quebrou?' }]),
+                    precarregar: ['p1-real.webp', 'p1-escorrega.webp', 'p1-caneca.webp'],
+                    extra: `<div class="vg-camada vg-escuro" data-q="1" aria-hidden="true"></div><svg class="vg-letras vg-brilhos" data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(505 60) scale(1.1)"><path style="animation-delay:0.00s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(560 118) scale(0.8)"><path style="animation-delay:0.37s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(610 72) scale(1)"><path style="animation-delay:0.74s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(655 150) scale(0.7)"><path style="animation-delay:1.11s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(700 58) scale(1.2)"><path style="animation-delay:1.48s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(742 128) scale(0.8)"><path style="animation-delay:1.85s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(790 88) scale(1)"><path style="animation-delay:2.22s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(838 150) scale(0.7)"><path style="animation-delay:2.59s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(880 66) scale(1.1)"><path style="animation-delay:0.36s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(930 120) scale(0.9)"><path style="animation-delay:0.73s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(975 78) scale(1)"><path style="animation-delay:1.10s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(455 118) scale(0.8)"><path style="animation-delay:1.47s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(690 262) scale(0.6)"><path style="animation-delay:1.84s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(760 268) scale(0.5)"><path style="animation-delay:2.21s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(300 250) scale(0.7)"><path style="animation-delay:2.58s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(1060 230) scale(0.8)"><path style="animation-delay:0.35s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(210 420) scale(0.6)"><path style="animation-delay:0.72s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g><g transform="translate(1130 430) scale(0.7)"><path style="animation-delay:1.09s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="1" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🌤️</span>O sol</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">✨</span>O túnel</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">💼</span>A pasta</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">🌡️</span>A caneca</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'levantou a luz' }, acao: 'acender', tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'Meu tio se sentou, pôs no colo' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'sentei num canto para pensar' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 4 • Está quente, está frio', corCapitulo: 'text-teal-700',
+                titulo: 'Será que quebrou?',
+                texto: `Segura o termômetro para mim? Com cuidado, que ele é de vidro. Se estiver quebrado, vai dizer sempre a mesma coisa. Encoste em tudo o que você achar neste túnel e espere o risquinho parar. Qual é a coisa mais quente daqui?
+
+                    Em casa, peça a um adulto três vasilhas com água: uma fria, uma morninha e uma misturada. Ponha uma mão na fria e a outra na morna, e conte até vinte. Depois, as duas na do meio. As suas mãos estão dizendo a mesma coisa?`,
+                cena: {
+                    real: 'p2-real.webp', emoji: '🔬',
+                    alt: 'Numa pedra lisa, dentro do túnel, uma caneca de chá que solta fumaça, um cantil, uma pedra e um termômetro antigo',
+                    legendaReal: 'Está quente, está frio',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="calor"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '🐚 Capítulo 15 • As paredes contam uma história', corCapitulo: 'text-orange-700',
+                titulo: 'Depois, Axel, depois!',
+                texto: `O termômetro estava ótimo. Encostado na caneca de chá, o risquinho subiu. Encostado na pedra, desceu. E a coisa mais quente daquele túnel, tirando o chá, éramos nós três! Esquisito era o túnel. Abri o caderno e escrevi mais uma pista do lado do FRIO. Quatro a três para o meu tio. Escrevi com uma letra tão pequena que ele precisou da lupa para ler.
+
+                    No outro dia, o caminho se abriu em dois. Dois buracos escuros, um de cada lado. O bilhete não falava nada disso, e ali não havia sombra para ajudar. Eu ainda estava levantando a lanterna, e meu tio já tinha entrado no da direita. — Por aqui! — gritou ele. — Como o senhor sabe? — perguntei. Meu tio tossiu. Tossiu muito, para quem não estava resfriado. — Venha, menino, que o caminho é comprido! — disse. Aí eu entendi. Ele não sabia. Só não aguentava ficar parado, escolhendo. Hans empilhou três pedras na entrada, para marcar o lugar, e foi atrás dele.
+
+                    As paredes mudaram. Acabou o brilho, acabaram os pingos de vidro. Agora elas eram listradas, uma camada em cima da outra, cada uma de uma cor, como um bolo cortado ao meio. Fui passando a mão pelas listras, até que senti uma coisinha redonda, cheia de risquinhos. Era uma {{CONCHA|CON • CHA|🐚}}. De pedra! — Tio, tem concha dentro da montanha! — gritei. — Depois, Axel, depois! — respondeu ele, lá da curva.
+
+                    Concha é coisa de praia. Como é que ela foi parar ali? Só se aquela parede, muito tempo atrás, tivesse sido o fundo de um mar. Continuei procurando, com o nariz quase na pedra. Mais adiante, soltei com a unha um bichinho do tamanho do meu polegar, todo dobradinho, parecido com um tatu-bola de jardim. Ele também era de pedra. Isso se chama {{FÓSSIL|FÓS • SIL|🦴}}: um bicho ou uma planta que a lama cobriu e que, depois de um tempo enorme, virou pedra também. É como uma fotografia tirada pela Terra. Daquele tatuzinho, só existe a fotografia. Vivo, ninguém nunca viu nenhum. Guardei no bolso.
+
+                    No dia seguinte, achei peixes. Um deles saiu inteiro numa lasca de pedra, com todas as espinhas no lugar. — Tio, um peixe! — Depois, Axel! — No outro, a parede ficou preta, eu me encostei para descansar, e a minha mão ficou preta também. Era {{CARVÃO|CAR • VÃO|⚫}}, que um dia já foi floresta. Numa lasca dele havia o desenho de uma folha, fininho como se fosse a lápis. Cocei o nariz, de tão espantado. Depois segurei meu tio pelo queixo, para ele olhar de uma vez. — Depois, Axel, depois! — disse ele, e foi embora com cinco dedos pretos na cara. Achei melhor não contar. Ele olhou para o meu nariz e também não contou. Hans olhou para nós dois e não disse nada, mas isso, com Hans, é normal.
+
+                    Quando paramos para dormir, Hans sacudiu o cantil perto do ouvido. Fez um barulhinho curto: chec. O meu cantil e o do meu tio já estavam vazios.
+
+                    As minhas pernas doíam de um jeito esquisito. Pus os três achados em fila, no chão, perto da lanterna: o tatuzinho, o peixe e a folha. Aquela parede queria me contar uma história, e eu não sabia nem por onde ela começava. Por cima ou por baixo?`,
+                cena: {
+                    real: 'p3-divisao.webp', emoji: '🐚',
+                    alt: 'O túnel se divide em dois, e o tio de Axel já entra por um deles, muito seguro, enquanto Axel aponta para os dois lados; depois, Axel toca uma concha de pedra numa parede de listras coloridas; Axel, de nariz preto de carvão, olha para o tio, que tem marcas de dedos pretos no rosto; por fim, três achados em fila: um bichinho parecido com um tatu-bola, um peixe e uma folha',
+                    legendaReal: 'Como o senhor sabe?',
+                    hotspots: [
+                        { x: 73, y: 34, w: 10, h: 16, palavra: 'CONCHA', emoji: '🐚' },
+                        { x: 8, y: 60, w: 30, h: 18, palavra: 'CARVÃO', emoji: '⚫' },
+                        { x: 18, y: 52, w: 60, h: 34, palavra: 'FÓSSIL', emoji: '🦴' }
+                    ],
+                    realCena: VG.pagina(3, [{ src: 'p3-divisao.webp', legenda: 'Como o senhor sabe?' }, { src: 'p3-real.webp', legenda: 'Uma concha dentro da montanha' }, { src: 'p3-carvao.webp', legenda: 'Achei melhor não contar' }, { src: 'p3-achados.webp', legenda: 'O tatuzinho, o peixe e a folha' }]),
+                    precarregar: ['p3-real.webp', 'p3-carvao.webp', 'p3-achados.webp'],
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="3" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">↔️</span>Os dois túneis</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🐚</span>A concha</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🖐️</span>A mão preta</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">🔦</span>Os achados</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'As paredes mudaram' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'a parede ficou preta' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'Pus os três achados em fila' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 5 • O bolo de pedra', corCapitulo: 'text-teal-700',
+                titulo: 'Por onde começa?',
+                texto: `Segura a lanterna para mim? A água traz a lama, a lama desce e vira camada. Depois vem outra, e mais outra. Faça a sua parede, com os bichos dentro, e corte uma fatia. Qual camada chegou primeiro?
+
+                    Em casa, use um copo transparente. Com um adulto, ponha uma camada de arroz, uma de feijão e uma de farinha. Depois chame alguém que não viu e pergunte por onde a história do copo começa.`,
+                cena: {
+                    real: 'p4-real.webp', emoji: '🔬',
+                    alt: 'Um bloco de pedra em camadas coloridas, como um bolo, cortado ao meio com um fio; nas camadas aparecem conchas, um peixe e uma folha',
+                    legendaReal: 'O bolo de pedra',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="camadas"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '💧 Capítulo 16 • O último gole', corCapitulo: 'text-sky-700',
+                titulo: 'Ninguém veio abrir',
+                texto: `É por baixo que a parede começa a história. Num bolo, ninguém consegue pôr a camada de baixo por último. Então a de baixo é a mais velha, e a de cima, a mais nova. Peguei os meus três achados e pensei em voz alta: — Primeiro veio o tatuzinho, lá na camada de baixo. No outro dia, o peixe, numa camada mais alta. Depois, a folha, mais alta ainda... — Parei. Cada dia, uma camada mais alta! E as minhas pernas? Perna dói daquele jeito quando a gente sobe {{ESCADA|ES • CA • DA|🪜}}! — Tio! A gente está subindo!
+
+                    Desta vez, meu tio não disse “depois”. Voltou, chegou perto da parede e ficou um tempão olhando. — Pode ser — disse ele. — Mas certeza mesmo, só no fim do túnel. — O fim do túnel chegou antes do almoço. Era uma parede. Meu tio bateu nela, toc, toc, toc, e esperou, como quem está na porta de alguém. Ninguém veio abrir.
+
+                    — Ótimo! — disse ele. — Agora eu tenho certeza. Escolhi errado. — Depois ficou sem graça e se abaixou, até ficar do meu tamanho. — Você perguntou como eu sabia o caminho. Eu não sabia. Depois você me chamou, me chamou, e eu não quis ouvir. Me desculpe, Axel. — Eu estava com um “depois, tio, depois!” prontinho na ponta da língua. Tive de engolir.
+
+                    Eram três dias de volta, e a água só dava para um. Só bebíamos um golinho de vez em quando. Hans entregou o {{CANTIL|CAN • TIL|💧}} ao meu tio, para ele tomar conta. Naquela tarde, vi meu tio sacudir o cantil perto do ouvido. Ele olhou para um lado, olhou para o outro e guardou o cantil dentro do casaco, bem no fundo. Achou que ninguém tinha visto. Eu vi. Meu tio estava escondendo a água para ele! Andei o resto do dia sem falar com ninguém, e não era só por causa da boca seca.
+
+                    No terceiro dia, a minha língua parecia um pedaço de pano, e as minhas pernas, macarrão. Já dava para ver, lá longe, as três pedras que Hans tinha empilhado. Sentei só um pouquinho. Quando quis levantar, não consegui.
+
+                    Meu tio se ajoelhou do meu lado e pôs a minha cabeça no colo dele. Abriu o casaco e tirou o cantil lá do fundo. — Beba — disse. — É o último gole. Guardei para você. — Eu bebi. Era água morna, com gosto de cantil, e nunca bebi nada tão bom. Só então olhei para a boca do meu tio. Estava tão seca quanto a minha. — E o senhor? — perguntei. — Eu? Eu não estou com sede — disse ele. Fingi que acreditei. E segurei a mão dele até as pernas voltarem.
+
+                    — Vamos para casa, tio — pedi. — Lá em cima tem neve, e neve é água. — Meu tio olhou na direção do outro túnel, o da esquerda. — Aquele desce, Axel. E a água sempre corre para baixo. Me dê só mais um dia. Um! Se a gente não achar água, eu mesmo levo você para casa. Prometo. — Quando meu tio promete, cumpre. Só que, uma vez, ele prometeu não comer nada e já estava com um pão na boca. Por isso, conferi. Desta vez, não havia pão nenhum.
+
+                    Hans me levantou do chão e me deu a mão. Meu tio pegou a outra. Andamos até as três pedras e paramos na frente do {{TÚNEL|TÚ • NEL|🕳️}} da esquerda, tentando enxergar alguma coisa lá dentro.`,
+                cena: {
+                    real: 'p5-parede.webp', emoji: '💧',
+                    alt: 'O túnel acaba numa parede de pedra, e o tio de Axel bate nela como se fosse uma porta; depois, ele guarda o cantil dentro do casaco, e Axel, sentado longe, vê e fica triste; o tio, ajoelhado, dá o último gole de água a Axel; por fim, os três, de mãos dadas, diante de um túnel escuro',
+                    legendaReal: 'Ninguém veio abrir',
+                    hotspots: [
+                        { x: 72, y: 38, w: 14, h: 24, palavra: 'CANTIL', emoji: '💧' },
+                        { x: 42, y: 50, w: 11, h: 18, palavra: 'CANTIL', emoji: '💧' },
+                        { x: 36, y: 12, w: 26, h: 22, palavra: 'TÚNEL', emoji: '🕳️' }
+                    ],
+                    realCena: VG.pagina(5, [{ src: 'p5-parede.webp', legenda: 'Ninguém veio abrir' }, { src: 'p5-cantil.webp', legenda: 'Eu vi' }, { src: 'p5-real.webp', legenda: 'Guardei para você' }, { src: 'p5-maos.webp', legenda: 'O túnel da esquerda' }]),
+                    precarregar: ['p5-cantil.webp', 'p5-real.webp', 'p5-maos.webp'],
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="5" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">✊</span>A parede</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">👀</span>O cantil</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">💧</span>O gole</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">🤝</span>As mãos</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'guardou o cantil dentro do casaco' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Meu tio se ajoelhou' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 8, palavra: 'Hans me levantou do chão' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '👂 Capítulo 17 • Hans escuta a pedra', corCapitulo: 'text-indigo-700',
+                titulo: 'Já esfriou?',
+                texto: `O túnel da esquerda descia de verdade. A pedra ali era escura e cheia de pontinhos brilhantes, que piscavam quando a lanterna passava. Parecia um céu de noite, só que perto o bastante para pôr a mão. Em cada rachadura, meu tio enfiava o dedo, para ver se estava molhada. Seca. A outra, também. Eu queria que aquele dia acabasse logo, para a gente ir para casa. E queria que não acabasse, porque aí meu tio ia perder.
+
+                    Ele foi falando cada vez menos. No fim do dia, olhou o relógio, tirou o casaco e dobrou. Meu tio nunca dobra o casaco. Dobrou, desdobrou e dobrou de novo, bem devagar. — Eu prometi — disse, por fim. — Amanhã a gente volta. — Era tudo o que eu queria ouvir. E não fiquei nem um pouquinho contente.
+
+                    De noite, acordei com a luz indo embora. Hans tinha se levantado, pegado a lanterna dele e estava sumindo no túnel. Primeiro pensei uma coisa feia: ele foi embora sem a gente! Depois pensei de novo, mais devagar. Quem foge quer chegar à saída, e a saída ficava lá para cima. A luz de Hans ia para baixo. Ninguém foge para baixo! Então ele não estava fugindo. Estava procurando.
+
+                    Acendi a minha lanterna e esperei. Quando Hans voltou, pôs a mão no ombro do meu tio e disse uma palavra: — Água. — Meu tio saiu correndo e foi vestindo o casaco pelo caminho, com os dois braços na mesma manga. Lá embaixo, encostei a mão na parede, e ela estava tremendo. Dentro dela alguma coisa roncava, sem parar, como um trem que nunca acaba de passar. — É um {{RIO|RI • O|🏞️}}! — gritou meu tio. — Do outro lado da pedra!
+
+                    Ele já estava com o martelo no alto. Hans segurou o braço dele. — Devagar — disse. Se a parede caísse, o rio vinha todo para cima de nós. Hans encostou o {{OUVIDO|OU • VI • DO|👂}} na pedra e escutou. Mudou de lugar e escutou de novo. Perto do chão, ele parou. Pegou um ferro fino e começou a bater de leve, toc, toc, toc, sempre no mesmo lugar. Demorou tanto que meu tio se sentou em cima das próprias mãos, para elas ficarem quietas.
+
+                    De repente, um fio de água pulou da pedra: psssss! Meu tio enfiou o dedo. — Ai! — gritou ele. Primeiro a língua, agora o dedo! A água estava fervendo. — Fervendo, tio! — gritei. — Ponto para mim! Quatro a quatro! — E dancei em volta dele, com a língua grudada no céu da boca, enquanto Hans enrolava o dedo do meu tio num pano.
+
+                    Enchemos as canecas. — Espera — disse Hans. E lá ficamos nós três, com a maior sede do mundo, olhando para três canecas cheias que soltavam {{FUMAÇA|FU • MA • ÇA|💨}}. Meu tio soprou a dele. — Já esfriou? — perguntou. — Não — disse Hans. — E agora? — Não. — Foi o minuto mais comprido da vida do meu tio. Por fim, Hans provou da caneca dele, pensou e fez que sim com a cabeça. A água tinha gosto de colher. Bebi três canecas.
+
+                    O fio de água virou um riacho, que foi escorrendo túnel abaixo, como se quisesse ir com a gente. — Vai se chamar Riacho do Hans! — falei. Hans olhou para o riacho dele. Pensou bastante. — Bom — disse. Ninguém falou mais em voltar para casa. Dormimos os três ali do lado, e a noite inteira eu escutei a água passar.`,
+                cena: {
+                    real: 'p6-lanterna.webp', emoji: '👂',
+                    alt: 'De noite, Axel acorda e vê Hans se afastar pelo túnel com a lanterna, enquanto o tio dorme; depois, Hans encosta o ouvido na pedra, e Axel e o tio prendem a respiração; um fio de água fervendo pula da parede, o tio sacode a mão e Axel dança; por fim, os três olham três canecas que soltam fumaça',
+                    legendaReal: 'A luz foi embora',
+                    hotspots: [
+                        { x: 68, y: 20, w: 14, h: 26, palavra: 'OUVIDO', emoji: '👂' },
+                        { x: 74, y: 44, w: 16, h: 48, palavra: 'RIO', emoji: '🏞️' },
+                        { x: 28, y: 56, w: 46, h: 14, palavra: 'FUMAÇA', emoji: '💨' }
+                    ],
+                    realCena: VG.pagina(6, [{ src: 'p6-lanterna.webp', legenda: 'A luz foi embora' }, { src: 'p6-real.webp', legenda: 'Devagar' }, { src: 'p6-agua.webp', legenda: 'Ponto para mim!' }, { src: 'p6-espera.webp', legenda: 'Já esfriou?' }]),
+                    precarregar: ['p6-real.webp', 'p6-agua.webp', 'p6-espera.webp'],
+                    extra: `<svg class="vg-letras vg-vapor" data-q="2" viewBox="0 0 1344 756" aria-hidden="true"><ellipse style="animation-delay:0s" cx="1010" cy="640" rx="44" ry="30"/><ellipse style="animation-delay:0.9s" cx="1070" cy="600" rx="44" ry="30"/><ellipse style="animation-delay:1.8s" cx="1110" cy="650" rx="44" ry="30"/></svg><svg class="vg-letras vg-vapor" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><ellipse style="animation-delay:0.0s" cx="448" cy="525" rx="20" ry="34"/><ellipse style="animation-delay:0.7s" cx="462" cy="525" rx="20" ry="34"/><ellipse style="animation-delay:1.4s" cx="672" cy="520" rx="20" ry="34"/><ellipse style="animation-delay:2.1s" cx="686" cy="520" rx="20" ry="34"/><ellipse style="animation-delay:2.8s" cx="902" cy="530" rx="20" ry="34"/><ellipse style="animation-delay:3.5s" cx="916" cy="530" rx="20" ry="34"/></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="6" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🔦</span>A luz</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">👂</span>O ouvido</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">💦</span>A água</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">☕</span>A espera</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'encostei a mão na parede' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'um fio de água pulou da pedra' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'Enchemos as canecas' }, acao: 'esfriar', tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🐋 Capítulo 18 • Um oceano no teto', corCapitulo: 'text-sky-700',
+                titulo: 'Quantas meias?',
+                texto: `O riacho era um ótimo companheiro de viagem. Descia quando a gente descia, virava quando a gente virava e nunca perguntava se já tínhamos chegado. Fiz um barquinho com uma casca de pão e apostei corrida com ele, em voltas e mais voltas. O barquinho ganhou. Fomos assim dias e dias, até que Hans parou, estendeu a mão aberta e disse: — Sábado. — É o dia em que ele recebe o pagamento. Meu tio contou nos dedos, e era sábado mesmo! Hans guardou a {{MOEDA|MO • E • DA|🪙}} no bolso e abotoou o bolso. Não sei o que ele ia comprar. Ali só havia pedra.
+
+                    Sábado também era dia de descanso. Meu tio tirou as botas e foi fazer contas no chão, com uma lasca de carvão. De repente, ele parou e ficou olhando para o teto. — Axel, sabe o que tem em cima da nossa cabeça? — perguntou. — A Islândia — respondi. — Não está mais. A gente andou tanto para o lado que saiu de baixo dela. — E apontou para o alto com o dedo preto. — Em cima de nós, agora, está o {{OCEANO|O • CE • A • NO|🌊}}.
+
+                    O mar inteiro, em cima da gente! Com os peixes, com os navios, com as ondas. Uma {{BALEIA|BA • LEI • A|🐋}} podia estar passando bem naquela hora, sem nem desconfiar. Deitei de costas no chão e levantei as duas mãos, para segurar o teto. — Ele aguenta sozinho, Axel. Aguenta desde antes de existir baleia — disse meu tio. Achei bom saber. Mesmo assim, comi o meu pão com uma mão só. A outra ficou tomando conta do teto.
+
+                    Depois fui medir. O riacho saía fervendo da pedra, mas já tinha esfriado pelo caminho. Pendurei o termômetro bem longe dele e esperei. O risquinho mal subiu. Tão fundo, e quase nada! Tive de escrever mais uma pista do lado do FRIO. Cinco a quatro para o meu tio. Ele não disse nada, mas começou a assobiar, e eu achei que aquele assobio merecia um troco.
+
+                    — Tio, quanto falta para o centro? — perguntei, com a minha voz mais boazinha. Meu tio riscou no chão um caminho comprido, cortou em cem pedacinhos iguais e pintou o primeiro. — Este nós já andamos! — disse, todo orgulhoso. Olhei para os outros noventa e nove. — Em quantos dias? — perguntei. — Vinte. — Tomei o carvão da mão dele. Cem pedaços, vinte dias para cada um: dois mil dias! Dois mil dias são mais de cinco anos. — Quando a gente chegar, eu já vou ter {{BARBA|BAR • BA|🧔}}! — falei, passando a mão no queixo. Meu tio abriu a boca para responder. Fechou. — Então, depressa! — gritou ele, procurando as botas.
+
+                    No outro dia, o apressado era eu. Hans esticou a mão, para pegar a minha lanterna. Toda manhã ele arrumava as duas, para a luz durar até a noite. — Depois, Hans, depois! — falei, e saí na frente. Eu nunca tinha ido na frente. Ia todo contente, falando sozinho, logo eu, que tenho medo de escuro. Nem olhava para o riacho. Quantas meias uma pessoa gasta em cinco anos? E quantos pães? E Grauben, será que ia me reconhecer de barba?
+
+                    — Tio, quantas meias o senhor trouxe? — perguntei, e me virei. Não havia ninguém atrás de mim. — Tio? — chamei. — Hans? — Nada. Calma, pensei. Eu só tinha andado depressa demais. Era só voltar pelo caminho do riacho, que riacho não se perde. Abaixei a lanterna até bem perto do chão, para achar a água. O chão estava seco.`,
+                cena: {
+                    real: 'p7-sabado.webp', emoji: '🐋',
+                    alt: 'Ao lado do riacho, o tio de Axel põe uma moeda na mão aberta de Hans; depois, um corte na terra mostra os três numa gruta pequena e, muito acima deles, o mar, com um navio e duas baleias; Axel anda sozinho, contando nos dedos; por fim, ele se abaixa com a lanterna e vê que o chão está seco',
+                    legendaReal: 'Sábado',
+                    hotspots: [
+                        { x: 47, y: 44, w: 9, h: 14, palavra: 'MOEDA', emoji: '🪙' },
+                        { x: 2, y: 14, w: 34, h: 24, palavra: 'OCEANO', emoji: '🌊' },
+                        { x: 38, y: 18, w: 28, h: 20, palavra: 'BALEIA', emoji: '🐋' }
+                    ],
+                    realCena: VG.pagina(7, [{ src: 'p7-sabado.webp', legenda: 'Sábado' }, { src: 'p7-real.webp', legenda: 'O que tem em cima da nossa cabeça?' }, { src: 'p7-frente.webp', legenda: 'Quantas meias?' }, { src: 'p7-seco.webp', legenda: 'O chão estava seco' }]),
+                    precarregar: ['p7-real.webp', 'p7-frente.webp', 'p7-seco.webp'],
+                    extra: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="./imagens/parte-2/p7-real.webp" alt="" draggable="false" loading="lazy"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="7" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🪙</span>O sábado</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">👆</span>O teto</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🧦</span>Na frente</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">🔦</span>O chão</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'sabe o que tem em cima' }, acao: 'subir', tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'No outro dia, o apressado era eu' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'Abaixei a lanterna' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🌑 Capítulo 19 • Sozinho', corCapitulo: 'text-indigo-700',
+                titulo: 'Faltava um botão',
+                texto: `Passei a mão no chão, para ter certeza. Seco. Em algum lugar, o riacho tinha ido para um lado, e eu, para o outro. Hans sempre põe três pedras onde o caminho se divide. Mas, naquele dia, Hans vinha atrás de mim. E eu não vi divisão nenhuma. Estava contando meias.
+
+                    Então fiz o que todo mundo faz quando se perde: saí correndo. Corri de volta, subindo, virei numa curva, virei em outra, entrei por um túnel que parecia o certo e só parei quando ele acabou, numa parede. Eu tinha corrido tanto que agora não sabia voltar nem para o lugar onde tinha me perdido.
+
+                    Foi aí que a luz começou a ficar amarela. Depois, foi ficando pequena. Lembrei da mão de Hans, esticada, esperando a minha {{LANTERNA|LAN • TER • NA|🔦}}. Depois, Hans, depois! Abri o {{CADERNO|CA • DER • NO|📓}} depressa, enquanto ainda dava para enxergar, e fui direto para a página dobrada. “Abrir quando chegar ao centro.” Foi Grauben que me deu aquele caderno, e a minha melhor amiga pensa em tudo. E se ali dentro tivesse uma ajuda? Pus o dedo na dobra. Só que ali não era o centro. Abrir antes da hora era como dizer que eu não ia chegar lá. Tirei o dedo. E, de tanto olhar para a letra dela, foi como se eu ouvisse a voz também: quem se perde, para.
+
+                    Parei. Sentei no chão, encostei as costas na pedra e respirei bem fundo. Eu tinha um pão no bolso e o cantil cheio. Meu tio e Hans já deviam estar me procurando. Só faltava eu fazer a minha parte, que era esperar. Esperar é muito difícil. Agora eu entendo o meu tio.
+
+                    Para ocupar a cabeça, fui contar os botões do casaco. Meu tio, quando para de ler, marca a página com o que estiver mais perto. Já achei livro com colher, com meia e com biscoito. Um, dois, três, quatro... Cadê o quinto? Lá em casa, algum livro estava marcado com o meu botão. Contei os dedos: dez, ainda bem. Depois fechei os olhos e subi a torre inteira de novo, degrau por degrau. O medo continuava ali, mas tinha de ficar mais apertadinho, para caber junto com os números. Quando cheguei ao degrau quarenta, abri os olhos, e deu na mesma. A lanterna tinha apagado. Continuei sentadinho. Para esperar, ninguém precisa de luz.
+
+                    No meu quarto, até de noite sobra um pouquinho de luz debaixo da porta. Ali não sobrava nada. Mas, sem os olhos, eu ainda tinha os ouvidos. O que Hans faria? Encostei a {{ORELHA|O • RE • LHA|👂}} na pedra. Tum, tum, tum. Era só o meu coração. Mudei de lugar, como ele faz, e escutei de novo. Nada. Mudei outra vez. E então ouvi um fiozinho de som, tão fino que prendi a respiração, para não atrapalhar. Era uma palavra. Era o meu nome!
+
+                    — Tio! — gritei para a parede. E esperei, contando. Ninguém respondeu. Contei mais. Será que eu tinha inventado aquela voz? Continuei contando. Aí a parede falou, pequenininha, bem no meu ouvido: — Axel! Você está aí! — Eu ri sozinho, no escuro, com o rosto grudado na pedra. Era ele! Só não entendi uma coisa. Meu tio responde antes de a gente acabar a pergunta. Por que será que, desta vez, ele demorou tanto?`,
+                cena: {
+                    real: 'p8-fim.webp', emoji: '🌑',
+                    alt: 'Axel, sozinho, de costas para uma parede que fecha o túnel, segura a lanterna de luz fraca; depois, à luz fraca, o dedo dele encosta na página dobrada do caderno, sem abrir; ele se senta e espera; por fim, no escuro, com o ouvido na pedra e os olhos fechados, ele sorri',
+                    legendaReal: 'O túnel acabou',
+                    hotspots: [
+                        { x: 38, y: 58, w: 9, h: 24, palavra: 'LANTERNA', emoji: '🔦' },
+                        { x: 24, y: 24, w: 52, h: 56, palavra: 'CADERNO', emoji: '📓' },
+                        { x: 68, y: 22, w: 12, h: 20, palavra: 'ORELHA', emoji: '👂' }
+                    ],
+                    realCena: VG.pagina(8, [{ src: 'p8-fim.webp', legenda: 'O túnel acabou' }, { src: 'p8-dobra.webp', legenda: 'Abrir quando chegar ao centro' }, { src: 'p8-caderno.webp', legenda: 'Quem se perde, para' }, { src: 'p8-real.webp', legenda: 'Era o meu nome!' }]),
+                    precarregar: ['p8-dobra.webp', 'p8-caderno.webp', 'p8-real.webp'],
+                    extra: `<div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="8" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🧱</span>A parede</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📓</span>A dobra</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">✋</span>Parar</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">👂</span>O ouvido</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'a luz começou a ficar amarela' }, acao: 'encolherLuz', tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'Sentei no chão' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Encostei a ORELHA' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 6 • A voz que viaja', corCapitulo: 'text-teal-700',
+                titulo: 'Por que demora?',
+                texto: `Bate na pedra para mim? Agora fique bem quieto e conte até a batida voltar. Ela vai até lá e vem de novo até aqui. Se o caminho for mais comprido, o que acontece com a sua conta?
+
+                    Num dia de chuva forte, brinque de dentro de casa, com um adulto. Quando aparecer o clarão do raio, comece a contar, até ouvir o trovão. Os dois nasceram juntos. Quem chegou primeiro?`,
+                cena: {
+                    real: 'p9-real.webp', emoji: '🔬',
+                    alt: 'Uma gruta escura, de pedra azulada; círculos de luz se espalham pela parede e acendem os cristais',
+                    legendaReal: 'A voz que viaja',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="eco"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '🗣️ Capítulo 20 • A voz na parede', corCapitulo: 'text-emerald-700',
+                titulo: 'Esqueci!',
+                texto: `Meu tio não tinha demorado para responder. Quem demora é a voz, porque ela precisa viajar pelo túnel todo, fazendo cada curva dele. É como o raio e o trovão. Os dois saem juntos da nuvem. O clarão chega num piscar de olhos, e o barulho vem depois. A cada três segundos que a gente conta, o som anda um {{QUILÔMETRO|QUI • LÔ • ME • TRO|📏}}.
+
+                    — Tio! — gritei outra vez, e contei no ritmo do relógio lá de casa. A resposta chegou no vinte e quatro. Mas, nesse tempo, tinha havido duas viagens: a minha voz foi, e a dele voltou. Metade para ir, metade para voltar. Doze! Então levantei um dedo para cada três: três, seis, nove, doze. Era tão escuro que contei os dedos com a outra mão. Quatro! — Tio, o senhor está a quatro quilômetros daqui! — gritei. É mais ou menos uma hora andando. Esperei vinte e quatro segundos pelo elogio. — Muito bem, menino! — disse a parede.
+
+                    Conversar desse jeito dá uma confusão danada. — O senhor comeu? — perguntei. E a parede: — Está com frio? — Ora, eu tinha perguntado primeiro! É que nós dois falamos ao mesmo tempo, e as perguntas se cruzaram no meio do caminho. — Só no nariz! — respondi. E a parede: — Esqueci! — Esqueceu o quê, o meu nariz? Levei um tempão para entender que ele estava falando da comida.
+
+                    Então combinamos: um fala, e o outro espera. E meu tio esperou. Vinte e quatro segundos, todas as vezes, sem atropelar uma palavra minha. Ele, que não espera nem as plantas! — Escute bem, Axel — disse a voz dele. — Hans já olhou tudo por aqui. Os túneis descem e se juntam neste lugar, como os {{GALHOS|GA • LHOS|🌳}} descem até o tronco. É só descer, meu menino. Eu estou aqui.
+
+                    Pensei na regra. — Mas quem se perde, para! — gritei. — Você parou — disse meu tio, muito tempo depois. — E eu achei você. Agora pode vir. — Eu já ia me levantando quando a parede falou mais uma vez: — Vou deixar a luz acesa. — Fiquei esperando a desculpa. Lá em casa é sempre “que cabeça a minha, esqueci”. Contei vinte e quatro, contei quarenta. Desta vez, não veio nenhuma.
+
+                    A voz só chegava naquele pedacinho de parede. Dei dois passos, e ela sumiu. Fui descendo sentado, com uma mão na pedra e os pés na frente, um pouquinho de cada vez, para as botas encontrarem o chão antes de mim. Descansei. Desci mais. Descansei de novo. E, lá no fundo do escuro, apareceu uma {{LUZ|LUZ|💡}}. Era do tamanho de uma moeda. Estiquei o braço, fechei um olho, e o meu polegar cobriu a luz inteirinha. Tirei o polegar na mesma hora.
+
+                    Mais para baixo, a moeda virou um prato. Mais para baixo ainda, o prato virou uma lagoa clara no chão, e na beira da lagoa havia alguém de braços abertos. O túnel foi ficando liso, liso, e eu, que vinha com tanto cuidado, escorreguei de vez. Hans deu um passo para o lado e me deixou passar. Meu tio, não. Caí bem nos braços dele, e ele me apertou tanto que o meu cachecol subiu até o nariz. Fiquei esperando ele dizer “vamos, Axel, depressa!”. Ele não disse. No chão, do nosso lado, a lanterna continuava acesa.`,
+                cena: {
+                    real: 'p10-real.webp', emoji: '🗣️',
+                    alt: 'Um corte na montanha mostra muitos túneis que se juntam como galhos; numa ponta, Axel, pequenininho, escuta a pedra; na outra, muito longe, o tio dele chama com as mãos em volta da boca; depois, uma luz dourada cresce no fundo do túnel; por fim, o tio, ajoelhado, abraça Axel, ao lado da lanterna acesa',
+                    legendaReal: 'Metade para ir, metade para voltar',
+                    hotspots: [
+                        { x: 40, y: 28, w: 28, h: 30, palavra: 'GALHOS', emoji: '🌳' },
+                        { x: 42, y: 34, w: 16, h: 32, palavra: 'LUZ', emoji: '💡' }
+                    ],
+                    realCena: VG.pagina(10, [{ src: 'p10-real.webp', legenda: 'Metade para ir, metade para voltar' }, { src: 'p10-luz.webp', legenda: 'Uma moeda, um prato, uma lagoa' }, { src: 'p10-abraco.webp', legenda: 'Meu tio, não' }]),
+                    precarregar: ['p10-luz.webp', 'p10-abraco.webp'],
+                    extra: `<svg class="vg-letras vg-voz" data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><path class="vg-caminho" d="M1085 215 C1040 240 985 235 945 245 C900 262 880 300 820 306 C740 318 690 340 640 372 C590 410 560 440 500 452 C450 462 400 480 330 505" fill="none"/><g class="vg-bola" style="opacity:0"><circle r="34" fill="#FDE68A" opacity=".22"/><circle r="20" fill="#FDE68A" opacity=".5"/><circle r="9" fill="#FFFBEB"/></g></svg><div class="vg-boca" aria-hidden="true"><img src="./imagens/parte-2/p10-luz.webp" alt="" draggable="false" loading="lazy" style="transform:scale(2.160)"><img src="./imagens/parte-2/p10-luz.webp" alt="" draggable="false" loading="lazy" style="transform:scale(1.080)"><img src="./imagens/parte-2/p10-luz.webp" alt="" draggable="false" loading="lazy" style="transform:scale(0.540)"><img src="./imagens/parte-2/p10-luz.webp" alt="" draggable="false" loading="lazy" style="transform:scale(0.270)"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="10" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🗣️</span>A voz</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">💡</span>A luz</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🤗</span>Os braços</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'a minha voz foi, e a dele voltou' }, acao: 'voz', tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Era do tamanho de uma moeda' }, acao: 'crescer', escala: 0.27, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'a moeda virou um prato' }, acao: 'crescer', escala: 1, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'o prato virou uma lagoa' }, acao: 'crescer', escala: 3, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'Caí bem nos braços dele' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🍃 Capítulo 21 • Que barulho é esse?', corCapitulo: 'text-rose-700',
+                titulo: 'Três coisas que não podem',
+                texto: `Devo ter dormido ali mesmo, porque não me lembro de mais nada. Quando acordei, estava deitado numa gruta de chão macio, enrolado no casaco do meu tio. Ele estava sentado do meu lado. Não tinha livro, não tinha papel e nem olhava para o relógio. — Faz tempo que o senhor está aí? — perguntei. — Que nada, acabei de chegar — disse meu tio. — Muito — disse Hans, lá do canto dele. Meu tio ficou vermelho. Ao lado dele havia um {{PÃO|PÃO|🥖}} inteirinho, sem nem uma mordida. Empurrei o pão para perto dele.
+
+                    Meu tio foi comendo, e eu fui escutando. Porque havia um barulho ali. Chuá... Depois parava. Chuá... Não era o riacho, que nunca para. E uma coisa leve passava no meu rosto e mexia no meu cabelo. Era {{VENTO|VEN • TO|🍃}}! Só então reparei na lanterna: estava apagada. E eu estava vendo tudo: meu tio, o pão, as migalhas no colo dele!
+
+                    — Tio, eu acho que bati a cabeça — falei. — Está doendo? — perguntou ele, assustado. — Não. Mas estou ouvindo {{ONDAS|ON • DAS|🌊}}. — Aí meu tio fez uma cara que eu conheço. É a cara de quem está com um presente escondido atrás das costas. — Você precisa descansar, Axel — disse ele. — Amanhã a gente embarca. — Embarca?! — gritei, e me sentei. — Eu falei embarca? — perguntou meu tio. — Falou — disse Hans.
+
+                    Peguei o caderno e fiz uma lista, que é o que eu faço quando não entendo uma coisa. Ondas, debaixo da terra: não pode. Vento, debaixo da terra: não pode. Luz sem lanterna: não pode. Três coisas que não podem. Então era um sonho! Que bom, estava tudo explicado. Fiquei muito satisfeito e me belisquei, só para conferir. — Ai!
+
+                    Meu tio cruzou as pernas. Descruzou. Olhou para o teto, olhou para mim. Ele nunca soube guardar segredo: todo ano, me conta qual é o meu presente uma semana antes do aniversário. — Quer ver? — perguntou, de uma vez só, e tapou a boca com a mão. Mas ficou ali sentado, esperando a minha resposta. Eu não sabia o que era. Procurei a minha dor de barriga, aquela de quando eu não sei uma coisa. Não achei. — Quero — falei.
+
+                    Calcei as botas e enrolei o cachecol no pescoço. A claridade entrava por uma abertura na pedra, do outro lado da gruta. Fui andando, com uma mão na parede. O chão era de areia clara e fininha. Chuá, fazia o barulho, cada vez mais perto. Chuá! Meu tio vinha logo atrás de mim. Pela primeira vez na vida, ele não passou na frente.
+
+                    Saí. Depois de tantos dias de lanterna, a luz era tanta que fechei os olhos. Fiquei parado, com o vento batendo na cara. Aí abri um {{OLHO|O • LHO|👁️}}, só um, como na torre, para espiar. Depois abri o outro.
+
+                    Era um mar.`,
+                cena: {
+                    real: 'p11-acorda.webp', emoji: '🍃',
+                    alt: 'Numa gruta clara, Axel, enrolado no casaco do tio, empurra um pão inteiro para ele, e Hans descansa ao fundo; depois, Axel se belisca, e o tio tapa a boca com as mãos para não contar o segredo; Axel sai da gruta com um olho aberto e o outro fechado; por fim, o que ele viu',
+                    legendaReal: 'Que nada, acabei de chegar',
+                    hotspots: [
+                        { x: 34, y: 68, w: 15, h: 17, palavra: 'PÃO', emoji: '🥖' },
+                        { x: 18, y: 46, w: 14, h: 14, palavra: 'VENTO', emoji: '🍃' },
+                        { x: 38, y: 20, w: 14, h: 16, palavra: 'OLHO', emoji: '👁️' },
+                        { x: 20, y: 64, w: 70, h: 24, palavra: 'ONDAS', emoji: '🌊' }
+                    ],
+                    realCena: VG.pagina(11, [{ src: 'p11-acorda.webp', legenda: 'Que nada, acabei de chegar' }, { src: 'p11-beliscao.webp', legenda: 'Ai!' }, { src: 'p11-saida.webp', legenda: 'Um olho só, como na torre' }, { src: 'p11-mar.webp', legenda: 'O outro olho' }]),
+                    precarregar: ['p11-beliscao.webp', 'p11-saida.webp', 'p11-mar.webp'],
+                    extra: `<div class="vg-camada vg-olhos" data-q="3" aria-hidden="true"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="11" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🥖</span>O pão</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🤏</span>O beliscão</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">👁️</span>A saída</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">👀</span>O outro olho</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'me belisquei' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Calcei as botas' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'Depois abri o outro' }, acao: 'olhos', tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            }
+        ]
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>

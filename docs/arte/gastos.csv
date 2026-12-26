@@ -133,3 +133,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-26T00:47,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p1-real,p1-escorrega,p1-caneca,p2-real,p3-divisao,p3-real,p3-carvao,p3-achados,p4-real,p5-parede",10,10,37325,11200,22140,0.2790
 2026-12-26T00:47,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p5-cantil,p5-maos,p6-lanterna,p6-real,p6-agua,p6-espera,p7-sabado,p7-real,p7-frente,p7-seco",10,10,44597,11200,22234,0.2848
 2026-12-26T00:47,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p8-fim,p8-caderno,p8-real,p9-real,p10-real,p10-luz,p11-acorda,p11-beliscao,p11-saida,p11-mar,p0-real",11,11,35173,13440,24379,0.3194
+2026-12-26T00:50,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p3-carvao-v2,p5-cantil-v2,p6-lanterna-v2",3,3,7582,3360,3250,0.0683
+2026-12-26T00:50,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p6-real-v2,p8-caderno-v2,p0-real-v2",3,3,7641,3360,8462,0.0879
