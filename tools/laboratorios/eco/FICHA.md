@@ -1,6 +1,6 @@
 # Ficha do laboratório 6: a voz que viaja
 
-**Onde parei**: jogo inteiro escrito com arte provisória (`onda.js`, `cena.js`, `jogo.js`), a caverna já acende com o som (01h00 UTC). Próximo: conferir cada fase por captura, `partida.cjs`, arte, polimento.
+**Onde parei**: jogo completo do começo ao fim, com os três degraus; `testar.mjs` e `partida.cjs` passam em pé e deitado com arte provisória (01h25 UTC). Primeiro lote de arte pedido à API; o esboço das pinturas está em `esboco/`. Próximo: arte definitiva, ajustar `lugares.js` a ela, `python3 tools/laboratorios/eco/relevo.py`, polimento.
 
 Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho de equipe; o humano ainda vai ler.
 

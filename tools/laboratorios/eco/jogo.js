@@ -36,14 +36,14 @@ const animar = (seg, f, vivo = () => true, reto = false) => new Promise(fim => {
 /* ---------- Tela ---------- */
 const alcas = () => { try { return parent !== window && parent.document.body.classList.contains('barras-auto'); } catch { return false; } };
 const folga = () => alcas() ? 40 : 0;
-function arrumarTela() { document.body.classList.toggle('alcas', !!folga()); cena.medir(); }
+function arrumarTela() { document.body.classList.toggle('alcas', !!folga()); cena.medir(); $('aqui').style.left = `${palco.w - 100}px`; $('aqui').style.top = `${palco.h - folga() - 172}px`; }
 function mao(gesto, ja = false) { maoAte = gesto ? { gesto, desde: performance.now() - (ja ? 1500 : 0) } : null; $('mao').style.opacity = 0; }
 function moverMao(t) { const p = maoAte && !toque && performance.now() - maoAte.desde > 1800 && maoAte.gesto(t); if (!p) { $('mao').style.opacity = 0; return; } $('mao').style.opacity = 1; $('mao').style.transform = `translate(${p[0] - 20}px, ${p[1] - 4}px)`; }
 const bate = (p) => (t) => [p().x, p().y + Math.abs(Math.sin(t * 3)) * 12];
 const vai = (a, b) => (t) => { const u = Math.min(1, (t * 0.4 % 1) / 0.75), e = u * u * (3 - 2 * u), i = a(), j = b(); return [i.x + (j.x - i.x) * e, i.y + (j.y - i.y) * e]; };
 
 /* ---------- Onde ficam as coisas ---------- */
-const base = () => cena.h - folga() - (cena.o === 'p' ? 158 : 138);
+const base = () => cena.h - folga() - (cena.o === 'p' ? 166 : 148);
 /* O cordão pendurado na mão de Axel, na caverna */
 function noArco(i) { const a = cena.o === 'p' ? 0.06 : 0.27, u = i / (TOTAL - 1), x = cena.w * (a + (0.95 - a) * u); return { x, y: base() + Math.sin(u * Math.PI) * 34 }; }
 const raioArco = () => Math.min(17, cena.w * (cena.o === 'p' ? 0.89 : 0.68) / (TOTAL - 1) * 0.42);
@@ -56,7 +56,7 @@ const emTunel = (s, lado = 0) => cena.noTunel(s, estado.cabe, lado);
 const pontaDoCordao = () => cena.P[Math.max(0, estado.conta - 1)];
 const bocaDaVoz = () => { const a = cena.bonecos.axel; return { x: a.x + a.alt * 0.1, y: a.y - a.alt * 0.76 }; };
 /* Bonecos pequenos ao lado do túnel, na altura da pedrinha s */
-function aoLado(s, alt) { const p = emTunel(s), l = cena.curva.tam * (cena.o === 'p' ? 0.075 : 0.05) + 8; return cena.o === 'p' ? { x: p.x + l + alt * 0.42, y: p.y + alt * 0.5 } : { x: p.x, y: p.y - l * 0.62 }; }
+function aoLado(s, alt) { const p = emTunel(s), r = raioTunel(); return cena.o === 'p' ? { x: p.x + r * 2.6 + alt * 0.2, y: p.y + alt * 0.45 } : { x: p.x, y: p.y - r * 1.7 }; }
 const altPequeno = () => cena.o === 'p' ? Math.min(190, cena.h * 0.15) : Math.min(180, cena.h * 0.22);
 
 /* ---------- A voz que corre ---------- */
@@ -260,14 +260,14 @@ const ritmo = [];
 function quadro(dt, t) {
     const c = cena, P = c.P, a = c.bonecos.axel, tio = c.bonecos.tio, h = c.bonecos.hans, noMapa = estado.modo === 'tunel'; respostas();
     // Axel: grande na caverna, pequeno na ponta do túnel
-    if (noMapa) { const p = emTunel(0), alt = altPequeno(); a.alt += (alt - a.alt) * Math.min(1, dt * 5); const x = c.o === 'p' ? p.x - alt * 0.5 : p.x - alt * 0.06, y = c.o === 'p' ? p.y + alt * 0.42 : p.y - c.curva.tam * 0.036; a.x += (x - a.x) * Math.min(1, dt * 5); a.y += (y - a.y) * Math.min(1, dt * 5); a.base.set('#e2dcea'); }
+    if (noMapa) { const p = emTunel(0), alt = altPequeno(); a.alt += (alt - a.alt) * Math.min(1, dt * 5); const x = c.o === 'p' ? p.x - alt * 0.42 : p.x - alt * 0.2, y = c.o === 'p' ? p.y + alt * 0.42 : p.y - raioTunel() * 1.2; a.x += (x - a.x) * Math.min(1, dt * 5); a.y += (y - a.y) * Math.min(1, dt * 5); a.base.set('#e2dcea'); }
     else { const [x, y] = c.px(c.L.axel), alt = c.L.axel[2] * c.lh, k = a.x ? Math.min(1, dt * 5) : 1; a.x += (x - a.x) * k; a.y += (y - a.y) * k; a.alt += (alt - a.alt) * k; a.base.set('#8d8799'); const l = c.luz('axel', { x: a.x, y: a.y - a.alt * 0.55, r: a.alt * 0.62, cor: '#ffcf96' }); l.alvo = 0.5 + Math.sin(t * 1.3) * 0.05; }
     if (noMapa) c.luz('axel').alvo = 0; a.ta = 1;
     if (estado.palpite !== null || tio.ta) { const s = estado.palpite ?? 0, alt = altPequeno(), p = aoLado(s, alt); tio.alt = alt; tio.x += (p.x - tio.x) * (tio.alfa < 0.1 ? 1 : Math.min(1, dt * 12)); tio.y += (p.y - tio.y) * (tio.alfa < 0.1 ? 1 : Math.min(1, dt * 12)); tio.base.set('#e2dcea'); }
     if (h.ta) { const alt = altPequeno(), p = aoLado(estado.hans, alt); h.alt = alt; h.x = p.x; h.y = p.y; h.base.set('#e2dcea'); }
     // as pedrinhas do cordão
     const R = noMapa ? raioTunel() : raioArco(), pts = []; if (estado.livreCresce) estado.ponta = estado.conta;
-    for (let i = 0; i < 24; i++) { const p = P[i], ha = i < estado.conta; p.te = ha ? R : 0; if (!ha) continue; const z = noMapa ? noCordao(i) : noArco(i); p.tx = z.x; p.ty = z.y; pts.push(p); }
+    for (let i = 0; i < 24; i++) { const p = P[i], ha = i < estado.conta; p.te = ha ? R : 0; if (!ha) continue; const z = noMapa ? noCordao(i) : noArco(i); p.tx = z.x; p.ty = z.y; if (i < estado.conta - 1 || Math.hypot(p.x - z.x, p.y - z.y) < R * 1.5) pts.push(p); }
     if (pts.length) { if (noMapa) { const n = estado.conta, d = cordao(n, estado.ponta); if (estado.ponta < n - 0.2) { const k = Math.min(n - 1, Math.max(0, Math.round(d.dobra))); pts.splice(k, 0, emTunel(d.dobra)); } pts.unshift(emTunel(0)); if (estado.ponta < n) pts.push(emTunel(estado.ponta, raioTunel() * 1.08)); } else pts.unshift({ x: a.x + a.alt * 0.12, y: a.y - a.alt * 0.42 }); }
     c.cordao(pts, R * 0.5);
     // as pedrinhas das duas bocas
@@ -295,7 +295,7 @@ async function comecar() {
     cena = new Cena(palco, tx); cena.boneco('axel', [b['axel-ouve'], b['axel-grita'], b['axel-alegre']]); cena.boneco('tio', [b['tio-ouve'], b['tio-alegre']]); cena.boneco('hans', [b.hans]); cena.bonecos.tio.alfa = cena.bonecos.hans.alfa = 0; palco.pintura = cena; palco.aoMedir = arrumarTela; arrumarTela(); palco.tique.push(quadro);
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } if (palco.qps) { ritmo.push(palco.qps); if (ritmo.length > 900) ritmo.shift(); } if (q.get('medir') === '1') { $('medida').hidden = false; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel}`; } }, 1000);
     ligarToques(); window.LAB = { estado, get palco() { return palco; }, get cena() { return cena; }, boca: (k) => cena.boca(k), coisa: (n) => cena.coisa(n), tunel: (s) => emTunel(s), toca: naToca, ponta: pontaDoCordao, get axel() { const a = cena.bonecos.axel; return { x: a.x, y: a.y - a.alt / 2 }; }, ajudar: () => auto && auto(), falando: () => Voz.falando };
-    const jogos = { bocas, conta, palpite, dobra: () => { limpar(); estado.palpite = 20; cena.bonecos.tio.ta = 1; dobra(); }, tres: () => { limpar(); tunel(TOTAL); comCordao(); estado.ponta = 0; estado.palpite = META; cena.bonecos.tio.ta = 1; tres(); }, tocas, bater: hans, esconder }; (jogos[q.get('fase')] || pedra)();
+    const jogos = { bocas, conta, palpite, dobra: () => { limpar(); estado.palpite = 20; cena.bonecos.tio.ta = 1; dobra(); }, tres: () => { limpar(); tunel(TOTAL); comCordao(); estado.ponta = 0; estado.palpite = META; cena.bonecos.tio.ta = 1; tres(); }, tocas, bater: hans, esconder }; (jogos[q.get('fase')] || pedra)(); if (jogos[q.get('fase')]) cena.mapa = cena.mapaAlvo;
     setTimeout(() => Voz.preparar(), 5000); await passo(0.98); requestAnimationFrame(() => requestAnimationFrame(() => { window.arrumando?.(1); $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));
 }
 comecar().catch((e) => { console.error(e); $('abrindo').innerHTML = '<p>Este aparelho não consegue abrir o laboratório.</p>'; const b = document.createElement('button'); b.textContent = 'Voltar ao livro'; b.onclick = () => parent !== window ? avisar('sair') : history.back(); $('abrindo').append(b); });

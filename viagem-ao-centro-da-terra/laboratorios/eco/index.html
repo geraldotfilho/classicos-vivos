@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex">
     <title>A voz que viaja • Laboratório 6 • Viagem ao Centro da Terra</title>
     <link rel="stylesheet" href="../../../assets/css/fonts.css">
-    <link rel="stylesheet" href="./jogo-96cffb52.css">
+    <link rel="stylesheet" href="./jogo-dba6dbe1.css">
 </head>
 <body>
     <canvas id="tela" aria-label="A voz que viaja: um jogo de bater na pedra, contar pedrinhas e descobrir a que distância está a resposta"></canvas>
@@ -44,7 +44,7 @@
     // Carregamento: baixa o jogo contando os bytes (o tamanho de cada arquivo é escrito pelo build). O que chega
     // fica no cache do navegador, e o jogo abre dali. De 0 a 85% é download; o resto, a montagem da caverna (jogo.js chama `arrumando`).
     {
-        const ARQUIVOS = [["./jogo-c9ef478b.js",606208],["./img/pedra.webp",40620],["./pintura/caverna-d.webp",126866],["./pintura/caverna-p.webp",134240],["./pintura/tunel-d.webp",128438],["./pintura/tunel-p.webp",129714],["./pintura/caverna-d-relevo.webp",47998],["./pintura/caverna-p-relevo.webp",50372],["./pintura/tunel-d-relevo.webp",55576],["./pintura/tunel-p-relevo.webp",59538],["./pintura/axel-ouve.webp",45342],["./pintura/axel-grita.webp",46146],["./pintura/axel-alegre.webp",52984],["./pintura/tio-ouve.webp",43846],["./pintura/tio-alegre.webp",43846],["./pintura/hans.webp",14292]], JOGO = './jogo-c9ef478b.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
+        const ARQUIVOS = [["./jogo-3f48b3c2.js",606352],["./img/pedra.webp",40620],["./pintura/caverna-d.webp",126866],["./pintura/caverna-p.webp",134240],["./pintura/tunel-d.webp",128438],["./pintura/tunel-p.webp",129714],["./pintura/caverna-d-relevo.webp",47998],["./pintura/caverna-p-relevo.webp",50372],["./pintura/tunel-d-relevo.webp",55576],["./pintura/tunel-p-relevo.webp",59538],["./pintura/axel-ouve.webp",45342],["./pintura/axel-grita.webp",46146],["./pintura/axel-alegre.webp",52984],["./pintura/tio-ouve.webp",43846],["./pintura/tio-alegre.webp",43846],["./pintura/hans.webp",14292]], JOGO = './jogo-3f48b3c2.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
         let feito = 0, maior = 0;
         window.arrumando = (f) => {
             maior = Math.max(maior, Math.min(1, f)); const p = Math.round(maior * 100);
