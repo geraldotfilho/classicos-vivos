@@ -80,7 +80,8 @@ async function viajar(vivo, n, { passo = 0.15, limite = 99, acende = true } = {}
         if (v.volta && !virou) { virou = true; cena.anel(p.x, p.y, COR.tio, { f: 0.9, vel: 300, alcance: 170 }); som('tlim', 0.35, 0.9); }
         const c = Math.floor(t + 0.001); while (ult < c) { ult++; if (acende && ult <= estado.conta) { const P = cena.P[ult - 1]; P.pulo = 1; P.tc.set(COR.acesa); som('toc', 0.3, 0.9 + ult * 0.018); } }
     }, vivo, true);
-    voando = null; if (ok && 2 * n <= limite) { cena.anel(emTunel(0).x, emTunel(0).y, COR.tio, { f: 1, vel: 320, alcance: 200 }); som('tlim', 0.5); } return ok;
+    if (!ok || 2 * n <= limite) voando = null;   // acabaram as pedrinhas: a voz fica à vista, ainda no caminho
+    if (ok && 2 * n <= limite) { cena.anel(emTunel(0).x, emTunel(0).y, COR.tio, { f: 1, vel: 320, alcance: 200 }); som('tlim', 0.5); } return ok;
 }
 const cruas = () => cena.P.forEach(p => p.tc.set(COR.pedra));
 /* Uma pedrinha por tempinho, sozinha; devolve se a cena segue */
@@ -138,20 +139,20 @@ async function palpite() {
     for (let k = 0; k < 2; k++) {
         const p = await porTio(vivo, k ? null : 'palpite', k ? META : 17); if (p === null) return; estado.provas++; cruas(); pose('grita'); dizer('teste'); await espera(0.7); if (!vivo()) return; const r = prova(p); estado.resultado = r;
         if (!await viajar(vivo, p, { limite: TOTAL + (r === 'tarde' ? 5 : 0) })) return; pose(r === 'bem' ? 'alegre' : 'ouve'); if (r === 'cedo') for (let i = Math.floor(2 * p); i < TOTAL; i++) cena.P[i].pulo = 1;
-        if (!await falas(vivo, r)) return; if (r === 'bem') break; if (k === 0 && !await falas(vivo, 'outra')) return;
+        if (!await falas(vivo, r)) return; await espera(0.5); voando = null; if (r === 'bem') break; if (k === 0 && !await falas(vivo, 'outra')) return;
     }
     await espera(0.3); if (vivo()) dobra();
 }
 /* A criança põe meu tio em algum lugar do túnel e confirma; devolve a pedrinha onde ele ficou */
 async function porTio(vivo, fala, ajuda, inteiro = false) {
-    estado.pondo = true; estado.inteiro = inteiro; let ok = false; if (estado.palpite === null) cena.bonecos.tio.ta = 0; else $('aqui').hidden = false; $('aqui').onclick = () => { if (estado.palpite !== null) ok = true; }; if (fala) dizer(fala);
+    voando = null; estado.pondo = true; estado.inteiro = inteiro; let ok = false; if (estado.palpite === null) cena.bonecos.tio.ta = 0; else $('aqui').hidden = false; $('aqui').onclick = () => { if (estado.palpite !== null) ok = true; }; if (fala) dizer(fala);
     auto = () => { auto = null; por(ajuda); ok = true; }; mao((t) => { const u = 0.15 + 0.7 * (0.5 - 0.5 * Math.cos(t * 0.9)), p = emTunel(u * estado.cabe); return [p.x, p.y]; }); if (!await ate(() => ok, vivo)) return null; auto = null; estado.pondo = false; $('aqui').hidden = true; mao(null); som('tof', 0.5); return estado.palpite;
 }
 function por(s) { const n = estado.inteiro ? Math.max(2, Math.min(LONGO / 2, Math.round(s))) : Math.max(1, Math.min(estado.cabe, Math.round(s * 2) / 2)); if (estado.palpite === null) cena.bonecos.tio.pulo = 0.6; if (estado.palpite === null || Math.floor(estado.palpite) !== Math.floor(n)) som('toc', 0.3, 1.2); estado.palpite = n; cena.bonecos.tio.ta = 1; cena.bonecos.tio.pose = 0; $('aqui').hidden = false; mao(null); }
 
 /* ---------- 6. A dobra ---------- */
 async function dobra() {
-    const vivo = novaCena(); estado.fase = 'dobra'; tunel(TOTAL); comCordao(); cruas(); pose('ouve'); if (!await falas(vivo, 'voltou')) return; dizer('dobre'); if (!await puxar(vivo)) return;
+    const vivo = novaCena(); estado.fase = 'dobra'; voando = null; tunel(TOTAL); comCordao(); cruas(); pose('ouve'); if (!await falas(vivo, 'voltou')) return; dizer('dobre'); if (!await puxar(vivo)) return;
     estado.palpite = META; const t = cena.bonecos.tio; t.ta = 1; t.pose = 1; t.pulo = 1; pose('alegre'); const p = emTunel(META); cena.luz('tio', { x: p.x, y: p.y, r: 150, alvo: 1.3, cor: COR.tio }); cena.anel(p.x, p.y, COR.tio, { f: 1.3, vel: 420, alcance: 420 }); som('tlim', 0.6); cena.claro = 0.7; vibrar(); await espera(1.1); if (!vivo()) return;
     const f = dizer('doze'); if (!await viajar(vivo, META, { passo: 0.12 })) return; await f; await espera(0.4); if (vivo()) tres();
 }
@@ -165,7 +166,7 @@ const vibrar = () => { if (navigator.vibrate) try { navigator.vibrate(30); } cat
 
 /* ---------- 7. De três em três ---------- */
 async function tres() {
-    const vivo = novaCena(); estado.fase = 'tres'; cruas(); estado.grupos = 0; estado.separa = true; dizer('tres'); mao((t) => { const u = Math.min(1, (t * 0.35 % 1) / 0.8), p = emTunel(estado.grupos * 3 + 0.4 + u * 2.6); return [p.x, p.y]; });
+    const vivo = novaCena(); estado.fase = 'tres'; cruas(); estado.grupos = 0; estado.separa = true; cena.bonecos.tio.pose = 1; dizer('tres'); mao((t) => { const u = Math.min(1, (t * 0.35 % 1) / 0.8), p = emTunel(estado.grupos * 3 + 0.4 + u * 2.6); return [p.x, p.y]; });
     auto = async () => { auto = null; while (vivo() && estado.grupos < 4) { juntar(); await espera(0.55); } }; if (!await ate(() => estado.grupos >= 4, vivo)) return; auto = null; mao(null); estado.separa = false; $('ajuda').hidden = true; await espera(0.6); if (!vivo()) return; pose('alegre'); cena.claro = 0.6; som('tlim', 0.5);
     const f = dizer('quatro'); for (let k = 0; k < 4; k++) { for (let i = k * 3; i < k * 3 + 3; i++) cena.P[i].pulo = cena.P[23 - i].pulo = 1; som('toc', 0.4, 1 + k * 0.12); await espera(0.55); } await f; if (!await falas(vivo, 'andar')) return; fim(true);
 }
@@ -179,7 +180,7 @@ async function chamar(vivo, n, tempo) {
     pose('grita'); dizer('grito'); const p = emTunel(0); cena.anel(p.x, p.y, COR.axel, { f: 1, vel: 420, alcance: 190 }); estado.livreCresce = true; const ok = await contar(vivo, 2 * n, tempo); estado.livreCresce = false; if (!ok) return false; estado.ponta = estado.conta; cena.anel(p.x, p.y, COR.tio, { f: 1.2, vel: 420, alcance: 260 }); som('tlim', 0.55, 0.85); pose('ouve'); return true;
 }
 /* Escolher uma toca; o cordão pode ser dobrado para conferir. Devolve a pedrinha da toca */
-async function escolher(vivo, certa, dobravel) { estado.toca = null; estado.tocaPode = true; estado.puxa = dobravel; estado.dobrou = false; auto = async () => { auto = null; if (dobravel) await animar(1.2, u => mover(estado.conta * (1 - u)), vivo); await espera(0.5); if (vivo()) estado.toca = certa; }; if (!await ate(() => estado.toca !== null, vivo)) return null; auto = null; mao(null); estado.puxa = estado.tocaPode = false; toque = null; return estado.toca; }
+async function escolher(vivo, certa, dobravel) { voando = null; estado.toca = null; estado.tocaPode = true; estado.puxa = dobravel; estado.dobrou = false; auto = async () => { auto = null; if (dobravel) await animar(1.2, u => mover(estado.conta * (1 - u)), vivo); await espera(0.5); if (vivo()) estado.toca = certa; }; if (!await ate(() => estado.toca !== null, vivo)) return null; auto = null; mao(null); estado.puxa = estado.tocaPode = false; toque = null; return estado.toca; }
 async function tocas() {
     const vivo = novaCena(); limpar(); estado.fase = 'tocas'; estado.certos = 0; tunel(LONGO); const rodadas = [CHAMAR[Math.floor(Math.random() * 2)], ...sortear(CHAMAR.slice(2)).slice(0, 2)];
     for (let k = 0; k < rodadas.length; k++) {

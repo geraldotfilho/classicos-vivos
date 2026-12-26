@@ -2,7 +2,7 @@
 export const PINTURA = { d: 16 / 9, p: 3 / 4 };
 export const CAVERNA = {
     d: { bocas: [[0.475, 0.363], [0.663, 0.311], [0.853, 0.412]], raio: 0.075, axel: [0.205, 0.86, 0.6], cristal: [0.578, 0.675], pingos: [0.339, 0.13], lanterna: [0.37, 0.754] },
-    p: { bocas: [[0.29, 0.25], [0.66, 0.21], [0.73, 0.47]], raio: 0.13, axel: [0.27, 0.78, 0.36], cristal: [0.8, 0.72], pingos: [0.47, 0.11], lanterna: [0.52, 0.74] }
+    p: { bocas: [[0.299, 0.253], [0.657, 0.214], [0.736, 0.469]], raio: 0.118, axel: [0.285, 0.84, 0.42], cristal: [0.81, 0.72], pingos: [0.467, 0.1], lanterna: [0.521, 0.765] }
 };
 // O túnel visto de lado, de Axel até o fundo: uma curva que passa por estes pontos
 export const TUNEL = {

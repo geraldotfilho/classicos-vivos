@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex">
     <title>A voz que viaja • Laboratório 6 • Viagem ao Centro da Terra</title>
     <link rel="stylesheet" href="../../../assets/css/fonts.css">
-    <link rel="stylesheet" href="./jogo-dba6dbe1.css">
+    <link rel="stylesheet" href="./jogo-1542646d.css">
 </head>
 <body>
     <canvas id="tela" aria-label="A voz que viaja: um jogo de bater na pedra, contar pedrinhas e descobrir a que distância está a resposta"></canvas>
@@ -25,8 +25,8 @@
     </div>
     <button id="aqui" type="button" class="grande" hidden>É aqui!</button>
     <div id="caminhos" role="group" aria-label="Por onde a batida chega primeiro" hidden>
-        <button type="button" data-caminho="pedra"><span aria-hidden="true">🪨</span>pela pedra</button>
-        <button type="button" data-caminho="tunel"><span aria-hidden="true">🕳️</span>pelo túnel</button>
+        <button type="button" data-caminho="pedra"><img src="./pintura/pela-pedra.webp" alt="">pela pedra</button>
+        <button type="button" data-caminho="tunel"><img src="./pintura/pelo-tunel.webp" alt="">pelo túnel</button>
     </div>
     <div aria-hidden="true"><i class="toca" id="toca0" hidden>?</i><i class="toca" id="toca1" hidden>?</i><i class="toca" id="toca2" hidden>?</i></div>
     <div aria-hidden="true"><b class="marco" id="marco0" hidden>1</b><b class="marco" id="marco1" hidden>2</b><b class="marco" id="marco2" hidden>3</b><b class="marco" id="marco3" hidden>4</b><b id="conta" hidden></b></div>
@@ -44,7 +44,7 @@
     // Carregamento: baixa o jogo contando os bytes (o tamanho de cada arquivo é escrito pelo build). O que chega
     // fica no cache do navegador, e o jogo abre dali. De 0 a 85% é download; o resto, a montagem da caverna (jogo.js chama `arrumando`).
     {
-        const ARQUIVOS = [["./jogo-c549aae9.js",606363],["./img/pedra.webp",40620],["./pintura/caverna-d.webp",89030],["./pintura/caverna-p.webp",134240],["./pintura/tunel-d.webp",110928],["./pintura/tunel-p.webp",116618],["./pintura/caverna-d-relevo.webp",35850],["./pintura/caverna-p-relevo.webp",47638],["./pintura/tunel-d-relevo.webp",34350],["./pintura/tunel-p-relevo.webp",34780],["./pintura/axel-ouve.webp",41582],["./pintura/axel-grita.webp",38884],["./pintura/axel-alegre.webp",41230],["./pintura/tio-ouve.webp",48718],["./pintura/tio-alegre.webp",55538],["./pintura/hans.webp",67214]], JOGO = './jogo-c549aae9.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
+        const ARQUIVOS = [["./jogo-f8461ce5.js",606455],["./img/pedra.webp",40620],["./pintura/caverna-d.webp",89030],["./pintura/caverna-p.webp",89332],["./pintura/tunel-d.webp",110928],["./pintura/tunel-p.webp",116618],["./pintura/caverna-d-relevo.webp",35850],["./pintura/caverna-p-relevo.webp",34304],["./pintura/tunel-d-relevo.webp",34350],["./pintura/tunel-p-relevo.webp",34780],["./pintura/axel-ouve.webp",41582],["./pintura/axel-grita.webp",38884],["./pintura/axel-alegre.webp",41230],["./pintura/tio-ouve.webp",48718],["./pintura/tio-alegre.webp",55538],["./pintura/hans.webp",67214]], JOGO = './jogo-f8461ce5.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
         let feito = 0, maior = 0;
         window.arrumando = (f) => {
             maior = Math.max(maior, Math.min(1, f)); const p = Math.round(maior * 100);

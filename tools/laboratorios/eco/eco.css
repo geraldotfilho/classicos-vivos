@@ -39,14 +39,15 @@ body.alcas #fala { bottom: 50px; }
 #ritmo { text-align: center; font: 600 13px Nunito, sans-serif; color: #fff3d6; text-shadow: 0 1px 3px #000; }
 #aqui { position: fixed; z-index: 7; transform: translate(-50%, 0); }
 #caminhos { position: fixed; z-index: 7; left: 50%; top: 18%; transform: translateX(-50%); display: flex; gap: 22px; }
-#caminhos button { width: 150px; min-height: 112px; font-size: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
-#caminhos span { font-size: 44px; line-height: 1.15; }
+#caminhos button { width: 160px; min-height: 136px; font-size: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#caminhos button { gap: 8px; }
+#caminhos img { width: 120px; height: 80px; border-radius: 12px; object-fit: cover; }
 .toca, .marco, #conta { position: fixed; left: 0; top: 0; z-index: 4; pointer-events: none; display: flex; align-items: center; justify-content: center; font: 600 28px Fredoka, sans-serif; }
-.toca { width: 64px; height: 64px; border-radius: 50%; color: #ffe0a8; background: radial-gradient(circle at 50% 60%, #120d1c 0 52%, #3b3146 70%, #8d7c93 100%); box-shadow: 0 0 0 3px rgba(20, 14, 28, 0.6), 0 0 22px rgba(255, 200, 110, 0.5); font-style: normal; }
+.toca { width: 64px; height: 64px; border-radius: 50%; color: #ffe0a8; background: url(./pintura/toca.webp) center / cover; box-shadow: 0 0 0 3px rgba(20, 14, 28, 0.6), 0 0 22px rgba(255, 200, 110, 0.5); font-style: normal; }
 .marco { width: 48px; height: 48px; border-radius: 46% 54% 50% 50%; color: #4a2c14; background: #fff0cf; box-shadow: inset -4px -5px 0 rgba(150, 110, 60, 0.35), 0 4px 8px rgba(0, 0, 0, 0.5); animation: nasce 0.35s ease-out; }
 @keyframes nasce { from { opacity: 0; } }
 #conta { width: 52px; height: 52px; color: #ffe9bd; font-size: 40px; text-shadow: 0 2px 6px #000, 0 0 14px rgba(255, 180, 80, 0.8); }
 #passar { position: fixed; inset: 0; z-index: 9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; background: #1b1526; color: #fff3d6; font: 600 34px Fredoka, sans-serif; text-align: center; }
 #passar p { margin: 0; }
 @media (orientation: landscape) { #fim { left: 78%; } }
-@media (orientation: portrait) { #fim { top: 66%; } #caminhos { left: 56%; top: 62%; } }
+@media (orientation: portrait) { #fim { top: 69%; } #caminhos { left: 56%; top: 62%; } }
