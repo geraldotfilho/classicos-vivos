@@ -24,7 +24,7 @@ Atualizado em **2026-12-26**. Só o que vale hoje: o passado está em [`HISTORIC
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | 📝 rascunho | pt | voz do aparelho | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em rascunho, completa**, com texto e ilustração, e espera a leitura do humano ([caderno](cadernos/viagem-classico-parte-1.md) §6). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em rascunho, completa**, com texto e ilustração, e espera a leitura do humano ([caderno](cadernos/viagem-classico-parte-1.md) §6). A **Parte 2 está em produção** desde 2026-12-26 ([caderno](cadernos/viagem-classico-parte-2.md), que abre com o estado e tem o diário da noite). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
 
 ## 2. Próximo passo
 

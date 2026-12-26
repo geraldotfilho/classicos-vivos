@@ -1,12 +1,12 @@
 // Monta os laboratórios de Viagem ao Centro da Terra: tools/laboratorios/<nome>/ → viagem-ao-centro-da-terra/laboratorios/<nome>/
 // O nome do arquivo leva o hash do conteúdo: o service worker guarda "cache primeiro", e um nome novo é o que faz o tablet
-// buscar a versão nova. Quem lê o livro não precisa de build: o resultado fica versionado. Uso: npm run build:laboratorios
+// buscar a versão nova. Quem lê o livro não precisa de build: o resultado fica versionado. Uso: npm run build:laboratorios [-- <nome>]
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 
-for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`tools/laboratorios/${n}/jogo.js`))) {
+for (const nome of readdirSync('tools/laboratorios').filter(n => existsSync(`tools/laboratorios/${n}/jogo.js`) && (!process.argv[2] || n === process.argv[2]))) {
     const de = `tools/laboratorios/${nome}`, para = `viagem-ao-centro-da-terra/laboratorios/${nome}`;
     const r = await build({ entryPoints: [`${de}/jogo.js`], bundle: true, minify: true, format: 'esm', target: ['chrome90', 'safari15'], write: false, legalComments: 'none' });
     const js = r.outputFiles[0].contents, css = readFileSync(`${de}/${nome}.css`);

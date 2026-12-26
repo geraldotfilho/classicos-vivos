@@ -27,6 +27,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/HISTORICO.md` | o que foi entregue, do mais novo para o mais antigo | **toda entrega** |
 | `docs/BACKLOG.md` | só o que está aberto, com ID que não se reaproveita | entrou ou saiu pendência |
 | `docs/cadernos/<livro>-parte-N.md` | fases, decisões, notas do humano e pedidos de arte de uma parte | cada passo dado naquela parte |
+| `FICHA.md` na pasta de cada laboratório novo (`tools/laboratorios/`) | jogo, ciência, fontes e estado de um laboratório de *Viagem* | quem mexe no jogo |
 | `docs/arte/gastos.csv`, `docs/narracao/gastos.csv` | gasto da API paga | cada chamada (os scripts escrevem) |
 
 ### Regras e métodos
