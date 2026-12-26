@@ -40,7 +40,7 @@ const P = [
     { sec: '19.', cap: '🌑 Capítulo 19 • Sozinho', cor: 'text-indigo-700', emoji: '🌑', m: [['p8-fim', 'O túnel acabou', '🧱', 'A parede'], ['p8-dobra', 'Abrir quando chegar ao centro', '📓', 'A dobra'], ['p8-caderno', 'Quem se perde, para', '✋', 'Parar'], ['p8-real', 'Era o meu nome!', '👂', 'O ouvido']],
       alt: 'Axel, sozinho, de costas para uma parede que fecha o túnel, segura a lanterna de luz fraca; depois, à luz fraca, o dedo dele encosta na página dobrada do caderno, sem abrir; ele se senta e espera; por fim, no escuro, com o ouvido na pedra e os olhos fechados, ele sorri',
       h: [[0, 'LANTERNA', '🔦', 38, 58, 9, 24], [1, 'CADERNO', '📓', 24, 24, 52, 56], [3, 'ORELHA', '👂', 68, 22, 12, 20]],
-      a: [['a luz começou a ficar amarela', 'encolherLuz'], ['Sentei no chão', 'momento', 2], ['Encostei a ORELHA', 'momento', 3]],
+      a: [['a luz começou a ficar amarela', 'encolherLuz'], ['Sentei no chão', 'momento', 2], ['um fiozinho de som', 'momento', 3]],
       extra: 'luz' },
     LAB(6, 'A voz que viaja', 'eco', null, 'p9-real', 'Uma gruta escura, de pedra azulada; círculos de luz se espalham pela parede e acendem os cristais'),
     { sec: '20.', cap: '🗣️ Capítulo 20 • A voz na parede', cor: 'text-emerald-700', emoji: '🗣️', m: [['p10-real', 'Metade para ir, metade para voltar', '🗣️', 'A voz'], ['p10-luz', 'Uma moeda, um prato, uma lagoa', '💡', 'A luz'], ['p10-abraco', 'Meu tio, não', '🤗', 'Os braços']],
@@ -61,7 +61,7 @@ const EXTRA = {
     tunel: `<div class="vg-camada vg-escuro" data-q="1" aria-hidden="true"></div><svg class="vg-letras vg-brilhos" data-q="1" viewBox="0 0 1344 756" aria-hidden="true">${estrelas.map(([x, y, e], k) => `<g transform="translate(${x} ${y}) scale(${e})"><path style="animation-delay:${(k * 0.37 % 2.6).toFixed(2)}s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g>`).join('')}</svg>`,
     vapor: `<svg class="vg-letras vg-vapor" data-q="2" viewBox="0 0 1344 756" aria-hidden="true">${[[1010, 640], [1070, 600], [1110, 650]].map(([x, y], k) => `<ellipse style="animation-delay:${k * 0.9}s" cx="${x}" cy="${y}" rx="44" ry="30"/>`).join('')}</svg><svg class="vg-letras vg-vapor" data-q="3" viewBox="0 0 1344 756" aria-hidden="true">${[[448, 525], [462, 525], [672, 520], [686, 520], [902, 530], [916, 530]].map(([x, y], k) => `<ellipse style="animation-delay:${(k * 0.7).toFixed(1)}s" cx="${x}" cy="${y}" rx="20" ry="34"/>`).join('')}</svg>`,
     corte: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="${img('p7-real')}" alt="" draggable="false" loading="lazy"></div>`,
-    luz: `<div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
+    luz: `<svg class="vg-letras" data-q="1" viewBox="0 0 1344 756" aria-hidden="true">${['Abrir', 'quando', 'chegar', 'ao centro.'].map((t, k) => `<text x="758" y="${332 + k * 46}" font-size="30" text-anchor="middle" fill="#3B2314">${t}</text>`).join('')}</svg><div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
     voz: `<svg class="vg-letras vg-voz" data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><path class="vg-caminho" d="M1085 215 C1040 240 985 235 945 245 C900 262 880 300 820 306 C740 318 690 340 640 372 C590 410 560 440 500 452 C450 462 400 480 330 505" fill="none"/><g class="vg-bola" style="opacity:0"><circle r="34" fill="#FDE68A" opacity=".22"/><circle r="20" fill="#FDE68A" opacity=".5"/><circle r="9" fill="#FFFBEB"/></g></svg><div class="vg-boca" aria-hidden="true">${[8, 4, 2, 1].map(k => `<img src="${img('p10-luz')}" alt="" draggable="false" loading="lazy" style="transform:scale(${(k * 0.27).toFixed(3)})">`).join('')}</div>`,
     olhos: `<div class="vg-camada vg-olhos" data-q="3" aria-hidden="true"></div>`
 };
@@ -111,7 +111,7 @@ const CSS = cssComum.replace(`.drop-zone-target:not([data-vg]) .vg-letras`, `.dr
         .vg-corte img { width: 100%; height: 100%; object-fit: cover; display: block; will-change: transform; }
 
         /* Pág. 8: a luz da lanterna encolhe */
-        .vg-luz { --luz: 1; background: radial-gradient(circle at 62% 66%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
+        .vg-luz { --luz: 1; background: radial-gradient(circle at 46% 47%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
 
         /* Pág. 10: a luz lá embaixo cresce: a mesma arte dentro dela mesma */
         .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #10141d; }
@@ -166,7 +166,7 @@ ${readFileSync('tools/arte/viagem-parte-2-molde.js', 'utf8')}${labJs}    window.
                 VG.esfriar(falta > 2 ? Math.min(falta, 30) : 9, ctx.instantaneo);
             },
             subir: (api, ctx) => { VG.ir(api, 1); VG.subir(8, ctx.instantaneo); },
-            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.42, 7, ctx.instantaneo); },
+            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.5, 7, ctx.instantaneo); },
             voz: (api, ctx) => { VG.ir(api, 0); VG.voz(1, 7, ctx.instantaneo); },
             crescer: (api, ctx) => {
                 VG.ir(api, 1);

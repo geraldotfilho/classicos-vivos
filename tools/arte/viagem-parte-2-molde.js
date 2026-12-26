@@ -97,7 +97,7 @@
             1: { 1: () => VG.acender() },
             6: { 3: () => VG.esfriar() },
             7: { 1: () => VG.subir() },
-            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.42); } },
+            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.5); } },
             10: { 0: () => VG.voz(2), 1: () => { VG.luzinha = 0.27; VG.crescer(3, 6); } },
             11: { 3: () => VG.olhos() }
         }

@@ -8,7 +8,7 @@
     <meta name="mobile-web-app-capable" content="yes">
     <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
     <title>Viagem ao Centro da Terra, Parte 2: Por dentro da pedra — Clássicos Vivos</title>
-    <meta name="description" content="Se você está chegando agora, eu conto depressa. Eu me chamo Axel. De dentro de um livro velho caiu um bilhete em código, e nele um viajante de muito tempo…">
+    <meta name="description" content="Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel…">
     <meta name="robots" content="noindex">
     <!-- Prévia do link no WhatsApp, redes sociais etc. (Open Graph); a imagem precisa de endereço absoluto -->
     <meta property="og:type" content="website">
@@ -16,12 +16,12 @@
     <meta property="og:locale" content="pt_BR">
     <meta property="og:url" content="https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-2.html">
     <meta property="og:title" content="Viagem ao Centro da Terra, Parte 2: Por dentro da pedra — Clássicos Vivos">
-    <meta property="og:description" content="Se você está chegando agora, eu conto depressa. Eu me chamo Axel. De dentro de um livro velho caiu um bilhete em código, e nele um viajante de muito tempo…">
+    <meta property="og:description" content="Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel…">
     <meta property="og:image" content="https://geraldotfilho.github.io/classicos-vivos/assets/icones/compartilhar-viagem-ao-centro-da-terra.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente">
+    <meta property="og:image:alt" content="Vistos de dentro de um buraco na rocha, o tio de Axel, de cabelo branco em pé, ri e aponta para baixo, e Axel, de cachecol amarelo, espia preocupado com um papel velho na mão">
     <meta name="twitter:card" content="summary_large_image">
     <!-- enderecos:fim -->
     <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
@@ -67,7 +67,7 @@
         .vg-corte img { width: 100%; height: 100%; object-fit: cover; display: block; will-change: transform; }
 
         /* Pág. 8: a luz da lanterna encolhe */
-        .vg-luz { --luz: 1; background: radial-gradient(circle at 62% 66%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
+        .vg-luz { --luz: 1; background: radial-gradient(circle at 46% 47%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
 
         /* Pág. 10: a luz lá embaixo cresce: a mesma arte dentro dela mesma */
         .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #10141d; }
@@ -117,26 +117,7 @@
     </style>
 </head>
 <body class="p-1 sm:p-2.5 select-none">
-<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><noscript><main lang="pt-BR">
-    <h1>Viagem ao Centro da Terra, Parte 2: Por dentro da pedra — Clássicos Vivos</h1>
-    <p>Se você está chegando agora, eu conto depressa. Eu me chamo Axel. De dentro de um livro velho caiu um bilhete em código, e nele um viajante de muito tempo…</p>
-    <h2>Capítulos</h2>
-    <ul>
-        <li>✨ Capítulo 14 • O túnel que brilha: Em segundo lugar</li>
-        <li>🔬 Laboratório 4 • Está quente, está frio: Será que quebrou?</li>
-        <li>🐚 Capítulo 15 • As paredes contam uma história: Depois, Axel, depois!</li>
-        <li>🔬 Laboratório 5 • O bolo de pedra: Por onde começa?</li>
-        <li>💧 Capítulo 16 • O último gole: Ninguém veio abrir</li>
-        <li>👂 Capítulo 17 • Hans escuta a pedra: Já esfriou?</li>
-        <li>🐋 Capítulo 18 • Um oceano no teto: Quantas meias?</li>
-        <li>🌑 Capítulo 19 • Sozinho: Faltava um botão</li>
-        <li>🔬 Laboratório 6 • A voz que viaja: Por que demora?</li>
-        <li>🗣️ Capítulo 20 • A voz na parede: Esqueci!</li>
-        <li>🍃 Capítulo 21 • Que barulho é esse?: Três coisas que não podem</li>
-    </ul>
-    <p>Para ler e ouvir o livro interativo, ligue o JavaScript do navegador.</p>
-    <p><a href="../index.html">Ver todos os livros</a></p>
-</main></noscript><!-- sem-script:fim -->
+<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><!-- sem-script:fim -->
     <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
 
     <script>
@@ -245,7 +226,7 @@
             1: { 1: () => VG.acender() },
             6: { 3: () => VG.esfriar() },
             7: { 1: () => VG.subir() },
-            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.42); } },
+            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.5); } },
             10: { 0: () => VG.voz(2), 1: () => { VG.luzinha = 0.27; VG.crescer(3, 6); } },
             11: { 3: () => VG.olhos() }
         }
@@ -314,7 +295,7 @@
                 VG.esfriar(falta > 2 ? Math.min(falta, 30) : 9, ctx.instantaneo);
             },
             subir: (api, ctx) => { VG.ir(api, 1); VG.subir(8, ctx.instantaneo); },
-            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.42, 7, ctx.instantaneo); },
+            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.5, 7, ctx.instantaneo); },
             voz: (api, ctx) => { VG.ir(api, 0); VG.voz(1, 7, ctx.instantaneo); },
             crescer: (api, ctx) => {
                 VG.ir(api, 1);
@@ -578,12 +559,12 @@
                     ],
                     realCena: VG.pagina(8, [{ src: 'p8-fim.webp', legenda: 'O túnel acabou' }, { src: 'p8-dobra.webp', legenda: 'Abrir quando chegar ao centro' }, { src: 'p8-caderno.webp', legenda: 'Quem se perde, para' }, { src: 'p8-real.webp', legenda: 'Era o meu nome!' }]),
                     precarregar: ['p8-dobra.webp', 'p8-caderno.webp', 'p8-real.webp'],
-                    extra: `<div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
+                    extra: `<svg class="vg-letras" data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><text x="758" y="332" font-size="30" text-anchor="middle" fill="#3B2314">Abrir</text><text x="758" y="378" font-size="30" text-anchor="middle" fill="#3B2314">quando</text><text x="758" y="424" font-size="30" text-anchor="middle" fill="#3B2314">chegar</text><text x="758" y="470" font-size="30" text-anchor="middle" fill="#3B2314">ao centro.</text></svg><div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
                     extraAbaixo: `<div class="vg-momentos" data-vg-pagina="8" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🧱</span>A parede</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📓</span>A dobra</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">✋</span>Parar</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">👂</span>O ouvido</button></div>`,
                     narracaoAcoes: [
                         { em: { paragrafo: 3, palavra: 'a luz começou a ficar amarela' }, acao: 'encolherLuz', tocavel: true },
                         { em: { paragrafo: 4, palavra: 'Sentei no chão' }, acao: 'momento', momento: 2, tocavel: true },
-                        { em: { paragrafo: 6, palavra: 'Encostei a ORELHA' }, acao: 'momento', momento: 3, tocavel: true }
+                        { em: { paragrafo: 6, palavra: 'um fiozinho de som' }, acao: 'momento', momento: 3, tocavel: true }
                     ],
                     aoReiniciar: (api) => VG.reiniciar(api)
                 }
