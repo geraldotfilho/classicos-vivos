@@ -44,6 +44,8 @@ Axel mora com o tio, um professor de pedras que não sabe esperar. De um livro v
 | 13 | Para baixo | A descida pela corda, por degraus de pedra. A boca do poço vira lagoa, prato, moeda. | XVII |
 
 ### Parte 2 · Por dentro da pedra
+📝 Em rascunho desde 2026-12-26, à espera da leitura do humano. A escaleta detalhada está no [caderno](cadernos/viagem-classico-parte-2.md) §1, que vale sobre este resumo.
+
 A Terra põe os três à prova. O tio, que parecia só pensar na viagem, mostra o coração. **Termina** quando Axel sai de uma gruta e vê um mar.
 
 | | Capítulo | O que acontece | Verne |
@@ -146,4 +148,6 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 ## 11. Próximos passos
 1. ✅ Escaleta da Parte 1 (2026-12-25).
 2. ✅ Texto e ilustrações da Parte 1 em rascunho (2026-12-25); espera a leitura do humano.
-3. Com o texto na mão: a equipe de cada laboratório, um por vez, e o primeiro protótipo.
+3. ✅ Os três laboratórios da Parte 1, em teste (2026-12-25).
+4. ✅ Parte 2 em rascunho, com os laboratórios 4 a 6 (2026-12-26); espera a leitura do humano.
+5. Parte 3: só depois das notas dele às Partes 1 e 2.

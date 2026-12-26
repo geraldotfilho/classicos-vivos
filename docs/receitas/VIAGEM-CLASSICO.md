@@ -152,6 +152,7 @@ Para calibrar o nível; não é lista a cumprir. Os nomes são das primeiras ide
 ## 8. Diário de lições (mais recente primeiro)
 | Data | Lição | Virou regra em |
 | :--- | :--- | :--- |
+| 2026-12-26 | O laboratório só nasce da história se o personagem precisa da resposta para dar o próximo passo. Na Parte 2, bastou mover o corte de dois capítulos | caderno da Parte 2 §2 e §9 |
 | 2026-12-25 | A noite autônoma escreveu com teto de 230 palavras e a ordem de "não explicar"; saiu bonito e truncado, e o humano parou de ler no capítulo 1. Os treze capítulos foram reescritos com o dobro do tamanho | §6 |
 | 2026-12-25 | Letras, desenhos e o que se mexe entram em SVG ou camada por cima da massinha; o modelo só pinta papel e pedra em branco. "Polegar na frente de algo" sai como sinal de "legal": peça o ponto de vista de quem olha | caderno da Parte 1 §8 |
 | 2026-12-24 | Para não ensinar ciência velha, o plano fez todo mundo saber de saída que a Terra é quente, e matou um mistério que para a criança é novo. O humano corrigiu: preservar a essência e olhar com a cabeça do público | §2, §4 |

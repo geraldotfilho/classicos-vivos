@@ -1,7 +1,7 @@
 # Laboratório 5: O bolo de pedra (entre o 15 e o 16)
 
-## Onde parei
-Pronto para teste no tablet, com arte. **Falta**: gravar as vozes (`dados.js`, 43 falas; quem grava é o coordenador) e o teste com a criança.
+## Situação
+No rascunho desde 2026-12-26, com arte e 43 falas gravadas. Falta o teste no tablet com a criança.
 - [x] Pesquisa, roteiro e crivo · [x] Núcleo sem tela e testes · [x] Jogo inteiro e três degraus · [x] Arte · [x] Partida por toques, em pé e deitado
 - **Não conferido**: quadros por segundo no Redmi Pad 2 (aparecem na tela final; no canto, com `?medir=1`); os sons, emprestados dos laboratórios 1 e 2; a vibração.
 

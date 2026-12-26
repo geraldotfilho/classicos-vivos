@@ -1,6 +1,6 @@
 # Ficha do laboratório 6: a voz que viaja
 
-**Onde parei**: pronto para o teste do humano, menos as vozes (26/12). O coordenador grava com `node tools/laboratorios/gravar-falas.mjs eco`; até lá, fala a voz do aparelho.
+**Situação**: no rascunho desde 2026-12-26, com arte e 46 falas gravadas. Falta o teste no tablet com a criança.
 
 Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho de equipe; o humano ainda vai ler.
 

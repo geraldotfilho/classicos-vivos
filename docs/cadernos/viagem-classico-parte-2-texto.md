@@ -1,4 +1,4 @@
-**Onde parei**: notas do leitor de fora e da arte aplicadas. Texto final, à espera da montagem.
+**Situação**: aplicado em `viagem-ao-centro-da-terra/parte-2.html` em 2026-12-26. Daqui em diante, vale o que está no livro.
 
 # Viagem ao Centro da Terra, Parte 2: Por dentro da pedra (texto)
 
@@ -42,7 +42,7 @@ Em casa, peça a um adulto três vasilhas com água: uma fria, uma morninha e um
 
 *Subtítulo*: Depois, Axel, depois!
 
-O termômetro estava ótimo. Encostado na caneca de chá, o risquinho subiu. Encostado na pedra, desceu. E a coisa mais quente daquele túnel, tirando o chá, éramos nós três! Esquisito era o túnel. Abri o caderno e escrevi mais uma pista do lado do FRIO. Quatro a três para o meu tio. Escrevi com uma letra tão pequena que ele precisou da lupa para ler.
+O termômetro estava ótimo. Encostado na caneca de chá, o risquinho subiu. Encostado na pedra, desceu. E a coisa mais quente daquele túnel, tirando o chá, éramos nós três! Esquisito era o túnel. Descemos mais, medimos de novo, e deu na mesma. Abri o caderno e escrevi mais uma pista do lado do FRIO. Quatro a três para o meu tio. Escrevi com uma letra tão pequena que ele precisou da lupa para ler.
 
 No outro dia, o caminho se abriu em dois. Dois buracos escuros, um de cada lado. O bilhete não falava nada disso, e ali não havia sombra para ajudar. Eu ainda estava levantando a lanterna, e meu tio já tinha entrado no da direita. — Por aqui! — gritou ele. — Como o senhor sabe? — perguntei. Meu tio tossiu. Tossiu muito, para quem não estava resfriado. — Venha, menino, que o caminho é comprido! — disse. Aí eu entendi. Ele não sabia. Só não aguentava ficar parado, escolhendo. Hans empilhou três pedras na entrada, para marcar o lugar, e foi atrás dele.
 

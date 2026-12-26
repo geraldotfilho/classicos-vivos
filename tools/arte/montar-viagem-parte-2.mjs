@@ -8,7 +8,7 @@ const semChave = (t) => t.replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '$1');
 const js = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 /* Cada página: gravuras (m), pontos de toque (h: momento, palavra, emoji, x, y, w, h em %), gatilhos da narração (a: frase, momento ou ação) */
-const PRONTOS = ['eco', 'camadas'];   // laboratórios que já podem abrir pelo livro
+const PRONTOS = ['calor', 'camadas', 'eco'];   // laboratórios que já podem abrir pelo livro
 const LAB = (n, nome, pasta, sub, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt, sub });
 const P = [
     { sec: 'Capa', titulo: 'Parte 2: Por dentro da pedra', emoji: '🔦', m: [['p0-real', 'Lá embaixo é quente ou frio?']], alt: 'Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente', h: [[0, 'TERMÔMETRO', '🌡️', 50, 53, 9, 18]] },

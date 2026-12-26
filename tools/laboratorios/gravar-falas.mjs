@@ -23,7 +23,7 @@ const ELENCO = {
 // Só no pedido, para a voz acertar; a legenda não muda
 const dito = (t) => t.replace(/ATCHIM/g, 'atchim').replace(/^Zzz\.\.\./, 'Hmmm...').replace(/ *Zzz\.\.\.$/, '').replace('Sem abrir! Grauben pediu.', 'Sem abrir! A Gráuben pediu.');
 // Quem fala dormindo ("Zzz...") muda de jeito, não de voz
-const estiloDe = (f) => ELENCO[f.quem].estilo + (/Zzz/.test(f.texto) ? '; TALKING IN HIS SLEEP: drowsy, slow, mumbling happily, half asleep, soft' : '');
+const estiloDe = (f) => ELENCO[f.quem].estilo + (/Zzz|^Ronc/.test(f.texto) ? '; TALKING IN HIS SLEEP: drowsy, slow, mumbling happily, half asleep, soft' : '');
 const [jogo, ...resto] = process.argv.slice(2);
 const tem = (x) => resto.includes(x), so = tem('--so') ? resto[resto.indexOf('--so') + 1].split(',') : null;
 const { FALAS } = await import(pathToFileURL(join(AQUI, jogo, 'dados.js')).href);

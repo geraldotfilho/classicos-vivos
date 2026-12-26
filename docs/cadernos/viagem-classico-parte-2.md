@@ -5,13 +5,13 @@ Arquivo: `viagem-ao-centro-da-terra/parte-2.html` (rascunho) · Verne: caps. XVI
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
-| 1a Escaleta | 🟡 escrita pelo coordenador na noite autônoma (§1); o humano lê depois | 2026-12-26 | — |
-| 1b Texto | 🟡 em produção | 2026-12-26 | — |
-| 2 Laboratórios 4, 5 e 6 | 🟡 em produção (§5) | 2026-12-26 | — |
-| 4 Ilustrações | 🟡 em produção | 2026-12-26 | — |
-| **5 Leitura do humano 🛑** | espera a noite terminar | — | — |
+| 1 Escaleta e texto | 🟡 prontos na noite autônoma (§1); o humano ainda não leu | 2026-12-26 | — |
+| 2 Laboratórios 4, 5 e 6 | 🟡 jogáveis no rascunho, com arte e vozes (§5) | 2026-12-26 | ver §6 |
+| 4 Ilustrações | 🟡 35 gravuras no livro; o humano ainda não viu | 2026-12-26 | ver §6 |
+| **5 Leitura do humano 🛑** | **próximo passo**: ler, jogar e anotar no artefato "Viagem ao Centro da Terra: a Parte 2 para ler" | — | — |
+| 6 Narração dos capítulos | espera o texto aprovado | — | — |
 
-**Pedido do humano (2026-12-26)**: coordenar tudo, da escaleta à narração das atividades, com uma equipe mínima em paralelo, sem paradas, para ele ler de manhã, "no mesmo nível de qualidade (ou superior)" da Parte 1. API paga autorizada; dezembro tem R$ 50 livres a contar desse dia. **Teto que o coordenador se impôs: US$ 5.**
+**Pedido do humano (2026-12-26)**: coordenar tudo, da escaleta à narração das atividades, com uma equipe mínima em paralelo, sem paradas, para ele ler de manhã, "no mesmo nível de qualidade (ou superior)" da Parte 1. API paga autorizada; dezembro tem R$ 50 livres a contar desse dia. **Teto que o coordenador se impôs: US$ 5.** Gasto: §6.
 
 ## 0. Onde a Parte 1 termina
 No fundo do poço do meio, amarrados e cansados. O termômetro veio quente do bolso de Axel e passa a noite em cima da pedra. O tio deixou a lanterna acesa, "esquecida", e Axel empurrou o pão para perto dele. Deitado, Axel cobre quase todo o céu com o polegar. A lista: QUENTE (vulcão, sopa, mina), FRIO (praia, caverna, fundo do mar), **três a três**, e um lugar vazio para o palpite de quem lê.
@@ -182,3 +182,25 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes de capítulo (§2) entram aqui.
+
+1. **A lanterna de Axel acaba por causa da pressa dele** (18 e 19): Hans arruma as duas lanternas toda manhã, e Axel diz "Depois, Hans, depois!", como o tio tinha dito a ele no 15. É da escritora.
+2. **Hans marca com três pedras** cada divisão do caminho (15 e 16). No 19 não há marca, porque ele vinha atrás.
+3. **O barquinho de casca de pão e o teto que Axel segura com as mãos** (18): entraram porque o leitor de fora achou o capítulo parado.
+4. **As paredes do 15 são coloridas** porque a gravura saiu assim e é mais bonita; o texto acompanhou.
+5. **A voz anda pelo ar do túnel**, não pela pedra (20): é o que combina com três segundos por quilômetro. Pela pedra seria bem mais depressa, e isso virou um degrau do laboratório 6.
+6. **O tatuzinho nunca é chamado de trilobita** no livro nem no jogo.
+7. **O mar não vaza**: o botão da última gravura se chama "O outro olho", e a legenda também.
+8. **Tolerado na arte**: Axel aparece sem a lanterna dele em algumas cenas do 14 e do 15; o tio está de botas no corte do 18; Hans não aparece no abraço do 20.
+
+## 8. O livro por dentro
+- **Animações** (objeto `VG`, em `parte-2.html`): as paredes acendem (14), o vapor some enquanto a água esfria (17), a câmera sobe da gruta até o mar de cima (18), a luz da lanterna encolhe (19), a voz corre pelos túneis e a luz cresce de moeda a lagoa (20), e um olho se abre (21). Todas saem pela voz, pelo botão ou pela palavra do texto.
+- `parte-2.html` **se edita direto**, como a Parte 1. O montador da noite saiu do repositório. O texto de [viagem-classico-parte-2-texto.md](viagem-classico-parte-2-texto.md) é a versão de trabalho; **vale o que está no livro**.
+- `VG` e `Laboratorio` estão repetidos nas Partes 1 e 2. Antes da Parte 3, vale pô-los num arquivo só da obra ([backlog](../BACKLOG.md)).
+
+## 9. Lições
+- **Laboratório responde ao que o personagem precisa saber agora.** Mover o corte de dois capítulos bastou para os três nascerem da história.
+- **Uma cabeça por laboratório** (ciência, jogo, código, arte e teste) andou mais depressa que quatro papéis separados, e o crivo antes de programar pegou os defeitos no papel.
+- **Pinte pela escaleta e escreva ao mesmo tempo**: para 35 gravuras, foram 16 novas tentativas, para casar com o texto ou por erro, ~US$ 0,45, e a noite ganhou uma hora.
+- **O crítico de imagem precisa do texto na mão**: foi ele quem viu que o bolo do laboratório 5 ensinava a ordem das camadas ao contrário.
+- **"Meu tio" sai triste** quando a ficha vai sozinha: mande também `tio-feliz.webp`.
+- **Mais de duas pessoas por imagem, bocas e anéis**: editar a imagem pronta muda pouco a composição. Para mudar a forma (os túneis em árvore), peça de novo, sem a imagem antiga.

@@ -1,6 +1,6 @@
 # Ficha do laboratório 4: Está quente, está frio
 
-**Onde parei**: pronto, com arte. Faltam as vozes (o coordenador grava; `voz/indice.json` está vazio) e o teste no tablet com a criança.
+**Situação**: no rascunho desde 2026-12-26, com arte e 54 falas gravadas. Falta o teste no tablet com a criança.
 
 Lugar: entre os capítulos 14 e 15 · Pasta: `tools/laboratorios/calor/` · Atalhos: `?fase=encostar` (ou `pressa`, `palpite`, `escuro`, `descida`, `mao`, `mistura`, `esconder`); `&medir=1` mostra os quadros por segundo; `&rapido=1` é para os testes
 
