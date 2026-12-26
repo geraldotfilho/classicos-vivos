@@ -1,8 +1,8 @@
 # Ficha do laboratório 4: Está quente, está frio
 
-**Onde parei**: jogo inteiro com formas provisórias (história e três degraus), física provada e partida por toques nos dois tamanhos. Falta: arte, polimento, capturas.
+**Onde parei**: pronto, com arte. Faltam as vozes (o coordenador grava; `voz/indice.json` está vazio) e o teste no tablet com a criança.
 
-Lugar: entre os capítulos 14 e 15 · Pasta: `tools/laboratorios/calor/` · Atalhos: `?fase=encostar` (ou `pressa`, `palpite`, `escuro`, `descida`, `mao`, `mistura`, `esconder`), `&rapido=1`
+Lugar: entre os capítulos 14 e 15 · Pasta: `tools/laboratorios/calor/` · Atalhos: `?fase=encostar` (ou `pressa`, `palpite`, `escuro`, `descida`, `mao`, `mistura`, `esconder`); `&medir=1` mostra os quadros por segundo; `&rapido=1` é para os testes
 
 ## A ideia em três linhas
 - **A criança faz**: encosta a pontinha do termômetro nas coisas e **espera**. Faíscas de calor correm da coisa mais quente para a mais fria, e o risquinho anda até empatar.
@@ -13,7 +13,7 @@ Lugar: entre os capítulos 14 e 15 · Pasta: `tools/laboratorios/calor/` · Atal
 O termômetro não subiu, e Axel esperava que subisse. Antes de acreditar num resultado estranho, confere-se o instrumento. O chá de Hans, última imagem do 14, é a primeira coisa a medir. A resposta ("ele está bom; estranho é o túnel") é a primeira frase do 15.
 
 ## O roteiro (~4 a 5 min)
-1. **Encostar e esperar.** Chá, pedra, água. No chá, as faíscas entram na pontinha, e o risquinho sobe. Na pedra, saem dela, e ele desce. Na água, nada passa: ela já dormiu no túnel, empatou com a pedra. Cada parada vira uma figurinha presa ao lado do vidro, na altura em que ele parou.
+1. **Encostar e esperar.** Chá, pedra, cantil. No chá, as faíscas entram na pontinha, e o risquinho sobe. Na pedra, saem dela, e ele desce. No cantil, nada passa: ele já dormiu no túnel, empatou com a pedra. Cada parada vira uma figurinha presa ao lado do vidro, na altura em que ele parou.
 2. **A pressa.** Meu tio "mede mais rápido": encosta um segundo, tira e decreta que o chá está frio e o termômetro quebrou. "Eu esperei um segundo inteiro!" A criança mostra como se faz.
 3. **O palpite.** E na mão de Axel? A criança põe uma marca azul no vidro, onde acha que o risquinho vai parar, e só depois mede. Para entre a pedra e o chá. Subiu no quente e desceu no frio: não quebrou.
 4. **Está quente, está frio.** Hora de dormir; Hans apaga as lanternas. No escuro, o risquinho sobe perto e desce longe, e por onde a pontinha passa fica um rastro de cor: a criança pinta um mapa do calor. O chá, que era o mais quente, **esfriou**. A manta sem ninguém está fria. Quentes, só meu tio, Hans e, por último, o próprio Axel, que segura o termômetro. É o assombro do jogo.
@@ -30,7 +30,7 @@ O termômetro não subiu, e Axel esperava que subisse. Antes de acreditar num re
 - **Tirou cedo**: o risquinho para no meio do caminho, uma marquinha pontilhada mostra que ainda faltava, e Axel pede "mais um pouquinho". A coisa continua ali.
 - **Palpite longe**: a marca azul fica, e o risquinho passa por ela. "Olhe onde parou: entre a pedra e o chá!"
 - **Bolinhas a mais ou a menos**: Axel completa o padrão dele ("uma a mais em cada parada"), porque o palpite é dele.
-- **Demorou no escuro**: sai um arzinho da respiração de quem está mais perto.
+- **Demorou no escuro**: depois de 12 segundos, sai um arzinho da respiração de quem está mais perto.
 - "Axel, faz você!" resolve qualquer passo. Sem pontos, relógio ou vidas.
 
 ## O que não pode
@@ -69,6 +69,14 @@ O termômetro não subiu, e Axel esperava que subisse. Antes de acreditar num re
 
 - **Diferente dos outros**: nada de lupa, ímã, etiqueta, balança, caixa, lanterna em arco ou sombra. Aqui o gesto é encostar e ter paciência.
 - **Escola**: padrão que cresce (EF01MA10, EF02MA09), comparar duas filas (EF02MA22), calor do sol e das coisas (EF02CI08, perto).
+
+## Arte, som e tecnologia
+- **Pintado** (`tools/arte/viagem-laboratorio-4.mjs`, montagem em `montar.py`): túnel em pé e deitado, sete coisas numa folha só, a tábua do termômetro, meu tio em três poses, os três deitados, a mão e o sorriso de Axel. 13 imagens, 12 aceitas (meu tio à espera saiu triste na primeira), **US$ 0,32**. Axel de pé vem do laboratório 2.
+- **2D, sem Three.js**: só pinturas e brilhos, 40 KB de código e 1,2 MB no total. `tela.js` baixa a nitidez sozinha, como o `Palco`; está nesta pasta para não mexer no núcleo.
+- **O risquinho, as faíscas, a marca e as bolinhas** são desenhados pela conta de `calor.js` (19 provas em `testar.mjs`).
+- **O termômetro se deita** quando encosta em gente, para não tapar o rosto.
+- **Sons** dos laboratórios 1 e 2 (toc, tlim, puf, tof, tchibum). Faltaria um ronco e um borbulhar, se o humano quiser.
+- **54 falas**; quem só faz a história ouve umas 36. A história toda, só na ajuda, leva 2 min 20 s; jogando, a estimativa é de 4.
 
 ## O que observar no teste com a criança
 - Ela espera o risquinho parar sem ninguém mandar? Ri da pressa do meu tio?

@@ -108,8 +108,8 @@ async function palpitar(vivo, r, fala) {
 }
 async function palpite() {
     const vivo = novaCena(); if (estado.fase !== 'pressa') { limpar(); DIA(); estado.p = descanso(); for (const [n, r] of [['cha', 8], ['pedra', 1], ['cantil', 1]]) estado.medidas.push({ nome: n, r }); } estado.fase = 'palpite'; estado.t = TUNEL;
-    const p = await palpitar(vivo, 4.5, 'pergunta'); if (p === null) return; estado.maoAberta = true; voar([tela.w * 0.5, py(0.6)]); if (!await pedir(vivo, 'mao', { fala: 'confira' })) return;
-    if (!await falas(vivo, Math.abs(p - risco(PELE)) < 0.9 ? 'acertou' : 'longe')) return; axelPose = 'axel-espanto'; estado.maoAberta = false; estado.preso = true; voar(descanso()); if (!await falas(vivo, 'bom')) return; escuro();
+    const p = await palpitar(vivo, risco(PELE), 'pergunta'); if (p === null) return; estado.maoAberta = true; voar([tela.w * 0.5, py(0.6)]); if (!await pedir(vivo, 'mao', { fala: 'confira' })) return;
+    if (!await falas(vivo, Math.abs(p - risco(PELE)) < 0.6 ? 'acertou' : 'longe')) return; axelPose = 'axel-espanto'; estado.maoAberta = false; estado.preso = true; voar(descanso()); if (!await falas(vivo, 'bom')) return; escuro();
 }
 
 /* ---------- 4. Está quente, está frio ---------- */
@@ -234,7 +234,7 @@ const longeDe = (o) => { const [x, y] = lugar(o), { w, h } = C.medidasDe(o.nome,
 function calor(dt, t) {
     const antes = estado.p.slice(), v = estado.vai;
     if (v) { const a = v.nome ? (v.nome === 'mao' || achar(v.nome) ? ponta(v.nome) : estado.p) : v.p, k = 1 - Math.exp(-dt * (v.dedo ? 26 : 9)); estado.p = [estado.p[0] + (a[0] - estado.p[0]) * k, estado.p[1] + (a[1] - estado.p[1]) * k]; if (Math.hypot(a[0] - estado.p[0], a[1] - estado.p[1]) < 1 && !v.nome && !v.dedo) estado.vai = null; }
-    const anda = Math.hypot(estado.p[0] - antes[0], estado.p[1] - antes[1]) / Math.max(dt, 0.001); quieto = anda < 60 * U() ? quieto + dt : 0; const deita = estado.busca && estado.contato && C.COISAS[estado.contato]?.incl; giro += ((deita || Math.max(-0.22, Math.min(0.22, (estado.p[0] - antes[0]) / Math.max(dt, 0.001) * 0.00016))) - giro) * Math.min(1, dt * (deita ? 5 : 9));
+    const anda = Math.hypot(estado.p[0] - antes[0], estado.p[1] - antes[1]) / Math.max(dt, 0.001); quieto = anda < 60 * U() ? quieto + dt : 0; const deita = estado.contato === 'mao' ? R(0.35, 0.95) : estado.busca && estado.contato && C.COISAS[estado.contato]?.incl; giro += ((deita || Math.max(-0.22, Math.min(0.22, (estado.p[0] - antes[0]) / Math.max(dt, 0.001) * 0.00016))) - giro) * Math.min(1, dt * (deita ? 5 : 9));
     if (estado.ferramenta === null || estado.pondo || estado.naMao || escAlvo !== 1) { estado.contato = null; return; }
     // o que ela toca: uma coisa, ou o chão de pedra, quando fica parada nele. No escuro, só vale como encostar se ela parar ali
     const voando = v && v.nome && Math.hypot(ponta(v.nome)[0] - estado.p[0], ponta(v.nome)[1] - estado.p[1]) > 16 * U(); let o = voando ? null : sob(...estado.p, estado.busca ? 0 : 6);
@@ -295,10 +295,10 @@ function desenhar(c, dt, t) {
         if (estado.busca && folego > 12) { const o = estado.coisas.filter(p => C.COISAS[p.nome].gente && !estado.achados.includes(p.nome)).sort((a, b) => longeDe(a) - longeDe(b))[0]; if (o) { const [x, y] = lugar(o); C.fumaca(c, x, y - C.medidasDe(o.nome, UO(o)).h * 0.7, u, t, 0.5 + 0.5 * Math.sin(t * 1.5)); } }
     }
     if (livro) C.caderno(c, quadroLivro(), { ...livro, t });
-    if (estado.canecas?.length) { const [x, y] = lugar(achar('panela')), n = estado.canecas.length, l = Math.min(44, 190 / n) * u; estado.canecas.forEach((k, i) => C.icone(c, k, x + (i - (n - 1) / 2) * l * 0.9, y - 52 * u, l)); }
     if (estado.ferramenta && !estado.naMao) pinturaDoTermo(c);
     // a frente da caneca, por cima da pontinha mergulhada
     const f = estado.contato && achar(estado.contato); if (f && !f.fora && C.COISAS[f.nome].borda && !estado.escuro && estado.ferramenta === 'termo') C.frente(c, f.nome, ...lugar(f), u);
+    if (estado.canecas?.length) { const [x, y] = lugar(achar('panela')), n = estado.canecas.length, l = Math.min(44, 190 / n) * u; estado.canecas.forEach((k, i) => C.icone(c, k, x + (i - (n - 1) / 2) * l * 0.9, y - 52 * u, l)); }
     if (tCaneca) { c.save(); c.translate(tCaneca.x, tCaneca.y - 70 * u); c.rotate(tCaneca.g); C.coisa(c, tCaneca.nome, 0, 70 * u, u, false); c.restore(); }
     faiscas.pintar(c, dt, u);
     if (veu > 0) { c.globalAlpha = veu; c.fillStyle = '#0d0f1c'; c.fillRect(0, 0, w, h); c.globalAlpha = 1; }
