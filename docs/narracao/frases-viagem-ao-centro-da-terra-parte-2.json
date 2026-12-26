@@ -772,12 +772,20 @@
       "id": "p3-s6",
       "pagina": 3,
       "paragrafo": 0,
+      "texto": "Descemos mais, medimos de novo, e deu na mesma.",
+      "fala": "Descemos mais, medimos de novo, e deu na mesma.",
+      "hash": "81febac3e7"
+    },
+    {
+      "id": "p3-s7",
+      "pagina": 3,
+      "paragrafo": 0,
       "texto": "Abri o caderno e escrevi mais uma pista do lado do FRIO.",
       "fala": "Abri o caderno e escrevi mais uma pista do lado do FRIO.",
       "hash": "44ea0ade95"
     },
     {
-      "id": "p3-s7",
+      "id": "p3-s8",
       "pagina": 3,
       "paragrafo": 0,
       "texto": "Quatro a três para o meu tio.",
@@ -785,7 +793,7 @@
       "hash": "da87f32513"
     },
     {
-      "id": "p3-s8",
+      "id": "p3-s9",
       "pagina": 3,
       "paragrafo": 0,
       "texto": "Escrevi com uma letra tão pequena que ele precisou da lupa para ler.",
@@ -793,7 +801,7 @@
       "hash": "9e767c3dc3"
     },
     {
-      "id": "p3-s9",
+      "id": "p3-s10",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "No outro dia, o caminho se abriu em dois.",
@@ -801,7 +809,7 @@
       "hash": "1eb27b86e6"
     },
     {
-      "id": "p3-s10",
+      "id": "p3-s11",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Dois buracos escuros, um de cada lado.",
@@ -809,7 +817,7 @@
       "hash": "172f18fa61"
     },
     {
-      "id": "p3-s11",
+      "id": "p3-s12",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "O bilhete não falava nada disso, e ali não havia sombra para ajudar.",
@@ -817,7 +825,7 @@
       "hash": "bdc1f3b4d3"
     },
     {
-      "id": "p3-s12",
+      "id": "p3-s13",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Eu ainda estava levantando a lanterna, e meu tio já tinha entrado no da direita.",
@@ -825,7 +833,7 @@
       "hash": "a2c7cdc078"
     },
     {
-      "id": "p3-s13",
+      "id": "p3-s14",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "— Por aqui! — gritou ele.",
@@ -833,7 +841,7 @@
       "hash": "2c5eec76f3"
     },
     {
-      "id": "p3-s14",
+      "id": "p3-s15",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "— Como o senhor sabe? — perguntei.",
@@ -841,7 +849,7 @@
       "hash": "a1d97d3060"
     },
     {
-      "id": "p3-s15",
+      "id": "p3-s16",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Meu tio tossiu.",
@@ -849,7 +857,7 @@
       "hash": "bd9f8d50e3"
     },
     {
-      "id": "p3-s16",
+      "id": "p3-s17",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Tossiu muito, para quem não estava resfriado.",
@@ -857,7 +865,7 @@
       "hash": "ed55568234"
     },
     {
-      "id": "p3-s17",
+      "id": "p3-s18",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "— Venha, menino, que o caminho é comprido! — disse.",
@@ -865,7 +873,7 @@
       "hash": "df11543d00"
     },
     {
-      "id": "p3-s18",
+      "id": "p3-s19",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Aí eu entendi.",
@@ -873,7 +881,7 @@
       "hash": "83d972939d"
     },
     {
-      "id": "p3-s19",
+      "id": "p3-s20",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Ele não sabia.",
@@ -881,7 +889,7 @@
       "hash": "e9f67d821e"
     },
     {
-      "id": "p3-s20",
+      "id": "p3-s21",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Só não aguentava ficar parado, escolhendo.",
@@ -889,7 +897,7 @@
       "hash": "920c212f37"
     },
     {
-      "id": "p3-s21",
+      "id": "p3-s22",
       "pagina": 3,
       "paragrafo": 1,
       "texto": "Hans empilhou três pedras na entrada, para marcar o lugar, e foi atrás dele.",
@@ -897,7 +905,7 @@
       "hash": "73d8ec5256"
     },
     {
-      "id": "p3-s22",
+      "id": "p3-s23",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "As paredes mudaram.",
@@ -905,7 +913,7 @@
       "hash": "d0701eec7f"
     },
     {
-      "id": "p3-s23",
+      "id": "p3-s24",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Acabou o brilho, acabaram os pingos de vidro.",
@@ -913,7 +921,7 @@
       "hash": "3d0df332f4"
     },
     {
-      "id": "p3-s24",
+      "id": "p3-s25",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Agora elas eram listradas, uma camada em cima da outra, cada uma de uma cor, como um bolo cortado ao meio.",
@@ -921,7 +929,7 @@
       "hash": "44c9d0e89e"
     },
     {
-      "id": "p3-s25",
+      "id": "p3-s26",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Fui passando a mão pelas listras, até que senti uma coisinha redonda, cheia de risquinhos.",
@@ -929,7 +937,7 @@
       "hash": "ed2172da92"
     },
     {
-      "id": "p3-s26",
+      "id": "p3-s27",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "Era uma CONCHA.",
@@ -937,7 +945,7 @@
       "hash": "ec9fd1fa09"
     },
     {
-      "id": "p3-s27",
+      "id": "p3-s28",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "De pedra!",
@@ -945,7 +953,7 @@
       "hash": "66fd5e8e9f"
     },
     {
-      "id": "p3-s28",
+      "id": "p3-s29",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "— Tio, tem concha dentro da montanha! — gritei.",
@@ -953,7 +961,7 @@
       "hash": "1cfb2449fc"
     },
     {
-      "id": "p3-s29",
+      "id": "p3-s30",
       "pagina": 3,
       "paragrafo": 2,
       "texto": "— Depois, Axel, depois! — respondeu ele, lá da curva.",
@@ -961,7 +969,7 @@
       "hash": "c3cd4724e2"
     },
     {
-      "id": "p3-s30",
+      "id": "p3-s31",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Concha é coisa de praia.",
@@ -969,7 +977,7 @@
       "hash": "756471e9df"
     },
     {
-      "id": "p3-s31",
+      "id": "p3-s32",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Como é que ela foi parar ali?",
@@ -977,7 +985,7 @@
       "hash": "413a4cfd35"
     },
     {
-      "id": "p3-s32",
+      "id": "p3-s33",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Só se aquela parede, muito tempo atrás, tivesse sido o fundo de um mar.",
@@ -985,7 +993,7 @@
       "hash": "bf1e3a21b5"
     },
     {
-      "id": "p3-s33",
+      "id": "p3-s34",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Continuei procurando, com o nariz quase na pedra.",
@@ -993,7 +1001,7 @@
       "hash": "4a26402d5a"
     },
     {
-      "id": "p3-s34",
+      "id": "p3-s35",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Mais adiante, soltei com a unha um bichinho do tamanho do meu polegar, todo dobradinho, parecido com um tatu-bola de jardim.",
@@ -1001,7 +1009,7 @@
       "hash": "8a661b57f4"
     },
     {
-      "id": "p3-s35",
+      "id": "p3-s36",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Ele também era de pedra.",
@@ -1009,7 +1017,7 @@
       "hash": "819ddc4b2a"
     },
     {
-      "id": "p3-s36",
+      "id": "p3-s37",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Isso se chama FÓSSIL: um bicho ou uma planta que a lama cobriu e que, depois de um tempo enorme, virou pedra também.",
@@ -1017,7 +1025,7 @@
       "hash": "7b895da078"
     },
     {
-      "id": "p3-s37",
+      "id": "p3-s38",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "É como uma fotografia tirada pela Terra.",
@@ -1025,7 +1033,7 @@
       "hash": "e5692a1e69"
     },
     {
-      "id": "p3-s38",
+      "id": "p3-s39",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Daquele tatuzinho, só existe a fotografia.",
@@ -1033,7 +1041,7 @@
       "hash": "70c4ae7b06"
     },
     {
-      "id": "p3-s39",
+      "id": "p3-s40",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Vivo, ninguém nunca viu nenhum.",
@@ -1041,7 +1049,7 @@
       "hash": "22018ef4d0"
     },
     {
-      "id": "p3-s40",
+      "id": "p3-s41",
       "pagina": 3,
       "paragrafo": 3,
       "texto": "Guardei no bolso.",
@@ -1049,7 +1057,7 @@
       "hash": "6e5ce0259b"
     },
     {
-      "id": "p3-s41",
+      "id": "p3-s42",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "No dia seguinte, achei peixes.",
@@ -1057,7 +1065,7 @@
       "hash": "1430965b2f"
     },
     {
-      "id": "p3-s42",
+      "id": "p3-s43",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Um deles saiu inteiro numa lasca de pedra, com todas as espinhas no lugar.",
@@ -1065,7 +1073,7 @@
       "hash": "cd4ba75f3c"
     },
     {
-      "id": "p3-s43",
+      "id": "p3-s44",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "— Tio, um peixe!",
@@ -1073,7 +1081,7 @@
       "hash": "0c5b8572c3"
     },
     {
-      "id": "p3-s44",
+      "id": "p3-s45",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "— Depois, Axel!",
@@ -1081,7 +1089,7 @@
       "hash": "6c18643d38"
     },
     {
-      "id": "p3-s45",
+      "id": "p3-s46",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "— No outro, a parede ficou preta, eu me encostei para descansar, e a minha mão ficou preta também.",
@@ -1089,7 +1097,7 @@
       "hash": "018003944c"
     },
     {
-      "id": "p3-s46",
+      "id": "p3-s47",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Era CARVÃO, que um dia já foi floresta.",
@@ -1097,7 +1105,7 @@
       "hash": "752dbef3c2"
     },
     {
-      "id": "p3-s47",
+      "id": "p3-s48",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Numa lasca dele havia o desenho de uma folha, fininho como se fosse a lápis.",
@@ -1105,7 +1113,7 @@
       "hash": "915946adb4"
     },
     {
-      "id": "p3-s48",
+      "id": "p3-s49",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Cocei o nariz, de tão espantado.",
@@ -1113,7 +1121,7 @@
       "hash": "a7e50b7291"
     },
     {
-      "id": "p3-s49",
+      "id": "p3-s50",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Depois segurei meu tio pelo queixo, para ele olhar de uma vez.",
@@ -1121,7 +1129,7 @@
       "hash": "f24d1c8960"
     },
     {
-      "id": "p3-s50",
+      "id": "p3-s51",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "— Depois, Axel, depois! — disse ele, e foi embora com cinco dedos pretos na cara.",
@@ -1129,7 +1137,7 @@
       "hash": "4306d8d9e7"
     },
     {
-      "id": "p3-s51",
+      "id": "p3-s52",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Achei melhor não contar.",
@@ -1137,7 +1145,7 @@
       "hash": "97d493f384"
     },
     {
-      "id": "p3-s52",
+      "id": "p3-s53",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Ele olhou para o meu nariz e também não contou.",
@@ -1145,7 +1153,7 @@
       "hash": "6a5a52e8e1"
     },
     {
-      "id": "p3-s53",
+      "id": "p3-s54",
       "pagina": 3,
       "paragrafo": 4,
       "texto": "Hans olhou para nós dois e não disse nada, mas isso, com Hans, é normal.",
@@ -1153,7 +1161,7 @@
       "hash": "4549141591"
     },
     {
-      "id": "p3-s54",
+      "id": "p3-s55",
       "pagina": 3,
       "paragrafo": 5,
       "texto": "Quando paramos para dormir, Hans sacudiu o cantil perto do ouvido.",
@@ -1161,7 +1169,7 @@
       "hash": "440f6bba10"
     },
     {
-      "id": "p3-s55",
+      "id": "p3-s56",
       "pagina": 3,
       "paragrafo": 5,
       "texto": "Fez um barulhinho curto: chec.",
@@ -1169,7 +1177,7 @@
       "hash": "cefa2efcce"
     },
     {
-      "id": "p3-s56",
+      "id": "p3-s57",
       "pagina": 3,
       "paragrafo": 5,
       "texto": "O meu cantil e o do meu tio já estavam vazios.",
@@ -1177,7 +1185,15 @@
       "hash": "d6ad2997be"
     },
     {
-      "id": "p3-s57",
+      "id": "p3-s58",
+      "pagina": 3,
+      "paragrafo": 5,
+      "texto": "Meu tio nem ouviu: já dormia, de botas, para não perder tempo de manhã.",
+      "fala": "Meu tio nem ouviu: já dormia, de botas, para não perder tempo de manhã.",
+      "hash": "29f3605324"
+    },
+    {
+      "id": "p3-s59",
       "pagina": 3,
       "paragrafo": 6,
       "texto": "As minhas pernas doíam de um jeito esquisito.",
@@ -1185,7 +1201,7 @@
       "hash": "cc1deb148d"
     },
     {
-      "id": "p3-s58",
+      "id": "p3-s60",
       "pagina": 3,
       "paragrafo": 6,
       "texto": "Pus os três achados em fila, no chão, perto da lanterna: o tatuzinho, o peixe e a folha.",
@@ -1193,7 +1209,7 @@
       "hash": "8eb01d9b05"
     },
     {
-      "id": "p3-s59",
+      "id": "p3-s61",
       "pagina": 3,
       "paragrafo": 6,
       "texto": "Aquela parede queria me contar uma história, e eu não sabia nem por onde ela começava.",
@@ -1201,7 +1217,7 @@
       "hash": "aac0dde2dc"
     },
     {
-      "id": "p3-s60",
+      "id": "p3-s62",
       "pagina": 3,
       "paragrafo": 6,
       "texto": "Por cima ou por baixo?",

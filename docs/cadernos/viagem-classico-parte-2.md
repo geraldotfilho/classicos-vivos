@@ -179,6 +179,7 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 | 21h46 | Texto completo pela escritora; fichas dos três laboratórios | US$ 0,16 |
 | 21h53 | 37 cenas e cenários pintados (6 refeitos para casar com o texto); leitor de fora leu, e a escritora aplicou as 20 notas; `parte-2.html` montada com seis animações | US$ 1,22 |
 | 22h22 | Crítico de imagem: 8 gravuras refeitas (a do laboratório 5 ensinava a ordem das camadas ao contrário). **Laboratório 6 pronto**, com arte, 46 vozes e aberto pelo livro. Laboratórios 4 e 5 jogáveis, em arte e polimento | US$ 2,26 |
+| 22h50 | **Laboratórios 4 e 5 prontos**, com arte e vozes; os três abrem pelo livro. Testes finais em pé e deitado, registros e página de anotações. **A noite terminou** | US$ 2,31 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes de capítulo (§2) entram aqui.

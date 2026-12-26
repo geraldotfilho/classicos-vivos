@@ -3,7 +3,7 @@ import { mancha, corAos, redondo } from './tela.js';
 import { risco, RISCOS } from './calor.js';
 
 export const IMG = {};
-const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'lanterna', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'axel-sorri', 'tio-espera', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
+const NOMES = ['tunel-d', 'tunel-p', 'cha', 'cantil', 'manta', 'martelo', 'meia', 'pedra', 'panela', 'termometro', 'axel-ouve', 'axel-fala', 'axel-espanto', 'axel-sorri', 'tio-espera', 'tio-mede', 'tio-contente', 'tio-dorme', 'hans', 'axel-deita', 'mao', 'pagina'];
 export const carregar = (aviso) => { let n = 0; return Promise.all(NOMES.map(nome => new Promise(fim => { const i = new Image(), ok = () => { aviso(++n / NOMES.length); fim(); }; i.onload = () => { IMG[nome] = i; (i.decode ? i.decode() : Promise.resolve()).then(ok, ok); }; i.onerror = ok; i.src = `./pintura/${nome}.webp`; }))); };
 
 /* prop: largura ÷ altura; alt: altura na tela (em U); boca: onde a pontinha encosta, do pé para cima e do centro para o lado (fração da altura); borda: a beirada
@@ -17,7 +17,6 @@ export const COISAS = {
     martelo: { alt: 96, boca: [0, 0.5], cor: '#8a8f98' },
     meia: { alt: 112, boca: [0, 0.5], cor: '#d3b98a' },
     panela: { alt: 172, boca: [0, 0.68], borda: [0.12, 0.87, 0.2, 0.58], cor: '#51545c' },
-    lanterna: { alt: 170, boca: [0, 0.5], cor: '#8a6a3a' },
     tio: { img: 'tio-dorme', alt: 176, boca: [-0.52, 0.34], incl: 0.75, cor: '#1f7f82', gente: true },
     hans: { img: 'hans', alt: 310, boca: [-0.19, 0.27], incl: -0.62, cor: '#8fb7cc', gente: true },
     axel: { img: 'axel-deita', alt: 164, boca: [0.26, 0.52], incl: -0.7, cor: '#a63d2c', gente: true }
