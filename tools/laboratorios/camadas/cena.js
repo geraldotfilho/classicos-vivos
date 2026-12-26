@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { Escultura, F, massa, ruido, sorteio } from '../nucleo/massinha.js';
 import { NX, NZ, LX, LZ, FUNDO, BASE, pedra, xDe, zDe, COISAS, PAREDE, ACHADOS, topos, PEDACO, GROSSA } from './camadas.js';
 
-export const V = (x, y, z) => new THREE.Vector3(x, y, z), META = 2.95, ALTO = 2.55, LARGO = 1.66;   // META: meia largura do bloco; LARGO: largura de cada pedaço da parede
+export const V = (x, y, z) => new THREE.Vector3(x, y, z), META = 2.95, ALTO = 2.55, LARGO = 1.7;   // META: meia largura do bloco; LARGO: largura de cada pedaço da parede
 export const CORES = { amarela: '#e6b04a', vermelha: '#bb4c31', lama: '#5d6f84', branca: '#f1e6d0', carvao: '#2c2927', verde: '#86a07c', pedra: '#8b7c70' };
 export const NOMES = Object.keys(CORES), indice = (m) => NOMES.indexOf(m);
 const LINHAS = 17, tela = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d', { willReadFrequently: true }), w, h); return c; };
@@ -70,19 +70,19 @@ export const linhasRetas = (n) => Array.from({ length: n + 1 }, (_, l) => Float3
 /* ---------- Chão, buraco e areia: um terreno só, com a água escurecendo o fundo ---------- */
 const terreno = (tec, extra = {}) => new THREE.ShaderMaterial({
     uniforms: { uTec: { value: tec }, uLuz: { value: 1 }, uA: { value: 6 }, uB: { value: 6 }, uNivel: { value: -0.12 }, uT: { value: 0 }, uPedra: { value: 0 }, uLonge: { value: 0.045 }, ...extra }, side: THREE.DoubleSide,
-    vertexShader: 'attribute float cobre; varying vec3 vP, vN; varying float vC; void main() { vP = position; vN = normal; vC = cobre; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `${COMUM} uniform float uA, uB, uNivel, uT, uPedra, uLonge; varying vec3 vP, vN; varying float vC;
+    vertexShader: 'attribute float cobre, tem; varying vec3 vP, vN; varying float vC, vTem; void main() { vTem = tem; vP = position; vN = normal; vC = cobre; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `${COMUM} uniform float uA, uB, uNivel, uT, uPedra, uLonge; varying vec3 vP, vN; varying float vC, vTem;
     void main() {
-        vec3 n = normalize(vN); vec2 uv = vP.xz * 0.42 + vec2(vP.y * 0.5, vP.y * 0.35); vec3 c = mix(tec(uv, uA), tec(uv, uB), smoothstep(0.15, 0.85, vC)); if (uA > 5.5) c *= 0.8;
+        if (vTem < 0.5) discard; vec3 n = normalize(vN), an = abs(n); vec2 uv = (an.y > 0.55 ? vP.xz : an.z > an.x ? vP.xy : vP.zy) * 0.42; vec3 c = mix(tec(uv, uA), tec(uv, uB), smoothstep(0.15, 0.85, vC)); if (uA > 5.5) c *= 0.8;
         float luz = 0.5 + 0.62 * max(0.0, dot(n, normalize(vec3(-0.5, 0.9, 0.35)))), fundo = max(0.0, uNivel - vP.y);
-        if (fundo > 0.0) { vec2 w = vP.xz * 3.1 + vec2(uT * 0.32, -uT * 0.22); float k = abs(sin(w.x + sin(w.y * 1.3 + uT * 0.6)) + sin(w.y + sin(w.x * 1.1 - uT * 0.5))); luz += (0.13 * exp(-k * 5.0) - 0.02) * (1.0 - uPedra) * exp(-fundo * 0.4); c = mix(c * exp(-fundo * vec3(0.62, 0.2, 0.17)), vec3(0.02, 0.10, 0.12), 1.0 - exp(-fundo * 0.32)); }
+        if (fundo > 0.0) { vec2 w = vP.xz * 3.1 + vec2(uT * 0.32, -uT * 0.22); float k = abs(sin(w.x + sin(w.y * 1.3 + uT * 0.6)) + sin(w.y + sin(w.x * 1.1 - uT * 0.5))); luz += (0.13 * exp(-k * 5.0) - 0.02) * (1.0 - uPedra) * exp(-fundo * 0.4); c = mix(c * exp(-fundo * vec3(0.42, 0.13, 0.11)), vec3(0.02, 0.10, 0.12), 1.0 - exp(-fundo * 0.24)); }
         luz *= 1.12 / (1.0 + dot(vP.xz, vP.xz) * uLonge) ;
         gl_FragColor = vec4(c * luz * uLuz * vec3(1.05, 1.0, 0.93), 1.0);${FIM}`
 });
 function malhaDe(xs, zs, f, mat) {
     const g = new THREE.BufferGeometry(), n = xs.length, m = zs.length, p = new Float32Array(n * m * 3), i = []; for (let j = 0; j < m; j++) for (let k = 0; k < n; k++) p.set([xs[k], f ? f(xs[k], zs[j]) : 0, zs[j]], (j * n + k) * 3);
     for (let j = 0; j < m - 1; j++) for (let k = 0; k < n - 1; k++) { const a = j * n + k; i.push(a, a + n, a + 1, a + 1, a + n, a + n + 1); }
-    g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('cobre', new THREE.BufferAttribute(new Float32Array(n * m), 1)); g.setIndex(i); g.computeVertexNormals(); const o = new THREE.Mesh(g, mat); o.frustumCulled = false; return o;
+    g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('cobre', new THREE.BufferAttribute(new Float32Array(n * m), 1)); g.setAttribute('tem', new THREE.BufferAttribute(new Float32Array(n * m).fill(1), 1)); g.setIndex(i); g.computeVertexNormals(); const o = new THREE.Mesh(g, mat); o.frustumCulled = false; return o;
 }
 const faixa = (a, b, n) => Array.from({ length: n }, (_, k) => a + (b - a) * k / (n - 1));
 const alturaPedra = (x, z) => Math.abs(x) < LX && Math.abs(z) < LZ ? pedra(x, z) : Math.max(0, ruido(x * 1.7, z * 1.7, 4)) * 0.03;
@@ -125,7 +125,7 @@ export function criarCena(tx, tec) {
         const vira = new THREE.Group(); vira.add(corpo, monte); o.add(vira, s); o.mat = mat; o.monte = monte; o.sombra = s; o.vira = vira; rio.add(o); return o;
     });
     const coisas = Object.keys(COISAS).map(tipo => { const o = coisa(tx[tipo], tipo), s = new THREE.Mesh(new THREE.PlaneGeometry(o.l * 1.3, o.a * 1.3), new THREE.MeshBasicMaterial({ map: mancha, transparent: true, depthWrite: false })); s.position.set(0.03, -0.05, -0.02); s.renderOrder = 2; o.add(s); o.sombra = s; o.tipo = tipo; rio.add(o); return o; });
-    const graos = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.05, 0), new THREE.MeshLambertMaterial(), 420); graos.count = 0; graos.frustumCulled = false; graos.setColorAt(0, new THREE.Color()); g.add(graos);
+    const graos = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.046, 1), new THREE.MeshLambertMaterial(), 420); graos.count = 0; graos.frustumCulled = false; graos.setColorAt(0, new THREE.Color()); g.add(graos);
 
     /* 2. O bloco e o fio */
     const chaoB = malhaDe([-9, -4, 0, 4, 9], [-6, -3, 0, 3, 7], null, terreno(tec, { uLonge: { value: 0.035 }, uNivel: { value: -9 } })); chaoB.position.y = -ALTO; bloco.add(chaoB);
@@ -134,16 +134,16 @@ export function criarCena(tx, tec) {
     const corte = new Corte(tec, { w: 2 * META, h: ALTO, cy: -ALTO / 2 }); bloco.add(corte.malha);
     const lados = new Escultura(800).por(F.caixa(0.25, ALTO, 1.7, 0.1), '#5f544b', { p: [-META + 0.2, -ALTO / 2 - 0.03, -0.9], amassa: 0.05 }).por(F.caixa(0.25, ALTO, 1.7, 0.1), '#5f544b', { p: [META - 0.2, -ALTO / 2 - 0.03, -0.9], amassa: 0.05 }).malha(); bloco.add(lados);
     const eixo = new THREE.Group(); eixo.position.set(0, -ALTO, 0.02); bloco.add(eixo);   // a fatia tomba em volta do pé
-    const frente = new Escultura(810).por(new THREE.BoxGeometry(2 * META + 0.06, ALTO + 0.14, 0.95, 26, 14, 5), '#ffffff', { p: [0, ALTO / 2 + 0.05, 0.5], amassa: 0.16, freq: 1.7 }).malha(new THREE.MeshStandardMaterial({ map: tx.chao.clone(), color: '#b8aa9c', roughness: 0.95 }), true); frente.material.map.wrapS = frente.material.map.wrapT = THREE.MirroredRepeatWrapping; frente.material.map.repeat.set(1.6, 0.8); eixo.add(frente);
+    const frente = new Escultura(810).por(new THREE.BoxGeometry(2 * META + 0.06, ALTO + 0.14, 0.95, 26, 14, 5), '#ffffff', { p: [0, ALTO / 2 + 0.05, 0.5], amassa: 0.13, freq: 1.7 }).malha(terreno(tec, { uNivel: { value: -9 }, uLonge: { value: 0.02 } }), false); { const n = frente.geometry.attributes.position.count; frente.geometry.setAttribute('cobre', new THREE.BufferAttribute(new Float32Array(n), 1)); frente.geometry.setAttribute('tem', new THREE.BufferAttribute(new Float32Array(n).fill(1), 1)); } eixo.add(frente);
     const verso = new Corte(tec, { w: 2 * META, h: ALTO, cy: -ALTO / 2 }); verso.u.uTopos.value = corte.tex; verso.malha.position.set(0, ALTO, -0.09); eixo.add(verso.malha);
-    const fio = new THREE.Group(), puxador = () => new Escultura(820).por(F.capsula(0.13, 0.34, 12), '#c9543a', { r: [Math.PI / 2, 0, 0], amassa: 0.02 }).por(F.anel(0.14, 0.03), '#e8c069', { r: [0, Math.PI / 2, 0], amassa: 0 }).malha(undefined, false);
-    for (const s of [-1, 1]) { const p = puxador(); p.position.x = s * (META + 0.24); fio.add(p); const h = halo(0.95, '#ffcf6a'); h.position.set(s * (META + 0.24), 0, 0.2); fio.add(h); } const arame = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 2 * META + 0.4, 6).rotateZ(Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false })); fio.add(arame); bloco.add(fio);
+    const fio = new THREE.Group(), puxador = () => new Escultura(820).por(F.capsula(0.17, 0.4, 12), '#c9543a', { r: [Math.PI / 2, 0, 0], amassa: 0.02 }).por(F.anel(0.14, 0.03), '#e8c069', { r: [0, Math.PI / 2, 0], amassa: 0 }).malha(undefined, false);
+    for (const s of [-1, 1]) { const p = puxador(); p.position.set(s * (META + 0.3), 0, 0.75); fio.add(p); const h = halo(1.25, '#ffcf6a'); h.position.set(s * (META + 0.3), 0, 0.9); fio.add(h); } const arame = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 2 * META + 0.4, 6).rotateZ(Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false })); fio.add(arame); const porCima = new THREE.Mesh(arame.geometry, new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false, transparent: true, opacity: 0.5, depthTest: false })); porCima.renderOrder = 9; porCima.position.z = 0.02; fio.add(porCima); bloco.add(fio);
     const sorte = sorteio(9), migalhas = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.06, 0), new THREE.MeshLambertMaterial({ color: '#8b7c70' }), 40); migalhas.frustumCulled = false; migalhas.count = 0; bloco.add(migalhas);
 
     /* 3. A parede do túnel, em três pedaços, e inteira */
     const mats = PAREDE.map(c => c.mat), pedacos = [0, 1, 2].map(n => {
         const o = new THREE.Group(), x0 = (n - 1) * LARGO, c = new Corte(tec, { w: LARGO - 0.05, h: 2 * PEDACO, lx: LARGO / 2, rocha: 0, recorte: 1 }); c.por(linhasDaParede(x0 - LARGO / 2, x0 + LARGO / 2), mats);
-        const atras = new Escultura(850 + n).por(F.caixa(LARGO - 0.02, 2 * PEDACO + 0.06, 0.3, 0.1), '#3d332c', { p: [0, 0, -0.18], amassa: 0.03 }).malha(undefined, false); o.add(atras, c.malha); o.corte = c; o.position.x = x0; o.x0 = x0; tunel.add(o); return o;
+        const atras = new Escultura(850 + n).por(F.caixa(LARGO - 0.03, 2 * PEDACO + 0.01, 0.3, 0.08), '#3d332c', { p: [0, 0, -0.18], amassa: 0.03 }).malha(undefined, false); o.add(atras, c.malha); o.corte = c; o.atras = atras; o.position.x = x0; o.x0 = x0; tunel.add(o); return o;
     });
     const inteira = new Corte(tec, { w: 3 * LARGO + 0.5, h: 4.95, lx: 1.5 * LARGO + 0.25, rocha: 0, recorte: 1 }); inteira.por(linhasDaParede(-1.5 * LARGO - 0.25, 1.5 * LARGO + 0.25), mats); inteira.malha.position.z = -0.36; inteira.u.uAlfa.value = 0; tunel.add(inteira.malha);
     const dobrado = new Corte(tec, { w: 2 * LX + 1.1, h: 4.6, cy: 0.9, lx: LX + 0.55, rocha: 0 }); dobrado.malha.visible = false; bloco.add(dobrado.malha);
@@ -152,7 +152,7 @@ export function criarCena(tx, tec) {
     // no chão do túnel, em cada pedaço: o achado daquele dia e os três viajantes
     pedacos.forEach((o, n) => {
         o.corte.u.uDe.value.y = (topos[ACHADOS[n].i] + topos[ACHADOS[n].i + 1]) / 2; const piso = new Escultura(860 + n).por(F.caixa(LARGO - 0.12, 0.1, 0.34, 0.04), '#5b4a3d', { p: [0, -0.64, 0.14], amassa: 0.03 }).malha(undefined, false); o.add(piso);
-        o.trio = pintado(tx.trio, 0.84); o.trio.position.set(0.36, -0.6, 0.24); o.trio.renderOrder = 8; o.add(o.trio); o.achado = coisa(tx[ACHADOS[n].tipo], ACHADOS[n].tipo); o.achado.position.set(-0.36, 0, 0.03); o.achado.scale.setScalar(0.86); o.achado.u.uPedra.value = 0.7; o.achado.u.uTinta.value.set(CORES[PAREDE[ACHADOS[n].i].mat]); o.add(o.achado);
+        o.trio = pintado(tx.trio, 0.76); o.trio.position.set(0.4, -0.6, 0.24); o.trio.renderOrder = 8; o.add(o.trio); o.achado = coisa(tx[ACHADOS[n].tipo], ACHADOS[n].tipo); o.achado.position.set(-0.4, 0, 0.03); o.achado.scale.setScalar(0.84); o.achado.u.uPedra.value = 0.7; o.achado.u.uTinta.value.set(CORES[PAREDE[ACHADOS[n].i].mat]); o.add(o.achado);
     });
     const final = ACHADOS[2].y - ACHADOS[0].y; inteira.u.uDe.value.y = ACHADOS[0].y + final / 2; inteira.malha.position.y = final / 2;
     const dobradas = Object.keys(COISAS).map(t => { const o = coisa(tx[t], t); o.u.uPedra.value = 0.7; o.visible = false; bloco.add(o); return o; }); dobrado.malha.position.set(0, -1.7, 0);
@@ -161,8 +161,8 @@ export function criarCena(tx, tec) {
     return Object.assign(T, { g, rio, bloco, tunel, areia, matAreia, matPedra, agua, uAgua, cuias, coisas, graos, fundo, nas, corte, verso, eixo, fio, migalhas, sorte, pedacos, inteira, dobrado, pontos, halo, pintado, tx, chaoB, lados, dobradas, modelo, indice });
 }
 /* Atualiza a areia: altura, inclinação e o quanto a camada nova já cobre a antiga */
-export function porAreia(c, alt, cobre, y = 1) {
-    const p = c.areia.geometry.attributes.position, n = c.areia.geometry.attributes.normal, a = c.areia.geometry.attributes.cobre, dx = 4 * LX / (NX - 1), dz = 4 * LZ / (NZ - 1);
-    for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const k = j * NX + i, h = alt[k]; p.array[k * 3 + 1] = (h > BASE[k] + 0.012 ? h : h - 0.03) * y; if (cobre) a.array[k] = Math.min(1, cobre[k] / 0.05); const e = alt[k - (i > 0)], d = alt[k + (i < NX - 1)], f = alt[k - (j > 0 ? NX : 0)], q = alt[k + (j < NZ - 1 ? NX : 0)], nx = (e - d) / dx, nz = (f - q) / dz, l = Math.hypot(nx, 1, nz); n.array[k * 3] = nx / l; n.array[k * 3 + 1] = 1 / l; n.array[k * 3 + 2] = nz / l; }
-    p.needsUpdate = n.needsUpdate = a.needsUpdate = true;
+export function porAreia(c, alt, cobre) {
+    const p = c.areia.geometry.attributes.position, n = c.areia.geometry.attributes.normal, a = c.areia.geometry.attributes.cobre, v = c.areia.geometry.attributes.tem, dx = 4 * LX / (NX - 1), dz = 4 * LZ / (NZ - 1);
+    for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const k = j * NX + i, h = alt[k]; let y = h, tem = 1; if (h <= BASE[k] + 0.012) { y = -9; for (const m of [i > 0 ? k - 1 : k, i < NX - 1 ? k + 1 : k, j > 0 ? k - NX : k, j < NZ - 1 ? k + NX : k]) if (alt[m] > BASE[m] + 0.012 && alt[m] > y) y = alt[m]; if (y < -8) { tem = 0; y = h; } } p.array[k * 3 + 1] = y; v.array[k] = tem; if (cobre) a.array[k] = Math.min(1, cobre[k] / 0.05); const e = alt[k - (i > 0)], d = alt[k + (i < NX - 1)], f = alt[k - (j > 0 ? NX : 0)], q = alt[k + (j < NZ - 1 ? NX : 0)], nx = (e - d) / dx, nz = (f - q) / dz, l = Math.hypot(nx, 1, nz); n.array[k * 3] = nx / l; n.array[k * 3 + 1] = 1 / l; n.array[k * 3 + 2] = nz / l; }
+    p.needsUpdate = n.needsUpdate = a.needsUpdate = v.needsUpdate = true;
 }
