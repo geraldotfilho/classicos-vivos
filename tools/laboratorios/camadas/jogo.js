@@ -39,8 +39,8 @@ async function veu(f) { $('veu').classList.add('sim'); await espera(0.4); f(); a
 const alcas = () => { try { return parent !== window && parent.document.body.classList.contains('barras-auto'); } catch { return false; } };
 const VISTAS = {
     rio: { p: { alvo: [0, -0.3, 0.05], dir: [0, 1.8, 1], largura: 4.95, altura: 4.2, cy: 0.375 }, d: { alvo: [0, -0.3, 0.05], dir: [0, 1.8, 1], largura: 8.2, altura: 3.75, cy: 0.47, rh: 0.74 } },
-    pedra: { p: { alvo: [0, -1.1, 0], dir: [0, 0.03, 1], largura: 7.1, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.03, 1], largura: 8, altura: 3.5, cy: 0.5, rh: 0.72 } },
-    corte: { p: { alvo: [0, -1.1, 0], dir: [0, 0.17, 1], largura: 6.3, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.17, 1], largura: 7.4, altura: 3.4, cy: 0.5, rh: 0.72 } },
+    pedra: { p: { alvo: [0, -1.1, 0], dir: [0, 0.03, 1], largura: 7.1, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.03, 1], largura: 9, altura: 3.5, cy: 0.5, rh: 0.72 } },
+    corte: { p: { alvo: [0, -1.1, 0], dir: [0, 0.17, 1], largura: 6.3, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.17, 1], largura: 9, altura: 3.4, cy: 0.5, rh: 0.72 } },
     dobra: { p: { alvo: [0, -0.7, 0], dir: [0, 0.05, 1], largura: 6, altura: 4, cy: 0.47 }, d: { alvo: [0, -0.8, 0], dir: [0, 0.05, 1], largura: 7, altura: 4.1, cy: 0.49, rh: 0.8 } },
     tunel: { p: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 5.35, altura: 5.3, cy: 0.47 }, d: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 6, altura: 5, cy: 0.485, rh: 0.8 } }
 };
@@ -54,10 +54,13 @@ function arrumarTela(ja) {
     const d = palco.destino; cam.aspect = palco.w / palco.h; cam.position.copy(d.alvo).addScaledVector(d.dir, d.d); cam.lookAt(d.alvo); cam.setViewOffset(palco.w, palco.h, (0.5 - d.cx) * palco.w, (0.5 - d.cy) * palco.h, palco.w, palco.h); cam.updateMatrixWorld(true);
     // o fundo cobre a tela, esteja ela em pé ou deitada
     const W = palco.w, H = palco.h, z = -6.6, a = tocar(0, 0, V(0, 0, 1), -z, cam), b = tocar(W, H, V(0, 0, 1), -z, cam); if (a && b) { const l = Math.abs(b.x - a.x), h = Math.abs(a.y - b.y), k = Math.max(l, h * cena.aspecto) * 1.12; cena.fundo.scale.set(k, k / cena.aspecto, 1); cena.fundo.position.set((a.x + b.x) / 2, (a.y + b.y) / 2, z); }
+    // meu tio e Hans: [centro x, pé y, altura], em pedaços da tela; z: a que distância do bloco eles sentam
+    const lugar = { rio: palco.emPe ? [[0.2, 0.215, 0.115], [0.86, 0.215, 0.125]] : null, tunel: palco.emPe ? [[0.24, 0.895, 0.15], [0.85, 0.895, 0.16]] : [[0.105, 0.86, 0.25], [0.905, 0.86, 0.3]], bloco: palco.emPe ? [[0.27, 0.88, 0.17], [0.83, 0.88, 0.19]] : [[0.1, 0.84, 0.27], [0.92, 0.84, 0.32]] }[vista === 'rio' || vista === 'tunel' ? vista : 'bloco'];
+    cena.gente.forEach((o, k) => { o.visible = !!lugar; if (!lugar) return; const [x, y, h] = lugar[k], py = y * H - folga, chao = vista === 'rio', p = chao ? tocar(x * W, py, V(0, 1, 0), 0, cam) : tocar(x * W, py, V(0, 0, 1), palco.emPe ? -3.1 : -0.6, cam), d = cam.position.distanceTo(p), alt = h * H * 2 * d * Math.tan(Math.PI / 12) / H; o.meta.copy(p); o.alt = alt; if (ja || !o.posto) { o.position.copy(p); o.scale.setScalar(alt); o.posto = true; } o.quaternion.copy(cam.quaternion); });
     if (vista === 'rio') {
         const topo = 78 + folga, pe = H - 112 - folga, casa = (o, x, y, px, h, l) => { const p = tocar(x, y, V(0, 1, 0), -h, cam), p2 = tocar(x + 100, y, V(0, 1, 0), -h, cam), s = px / (100 / Math.abs(p2.x - p.x)) / l; o.casa = p; o.tam = s; if (!o.solto) { o.position.copy(p); o.scale.setScalar(s); } };
-        if (palco.emPe) { const y1 = H * 0.675, y2 = H * 0.815, px = Math.min(168, W * 0.21); cena.cuias.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), y1, px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), Math.min(y2, pe - 40), px, 0.06, c.l)); }
-        else { const px = Math.min(150, (pe - topo) / 4.5, W * 0.12), y = (k) => topo + (pe - topo) * (k + 0.5) / 4 + 8; cena.cuias.forEach((c, k) => casa(c, W * 0.085 + (k % 2) * px * 0.75, y(k), px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * 0.92 - (k % 2) * px * 0.75, y(k), px * 1.05, 0.06, c.l)); }
+        if (palco.emPe) { const y1 = H * 0.675, y2 = H * 0.815, px = Math.min(168, W * 0.21); cena.cuias.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), y1, px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), Math.min(y2, pe - 40), px, 0.34, c.l)); }
+        else { const px = Math.min(150, (pe - topo) / 4.5, W * 0.12), y = (k) => topo + (pe - topo) * (k + 0.5) / 4 + 8; cena.cuias.forEach((c, k) => casa(c, W * 0.085 + (k % 2) * px * 0.75, y(k), px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * 0.92 - (k % 2) * px * 0.75, y(k), px * 1.05, 0.34, c.l)); }
         const p = tocar(W / 2, palco.emPe ? H * 0.128 + folga / 2 : 76 + folga, V(0, 1, 0), -1.2, cam); cena.modelo.position.copy(p); cena.modelo.quaternion.copy(cam.quaternion); cena.modelo.scale.setScalar(palco.emPe ? 0.44 : 0.34);
     }
 }
@@ -339,17 +342,20 @@ function quadro(dt, t) {
         if (c.tunel.visible) c.pedacos.forEach((o, n) => { o.position.y = estado.desloc[n]; if (estado.movel === n && !toque) o.position.y += Math.sin(t * 3) * 0.02; o.corte.u.uPulso.value = pulso; o.corte.u.uClarao.value = clarao; }); c.inteira.u.uPulso.value = pulso; c.inteira.u.uClarao.value = clarao;
         if (c.dobrado.malha.visible) { const f = estado.dobra; c.dobrado.u.uF.value = f; c.dobrado.u.uPulso.value = pulso; c.dobrado.u.uClarao.value = clarao; c.dobrado.malha.scale.x = 1 - 0.08 * f; for (const o of estado.dois || []) { o.position.set(o.lugar.x * (1 - 0.08 * f), naDobra(o.curva, o.lugar, f) - 1.7, 0.03); o.rotation.z = Math.atan(inclina(o.curva, o.lugar.x, f)); } }
         c.corte.u.uPulso.value = pulso; c.corte.u.uClarao.value = clarao; c.verso.u.uClarao.value = clarao;
-        if (c.dorme) c.dorme.forEach((o, k) => { o.scale.y = 1 + Math.sin(t * 1.5 + k) * 0.012; });
     }
+    const [tio] = c.gente; for (const o of c.gente) if (o.visible) { const k = 1 - Math.exp(-dt * 5); o.position.lerp(o.meta, k); o.scale.setScalar(o.scale.x + (o.alt - o.scale.x) * k); }
+    // ele respira fundo, e fala com o corpo todo quando sonha alto
+    const sonha = falante === 'tio' && Voz.falando; tio.figura.scale.set(1, 1 + Math.sin(t * 1.7) * 0.014 + (sonha ? Math.sin(t * 11) * 0.012 : 0), 1); tio.figura.rotation.z = sonha ? Math.sin(t * 4) * 0.02 : 0;
+    c.zes.forEach((o, k) => { const u = (t * 0.28 + k / 3) % 1; o.position.set(c.boca[0] * tio.prop + u * 0.22 + Math.sin(u * 9) * 0.03, c.boca[1] + u * 0.5, 0.02); o.scale.setScalar(0.1 + u * 0.13); o.material.opacity = Math.sin(u * Math.PI); });
     moverMao(t);
 }
 
 async function comecar() {
     const passo = (f) => { window.arrumando?.(f); return new Promise(r => requestAnimationFrame(() => setTimeout(r))); }; await passo(0.88); await document.fonts.load('600 40px Fredoka').catch(() => {});
     palco = new Palco($('tela'), { nivel: q.has('q') ? Number(q.get('q')) : null }); palco.cena.background = new THREE.Color('#1d140e'); palco.cena.environmentIntensity = 0.3; palco.ceu.intensity = 0.9; palco.sol.intensity = 2.1; palco.sol.position.set(-4, 9, 6); palco.sol.castShadow = false; palco.r.shadowMap.enabled = false; await passo(0.92);
-    const imagem = (n) => new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = erro; i.src = `./pintura/${n}.webp`; }), img = {}, tx = {}, { PINTADAS, provisoria } = await import('./provisorio.js');
-    await Promise.all(['chao', 'areias', 'fundo', 'trio', ...Object.keys(COISAS)].map(async n => { img[n] = PINTADAS.includes(n) ? await imagem(n) : provisoria(n); if (n === 'areias') return; const t = tx[n] = new THREE.Texture(img[n]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.needsUpdate = true; }));
-    const tec = tecidos(img); cena = criarCena(tx, tec); cena.aspecto = img.fundo.width / img.fundo.height; palco.cena.add(cena.g); await passo(0.96);
+    const imagem = (n) => new Promise((ok, erro) => { const i = new Image(); i.onload = () => ok(i); i.onerror = erro; i.src = `./pintura/${n}.webp`; }), img = {}, tx = {};
+    await Promise.all(['chao', 'areias', 'fundo', 'trio', 'tio-dorme', 'hans', ...Object.keys(COISAS)].map(async n => { img[n] = await imagem(n); if (n === 'areias') return; const t = tx[n] = new THREE.Texture(img[n]); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.needsUpdate = true; }));
+    const tec = tecidos(img); cena = criarCena(tx, tec); cena.boca = [-0.12, 0.8]; cena.aspecto = img.fundo.width / img.fundo.height; palco.cena.add(cena.g); await passo(0.96);
     palco.aoMedir = () => arrumarTela(true); arrumarTela(true); palco.tique.push(quadro);
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(true); } if (palco.qps) { ritmo.push(palco.qps); if (ritmo.length > 900) ritmo.shift(); } if (q.get('medir') === '1') { $('medida').hidden = false; $('medida').textContent = `${palco.qps} qps · nível ${palco.nivel} · ${palco.r.info.render.calls} desenhos`; } }, 1000);
     ligarToques(); window.LAB = { estado, palco, cena, bolo, naTela, FINAL, ocupado, cam, V, ajudar: () => auto && auto() };

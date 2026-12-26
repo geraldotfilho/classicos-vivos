@@ -69,15 +69,15 @@ export const linhasRetas = (n) => Array.from({ length: n + 1 }, (_, l) => Float3
 
 /* ---------- Chão, buraco e areia: um terreno só, com a água escurecendo o fundo ---------- */
 const terreno = (tec, extra = {}) => new THREE.ShaderMaterial({
-    uniforms: { uTec: { value: tec }, uLuz: { value: 1 }, uA: { value: 6 }, uB: { value: 6 }, uNivel: { value: -0.12 }, uT: { value: 0 }, uPedra: { value: 0 }, uLonge: { value: 0.045 }, ...extra }, side: THREE.DoubleSide,
+    uniforms: { uTec: { value: tec }, uLuz: { value: 1 }, uA: { value: 6 }, uB: { value: 6 }, uNivel: { value: -0.12 }, uT: { value: 0 }, uPedra: { value: 0 }, uLonge: { value: 0.045 }, uTom: { value: new THREE.Color(1, 1, 1) }, ...extra }, side: THREE.DoubleSide,
     vertexShader: 'attribute float cobre, tem; varying vec3 vP, vN; varying float vC, vTem; void main() { vTem = tem; vP = position; vN = normal; vC = cobre; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-    fragmentShader: `${COMUM} uniform float uA, uB, uNivel, uT, uPedra, uLonge; varying vec3 vP, vN; varying float vC, vTem;
+    fragmentShader: `${COMUM} uniform float uA, uB, uNivel, uT, uPedra, uLonge; uniform vec3 uTom; varying vec3 vP, vN; varying float vC, vTem;
     void main() {
         if (vTem < 0.5) discard; vec3 n = normalize(vN), an = abs(n); vec2 uv = (an.y > 0.55 ? vP.xz : an.z > an.x ? vP.xy : vP.zy) * 0.42; vec3 c = mix(tec(uv, uA), tec(uv, uB), smoothstep(0.15, 0.85, vC)); if (uA > 5.5) c *= 0.8;
         float luz = 0.5 + 0.62 * max(0.0, dot(n, normalize(vec3(-0.5, 0.9, 0.35)))), fundo = max(0.0, uNivel - vP.y);
         if (fundo > 0.0) { vec2 w = vP.xz * 3.1 + vec2(uT * 0.32, -uT * 0.22); float k = abs(sin(w.x + sin(w.y * 1.3 + uT * 0.6)) + sin(w.y + sin(w.x * 1.1 - uT * 0.5))); luz += (0.13 * exp(-k * 5.0) - 0.02) * (1.0 - uPedra) * exp(-fundo * 0.4); c = mix(c * exp(-fundo * vec3(0.42, 0.13, 0.11)), vec3(0.02, 0.10, 0.12), 1.0 - exp(-fundo * 0.24)); }
         luz *= 1.12 / (1.0 + dot(vP.xz, vP.xz) * uLonge) ;
-        gl_FragColor = vec4(c * luz * uLuz * vec3(1.05, 1.0, 0.93), 1.0);${FIM}`
+        gl_FragColor = vec4(c * luz * uLuz * uTom * vec3(1.05, 1.0, 0.93), 1.0);${FIM}`
 });
 function malhaDe(xs, zs, f, mat) {
     const g = new THREE.BufferGeometry(), n = xs.length, m = zs.length, p = new Float32Array(n * m * 3), i = []; for (let j = 0; j < m; j++) for (let k = 0; k < n; k++) p.set([xs[k], f ? f(xs[k], zs[j]) : 0, zs[j]], (j * n + k) * 3);
@@ -127,8 +127,12 @@ export function criarCena(tx, tec) {
     const coisas = Object.keys(COISAS).map(tipo => { const o = coisa(tx[tipo], tipo), s = new THREE.Mesh(new THREE.PlaneGeometry(o.l * 1.3, o.a * 1.3), new THREE.MeshBasicMaterial({ map: mancha, transparent: true, depthWrite: false })); s.position.set(0.03, -0.05, -0.02); s.renderOrder = 2; o.add(s); o.sombra = s; o.tipo = tipo; rio.add(o); return o; });
     const graos = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.046, 1), new THREE.MeshLambertMaterial(), 420); graos.count = 0; graos.frustumCulled = false; graos.setColorAt(0, new THREE.Color()); g.add(graos);
 
+    /* Quem está por perto: meu tio dormindo, com os seus zzz, e Hans */
+    const gente = ['tio-dorme', 'hans'].map(n => { const o = new THREE.Group(), f = pintado(tx[n], 1); f.material.depthTest = false; f.renderOrder = 8; const s = new THREE.Mesh(new THREE.PlaneGeometry(1.25 * tx[n].image.width / tx[n].image.height, 0.3), new THREE.MeshBasicMaterial({ map: mancha, transparent: true, depthWrite: false, depthTest: false })); s.position.set(0, 0.03, -0.02); s.renderOrder = 7; o.add(s, f); o.figura = f; o.prop = tx[n].image.width / tx[n].image.height; o.meta = V(0, 0, 0); o.visible = false; g.add(o); return o; });
+    const zes = Array.from({ length: 3 }, () => { const t = deTela(tela(64, 64, (x) => { x.font = '700 54px Fredoka, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineWidth = 9; x.strokeStyle = '#3b2314'; x.lineJoin = 'round'; x.strokeText('z', 32, 30); x.fillStyle = '#fff3d6'; x.fillText('z', 32, 30); })), m = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, transparent: true, depthWrite: false, depthTest: false, toneMapped: false })); m.renderOrder = 10; gente[0].add(m); return m; });
+
     /* 2. O bloco e o fio */
-    const chaoB = malhaDe([-9, -4, 0, 4, 9], [-6, -3, 0, 3, 7], null, terreno(tec, { uLonge: { value: 0.035 }, uNivel: { value: -9 } })); chaoB.position.y = -ALTO; bloco.add(chaoB);
+    const chaoB = malhaDe([-9, -4, 0, 4, 9], [-6.5, -3, 0, 3, 7, 14], null, terreno(tec, { uLonge: { value: 0.03 }, uNivel: { value: -9 }, uTom: { value: new THREE.Color(0.86, 0.68, 0.53) } })); chaoB.position.y = -ALTO; bloco.add(chaoB);
     const fundo = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: tx.fundo, toneMapped: false })); fundo.position.z = -6.6; g.add(fundo);
     const nas = malhaDe([-META, -2.6, ...bx, 2.6, META], [-1.75, ...faixa(-LZ - 0.12, 0, 18)], alturaPedra, matPedra); bloco.add(nas);
     const corte = new Corte(tec, { w: 2 * META, h: ALTO, cy: -ALTO / 2 }); bloco.add(corte.malha);
@@ -137,7 +141,7 @@ export function criarCena(tx, tec) {
     const frente = new Escultura(810).por(new THREE.BoxGeometry(2 * META + 0.06, ALTO + 0.14, 0.95, 26, 14, 5), '#ffffff', { p: [0, ALTO / 2 + 0.05, 0.5], amassa: 0.13, freq: 1.7 }).malha(terreno(tec, { uNivel: { value: -9 }, uLonge: { value: 0.02 } }), false); { const n = frente.geometry.attributes.position.count; frente.geometry.setAttribute('cobre', new THREE.BufferAttribute(new Float32Array(n), 1)); frente.geometry.setAttribute('tem', new THREE.BufferAttribute(new Float32Array(n).fill(1), 1)); } eixo.add(frente);
     const verso = new Corte(tec, { w: 2 * META, h: ALTO, cy: -ALTO / 2 }); verso.u.uTopos.value = corte.tex; verso.malha.position.set(0, ALTO, -0.09); eixo.add(verso.malha);
     const fio = new THREE.Group(), puxador = () => new Escultura(820).por(F.capsula(0.17, 0.4, 12), '#c9543a', { r: [Math.PI / 2, 0, 0], amassa: 0.02 }).por(F.anel(0.14, 0.03), '#e8c069', { r: [0, Math.PI / 2, 0], amassa: 0 }).malha(undefined, false);
-    for (const s of [-1, 1]) { const p = puxador(); p.position.set(s * (META + 0.3), 0, 0.75); fio.add(p); const h = halo(1.25, '#ffcf6a'); h.position.set(s * (META + 0.3), 0, 0.9); fio.add(h); } const arame = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 2 * META + 0.4, 6).rotateZ(Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false })); fio.add(arame); const porCima = new THREE.Mesh(arame.geometry, new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false, transparent: true, opacity: 0.5, depthTest: false })); porCima.renderOrder = 9; porCima.position.z = 0.02; fio.add(porCima); bloco.add(fio);
+    for (const s of [-1, 1]) { const p = puxador(); p.position.set(s * (META - 0.12), 0, 1.3); fio.add(p); const h = halo(1.25, '#ffcf6a'); h.position.set(s * (META - 0.12), 0, 1.5); fio.add(h); } const arame = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 2 * META + 0.4, 6).rotateZ(Math.PI / 2), new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false })); fio.add(arame); const porCima = new THREE.Mesh(arame.geometry, new THREE.MeshBasicMaterial({ color: '#ffe9b0', toneMapped: false, transparent: true, opacity: 0.5, depthTest: false })); porCima.renderOrder = 9; porCima.position.z = 1.25; porCima.scale.x = 0.93; fio.add(porCima); bloco.add(fio);
     const sorte = sorteio(9), migalhas = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.06, 0), new THREE.MeshLambertMaterial({ color: '#8b7c70' }), 40); migalhas.frustumCulled = false; migalhas.count = 0; bloco.add(migalhas);
 
     /* 3. A parede do túnel, em três pedaços, e inteira */
@@ -158,11 +162,11 @@ export function criarCena(tx, tec) {
     const dobradas = Object.keys(COISAS).map(t => { const o = coisa(tx[t], t); o.u.uPedra.value = 0.7; o.visible = false; bloco.add(o); return o; }); dobrado.malha.position.set(0, -1.7, 0);
     // a fatia pronta, para fazer um bolo igual
     const modelo = new THREE.Group(); modelo.corte = new Corte(tec, { w: 4.9, h: 2.25, cy: -0.125 + 0 }); modelo.corte.u.uDe.value.y = -1; modelo.corte.u.uRecorte.value = 1; modelo.add(modelo.corte.malha); modelo.coisas = []; modelo.visible = false; g.add(modelo);
-    return Object.assign(T, { g, rio, bloco, tunel, areia, matAreia, matPedra, agua, uAgua, cuias, coisas, graos, fundo, nas, corte, verso, eixo, fio, migalhas, sorte, pedacos, inteira, dobrado, pontos, halo, pintado, tx, chaoB, lados, dobradas, modelo, indice });
+    return Object.assign(T, { g, rio, bloco, tunel, areia, matAreia, matPedra, agua, uAgua, cuias, coisas, graos, fundo, nas, corte, verso, eixo, fio, migalhas, sorte, pedacos, inteira, dobrado, pontos, halo, pintado, tx, chaoB, lados, dobradas, modelo, indice, gente, zes });
 }
 /* Atualiza a areia: altura, inclinação e o quanto a camada nova já cobre a antiga */
 export function porAreia(c, alt, cobre) {
     const p = c.areia.geometry.attributes.position, n = c.areia.geometry.attributes.normal, a = c.areia.geometry.attributes.cobre, v = c.areia.geometry.attributes.tem, dx = 4 * LX / (NX - 1), dz = 4 * LZ / (NZ - 1);
-    for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const k = j * NX + i, h = alt[k]; let y = h, tem = 1; if (h <= BASE[k] + 0.012) { y = -9; for (const m of [i > 0 ? k - 1 : k, i < NX - 1 ? k + 1 : k, j > 0 ? k - NX : k, j < NZ - 1 ? k + NX : k]) if (alt[m] > BASE[m] + 0.012 && alt[m] > y) y = alt[m]; if (y < -8) { tem = 0; y = h; } } p.array[k * 3 + 1] = y; v.array[k] = tem; if (cobre) a.array[k] = Math.min(1, cobre[k] / 0.05); const e = alt[k - (i > 0)], d = alt[k + (i < NX - 1)], f = alt[k - (j > 0 ? NX : 0)], q = alt[k + (j < NZ - 1 ? NX : 0)], nx = (e - d) / dx, nz = (f - q) / dz, l = Math.hypot(nx, 1, nz); n.array[k * 3] = nx / l; n.array[k * 3 + 1] = 1 / l; n.array[k * 3 + 2] = nz / l; }
+    for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const k = j * NX + i, h = alt[k]; let y = h, tem = 1; if (h <= BASE[k] + 0.012) { y = -9; for (const m of [i > 0 ? k - 1 : k, i < NX - 1 ? k + 1 : k, j > 0 ? k - NX : k, j < NZ - 1 ? k + NX : k]) if (alt[m] > BASE[m] + 0.012 && alt[m] > y) y = alt[m]; if (y < -8) { tem = 0; y = Math.min(h, alt[(NZ * NX - 1) / 2] - 0.05); } } p.array[k * 3 + 1] = y; v.array[k] = tem; if (cobre) a.array[k] = Math.min(1, cobre[k] / 0.05); const e = alt[k - (i > 0)], d = alt[k + (i < NX - 1)], f = alt[k - (j > 0 ? NX : 0)], q = alt[k + (j < NZ - 1 ? NX : 0)], nx = (e - d) / dx, nz = (f - q) / dz, l = Math.hypot(nx, 1, nz); n.array[k * 3] = nx / l; n.array[k * 3 + 1] = 1 / l; n.array[k * 3 + 2] = nz / l; }
     p.needsUpdate = n.needsUpdate = a.needsUpdate = v.needsUpdate = true;
 }
