@@ -8,10 +8,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ## 2026-12-26 — Viagem ao Centro da Terra: a Parte 2 começou, numa noite autônoma
 - Pedido do humano: a Parte 2 inteira, da escaleta à narração das atividades, com uma equipe mínima em paralelo. Escaleta, equipe, decisões e diário: [caderno](cadernos/viagem-classico-parte-2.md).
-- **No rascunho**: capa, oito capítulos (14 a 21) com texto e gravuras em massinha, e as páginas dos laboratórios 4, 5 e 6. Os jogos entram conforme ficam prontos.
+- **No rascunho**: capa, oito capítulos (14 a 21) com texto e gravuras em massinha, e as páginas dos laboratórios 4, 5 e 6. O **laboratório 6**, "A voz que viaja", já abre pelo livro, com arte e 46 falas gravadas; os outros dois entram conforme ficam prontos.
 - `tools/salvar.sh` guarda o andamento de cada agente na branch; `npm run build:laboratorios -- <nome>` monta um laboratório só.
 - **Corrigido no laboratório 3**: duas falas regravadas em 2026-12-25 ("Bem na sua pedrinha!" e a da roda) não tinham entrado na versão do site.
-- Não conferido: nada da Parte 2 foi lido pelo humano. Gasto na API: US$ 0,00.
+- Não conferido: nada da Parte 2 foi lido pelo humano; tablet de verdade; as vozes, de ouvido. Gasto na API: US$ 2,26 até aqui.
 
 ## 2026-12-26 — Teto da API de dezembro aumentado
 - Decisão do humano: R$ 50 livres a contar de hoje, além do já gasto no mês. Registrado em `RETOMADA.md` §5. Gasto na API: US$ 0,00.
