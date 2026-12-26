@@ -40,7 +40,8 @@ function arrumarTela() { document.body.classList.toggle('alcas', !!folga()); cen
 function mao(gesto, ja = false) { maoAte = gesto ? { gesto, desde: performance.now() - (ja ? 1500 : 0) } : null; $('mao').style.opacity = 0; }
 function moverMao(t) { const p = maoAte && !toque && performance.now() - maoAte.desde > 1800 && maoAte.gesto(t); if (!p) { $('mao').style.opacity = 0; return; } $('mao').style.opacity = 1; $('mao').style.transform = `translate(${p[0] - 20}px, ${p[1] - 4}px)`; }
 const bate = (p) => (t) => [p().x, p().y + Math.abs(Math.sin(t * 3)) * 12];
-const vai = (a, b) => (t) => { const u = Math.min(1, (t * 0.4 % 1) / 0.75), e = u * u * (3 - 2 * u), i = a(), j = b(); return [i.x + (j.x - i.x) * e, i.y + (j.y - i.y) * e]; };
+/* A mão leva a ponta do cordão de volta, por dentro do túnel */
+const peloTunel = (t) => { const u = Math.min(1, (t * 0.36 % 1) / 0.8), p = emTunel(estado.ponta * (1 - u * u * (3 - 2 * u))); return [p.x, p.y]; };
 
 /* ---------- Onde ficam as coisas ---------- */
 const base = () => cena.h - folga() - (cena.o === 'p' ? 166 : 148);
@@ -156,7 +157,7 @@ async function dobra() {
 }
 /* A criança leva a ponta do cordão de volta até Axel */
 async function puxar(vivo) {
-    estado.puxa = true; estado.dobrou = false; mao(vai(pontaDoCordao, () => emTunel(0)), true); auto = () => { auto = null; toque = null; const de = estado.ponta; animar(1.8, u => { mover(de * (1 - u)); }, vivo); };
+    estado.puxa = true; estado.dobrou = false; mao(peloTunel, true); auto = () => { auto = null; toque = null; const de = estado.ponta; animar(1.8, u => { mover(de * (1 - u)); }, vivo); };
     if (!await ate(() => estado.dobrou, vivo)) return false; estado.puxa = false; auto = null; mao(null); toque = null; estado.ponta = 0; return true;
 }
 function mover(s) { const antes = Math.floor(estado.ponta); estado.ponta = Math.max(0, Math.min(estado.conta, s)); const agora = Math.floor(estado.ponta); if (agora !== antes) som('toc', 0.28, 1.35 - agora * 0.02); if (estado.ponta < 1.1) { estado.ponta = 0; estado.dobrou = true; } }
@@ -185,7 +186,7 @@ async function tocas() {
         const r = rodadas[k]; estado.tocas = r.tocas; estado.procura = r.certa; cena.bonecos.tio.ta = 0; pose('ouve'); if (!k) dizer('tocas'); if (!await chamar(vivo, r.certa, TEMPO * 0.8)) return; if (!k) dizer('ondeTio');
         for (let v = 0; ; v++) {
             const t = await escolher(vivo, r.certa, true); if (t === null) return; estado.ponta = estado.conta; if (t === r.certa) break;
-            estado.enganos++; cruas(); if (!await viajar(vivo, t, { limite: estado.conta + (t > r.certa ? 3 : 0) })) return; if (!await falas(vivo, t > r.certa ? 'tarde' : 'cedo')) return; if (v) mao(vai(pontaDoCordao, () => emTunel(0)));
+            estado.enganos++; cruas(); if (!await viajar(vivo, t, { limite: estado.conta + (t > r.certa ? 3 : 0) })) return; if (!await falas(vivo, t > r.certa ? 'tarde' : 'cedo')) return; if (v) mao(peloTunel);
         }
         estado.certos++; estado.palpite = r.certa; estado.tocas = null; const b = cena.bonecos.tio, p = emTunel(r.certa); b.ta = 1; b.pose = 1; b.pulo = 1; pose('alegre'); cena.luz('tio', { x: p.x, y: p.y, r: 140, alvo: 1.2, cor: COR.tio }); som('tlim', 0.5); const de = estado.ponta; animar(1, u => { estado.ponta = de * (1 - u); }, vivo);
         if (!await falas(vivo, k === 1 ? 'tioAchado' : 'tocaSim')) return; await espera(0.6); if (!vivo()) return; cena.luz('tio').alvo = 0; estado.palpite = null;

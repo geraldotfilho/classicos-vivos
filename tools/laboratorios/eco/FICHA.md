@@ -1,6 +1,6 @@
 # Ficha do laboratório 6: a voz que viaja
 
-**Onde parei**: jogo completo do começo ao fim, com os três degraus; `testar.mjs` e `partida.cjs` passam em pé e deitado com arte provisória (01h25 UTC). Primeiro lote de arte pedido à API; o esboço das pinturas está em `esboco/`. Próximo: arte definitiva, ajustar `lugares.js` a ela, `python3 tools/laboratorios/eco/montar.py`, polimento.
+**Onde parei**: jogo completo e testado; arte definitiva no lugar, menos `caverna-p` (a caverna em pé), pedida à API às 01h55 UTC. Quando chegar: `python3 tools/laboratorios/eco/montar.py`, acertar `CAVERNA.p` em `lugares.js`, montar e olhar capturas nos dois tamanhos.
 
 Lugar: entre os capítulos 19 e 20. Pergunta: "Por que a voz demora?" Rascunho de equipe; o humano ainda vai ler.
 

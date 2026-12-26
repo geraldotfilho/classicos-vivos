@@ -140,3 +140,6 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-26T00:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-6.mjs --ids caverna-d,tunel-d,axel-ouve,tio-ouve,hans",5,5,10744,5600,7376,0.1197
 2026-12-26T00:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p5-maos-v2,p7-sabado-v2,p11-saida-v2,p11-mar-v2",4,4,9051,5040,6065,0.1051
 2026-12-26T00:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p4-real-v2,p5-cantil-v3,p10-real-v2,p9-real-v2",4,4,10560,4480,12745,0.1229
+2026-12-26T00:59,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-2.mjs --ids p10-real-v3,p5-maos-v3",2,2,5340,2240,4017,0.0527
+2026-12-26T01:00,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-6.mjs --ids caverna-d-bocas,tunel-p,axel-grita,axel-alegre,tio-alegre",5,5,12811,5600,6500,0.1180
+2026-12-26T01:01,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-4.mjs --ids tio-espera,axel-sorri",2,2,3982,2240,3812,0.0509
