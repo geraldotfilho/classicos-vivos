@@ -39,10 +39,10 @@ async function veu(f) { $('veu').classList.add('sim'); await espera(0.4); f(); a
 const alcas = () => { try { return parent !== window && parent.document.body.classList.contains('barras-auto'); } catch { return false; } };
 const VISTAS = {
     rio: { p: { alvo: [0, -0.3, 0.05], dir: [0, 1.8, 1], largura: 4.95, altura: 4.2, cy: 0.375 }, d: { alvo: [0, -0.3, 0.05], dir: [0, 1.8, 1], largura: 8.2, altura: 3.75, cy: 0.47, rh: 0.74 } },
-    pedra: { p: { alvo: [0, -1.1, 0], dir: [0, 0.03, 1], largura: 7.1, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.03, 1], largura: 9, altura: 3.5, cy: 0.5, rh: 0.72 } },
-    corte: { p: { alvo: [0, -1.1, 0], dir: [0, 0.17, 1], largura: 6.3, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.17, 1], largura: 9, altura: 3.4, cy: 0.5, rh: 0.72 } },
-    dobra: { p: { alvo: [0, -0.7, 0], dir: [0, 0.05, 1], largura: 6, altura: 4, cy: 0.47 }, d: { alvo: [0, -0.8, 0], dir: [0, 0.05, 1], largura: 7, altura: 4.1, cy: 0.49, rh: 0.8 } },
-    tunel: { p: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 5.35, altura: 5.3, cy: 0.47 }, d: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 6, altura: 5, cy: 0.485, rh: 0.8 } }
+    pedra: { p: { alvo: [0, -1.1, 0], dir: [0, 0.03, 1], largura: 7.1, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.03, 1], largura: 8.6, altura: 3.4, cy: 0.5, rh: 0.72 } },
+    corte: { p: { alvo: [0, -1.1, 0], dir: [0, 0.17, 1], largura: 6.3, altura: 4, cy: 0.5 }, d: { alvo: [0, -1.15, 0], dir: [0, 0.17, 1], largura: 8.6, altura: 3.3, cy: 0.5, rh: 0.72 } },
+    dobra: { p: { alvo: [0, -0.7, 0], dir: [0, 0.05, 1], largura: 6, altura: 4, cy: 0.47 }, d: { alvo: [0, -0.8, 0], dir: [0, 0.05, 1], largura: 7.7, altura: 4.2, cy: 0.49, rh: 0.8 } },
+    tunel: { p: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 5.35, altura: 5.3, cy: 0.47 }, d: { alvo: [0, 0, 0], dir: [0, 0.02, 1], largura: 6, altura: 5, cy: 0.475, rh: 0.8 } }
 };
 function ver(nome, ja = false) { vista = nome; arrumarTela(ja); palco.respirar(); }
 const cam = new THREE.PerspectiveCamera(30, 1, 0.5, 90);   // onde a câmera vai parar: é por ela que as coisas se arrumam na tela
@@ -50,18 +50,18 @@ const raioDe = new THREE.Raycaster(), plano = new THREE.Plane();
 const tocar = (x, y, n, d, c = palco.camera) => { raioDe.setFromCamera(new THREE.Vector2(x / palco.w * 2 - 1, 1 - y / palco.h * 2), c); return raioDe.ray.intersectPlane(plano.set(n, d), V(0, 0, 0)); };
 const naTela = (v) => palco.naTela(v);
 function arrumarTela(ja) {
-    const folga = alcas() ? 40 : 0, v = VISTAS[vista][palco.emPe ? 'p' : 'd']; document.body.classList.toggle('alcas', !!folga); palco.enquadrar({ ...v, cy: v.cy + (palco.emPe ? 0 : folga / 6 / palco.h) }, ja === true);
+    const folga = alcas() ? 40 : 0, v = VISTAS[vista][palco.emPe ? 'p' : 'd']; document.body.classList.toggle('alcas', !!folga); palco.enquadrar({ ...v, rh: (v.rh ?? 1) * (1 - 1.7 * folga / palco.h), cy: v.cy + (palco.emPe ? 0 : folga / 8 / palco.h) }, ja === true);
     const d = palco.destino; cam.aspect = palco.w / palco.h; cam.position.copy(d.alvo).addScaledVector(d.dir, d.d); cam.lookAt(d.alvo); cam.setViewOffset(palco.w, palco.h, (0.5 - d.cx) * palco.w, (0.5 - d.cy) * palco.h, palco.w, palco.h); cam.updateMatrixWorld(true);
     // o fundo cobre a tela, esteja ela em pé ou deitada
     const W = palco.w, H = palco.h, z = -6.6, a = tocar(0, 0, V(0, 0, 1), -z, cam), b = tocar(W, H, V(0, 0, 1), -z, cam); if (a && b) { const l = Math.abs(b.x - a.x), h = Math.abs(a.y - b.y), k = Math.max(l, h * cena.aspecto) * 1.12; cena.fundo.scale.set(k, k / cena.aspecto, 1); cena.fundo.position.set((a.x + b.x) / 2, (a.y + b.y) / 2, z); }
     // meu tio e Hans: [centro x, pé y, altura], em pedaços da tela; z: a que distância do bloco eles sentam
-    const lugar = { rio: palco.emPe ? [[0.2, 0.215, 0.115], [0.86, 0.215, 0.125]] : null, tunel: palco.emPe ? [[0.24, 0.895, 0.15], [0.85, 0.895, 0.16]] : [[0.105, 0.86, 0.25], [0.905, 0.86, 0.3]], bloco: palco.emPe ? [[0.27, 0.88, 0.17], [0.83, 0.88, 0.19]] : [[0.1, 0.84, 0.27], [0.92, 0.84, 0.32]] }[vista === 'rio' || vista === 'tunel' ? vista : 'bloco'];
-    cena.gente.forEach((o, k) => { o.visible = !!lugar; if (!lugar) return; const [x, y, h] = lugar[k], py = y * H - folga, chao = vista === 'rio', p = chao ? tocar(x * W, py, V(0, 1, 0), 0, cam) : tocar(x * W, py, V(0, 0, 1), palco.emPe ? -3.1 : -0.6, cam), d = cam.position.distanceTo(p), alt = h * H * 2 * d * Math.tan(Math.PI / 12) / H; o.meta.copy(p); o.alt = alt; if (ja || !o.posto) { o.position.copy(p); o.scale.setScalar(alt); o.posto = true; } o.quaternion.copy(cam.quaternion); });
+    const lugar = { rio: palco.emPe ? [[0.2, 0.215, 0.115], [0.86, 0.215, 0.125]] : null, tunel: palco.emPe ? [[0.24, 0.895, 0.15], [0.85, 0.895, 0.16]] : [[0.12, 0.86, 0.25], [0.9, 0.86, 0.31]], bloco: palco.emPe ? [[0.27, 0.88, 0.17], [0.83, 0.88, 0.19]] : [[0.115, 0.85, 0.235], [0.925, 0.85, 0.31]] }[vista === 'rio' || vista === 'tunel' ? vista : 'bloco'];
+    cena.gente.forEach((o, k) => { o.lugar = !!lugar; if (!lugar) return; const [x, y, h] = lugar[k], py = y * H + (vista === 'rio' ? folga * 0.4 : -folga), chao = vista === 'rio', p = chao ? tocar(x * W, py, V(0, 1, 0), 0, cam) : tocar(x * W, py, V(0, 0, 1), palco.emPe ? -3.1 : -0.6, cam), d = cam.position.distanceTo(p), alt = h * H * 2 * d * Math.tan(Math.PI / 12) / H; o.meta.copy(p); o.alt = alt; if (ja || !o.posto) { o.position.copy(p); o.scale.setScalar(alt); o.posto = true; } o.quaternion.copy(cam.quaternion); });
     if (vista === 'rio') {
         const topo = 78 + folga, pe = H - 112 - folga, casa = (o, x, y, px, h, l) => { const p = tocar(x, y, V(0, 1, 0), -h, cam), p2 = tocar(x + 100, y, V(0, 1, 0), -h, cam), s = px / (100 / Math.abs(p2.x - p.x)) / l; o.casa = p; o.tam = s; if (!o.solto) { o.position.copy(p); o.scale.setScalar(s); } };
         if (palco.emPe) { const y1 = H * 0.675, y2 = H * 0.815, px = Math.min(168, W * 0.21); cena.cuias.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), y1, px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * (0.125 + k * 0.25), Math.min(y2, pe - 40), px, 0.34, c.l)); }
         else { const px = Math.min(150, (pe - topo) / 4.5, W * 0.12), y = (k) => topo + (pe - topo) * (k + 0.5) / 4 + 8; cena.cuias.forEach((c, k) => casa(c, W * 0.085 + (k % 2) * px * 0.75, y(k), px, 0, 1.04)); cena.coisas.forEach((c, k) => casa(c, W * 0.92 - (k % 2) * px * 0.75, y(k), px * 1.05, 0.34, c.l)); }
-        const p = tocar(W / 2, palco.emPe ? H * 0.128 + folga / 2 : 76 + folga, V(0, 1, 0), -1.2, cam); cena.modelo.position.copy(p); cena.modelo.quaternion.copy(cam.quaternion); cena.modelo.scale.setScalar(palco.emPe ? 0.44 : 0.34);
+        const p = tocar(W / 2, palco.emPe ? H * 0.128 + folga / 2 : 76 + folga, V(0, 1, 0), -1.2, cam); cena.modelo.position.copy(p); cena.modelo.quaternion.copy(cam.quaternion); cena.modelo.scale.setScalar(palco.emPe ? 0.44 : 0.38);
     }
 }
 function mao(gesto) { maoAte = gesto ? { gesto, desde: performance.now() } : null; $('mao').style.opacity = 0; }
@@ -343,7 +343,7 @@ function quadro(dt, t) {
         if (c.dobrado.malha.visible) { const f = estado.dobra; c.dobrado.u.uF.value = f; c.dobrado.u.uPulso.value = pulso; c.dobrado.u.uClarao.value = clarao; c.dobrado.malha.scale.x = 1 - 0.08 * f; for (const o of estado.dois || []) { o.position.set(o.lugar.x * (1 - 0.08 * f), naDobra(o.curva, o.lugar, f) - 1.7, 0.03); o.rotation.z = Math.atan(inclina(o.curva, o.lugar.x, f)); } }
         c.corte.u.uPulso.value = pulso; c.corte.u.uClarao.value = clarao; c.verso.u.uClarao.value = clarao;
     }
-    const [tio] = c.gente; for (const o of c.gente) if (o.visible) { const k = 1 - Math.exp(-dt * 5); o.position.lerp(o.meta, k); o.scale.setScalar(o.scale.x + (o.alt - o.scale.x) * k); }
+    const [tio] = c.gente; for (const o of c.gente) if (o.visible = o.lugar && !(c.rio.visible && c.modelo.visible)) { const k = 1 - Math.exp(-dt * 5); o.position.lerp(o.meta, k); o.scale.setScalar(o.scale.x + (o.alt - o.scale.x) * k); }
     // ele respira fundo, e fala com o corpo todo quando sonha alto
     const sonha = falante === 'tio' && Voz.falando; tio.figura.scale.set(1, 1 + Math.sin(t * 1.7) * 0.014 + (sonha ? Math.sin(t * 11) * 0.012 : 0), 1); tio.figura.rotation.z = sonha ? Math.sin(t * 4) * 0.02 : 0;
     c.zes.forEach((o, k) => { const u = (t * 0.28 + k / 3) % 1; o.position.set(c.boca[0] * tio.prop + u * 0.22 + Math.sin(u * 9) * 0.03, c.boca[1] + u * 0.5, 0.02); o.scale.setScalar(0.1 + u * 0.13); o.material.opacity = Math.sin(u * Math.PI); });

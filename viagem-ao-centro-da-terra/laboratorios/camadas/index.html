@@ -6,7 +6,7 @@
     <meta name="robots" content="noindex">
     <title>O bolo de pedra • Laboratório 5 • Viagem ao Centro da Terra</title>
     <link rel="stylesheet" href="../../../assets/css/fonts.css">
-    <link rel="stylesheet" href="./jogo-53af8bf7.css">
+    <link rel="stylesheet" href="./jogo-d2cfc162.css">
 </head>
 <body>
     <canvas id="tela" aria-label="O bolo de pedra: um jogo de despejar areias, cortar a pedra e descobrir o que chegou primeiro"></canvas>
@@ -37,7 +37,7 @@
     // Carregamento: baixa o jogo contando os bytes (o tamanho de cada arquivo é escrito pelo build). O que chega
     // fica no cache do navegador, e o jogo abre dali. De 0 a 85% é download; o resto, a montagem da cena (jogo.js chama `arrumando`).
     {
-        const ARQUIVOS = [["./jogo-b08cfb9c.js",653141],["./img/pedra.webp",24478],["./pintura/chao.webp",72582],["./pintura/areias.webp",90480],["./pintura/fundo.webp",40342],["./pintura/trio.webp",53104],["./pintura/tio-dorme.webp",42686],["./pintura/hans.webp",53204],["./pintura/concha.webp",18652],["./pintura/tatuzinho.webp",18254],["./pintura/peixe.webp",19138],["./pintura/folha.webp",20988]], JOGO = './jogo-b08cfb9c.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
+        const ARQUIVOS = [["./jogo-00cb0221.js",653763],["./img/pedra.webp",24478],["./pintura/chao.webp",72582],["./pintura/areias.webp",90480],["./pintura/fundo.webp",40342],["./pintura/trio.webp",53104],["./pintura/tio-dorme.webp",42686],["./pintura/hans.webp",53204],["./pintura/concha.webp",18652],["./pintura/tatuzinho.webp",18254],["./pintura/peixe.webp",19138],["./pintura/folha.webp",20988]], JOGO = './jogo-00cb0221.js', $ = (id) => document.getElementById(id), total = ARQUIVOS.reduce((s, a) => s + a[1], 0);
         let feito = 0, maior = 0;
         window.arrumando = (f) => {
             maior = Math.max(maior, Math.min(1, f)); const p = Math.round(maior * 100);

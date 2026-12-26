@@ -30,12 +30,12 @@ export class Corte {
     /* w × h: tamanho do plano, com o centro em (0, cy); lx: meia largura coberta pelas linhas de altura */
     constructor(tec, { w, h, cy = 0, lx = LX, rocha = 1, recorte = 0 }) {
         this.lx = lx; this.dados = new Uint16Array(NX * LINHAS); this.tex = new THREE.DataTexture(this.dados, NX, LINHAS, THREE.RedFormat, THREE.HalfFloatType); this.tex.magFilter = this.tex.minFilter = THREE.LinearFilter;
-        this.u = { uTec: { value: tec }, uLuz: { value: 1 }, uTopos: { value: this.tex }, uN: { value: 0 }, uMat: { value: new Float32Array(16) }, uViva: { value: new Float32Array(16).fill(1) }, uAcesa: { value: -1 }, uAcesa2: { value: -1 }, uPulso: { value: 0 }, uPedra: { value: 1 }, uRocha: { value: rocha }, uRecorte: { value: recorte }, uMeia: { value: new THREE.Vector4(w / 2, h / 2, cy, lx) }, uDobra: { value: new THREE.Vector4(0, 1, 0, 0) }, uF: { value: 0 }, uAlfa: { value: 1 }, uDe: { value: new THREE.Vector2() }, uClarao: { value: 0 }, uEspelho: { value: 1 } };
+        this.u = { uTec: { value: tec }, uLuz: { value: 1 }, uTopos: { value: this.tex }, uN: { value: 0 }, uMat: { value: new Float32Array(16) }, uViva: { value: new Float32Array(16).fill(1) }, uAcesa: { value: -1 }, uAcesa2: { value: -1 }, uPulso: { value: 0 }, uPedra: { value: 1 }, uRocha: { value: rocha }, uRecorte: { value: recorte }, uMeia: { value: new THREE.Vector4(w / 2, h / 2, cy, lx) }, uDobra: { value: new THREE.Vector4(0, 1, 0, 0) }, uF: { value: 0 }, uAlfa: { value: 1 }, uDe: { value: new THREE.Vector2() }, uClarao: { value: 0 }, uEspelho: { value: 1 }, uSo: { value: 0 } };
         this.malha = new THREE.Mesh(new THREE.PlaneGeometry(w, h).translate(0, cy, 0), new THREE.ShaderMaterial({
             uniforms: this.u, transparent: true, side: THREE.DoubleSide,
             vertexShader: 'varying vec2 vP; uniform vec2 uDe; uniform float uEspelho; void main() { vP = vec2(position.x * uEspelho, position.y) + uDe; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
             fragmentShader: `${COMUM}
-            uniform sampler2D uTopos; uniform int uN, uAcesa, uAcesa2; uniform float uMat[16], uViva[16]; uniform float uPulso, uPedra, uRocha, uRecorte, uF, uAlfa, uClarao; uniform vec4 uMeia, uDobra; uniform vec2 uDe; varying vec2 vP;
+            uniform sampler2D uTopos; uniform int uN, uAcesa, uAcesa2; uniform float uMat[16], uViva[16]; uniform float uSo, uPulso, uPedra, uRocha, uRecorte, uF, uAlfa, uClarao; uniform vec4 uMeia, uDobra; uniform vec2 uDe; varying vec2 vP;
             float topo(int l, float u) { return texture2D(uTopos, vec2(u, (float(l) + 0.5) / ${LINHAS}.0)).r; }
             void main() {
                 vec2 p = vP, q = vP - uDe; vec3 mancha = texture(uTec, vec3(p * 0.21 + 0.3, 6.0)).rgb; float n = mancha.g * 6.0 - 3.0;
@@ -45,20 +45,23 @@ export class Corte {
                 float ant = topo(0, u), t = ant, wob = n * 0.014; int cam = -1; if (!dentro || y <= ant) cam = -1; else { cam = -2; for (int l = 0; l < ${LINHAS - 1}; l++) { if (l >= uN) break; t = topo(l + 1, u); if (t - ant < 0.012) continue; if (y <= t + wob) { cam = l; break; } ant = t; } }
                 if (cam == -2) { if (y < -0.02 || uRocha < 0.5) discard; cam = -1; }
                 vec3 c; float brilho = 1.0;
-                if (cam < 0) { if (uRocha < 0.5) discard; c = tec(p * 0.3, 6.0) * 0.62; float d = dentro ? topo(0, u) - y : 1.0; brilho -= 0.45 * exp(-max(0.0, d) * 22.0); }
+                if (cam < 0) { if (uRocha < 0.5 || uSo > 0.5) discard; c = tec(p * 0.3, 6.0) * 0.62; float d = dentro ? topo(0, u) - y : 1.0; brilho -= 0.45 * exp(-max(0.0, d) * 22.0); }
                 else {
                     float m = 0.0, viva = 1.0; for (int l = 0; l < 16; l++) if (l == cam) { m = uMat[l]; viva = uViva[l]; }
                     c = tec(vec2(p.x, y) * 0.5 + float(cam) * vec2(0.37, 0.21), m); float da = t + wob - y, db = y - ant - wob;
                     // cada camada é um rolinho achatado: claro em cima, sombra na junta
                     brilho += 0.16 * exp(-da * 26.0) - 0.42 * exp(-max(0.0, db) * 34.0) - 0.30 * exp(-da * 95.0); brilho *= mix(1.05, 0.94, uPedra);
                     float g = dot(c, vec3(0.33)); c = mix(vec3(g * 0.55 + 0.06) * vec3(1.0, 0.94, 0.88), c, viva);
-                    if (cam == uAcesa || cam == uAcesa2) { float b = 0.5 + 0.5 * uPulso; c += vec3(1.0, 0.72, 0.28) * (0.10 + 0.16 * b); brilho += 0.12 * b + 0.8 * exp(-min(da, db) * 40.0) * b; }
+                    if (cam == uAcesa || cam == uAcesa2) { float b = 0.5 + 0.5 * uPulso; c += vec3(1.0, 0.72, 0.28) * (0.05 + 0.13 * b); brilho += 0.12 * b + 0.8 * exp(-min(da, db) * 40.0) * b; }
                 }
                 brilho -= 0.35 * exp(-min(bx, by) * 16.0); brilho *= 1.06 - 0.05 * q.x + uClarao * 0.7;
                 gl_FragColor = vec4(c * brilho * uLuz, uAlfa);${FIM}`
         }));
     }
-    por(linhas, mats) {
+    por(linhas0, mats) {
+        let linhas = linhas0;
+        // onde a camada acaba no barranco, o topo dela segue reto até a pedra, em vez de subir como uma película
+        linhas = linhas.map(l => Float32Array.from(l)); for (let l = 1; l < linhas.length; l++) for (let i = 0; i < NX; i++) { const t = (k) => linhas0[l][k] - linhas0[l - 1][k]; if (t(i) >= 0.012) continue; const k = i > 0 && t(i - 1) >= 0.012 ? i - 1 : i < NX - 1 && t(i + 1) >= 0.012 ? i + 1 : -1; if (k >= 0) linhas[l][i] = linhas0[l][k]; }
         for (let l = 0; l < LINHAS; l++) { const a = linhas[Math.min(l, linhas.length - 1)]; for (let i = 0; i < NX; i++) this.dados[l * NX + i] = THREE.DataUtils.toHalfFloat(a[i]); }
         this.tex.needsUpdate = true; this.u.uN.value = mats.length; mats.forEach((m, i) => { this.u.uMat.value[i] = indice(m); });
     }
@@ -75,7 +78,7 @@ const terreno = (tec, extra = {}) => new THREE.ShaderMaterial({
     void main() {
         if (vTem < 0.5) discard; vec3 n = normalize(vN), an = abs(n); vec2 uv = (an.y > 0.55 ? vP.xz : an.z > an.x ? vP.xy : vP.zy) * 0.42; vec3 c = mix(tec(uv, uA), tec(uv, uB), smoothstep(0.15, 0.85, vC)); if (uA > 5.5) c *= 0.8;
         float luz = 0.5 + 0.62 * max(0.0, dot(n, normalize(vec3(-0.5, 0.9, 0.35)))), fundo = max(0.0, uNivel - vP.y);
-        if (fundo > 0.0) { vec2 w = vP.xz * 3.1 + vec2(uT * 0.32, -uT * 0.22); float k = abs(sin(w.x + sin(w.y * 1.3 + uT * 0.6)) + sin(w.y + sin(w.x * 1.1 - uT * 0.5))); luz += (0.13 * exp(-k * 5.0) - 0.02) * (1.0 - uPedra) * exp(-fundo * 0.4); c = mix(c * exp(-fundo * vec3(0.42, 0.13, 0.11)), vec3(0.02, 0.10, 0.12), 1.0 - exp(-fundo * 0.24)); }
+        if (fundo > 0.0) { vec2 w = vP.xz * 3.1 + vec2(uT * 0.32, -uT * 0.22); float k = abs(sin(w.x + sin(w.y * 1.3 + uT * 0.6)) + sin(w.y + sin(w.x * 1.1 - uT * 0.5))); luz += (0.13 * exp(-k * 5.0) - 0.02) * (1.0 - uPedra) * exp(-fundo * 0.4); c = mix(c * exp(-fundo * vec3(0.30, 0.09, 0.08)), vec3(0.02, 0.11, 0.13), 1.0 - exp(-fundo * 0.17)); }
         luz *= 1.12 / (1.0 + dot(vP.xz, vP.xz) * uLonge) ;
         gl_FragColor = vec4(c * luz * uLuz * uTom * vec3(1.05, 1.0, 0.93), 1.0);${FIM}`
 });
@@ -117,7 +120,7 @@ export function criarCena(tx, tec) {
         fragmentShader: `uniform float uT, uAlfa; uniform vec4 uAneis[6]; varying vec2 vP; void main() {
             vec2 n = vec2(sin(vP.x * 5.0 + uT * 1.1 + sin(vP.y * 3.0)), sin(vP.y * 6.0 - uT * 0.9 + sin(vP.x * 2.3))) * 0.05;
             for (int i = 0; i < 6; i++) { float id = uT - uAneis[i].z; if (id < 0.0 || id > 1.8) continue; vec2 d = vP - uAneis[i].xy; float r = length(d), o = r - id * 0.95; n += d / max(r, 0.05) * sin(o * 26.0) * exp(-o * o * 60.0) * (1.0 - id / 1.8) * uAneis[i].w; }
-            float b = smoothstep(0.06, 0.34, n.x * 0.7 - n.y * 0.7 + 0.04); gl_FragColor = vec4(mix(vec3(0.10, 0.34, 0.38), vec3(0.85, 0.95, 0.92), b), (0.17 + 0.42 * b) * uAlfa);${FIM}` })); agua.position.y = -0.12; agua.renderOrder = 5; rio.add(agua);
+            float b = smoothstep(0.06, 0.34, n.x * 0.7 - n.y * 0.7 + 0.04); gl_FragColor = vec4(mix(vec3(0.03, 0.36, 0.44), vec3(0.85, 0.95, 0.92), b), (0.24 + 0.36 * b) * uAlfa);${FIM}` })); agua.position.y = -0.12; agua.renderOrder = 5; rio.add(agua);
 
     const cuias = ['amarela', 'vermelha', 'lama', 'branca'].map((mat, k) => {
         const o = new THREE.Group(), corpo = new Escultura(700 + k * 9).por(F.torno([[0.02, 0], [0.24, 0.01], [0.42, 0.14], [0.5, 0.34], [0.52, 0.42], [0.47, 0.44], [0.43, 0.36], [0.02, 0.3]], 26), ['#8a5a34', '#7d5230', '#946340', '#855631'][k], { amassa: 0.025 }).malha(massa({ side: THREE.DoubleSide }), false);
@@ -161,7 +164,7 @@ export function criarCena(tx, tec) {
     const final = ACHADOS[2].y - ACHADOS[0].y; inteira.u.uDe.value.y = ACHADOS[0].y + final / 2; inteira.malha.position.y = final / 2;
     const dobradas = Object.keys(COISAS).map(t => { const o = coisa(tx[t], t); o.u.uPedra.value = 0.7; o.visible = false; bloco.add(o); return o; }); dobrado.malha.position.set(0, -1.7, 0);
     // a fatia pronta, para fazer um bolo igual
-    const modelo = new THREE.Group(); modelo.corte = new Corte(tec, { w: 4.9, h: 2.25, cy: -0.125 + 0 }); modelo.corte.u.uDe.value.y = -1; modelo.corte.u.uRecorte.value = 1; modelo.add(modelo.corte.malha); modelo.coisas = []; modelo.visible = false; g.add(modelo);
+    const modelo = new THREE.Group(); modelo.corte = new Corte(tec, { w: 4.9, h: 2.25, cy: -0.125 + 0 }); modelo.corte.u.uDe.value.y = -1; modelo.corte.u.uSo.value = 1; const folha = new Escultura(880).por(F.caixa(5, 2.5, 0.06, 0.03), '#f6ead0', { p: [0, -0.02, -0.08], amassa: 0.04 }).malha(new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }), false), beira = new Escultura(881).por(F.caixa(5.25, 2.75, 0.06, 0.03), '#9a6a3a', { p: [0, -0.02, -0.16], amassa: 0.05 }).malha(new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false }), false); modelo.add(beira, folha, modelo.corte.malha); modelo.coisas = []; modelo.visible = false; g.add(modelo);
     return Object.assign(T, { g, rio, bloco, tunel, areia, matAreia, matPedra, agua, uAgua, cuias, coisas, graos, fundo, nas, corte, verso, eixo, fio, migalhas, sorte, pedacos, inteira, dobrado, pontos, halo, pintado, tx, chaoB, lados, dobradas, modelo, indice, gente, zes });
 }
 /* Atualiza a areia: altura, inclinação e o quanto a camada nova já cobre a antiga */
