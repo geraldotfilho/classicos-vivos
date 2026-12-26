@@ -101,7 +101,7 @@ const naAgua = (p) => p && Math.abs(p.x) < LX + 0.45 && Math.abs(p.z) < LZ + 0.5
 const maximoX = (v, m) => Math.max(-m, Math.min(m, v));
 /* A cuia enche de novo quando outra coisa chega: a mesma areia seguida ainda é a mesma camada */
 function pegarCuia(o) { const u = bolo.eventos[bolo.eventos.length - 1]; if (!(o.d && o.d.camada && u && u.que === 'camada' && bolo.camadas[u.i] === o.d.camada)) { if (!o.d || o.d.camada || o.d.resta <= 0) o.d = { mat: o.mat, x: 0, z: 0, resta: GRAOS, camada: null, conta: 0 }; } o.solto = true; som('toc', 0.35); mao(null); }
-const encheu = () => bolo.topo(0) > -0.34 || bolo.camadas.length >= 10;
+const encheu = () => bolo.camadas.reduce((s, c) => s + bolo.media(c), 0) > 1.63 || bolo.camadas.length >= 10;
 function moverCuias(dt) {
     let correndo = false;
     for (const o of cena.cuias) {
@@ -164,7 +164,7 @@ const centro = () => V(0, 0, 0.1), casaDe = (o) => () => o.casa;
 const chama = (o) => { mao(vaiAte(casaDe(o), centro)); maoAte.o = o; };
 /* Quem ajuda escolhe uma areia diferente da última; de vez em quando, uma coisa */
 function proximo(receita = null) {
-    if (ocupado() || !estado.pega) return; const u = bolo.eventos[bolo.eventos.length - 1], ultima = u && u.que === 'camada' ? bolo.camadas[u.i].mat : null; let o;
+    if (ocupado() || !estado.pega) return; const c = bolo.camadas[bolo.camadas.length - 1], ultima = c ? c.mat : null; let o;
     if (receita) { const n = receita[bolo.receita.length]; o = cena.cuias.find(c => c.mat === n) || cena.coisas.find(c => c.tipo === n); if (!o) return; }
     else o = ultima && bolo.coisas.length < bolo.camadas.length && cena.coisas.find(c => !c.usada) || um(cena.cuias.filter(c => c.mat !== ultima)); sozinha(o);
 }
@@ -275,11 +275,11 @@ async function secreto() {
     const vivo = novaCena(); await veu(() => { montarRio(); estado.fase = 'secreto'; estado.pega = true; }); if (!vivo()) return; dizer('secreto'); let disse = false; auto = () => bolo.grossas < 4 && !encheu() ? proximo() : apertao(); estado.apertou = 0;
     if (!await ate(() => { if (bolo.grossas >= 2) estado.aperta = 1; if ((bolo.grossas >= 4 || encheu()) && !disse && !ocupado() && !Voz.falando) { disse = true; dizer('pronto'); mao(aperta(centro)); } return estado.apertou > 0; }, vivo)) return;
     estado.pega = false; estado.aperta = 0; auto = null; mao(null); $('passar').hidden = false; dizer('passe'); let pegou = false; $('peguei').onclick = () => { pegou = true; }; montarBloco(); $('passar').hidden = false; estado.fase = 'passar'; if (!await ate(() => pegou, vivo)) return; $('passar').hidden = true; estado.fase = 'ordem-corte'; if (!await cortar(vivo, 'corta')) return;
-    const l = camadas(), viva = cena.corte.u.uViva.value; estado.fase = 'ordem'; estado.modo = 'tocar'; estado.faltam = [...l]; viva.fill(0); clarao = 0.4; dizer('ordem'); auto = () => { estado.escolha = estado.faltam[0]; }; mao(null);
+    const l = camadas(), viva = cena.corte.u.uViva.value; estado.fase = 'ordem'; estado.modo = 'tocar'; estado.faltam = [...l]; estado.escolha = null; viva.fill(0); clarao = 0.4; dizer('ordem'); auto = () => { estado.escolha = estado.faltam[0]; }; mao(null);
     while (estado.faltam.length) {
-        estado.escolha = null; if (!await ate(() => estado.escolha !== null, vivo)) return; const e = estado.escolha, certo = estado.faltam[0];
+        if (!await ate(() => estado.escolha !== null, vivo)) return; const e = estado.escolha, certo = estado.faltam[0]; estado.escolha = null;   // um toque rápido, durante a animação, fica guardado
         if (!estado.faltam.includes(e)) continue; if (e === certo) { estado.faltam.shift(); som('toc', 0.6); clarao = 0.25; const v = e; await animar(0.35, u => { viva[v] = u; }, vivo); if (!vivo()) return; continue; }
-        estado.enganos++; cena.corte.u.uAcesa.value = estado.faltam[Math.max(0, estado.faltam.indexOf(e) - 1)]; dizer('embaixo'); await espera(1.4); if (!vivo()) return; cena.corte.u.uAcesa.value = -1;
+        estado.enganos++; cena.corte.u.uAcesa.value = estado.faltam[Math.max(0, estado.faltam.indexOf(e) - 1)]; dizer('embaixo'); const t0 = relogio; if (!await ate(() => estado.escolha !== null || relogio - t0 > (RAPIDO ? 0.1 : 1.6), vivo)) return; cena.corte.u.uAcesa.value = -1;
     }
     estado.modo = null; auto = null; await levarTempo(0, 1, vivo); if (!vivo()) return; await levarTempo(bolo.fim, 0.45 * bolo.fim, vivo); if (!vivo()) return; som('tlim', 0.5); clarao = 0.7; if (await falas(vivo, 'ordemFim')) fim(false);
 }
@@ -328,7 +328,7 @@ const ritmo = [];
 function quadro(dt, t) {
     relogio = t; const c = cena, pulso = Math.sin(t * 5); clarao = Math.max(0, clarao - dt * 1.3);
     if (c.rio.visible) {
-        const corre = moverCuias(dt); rumor(dt, corre || graos.length > 20); moverCoisas(dt); moverGraos(dt); alisa = corre ? 0 : Math.min(1, alisa + dt * 1.4); if (graos.length || alisa < 1 || bolo.mexeu) bolo.assentar(graos.length > 6 ? 0.1 : alisa, graos.length > 6 ? 2 : 1);
+        const corre = moverCuias(dt); rumor(dt, corre || graos.length > 20); moverCoisas(dt); moverGraos(dt); alisa = corre ? 0 : Math.min(1, alisa + dt * 1.4); if (graos.length || alisa < 1 || bolo.mexeu) bolo.assentar(graos.length > 6 ? 0.1 : alisa, graos.length > 6 ? Math.max(2, Math.min(10, Math.ceil(dt * 160))) : 1);
         if (bolo.mexeu) { bolo.mexeu = 0; const l = bolo.camadas, u = l[l.length - 1]; if (u) { c.matAreia.uniforms.uB.value = c.indice(u.mat); c.matAreia.uniforms.uA.value = l.length > 1 ? c.indice(l[l.length - 2].mat) : 6; } porAreia(c, bolo.alt, u ? u.t : null); for (const o of c.coisas) if (o.dono && o.queda && o.queda.fim) { const y = bolo.alturaDe(o.dono), s = bolo.topo(o.dono.x) - y; o.position.y = y + 0.06; o.visible = s < 0.24; } }
         const nv = -0.12 - seca * 1.9; c.agua.position.y = nv; c.uAgua.uAlfa.value = 1 - seca; for (const m of [c.matAreia, c.matPedra]) { m.uniforms.uNivel.value = nv; m.uniforms.uPedra.value = seca; m.uniforms.uT.value = t; } c.uAgua.uT.value = t;
     } else {

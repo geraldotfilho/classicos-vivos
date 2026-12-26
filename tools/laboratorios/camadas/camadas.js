@@ -1,6 +1,6 @@
 // O bolo de camadas, sem tela: grãos que caem, espalham e ficam por cima do que já estava; o tempo que volta; a dobra; a parede do túnel.
 // Testado no Node (testar.mjs). O buraco: x de -LX a LX, z de -LZ (fundo) a LZ (frente), y de -FUNDO a 0. O corte passa em z = 0.
-export const NX = 57, NZ = 29, LX = 2.15, LZ = 1.25, FUNDO = 1.95, CHEIO = -0.2, MAXIMO = 11;
+export const NX = 57, NZ = 29, LX = 2.15, LZ = 1.25, FUNDO = 1.95, MAXIMO = 11;
 const passoX = 2 * LX / (NX - 1), passoZ = 2 * LZ / (NZ - 1);
 export const xDe = (i) => -LX + i * passoX, zDe = (j) => -LZ + j * passoZ;
 /* repouso: a inclinação que cada um aguenta antes de escorregar; afunda: velocidade na água (a lama é mais fina, e desce mais devagar) */
@@ -37,14 +37,13 @@ export class Bolo {
         const c = this.camadas[this.camadas.length - 1]; if (!c) return 0; const rep = MATERIAIS[c.mat].repouso * (1 - calma) + 0.015, a = this.alt, t = c.t; let maior = 0;
         const troca = (p, q, lim) => { let d = a[p] - a[q]; if (d < 0) { const s = p; p = q; q = s; d = -d; } if (d <= lim) return; const v = Math.min(t[p], (d - lim) * 0.24); if (v <= 0) return; t[p] -= v; t[q] += v; a[p] -= v; a[q] += v; if (v > maior) maior = v; };
         // calma: a onda leva a areia de longe para longe, por isso os passos largos; sem calma, só o vizinho
-        for (let n = 0; n < voltas; n++) for (const p of calma > 0.5 ? [9, 4, 2, 1] : [1]) for (let j = 1; j < NZ - 1; j++) for (let i = 1; i < NX - 1; i++) { const k = j * NX + i; if (i + p < NX - 1) troca(k, k + p, rep * passoX * p); if (j + p < NZ - 1) troca(k, k + p * NX, rep * passoZ * p); }
+        for (let n = 0; n < voltas; n++) for (const p of calma > 0.5 ? [9, 4, 2, 1] : [3, 1]) for (let j = 1; j < NZ - 1; j++) for (let i = 1; i < NX - 1; i++) { const k = j * NX + i; if (i + p < NX - 1) troca(k, k + p, rep * passoX * p); if (j + p < NZ - 1) troca(k, k + p * NX, rep * passoZ * p); }
         if (maior > 1e-5) this.mexeu = 1; return maior;
     }
     /* Altura do que está lá agora em (x, z) */
     topo(x, z = 0) { const i = Math.min(NX - 1, Math.max(0, Math.round((x + LX) / passoX))), j = Math.min(NZ - 1, Math.max(0, Math.round((z + LZ) / passoZ))); return this.alt[j * NX + i]; }
     media(c) { return c.volume / AREA; }
     get grossas() { return this.camadas.filter(c => this.media(c) > 0.12).length; }
-    get cheio() { return this.topo(0) > CHEIO - 0.12 || this.camadas.length >= MAXIMO; }
     /* Uma casca, um ossinho ou uma folha: pousa por cima de tudo o que já caiu. O lugar é o do corte (z = 0); se já houver outra ali, vai para o lado */
     livre(tipo, x) {
         const lim = 1.42, l = COISAS[tipo].l, livre = (v) => this.coisas.every(c => Math.abs(c.x - v) > (l + COISAS[c.tipo].l) / 2 + 0.03 || Math.abs(this.topo(v) - this.alturaDe(c)) > 0.5); x = Math.max(-lim, Math.min(lim, x));

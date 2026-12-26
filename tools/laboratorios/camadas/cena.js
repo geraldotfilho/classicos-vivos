@@ -52,7 +52,7 @@ export class Corte {
                     // cada camada é um rolinho achatado: claro em cima, sombra na junta
                     brilho += 0.16 * exp(-da * 26.0) - 0.42 * exp(-max(0.0, db) * 34.0) - 0.30 * exp(-da * 95.0); brilho *= mix(1.05, 0.94, uPedra);
                     float g = dot(c, vec3(0.33)); c = mix(vec3(g * 0.55 + 0.06) * vec3(1.0, 0.94, 0.88), c, viva);
-                    if (cam == uAcesa || cam == uAcesa2) { float b = 0.5 + 0.5 * uPulso; c += vec3(1.0, 0.72, 0.28) * (0.05 + 0.13 * b); brilho += 0.12 * b + 0.8 * exp(-min(da, db) * 40.0) * b; }
+                    if (cam == uAcesa || cam == uAcesa2) { float b = 0.55 + 0.45 * uPulso; brilho += 0.10 + 0.24 * b; c = mix(c, vec3(1.0, 0.66, 0.16), clamp(exp(-max(0.0, min(da, db) - 0.012) * 42.0) * (0.45 + 0.5 * b), 0.0, 1.0)) + vec3(0.03, 0.022, 0.01) * b; }
                 }
                 brilho -= 0.35 * exp(-min(bx, by) * 16.0); brilho *= 1.06 - 0.05 * q.x + uClarao * 0.7;
                 gl_FragColor = vec4(c * brilho * uLuz, uAlfa);${FIM}`
