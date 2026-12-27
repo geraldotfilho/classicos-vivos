@@ -737,7 +737,7 @@ function montarLivro() {
                 <h2 id="enc-titulo" class="font-display font-bold text-2xl sm:text-3xl text-teal-950 leading-tight"></h2>
             </div>
             <figure id="enc-foto-wrap" class="enc-foto-wrap hidden">
-                <img id="enc-foto" class="enc-foto" alt="" loading="lazy" />
+                <img id="enc-foto" class="enc-foto" alt="" decoding="async" />
                 <figcaption id="enc-credito" class="enc-credito"></figcaption>
             </figure>
             <p id="enc-texto" class="enc-texto"></p>
@@ -1552,13 +1552,41 @@ function closeEnciclopediaCard() {
     calarTudo();
 }
 
+const encAquecidos = new Set();
+function aquecerEnciclopedia(i) {
+    if (!temEnciclopedia() || !LIVRO.paginas[i]) return;
+    const sec = document.getElementById(`page-${i}`);
+    if (!sec) return;
+    const baseAudio = LIVRO.enciclopediaAudio || window.ENCICLOPEDIA_AUDIO || '';
+    const fotos = [];
+    sec.querySelectorAll('.literacy-word[data-slug]').forEach(el => {
+        const v = verbeteEnciclopedia(el.dataset.slug, el.dataset.palavra);
+        if (!v) return;
+        if (v.foto) fotos.push(v.foto);
+        const audio = v.audio || (baseAudio && v._slug ? `${baseAudio}${v._slug}.mp3` : '');
+        if (audio && idioma === 'pt' && !encAquecidos.has(audio)) {
+            encAquecidos.add(audio);
+            fetch(audio).catch(() => encAquecidos.delete(audio));
+        }
+    });
+    if (fotos.length) warmImages(fotos);
+}
+
 function lerEnciclopedia(comPop = true) {
     if (!encTextoAtual && !encAudioAtual) return;
     if (comPop) playSound('wordPop');
     calarTudo();
-    const aparelho = () => encTextoAtual ? falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {}) : Promise.resolve();
+    const modal = document.getElementById('enciclopedia-modal');
+    const aparelho = () => {
+        if (!modal || !modal.classList.contains('is-open')) return Promise.resolve();
+        return encTextoAtual ? falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {}) : Promise.resolve();
+    };
     if (encAudioAtual && idioma === 'pt') {
-        tocarGravacao(encAudioAtual).catch(aparelho);
+        tocarGravacao(encAudioAtual).catch(err => {
+            if (err && err.name === 'AbortError') return;
+            if (!modal || !modal.classList.contains('is-open')) return;
+            return aparelho();
+        });
     } else {
         aparelho();
     }
@@ -4667,8 +4695,12 @@ function goToPage(index, options = {}) {
 
     // Aquece o cache com todas as ilustrações desta página e da próxima (e as falas gravadas das atividades)
     aquecerFalas(currentPage);
+    aquecerEnciclopedia(currentPage);
     warmImages(allSceneSrcs(currentPage));
-    if (currentPage + 1 < totalPages) warmImages(allSceneSrcs(currentPage + 1));
+    if (currentPage + 1 < totalPages) {
+        warmImages(allSceneSrcs(currentPage + 1));
+        aquecerEnciclopedia(currentPage + 1);
+    }
     if (window.CVColaboracao && window.CVColaboracao.aoIrParaPagina) {
         window.CVColaboracao.aoIrParaPagina(currentPage);
     }

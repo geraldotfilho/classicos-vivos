@@ -36,7 +36,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 
 
 ## 3. O que espera o humano 🛑
 
-- **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (já na estante principal; a Parte 3 em rascunho também já traz a Mini Enciclopédia narrada), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes com fotos reais e os laboratórios no tablet com o filho.
+- **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (toque em 🔄 *"Buscar a versão mais nova"* na estante do tablet para pegar a versão atualizada com fotos leves 640×400 e pré-carregamento), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
 - **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra. As onze decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Ouvir** as páginas regravadas em 2026-12-23 de *Robin Hood*: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.

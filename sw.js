@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-1e4028ca8732';
+const CACHE = 'classicos-vivos-43fe6e6941e7';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -109,11 +109,11 @@ const FILES = [
     ],
     [
         "./assets/js/livro.js",
-        "edbcf81b"
+        "e979438c"
     ],
     [
         "./assets/js/offline-manager.js",
-        "e3425590"
+        "bd17189c"
     ],
     [
         "./assets/js/texto.js",
@@ -2321,139 +2321,139 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",
-        "5bbf3128"
+        "94b30db1"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
-        "bcfef275"
+        "d97ee4a5"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
-        "8e2e5771"
+        "a45db79a"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
-        "e790c075"
+        "d258766c"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/carvao.webp",
-        "ce10eeae"
+        "81f8e731"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/caverna.webp",
-        "fcc3b5f2"
+        "784f2cec"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/codigo.webp",
-        "72cd8bca"
+        "3b63a234"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/cogumelo.webp",
-        "e3b66ee8"
+        "acd7d351"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/concha.webp",
-        "953686af"
+        "18e4dc41"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/cratera.webp",
-        "0cf0f4a3"
+        "ae4b534e"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/ferrugem.webp",
-        "979ac688"
+        "e6e0501b"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/fossil.webp",
-        "c06a6503"
+        "a2ae5fae"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/geiser.webp",
-        "25d762ec"
+        "eadad6be"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/geologo.webp",
-        "6f16fa6c"
+        "ee9f1021"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/ictiossauro.webp",
-        "4a15920a"
+        "b44790a1"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/ima.webp",
-        "15b22bee"
+        "402b2bdd"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/inge-lehmann.webp",
-        "c7bf5f18"
+        "aa7a8413"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/islandia.webp",
-        "ef499409"
+        "15e15d43"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/lava.webp",
-        "dde3627f"
+        "0a10a54f"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/lupa.webp",
-        "f8cab80e"
+        "fe19ce64"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/mastodonte.webp",
-        "98248b96"
+        "b0be564a"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/mina.webp",
-        "efebc321"
+        "27aec54a"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/oceano.webp",
-        "a39b7523"
+        "223fe666"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/plesiossauro.webp",
-        "372db75b"
+        "f6017e21"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/polo-norte.webp",
-        "e8043f10"
+        "39213ac5"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/quilometro.webp",
-        "ee3cfbb5"
+        "71adcdb8"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/raio.webp",
-        "c8c22bd6"
+        "a968c370"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/sneffels.webp",
-        "bfe8dd13"
+        "dd987717"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/sombra.webp",
-        "b20f42c1"
+        "278675f3"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/stromboli.webp",
-        "8a836ddc"
+        "95913cc5"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/termometro.webp",
-        "ead769fa"
+        "254d8caf"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/terremoto.webp",
-        "70439ac1"
+        "3ea19d83"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/trovao.webp",
-        "f527a4eb"
+        "fb034d07"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/vulcao.webp",
-        "d99743c1"
+        "910a9a6c"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-1/camadas/p16-braco.webp",
@@ -3123,8 +3123,8 @@ self.addEventListener('fetch', (event) => {
     const req = event.request;
     if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
 
-    // Páginas HTML e a lista de narrações gravadas (vozes.js): rede primeiro (máx. 2,5 s se já houver cache)
-    const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/audio\/vozes\.js$/.test(new URL(req.url).pathname);
+    // Páginas HTML, lista de narrações (vozes.js) e Mini Enciclopédia (enciclopedia.js): rede primeiro (máx. 2,5 s se já houver cache)
+    const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/(?:audio\/vozes|enciclopedia)\.js$/.test(new URL(req.url).pathname);
     if (isPage) {
         // Endereços por idioma (parte-1.en.html): não são baixados para o tablet, para não pesar o dobro. Sem internet,
         // vale a página em português guardada, que é o mesmo livro: o motor lê o idioma do endereço (AGENTS.md §2.11).

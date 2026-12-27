@@ -170,8 +170,8 @@ self.addEventListener('fetch', (event) => {
     const req = event.request;
     if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
 
-    // Páginas HTML e a lista de narrações gravadas (vozes.js): rede primeiro (máx. 2,5 s se já houver cache)
-    const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/audio\/vozes\.js$/.test(new URL(req.url).pathname);
+    // Páginas HTML, lista de narrações (vozes.js) e Mini Enciclopédia (enciclopedia.js): rede primeiro (máx. 2,5 s se já houver cache)
+    const isPage = req.mode === 'navigate' || req.destination === 'document' || /\/(?:audio\/vozes|enciclopedia)\.js$/.test(new URL(req.url).pathname);
     if (isPage) {
         // Endereços por idioma (parte-1.en.html): não são baixados para o tablet, para não pesar o dobro. Sem internet,
         // vale a página em português guardada, que é o mesmo livro: o motor lê o idioma do endereço (AGENTS.md §2.11).
