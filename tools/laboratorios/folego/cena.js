@@ -44,12 +44,13 @@ export class Cena {
         this.dedos = this.dedos.filter(d => { const k = Math.exp(-dt * 2.6); d[2] *= k; d[3] *= k; return Math.hypot(d[2], d[3]) > 0.6; }); for (const d of this.dedos) D.set([d[0], d[1] - cam, d[2], d[3]], nd++ * 4);
         const sup = v.alt + v.boia - cam, m = { uU: U, uAnc: o.anc, uCam: cam, uSup: sup, uL: v.L, uT: t % 1000, uCortina: o.cortina, uPulso: o.pulso, uLuz: o.luz, uCalor: o.calor, uG: [...g, 0], n, B, A, nc, C, nd, D, nv, V };
         tela.mundo(m);
+        if ((this.fervura = (this.fervura || 0) - dt) < 0) { this.fervura = 0.5 + Math.random() * 0.6; const l = v.L * 0.9; this.vapores.push({ x: (Math.random() * 2 - 1) * l, y: -6, vx: 0, vy: 46, r: 20 + Math.random() * 12, t: 0, T: 2.2, g: Math.random() * 6, vg: 0.4, fraco: 0.42 }); }   // a água ferve sempre um pouco
         this.vapor(dt, o, sup, false); this.jangada(v, o, sup + g[1] * 0.8, dt, t); tela.mundo(m, true); this.vapor(0, o, sup, true);
     }
-    vapor(dt, { anc, U }, sup, frente) { const X = this.tela.w / 2; this.vapores = this.vapores.filter(p => (p.t += dt) < p.T); this.vapores.forEach((p, i) => { p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 1 - dt * 1.6; p.vy *= 1 - dt * 1.1; p.g += p.vg * dt; if ((i % 2 === 0) !== frente) return; const u = p.t / p.T, r = p.r * (0.6 + u * 1.5) * U; this.tela.figura('vapor', X + p.x * U, anc - (sup + p.y) * U, r * 2, r * 2 * this.prop('vapor'), { rot: p.g, alfa: Math.min(1, u * 8) * (1 - u) ** 0.8 * 0.95, cor: [1, 0.93, 0.88] }); }); }
+    vapor(dt, { anc, U }, sup, frente) { const X = this.tela.w / 2; this.vapores = this.vapores.filter(p => (p.t += dt) < p.T); this.vapores.forEach((p, i) => { p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 1 - dt * 1.6; p.vy *= 1 - dt * 1.1; p.g += p.vg * dt; if ((i % 2 === 0 && Math.abs(p.x) > 215 - p.y * 0.2) !== frente) return; const u = p.t / p.T, r = p.r * (0.6 + u * 1.5) * U; this.tela.figura('vapor', X + p.x * U, anc - (sup + p.y) * U, r * 2, r * 2 * this.prop('vapor'), { rot: p.g, alfa: Math.min(1, u * 8) * (1 - u) ** 0.8 * (p.fraco || 0.95), cor: [1, 0.93, 0.88] }); }); }
     prop(n) { const T = this.tela.tex[n]; return T ? T.h / T.w : 1; }
     jangada(v, { anc, U, larg = 430, rebolo = 0 }, sup, dt, t) {
-        this.troca = Math.min(1, this.troca + dt * 7); const w = larg * U, x = this.tela.w / 2 + Math.sin(t * 0.7) * 5 * U, y = anc - (sup - 30) * U, rot = v.giro * 0.5 + Math.sin(t * 1.1) * 0.012 + rebolo, s = 1 + Math.sin(this.troca * 3.14) * 0.05;
+        this.troca = Math.min(1, this.troca + dt * 7); const w = larg * U, x = this.tela.w / 2 + Math.sin(t * 0.7) * 5 * U, y = anc - (sup - 40) * U, rot = v.giro * 0.5 + Math.sin(t * 1.1) * 0.012 + rebolo, s = 1 + Math.sin(this.troca * 3.14) * 0.05;
         const nome = `jangada-${this.troca < 0.35 && this.antes ? this.antes : this.pose}`; this.tela.figura(nome, x, y, w * (2 - s), w * this.prop(nome) * s, { pe: [0.5, 0.965], rot, quente: 1 });
     }
 }

@@ -141,7 +141,7 @@ async function grande(cs) {
     const vivo = novaCena(); if (!cs) { limpar(); estado.cortina = 1; estado.fase = 'grande'; cs = await subirAte(vivo, [{ n: 10 }]); if (!cs) return; } estado.fase = 'grande'; estado.aoCansar = null; if (!await falas(vivo, 'dez', 'trancao')) return;
     auto = avisarPorAxel; mao(mostraBotao); v.passoFixo = () => LONGE() * 3.4; for (const c of cs) c.vivo = true; estado.avisa = true; $('segura').hidden = false; let avisou = false;
     quando(['cheio'], vivo).then(e => { if (e && !estado.seguro) dizer(FALAS.segura).then(() => { if (vivo() && !estado.seguro && !v.tranco) segurar('hans'); }); });
-    const t = await quando(['tranco'], vivo); if (!t) return; mao(null); auto = null; avisou = !!estado.seguro; estado.avisa = false; $('segura').hidden = true; if (!avisou) segurar('hans'); estado.seguro.ate = Infinity; cena.fazer('segura'); v.tranco.T = 4.6; estado.vento = true;
+    const t = await quando(['tranco'], vivo); if (!t) return; for (const c of cs) c.vivo = false; mao(null); auto = null; avisou = !!estado.seguro; estado.avisa = false; $('segura').hidden = true; if (!avisou) segurar('hans'); estado.seguro.ate = Infinity; cena.fazer('segura'); v.tranco.T = 4.6; estado.vento = true;
     animar(4.2, u => { estado.luz = u; }, vivo); await espera(2); if (!vivo()) return; dizer(FALAS.luz); if (v.tranco && !await quando(['parou'], vivo)) return; estado.vento = false; estado.seguro = null; cena.fazer('alegre'); if (!await calada(vivo) || !await falas(vivo, 'nunca')) return; fim(true);
 }
 
@@ -217,8 +217,8 @@ function desenhar(dt, t) {
     let passos = 0; while (resto >= H && passos++ < 20) { resto -= H; const sobe = v.alt; for (const e of v.passo(H, dedo)) acontecer(e); if (v.alt !== sobe && dedo) dedo.y += v.alt - sobe; }
     ouvintes = ouvintes.filter(o => !o.morre?.());
     if (estado.axelAvisa && (!estado.avisa || estado.seguro)) estado.axelAvisa = estado.avisa && !estado.seguro; if (estado.axelAvisa && aHora(estado.quantoFalta ? estado.quantoFalta() : v.quantoFalta())) { estado.axelAvisa = false; segurar(); }
-    cansar(); cam += (v.alt - cam) * (1 - Math.exp(-dt * (v.tranco ? 4.2 : 6) * (RAPIDO ? 3 : 1))); if (v.alt - cam > 190 * R(1, 0.8)) cam = v.alt - 190 * R(1, 0.8); pulso = Math.max(0, pulso - dt * 1.8);
-    cena.pintar(v, { anc, U, cam, cortina: estado.cortina, pulso: estado.cortina < 1 ? pulso : 0, luz: estado.luz, calor: estado.calor, escolhe: estado.escolhe, larg: R(470, 440), rebolo: estado.seguro && estado.seguro.ate !== Infinity ? Math.sin(t * 40) * 0.008 : 0 }, dt, t); moverMao(t); const a = $('ajuda'), some = !auto || estado.fase === 'fim'; if (a.hidden !== some) a.hidden = some;
+    cansar(); cam += (v.alt - cam) * (1 - Math.exp(-dt * (v.tranco ? 4.2 : 6) * (RAPIDO ? 3 : 1))); if (v.alt - cam > R(150, 80)) cam = v.alt - R(150, 80); pulso = Math.max(0, pulso - dt * 1.8);
+    cena.pintar(v, { anc, U, cam, cortina: estado.cortina, pulso: estado.cortina < 1 ? pulso : 0, luz: estado.luz, calor: estado.calor, escolhe: estado.escolhe, larg: R(540, 480), rebolo: estado.seguro && estado.seguro.ate !== Infinity ? Math.sin(t * 40) * 0.008 : 0 }, dt, t); moverMao(t); const a = $('ajuda'), some = !auto || estado.fase === 'fim'; if (a.hidden !== some) a.hidden = some;
 }
 
 /* ---------- Abrir ---------- */

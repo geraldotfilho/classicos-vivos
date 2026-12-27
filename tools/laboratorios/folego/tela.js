@@ -23,16 +23,16 @@ void main(){
   vec2 f=vec2(gl_FragCoord.x,uRes.y*uDpr-gl_FragCoord.y)/uDpr; vec2 p=vec2(f.x-uRes.x*.5,uAnc-f.y)/uU; float yw=p.y+uCam;
   float sup=uSup+uG.y*exp(-pow((p.x-uG.x)/uG.z,2.))+sin(p.x*.028+uT*1.7)*3.5+sin(p.x*.061-uT*2.3)*2.;
   float prof=sup-p.y;                                   // fundura
-  if(uFrente>.5&&(prof<16.||prof>58.)) discard;
+  if(uFrente>.5&&(prof<16.||prof>52.)) discard;
   float d=pedra(p); vec3 c; vec3 luzQ=vec3(1.,.47,.16);
   float alto=max(0.,p.y-sup), brilho=exp(-alto/300.);
   float dentro=uCortina>0.?1.:0.;
   if(d<0.){                                             // a pedra cortada
-    vec3 t=texture(tCorte,vec2(p.x,-yw)/620.).rgb; float q=clamp(1.+d/22.,0.,1.);
+    vec3 t=texture(tCorte,vec2(p.x+90.,-yw)/760.).rgb; float q=clamp(1.+d/22.,0.,1.);
     c=t*(.62+.2*brilho); c+=t*luzQ*brilho*.55*exp(d/90.); c+=luzQ*.42*q*q*(prof>0.?1.:brilho*.8); c*=mix(1.,.72,smoothstep(-6.,-40.,d)*.6);
   } else if(prof<0.){                                   // a chaminé, atrás da jangada
-    vec3 t=texture(tFundo,vec2(p.x*.92,-(p.y+uCam*.9))/700.).rgb; float sombra=smoothstep(0.,60.,d);
-    c=t*(.40+.75*brilho)*mix(.5,1.,sombra); c+=t*luzQ*1.25*brilho; c+=luzQ*.10*brilho;
+    vec3 t=texture(tFundo,vec2(p.x*.95+210.,-(p.y+uCam*.92))/820.).rgb; float sombra=smoothstep(0.,60.,d);
+    c=t*(.30+.42*brilho)*mix(.45,1.,sombra); c+=t*luzQ*.95*brilho*brilho; c+=luzQ*.07*brilho;
     float topo=clamp((uAnc-0.)/uU,1.,2000.); float cone=exp(-pow(p.x/(120.+(topo-p.y)*.42),2.))*smoothstep(-60.,topo,p.y); c+=vec3(1.,.93,.72)*uLuz*(cone*.95+pow(clamp(p.y/topo,0.,1.),3.)*.5);
   } else {
     // o dedo e as bolhas arrastam a massa: o desenho dela escorre em volta
@@ -40,7 +40,7 @@ void main(){
     float dist=1e3, raio=30.; vec2 g=vec2(0.,1.); float inteiro=0.;
     for(int i=0;i<${MAXB};i++){ if(i>=uN) break; vec4 b=uB[i]; vec2 r=p-b.xy; float e=uA[i].x; r=vec2(r.x*e,r.y/e); float l=length(r)+1e-3, di=l-b.z; des-=r/l*18.*b.z/30.*exp(-max(di,0.)/(b.z*.7+10.)); if(di>dist+b.w) continue;
       float h=clamp(.5+.5*(dist-di)/b.w,0.,1.); dist=mix(dist,di,h)-b.w*h*(1.-h)*.5; raio=mix(raio,b.z,h); g=mix(g,r/l,h); inteiro=mix(inteiro,uA[i].y,h); }
-    vec2 uv=vec2(p.x+des.x,-(p.y-uSup)-des.y+uT*2.); vec3 t=texture(tLava,uv/520.).rgb;
+    vec2 uv=vec2(p.x+des.x,-(p.y-uSup)-des.y+uT*2.); vec3 t=texture(tLava,uv/640.).rgb;
     float fundo=clamp(prof/620.,0.,1.); c=t*mix(vec3(1.12,1.02,.92),vec3(1.12,.86,.72),fundo)*(1.+uCalor*.5); c+=vec3(.16,.05,0.)*uCalor;
     c*=mix(.62,1.,smoothstep(0.,34.,d));                                                 // encosta na parede
     for(int i=0;i<24;i++){ if(i>=uNV) break; vec2 r=p-uV[i].xy; float l=length(r)/uV[i].z; if(l<1.3){ float a=smoothstep(1.08,.92,l); float lado=clamp(dot(r/uV[i].z,vec2(-.6,.8)),-1.,1.); c=mix(c,c*vec3(.50,.36,.34)*(1.-lado*.45),a*.85*uV[i].w); } }
@@ -48,15 +48,15 @@ void main(){
     if(dist<1.5){                                                                        // a bolha: massinha clara, com a luz de cima e o brilho da pedra embaixo
       float k=clamp(-dist/raio,0.,1.), z=sqrt(max(0.,1.-(1.-k)*(1.-k))); vec3 n=normalize(vec3(g*(1.-k),z+.15));
       float grao=texture(tLava,(p*1.7+vec2(uCam*.3))/520.).g-.5; n=normalize(n+vec3(grao*.18));
-      float l1=max(0.,dot(n,normalize(vec3(-.45,.75,.55)))), l2=max(0.,-n.y); vec3 b=mix(vec3(.96,.66,.30),vec3(1.,.93,.74),l1); b+=vec3(.9,.30,.06)*l2*.42; b*=.80+.24*z; b+=pow(l1,26.)*.55; b=mix(b,b*vec3(1.05,.92,.84),inteiro);
-      b=mix(b,c*1.3+vec3(.10,.08,.03),.34*smoothstep(.15,1.,k)*(1.-l1*.5)); b=mix(b*vec3(.74,.46,.32),b,smoothstep(0.,.13,k)); c=mix(c,b,smoothstep(1.5,-1.,dist)); }
+      float l1=max(0.,dot(n,normalize(vec3(-.45,.75,.55)))), l2=max(0.,-n.y); vec3 b=mix(vec3(.96,.66,.30),vec3(1.,.93,.74),l1); b+=vec3(.9,.30,.06)*l2*.42; b*=.80+.24*z; b+=pow(l1,26.)*.6; { vec2 q=n.xy; b+=vec3(1.,.95,.8)*.34*smoothstep(.10,.0,abs(length(q)-.80))*smoothstep(.55,.95,dot(normalize(q+1e-4),normalize(vec2(-.6,.8)))); b+=vec3(1.,.6,.3)*.5*smoothstep(.16,.05,length(q-vec2(.42,-.48))); } b=mix(b,b*vec3(1.05,.92,.84),inteiro);
+      b=mix(b,vec3(1.,.60,.27),.42*smoothstep(.1,.9,k)*(1.-l1*.45)); b=mix(b*vec3(.74,.46,.32),b,smoothstep(0.,.13,k)); c=mix(c,b,smoothstep(1.5,-1.,dist)); }
     if(prof<54.){                                                                        // a água que carrega a jangada
       float a=smoothstep(54.,46.,prof+sin(p.x*.05+uT)*4.); vec3 w=mix(vec3(.55,.80,.80),vec3(.15,.45,.52),clamp(prof/50.,0.,1.)); float gr=texture(tLava,vec2(p.x*.8+uT*9.,prof*2.)/420.).g; w*=.72+gr*.6; w+=vec3(.95,.98,.92)*smoothstep(9.,2.,prof)*.6; w+=luzQ*.32*smoothstep(20.,54.,prof); c=mix(c,w,a); }
-    if(uFrente>.5){ o=vec4(c,1.)*smoothstep(16.,22.,prof)*smoothstep(58.,50.,prof)*smoothstep(0.,14.,d)*.94; return; }
+    if(uFrente>.5){ o=vec4(c,1.)*smoothstep(16.,22.,prof)*smoothstep(52.,46.,prof)*smoothstep(0.,14.,d)*.94; return; }
   }
-  if(uCortina<1.&&prof>-26.){                           // a cortina de pedra que esconde lá embaixo
+  if(uCortina<1.&&prof>40.){                           // a cortina de pedra que esconde lá embaixo
     float abre=uCortina*(uRes.x/uU*.5+60.), borda=abs(p.x)-abre+(sin(p.y*.05)*9.+sin(p.y*.13)*4.)*smoothstep(0.,.05,uCortina); vec2 desl=vec2(p.x-sign(p.x)*abre,-yw);
-    if(borda>0.){ vec3 t=texture(tFundo,desl/560.).rgb; float b=clamp(1.-borda/20.,0.,1.); float topo=smoothstep(-26.,-8.,prof); c=mix(c,t*(.92+.25*brilho)+luzQ*b*b*.5*step(.001,uCortina)+luzQ*uPulso*exp(-dot(p-vec2(0.,uSup-230.),p-vec2(0.,uSup-230.))/26000.)*1.1,topo); } }
+    if(borda>0.){ vec3 t=texture(tFundo,desl/560.).rgb; float b=clamp(1.-borda/20.,0.,1.); float topo=smoothstep(44.,56.,prof); c=mix(c,t*vec3(.78,.62,.58)*(1.-.35*smoothstep(200.,700.,prof))+luzQ*.16*exp(-(prof-50.)/70.)+luzQ*b*b*.5*step(.001,uCortina)+luzQ*uPulso*exp(-dot(p-vec2(0.,uSup-230.),p-vec2(0.,uSup-230.))/26000.)*1.1,topo); } }
   float vin=1.-.30*pow(length((f/uRes-.5)*vec2(1.,1.05))*1.35,3.); o=vec4(c*vin,1.);
 }`;
 const V_FIG = `#version 300 es
@@ -87,7 +87,7 @@ export class Tela {
     }
     textura(nome, img, repete = false) {
         const g = this.g, t = g.createTexture(); g.bindTexture(g.TEXTURE_2D, t); g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true); g.texImage2D(g.TEXTURE_2D, 0, g.RGBA, g.RGBA, g.UNSIGNED_BYTE, img); g.generateMipmap(g.TEXTURE_2D);
-        g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); for (const e of [g.TEXTURE_WRAP_S, g.TEXTURE_WRAP_T]) g.texParameteri(g.TEXTURE_2D, e, repete ? g.MIRRORED_REPEAT : g.CLAMP_TO_EDGE);
+        g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR_MIPMAP_LINEAR); for (const e of [g.TEXTURE_WRAP_S, g.TEXTURE_WRAP_T]) g.texParameteri(g.TEXTURE_2D, e, repete ? g.REPEAT : g.CLAMP_TO_EDGE);
         this.fontes[nome] = [img, repete]; this.tex[nome] = { t, w: img.naturalWidth || img.width, h: img.naturalHeight || img.height };
     }
     medir() { this.w = this.canvas.clientWidth || innerWidth; this.h = this.canvas.clientHeight || innerHeight; this.emPe = this.h > this.w; this.dpr = Math.min(devicePixelRatio || 1, NIVEIS[this.nivel]); this.canvas.width = Math.round(this.w * this.dpr); this.canvas.height = Math.round(this.h * this.dpr); this.aoMedir?.(); }

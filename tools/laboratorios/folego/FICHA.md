@@ -1,6 +1,6 @@
 # Ficha do laboratório 8: O fôlego do vulcão
 
-**Onde parei**: jogo inteiro programado, com formas provisórias; física testada no Node. Falta a partida por toques, a arte e o polimento.
+**Onde parei**: jogo inteiro, física testada, cenário e jangada pintados. Faltam três poses da jangada (no lote), a partida por toques nos dois tamanhos e o polimento.
 
 Lugar: entre os capítulos 30 e 31. Pergunta: "Por que ele para? E quando vem o próximo?"
 
