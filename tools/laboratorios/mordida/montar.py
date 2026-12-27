@@ -27,7 +27,7 @@ def salvar(q, nome, lado, qual=86): i = Image.fromarray(q); k = min(1, lado / ma
 
 
 for n in ('tabua', 'agua'):
-    if quer(n): Image.open(nova(n)).convert('RGB').save(DESTINO / f'{n}.webp', quality=82, method=6)
+    if quer(n): Image.open(nova(n)).convert('RGB').crop((16, 16, 1008, 1008)).save(DESTINO / f'{n}.webp', quality=82, method=6)
 for n, lado in (('jangada', 1000), ('hans', 560), ('axel-deitado', 900), ('golfinho', 900)):
     if quer(n): q = recorte(n); x, y, X, Y = caixa(q); salvar(q[y:Y, x:X], n, lado)
 for quem in (('axel', 'axel-espanto'), ('tio', 'tio-alegre')):   # as duas caras na mesma caixa, para se trocarem sem salto
