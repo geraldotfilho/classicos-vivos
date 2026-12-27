@@ -34,15 +34,15 @@ const cara = (n, k = 0) => { const f = cena.gente[n]; f.fig.material.map = cena.
 /* ---------- Onde fica cada coisa ---------- */
 const FILAS = { p: { 3: [[0, 1.15], [0, 3.85], [0, 6.5]], 4: [[0, -1.9], [0, 0.95], [0, 4.05], [0, 6.75]] }, d: { 3: [[4.9, -2.9], [4.9, 0.1], [4.7, 3]], 4: [[-4, 2.5], [4.9, -2.7], [4.8, 0.6], [4.7, 3.3]] } };
 const lugar = () => palco.emPe ? { ferro: [0, -4.7], barra: [0, -1.75], casa: (k, n) => FILAS.p[n][k], tabua: [0, 0.9, 15, 17.5], unico: [0, estado.fase === 'duas' ? -4.9 : -3.4] } : { ferro: [-3.9, -2.5], barra: [-3.9, 1.15], casa: (k, n) => FILAS.d[n][k], tabua: [0.4, -0.3, 19, 11.5], unico: [-3.9, estado.fase === 'duas' ? -1.9 : -0.8] };
-const GENTE = () => palco.emPe ? { tio: [1.9, -6.9], axel: [-2.2, -6.9], hans: [9.5, -8] } : { tio: [-0.6, -5.3], axel: [-5.6, -5.3], hans: [11.5, -8.4] };
+const GENTE = () => palco.emPe ? { tio: [1.9, -6.9], axel: [-2.2, -6.9], hans: [8.2, -8.2] } : { tio: [-0.6, -5.3], axel: [-5.6, -5.3], hans: [-13, -3.6] };
 const ABERTA = 0.27, casaDe = (b) => { const [x, z] = lugar().casa(b.k, b.n); return { x: x + (b.def.l - 18) * -0.02, y: 0.75, z, rx: -0.72, s: b.s0, ab: b.n === 4 ? 0.17 : ABERTA, gc: 0.12, gb: 0.12 }; };
 const VISTAS = {
     mesa: () => palco.emPe ? { alvo: [0, 0.4, 0.2], dir: [0, 1.05, 1], largura: 9.1, altura: 11.4, cy: 0.49, rh: 0.83 } : { alvo: [0.55, 0.4, -0.65], dir: [0, 1, 1], largura: 18.4, altura: 8, cy: 0.49, rh: 0.8 },
     cresce: () => { const [x, z] = [cena.ferro.position.x, cena.ferro.position.z], s = estado.s, y = alturaDoFerro(s); return { alvo: [x, y * 0.9, z], dir: [0, 0.52, 1], largura: Math.max(palco.emPe ? 9 : 13, 18 * s * 1.28), altura: Math.max(6, 9 * s), cy: palco.emPe ? 0.46 : 0.48 }; },
-    deitar: () => ({ alvo: [0, 0, palco.emPe ? 2.5 : 1.8], dir: [0, 2.1, 1], largura: palco.emPe ? 23.5 : 27, altura: palco.emPe ? 27 : 19.5, cy: palco.emPe ? 0.46 : 0.47, rh: 0.84 }),
+    deitar: () => ({ alvo: [0, 0, palco.emPe ? 0.2 : 2], dir: [0, 2.1, 1], largura: palco.emPe ? 23.5 : 29, altura: palco.emPe ? 27 : 19.5, cy: palco.emPe ? 0.48 : 0.45, rh: 0.8 }),
     golfinho: () => ({ alvo: [0, 0, 7.4], dir: [0, 2.1, 1], largura: palco.emPe ? 11 : 15, altura: 6.5, cy: palco.emPe ? 0.45 : 0.46 }),
     mar: () => { const n = estado.cabecas >= 5 ? 5 : Math.max(2, Math.min(5, estado.cabecas + 1)), a = -19, b = -15 + n * 18 + 4, m = (a + b) / 2, l = b - a; return palco.emPe ? { alvo: [m, 0, 5], dir: [1, 2.6, 0], largura: 40, altura: l * 0.97, cy: 0.47, rh: 0.8 } : { alvo: [m, 0, 6], dir: [0, 2.6, 1], largura: l * 1.03, altura: 36, cy: 0.46, rh: 0.84 }; },
-    peixe: () => { const [x, z] = [0, 0]; return { alvo: [x + 1, 0.6, z], dir: [0, 0.9, 1], largura: palco.emPe ? 13.4 : 21, altura: palco.emPe ? 11 : 9.4, cy: palco.emPe ? 0.43 : 0.46 }; }
+    peixe: () => { const [x, z] = [0, 0]; return { alvo: [x + 1, 0.6, z], dir: [0, 0.9, 1], largura: palco.emPe ? 13.4 : 21, altura: palco.emPe ? 11 : 9.4, cy: palco.emPe ? 0.5 : 0.46 }; }
 };
 const alturaDoFerro = (s) => Math.max(0.9, 3.55 * s);
 function ver(ja = false) { const v = VISTAS[estado.vista](); palco.enquadrar({ ...v, rh: (v.rh ?? 1) * (1 - 1.7 * folga / palco.h) }, ja); }
@@ -128,7 +128,7 @@ function porCrescendo() { const b = bocas[0], s = estado.s, y = alturaDoFerro(s)
 function crescerPara(s) { const antes = estado.s; estado.s = Math.max(BRINQUEDO, Math.min(1, s)); if (Math.floor(antes * 14) !== Math.floor(estado.s * 14)) som('tof', 0.22, 1.7 - estado.s); if (estado.s > 0.975) { estado.s = 1; estado.encaixou = true; } porCrescendo(); }
 async function crescer() {
     const vivo = novaCena(); estado.fase = 'crescer'; estado.vista = 'cresce'; estado.encaixou = false; estado.cheios = 0; const b = bocas[0]; b.emCasa = false; estado.s = BRINQUEDO; porCrescendo(); b.argola.visible = true; estado.preso = true; palco.respirar(); cena.puxa.alvo = 1;
-    for (const o of bocas.slice(1)) { o.emCasa = false; ir(o, { x: 11.5 - (o.k - 1) * 0.4, y: 0.3, z: -2.6 + o.k * 2.6, rx: -1.35, ab: 0.1 }, 0.9, vivo); }
+    for (const o of bocas.slice(1)) { o.emCasa = false; ir(o, { x: 12.4 - (o.k - 1) * 0.3, y: 0.3, z: -4.6 + o.k * 2.4, rx: -1.35, ab: 0.1 }, 0.9, vivo); }
     const de = () => naTela(focinho()); mao((t) => { const u = Math.min(1, (t * 0.45 % 1) / 0.7), [x, y] = de(); return [x + u * Math.min(150, palco.w - x - 30), y]; }); dizer('puxe'); await espera(1); if (!vivo()) return; estado.cresce = true;
     auto = () => { auto = null; const s0 = estado.s; animar(3.2, u => { if (!estado.encaixou) crescerPara(s0 + (1 - s0) * u); }, vivo); };
     let disse = 0; if (!await ate(() => { if (disse === 0 && estado.s > 0.46) { disse = 1; dizer('sobra'); } if (disse === 1 && estado.s > 0.7) { disse = 2; dizer('mais'); cara('tio', 1); } return estado.encaixou; }, vivo)) return;
@@ -137,12 +137,12 @@ async function crescer() {
 }
 
 /* ---------- 5. Axel deitado ao lado ---------- */
-const ONDE_BOCA = { x: 0, y: 1.9, z: 1.6, rx: -Math.PI / 2 }, ONDE_AXEL = [-1.5, 7.3];
+const ONDE_BOCA = { x: 0, y: 1.9, z: -0.9, rx: -Math.PI / 2 }, ONDE_AXEL = [-1.5, 5.4];
 function soltarFerro() { estado.preso = false; cena.g.attach(cena.ferro); cena.ferro.scale.setScalar(1); cena.ferro.rotation.set(0, 0, 0); }
 function prenderFerro() { const b = bocas[0]; estado.preso = true; b.updateMatrixWorld(true); b.attach(cena.ferro); cena.ferro.pes.forEach(p => { p.visible = false; }); }
 async function deitar() {
     const vivo = novaCena(); estado.fase = 'deitar'; const b = bocas[0]; b.argola.visible = false; furos(null); prenderFerro(); estado.vista = 'deitar'; palco.respirar(); cena.barra.visible = false; cena.barra.pes.forEach(p => { p.visible = false; }); som('puf', 0.5, 0.7); if (!await ir(b, ONDE_BOCA, 1.2, vivo, 2)) return;
-    const d = cena.deitado; cena.gente.axel.visible = false; d.visible = true; d.position.set(4, 0.25, 12.2); await animar(0.5, u => { d.position.z = 13.5 - 2.6 * u; }, vivo); dizer('deita'); estado.deita = true; estado.deitou = false; mao(leva(() => naTela(d.position), () => naTela(V(ONDE_AXEL[0], 0, ONDE_AXEL[1])))); auto = () => { estado.deitou = true; };
+    const d = cena.deitado; cena.gente.axel.visible = false; d.visible = true; const x0 = palco.emPe ? 3 : 7, z0 = palco.emPe ? 13 : 8.6; await animar(0.5, u => { d.position.set(x0 + 5 * (1 - u), 0.25, z0); }, vivo); dizer('deita'); estado.deita = true; estado.deitou = false; mao(leva(() => naTela(d.position), () => naTela(V(ONDE_AXEL[0], 0, ONDE_AXEL[1])))); auto = () => { estado.deitou = true; };
     if (!await ate(() => estado.deitou, vivo)) return; estado.deita = false; toque = null; auto = null; mao(null); const p = d.position.clone(); await animar(0.35, u => { d.position.set(p.x + (ONDE_AXEL[0] - p.x) * u, 0.25, p.z + (ONDE_AXEL[1] - p.z) * u); }, vivo); if (!vivo()) return; som('tof', 0.6); som('tlim', 0.4, 0.8); estado.sobra = true;
     if (!await falas(vivo, 'maior')) return; cara('tio', 1); if (!await falas(vivo, 'beleza')) return; await espera(0.5); if (vivo()) golfinho();
 }
@@ -261,7 +261,7 @@ function ligarToques() {
     tela.addEventListener('pointermove', (e) => {
         if (!toque || e.pointerId !== toque.id) return; const x = e.clientX, y = e.clientY, dx = x - toque.x, t = toque; t.x = x; t.y = y;
         if (t.que === 'cresce') { if (estado.cresce) crescerPara(estado.s * Math.exp(dx / (palco.w * (palco.emPe ? 0.42 : 0.3)))); } else if (t.que === 'peixe') puxar(Math.abs(dx) > 0 ? dx : 0); else if (t.que === 'mede') { if (estado.mede) medir(chao(x, y, estado.mede.y).x); }
-        else if (t.que === 'deita') { if (!estado.deita) return; const p = chao(x, y, 0.3), d = cena.deitado; d.position.x = Math.max(-9, Math.min(9, p.x + t.dx)); d.position.z = Math.max(ONDE_AXEL[1] - 0.4, Math.min(13, p.z + t.dz)); if (d.position.z < ONDE_AXEL[1] + 0.7) estado.deitou = true; }
+        else if (t.que === 'deita') { if (!estado.deita) return; const p = chao(x, y, 0.3), d = cena.deitado; d.position.x = Math.max(-9, Math.min(12, p.x + t.dx)); d.position.z = Math.max(ONDE_AXEL[1] - 0.6, Math.min(14, p.z + t.dz)); if (Math.hypot(d.position.x - ONDE_AXEL[0], d.position.z - ONDE_AXEL[1]) < 2.4) estado.deitou = true; }
         else if (t.que === 'boca') { if (!estado.pode) return; const p = chao(x, y, 1.4); t.andou = t.andou || Math.hypot(x - t.x0, y - t.y0) > 14; if (t.andou) t.b.por({ ...t.b.pose, x: p.x + t.dx, z: p.z + t.dz, y: 1.3, ab: 0.55 }); }
         else if (t.que === 'comida') { const p = chao(x, y, 1.2); t.andou = t.andou || Math.hypot(x - t.x0, y - t.y0) > 14; if (t.andou && estado.come) t.o.position.set(p.x, 1.2, p.z); }
         else if (t.que === 'alisa') { const p = chao(x, y, 1.4); if (!estado.mordendo) dedoAlisa(p.x); }
@@ -310,7 +310,7 @@ async function comecar() {
     cena = criarCena(tx); palco.cena.add(cena.g); for (const n of NOMES) { bocaDe(BOCAS[n], n); await passo(0.95); } DA_HISTORIA(); palco.aoMedir = () => { arrumarTela(); if (estado.cresce) porCrescendo(); if (estado.fase === 'come') Object.values(cena.comidas).forEach(c => { if (c.visible && estado.come) porPrato(c, c.k); }); }; arrumarTela(); palco.tique.push(quadro);
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); arrumarTela(); } if (palco.qps) { ritmo.push(palco.qps); if (ritmo.length > 900) ritmo.shift(); } if (q.get('medir') === '1') { $('medida').hidden = false; $('medida').textContent = `${palco.qps} q/s · nível ${palco.nivel} · ${palco.r.info.render.calls} desenhos`; } }, 1000);
     ligarToques();
-    const base = (f) => () => { limpar('morder', 'mesa'); mesa(true); f(); }, grande = (f) => base(() => { estado.preso = true; estado.s = 1; bocas[0].emCasa = false; porCrescendo(); bocas.slice(1).forEach((o, i) => { o.emCasa = false; o.por({ ...o.pose, x: 11.5, y: 0.3, z: i * 2.6, rx: -1.35, ab: 0.1 }); }); f(); }), noChao = (f) => grande(() => { prenderFerro(); mostrar({ barra: false }); bocas[0].por({ ...bocas[0].pose, ...ONDE_BOCA }); f(); });
+    const base = (f) => () => { limpar('morder', 'mesa'); mesa(true); f(); }, grande = (f) => base(() => { estado.preso = true; estado.s = 1; bocas[0].emCasa = false; porCrescendo(); bocas.slice(1).forEach((o, i) => { o.emCasa = false; o.por({ ...o.pose, x: 12.4 - i * 0.3, y: 0.3, z: -2.2 + i * 2.4, rx: -1.35, ab: 0.1 }); }); f(); }), noChao = (f) => grande(() => { prenderFerro(); mostrar({ barra: false }); bocas[0].por({ ...bocas[0].pose, ...ONDE_BOCA }); f(); });
     const jogos = { ferro: base(ferro), crescer: base(crescer), deitar: grande(deitar), golfinho: noChao(golfinho), mar: noChao(mar), peixe: () => peixes(true), falta, duas, come, fim: base(() => fim(true)) };
     window.LAB = { estado, get palco() { return palco; }, get cena() { return cena; }, get bocas() { return bocas; }, naTela, V, pontoDaBoca, pontoDaBarra, focinho, get peixe() { return peixe; }, ajudar: () => auto && auto(), falando: () => Voz.falando };
     (jogos[q.get('fase')] || inicio)(); setTimeout(() => Voz.preparar(), 5000); await passo(0.98); requestAnimationFrame(() => requestAnimationFrame(() => { window.arrumando?.(1); $('abrindo').classList.add('pronto'); setTimeout(() => $('abrindo').remove(), 600); }));

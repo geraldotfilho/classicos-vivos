@@ -6,7 +6,7 @@ from pathlib import Path
 import cv2, numpy as np
 from PIL import Image
 AQUI = Path(__file__).parent; ORIGEM = AQUI.parents[2] / '.cache-arte/viagem-laboratorio-7'; DESTINO = AQUI / 'pintura'
-nova = lambda i: (sorted(glob.glob(f'{ORIGEM}/{i}/*.png')) or [None])[-1]
+nova = lambda i: (sorted(glob.glob(f'{ORIGEM}/{dict(tio="tio-curioso").get(i, i)}/*.png')) or sorted(glob.glob(f'{ORIGEM}/{i}/*.png')) or [None])[-1]   # meu tio curioso: vale a segunda tentativa
 so = sys.argv[1:]; quer = lambda i: (not so or i in so) and nova(i)
 
 

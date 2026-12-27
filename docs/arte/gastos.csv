@@ -163,3 +163,4 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:49,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p9-ralo-v2,p12-luz-v2,p10-pao-v2,p7-bussola-v2,p10-relogio-v2,p10-real-v2,p5-real-v2",7,7,30159,9520,14955,0.2215
 2026-12-27T18:50,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p5-medida-v2,p9-real-v2,p4-seis-v2,p4-dois-v2,p8-vulto-v2,p7-trilha-v2",6,6,14157,7280,21487,0.2004
 2026-12-27T18:51,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids tabua,jangada,agua,axel,tio,hans,axel-deitado,golfinho,comidas",9,9,18266,10080,11747,0.2090
+2026-12-27T18:54,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids axel-espanto,tio-alegre",2,2,4786,2240,2969,0.0483
