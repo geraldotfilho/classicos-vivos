@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: narração da Mini Enciclopédia com a voz da Grauben
+- Pedido e autorização do humano: gravar os 33 verbetes da Mini Enciclopédia de *Viagem ao Centro da Terra* com a voz da **Grauben** (`pt-br-concierge-6`), usando `gemini-3.8-flash-tts` em Flex (`tools/gravar-enciclopedia.mjs`).
+- **Áudio e qualidade**: 33 MP3s em `viagem-ao-centro-da-terra/audio/enciclopedia/` (com 120 ms de respiro no fim + `audio_gate.py`). Conferidos no `audio_gate.py --verificar` (**0 rajadas em 33 arquivos**) e no Whisper GPU (**33/33 inteiros, 0 cortes no final**).
+- **Motor e offline**: `assets/js/livro.js` toca a gravação da Grauben automaticamente ao abrir o verbete e ao tocar em 🔊 "Ouvir explicação" (com reserva automática na voz do aparelho); `tools/build-sw.mjs` inclui os 33 MP3s no pacote offline das partes de *Viagem*.
+- Conferido: Whisper GPU nos 33 arquivos finais, `npm run build` e `npm run conferir` (0 erros). **Não conferido**: escuta humana no tablet. Gasto na API: **US$ 0,08** (US$ 0,0788 em 33 pedidos Flex, 17.504 tokens, em `docs/narracao/gastos.csv`).
+
 ## 2026-12-27 — Viagem ao Centro da Terra: Mini Enciclopédia ilustrada nas Partes 1, 2 e 3
 - Pedido do humano: como a obra tem enfoque científico (e não de alfabetização), substituir o cartão de sílabas por uma **Mini Enciclopédia** simplificada para crianças ao tocar nas palavras destacadas, com curadoria de termos científicos, geográficos e técnicos e fotografias reais de bancos públicos.
 - **Motor único** (`assets/js/livro.js`, `assets/css/livro.css`): quando o livro carrega `window.ENCICLOPEDIA`, tocar numa palavra destacada abre o modal da Mini Enciclopédia (título, fotografia real em WebP com crédito, explicação simples para 5–8 anos, curiosidade/exemplo concreto e botão 🔊 "Ouvir explicação" pela voz do aparelho). *Dom Quixote* e *Robin Hood* seguem intactos com o cartão de sílabas. Etiqueta do topo adaptada nos 4 idiomas.

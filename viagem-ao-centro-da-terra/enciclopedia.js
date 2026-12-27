@@ -7,6 +7,7 @@
    Regra de ouro da obra: nenhum verbete entrega o mistério do livro (se o
    meio da Terra é quente ou frio) antes do capítulo final.
    ========================================================================= */
+window.ENCICLOPEDIA_AUDIO = './audio/enciclopedia/';
 window.ENCICLOPEDIA = {
     'geologo': {
         titulo: 'Geólogo',

@@ -1489,14 +1489,15 @@ function temEnciclopedia() {
 function verbeteEnciclopedia(slugPalavra, wordText) {
     const mapa = mapaEnciclopedia();
     if (!mapa) return null;
-    const chave = slugPalavra || Texto.slug(wordText || '');
+    let chave = slugPalavra || Texto.slug(wordText || '');
     let item = mapa[chave];
-    if (typeof item === 'string') item = mapa[item];
-    else if (item && item.alias) item = mapa[item.alias];
-    return item || null;
+    if (typeof item === 'string') { chave = item; item = mapa[chave]; }
+    else if (item && item.alias) { chave = item.alias; item = mapa[chave]; }
+    return item ? { ...item, _slug: chave } : null;
 }
 
 let encTextoAtual = '';
+let encAudioAtual = '';
 
 function openEnciclopediaCard(verbete, wordText, emoji) {
     const titulo = verbete.titulo || wordText;
@@ -1531,6 +1532,8 @@ function openEnciclopediaCard(verbete, wordText, emoji) {
     }
 
     encTextoAtual = `${titulo}. ${verbete.texto || ''}${verbete.exemplo ? ' ' + verbete.exemplo : ''}`.trim();
+    const baseAudio = LIVRO.enciclopediaAudio || window.ENCICLOPEDIA_AUDIO || '';
+    encAudioAtual = verbete.audio || (baseAudio && verbete._slug ? `${baseAudio}${verbete._slug}.mp3` : '');
 
     const modal = document.getElementById('enciclopedia-modal');
     const card = document.getElementById('enc-card');
@@ -1549,11 +1552,16 @@ function closeEnciclopediaCard() {
     calarTudo();
 }
 
-function lerEnciclopedia() {
-    if (!encTextoAtual) return;
-    playSound('wordPop');
+function lerEnciclopedia(comPop = true) {
+    if (!encTextoAtual && !encAudioAtual) return;
+    if (comPop) playSound('wordPop');
     calarTudo();
-    falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {});
+    const aparelho = () => encTextoAtual ? falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {}) : Promise.resolve();
+    if (encAudioAtual && idioma === 'pt') {
+        tocarGravacao(encAudioAtual).catch(aparelho);
+    } else {
+        aparelho();
+    }
 }
 
 function speakWord(element, wordText, syllablesText, emoji) {
@@ -1572,6 +1580,7 @@ function speakWord(element, wordText, syllablesText, emoji) {
     if (verbete) {
         stopReadingPage();
         openEnciclopediaCard(verbete, wordText, emoji);
+        lerEnciclopedia(false);
         return;
     }
 
