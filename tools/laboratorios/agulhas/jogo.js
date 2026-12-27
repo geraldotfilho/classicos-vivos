@@ -109,16 +109,18 @@ function soltarBola() { if (!estado.bola) return; correr(grade.v, 0.004, estado.
 async function luz() {
     const vivo = novaCena(); if (!await trocar(vivo, () => { limpar(); Object.assign(estado, { fase: 'luz', cena: 'agulhas' }); semear(); })) return; if (!await falas(vivo, 'sera')) return; dizer('passeie'); estado.livre = true;
     const onda = (y) => Array.from({ length: 24 }, (_, i) => ({ x: tela.w * (0.12 + 0.76 * i / 23), y: grade.y + grade.s * (y + Math.sin(i * 0.5) * 1.3) }));
-    mao((t) => { const o = onda(grade.lin / 2 - 0.5), k = Math.min(23, Math.floor((t * 0.35 % 1) * 26)); return o[k]; }); auto = () => { if (!estado.bola) levar(vivo, onda(grade.lin / 2 - 0.5), 2.6); };
+    mao((t) => { const o = onda(grade.lin / 2 - 0.5), k = Math.min(23, Math.floor((t * 0.35 % 1) * 26)); return o[k]; }); auto = () => { if (!estado.bola && !viradas()) levar(vivo, onda(grade.lin / 2 - 0.5), 2.6); };
     for (let n = 0; ; n++) {
         const s = estado.solta; let disse = false; if (!await ate(() => { if (!disse && !n && estado.passeio > 1.6) { disse = true; dizer('roda'); } return estado.solta > s; }, vivo)) return; mao(null); const t0 = performance.now(); if (!await ate(() => paradas() || performance.now() - t0 > 3500, vivo)) return;
         if (estado.bola) continue; if (viradas()) break; dizer('ninguem'); if (n) mao((t) => { const a = naMalha(aMinha()), u = t * 0.6 % 1; return { x: a.x + (u - 0.5) * grade.s * 4, y: a.y }; });
     }
-    auto = null; if (!await falas(vivo, 'voltam', 'ficaram')) return; await espera(0.3); if (vivo()) minha();
+    auto = null; if (!await falas(vivo, 'voltam', 'ficaram')) return;
+    // quem quiser continuar brincando continua: a história só segue quando o dedo descansa
+    let pula = false, desde = performance.now(); auto = () => { pula = true; }; if (!await ate(() => { if (estado.bola) desde = performance.now(); return pula || performance.now() - desde > (RAPIDO ? 300 : 4500); }, vivo)) return; auto = null; toque = null; soltarBola(); await espera(0.3); if (vivo()) minha();
 }
 async function minha() {
     const vivo = novaCena(); if (estado.fase !== 'luz') { limpar(); estado.cena = 'agulhas'; semear(); } estado.fase = 'minha'; estado.bola = null; toque = null; const a = aMinha(); a.virada = a.embaixo = false; a.viradas = 0; estado.minha = true; estado.livre = true; som('tlim', 0.4); dizer('minhaVez');
-    const p = () => naMalha(aMinha()); mao((t) => { const u = t * 0.6 % 1; return { x: p().x + (u - 0.5) * grade.s * 4, y: p().y }; }); auto = () => { if (!estado.bola) levar(vivo, [-2, 0, 0.1, 2].map(d => ({ x: p().x + d * grade.s, y: p().y })), 2.2); };
+    const p = () => naMalha(aMinha()); mao((t) => { const u = t * 0.6 % 1; return { x: p().x + (u - 0.5) * grade.s * 4, y: p().y }; }); auto = () => { if (!estado.bola && !aMinha().virada) levar(vivo, [-2, 0, 0.1, 2].map(d => ({ x: p().x + d * grade.s, y: p().y })), 2.2); };
     if (!await ate(() => !estado.bola && aMinha().virada && !aMinha().embaixo && (RAPIDO || aMinha().parada), vivo)) return; estado.livre = false; auto = null; mao(null); vibrar(); som('tlim', 0.5, 0.8); if (!await falas(vivo, 'culpada')) return; await espera(0.3); if (vivo()) mapa();
 }
 /* ---------- 5. O caminho no mapa ---------- */
@@ -202,7 +204,7 @@ function ligarToques() {
     c.addEventListener('pointermove', (e) => {
         if (!toque || e.pointerId !== toque.id) return; const x = e.clientX, y = e.clientY; if (Math.hypot(x - toque.x, y - toque.y) > 10) toque.andou = true;
         if (toque.que === 'caixa') { const b = estado.caixas[toque.k]; if (!b) return; const a = noAngulo(posto(toque.k), x, y), d = volta(a - toque.a); toque.a = a; if (!toque.andou) return; girarCaixa(b, d); b.vc = d * 40; }
-        else if (toque.que === 'cortina' && estado.fase === 'cortina') estado.cortina = Math.max(toque.de, Math.min(1, toque.de + Math.abs(x - toque.x) / (tela.w * R(0.24, 0.15)) * 0.7)); else if (toque.que === 'luz' && estado.livre) porBola(x, y);
+        else if (toque.que === 'cortina' && estado.fase === 'cortina') estado.cortina = Math.max(toque.de, Math.min(1, toque.de + Math.abs(x - toque.x) / (tela.w * R(0.24, 0.15)) * 0.7)); else if (toque.que === 'luz' && estado.livre) { const l = e.getCoalescedEvents?.() || []; for (const m of l) porBola(m.clientX, m.clientY); porBola(x, y); }   // os pontos que o navegador juntou num quadro só
     });
     const solto = (e) => {
         if (!toque || e.pointerId !== toque.id) return; const t = toque; toque = null; if (maoAte) maoAte.desde = performance.now();

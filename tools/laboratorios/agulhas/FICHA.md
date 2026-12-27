@@ -1,7 +1,7 @@
 # Laboratório 9: Qual delas mente? (entre o 32 e o 33)
 
 ## Onde parei
-- [x] Pesquisa, roteiro e crivo · [x] Contas sem tela e testes · [x] Jogo inteiro e três degraus, com arte provisória · [x] Partida por toques nos quatro tamanhos · [ ] Arte · [ ] Polimento
+Pronto desde 2026-12-27: jogo inteiro, três degraus, arte e testes. **Faltam** as vozes (47 falas; `voz/indice.json` está vazio, e a voz `grauben` não existe em `gravar-falas.mjs`) e o teste no tablet com a criança.
 
 ## A ideia em três linhas
 - **A criança faz**: gira as caixinhas, folheia o caderno, passeia com a bola de luz por cima de muitas agulhas e desvira as flechinhas que mentem.
@@ -33,7 +33,7 @@ Duas bússolas iguais discordam, e o caminho da viagem foi anotado com uma delas
 1. **Teimosas.** Duas bússolas na mesa, cortina fechada. A criança gira as caixinhas: a caixa roda, a agulha fica. Uma aponta para a janela; a outra, para o lado contrário. *Qual delas mente?* Ela dá o palpite.
 2. **A torre.** Abre a cortina, arrastando. Lá longe, a torre do sino, que fica ao norte: blém! A de Grauben mostra a torre; a de Axel, não.
 3. **Desde quando?** O caderno. Em cada página, embaixo está o que ficou para trás. Porto, jangada, ilha: a ponta vermelha mostra para trás. Tempestade: sem flechinha. Segunda praia, pedra do A. S.: ela mostra para a frente. *Em que dia ela mudou de lado?* Entre a ilha e a praia só há um dia: o da bola de luz.
-4. **O brinquedo.** O desenho da tempestade acorda. Uma porção de agulhinhas, todas para o mesmo lado. A criança leva a bola de luz com o dedo: as agulhas fazem uma roda em volta dela; as de baixo giram feito pião. A luz se apaga quando ela solta: as de longe voltam, e **as que ficaram embaixo param viradas**. Fica o rastro do passeio, escrito em agulhas. Passar de novo desvira.
+4. **O brinquedo.** O desenho da tempestade acorda. Uma porção de agulhinhas, todas para o mesmo lado. A criança leva a bola de luz com o dedo: as agulhas fazem uma roda em volta dela; as de baixo giram feito pião. A luz se apaga quando ela solta: as de longe voltam, e **as que ficaram embaixo param viradas**. Fica o rastro do passeio, escrito em agulhas. Passar de novo desvira. A história só segue quando o dedo descansa. Aí a bússola de Axel aparece no meio, e ela repete com a luz o que aconteceu naquele dia.
 5. **O caminho no mapa.** Primeiro, do jeito que a bússola contou: vai até o meio do mar, dá meia-volta e termina na praia dos cogumelos. A criança desvira as flechinhas que quiser, e o caminho responde na hora, pela conta. Desvirou a da praia: o caminho se desdobra para o outro lado.
 6. **A pergunta é dela.** "Siga a linha: onde foi que a jangada parou?" Ela toca na outra praia. Só então Axel entende, e grita.
 
@@ -82,3 +82,23 @@ Duas bússolas iguais discordam, e o caminho da viagem foi anotado com uma delas
 - **"Vocês atravessaram o mar"** é dito com o dedo, antes de alguém falar.
 - **Passa no crivo**: a ciência é o brinquedo (sem agulhas não há jogo); mexe numa coisa e vê outra mudar; o personagem precisa da resposta; tudo se vê sem ler; não há relógio nem pontos.
 - **Diferente dos outros**: ninguém encosta, pesa, conta, escuta nem compara grão. Aqui se passeia por cima e se desdobra um caminho.
+
+## Arte, som e tecnologia
+- **Pintado** (`tools/arte/viagem-laboratorio-9.mjs`, Nano Banana 3 em lote): o quarto, as três bússolas sem agulha, a cortina e a torre, as seis folhas do caderno (duas por imagem), o mapa, a tempestade vista de cima, o campo e duas poses de Grauben. **11 imagens, todas aceitas de primeira, US$ 0,29.** Axel e meu tio vêm do laboratório 4.
+- **Montagem** (`montar.py`, de graça): a mesa veio rasa demais para as bússolas e foi esticada; o quarto em pé e a jangada do mapa são recortes.
+- **Desenhado pela conta**: agulhas, bola de luz, flechinhas, caminho e o ponto de interrogação. O caminho do mapa sai das flechinhas (`agulha.js`), não de uma animação pronta.
+- **2D, sem Three.js**, com a mesma `tela.js` do laboratório 4, que baixa a nitidez sozinha: 50 KB de código e 1,4 MB no total. A cena mais pesada tem 77 agulhas.
+- **Sons** dos outros laboratórios. O sino da torre é um "tum" com um "tlim" mais graves; um sino de verdade (CC0) ficaria melhor.
+
+## Testes
+- `node tools/laboratorios/agulhas/testar.mjs`: as agulhas, o caminho nos dois sentidos, as viagens inventadas (só o conjunto certo chega à ilha) e as falas.
+- `node tools/laboratorios/agulhas/partida.cjs 1280 800 historia` (ou `viagem`, `nevoeiro`, `figura`, `ajuda`): só toques, com enganos de propósito. Passa também em 800x1280, 1280x672 e 800x1130. Virar o tablet no meio do jogo também foi testado.
+- **Atalhos**: `?fase=cortina`, `caderno`, `quando`, `luz`, `minha`, `mapa`, `onde`, `viagem`, `nevoeiro`, `figura`; `&medir=1` mostra os quadros por segundo.
+- **Não conferido**: a velocidade no Redmi Pad 2, os sons ouvidos de verdade, a duração com uma criança (só com a ajuda, 1 min 40 s; jogando, a estimativa é de 4 min).
+
+## O que observar no teste com a criança
+- Gira as caixinhas por gosto? Diz que a agulha "não quer ir"?
+- No caderno, vê sozinha que a ponta vermelha trocou de lado, ou precisa ouvir?
+- Com a bola de luz: percebe as que ficaram viradas antes de Grauben falar? Volta para desvirar?
+- No mapa, quando o caminho se desdobra, diz alguma coisa antes de tocar na outra praia?
+- Depois do 33, sabe contar por que não havia pegada nenhuma?
