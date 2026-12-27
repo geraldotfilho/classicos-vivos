@@ -1507,8 +1507,22 @@
             document.body.appendChild(toast);
         }
 
+        // Atualiza automaticamente quando online: se o novo SW assumir o controle, recarrega a estante
+        // (com trava de 10 s em sessionStorage para nunca entrar em loop).
+        let recarregando = false;
+        function aplicarNovaVersao() {
+            if (recarregando) return;
+            try {
+                const ultimo = Number(sessionStorage.getItem('cv-sw-reload') || 0);
+                if (Date.now() - ultimo < 10000) { exibirAviso(); return; }
+                sessionStorage.setItem('cv-sw-reload', String(Date.now()));
+            } catch {}
+            recarregando = true;
+            window.location.reload();
+        }
+
         if (reg.waiting && navigator.serviceWorker.controller) {
-            exibirAviso();
+            reg.waiting.postMessage({ type: 'SKIP_WAITING' });
         }
 
         reg.addEventListener('updatefound', () => {
@@ -1516,22 +1530,29 @@
             if (!novo) return;
             novo.addEventListener('statechange', () => {
                 if (novo.state === 'installed' && navigator.serviceWorker.controller) {
-                    exibirAviso();
+                    novo.postMessage({ type: 'SKIP_WAITING' });
                 }
             });
         });
 
-        // O navegador só procura versão nova ao abrir uma página. No tablet, o app costuma voltar do
-        // segundo plano sem abrir página nenhuma: procura de novo ao voltar à tela (no máximo a cada 5 min).
-        let ultimaBusca = Date.now();
-        document.addEventListener('visibilitychange', () => {
-            if (document.visibilityState !== 'visible' || Date.now() - ultimaBusca < 5 * 60 * 1000) return;
+        // Procura versão nova ao abrir, ao voltar do segundo plano (a cada 30 s) e ao reconectar à internet
+        let ultimaBusca = 0;
+        function checarAtualizacao(forcar = false) {
+            if (navigator.onLine === false) return;
+            if (!forcar && Date.now() - ultimaBusca < 30 * 1000) return;
             ultimaBusca = Date.now();
             reg.update().catch(() => {});
+        }
+        checarAtualizacao(true);
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') checarAtualizacao();
         });
-        // Versão nova ativada por outra aba enquanto esta estava aberta: esta ainda usa a antiga
+        window.addEventListener('online', () => checarAtualizacao(true));
+
         const tinhaControle = !!navigator.serviceWorker.controller;
-        navigator.serviceWorker.addEventListener('controllerchange', () => { if (tinhaControle) exibirAviso(); });
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+            if (tinhaControle) aplicarNovaVersao();
+        });
     }
 
     // Objeto de tradução acessível para componentes
@@ -1553,7 +1574,7 @@
 
         if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js')
+                navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
                     .then(reg => monitorarServiceWorker(reg))
                     .catch(() => {});
             });

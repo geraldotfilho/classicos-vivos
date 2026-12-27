@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — PWA: atualização automática sempre que online (estante, livros e volumes offline)
+- Pedido do humano: baixar e aplicar automaticamente a versão mais nova sempre que o tablet estiver online, sem depender de clicar em 🔄 "Buscar a versão mais nova".
+- **Service Worker sem atraso de cache HTTP**: `register('./sw.js', { updateViaCache: 'none' })` em `assets/js/i18n-site.js` e `assets/js/livro.js` (elimina a espera de até 10 min do cache HTTP do GitHub Pages), com checagem imediata ao abrir, ao reconectar (`online`) e ao voltar do segundo plano (intervalo reduzido de 5 min para 30 s).
+- **Aplicação automática segura**: na estante (`i18n-site.js`), recarrega assim que a nova versão ativa (com trava de 10 s em `sessionStorage` contra loop); dentro do livro (`livro.js`), aplica na hora se estiver na capa ou nos primeiros 8 s sem leitura ativa, e se estiver no meio da leitura mostra o aviso e aplica ao voltar do segundo plano sem interromper a criança.
+- **Volumes baixados offline** (`assets/js/offline-manager.js`): `atualizarVolumesDesatualizados()` atualiza silenciosamente em segundo plano os volumes já baixados sempre que estiver online (e corrige a detecção de cache para volumes `vg-` de *Viagem*).
+- Conferido: sintaxe JS, `npm run build` e `npm run conferir` (0 erros). **Não conferido**: ciclo real de atualização automática no tablet após a primeira atualização para esta versão. Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Mini Enciclopédia: correção do idioma (`PT` = `'pt-BR'`) para tocar a voz da Grauben
 - Causa raiz da voz robótica no tablet (reportada pelo humano após atualizar as fotos): `lerEnciclopedia()` e `aquecerEnciclopedia()` em `assets/js/livro.js` checavam `idioma === 'pt'`, mas no motor o português é a constante `PT` (`'pt-BR'`), então a condição dava sempre falso e caía direto na voz do aparelho.
 - **Correção**: trocado `idioma === 'pt'` por `idioma === PT` nos dois pontos de `assets/js/livro.js`, e gerado novo `sw.js` (`66684c1f0a97`).

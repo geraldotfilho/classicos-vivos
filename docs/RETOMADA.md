@@ -36,7 +36,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 
 
 ## 3. O que espera o humano 🛑
 
-- **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (toque em 🔄 *"Buscar a versão mais nova"* na estante do tablet para pegar a versão `66684c1f0a97` com a correção de `idioma === PT` para a voz da Grauben e fotos leves 640×400), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
+- **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (após esta atualização, o tablet passa a baixar e aplicar versões novas automaticamente sempre que estiver online), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
 - **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra, e anotar na página "Viagem ao Centro da Terra: a Parte 3 para ler", na conta dele. As decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Jogar com o filho os laboratórios 7, 8 e 9** (`parte-3.html?page=3`, `?page=11`, `?page=14`) e ouvir as vozes. O que observar: caderno §9.
 - **Decidir**: o verbete RAIO da Mini Enciclopédia conta que um raio transforma ferro em ímã, no capítulo da tempestade (26). É a resposta do mistério da bússola, que Axel só descobre no 33. Sugestão: trocar o exemplo desse verbete (texto e áudio 💰).
