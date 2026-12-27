@@ -1,0 +1,48 @@
+// Falas do laboratório 8 (ficha: ./FICHA.md). [quem, texto]: a narração lê daqui.
+export const FALAS = {
+    parou: ['axel', 'Parou outra vez! O que será que empurra a gente?'],
+    tioFogo: ['tio', 'É o fogo, claro! Fogo empurra tudo!'],
+    escolha: ['axel', 'E você, o que acha? O fogo, a água ou as bolhas?'],
+    espia: ['axel', 'Vamos espiar lá embaixo! É de faz de conta: de verdade, ninguém chega perto.'],
+    junte: ['axel', 'Pedra derretida, cheia de bolhinhas! Passe o dedo nelas.'],
+    soluco: ['axel', 'Foi só um soluço! Junte mais bolhas.'],
+    foge: ['axel', 'Que bolhona! Ela não quer mais ficar no seu dedo!'],
+    subimos: ['tio', 'Opa! Subimos!'],
+    saiu: ['axel', 'A bolha escapou, e tudo parou. Junte outra!'],
+    acabou: ['axel', 'Acabaram as bolhas. Pedra QUENTE ainda tem, e água também.'],
+    fundo: ['axel', 'Mas a jangada não sai do lugar! Toque no fundo e chame mais bolhas.'],
+    eram: ['axel', 'Eram as bolhas! Sozinhas, são fraquinhas. Juntas, empurram nós três!'],
+    sabia: ['axel', 'E você já sabia!'],
+    naoFogo: ['axel', 'O fogo estava lá embaixo, e não empurrou nada. Que surpresa!'],
+    naoAgua: ['axel', 'A água só subiu de carona, igual à gente. Que surpresa!'],
+    tioBolhas: ['tio', 'Bolhas! Mais fortes do que eu!'],
+
+    sozinhas: ['axel', 'Olhe esse cantinho! Agora elas chegam sozinhas, uma por uma.'],
+    cheio: ['axel', 'Quando não cabe mais nenhuma, saem todas juntas!'],
+    tioAgora: ['tio', 'É agora! Segurem!'],
+    tioUe: ['tio', 'Ué. Não era, não.'],
+    faltava: ['axel', 'Meu tio avisou cedo demais. Ainda faltava bolha no cantinho!'],
+    suaVez: ['axel', 'Avise você! Quando o cantinho estiver quase cheio, toque em Segura.'],
+    segura: ['hans', 'Segura.'],
+    cedo: ['axel', 'Ufa, cansei o braço! Ainda faltava bolha.'],
+    deuTempo: ['axel', 'Deu tempo! Você soube antes do vulcão!'],
+    surpresa: ['axel', 'Esse pegou a gente de surpresa! Olhe o cantinho enchendo.'],
+    leu: ['tio', 'Você lê o vulcão como quem lê um livro!'],
+    dez: ['axel', 'Olhe o tamanho deste cantinho! Cabem dez!'],
+    trancao: ['tio', 'Então vai demorar mais. E vai ser um trancão!'],
+    luz: ['axel', 'Olhe lá em cima, tio! Uma luz!'],
+    nunca: ['axel', 'Ninguém deve entrar num vulcão. Nem eu queria entrar!'],
+
+    pedras: ['axel', 'Esta pedra é rala como mel. E esta é grossa como massa de pão.'],
+    pausa: ['axel', 'Na grossa, a espera vai ser mais comprida ou mais curta?'],
+    grossa: ['axel', 'Mais comprida! Elas custam a se juntar. E o tranco sai maior!'],
+
+    dois: ['axel', 'Dois cantinhos, um pequeno e um grande! Avise só no trancão.'],
+    doisNao: ['axel', 'Esse foi só um soluço. O trancão vem quando os dois enchem juntos.'],
+    doisSim: ['axel', 'Soluço, soluço, trancão! E depois começa tudo de novo.'],
+
+    vulcao: ['axel', 'Agora o vulcão é você! Quantas bolhas cabem no seu cantinho?'],
+    passe: ['axel', 'Passe para alguém. Quem pegar não pode espiar, só escutar!'],
+    conte: ['axel', 'Conte as notas até o tranco. Depois, avise você!'],
+    semVer: ['tio', 'Sem espiar! Como foi que você soube?']
+};

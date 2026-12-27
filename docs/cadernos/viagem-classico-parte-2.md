@@ -198,6 +198,7 @@ O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cor
 - `VG` e `Laboratorio` estão repetidos nas Partes 1 e 2. Antes da Parte 3, vale pô-los num arquivo só da obra ([backlog](../BACKLOG.md)).
 
 ## 9. Lições
+O humano achou que a parte "ficou muito boa" (2026-12-27). O método virou [receita](../receitas/VIAGEM-NOITE-AUTONOMA.md), para a Parte 3.
 - **Laboratório responde ao que o personagem precisa saber agora.** Mover o corte de dois capítulos bastou para os três nascerem da história.
 - **Uma cabeça por laboratório** (ciência, jogo, código, arte e teste) andou mais depressa que quatro papéis separados, e o crivo antes de programar pegou os defeitos no papel.
 - **Pinte pela escaleta e escreva ao mesmo tempo**: para 35 gravuras, foram 16 novas tentativas, para casar com o texto ou por erro, ~US$ 0,45, e a noite ganhou uma hora.

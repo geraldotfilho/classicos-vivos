@@ -23,19 +23,21 @@ Atualizado em **2026-12-27**. Só o que vale hoje: o passado está em [`HISTORIC
 | Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en | pt, en | não |
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | ✅ publicada | pt | pt | não |
 | Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | ✅ publicada | pt | pt | não |
+| Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | 📝 rascunho | pt | voz do aparelho | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 e 2 publicadas na estante principal** com narração PT-BR completa e 6 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md)); falta a Parte 3. A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 e 2 publicadas na estante principal** com narração PT-BR completa e 6 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md)), e a **Parte 3**, a última, tem texto e gravuras em rascunho desde 2026-12-27 ([caderno P3](cadernos/viagem-classico-parte-3.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
 
 ## 2. Próximo passo
 
-1. ***Viagem ao Centro da Terra***, o clássico (A-20): Partes 1 e 2 publicadas e narradas em PT-BR (2026-12-27). Próximo: ouvir a narração (especialmente a nova voz grave/rouca de Hans) e iniciar a **Parte 3** (laboratórios 7 a 9).
+1. ***Viagem ao Centro da Terra***, o clássico (A-20): Partes 1 e 2 publicadas e narradas em PT-BR (2026-12-27). **Parte 3** em rascunho desde 2026-12-27; os laboratórios 7 a 9 estão em produção ([caderno](cadernos/viagem-classico-parte-3.md) §6, [receita](receitas/VIAGEM-NOITE-AUTONOMA.md)).
 2. **Escolher o acorde** de *Robin Hood*, Parte 4, pág. 17 (`BACKLOG.md` M-17).
 3. **Narração cortada de *Dom Quixote*** (A-12): a tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 
 ## 3. O que espera o humano 🛑
 
 - **Ouvir a narração PT-BR das Partes 1 e 2 de *Viagem*** (já na estante principal), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), e conferir os laboratórios no tablet com o filho.
+- **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra. As dez decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Ouvir** as páginas regravadas em 2026-12-23 de *Robin Hood*: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
 - **Ouvir** a narração inglesa de *Robin Hood* nos pontos de [`narracao/qa-robin-hood-en.md`](narracao/qa-robin-hood-en.md). Frase reprovada se refaz sozinha (`TODO-NARRACAO.md` §13), com autorização.
 - **Ouvir** as seis canções em inglês, primeiro *When We Share, It Multiplies* (Parte 6, pág. 15), cuja última estrofe parece encurtada. Ele combinou: nova tomada só da que não gostar.
@@ -57,6 +59,8 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 
 - **Sem `node_modules` na nuvem**: ver `CLAUDE.md`.
 
 ## 6. Frases para abrir uma sessão
+
+**Parte 3 de *Viagem***: copie a encomenda de [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md) §1.
 
 > Liste os pedidos de revisão do site. (Depois da lista: pode a 126, a 127 e a 128. [Autorizo a API paga até US$ X para isto.])
 

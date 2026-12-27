@@ -1,0 +1,56 @@
+// Falas do laboratório 9 (ficha: ./FICHA.md). [quem, texto]: a narração lê daqui.
+export const FALAS = {
+    gire: ['axel', 'Duas bússolas iguais, e cada uma aponta para um lado! Gire as caixinhas.'],
+    teimosa: ['grauben', 'Que teimosas! A caixa gira, e a agulha fica.'],
+    palpite: ['axel', 'Uma das duas está mentindo. Qual você acha que é?'],
+    cortina: ['grauben', 'A torre do sino fica no norte. Abra a cortina, para a gente conferir!'],
+    torre: ['grauben', 'Lá está ela! A minha mostra a torre. A sua mostra o contrário!'],
+    minha: ['axel', 'Então quem mente é a minha. E eu nem desconfiei!'],
+    mapaTio: ['tio', 'E eu que já ia jogar fora o mapa!'],
+
+    desde: ['grauben', 'Mas desde quando? Você desenhou a flechinha dela no caderno!'],
+    regra: ['axel', 'Eu desenho sempre assim: embaixo, o que ficou para trás.'],
+    atras: ['axel', 'E a ponta vermelha mostrava isso: o que ficou para trás. Vire a página!'],
+    semFlecha: ['axel', 'A tempestade! Nesse dia eu nem olhei a bússola.'],
+    quando: ['grauben', 'Olhe as pontas vermelhas. Em que dia aconteceu alguma coisa com elas?'],
+    ainda: ['axel', 'Aqui ela ainda mostra o que ficou para trás. Foi depois!'],
+    antes: ['axel', 'Aqui ela já está ao contrário. Foi antes!'],
+    foi: ['axel', 'O dia da tempestade! O dia da bola de luz!'],
+
+    sera: ['grauben', 'Será que foi ela? Vamos testar, com uma porção de agulhas!'],
+    passeie: ['axel', 'É só um desenho: de raio de verdade, a gente foge. Leve a luz para passear!'],
+    roda: ['grauben', 'Elas fazem uma roda em volta da luz! Agora solte.'],
+    voltam: ['grauben', 'As de longe voltaram.'],
+    ficaram: ['axel', 'Mas as que estavam bem embaixo dela ficaram viradas!'],
+    ninguem: ['grauben', 'Todas voltaram. E se a luz passar bem por cima delas?'],
+    minhaVez: ['axel', 'Esta é a minha bússola. Passe a luz por cima, como naquele dia!'],
+    culpada: ['axel', 'Foi ela! Virou a minha agulha, e eu nem vi.'],
+
+    mapa: ['grauben', 'Este é o caminho, do jeito que a sua bússola contou.'],
+    meiaVolta: ['axel', 'A gente foi até o meio do mar, deu meia-volta e parou na mesma praia.'],
+    desvire: ['grauben', 'Mas há flechinhas que mentem! Toque nelas, para desvirar.'],
+    paraTras: ['grauben', 'Ué! Assim a jangada anda para trás! Esta flechinha não mentia.'],
+    mexeu: ['axel', 'O caminho se mexeu! Ainda há outra que mente.'],
+    onde: ['grauben', 'Siga a linha com os olhos. Em que praia a jangada parou? Toque nela!'],
+    daqui: ['axel', 'Daí a gente saiu. Siga a linha até o fim!'],
+    outra: ['axel', 'É outra praia! Por isso não havia nenhuma pegada nossa!'],
+    atravessamos: ['axel', 'A gente nunca voltou. A gente atravessou o mar!'],
+    uvas: ['grauben', 'E olhem quem fica pertinho dela: o vulcão das uvas!'],
+    briguei: ['tio', 'E eu que briguei com o mar! Coitado do mar!'],
+
+    viagem: ['grauben', 'Inventei outra viagem! Leve a jangada até a ilha. A bola passou neste dia.'],
+    duasBolas: ['grauben', 'Agora a bola passou duas vezes! Quais flechinhas mentem?'],
+    chegou: ['axel', 'Chegou à ilha! Mentiam só as de depois da bola.'],
+    entre: ['axel', 'Mentiam só as do meio! Na segunda vez, a bola desvirou a agulha.'],
+
+    nevoeiro: ['axel', 'Que nevoeiro! Não se vê a torre. Uma das três mente. Qual?'],
+    discorda: ['grauben', 'Isso! Duas concordam. Quem mente é a outra.'],
+    concorda: ['grauben', 'Essa concorda com uma colega. Procure a que ficou sozinha.'],
+    sobrou: ['tio', 'Só sobrou a mentirosa! Para que lado fica a torre?'],
+    contrario: ['grauben', 'Quem mente sempre igual também ajuda: é só ir ao contrário!'],
+    aliNao: ['axel', 'Ali não está. Lembre que esta bússola mente!'],
+
+    figura: ['grauben', 'Vire só as agulhas marcadas. Se passar duas vezes, ela desvira!'],
+    igual: ['axel', 'Ficou igualzinho!'],
+    invente: ['grauben', 'Agora desenhe o que você quiser!']
+};
