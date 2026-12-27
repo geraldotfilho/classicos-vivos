@@ -95,7 +95,9 @@ Eles estão numa jangada, em cima do dono daqueles dentes. Antes de remar para q
 - `node tools/laboratorios/mordida/partida.cjs <largura> <altura> [historia|falta|duas|come|ajuda]`: a partida por toques, com erros de propósito, com um servidor na raiz do projeto, na porta 8124.
 - **Atalhos no endereço**: `?fase=ferro|crescer|deitar|golfinho|mar|peixe|falta|duas|come|fim`; `&rodada=N` (falta e duas); `&boca=ponta|chato|serra` (come); `?rapido=1`; `?medir=1`; `?q=0..4` (qualidade).
 
-RESULTADO
+**Passou com a arte final (2026-12-27)**: `testar.mjs`; os cinco trechos em 1280 × 800 e em 800 × 1280; a história e um degrau em 1280 × 672 e em 800 × 1130. Capturas olhadas nas duas posições.
+
+**Não foi conferido**: o tablet de verdade (fluidez e toque), os sons de ouvido, as vozes (ainda não gravadas) e a criança jogando. Em 1280 × 672, no degrau "Duas mordidas", a legenda encosta na borda de baixo da boca chata, sem atrapalhar o toque.
 
 ## O que observar no teste com a criança
 - Ela entende sozinha que a boca se arrasta ou se toca? Alisa a massa e morde de novo, só por gosto?
