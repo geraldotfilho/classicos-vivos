@@ -737,7 +737,7 @@ function montarLivro() {
                 <h2 id="enc-titulo" class="font-display font-bold text-2xl sm:text-3xl text-teal-950 leading-tight"></h2>
             </div>
             <figure id="enc-foto-wrap" class="enc-foto-wrap hidden">
-                <img id="enc-foto" class="enc-foto" alt="" loading="lazy" />
+                <img id="enc-foto" class="enc-foto" alt="" decoding="async" />
                 <figcaption id="enc-credito" class="enc-credito"></figcaption>
             </figure>
             <p id="enc-texto" class="enc-texto"></p>
@@ -1489,14 +1489,15 @@ function temEnciclopedia() {
 function verbeteEnciclopedia(slugPalavra, wordText) {
     const mapa = mapaEnciclopedia();
     if (!mapa) return null;
-    const chave = slugPalavra || Texto.slug(wordText || '');
+    let chave = slugPalavra || Texto.slug(wordText || '');
     let item = mapa[chave];
-    if (typeof item === 'string') item = mapa[item];
-    else if (item && item.alias) item = mapa[item.alias];
-    return item || null;
+    if (typeof item === 'string') { chave = item; item = mapa[chave]; }
+    else if (item && item.alias) { chave = item.alias; item = mapa[chave]; }
+    return item ? { ...item, _slug: chave } : null;
 }
 
 let encTextoAtual = '';
+let encAudioAtual = '';
 
 function openEnciclopediaCard(verbete, wordText, emoji) {
     const titulo = verbete.titulo || wordText;
@@ -1531,6 +1532,8 @@ function openEnciclopediaCard(verbete, wordText, emoji) {
     }
 
     encTextoAtual = `${titulo}. ${verbete.texto || ''}${verbete.exemplo ? ' ' + verbete.exemplo : ''}`.trim();
+    const baseAudio = LIVRO.enciclopediaAudio || window.ENCICLOPEDIA_AUDIO || '';
+    encAudioAtual = verbete.audio || (baseAudio && verbete._slug ? `${baseAudio}${verbete._slug}.mp3` : '');
 
     const modal = document.getElementById('enciclopedia-modal');
     const card = document.getElementById('enc-card');
@@ -1549,11 +1552,44 @@ function closeEnciclopediaCard() {
     calarTudo();
 }
 
-function lerEnciclopedia() {
-    if (!encTextoAtual) return;
-    playSound('wordPop');
+const encAquecidos = new Set();
+function aquecerEnciclopedia(i) {
+    if (!temEnciclopedia() || !LIVRO.paginas[i]) return;
+    const sec = document.getElementById(`page-${i}`);
+    if (!sec) return;
+    const baseAudio = LIVRO.enciclopediaAudio || window.ENCICLOPEDIA_AUDIO || '';
+    const fotos = [];
+    sec.querySelectorAll('.literacy-word[data-slug]').forEach(el => {
+        const v = verbeteEnciclopedia(el.dataset.slug, el.dataset.palavra);
+        if (!v) return;
+        if (v.foto) fotos.push(v.foto);
+        const audio = v.audio || (baseAudio && v._slug ? `${baseAudio}${v._slug}.mp3` : '');
+        if (audio && idioma === PT && !encAquecidos.has(audio)) {
+            encAquecidos.add(audio);
+            fetch(audio).catch(() => encAquecidos.delete(audio));
+        }
+    });
+    if (fotos.length) warmImages(fotos);
+}
+
+function lerEnciclopedia(comPop = true) {
+    if (!encTextoAtual && !encAudioAtual) return;
+    if (comPop) playSound('wordPop');
     calarTudo();
-    falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {});
+    const modal = document.getElementById('enciclopedia-modal');
+    const aparelho = () => {
+        if (!modal || !modal.classList.contains('is-open')) return Promise.resolve();
+        return encTextoAtual ? falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {}) : Promise.resolve();
+    };
+    if (encAudioAtual && idioma === PT) {
+        tocarGravacao(encAudioAtual).catch(err => {
+            if (err && err.name === 'AbortError') return;
+            if (!modal || !modal.classList.contains('is-open')) return;
+            return aparelho();
+        });
+    } else {
+        aparelho();
+    }
 }
 
 function speakWord(element, wordText, syllablesText, emoji) {
@@ -1572,6 +1608,7 @@ function speakWord(element, wordText, syllablesText, emoji) {
     if (verbete) {
         stopReadingPage();
         openEnciclopediaCard(verbete, wordText, emoji);
+        lerEnciclopedia(false);
         return;
     }
 
@@ -4658,8 +4695,12 @@ function goToPage(index, options = {}) {
 
     // Aquece o cache com todas as ilustrações desta página e da próxima (e as falas gravadas das atividades)
     aquecerFalas(currentPage);
+    aquecerEnciclopedia(currentPage);
     warmImages(allSceneSrcs(currentPage));
-    if (currentPage + 1 < totalPages) warmImages(allSceneSrcs(currentPage + 1));
+    if (currentPage + 1 < totalPages) {
+        warmImages(allSceneSrcs(currentPage + 1));
+        aquecerEnciclopedia(currentPage + 1);
+    }
     if (window.CVColaboracao && window.CVColaboracao.aoIrParaPagina) {
         window.CVColaboracao.aoIrParaPagina(currentPage);
     }

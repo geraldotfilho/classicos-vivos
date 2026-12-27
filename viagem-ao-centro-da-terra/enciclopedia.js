@@ -7,13 +7,14 @@
    Regra de ouro da obra: nenhum verbete entrega o mistério do livro (se o
    meio da Terra é quente ou frio) antes do capítulo final.
    ========================================================================= */
+window.ENCICLOPEDIA_AUDIO = './audio/enciclopedia/';
 window.ENCICLOPEDIA = {
     'geologo': {
         titulo: 'Geólogo',
         emoji: '🪨',
         foto: './imagens/enciclopedia/geologo.webp',
-        alt: 'Martelo de geólogo apoiado em camadas de rocha natural',
-        credito: 'Foto: Wikimedia Commons (CC BY-SA 3.0)',
+        alt: 'Geólogo com crianças observando camadas de rocha natural ao ar livre',
+        credito: 'Foto: Wikimedia Commons (CC BY-SA 2.0)',
         texto: 'É o cientista que estuda as rochas, as montanhas, os vulcões e tudo o que forma o planeta Terra. Olhando uma pedra de perto, o geólogo descobre como ela nasceu há milhões de anos.',
         exemplo: 'Os geólogos levam lupa, caderno e um martelo especial para quebrar lasquinhas de rocha e observar os grãos lá dentro.'
     },
@@ -39,8 +40,8 @@ window.ENCICLOPEDIA = {
         titulo: 'Lupa',
         emoji: '🔍',
         foto: './imagens/enciclopedia/lupa.webp',
-        alt: 'Lupa de vidro com cabo',
-        credito: 'Foto: Wikimedia Commons (Domínio Público)',
+        alt: 'Lupa clássica de vidro com cabo para observar detalhes de perto',
+        credito: 'Foto: Wikimedia Commons (CC BY 2.0)',
         texto: 'É uma lente de vidro encurvada que faz coisas pequenininhas parecerem bem maiores quando olhamos através dela. A curva do vidro desvia a luz e aumenta a imagem.',
         exemplo: 'Com uma lupa, um grão de areia que parece só um pontinho vira uma pedrinha cheia de cores e formatos diferentes.'
     },
@@ -112,9 +113,8 @@ window.ENCICLOPEDIA = {
         titulo: 'Termômetro',
         emoji: '🌡️',
         foto: './imagens/enciclopedia/termometro.webp',
-        alt: 'Termômetro de vidro marcando a temperatura em graus Celsius',
-        credito: 'Foto: Wikimedia Commons (CC BY-SA 3.0)',
-        ajuste: 'contain',
+        alt: 'Termômetro de vidro antigo ao lado do seu estojo',
+        credito: 'Foto: Wikimedia Commons (CC BY-SA 4.0)',
         texto: 'É o instrumento que mede a temperatura, mostrando se algo está quente ou frio. Dentro do tubinho de vidro há um líquido que se estica quando esquenta e encolhe quando esfria.',
         exemplo: 'É o mesmo aparelho que usamos para ver se estamos com febre ou para saber a temperatura do dia!'
     },
