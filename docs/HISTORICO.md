@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Rascunho com narração própria (`narracaoNoRascunho: true`) na Parte 3 de Viagem
+- Retorno do humano: a Parte 3 continuava abrindo com voz do aparelho no tablet porque `rascunho: true` em `assets/js/livro.js` só liberava a narração gravada com `?narracao=1` na URL.
+- **Mudança**: `assets/js/livro.js` agora aceita `LIVRO.narracaoNoRascunho: true` (além de `?narracao=1`), habilitado em `viagem-ao-centro-da-terra/parte-3.html` para o rascunho abrir direto com as vozes gravadas sem precisar mexer na URL.
+- Conferido: `npm run build` e `npm run conferir` (0 erros). Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Teste `--vozes-separadas` em Viagem P3 p1 (vozes do livro idênticas às dos laboratórios)
 - Retorno do humano ao ouvir o livro: Axel e o tio soavam mais adultos/diferentes dos laboratórios. Diagnóstico confirmado de ouvido: no modo multi-falante (2 vozes) da API `interactions`, o `gemini-3.8-flash-tts` quase ignora o `style` e nivela as vozes; no modo 1 voz (usado nos laboratórios e na `amostra.mp3`), o `style` é obedecido com fidelidade.
 - **Mudança**: adicionada a opção `--vozes-separadas` em `tools/gravar-narracao.mjs` (usa a síntese de 1 voz por turno, já existente para vozes desenhadas, e emenda os turnos) e alinhado o `estilo` de Axel em `viagem-ao-centro-da-terra/audio/narracao/elenco.json`.

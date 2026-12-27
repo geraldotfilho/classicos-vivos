@@ -78,7 +78,7 @@ const PREF_MAIUSCULAS = 'cv-maiusculas';
    da parte publicada seriam de outro texto; `?narracao=1` libera a gravação para a escuta da fase 6) e
    guarda o progresso à parte, sem mexer no "Continuar lendo" da estante. */
 const RASCUNHO = !!LIVRO.rascunho;
-const NARRACAO_NO_RASCUNHO = RASCUNHO && new URLSearchParams(window.location.search).get('narracao') === '1';
+const NARRACAO_NO_RASCUNHO = RASCUNHO && (!!LIVRO.narracaoNoRascunho || new URLSearchParams(window.location.search).get('narracao') === '1');
 
 function chaveProgressoLivro() {
     const id = LIVRO.id || `${LIVRO.obra || 'livro'}-parte-${LIVRO.parte || 1}`;
