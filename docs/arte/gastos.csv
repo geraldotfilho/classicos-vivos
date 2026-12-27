@@ -158,3 +158,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p7-pegadas-v3",1,1,2637,1120,1112,0.0229
 2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-9.mjs --ids quarto-d,bussolas,cortina-torre,folhas-1,folhas-2,folhas-3,mapa,tempestade,campo,grauben-fala",10,10,23740,11200,21111,0.2650
 2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids jangada-espera-pes",1,1,2917,1120,1615,0.0250
+2026-12-27T18:44,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids jangada-segura,jangada-susto,jangada-alegre",3,3,8790,3360,6915,0.0829
+2026-12-27T18:44,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-9.mjs --ids grauben-alegre",1,1,2502,1120,949,0.0222

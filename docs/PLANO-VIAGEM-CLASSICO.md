@@ -22,7 +22,7 @@ Axel mora com o tio, um professor de pedras que não sabe esperar. De um livro v
 - **O coração**: o tio aprende a esperar e a mostrar que ama; Axel ganha coragem, exagera na pressa e aprende com isso.
 
 ## 3. O enredo, capítulo a capítulo
-**31 capítulos de texto (13 + 8 + 10).** Só o que acontece, para ser fácil de mudar. Títulos provisórios. A Parte 1 passou de 8 para 13 capítulos na escaleta (decisão do humano, 2026-12-25); por isso, documentos de antes dessa data usam os números antigos nas Partes 2 e 3 (some 5).
+**33 capítulos de texto (13 + 8 + 12).** Só o que acontece, para ser fácil de mudar. Títulos provisórios. A Parte 1 passou de 8 para 13 capítulos na escaleta (decisão do humano, 2026-12-25); por isso, documentos de antes dessa data usam os números antigos nas Partes 2 e 3 (some 5).
 
 ### Parte 1 · O papel que caiu do livro
 ✅ Escaleta aprovada (2026-12-25), com todos os detalhes no [caderno](cadernos/viagem-classico-parte-1.md) §1, que vale sobre este resumo. Um bilhete tira Axel de casa. Ele resiste à viagem, até o dia em que só ele vê a sombra e escolhe falar. **Termina** no fundo do poço do vulcão: Axel estica o braço, e o polegar quase cobre o céu inteiro.
@@ -60,47 +60,51 @@ A Terra põe os três à prova. O tio, que parecia só pensar na viagem, mostra 
 | 21 | Que barulho é esse? | Axel acorda com o tio cuidando dele, sem pressa nenhuma. Há luz, vento e som de ondas. O tio fala em embarcar. Axel acha que está sonhando, sai da gruta e vê um mar. | XXIX–XXX |
 
 ### Parte 3 · O que havia lá embaixo
+📝 Em rascunho desde 2026-12-27, à espera da leitura do humano. A escaleta detalhada está no [caderno](cadernos/viagem-classico-parte-3.md) §1, que vale sobre este resumo. O plano previa 10 capítulos; a noite fez 12, para cada laboratório ficar entre dois capítulos e o fim não sair apertado.
+
 Um mundo onde os olhos se enganam. Agora é Axel quem tem pressa, e a pressa os devolve por onde ninguém esperava. **Termina** em casa, com a bússola explicada e uma página ainda fechada.
 
 | | Capítulo | O que acontece | Verne |
 | :--- | :--- | :--- | :--- |
-| 22 | A floresta de cogumelos | Uma luz sem sol, que ninguém sabe explicar, cogumelos maiores que casas, ossos enormes na areia. E o ar é gostoso: mais um ponto para o tio. Os três fazem uma jangada, e o porto ganha o nome de Grauben. Axel, que tinha medo de tudo, é o primeiro a querer embarcar. | XXX–XXXII |
-| 23 | Seis monstros, ou dois? | Hans pesca um peixe sem olhos. Um ferro jogado na água volta mordido. "Dentes", diz Hans. Surgem focinho, casco, pescoço, cauda: parecem seis bichos. "Dois", diz Hans. Os gigantes se enfrentam, mergulham, e o mar se acalma. | XXXII–XXXIII |
-| 24 | A ilha que soprava | Outro monstro, soprando água até as nuvens? "Ilha", diz Hans. Axel pula nela antes de todos. É um jato de água fervendo: ponto para Axel, e o tio fica calado. É sábado, e Hans cobra no meio do mar. | XXXIII–XXXIV |
-| 25 | A bola de fogo | Tempestade! Todos se amarram. Uma bola de luz passeia pela jangada, passa rente à bússola, e a bota de Axel, cheia de pregos, gruda no ferro. O vento os leva sem que saibam para onde. | XXXV |
-| 26 | A bússola diz que voltamos | Chegam a uma praia, e o tio festeja: atravessaram! Mas a ponta vermelha diz que é o mesmo lado de onde saíram. O tio fica furioso. As pedras são parecidas, só que não há nenhuma pegada nem lasca da jangada. Axel anota. | XXXVI–XXXIX |
-| 27 | A floresta sem sombra | Uma floresta sem cor, onde nada faz sombra. Lá dentro, mastodontes vivos! E, bem longe, um vulto parado. Alguém, ou uma árvore? Eles saem de mansinho, e Axel nunca soube. | XXXVII–XXXIX |
-| 28 | A pressa de Axel | Um punhal muito velho e as letras A. S.: Saknussemm passou ali! Mas uma pedra tapa o túnel. O tio quer examinar com calma; Axel não aguenta esperar: "Vamos explodir logo!" Hans prepara tudo sozinho, e os três esperam longe, na jangada, contando: cinco, quatro, três… BUM! A pedra some, um abismo se abre, e o mar inteiro escorre por ele com a jangada. | XXXIX–XLI |
-| 29 | Que sorte, um vulcão! | "Foi culpa minha", diz Axel. O tio segura a mão dele. Caem, param e começam a subir. Esquenta, esquenta. Axel acha que é um terremoto. O tio lê os sinais e sorri: é um vulcão, e é a saída. | XLI–XLIII |
-| 30 | Que lugar é este? | A bússola dizia norte, e Axel espera neve. Abre os olhos entre uvas, sol e mar azul. O tio pergunta em várias línguas, até uma criança, que lhes oferece uvas, responder: "Stromboli!" Ele olha a fumaça e ri: Axel tinha razão, lá embaixo é quente, tão quente que derrete pedra. E o túnel fresquinho? Isso ninguém explicou ainda. É sábado: Hans recebe, sorri pela primeira vez e diz adeus. | XLIII–XLV |
-| 31 | O segredo da bússola | Em casa, uma pulga atrás da orelha: por que a bússola dizia norte? Axel estranha a agulha. Grauben põe a dela ao lado: as pontas vermelhas apontam para lados contrários! No caderno está a resposta: a bola de fogo virou a agulha. "Então nunca voltamos. Atravessamos o mar! E Saknussemm também!" A página dobrada fica fechada. | XLV |
+| 22 | A floresta de cogumelos | Uma luz sem sol, cogumelos maiores que casas, um osso maior que Axel. O ar é gostoso: ponto para o tio (6 a 4). | XXX |
+| 23 | O porto de Grauben | A jangada, o porto com o nome de Grauben, a regra da bússola: a ponta vermelha mostra o que ficou para trás. Um ferro volta mordido. "Dentes", diz Hans. | XXXI–XXXII |
+| 24 | Seis monstros, ou dois? | Focinho, casco, pescoço, cauda… "Dois", diz Hans. Os gigantes brigam, mergulham, e o mar se acalma. | XXXIII |
+| 25 | A ilha que soprava | O outro monstro é uma ilha com um jato de água quente: ponto para Axel (6 a 5). É sábado, e Hans cobra no meio do mar. | XXXIV |
+| 26 | A bola de fogo | Tempestade. Uma bola de luz passeia pela jangada e para em cima da bússola; a bota de Axel gruda no ferro. | XXXV |
+| 27 | A bússola diz que voltamos | O tio festeja a travessia, mas a ponta vermelha diz que é o mesmo lado de onde saíram. Só que não há nenhuma pegada. Axel anota. | XXXVI–XXXVII |
+| 28 | A floresta sem sombra | Uma mata sem cor, mastodontes vivos e um vulto, muito longe. | XXXVII–XXXIX |
+| 29 | A pressa de Axel | A. S. na pedra, e uma rocha no caminho. É Axel quem grita "Depois, depois!". Hans explode a pedra, e o mar escorre por um buraco, com a jangada. | XXXIX–XLI |
+| 30 | Que sorte, um vulcão! | "Foi culpa minha." O tio segura a mão dele. A água sobe, tudo esquenta, e o vulcão empurra aos trancos. | XLI–XLIII |
+| 31 | Que lugar é este? | Axel espera neve, de cachecol, e abre os olhos entre uvas: Stromboli. "Axel tinha razão", escreve o tio. Hans sorri e vai embora. | XLIII–XLV |
+| 32 | Quem está mentindo? | Em casa, uma pulga atrás da orelha. Duas bússolas iguais, e as pontas vermelhas apontam para lados contrários. | XLV |
+| 33 | A página dobrada | O caderno mostra o dia em que a agulha virou. "A gente nunca voltou! Nós atravessamos o mar!" A página fica fechada. | XLV |
 
 ## 4. Onde a história deixa uma pergunta no ar
 São os **lugares** dos laboratórios. Os da Parte 1 já têm conceito ([caderno](cadernos/viagem-classico-parte-1.md) §7); o jogo de cada um espera o texto (receita da obra §5).
 
 | Parte 1 | Parte 2 | Parte 3 |
 | :--- | :--- | :--- |
-| depois do 2: com qual areia este grão se parece? | depois do 14: por que não esquenta? | no 23: de quem são estes dentes? |
-| depois do 6: como saber o que tem dentro sem abrir? | depois do 15: por que há conchas aqui? | depois do 29: como um vulcão empurra? |
-| depois do 11: quando a sombra fica mais curtinha? | depois do 19: a que distância está a voz? | no 31: quem mente, a bússola ou eles? |
+| depois do 2: com qual areia este grão se parece? | depois do 14: por que não esquenta? | 7, depois do 23: de quem são estes dentes? |
+| depois do 6: como saber o que tem dentro sem abrir? | depois do 15: por que há conchas aqui? | 8, depois do 30: como um vulcão empurra? |
+| depois do 11: quando a sombra fica mais curtinha? | depois do 19: a que distância está a voz? | 9, depois do 32: qual das bússolas mente? |
 
 **Ideias já levantadas**, para a equipe de cada laboratório: areia de vulcão com lupa e ímã; balança e três mochilas; arrastar o sol e ver a sombra; sonda e termômetro; fósseis em camadas; som na pedra; dentes e moldes; pressão do vulcão; ímãs, agulha e a sombra de uma vara. De reserva: boia ou afunda; dividir a sopa; achar água pelo som.
 
 ## 5. Fios (plantar e colher)
 | Fio | Planta | Colhe |
 | :--- | :--- | :--- |
-| As duas bússolas iguais | 8 (as duas apontam para o mesmo lado), 25 (a bola de luz) | 26, 30, **31** (apontam para lados contrários) |
-| Nenhuma pegada | 26 | 31 |
-| Quente ou não? (o placar) | 5, 6, 7 | 14, 17, 18, 22, 24, 29, **30** |
-| Saknussemm | 2, 4, 9 | 11, 28, 31 |
-| A sombra | 2, 4 | 12; e a floresta sem sombra, 27 |
-| A página dobrada | 7 | 19 (a tentação), **31** |
+| As duas bússolas iguais | 8 (as duas apontam para o mesmo lado), 23 (a regra), 26 (a bola de luz) | 27, 31, 32, **33** |
+| Nenhuma pegada | 27 | 33 |
+| Quente ou não? (o placar) | 5, 6, 7 | 14, 17, 18, 22, 25, 30, **31** |
+| Saknussemm | 2, 4, 9 | 11, 29, 33 |
+| A sombra | 2, 4 | 12; e a floresta sem sombra, 28 |
+| A página dobrada | 7 | 19 (a tentação), **33** |
 | Quem se perde, para | 8 | 19 |
 | Axel se cala | 3 | 12 (ele fala) |
-| O tio lê e vai; a pressa troca de dono | 1 (o tio) | 22 e 24 (Axel se anima), 28, 29 |
-| A luz que o tio deixa acesa, fingindo que esqueceu | 1 | 13; e, se couber, quando Axel está só, 19 a 21 |
-| Hans: uma palavra e o sábado | 9 | 17, 18, 23, 24, 30 |
-| A fumaça que avisa | 10 | 29 |
+| O tio lê e vai; a pressa troca de dono | 1 (o tio) | 23 e 25 (Axel se anima), 29, 30; e a calça na cama, 33 |
+| A luz que o tio deixa acesa, fingindo que esqueceu | 1 | 13; 33 |
+| Hans: uma palavra e o sábado | 9 | 17, 18, 24, 25, 31 |
+| A fumaça que avisa | 10 | 30 |
 
 ## 6. O que fica de fora
 - **Trem, hotéis, autoridades, jantares**: só atrasam a descida.
@@ -150,4 +154,4 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 2. ✅ Texto e ilustrações da Parte 1 em rascunho (2026-12-25); espera a leitura do humano.
 3. ✅ Os três laboratórios da Parte 1, em teste (2026-12-25).
 4. ✅ Parte 2 em rascunho, com os laboratórios 4 a 6 (2026-12-26); espera a leitura do humano.
-5. Parte 3: numa sessão nova, pela [receita da noite autônoma](receitas/VIAGEM-NOITE-AUTONOMA.md), quando ele encomendar (decisão do humano, 2026-12-27; antes, esperava as notas dele às Partes 1 e 2). As notas que houver entram primeiro.
+5. ✅ Parte 3 em rascunho, com os laboratórios 7 a 9 (2026-12-27); espera a leitura do humano. As notas dele às três partes entram juntas, e só depois vêm a narração dos capítulos e a publicação.
