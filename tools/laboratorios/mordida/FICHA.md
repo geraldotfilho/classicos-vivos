@@ -1,6 +1,6 @@
 # Ficha do laboratório 7: A mordida
 
-**Onde parei**: jogo inteiro e três degraus andando, com arte provisória (as pinturas são manchas de cor). Próximo: partida por toques, depois a arte.
+**Onde parei**: jogo inteiro, três degraus e arte final. Falta gravar as 45 falas (`voz/indice.json` está vazio), ouvir os sons e testar no tablet de verdade.
 
 Lugar: entre os capítulos 23 e 24 · Pasta: `tools/laboratorios/mordida/`
 
@@ -31,7 +31,7 @@ Eles estão numa jangada, em cima do dono daqueles dentes. Antes de remar para q
 1. **Morder.** Três bocas de massa, abertas, em volta de uma barra mole. Tocar numa (ou arrastá-la) faz a boca descer e fechar. Passar o dedo na barra alisa, e dá para morder tudo de novo.
 2. **O palpite.** O ferro aparece atrás da barra, com furos redondos. "Qual destas bocas fez isto?" Ela leva uma boca ao ferro.
 3. **A prova.** O ferro é duro: a boca só desce se cada dente achar um furo. O chato bate e fica em cima. O de serrinha é uma tira fina, e o furo é redondo. O de ponta combina... e também não entra! Os outros dentes batem.
-4. **Crescer.** Uma argola no focinho. Ela puxa: a boca estica, os dentes se afastam, os furos vão acendendo. No tamanho certo a boca afunda. Passou? Desencaixa, e ela volta um pouquinho. Meu tio: "Mais! Mais!" Axel: "Já chega!"
+4. **Crescer.** Uma argola no focinho. Ela puxa: a boca estica, os dentes se afastam, os furos vão acendendo. No tamanho certo a boca afunda sozinha. Meu tio: "Mais! Mais!" Axel: "Já chega!"
 5. **Deitar do lado.** Ela arrasta Axel para junto da boca. A boca é maior.
 6. **Quantas cabeças?** Hans fez um golfinho de massa. Com o dedo, a criança põe cabeças em fila até o rabo: cinco. Agora na água, com a cabeça grande: uma, duas (já passou da jangada), três, quatro, cinco. Fica uma sombra comprida, que passeia e some.
 7. **O peixe.** De volta à barra. A boca chata segura um peixe de massa: ela puxa, e ele escorrega. A de ponta segura firme. Dente de ponta é de segurar peixe. "Hans, eu estou com cheiro de peixe?" "Muito."
@@ -41,11 +41,11 @@ Eles estão numa jangada, em cima do dono daqueles dentes. Antes de remar para q
 | :--- | :--- | :--- |
 | 1. Falta um dente | todas as bocas são de ponta, cada uma sem um dente diferente; depois, o ferro vem quebrado, só com uma parte das marcas | olhar também o lugar vazio; meia marca ainda conta uma história |
 | 2. Duas mordidas | duas bocas morderam o mesmo ferro, uma por cima da outra; há quatro bocas, duas do mesmo formato em tamanhos diferentes | separar um desenho do outro; formato e distância juntos |
-| 3. O que ele come? | uma boca, três comidas: peixe liso, concha, alga | ir do dente à comida, e testar mordendo |
+| 3. O que ele come? | uma boca, três comidas: peixe liso, concha, alga. Pode haver mais de uma certa: a de ponta segura o peixe; a chata quebra a concha e amassa a alga; a de serrinha corta a alga e o peixe | ir do dente à comida, e testar mordendo |
 
 ## Quando ela erra
 - Ninguém diz "errado". A boca desce no ferro e **para onde os dentes batem**; vê-se a luz entre ela e o ferro. Axel diz o que vê, e a boca volta para o lugar.
-- Boca grande demais ou de menos: não entra, e os furos sem dente ficam apagados.
+- Boca pequena demais: não entra, e os furos sem dente ficam apagados.
 - Comida errada: o dente chato deixa o peixe escapar; o de ponta escorrega na concha.
 - "Axel, faz você!" resolve qualquer passo.
 
@@ -82,3 +82,25 @@ Eles estão numa jangada, em cima do dono daqueles dentes. Antes de remar para q
 | Barra toda mordida, e agora? | passar o dedo alisa, como na massinha |
 
 - **Diferente dos outros**: o gesto é fechar e esticar uma boca; a prova é de encaixe, como chave e fechadura. Nada de lupa, ímã, etiqueta, balança, caixa, lanterna, sombra de vara, cordão, termômetro, fio de corte, batida, bolhas ou bússola.
+
+## Arte e som
+- **Pinturas**: 12 imagens aceitas (`tools/arte/viagem-laboratorio-7.mjs`), US$ 0,2826, em massinha, com as fichas da obra como referência. Só meu tio curioso teve segunda tentativa (`tio-curioso`): na primeira saiu preocupado.
+- `python3 tools/laboratorios/mordida/montar.py [id ...]` recorta as pinturas de `.cache-arte/` para `pintura/` e refaz `abertura.json`. As duas caras de Axel e as duas de meu tio saem na mesma caixa, para se trocarem sem salto.
+- **Feito em código**: as bocas, a barra, o ferro, as marcas, as cabeças tracejadas e a sombra na água.
+- `img/abertura.webp` é uma foto do próprio jogo, sem os botões.
+- **Sons**: cópias dos laboratórios `camadas` e `caixa`. Nenhum som novo.
+
+## Testes
+- `node tools/laboratorios/mordida/testar.mjs`: as regras, sem tela.
+- `node tools/laboratorios/mordida/partida.cjs <largura> <altura> [historia|falta|duas|come|ajuda]`: a partida por toques, com erros de propósito, com um servidor na raiz do projeto, na porta 8124.
+- **Atalhos no endereço**: `?fase=ferro|crescer|deitar|golfinho|mar|peixe|falta|duas|come|fim`; `&rodada=N` (falta e duas); `&boca=ponta|chato|serra` (come); `?rapido=1`; `?medir=1`; `?q=0..4` (qualidade).
+
+RESULTADO
+
+## O que observar no teste com a criança
+- Ela entende sozinha que a boca se arrasta ou se toca? Alisa a massa e morde de novo, só por gosto?
+- Quando a boca de ponta não entra no ferro, ela estranha e procura o porquê, ou acha que o jogo travou?
+- Descobre a argola do focinho? Repara que tudo ficou grande quando Axel deita ao lado?
+- Conta as cabeças em voz alta? A sombra comprida dá curiosidade ou medo?
+- Puxando o peixe, percebe a diferença entre o dente chato e o de ponta?
+- Pede para jogar de novo? Qual degrau?

@@ -86,7 +86,7 @@ As horas são as da Parte 2, contadas do pedido.
 | Entregar na `main` | `bash tools/noite/entregar.sh "tipo: mensagem"` |
 
 - Cada uma explica o uso no topo do arquivo. Servidor para os testes: `python3 -m http.server 8123`, na raiz.
-- **Montagem do livro**: na Parte 2, um programa juntava texto, gravuras e gatilhos, e saiu do repositório no fim. Para reaproveitar: `git fetch --deepen=300 origin main` e `git show <commit>:tools/arte/montar-viagem-parte-N.mjs` (o molde das animações é o `viagem-parte-N-molde.js`): Parte 2 no commit `121356f`; Parte 3, mais completa, no `8eb35fe`. Vale a pena: refaz a página inteira a cada mudança do texto. No fim, tire-o de novo; depois disso o livro se edita direto.
+- **Montagem do livro**: na Parte 2, um programa juntava texto, gravuras e gatilhos, e saiu do repositório no fim. Para reaproveitar: `git fetch --deepen=300 origin main` e `git show <commit>:tools/arte/montar-viagem-parte-N.mjs` (o molde das animações é o `viagem-parte-N-molde.js`): Parte 2 no commit `121356f`; Parte 3, mais completa, no `43e76e7`. Vale a pena: refaz a página inteira a cada mudança do texto. No fim, tire-o de novo; depois disso o livro se edita direto.
 - **Lista de arte**: parta de `tools/arte/viagem-classico-parte-2.mjs`, que já traz estilo, fichas e cenários.
 - **`package.json`**: ponha o teste de cada jogo novo em `testar:laboratorios`. As oficinas não mexem nele.
 

@@ -1,5 +1,7 @@
 **Onde parei**: notas do leitor de fora aplicadas; texto pronto para o livro.
 
+> **O texto que vale está em [`parte-3.html`](../../viagem-ao-centro-da-terra/parte-3.html)** desde 2026-12-27, e se edita lá. Este arquivo guarda a escrita da noite, com as palavras marcadas de antes da Mini Enciclopédia.
+
 # Viagem ao Centro da Terra, Parte 3: O que havia lá embaixo (texto)
 
 Escaleta e regras: [caderno da Parte 3](viagem-classico-parte-3.md). Palavras-chave no formato do motor: `{{PALAVRA|SÍ • LA • BAS|emoji}}`.
