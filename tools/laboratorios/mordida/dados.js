@@ -1,0 +1,53 @@
+// Falas do laboratório 7 (ficha: ./FICHA.md). [quem, texto]: a narração lê daqui.
+export const FALAS = {
+    chega: ['axel', 'Alguém mordeu o nosso ferro! Que boca deixa uma marca dessas?'],
+    bocas: ['axel', 'Hans fez três bocas de massa. Ponha uma na barra: quem morde é ela!'],
+    fura: ['axel', 'Dente de ponta fura! Olhe os furinhos, todos em fila.'],
+    amassa: ['axel', 'Dente chato amassa. Ficou tudo achatado!'],
+    corta: ['axel', 'Dente de serrinha corta. Saiu um pedaço inteiro!'],
+    alisa: ['axel', 'Passe o dedo na barra, e ela fica lisa de novo.'],
+
+    ferro: ['axel', 'Agora, o ferro. Qual destas bocas fez estes furos?'],
+    naoChato: ['axel', 'Nem entrou! O dente é chato, e o furo é redondo.'],
+    naoSerra: ['axel', 'Nem entrou! O dente é uma tira, e o furo é redondo.'],
+    quase: ['axel', 'O dente é de ponta, igual aos furos. Mas também não entra!'],
+    longe: ['axel', 'Os furos estão mais longe um do outro. A boca era maior!'],
+    puxe: ['axel', 'Puxe o focinho. Faz de conta que a boca cresce!'],
+    sobra: ['axel', 'Ainda sobra dente no meio dos furos.'],
+    mais: ['tio', 'Mais! Mais! Puxe mais!'],
+    encaixou: ['axel', 'Encaixou! Um dente em cada furo!'],
+
+    deita: ['axel', 'Ficou grande mesmo? Me ponha deitado do lado dela.'],
+    maior: ['axel', 'A boca é mais comprida do que eu!'],
+    beleza: ['tio', 'Que beleza de boca, Axel!'],
+    golfinho: ['hans', 'Golfinho.'],
+    cabecas: ['axel', 'Quantas cabeças cabem até o rabo? Passe o dedo nele.'],
+    cinco: ['axel', 'Cinco cabeças, e deu o golfinho inteiro!'],
+    mar: ['axel', 'E se o nosso bicho for parecido? Passe o dedo na água.'],
+    passou: ['tio', 'Já passou da jangada!'],
+    tres: ['axel', 'Cinco cabeças dão três jangadas, uma atrás da outra!'],
+    embaixo: ['axel', 'E ele está nadando... aqui embaixo.'],
+
+    come: ['axel', 'E o que ele come? Tente tirar o peixe de massa desta boca.'],
+    escapou: ['axel', 'Escapou! No dente chato, o peixe escorrega.'],
+    agora: ['axel', 'Agora tente tirar da boca de ponta.'],
+    segurou: ['axel', 'Segurou! Dente de ponta é de segurar peixe.'],
+    cheiro: ['axel', 'Hans, eu ainda estou com cheiro de peixe?'],
+    muito: ['hans', 'Muito.'],
+
+    falta: ['axel', 'Estas bocas perderam dentes. Qual delas mordeu este ferro?'],
+    pedaco: ['axel', 'Deste ferro, só sobrou um pedaço. Quem mordeu?'],
+    vazio: ['axel', 'Sobrou um furo sem dente. Não foi ela!'],
+    bateu: ['axel', 'Um dente bateu onde não há furo. Não foi ela!'],
+    foiEla: ['axel', 'Foi ela! Até o lugar vazio combina.'],
+    duas: ['axel', 'Duas bocas morderam este ferro. Quais foram?'],
+    umaJa: ['axel', 'Achou uma! E a outra?'],
+    asDuas: ['axel', 'As duas! Uma mordida por cima da outra.'],
+
+    comida: ['axel', 'O que esta boca consegue comer? Experimente!'],
+    quebra: ['axel', 'Crec! Dente chato quebra concha.'],
+    mastiga: ['axel', 'Dente chato também amassa planta.'],
+    serrinha: ['axel', 'Dente de serrinha corta de uma vez!'],
+    nada: ['axel', 'A concha nem ligou. Este dente não quebra casca.'],
+    soFura: ['axel', 'Furou a alga, mas ela não soltou.']
+};

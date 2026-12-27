@@ -1,6 +1,6 @@
 # Ficha do laboratório 7: A mordida
 
-**Onde parei**: ficha pronta e passada no crivo (2026-12-27). Próximo: o jogo com formas provisórias.
+**Onde parei**: jogo inteiro e três degraus andando, com arte provisória (as pinturas são manchas de cor). Próximo: partida por toques, depois a arte.
 
 Lugar: entre os capítulos 23 e 24 · Pasta: `tools/laboratorios/mordida/`
 
