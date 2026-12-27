@@ -1,6 +1,6 @@
 # 🔁 Retomada: onde o trabalho está
 
-Atualizado em **2026-12-26**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
+Atualizado em **2026-12-27**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
 
 ## 1. O que está pronto
 
@@ -33,6 +33,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em
 
 1. **Escolher o acorde** da Parte 4, pág. 17 (`BACKLOG.md` M-17). Os outros 14 sons escolhidos por ele já entraram.
 2. ***Viagem ao Centro da Terra***, o clássico (A-20): a **Parte 1 está em rascunho completo**, com o texto reescrito em 2026-12-25 a partir das Issues #129 a #136. Próximo: ele reler do capítulo 1 em diante; os três laboratórios estão jogáveis no rascunho, com arte e vozes (caderno §7). As narrações estão com outra sessão (caderno §10). Depois, a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
+3. **Parte 3 de *Viagem***: ele achou que a Parte 2 "ficou muito boa" e vai encomendar a 3 numa sessão nova, com contexto limpo (decisão do humano, 2026-12-27). Tudo o que essa sessão precisa está em [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md); a frase da encomenda está no §1 dela.
 
 ## 3. O que espera o humano 🛑
 
@@ -67,6 +68,8 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em
 - **Sem `node_modules` na nuvem**: ver `CLAUDE.md`.
 
 ## 6. Frases para abrir uma sessão
+
+**Parte 3 de *Viagem***: copie a encomenda de [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md) §1.
 
 > Liste os pedidos de revisão do site. (Depois da lista: pode a 126, a 127 e a 128. [Autorizo a API paga até US$ X para isto.])
 

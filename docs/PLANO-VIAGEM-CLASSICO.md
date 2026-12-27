@@ -150,4 +150,4 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 2. ✅ Texto e ilustrações da Parte 1 em rascunho (2026-12-25); espera a leitura do humano.
 3. ✅ Os três laboratórios da Parte 1, em teste (2026-12-25).
 4. ✅ Parte 2 em rascunho, com os laboratórios 4 a 6 (2026-12-26); espera a leitura do humano.
-5. Parte 3: só depois das notas dele às Partes 1 e 2.
+5. Parte 3: numa sessão nova, pela [receita da noite autônoma](receitas/VIAGEM-NOITE-AUTONOMA.md), quando ele encomendar (decisão do humano, 2026-12-27; antes, esperava as notas dele às Partes 1 e 2). As notas que houver entram primeiro.

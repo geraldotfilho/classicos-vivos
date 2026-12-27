@@ -1,6 +1,6 @@
 # 🌋 Receita específica — Viagem ao Centro da Terra (o clássico)
 
-O que vale **só para esta obra**. Leia antes a [receita geral](../RECEITA-CLASSICO-VIVO.md); esta vence no que é próprio da obra. Enredo, lugar de cada laboratório, fios e proteção da infância: [plano](../PLANO-VIAGEM-CLASSICO.md). Fatos e fontes: [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+O que vale **só para esta obra**. Leia antes a [receita geral](../RECEITA-CLASSICO-VIVO.md); esta vence no que é próprio da obra. Enredo, lugar de cada laboratório, fios e proteção da infância: [plano](../PLANO-VIAGEM-CLASSICO.md). Uma parte inteira numa sessão, com equipe: [receita da noite autônoma](VIAGEM-NOITE-AUTONOMA.md). Fatos e fontes: [pesquisa](../pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. Decisões do humano (2026-12-24)
 - **O foco é ciências da Terra e matemática, não alfabetização**, com a alma da ficção científica dura de Verne.

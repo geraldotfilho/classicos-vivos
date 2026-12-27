@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: a receita da Parte 2, para encomendar a Parte 3
+- O humano achou que a Parte 2 "ficou muito boa" e pediu a receita, para repetir o trabalho numa sessão nova. Está em [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md): a frase da encomenda, a preparação, a equipe, a ordem, os briefings, os tropeços e o que é próprio da Parte 3.
+- Os programas de apoio daquela noite, que só existiam na máquina da sessão, entraram em `tools/noite/`: ver e aceitar gravuras, fotografar o livro, testar a porta dos laboratórios, ouvir as falas, montar a página de notas e entregar.
+- Conferido com a Parte 2: todos rodaram, menos a entrega, usada neste envio. Gasto na API: US$ 0,00.
+
 ## 2026-12-26 — Viagem ao Centro da Terra: a Parte 2 inteira em rascunho
 - Pedido do humano: a Parte 2, da escaleta à narração das atividades, numa noite autônoma, com uma equipe mínima em paralelo. Equipe, decisões, diário e lições: [caderno](cadernos/viagem-classico-parte-2.md).
 - **O livro**: capa, capítulos 14 a 21, 35 gravuras em massinha e seis animações (paredes que acendem, a câmera que sobe até as baleias, a luz que cresce, o olho que se abre).
