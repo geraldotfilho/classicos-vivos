@@ -60,7 +60,7 @@ export class Vulcao {
         for (const c of prontos) { c.falta -= dt; if (c.falta <= 0) sai = true; }
         if (sai) for (const c of prontos) { const o = oco(c, L); this.dizer('soltou', { n: c.n, canto: c, junto: prontos.length }); this.nasceu -= c.n; this.nascer(o.x, c.y - 40 - o.hh * 0.3, c.n, { solta: true, idade: 0.36, cola: 40, lado: c.lado, livre: Math.abs(o.x) - o.hw - 26, par: prontos.length > 1 }); c.falta = null; c.gas = 0; c.cheias = 0; }
         for (const b of this.bolhas) {
-            b.idade += dt; if (this.tranco?.b === b) continue; const f = this.f(b), r = this.r(b); let vx = Math.sin(this.relogio * 0.9 + b.ginga) * (b.n < EMPURRA ? 5 : 2), vy = pressa(b.n, this.e(f)) * (b.solta ? 1 : Math.min(1, b.idade));
+            b.idade += dt; if (this.tranco?.b === b) continue; const f = this.f(b), r = this.r(b); let vx = Math.sin(this.relogio * 0.9 + b.ginga) * (b.n < EMPURRA ? 5 : 2), vy = pressa(b.n, this.e(f)) * (b.solta ? 1 : Math.min(1, b.idade)) * (b.ligeira ? 7 : 1);
             if (b.solta) { const preso = b.lado && Math.abs(b.x) > b.livre - r * 0.6; if (preso || b.par) { vx = -Math.sign(b.x) * SAI; vy = 12; } else vx -= b.x * 1.7; }
             if (dedo && !b.solta) { const dx = dedo.x - b.x, dy = dedo.y - b.y, d = Math.hypot(dx, dy), pega = r + 92; if (d < pega) { const k = Math.min(1, 1.35 - d / pega) * 620 / (1 + (b.n / 3.2) ** 2), q = Math.min(1, d / 30); vx += dx / (d || 1) * k * q; vy += dy / (d || 1) * k * q; } }   // o dedo puxa sempre com a mesma força: as grandes escapam
             b.vx += (vx - b.vx) * Math.min(1, dt * 12); b.vy += (vy - b.vy) * Math.min(1, dt * 12); b.x += b.vx * dt; b.y += b.vy * dt;

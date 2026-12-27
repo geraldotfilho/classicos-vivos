@@ -21,7 +21,7 @@ button:focus-visible { outline: 4px solid #1b7f9c; outline-offset: 2px; }
 #fim { position: fixed; z-index: 7; transform: translate(-50%, -50%); }
 #fim button { white-space: nowrap; display: flex; align-items: center; justify-content: center; gap: 12px; }
 #fim button img { height: 44px; width: auto; }
-#fim { left: 50%; top: 45%; display: flex; flex-direction: column; gap: 16px; }
+#fim { left: 50%; top: 66%; display: flex; flex-direction: column; gap: 16px; }
 #fala { position: fixed; z-index: 5; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(900px, calc(100% - 24px)); min-height: 76px; display: flex; align-items: center; gap: 14px; padding: 8px 10px 8px 84px; background: #fffaf0; border: 3px solid #e0a94e; border-radius: 22px; box-shadow: 0 5px 14px rgba(40, 20, 5, 0.35); }
 #quem { position: absolute; left: 4px; bottom: 2px; width: 72px; height: 72px; border-radius: 50%; border: 3px solid #e0a94e; background: #cdbfae; object-fit: cover; }
 #quem.fala { animation: fala 0.5s ease-in-out 3; }
@@ -60,5 +60,5 @@ body.alcas #palpites, body.alcas #qual { bottom: 168px; }
 body.alcas #segura, body.alcas #pronto { bottom: 172px; }
 body.alcas #lousa { top: 108px; }
 /* Deitado, o botão sobe para a parede, ao lado da jangada: embaixo fica o segundo cantinho */
-@media (orientation: landscape) { #segura { bottom: auto; top: 46%; transform: translateY(-100%); } #segura:active, #segura.firme { transform: translateY(calc(-100% + 6px)); } body.alcas #segura { bottom: auto; } }
+@media (orientation: landscape) { #fim { top: 62%; gap: 10px; } #segura { bottom: auto; top: 46%; transform: translateY(-100%); } #segura:active, #segura.firme { transform: translateY(calc(-100% + 6px)); } body.alcas #segura { bottom: auto; } }
 @media (max-width: 700px) { #palpites button { width: 30vw; } #palpites, #qual { gap: 10px; } #qual button { min-width: 46vw; padding: 0 6px; } .fila { gap: 3px; } .fila i { width: 18px; height: 18px; } }

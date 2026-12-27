@@ -41,7 +41,7 @@ void main(){
     for(int i=0;i<${MAXB};i++){ if(i>=uN) break; vec4 b=uB[i]; vec2 r=p-b.xy; float e=uA[i].x; r=vec2(r.x*e,r.y/e); float l=length(r)+1e-3, di=l-b.z; des-=r/l*18.*b.z/30.*exp(-max(di,0.)/(b.z*.7+10.)); if(di>dist+b.w) continue;
       float h=clamp(.5+.5*(dist-di)/b.w,0.,1.); dist=mix(dist,di,h)-b.w*h*(1.-h)*.5; raio=mix(raio,b.z,h); g=mix(g,r/l,h); inteiro=mix(inteiro,uA[i].y,h); }
     vec2 uv=vec2(p.x+des.x,-(p.y-uSup)-des.y+uT*2.); vec3 t=texture(tLava,uv/640.).rgb;
-    float fundo=clamp(prof/620.,0.,1.); c=t*mix(vec3(1.12,1.02,.92),vec3(1.12,.86,.72),fundo)*(1.+uCalor*.5); c+=vec3(.16,.05,0.)*uCalor;
+    float fundo=clamp(prof/620.,0.,1.); c=t*mix(vec3(1.12,1.02,.92),vec3(1.12,.86,.72),fundo)*(1.+uCalor*.24); c+=vec3(.09,.03,0.)*uCalor;
     c*=mix(.62,1.,smoothstep(0.,34.,d));                                                 // encosta na parede
     for(int i=0;i<24;i++){ if(i>=uNV) break; vec2 r=p-uV[i].xy; float l=length(r)/uV[i].z; if(l<1.3){ float a=smoothstep(1.08,.92,l); float lado=clamp(dot(r/uV[i].z,vec2(-.6,.8)),-1.,1.); c=mix(c,c*vec3(.50,.36,.34)*(1.-lado*.45),a*.85*uV[i].w); } }
     c*=1.-.42*exp(-max(dist,0.)/(raio*.22+4.));                                          // sombra em volta da bolha
@@ -69,7 +69,7 @@ void main(){ vec4 c=texture(t,v); vec3 q=mix(vec3(.90,.80,.82),vec3(1.22,.92,.70
 export class Tela {
     constructor(canvas, { nivel = null } = {}) {
         const g = this.g = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' }); if (!g) throw new Error('sem WebGL2');
-        this.canvas = canvas; this.fixo = nivel !== null; this.nivel = nivel ?? 0; this.qps = 0; this.tempos = []; this.tregua = performance.now() + 3000; this.tex = {}; this.aoMedir = null; this.desenhar = null;
+        this.canvas = canvas; this.fixo = nivel !== null; this.nivel = nivel ?? 2; this.qps = 0; this.tempos = []; this.tregua = performance.now() + 3000; this.tex = {}; this.aoMedir = null; this.desenhar = null;
         this.montar(); canvas.addEventListener('webglcontextlost', (e) => e.preventDefault()); canvas.addEventListener('webglcontextrestored', () => { const f = this.fontes; this.tex = {}; this.montar(); for (const [n, [i, r]] of Object.entries(f)) this.textura(n, i, r); });
         this.medir(); addEventListener('resize', () => this.medir());
         let antes = performance.now();
@@ -92,7 +92,7 @@ export class Tela {
     }
     medir() { this.w = this.canvas.clientWidth || innerWidth; this.h = this.canvas.clientHeight || innerHeight; this.emPe = this.h > this.w; this.dpr = Math.min(devicePixelRatio || 1, NIVEIS[this.nivel]); this.canvas.width = Math.round(this.w * this.dpr); this.canvas.height = Math.round(this.h * this.dpr); this.aoMedir?.(); }
     respirar(ms = 1200) { this.tregua = performance.now() + ms; this.tempos.length = 0; }
-    /* Média de 45 quadros acima de 27 ms: desce um degrau. Com folga por uns segundos, tenta subir; se engasgar, não insiste */
+    /* Começa no meio. Média de 45 quadros acima de 27 ms: desce um degrau. Com folga por uns segundos, tenta subir; se engasgar, não insiste */
     vigiar(ms) {
         if (ms > 250) return; this.tempos.push(ms); if (this.tempos.length < 45) return;
         const media = this.tempos.reduce((a, b) => a + b) / 45; this.tempos.length = 0; this.qps = Math.round(1000 / media); this.aoContar?.(this.qps);

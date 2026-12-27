@@ -79,13 +79,14 @@ async function juntar() {
         else if (e.tipo === 'soluco') { if (!solucos++) dizer(FALAS.soluco); }
         else if (e.tipo === 'tranco') { grandes++; mao(null); estado.guia = null; if (grandes === 1) dizer(FALAS.subimos); }
         else if (grandes === 1 && v.bolhas.length) { await calada(vivo); if (vivo()) dizer(FALAS.saiu); mao(mostraJuntar); }
-        if (grandes === 1 && e.tipo === 'parou' && v.bolhas.reduce((s, b) => s + b.n, 0) < 4) espalhar(6);
+        const resta = v.bolhas.reduce((s, b) => s + b.n, 0); if (resta < 4 && (!grandes || grandes === 1 && e.tipo === 'parou')) espalhar(6);   // ninguém sai daqui sem um tranco de verdade
+        else if (grandes > 1 && resta < 4) for (const b of v.bolhas) b.ligeira = true;
     }
     if (vivo()) fundo();
 }
 /* ---------- 3. Sem bolha ---------- */
 async function fundo() {
-    const vivo = novaCena(); if (estado.fase !== 'juntar') { limpar(); estado.cortina = 1; } estado.guia = null; estado.fase = 'fundo'; estado.mexe = true; $('lousa').hidden = !estado.palpite; if (estado.palpite) { $('lousa-img').src = `./pintura/${estado.palpite}.webp`; $('lousa').className = ''; }
+    const vivo = novaCena(); if (estado.fase !== 'juntar') { limpar(); estado.cortina = 1; } estado.guia = null; cena.fazer('espera'); estado.fase = 'fundo'; estado.mexe = true; $('lousa').hidden = !estado.palpite; if (estado.palpite) { $('lousa-img').src = `./pintura/${estado.palpite}.webp`; $('lousa').className = ''; }
     await espera(0.7); animar(1.2, u => { estado.calor = u; }, vivo); if (!await falas(vivo, 'acabou')) return; animar(1.2, u => { estado.calor = 1 - u; }, vivo);
     estado.pede = 'fundo'; dizer(FALAS.fundo); let nasceu = 0; mao((t) => estado.pede === 'fundo' && v.bolhas.length < 5 ? naTela(Math.sin(t * 0.8) * v.L * 0.6, v.alt - v.F * 0.82) : mostraJuntar(t));
     auto = () => { if (v.bolhas.reduce((s, b) => s + b.n, 0) < 6) for (let i = 0; i < 6; i++) brotar(-0.6 * v.L + i * 0.24 * v.L, v.alt - v.F * (0.72 + 0.1 * (i % 2))); juntarPorAxel(); }; estado.brota = () => { nasceu++; };
@@ -218,7 +219,7 @@ function desenhar(dt, t) {
     ouvintes = ouvintes.filter(o => !o.morre?.());
     if (estado.axelAvisa && (!estado.avisa || estado.seguro)) estado.axelAvisa = estado.avisa && !estado.seguro; if (estado.axelAvisa && aHora(estado.quantoFalta ? estado.quantoFalta() : v.quantoFalta())) { estado.axelAvisa = false; segurar(); }
     cansar(); cam += (v.alt - cam) * (1 - Math.exp(-dt * (v.tranco ? 4.2 : 6) * (RAPIDO ? 3 : 1))); if (v.alt - cam > R(150, 80)) cam = v.alt - R(150, 80); pulso = Math.max(0, pulso - dt * 1.8);
-    cena.pintar(v, { anc, U, cam, cortina: estado.cortina, pulso: estado.cortina < 1 ? pulso : 0, luz: estado.luz, calor: estado.calor, escolhe: estado.escolhe, larg: R(540, 480), rebolo: estado.seguro && estado.seguro.ate !== Infinity ? Math.sin(t * 40) * 0.008 : 0 }, dt, t); moverMao(t); const a = $('ajuda'), some = !auto || estado.fase === 'fim'; if (a.hidden !== some) a.hidden = some;
+    cena.pintar(v, { anc, U, cam, cortina: estado.cortina, pulso: estado.cortina < 1 ? pulso : 0, luz: estado.luz, calor: estado.calor, escolhe: estado.escolhe, larg: R(540, 560), rebolo: estado.seguro && estado.seguro.ate !== Infinity ? Math.sin(t * 40) * 0.008 : 0 }, dt, t); moverMao(t); const a = $('ajuda'), some = !auto || estado.fase === 'fim'; if (a.hidden !== some) a.hidden = some;
 }
 
 /* ---------- Abrir ---------- */
