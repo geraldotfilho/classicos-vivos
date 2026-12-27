@@ -1564,7 +1564,7 @@ function aquecerEnciclopedia(i) {
         if (!v) return;
         if (v.foto) fotos.push(v.foto);
         const audio = v.audio || (baseAudio && v._slug ? `${baseAudio}${v._slug}.mp3` : '');
-        if (audio && idioma === 'pt' && !encAquecidos.has(audio)) {
+        if (audio && idioma === PT && !encAquecidos.has(audio)) {
             encAquecidos.add(audio);
             fetch(audio).catch(() => encAquecidos.delete(audio));
         }
@@ -1581,7 +1581,7 @@ function lerEnciclopedia(comPop = true) {
         if (!modal || !modal.classList.contains('is-open')) return Promise.resolve();
         return encTextoAtual ? falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {}) : Promise.resolve();
     };
-    if (encAudioAtual && idioma === 'pt') {
+    if (encAudioAtual && idioma === PT) {
         tocarGravacao(encAudioAtual).catch(err => {
             if (err && err.name === 'AbortError') return;
             if (!modal || !modal.classList.contains('is-open')) return;

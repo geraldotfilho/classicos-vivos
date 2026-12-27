@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Mini Enciclopédia: correção do idioma (`PT` = `'pt-BR'`) para tocar a voz da Grauben
+- Causa raiz da voz robótica no tablet (reportada pelo humano após atualizar as fotos): `lerEnciclopedia()` e `aquecerEnciclopedia()` em `assets/js/livro.js` checavam `idioma === 'pt'`, mas no motor o português é a constante `PT` (`'pt-BR'`), então a condição dava sempre falso e caía direto na voz do aparelho.
+- **Correção**: trocado `idioma === 'pt'` por `idioma === PT` nos dois pontos de `assets/js/livro.js`, e gerado novo `sw.js` (`66684c1f0a97`).
+- Conferido: busca em `assets/js/*.js` sem outras comparações `'pt'`, `npm run build` e `npm run conferir` (0 erros). **Não conferido**: novo teste de áudio no tablet após atualizar a versão. Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Mini Enciclopédia: fotos mais leves e enquadradas, pré-carregamento e correção do áudio no tablet
 - Retorno do humano testando no tablet: a Mini Enciclopédia abria com a voz do aparelho (por cache antigo de `enciclopedia.js` e fallback em `AbortError`), as fotos demoravam a aparecer e algumas estavam mal enquadradas (`lupa`, `geologo`, `termometro`).
 - **Áudio e cache**: `enciclopedia.js` passou a *rede-primeiro* em `tools/sw.template.js` (como `vozes.js`); `lerEnciclopedia` em `assets/js/livro.js` não cai mais na voz do aparelho em `AbortError` nem com o modal fechado; `aquecerEnciclopedia(i)` pré-carrega as fotos e os MP3s da página atual e da próxima ao virar a folha.
