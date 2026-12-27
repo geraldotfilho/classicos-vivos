@@ -1,0 +1,9 @@
+{
+  "frases": {
+    "amostra": "amostra"
+  },
+  "modelo": "gemini-3.8-flash-tts",
+  "voz": "pt-br-training-6",
+  "estilo": "curious, good-humored young teenager telling his own adventure to a friend; natural, warm, a little shy, clear unhurried pace",
+  "qa": "whisper-large-v3-turbo (local)"
+}
