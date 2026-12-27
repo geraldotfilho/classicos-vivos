@@ -106,6 +106,9 @@ const IDIOMAS = {
             reiniciarPagina: 'Recomeçar', reiniciarPaginaTitulo: 'Recomeçar as brincadeiras desta página',
             livroAtualizado: 'Livro atualizado! ✨', atualizarBtn: 'Atualizar',
             etiqueta: '✨ Toque nas PALAVRAS MAIÚSCULAS para ouvir!', etiquetaMaiusculas: '✨ Toque nas PALAVRAS AMARELAS para ouvir!',
+            etiquetaEnciclopedia: '🔬 Toque nas PALAVRAS DESTACADAS para abrir a enciclopédia!',
+            etiquetaEnciclopediaMaiusculas: '🔬 Toque nas PALAVRAS AMARELAS para abrir a enciclopédia!',
+            encSelo: '🔬 Mini Enciclopédia', encOuvir: 'Ouvir explicação', encParar: 'Parar leitura',
             lenteImag: 'Usar Lente da Imaginação!', lenteReal: 'Voltar para a Lente da Realidade',
             lenteCurtaReal: 'Realidade', lenteCurtaImag: 'Imaginação',
             barrasAuto: 'Esconder os botões (voltam com um toque nos cantinhos)', barrasFixas: 'Deixar os botões sempre à vista',
@@ -158,6 +161,9 @@ const IDIOMAS = {
             reiniciarPagina: 'Restart', reiniciarPaginaTitulo: 'Reset activities on this page',
             livroAtualizado: 'Book updated! ✨', atualizarBtn: 'Update',
             etiqueta: '✨ Tap the CAPITAL WORDS to hear them!', etiquetaMaiusculas: '✨ Tap the YELLOW WORDS to hear them!',
+            etiquetaEnciclopedia: '🔬 Tap the HIGHLIGHTED WORDS to open the encyclopedia!',
+            etiquetaEnciclopediaMaiusculas: '🔬 Tap the YELLOW WORDS to open the encyclopedia!',
+            encSelo: '🔬 Mini Encyclopedia', encOuvir: 'Listen', encParar: 'Stop',
             lenteImag: 'Use the Imagination Lens!', lenteReal: 'Back to the Reality Lens',
             lenteCurtaReal: 'Reality', lenteCurtaImag: 'Imagination',
             barrasAuto: 'Hide the buttons (tap a corner to bring them back)', barrasFixas: 'Keep the buttons always visible',
@@ -209,6 +215,9 @@ const IDIOMAS = {
             reiniciarPagina: 'Recommencer', reiniciarPaginaTitulo: 'Réinitialiser les activités de cette page',
             livroAtualizado: 'Livre mis à jour ! ✨', atualizarBtn: 'Mettre à jour',
             etiqueta: '✨ Touche les MOTS EN MAJUSCULES pour les écouter !', etiquetaMaiusculas: '✨ Touche les MOTS JAUNES pour les écouter !',
+            etiquetaEnciclopedia: '🔬 Touche les MOTS EN COULEUR pour ouvrir l’encyclopédie !',
+            etiquetaEnciclopediaMaiusculas: '🔬 Touche les MOTS JAUNES pour ouvrir l’encyclopédie !',
+            encSelo: '🔬 Mini Encyclopédie', encOuvir: 'Écouter', encParar: 'Arrêter',
             lenteImag: 'Utiliser la Lentille de l’Imagination !', lenteReal: 'Revenir à la Lentille de la Réalité',
             lenteCurtaReal: 'Réalité', lenteCurtaImag: 'Imagination',
             barrasAuto: 'Cacher les boutons (touchez un coin pour les revoir)', barrasFixas: 'Garder les boutons toujours visibles',
@@ -260,6 +269,9 @@ const IDIOMAS = {
             reiniciarPagina: 'Reiniciar', reiniciarPaginaTitulo: 'Reiniciar las actividades de esta página',
             livroAtualizado: '¡Libro actualizado! ✨', atualizarBtn: 'Actualizar',
             etiqueta: '✨ ¡Toca las PALABRAS EN MAYÚSCULAS para oírlas!', etiquetaMaiusculas: '✨ ¡Toca las PALABRAS AMARILLAS para oírlas!',
+            etiquetaEnciclopedia: '🔬 ¡Toca las PALABRAS DESTACADAS para abrir la enciclopedia!',
+            etiquetaEnciclopediaMaiusculas: '🔬 ¡Toca las PALABRAS AMARILLAS para abrir la enciclopedia!',
+            encSelo: '🔬 Mini Enciclopedia', encOuvir: 'Escuchar', encParar: 'Detener',
             lenteImag: '¡Usar la Lente de la Imaginación!', lenteReal: 'Volver a la Lente de la Realidad',
             lenteCurtaReal: 'Realidad', lenteCurtaImag: 'Imaginación',
             barrasAuto: 'Ocultar los botones (toca una esquina para volver a verlos)', barrasFixas: 'Dejar los botones siempre a la vista',
@@ -651,6 +663,7 @@ function montarConteudoDoTexto(i) {
 /* Dica da capa: no modo MAIÚSCULAS, as palavras-chave se destacam pela cor, não pelas letras */
 function etiquetaDaCapa(pagina) {
     if (pagina.etiqueta) return pagina.etiqueta;
+    if (temEnciclopedia()) return ui(textoMaiusculo ? 'etiquetaEnciclopediaMaiusculas' : 'etiquetaEnciclopedia');
     return ui(textoMaiusculo ? 'etiquetaMaiusculas' : 'etiqueta');
 }
 
@@ -709,6 +722,34 @@ function montarLivro() {
                 <i class="ph-fill ph-speaker-high"></i>
             </span>
         </button>
+    </div>
+
+    <div id="enciclopedia-modal" class="phonics-backdrop" role="dialog" aria-modal="true" aria-labelledby="enc-titulo" aria-hidden="true">
+        <div id="enc-card" class="enc-card">
+            <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 font-display font-bold text-xs sm:text-sm text-teal-800 bg-teal-100 border-2 border-teal-300 px-3 py-1 rounded-full" data-ui="encSelo">${escapeHtml(ui('encSelo'))}</span>
+                <button id="enc-fechar-x" type="button" class="w-12 h-12 rounded-2xl bg-slate-100 hover:bg-slate-200 border-2 border-slate-300 text-slate-700 text-xl flex items-center justify-center cursor-pointer" data-ui-aria="fechar" aria-label="${escapeHtml(ui('fechar'))}">
+                    <i class="ph-bold ph-x"></i>
+                </button>
+            </div>
+            <div class="flex items-center gap-3 mt-3">
+                <span id="enc-emoji" class="text-4xl sm:text-5xl leading-none shrink-0" aria-hidden="true">🔬</span>
+                <h2 id="enc-titulo" class="font-display font-bold text-2xl sm:text-3xl text-teal-950 leading-tight"></h2>
+            </div>
+            <figure id="enc-foto-wrap" class="enc-foto-wrap hidden">
+                <img id="enc-foto" class="enc-foto" alt="" loading="lazy" />
+                <figcaption id="enc-credito" class="enc-credito"></figcaption>
+            </figure>
+            <p id="enc-texto" class="enc-texto"></p>
+            <div id="enc-exemplo" class="enc-exemplo hidden"></div>
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+                <button id="enc-ouvir" type="button" class="flex-1 min-h-[52px] px-5 py-2.5 rounded-2xl bg-teal-600 hover:bg-teal-700 border-3 border-teal-800 text-white font-display font-bold text-base sm:text-lg flex items-center justify-center gap-2 shadow cursor-pointer">
+                    <i class="ph-fill ph-speaker-high text-2xl"></i>
+                    <span id="enc-ouvir-txt" data-ui="encOuvir">${escapeHtml(ui('encOuvir'))}</span>
+                </button>
+                <button id="enc-fechar" type="button" class="min-h-[52px] px-5 py-2.5 rounded-2xl bg-amber-100 hover:bg-amber-200 border-3 border-amber-400 text-amber-950 font-display font-bold text-base sm:text-lg cursor-pointer" data-ui="fechar">${escapeHtml(ui('fechar'))}</button>
+            </div>
+        </div>
     </div>
 
     <div id="painel-voz" class="phonics-backdrop" role="dialog" aria-modal="true" aria-labelledby="painel-voz-titulo" aria-hidden="true">
@@ -1436,6 +1477,85 @@ function toggleSoundEffects() {
 /* =====================================================================
    1. ALFABETIZAÇÃO: APENAS NAS PALAVRAS DESTACADAS DO TEXTO
    ===================================================================== */
+function mapaEnciclopedia() {
+    return LIVRO.enciclopedia || window.ENCICLOPEDIA || null;
+}
+
+function temEnciclopedia() {
+    const m = mapaEnciclopedia();
+    return !!(m && Object.keys(m).length);
+}
+
+function verbeteEnciclopedia(slugPalavra, wordText) {
+    const mapa = mapaEnciclopedia();
+    if (!mapa) return null;
+    const chave = slugPalavra || Texto.slug(wordText || '');
+    let item = mapa[chave];
+    if (typeof item === 'string') item = mapa[item];
+    else if (item && item.alias) item = mapa[item.alias];
+    return item || null;
+}
+
+let encTextoAtual = '';
+
+function openEnciclopediaCard(verbete, wordText, emoji) {
+    const titulo = verbete.titulo || wordText;
+    document.getElementById('enc-emoji').textContent = verbete.emoji || emoji || '🔬';
+    document.getElementById('enc-titulo').textContent = titulo;
+    document.getElementById('enc-texto').textContent = verbete.texto || '';
+
+    const wrap = document.getElementById('enc-foto-wrap');
+    const img = document.getElementById('enc-foto');
+    const cred = document.getElementById('enc-credito');
+    if (verbete.foto) {
+        img.src = verbete.foto;
+        img.alt = verbete.alt || titulo;
+        img.style.objectFit = verbete.ajuste || 'cover';
+        img.style.objectPosition = verbete.foco || 'center';
+        cred.textContent = verbete.credito || '';
+        cred.classList.toggle('hidden', !verbete.credito);
+        wrap.classList.remove('hidden');
+        img.onerror = () => { wrap.classList.add('hidden'); };
+    } else {
+        img.removeAttribute('src');
+        wrap.classList.add('hidden');
+    }
+
+    const ex = document.getElementById('enc-exemplo');
+    if (verbete.exemplo) {
+        ex.textContent = `💡 ${verbete.exemplo}`;
+        ex.classList.remove('hidden');
+    } else {
+        ex.textContent = '';
+        ex.classList.add('hidden');
+    }
+
+    encTextoAtual = `${titulo}. ${verbete.texto || ''}${verbete.exemplo ? ' ' + verbete.exemplo : ''}`.trim();
+
+    const modal = document.getElementById('enciclopedia-modal');
+    const card = document.getElementById('enc-card');
+    card.style.animation = 'none';
+    void card.offsetWidth;
+    card.style.animation = '';
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+}
+
+function closeEnciclopediaCard() {
+    const modal = document.getElementById('enciclopedia-modal');
+    if (!modal || !modal.classList.contains('is-open')) return;
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    calarTudo();
+}
+
+function lerEnciclopedia() {
+    if (!encTextoAtual) return;
+    playSound('wordPop');
+    calarTudo();
+    falarComAparelho(encTextoAtual, { taxa: VELOCIDADES[velocidade].aparelho * 0.96 }).catch(() => {});
+}
+
 function speakWord(element, wordText, syllablesText, emoji) {
     playSound('wordPop');
 
@@ -1447,9 +1567,17 @@ function speakWord(element, wordText, syllablesText, emoji) {
         spawnSparkles(rect.left + rect.width / 2, rect.top, emoji || '✨');
     }
 
-    openPhonicsCard(wordText, syllablesText, emoji, element && element.dataset.slug);
+    const slug = element && element.dataset.slug;
+    const verbete = verbeteEnciclopedia(slug, wordText);
+    if (verbete) {
+        stopReadingPage();
+        openEnciclopediaCard(verbete, wordText, emoji);
+        return;
+    }
+
+    openPhonicsCard(wordText, syllablesText, emoji, slug);
     stopReadingPage();
-    pronounceWord(wordText, element && element.dataset.slug);
+    pronounceWord(wordText, slug);
 }
 
 let phonicsCurrentWord = '';
@@ -1505,6 +1633,7 @@ function openPhonicsCard(wordText, syllablesText, emoji, slugPalavra) {
 }
 
 function closePhonicsCard() {
+    closeEnciclopediaCard();
     const modal = document.getElementById('phonics-modal');
     if (!modal.classList.contains('is-open')) return;
     modal.classList.remove('is-open');
@@ -5061,6 +5190,12 @@ function initEventos() {
     document.getElementById('phonics-modal').addEventListener('click', (e) => {
         if (e.target.id === 'phonics-modal') closePhonicsCard();
     });
+    document.getElementById('enciclopedia-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'enciclopedia-modal') closeEnciclopediaCard();
+    });
+    document.getElementById('enc-fechar-x').addEventListener('click', closeEnciclopediaCard);
+    document.getElementById('enc-fechar').addEventListener('click', closeEnciclopediaCard);
+    document.getElementById('enc-ouvir').addEventListener('click', lerEnciclopedia);
 
     // Palavra de ação no texto (role="button"): Enter ou Espaço também tocam
     document.addEventListener('keydown', (e) => {
