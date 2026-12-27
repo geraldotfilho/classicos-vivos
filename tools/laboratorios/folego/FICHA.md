@@ -1,6 +1,6 @@
 # Ficha do laboratório 8: O fôlego do vulcão
 
-**Onde parei**: pesquisa, roteiro e crivo prontos. Falta programar.
+**Onde parei**: jogo inteiro programado, com formas provisórias; física testada no Node. Falta a partida por toques, a arte e o polimento.
 
 Lugar: entre os capítulos 30 e 31. Pergunta: "Por que ele para? E quando vem o próximo?"
 
