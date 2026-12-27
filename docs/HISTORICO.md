@@ -6,6 +6,15 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR e publicação das Partes 1 e 2 na estante principal
+- Autorizado e aprovado pelo humano (API autorizada mesmo com o teto de dezembro estourado).
+- **Narração gravada (PT-BR)**: todas as 17 páginas da Parte 1, todas as 12 páginas da Parte 2, a amostra (`amostra.mp3`) e todas as 59 palavras-chave (`palavras/`), usando `gemini-3.8-flash-tts` em Flex.
+- **Elenco** (`viagem-ao-centro-da-terra/audio/narracao/elenco.json`): Axel (`pt-br-training-6`), Tio (`pt-br-concierge-3`), **Hans** (`pt-br-podcaster-5`, voz bem grave e encorpada, com estilo rouco e pausado, distinta das outras duas, conforme pedido do humano), Grauben (`pt-br-concierge-6`) e Professora (`pt-br-tutor-4`). Roteiros em `parte-1/roteiro.json` e `parte-2/roteiro.json`.
+- **Qualidade e garantia contra cortes no fim**: `audio_gate.py --so-rajadas` limpou 1 rajada em `parte-1/p5.mp3`; `conferir-narracao.mjs --fim` confirmou **29/29 páginas inteiras (0 cortes no final)** e **0 rajadas**; `minutagem.py` gerou `minutagem.json` das duas partes com 95%–100% das palavras ouvidas (`páginas para ouvir: nenhuma`). `vozes.js` ligado para Partes 1 e 2 com minutagem.
+- **Publicação na prateleira principal**: removido `rascunho: true` de `parte-1.html` (com link para a Parte 2 no fim) e `parte-2.html`; removidas as entradas de `assets/js/acervo.js`; boxset de *Viagem ao Centro da Terra* destravado na prateleira 3 de `index.html` (com Partes 1 e 2 abertas, botão de download offline `vg-1`/`vg-2` via `tools/build-sw.mjs`, compartilhamento em `viagem-ao-centro-da-terra/index.html` e Parte 3 com cadeado "Em breve"); acervo atualizado em `sobre.html`, `assets/js/i18n-site.js` (4 idiomas) e `tools/enderecos-textos.mjs`; prévias de link (`compartilhar/viagem-ao-centro-da-terra-parte-1.jpg` e `parte-2.jpg`) e `npm run build` gerados.
+- **Não conferido**: escuta humana da nova voz de Hans e das páginas com avisos leves do Whisper (ex.: pronúncia de "Saknussemm" e "toc, toc, toc" transcrito como "toque toque toque") e leitura no tablet de verdade.
+- Gasto na API: **US$ 0,54** (US$ 0,5358 em 73 pedidos de voz Flex, registrado em `docs/narracao/gastos.csv`).
+
 ## 2026-12-26 — Viagem ao Centro da Terra: a Parte 2 inteira em rascunho
 - Pedido do humano: a Parte 2, da escaleta à narração das atividades, numa noite autônoma, com uma equipe mínima em paralelo. Equipe, decisões, diário e lições: [caderno](cadernos/viagem-classico-parte-2.md).
 - **O livro**: capa, capítulos 14 a 21, 35 gravuras em massinha e seis animações (paredes que acendem, a câmera que sobe até as baleias, a luz que cresce, o olho que se abre).

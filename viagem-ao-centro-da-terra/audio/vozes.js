@@ -1,3 +1,12 @@
 /* Narração gravada disponível (lido pelo motor, assets/js/livro.js; formato em robin-hood/audio/vozes.js).
-   Ainda não há gravação: a voz do aparelho lê o rascunho. */
-window.VOZES_GRAVADAS = [];
+   Regra do humano: UMA voz por vez nos livros. Axel narra em primeira pessoa, com vozes próprias
+   para o Tio, Hans, Grauben e a Professora (elenco em viagem-ao-centro-da-terra/audio/narracao/elenco.json). */
+window.VOZES_GRAVADAS = [
+    {
+        id: 'narracao',
+        nome: 'Axel e companhia',
+        descricao: 'Narração gravada, com Axel, o tio, Hans e Grauben',
+        partes: [1, 2],
+        minutagem: [1, 2]
+    }
+];
