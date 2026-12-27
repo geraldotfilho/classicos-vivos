@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<!-- GERADO por tools/build-enderecos.mjs a partir de parte-1.html: não edite este arquivo, edite o original e rode npm run build. -->
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#7C2D12">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
+    <title>Viagem ao Centro da Terra, Parte 1: O papel que caiu do livro — Clássicos Vivos</title>
+    <meta name="description" content="Viagem ao Centro da Terra para crianças: um papel em código, a dúvida se o centro da Terra é quente ou frio, três laboratórios de ciência e a descida no vulcão.">
+    <meta name="robots" content="noindex">
+    <!-- Prévia do link no WhatsApp, redes sociais etc. (Open Graph); a imagem precisa de endereço absoluto -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Clássicos Vivos">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-1.html">
+    <meta property="og:title" content="Viagem ao Centro da Terra, Parte 1: O papel que caiu do livro — Clássicos Vivos">
+    <meta property="og:description" content="Viagem ao Centro da Terra para crianças: um papel em código, a dúvida se o centro da Terra é quente ou frio, três laboratórios de ciência e a descida no vulcão.">
+    <meta property="og:image" content="https://geraldotfilho.github.io/classicos-vivos/assets/icones/compartilhar/viagem-ao-centro-da-terra-parte-1.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Vistos de dentro de um buraco na rocha, o tio de Axel, de cabelo branco em pé, ri e aponta para baixo, e Axel, de cachecol amarelo, espia preocupado com um papel velho na mão">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- enderecos:fim -->
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* Letras e desenhos por cima da ilustração: o modelo de imagem nunca pinta texto (caderno §6, A arte) */
+        .vg-letras { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; }
+        .vg-letras text { font-family: 'Fredoka', sans-serif; font-weight: 700; }
+        .vg-lado text { font-size: 100px; text-anchor: middle; }
+        .vg-lado { transition: opacity 0.35s ease; }
+        .drop-zone-target[data-vg="0"] .vg-letras[data-q="0"],
+        .drop-zone-target[data-vg="1"] .vg-letras[data-q="1"],
+        .drop-zone-target[data-vg="2"] .vg-letras[data-q="2"] { opacity: 1; }
+        .drop-zone-target:not([data-vg]) .vg-letras[data-q="0"] { opacity: 1; }
+
+        /* Botões das gravuras: uma página, dois ou três momentos (cena.extraAbaixo) */
+        .vg-momentos { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 4px; }
+        .vg-momento { display: inline-flex; align-items: center; gap: 7px; min-height: 48px; padding: 6px 14px; border-radius: 9999px;
+            background: #FFFBEB; border: 2px solid #D97706; color: #78350F; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: clamp(0.82rem, 1.5vw, 0.96rem); cursor: pointer; }
+        .vg-momento[aria-pressed="true"] { background: #B45309; border-color: #B45309; color: #FFFBEB; }
+        .vg-momento.vg-extra { background: #0F766E; border-color: #0F766E; color: #F0FDFA; }
+
+        /* Pág. 4: a folha de Axel, pelo lado certo e pelo avesso */
+        .vg-avesso { opacity: 0; }
+        .drop-zone-target[data-vg-lado="avesso"] .vg-avesso { opacity: 0.86; }
+        .drop-zone-target[data-vg-lado="avesso"] .vg-certo { opacity: 0; }
+
+        /* Pág. 5: o dedo do tio desce do bico até a ponta da sombra */
+        .vg-dedo { transform: translate(575px, 185px); }
+        .vg-alvo { opacity: 0; transform-box: fill-box; transform-origin: center; }
+        .drop-zone-target[data-vg="1"] .vg-dedo { animation: vgDedo 5s ease-in-out 0.7s both; }
+        .drop-zone-target[data-vg="1"] .vg-alvo { animation: vgAlvo 1.1s ease-in-out 4.4s 4 both; }
+        @keyframes vgDedo { 0%, 12% { transform: translate(575px, 185px); } 50% { transform: translate(586px, 528px); } 80%, 100% { transform: translate(845px, 626px); } }
+        @keyframes vgAlvo { 0% { opacity: 0; transform: scale(0.5); } 50% { opacity: 1; transform: scale(1.1); } 100% { opacity: 0.9; transform: scale(1); } }
+
+        /* Pág. 15: a sombra do bico, um véu que escurece o chão e anda até o poço */
+        .vg-sombra { mix-blend-mode: multiply; }
+
+        /* Pág. 16: a boca do poço encolhe (lagoa, prato, moeda): a mesma arte dentro dela mesma */
+        .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #14161b; }
+        .drop-zone-target[data-vg="1"] .vg-boca, .drop-zone-target[data-vg="3"] .vg-boca { opacity: 1; }
+        .vg-boca img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; will-change: transform;
+            -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); }
+
+        /* Págs. 10 e 16: o braço de Axel sobe, e o polegar cobre o barco e, depois, o céu */
+        .vg-braco { position: absolute; left: 50%; z-index: 6; pointer-events: none; opacity: 0; transform: translate(-37.4%, 60%); transition: transform 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.25s, opacity 0.3s ease 0.2s; }
+        .vg-braco img { display: block; width: 100%; height: auto; }
+        .drop-zone-target[data-vg="3"] .vg-braco[data-q="3"],
+        .drop-zone-target[data-vg="2"] .vg-braco[data-q="2"] { opacity: 1; transform: translate(-37.4%, 0); }
+
+        @media (prefers-reduced-motion: reduce) {
+            .vg-letras, .vg-lado, .vg-boca, .vg-braco { transition: none; }
+            .drop-zone-target[data-vg="1"] .vg-dedo { animation: none; transform: translate(845px, 626px); }
+            .drop-zone-target[data-vg="1"] .vg-alvo { animation: none; opacity: 0.9; }
+        }
+
+        /* Laboratório: abre dentro da área das páginas; a moldura e as barras do livro continuam em volta */
+        .vg-porta { display: flex; justify-content: center; padding: 10px 0 4px; }
+        .vg-entrar { display: inline-flex; align-items: center; gap: 10px; min-height: 60px; padding: 0 28px; border-radius: 20px; border: 2px solid #0f766e; background: #14b8a6; color: #fff; font: 600 22px Fredoka, sans-serif; box-shadow: 0 5px 0 #0f766e; }
+        .vg-entrar:active { transform: translateY(4px); box-shadow: 0 1px 0 #0f766e; }
+        .vg-laboratorio { position: absolute; inset: 0; z-index: 60; width: 100%; height: 100%; border: 0; border-radius: 14px; background: #3a2416; }
+
+        /* Palavras para tocar na cena: só as do momento que está à vista */
+        #drop-zone-1:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-1:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-2:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-2:not([data-vg="0"])[data-vg] [data-hotspot="1"] { display: none; }
+        #drop-zone-2:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-2:not([data-vg="1"]) [data-hotspot="3"] { display: none; }
+        #drop-zone-4:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-5:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-5:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-7:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-7:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-7:not([data-vg="2"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-9:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+        #drop-zone-10:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-10:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-10:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-11:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-11:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-11:not([data-vg="2"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-12:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-12:not([data-vg="0"])[data-vg] [data-hotspot="1"] { display: none; }
+        #drop-zone-12:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-13:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-13:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-13:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+        #drop-zone-15:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-15:not([data-vg="1"]) [data-hotspot="1"] { display: none; }
+        #drop-zone-16:not([data-vg="0"])[data-vg] [data-hotspot="0"] { display: none; }
+        #drop-zone-16:not([data-vg="0"])[data-vg] [data-hotspot="1"] { display: none; }
+        #drop-zone-16:not([data-vg="1"]) [data-hotspot="2"] { display: none; }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><noscript><main lang="pt-BR">
+    <h1>Viagem ao Centro da Terra, Parte 1: O papel que caiu do livro — Clássicos Vivos</h1>
+    <p>Viagem ao Centro da Terra para crianças: um papel em código, a dúvida se o centro da Terra é quente ou frio, três laboratórios de ciência e a descida no vulcão.</p>
+    <h2>Capítulos</h2>
+    <ul>
+        <li>🎒 Capítulo 1 • Meu tio tem pressa: Só faltava o domingo</li>
+        <li>📜 Capítulo 2 • O papel que caiu do livro: A partir de agora!</li>
+        <li>🔬 Laboratório 1 • A mesa das areias: Um grão no dedo</li>
+        <li>🪟 Capítulo 3 • De trás para a frente: Arretado!</li>
+        <li>🗝️ Capítulo 4 • A chave: Pão com tinta</li>
+        <li>🍲 Capítulo 5 • A Terra é uma sopa: Ai!</li>
+        <li>🏖️ Capítulo 6 • A Terra é uma praia: Três a três</li>
+        <li>🔬 Laboratório 2 • A caixa que não abre: Toc, toc, toc</li>
+        <li>🌡️ Capítulo 7 • Vou medir: É a Terra</li>
+        <li>🔔 Capítulo 8 • Lições de abismo: Bom dia outra vez!</li>
+        <li>🧶 Capítulo 9 • Hans fala pouco: Sábado</li>
+        <li>🏔️ Capítulo 10 • A montanha que dorme: Almoço</li>
+        <li>🪨 Capítulo 11 • O nome na pedra: A, R, N, E</li>
+        <li>🔬 Laboratório 3 • O relógio de sombra: Uma pedrinha e uma lanterna</li>
+        <li>☀️ Capítulo 12 • A sombra: Na ponta dos pés</li>
+        <li>🔦 Capítulo 13 • Para baixo: Já chegamos?</li>
+    </ul>
+    <p>Para ler e ouvir o livro interativo, ligue o JavaScript do navegador.</p>
+    <p><a href="../index.html">Ver todos os livros</a></p>
+</main></noscript><!-- sem-script:fim -->
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+
+    <script>
+    /* =========================================================================
+       VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 1: O PAPEL QUE CAIU DO LIVRO
+       Adaptação de Júlio Verne, capítulos I a XVII. Rascunho.
+       Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-1.md.
+       Laboratórios 1, 2 e 3 (🔬): jogos em teste, em ./laboratorios/ (caderno §7).
+       ========================================================================= */
+    /* Gravuras em momentos: a página guarda em qual momento está (VG.momento[i]); a cena sai daí (realCena),
+       e o motor troca a imagem. Letras, sombra e boca do poço entram por cima, conforme data-vg. */
+    const VG = {
+        momento: {},
+        quadros: {},
+        pagina(i, quadros) {
+            VG.quadros[i] = quadros;
+            return () => quadros[VG.momento[i] || 0];
+        },
+        zona: (i) => document.getElementById(`drop-zone-${i}`),
+        ir(api, n) {
+            const i = api.pagina, z = VG.zona(i);
+            if (!z) return;
+            const mudou = (VG.momento[i] || 0) !== n;
+            VG.momento[i] = n;
+            z.dataset.vg = n;
+            document.querySelectorAll(`#page-${i} [data-vg-ir]`).forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.vgIr) === n)));
+            if (mudou) api.renderizar();
+        },
+        reiniciar(api) {
+            const z = VG.zona(api.pagina);
+            if (z) delete z.dataset.vgLado;
+            VG.pararAnimacao(api.pagina);
+            VG.ir(api, 0);
+        },
+        quadroDaVez: {},
+        pararAnimacao(i) { cancelAnimationFrame(VG.quadroDaVez[i]); },
+        /* passo(t) de 0 a 1 em `seg` segundos; sem movimento (ou entrada instantânea), vai direto ao fim */
+        animar(i, seg, passo, instantaneo) {
+            VG.pararAnimacao(i);
+            if (instantaneo || matchMedia('(prefers-reduced-motion: reduce)').matches) return passo(1);
+            const inicio = performance.now();
+            const quadro = (agora) => {
+                const t = Math.min(1, (agora - inicio) / (seg * 1000));
+                passo(t);
+                if (t < 1) VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+            };
+            passo(0);
+            VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+        },
+        suave: (t) => t * t * (3 - 2 * t),
+        /* Pág. 15: a ponta da sombra sai da direita, encolhe e para na beira do poço do meio */
+        sombra(t) {
+            const s = document.querySelector('#page-15 .vg-sombra path');
+            if (!s) return;
+            const k = VG.suave(t), m = (a, b) => (a + (b - a) * k).toFixed(1);
+            const S = VG.SOMBRA;
+            const x = m(S.de[0], S.ate[0]), y = m(S.de[1], S.ate[1]);
+            s.setAttribute('d', `M${m(S.base[0][0], S.base2[0][0])} ${m(S.base[0][1], S.base2[0][1])} L${m(S.base[1][0], S.base2[1][0])} ${m(S.base[1][1], S.base2[1][1])} L${x} ${y} Z`);
+        },
+        SOMBRA: { base: [[520, 335], [680, 335]], base2: [[500, 335], [640, 335]], de: [890, 540], ate: [674, 578] },
+        /* Pág. 16: quatro cópias da mesma arte, cada uma com a metade do tamanho da de trás (como espelhos): a da
+           frente leva o céu, e as de trás completam a pedra em volta. Escala da frente: 3 lagoa, 1 prato, 0,27 moeda */
+        bocaAgora: 3,
+        boca(alvo, seg, instantaneo) {
+            const copias = document.querySelectorAll('#page-16 .vg-boca img');
+            const de = VG.bocaAgora;
+            VG.animar(16, seg, (t) => {
+                const e = VG.bocaAgora = de * Math.pow(alvo / de, VG.suave(t));
+                copias.forEach((c, k) => { c.style.transform = `scale(${(e * 2 ** (copias.length - 1 - k)).toFixed(4)})`; });
+            }, instantaneo);
+        },
+        /* Botões das gravuras que fazem mais do que trocar a cena */
+        aoIr: {
+            15: { 1: () => VG.animar(15, 7, VG.sombra) },
+            16: { 1: () => { VG.bocaAgora = 3; VG.boca(0.27, 5); }, 3: () => VG.boca(0.27, 0.1, true) }
+        }
+    };
+    if (typeof document !== 'undefined') document.addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-vg-ir], [data-vg-virar]');
+        if (!b) return;
+        const i = Number(b.closest('[data-vg-pagina]').dataset.vgPagina), api = apiDaPagina(i);
+        if (api.ocupada()) return;
+        api.som('wordPop');
+        if (b.dataset.vgVirar !== undefined) {
+            const z = VG.zona(i), jaNaJanela = VG.momento[i] === 1;
+            VG.ir(api, 1);
+            z.dataset.vgLado = jaNaJanela && z.dataset.vgLado === 'avesso' ? 'certo' : 'avesso';
+            return;
+        }
+        const n = Number(b.dataset.vgIr);
+        VG.ir(api, n);
+        if (VG.aoIr[i] && VG.aoIr[i][n]) VG.aoIr[i][n]();
+    });
+    /* Laboratórios: um jogo à parte, numa janela por cima das páginas. Sair ou virar a página o desmonta e libera a memória.
+       Os jogos ficam em ./laboratorios/<nome>/ e nascem de tools/laboratorios/ (npm run build:laboratorios). */
+    const Laboratorio = {
+        janela: null,
+        abrir(nome) {
+            if (Laboratorio.janela) return;
+            stopReadingPage();
+            const j = Laboratorio.janela = document.createElement('iframe');
+            j.className = 'vg-laboratorio'; j.title = 'Laboratório'; j.src = `./laboratorios/${nome}/index.html`; j.allow = 'autoplay; fullscreen; accelerometer; gyroscope';
+            document.getElementById('pages-viewport').append(j);
+            j.addEventListener('load', () => j.contentWindow && j.contentWindow.focus());
+            // Anterior, Próxima, teclado ou marcador: se a página saiu de vista, o laboratório fecha
+            const pagina = document.getElementById(`page-${currentPage}`);
+            Laboratorio.vigia = new MutationObserver(() => { if (pagina.classList.contains('page-hidden')) Laboratorio.fechar(); });
+            Laboratorio.vigia.observe(pagina, { attributes: true, attributeFilter: ['class'] });
+        },
+        fechar() {
+            if (!Laboratorio.janela) return;
+            Laboratorio.vigia.disconnect();
+            Laboratorio.janela.remove();
+            Laboratorio.janela = null;
+        }
+    };
+    if (typeof document !== 'undefined') {
+        document.addEventListener('click', (ev) => {
+            const b = ev.target.closest('[data-laboratorio]');
+            if (b) Laboratorio.abrir(b.dataset.laboratorio);
+        });
+        window.addEventListener('message', (ev) => {
+            if (!Laboratorio.janela || ev.source !== Laboratorio.janela.contentWindow || ev.origin !== location.origin) return;
+            if (ev.data.acao === 'sair') Laboratorio.fechar();
+            if (ev.data.acao === 'seguir') { Laboratorio.fechar(); goToPage(currentPage + 1); }
+        });
+    }
+    window.LIVRO = {
+        obra: 'Viagem ao Centro da Terra',
+        autor: 'Júlio Verne',
+        parte: 1,
+        totalPartes: 3,
+        imagens: './imagens/parte-1/',
+        fim: {
+            mensagem: '🌋 Fim da Parte 1! Os três estão no fundo do poço, e Axel ainda não fez a primeira medida. Lá embaixo é quente ou é frio? Guarde o seu palpite para a Parte 2.',
+            proxima: './parte-2.html',
+            proximaRotulo: 'Ir para a Parte 2'
+        },
+        acoes: {
+            // Vai para um momento da página (d.momento), pela palavra do texto ou pela narração
+            momento: (api, ctx) => {
+                VG.ir(api, ctx.ponto.momento);
+                if (ctx.ponto.lado) VG.zona(api.pagina).dataset.vgLado = ctx.ponto.lado;
+            },
+            sombraAnda: (api, ctx) => {
+                VG.ir(api, 1);
+                const falta = ctx.tempoAte && ctx.tempoAte({ paragrafo: 5, palavra: 'encostou' });
+                VG.animar(15, falta > 2 ? Math.min(falta, 16) : 7, VG.sombra, ctx.instantaneo);
+            },
+            boca: (api, ctx) => {
+                VG.ir(api, 1);
+                if (ctx.ponto.escala === 3) VG.bocaAgora = 3;
+                VG.boca(ctx.ponto.escala, ctx.ponto.escala === 3 ? 0.1 : 1.6, ctx.instantaneo);
+            },
+            polegar: (api) => {
+                VG.boca(0.27, 0.1, true);
+                VG.ir(api, 3);
+            }
+        },
+        paginas: [
+            {
+                capa: true,
+                titulo: 'Parte 1: O papel que caiu do livro',
+                texto: `Eu me chamo Axel e moro com meu tio, que é {{GEÓLOGO|GE • Ó • LO • GO|🪨}}: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel cheio de letras embaralhadas. Junto com ele, caiu uma pitada de areia preta. Se eu tivesse varrido a areia e jogado o papel fora, esta história acabava aqui.
+
+                    Mas eu não joguei. E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da terra, é quente ou é frio? Meu tio achava uma coisa. Eu achava outra. Só havia um jeito de descobrir quem tinha razão, e era justamente o jeito que eu não queria.
+
+                    Quer vir com a gente? Pode vir de pijama. Eu já viajei assim.`,
+                cena: {
+                    real: 'p0-real.webp', emoji: '🌋',
+                    alt: 'Vistos de dentro de um buraco na rocha, o tio de Axel, de cabelo branco em pé, ri e aponta para baixo, e Axel, de cachecol amarelo, espia preocupado com um papel velho na mão',
+                    legendaReal: 'Lá embaixo é quente ou frio?',
+                    hotspots: [
+                        { x: 50, y: 74, w: 16, h: 20, palavra: 'PAPEL', emoji: '📜' }
+                    ]
+                }
+            },
+            {
+                capitulo: '🎒 Capítulo 1 • Meu tio tem pressa', corCapitulo: 'text-amber-700',
+                titulo: 'Só faltava o domingo',
+                texto: `Eu já andei de trem de pijama. A culpa foi de um livro. Meu tio estava lendo sobre uma pedra azul, que só existe numas montanhas bem longe da nossa casa. Qualquer pessoa leria aquilo, acharia bonito e iria dormir. Meu tio, não. Quando ele lê sobre um lugar, quer ir até lá, e quer ir na mesma hora. Ele me tirou da cama, me puxou pela mão e, quando dei por mim, estávamos no trem da meia-noite. Uma senhora olhou para o meu pijama listrado e perguntou se eu estava indo dormir. — Eu estava — respondi. A pedra azul existia mesmo, e hoje mora na nossa estante. Mas eu passei a viagem inteira de pijama.
+
+                    Não conheci meu pai nem minha mãe. Quem me criou foi meu tio, e nossa família somos nós dois. Ele é {{GEÓLOGO|GE • Ó • LO • GO|🪨}}, que é o nome do cientista que estuda as pedras e tudo o que existe debaixo do chão. Meu tio sabe muita coisa, mas não sabe esperar. É tão apressado que puxa as plantas pelas folhas, para ver se elas crescem mais depressa. As coitadas já estão com as folhas compridas como orelha de coelho.
+
+                    Eu sou o contrário. Gosto da minha cama, gosto de saber hoje o que vai acontecer amanhã e tenho medo de altura e de escuro. Meu tio nunca riu disso. Toda noite, ele deixa acesa a luz do corredor e, no café da manhã, inventa uma desculpa: — Que cabeça a minha! Esqueci a luz acesa de novo — diz ele. Eu finjo que acredito e empurro o pão para perto dele. Porque de comer ele esquece de verdade. Pensa tanto nas pedras e nas experiências dele que o café esfria na xícara.
+
+                    Depois daquela viagem de pijama, resolvi que ia ter uma semana inteira sem nenhuma surpresa. Na segunda-feira, não aconteceu nada. Na terça, também não. Quarta, quinta, sexta e sábado, nada. Que beleza! Só faltava o domingo. No domingo de manhã, nem troquei de roupa. Sentei no tapete, de pijama mesmo, e fui pondo as nossas pedras em fila, uma por uma. De repente, a porta bateu com tanta força que uma delas rolou para longe.
+
+                    — Axel, venha! — gritou meu tio. Eu ainda estava me levantando quando ele gritou outra vez: — Por que ainda não veio? Faz dez anos que eu procuro este livro! — Ele trazia nos braços um livro enorme, de capa gasta. Era um livro da Islândia, uma ilha gelada que fica lá no norte do mundo, já perto do Polo Norte. E tinha sido escrito à mão, há tanto tempo que nem o avô do avô do meu avô tinha nascido.
+
+                    Olhei para o livro, que falava de um lugar tão longe. Olhei para meu tio, que nem tinha tirado o chapéu. Eu conhecia aquela cara: era a mesma da noite do trem. Naquela vez, não deu tempo nem de trocar de roupa. Então saí correndo para o quarto. Se a gente fosse viajar de novo, desta vez eu ia de calça!`,
+                cena: {
+                    real: 'p1-pijama.webp', emoji: '🎒',
+                    alt: 'Num trem, à noite, Axel de pijama listrado abraça o travesseiro ao lado do tio, que aponta para a janela, diante de uma senhora espantada; depois, em casa, Axel, ainda de pijama, arruma pedras no chão e o tio chega de chapéu com um livro velho',
+                    legendaReal: 'De pijama no trem',
+                    hotspots: [
+                        { x: 20, y: 42, w: 18, h: 52, palavra: 'PIJAMA', emoji: '👕' },
+                        { x: 17, y: 80, w: 34, h: 18, palavra: 'PEDRAS', emoji: '🪨' }
+                    ],
+                    realCena: VG.pagina(1, [{ src: 'p1-pijama.webp', legenda: 'De pijama no trem' }, { src: 'p1-real.webp', legenda: 'Axel, venha!' }]),
+                    precarregar: ['p1-real.webp'],
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="1" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🚂</span>O trem</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📖</span>O livro</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'a porta bateu' }, acao: 'momento', momento: 1, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '📜 Capítulo 2 • O papel que caiu do livro', corCapitulo: 'text-orange-700',
+                titulo: 'A partir de agora!',
+                texto: `Vesti a calça, o casaco e até o cachecol, e voltei correndo. Meu tio ainda estava lá. Que alívio! Talvez fosse só um livro, e mais nada. Ele virava as folhas tão depressa que elas faziam vento e levantavam o cabelo dele. O livro chacoalhou, chacoalhou, e lá de dentro escapou um papel. Ele desceu pelo ar devagarinho e, junto com ele, caiu um fio de areia preta.
+
+                    Era um papel amarelado, muito antigo. Alguém tinha escrito nele uma porção de letras embaralhadas, que não formavam palavra nenhuma. Ao lado das letras havia um desenho: uma montanha de bico fino, uma mancha escura e comprida saindo do pé dela, um sol e uma palavra só, que dava para ler: JUNHO. — O que isso quer dizer? — perguntei. Meu tio virou o papel de cabeça para baixo e olhou de novo. De cabeça para baixo, também não queria dizer nada.
+
+                    Quem teria escrito aquilo? Fui até a nossa estante. É lá que ficam a {{LUPA|LU • PA|🔍}}, o {{ÍMÃ|Í • MÃ|🧲}} e os potes com a areia que a gente traz das viagens, cada um com sua etiqueta: praia, duna, deserto, rio e {{VULCÃO|VUL • CÃO|🌋}}. Peguei a lupa e fui passando bem devagar pela capa do livro, porque às vezes o dono escreve o nome na capa. Num cantinho havia um risco menor que uma formiga. Debaixo da lupa, o risco cresceu, cresceu e virou um nome: Arne Saknussemm. É um nome que dá nó na língua. Eu também só acertei na terceira vez.
+
+                    — Arne Saknussemm! — gritou meu tio, e deu um pulo. — Foi um grande viajante, de muito, muito tempo atrás! E quem escreve em {{CÓDIGO|CÓ • DI • GO|🔐}}, Axel, é porque tem um segredo para guardar! — Ele estava tão animado que mordeu um pão e continuou falando, de boca cheia: — Eu prometo: não como e não durmo até descobrir o que está escrito aqui! — Só então ele reparou no pão que tinha na boca. Parou de mastigar, olhou para mim e engoliu depressa. — Quer dizer... a partir de agora! — disse ele.
+
+                    Eu ri, mas só um pouquinho. Conheço meu tio: quando ele promete uma coisa, cumpre. O almoço dele ficou esfriando na mesa, e ele nem olhou. Fui juntar a areia que tinha caído no chão, e um grãozinho grudou no meu dedo. Cheguei perto da janela, para ver melhor. Ele era preto como {{CARVÃO|CAR • VÃO|⚫}} e brilhava. De onde será que tinha vindo?`,
+                cena: {
+                    real: 'p2-real.webp', emoji: '📜',
+                    alt: 'O tio de Axel folheia depressa um livro enorme, e um papel velho cai com uma pitada de areia preta, diante de Axel; depois, o papel de perto, com letras embaralhadas, uma montanha, um sol e a palavra JUNHO',
+                    legendaReal: 'O papel que caiu do livro',
+                    hotspots: [
+                        { x: 42, y: 26, w: 14, h: 22, palavra: 'PAPEL', emoji: '📜' },
+                        { x: 16, y: 6, w: 11, h: 17, palavra: 'LUPA', emoji: '🔍' },
+                        { x: 72, y: 70, w: 14, h: 18, palavra: 'AREIA', emoji: '🏖️' },
+                        { x: 0, y: 56, w: 12, h: 40, palavra: 'LUPA', emoji: '🔍' }
+                    ],
+                    realCena: VG.pagina(2, [{ src: 'p2-real.webp', legenda: 'O papel que caiu do livro' }, { src: 'p2-bilhete.webp', legenda: 'O que está escrito aqui?' }]),
+                    precarregar: ['p2-bilhete.webp'],
+                    extra: `<svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g class="vg-lado" fill="#3B2314"><text transform="matrix(0.650,0.000,0.000,0.650,333.280,199.620)" y="35">I</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,199.620)" y="35">U</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,199.620)" y="35">F</text><text transform="matrix(0.650,0.000,0.000,0.650,501.760,199.620)" y="35">U</text><text transform="matrix(0.650,0.000,0.000,0.650,557.920,199.620)" y="35">E</text><text transform="matrix(0.650,0.000,0.000,0.650,333.280,270.860)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,270.860)" y="35">R</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,270.860)" y="35">R</text><text transform="matrix(0.650,0.000,0.000,0.650,501.760,270.860)" y="35">E</text><text transform="matrix(0.650,0.000,0.000,0.650,557.920,270.860)" y="35">T</text><text transform="matrix(0.650,0.000,0.000,0.650,614.080,270.860)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,670.240,270.860)" y="35">D</text><text transform="matrix(0.650,0.000,0.000,0.650,333.280,342.100)" y="35">O</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,342.100)" y="35">R</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,342.100)" y="35">T</text><text transform="matrix(0.650,0.000,0.000,0.650,501.760,342.100)" y="35">N</text><text transform="matrix(0.650,0.000,0.000,0.650,557.920,342.100)" y="35">E</text><text transform="matrix(0.650,0.000,0.000,0.650,614.080,342.100)" y="35">C</text><text transform="matrix(0.650,0.000,0.000,0.650,670.240,342.100)" y="35">O</text><text transform="matrix(0.650,0.000,0.000,0.650,333.280,413.340)" y="35">É</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,413.340)" y="35">T</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,413.340)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,333.280,484.580)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,484.580)" y="35">R</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,484.580)" y="35">B</text><text transform="matrix(0.650,0.000,0.000,0.650,501.760,484.580)" y="35">M</text><text transform="matrix(0.650,0.000,0.000,0.650,557.920,484.580)" y="35">O</text><text transform="matrix(0.650,0.000,0.000,0.650,614.080,484.580)" y="35">S</text><text transform="matrix(0.650,0.000,0.000,0.650,333.280,555.820)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,389.440,555.820)" y="35">A</text><text transform="matrix(0.650,0.000,0.000,0.650,445.600,555.820)" y="35">G</text><text transform="matrix(0.650,0.000,0.000,0.650,501.760,555.820)" y="35">I</text><text transform="matrix(0.650,0.000,0.000,0.650,557.920,555.820)" y="35">S</text></g><g transform="translate(735 165) scale(1.65)"><g fill="none" stroke="#3B2314" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="160" cy="30" r="12"/><path d="M177.0 30.0L184.0 30.0"/><path d="M172.0 42.0L177.0 47.0"/><path d="M160.0 47.0L160.0 54.0"/><path d="M148.0 42.0L143.0 47.0"/><path d="M143.0 30.0L136.0 30.0"/><path d="M148.0 18.0L143.0 13.1"/><path d="M160.0 13.0L159.9 6.0"/><path d="M172.0 17.9L176.9 13.0"/><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z"/></g><path class="vg-sombra-papel" d="M66 118 L82 118 L150 146 Z" fill="#3B2314"/><text x="36" y="151" font-size="24" text-anchor="middle" fill="#3B2314">JUNHO</text></g></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="2" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">📖</span>O livro</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📜</span>O papel</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'letras embaralhadas' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'mordeu um pão' }, acao: 'momento', momento: 0, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 1 • A mesa das areias', corCapitulo: 'text-teal-700',
+                titulo: 'Um grão no dedo',
+                texto: `Você me ajuda a descobrir de onde veio este grão? Os cinco potes de areia já estão na mesa. Segure a {{LUPA|LU • PA|🔍}} e olhe bem de perto, que eu passo o {{ÍMÃ|Í • MÃ|🧲}}. Com qual areia ele se parece?
+
+                    E você, em quais areias já pisou? Conte para quem está lendo com você. Era clara ou escura? Fininha ou grossa? Alguma estava tão quente que você saiu pulando?`,
+                cena: {
+                    real: 'p3-mesa.webp', emoji: '🔬',
+                    alt: 'Uma mesa de madeira com cinco potes de areia quase da mesma cor, uma lupa, um ímã vermelho e um pires com um pouquinho de areia preta',
+                    legendaReal: 'A mesa das areias',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="areias"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '🪟 Capítulo 3 • De trás para a frente', corCapitulo: 'text-sky-700',
+                titulo: 'Arretado!',
+                texto: `O grão era igualzinho à areia do pote do {{VULCÃO|VUL • CÃO|🌋}}. — De um vulcão! — disse meu tio, e deu três voltas em torno da mesa, de tão aflito para saber o resto. O almoço dele continuava lá, frio. Eu queria que ele comesse. E, para meu tio comer, a gente precisava resolver logo aquele papel: ou ler o que estava escrito, ou mostrar que não havia nada para ler. Eu torcia para não haver nada. Então copiei as letras, bem grandes, numa folha de papel fino, e nos sentamos para tentar.
+
+                    Meu tio foi passando o dedo pelas letras. Juntou o fim de uma linha com o começo da outra e achou uma palavra: ARRETADO! É o que se diz de uma coisa muito boa, boa demais. — Arretado, Axel! Consegui! Decifrei o {{CÓDIGO|CÓ • DI • GO|🔐}}! — gritou ele. Ficou tão contente que me pegou pelas mãos e saiu dançando comigo pela sala.
+
+                    Só que as letras seguintes eram RTNECO. Meu tio tentou dizer aquilo em voz alta. Tente você também. Viu só? Não dá. O ARRETADO tinha aparecido ali por acaso, e o segredo continuava bem guardado. Meu tio parou de dançar e ficou vermelho. Disse que precisava pensar e que só pensava direito andando. Abriu a porta e saiu pela rua feito uma bala de canhão.
+
+                    Fiquei sozinho com a folha. Fazia muito calor, e eu ainda estava de casaco e cachecol, pronto para viajar. Encostei na janela e comecei a me abanar com ela, para lá e para cá. Numa dessas, o sol bateu por trás do papel, e eu enxerguei as letras pelo avesso, viradas como num espelho. E então li uma palavra. Uma palavra de verdade: SOMBRA! Virei a folha para o lado certo, e lá estava ela, escrita ao contrário: ARBMOS. Era esse o segredo! Quem fez o bilhete tinha escrito tudo de trás para a frente.
+
+                    Pus o dedo na última letra e fui voltando, uma por uma, até chegar à primeira. Li a frase inteira e entendi. Parei de me abanar na mesma hora. De repente, eu estava todo arrepiado. O bilhete falava de um lugar. O lugar mais longe, mais escuro e mais fundo que existe. Se meu tio lesse aquilo, ia querer ir até lá. Ele sempre quer. E eu ia ter de ir junto. Ainda bem que já estava de calça!
+
+                    Bem nessa hora, meu tio voltou da rua, com o cabelo todo em pé. — E então, Axel? Descobriu alguma coisa? — perguntou ele. Eu podia ter contado. Mas escondi a folha atrás das costas e sorri.`,
+                cena: {
+                    real: 'p4-arretado.webp', emoji: '🪟',
+                    alt: 'O tio de Axel dança de alegria puxando Axel pelas mãos; depois, Axel segura uma folha fina contra a janela cheia de sol e vê as letras pelo avesso',
+                    legendaReal: 'Arretado!',
+                    hotspots: [
+                        { x: 50, y: 20, w: 36, h: 56, palavra: 'FOLHA', emoji: '📄' }
+                    ],
+                    realCena: VG.pagina(4, [{ src: 'p4-arretado.webp', legenda: 'Arretado!' }, { src: 'p4-real.webp', legenda: 'A folha contra a luz' }]),
+                    precarregar: ['p4-real.webp'],
+                    extra: `<svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g class="vg-lado vg-certo" fill="#3B2314"><text transform="matrix(0.451,0.001,-0.011,0.451,731.100,224.515)" y="35">I</text><text transform="matrix(0.461,0.001,-0.012,0.461,779.336,224.627)" y="35">U</text><text transform="matrix(0.472,0.001,-0.013,0.472,829.754,224.743)" y="35">F</text><text transform="matrix(0.483,0.001,-0.015,0.482,882.504,224.865)" y="35">U</text><text transform="matrix(0.494,0.001,-0.017,0.494,937.753,224.993)" y="35">E</text><text transform="matrix(0.449,0.011,-0.010,0.449,729.952,273.833)" y="35">A</text><text transform="matrix(0.459,0.011,-0.012,0.459,778.033,275.032)" y="35">R</text><text transform="matrix(0.469,0.012,-0.013,0.469,828.282,276.285)" y="35">R</text><text transform="matrix(0.480,0.012,-0.015,0.480,880.850,277.596)" y="35">E</text><text transform="matrix(0.491,0.012,-0.017,0.491,935.901,278.968)" y="35">T</text><text transform="matrix(0.503,0.013,-0.019,0.503,993.615,280.407)" y="35">A</text><text transform="matrix(0.516,0.013,-0.021,0.515,1054.190,281.918)" y="35">D</text><text transform="matrix(0.446,0.021,-0.010,0.446,728.809,322.893)" y="35">O</text><text transform="matrix(0.456,0.022,-0.012,0.456,776.736,325.167)" y="35">R</text><text transform="matrix(0.466,0.022,-0.013,0.466,826.819,327.544)" y="35">T</text><text transform="matrix(0.477,0.023,-0.015,0.477,879.206,330.031)" y="35">N</text><text transform="matrix(0.488,0.023,-0.017,0.488,934.060,332.634)" y="35">E</text><text transform="matrix(0.500,0.024,-0.019,0.500,991.560,335.363)" y="35">C</text><text transform="matrix(0.512,0.024,-0.021,0.512,1051.902,338.227)" y="35">O</text><text transform="matrix(0.443,0.031,-0.010,0.444,727.673,371.696)" y="35">É</text><text transform="matrix(0.453,0.032,-0.012,0.454,775.447,375.035)" y="35">T</text><text transform="matrix(0.463,0.032,-0.013,0.464,825.364,378.523)" y="35">A</text><text transform="matrix(0.440,0.041,-0.010,0.442,726.543,420.244)" y="35">A</text><text transform="matrix(0.450,0.041,-0.012,0.451,774.165,424.636)" y="35">R</text><text transform="matrix(0.460,0.042,-0.013,0.461,823.917,429.224)" y="35">B</text><text transform="matrix(0.470,0.043,-0.015,0.472,875.945,434.023)" y="35">M</text><text transform="matrix(0.481,0.044,-0.017,0.483,930.410,439.046)" y="35">O</text><text transform="matrix(0.492,0.045,-0.018,0.494,987.486,444.310)" y="35">S</text><text transform="matrix(0.437,0.050,-0.010,0.439,725.418,468.539)" y="35">A</text><text transform="matrix(0.446,0.051,-0.012,0.449,772.889,473.973)" y="35">A</text><text transform="matrix(0.456,0.052,-0.013,0.459,822.478,479.650)" y="35">G</text><text transform="matrix(0.466,0.053,-0.015,0.469,874.329,485.585)" y="35">I</text><text transform="matrix(0.477,0.055,-0.016,0.480,928.601,491.798)" y="35">S</text></g><g class="vg-lado vg-avesso" fill="#3B2314"><text transform="matrix(-0.519,-0.001,-0.021,0.519,1057.025,225.269)" y="35">I</text><text transform="matrix(-0.506,-0.001,-0.019,0.506,996.190,225.128)" y="35">U</text><text transform="matrix(-0.494,-0.001,-0.017,0.494,938.236,224.994)" y="35">F</text><text transform="matrix(-0.483,-0.001,-0.015,0.483,882.965,224.866)" y="35">U</text><text transform="matrix(-0.472,-0.001,-0.013,0.472,830.194,224.744)" y="35">E</text><text transform="matrix(-0.516,-0.013,-0.021,0.515,1054.721,281.931)" y="35">A</text><text transform="matrix(-0.503,-0.013,-0.019,0.503,994.121,280.420)" y="35">R</text><text transform="matrix(-0.491,-0.012,-0.017,0.491,936.383,278.980)" y="35">R</text><text transform="matrix(-0.480,-0.012,-0.015,0.480,881.310,277.607)" y="35">E</text><text transform="matrix(-0.469,-0.012,-0.013,0.469,828.722,276.296)" y="35">T</text><text transform="matrix(-0.459,-0.011,-0.012,0.459,778.453,275.043)" y="35">A</text><text transform="matrix(-0.449,-0.011,-0.010,0.449,730.354,273.843)" y="35">D</text><text transform="matrix(-0.512,-0.024,-0.021,0.512,1052.430,338.252)" y="35">O</text><text transform="matrix(-0.500,-0.024,-0.019,0.500,992.064,335.387)" y="35">R</text><text transform="matrix(-0.488,-0.023,-0.017,0.488,934.540,332.657)" y="35">T</text><text transform="matrix(-0.477,-0.023,-0.015,0.477,879.664,330.052)" y="35">N</text><text transform="matrix(-0.466,-0.022,-0.013,0.466,827.257,327.565)" y="35">E</text><text transform="matrix(-0.456,-0.022,-0.012,0.456,777.155,325.187)" y="35">C</text><text transform="matrix(-0.446,-0.021,-0.010,0.447,729.210,322.912)" y="35">O</text><text transform="matrix(-0.508,-0.036,-0.021,0.509,1050.154,394.234)" y="35">É</text><text transform="matrix(-0.496,-0.035,-0.019,0.497,990.019,390.031)" y="35">T</text><text transform="matrix(-0.485,-0.034,-0.017,0.486,932.708,386.026)" y="35">A</text><text transform="matrix(-0.504,-0.047,-0.021,0.506,1047.891,449.881)" y="35">A</text><text transform="matrix(-0.492,-0.045,-0.018,0.494,987.986,444.356)" y="35">R</text><text transform="matrix(-0.481,-0.044,-0.017,0.483,930.887,439.090)" y="35">B</text><text transform="matrix(-0.470,-0.043,-0.015,0.472,876.400,434.065)" y="35">M</text><text transform="matrix(-0.460,-0.042,-0.013,0.461,824.352,429.264)" y="35">O</text><text transform="matrix(-0.450,-0.041,-0.012,0.451,774.581,424.674)" y="35">S</text><text transform="matrix(-0.500,-0.057,-0.020,0.503,1045.642,505.196)" y="35">A</text><text transform="matrix(-0.488,-0.056,-0.018,0.491,985.965,498.365)" y="35">A</text><text transform="matrix(-0.477,-0.055,-0.016,0.480,929.075,491.852)" y="35">G</text><text transform="matrix(-0.466,-0.053,-0.015,0.469,874.782,485.637)" y="35">I</text><text transform="matrix(-0.456,-0.052,-0.013,0.459,822.911,479.699)" y="35">S</text></g></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="4" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">💃</span>A dança</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🪟</span>A janela</button><button type="button" class="vg-momento vg-extra" data-vg-virar><span aria-hidden="true">🔄</span>Virar a folha</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'o sol bateu por trás do papel' }, acao: 'momento', momento: 1, lado: 'avesso', tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'lado certo' }, acao: 'momento', momento: 1, lado: 'certo', tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🗝️ Capítulo 4 • A chave', corCapitulo: 'text-amber-700',
+                titulo: 'Pão com tinta',
+                texto: `— Que ninguém me atrapalhe! — disse meu tio. Ele trancou a porta da rua, guardou a chave no bolso e voltou para as letras. Um minuto depois, já nem lembrava que a chave existia. Na hora do jantar, pus ao lado dele o último pão da casa. Meu tio pegou o pão sem olhar, pensando que era a caneta. Molhou a ponta no tinteiro e começou a escrever. Ainda abri a boca para avisar, mas era tarde. O nosso jantar estava pingando tinta. Meu tio largou o pão dentro do tinteiro e nem percebeu.
+
+                    Naquela noite, a luz do corredor ficou apagada. Desta vez, meu tio tinha esquecido de verdade. Peguei a minha coberta e fui dormir numa cadeira perto dele, onde havia um lampião aceso.
+
+                    Acordei com a barriga roncando. Quis sair para comprar pão, mas a porta continuava trancada. E meu tio continuava ali, com os olhos quase fechando, riscando letras num papel. Não tinha comido nem dormido, como prometeu. Pensei na folha que eu tinha escondido. Se eu ficasse calado, ninguém precisava viajar para lugar nenhum. Mas, se eu ficasse calado, meu tio não ia parar nunca. Ia acabar doente. Aguentei mais um pouco. Depois não aguentei mais. — Tio, a chave! — falei.
+
+                    Ele levantou a cabeça, com cara de sono. — A chave da porta? — perguntou. Era só eu dizer que sim. Ele abria a porta, a gente tomava café, e o segredo ficava comigo. Mas chave também é o nome que se dá ao jeito de ler um {{CÓDIGO|CÓ • DI • GO|🔐}}, e era dessa que eu estava falando. Respirei fundo. — Não, tio. A chave do bilhete — respondi. Encostei a folha na janela, mostrei o avesso, e lemos juntos, palavra por palavra: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI.
+
+                    — Ele foi! — disse meu tio, quase sem voz. — Arne Saknussemm foi até o centro da Terra! — Ele pegou o papel velho e olhou o desenho bem de pertinho. — E este bico fino, eu conheço! É o Sneffels, um {{VULCÃO|VUL • CÃO|🌋}} da Islândia! — disse. Pôs o dedo no alto da montanha e foi descendo pela mancha escura, até a ponta. Agora a gente sabia o que era aquela mancha: era a {{SOMBRA|SOM • BRA|⛰️}} da montanha no chão. — Está vendo, Axel? A sombra aponta para um lugar, como se fosse um dedo. Onde a ponta dela encostar, é ali que se entra! — explicou ele.
+
+                    — E por que está escrito JUNHO? — perguntei. — Porque a sombra não tem sempre o mesmo tamanho. Ela estica e encolhe com a época do ano — disse meu tio. — Só perto de junho ela chega ao lugar certo. E maio já está acabando!
+
+                    Nisso, duas barrigas roncaram ao mesmo tempo: a dele e a minha. Meu tio olhou para mim, olhou para a porta trancada e pôs a mão no bolso. — Você também não comeu? Que cabeça a minha! Me desculpe, Axel — disse ele. Abriu a porta, saiu correndo e voltou com pão, sopa e uma corda. O pão eu entendi. A sopa, também. Mas aquela corda era comprida demais para amarrar um pão.`,
+                cena: {
+                    real: 'p5-real.webp', emoji: '🗝️',
+                    alt: 'À noite, o tio de Axel, distraído, molha um pão no tinteiro e escreve com ele, e Axel olha espantado com o prato vazio; depois, um dedo percorre a sombra no desenho do papel; por fim, pão, sopa e uma corda enorme na mesa',
+                    legendaReal: 'O último pão da casa',
+                    hotspots: [
+                        { x: 36, y: 24, w: 22, h: 62, palavra: 'VULCÃO', emoji: '🌋' },
+                        { x: 48, y: 66, w: 17, h: 20, palavra: 'SOMBRA', emoji: '⛰️' }
+                    ],
+                    realCena: VG.pagina(5, [{ src: 'p5-real.webp', legenda: 'O último pão da casa' }, { src: 'p2-bilhete.webp', legenda: 'Onde a sombra encostar, é ali que se entra' }, { src: 'p5-corda.webp', legenda: 'Pão, sopa e uma corda' }]),
+                    precarregar: ['p2-bilhete.webp', 'p5-corda.webp'],
+                    extra: `<svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(320 115) scale(3.5)"><g fill="none" stroke="#3B2314" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="160" cy="30" r="12"/><path d="M177.0 30.0L184.0 30.0"/><path d="M172.0 42.0L177.0 47.0"/><path d="M160.0 47.0L160.0 54.0"/><path d="M148.0 42.0L143.0 47.0"/><path d="M143.0 30.0L136.0 30.0"/><path d="M148.0 18.0L143.0 13.1"/><path d="M160.0 13.0L159.9 6.0"/><path d="M172.0 17.9L176.9 13.0"/><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z"/></g><path class="vg-sombra-papel" d="M66 118 L82 118 L150 146 Z" fill="#3B2314"/><text x="36" y="151" font-size="24" text-anchor="middle" fill="#3B2314">JUNHO</text></g><circle class="vg-alvo" cx="845" cy="626" r="42" fill="none" stroke="#DC2626" stroke-width="9"/><g class="vg-dedo"><text x="-6" y="96" font-size="104" text-anchor="middle">👆</text></g></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="5" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🖋️</span>O pão</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">👆</span>O desenho</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🪢</span>A corda</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 5, palavra: 'Olhou o desenho' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'pão, sopa e uma corda' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🍲 Capítulo 5 • A Terra é uma sopa', corCapitulo: 'text-red-700',
+                titulo: 'Ai!',
+                texto: `A sopa estava uma delícia, mas meu tio não parava quieto nem para comer. Molhou o dedo no caldo e foi desenhando a nossa viagem em cima da mesa: a casa, o mar, a ilha, o {{VULCÃO|VUL • CÃO|🌋}}. Depois o dedo entrou pelo vulcão e foi descendo, descendo... — Não dá para ir, tio! — falei. — Lá embaixo é muito quente. A gente vai derreter no caminho. — O dedo dele parou. — E como é que você sabe? — perguntou meu tio. Ele não estava zangado. Queria saber mesmo.
+
+                    Eu precisava de uma boa pista. Fui até a estante e voltei com uma pedra preta, cheia de furinhos. — Esta pedra saiu de dentro de um vulcão — expliquei. — E saiu derretida, mole como mingau. Se o que vem lá de dentro é tão quente assim, é porque lá dentro é quente. — Meu tio balançou a cabeça, concordando. — É uma boa pista. Você tem outra? — perguntou. E, sem esperar a resposta, enfiou a colher bem no meio da sopa e pôs na boca. — Ai! Queimei a língua! — gritou ele.
+
+                    — Pois essa é a minha segunda pista! — falei. Peguei um pouquinho da minha sopa, só da beirada, e tomei sem soprar. Já estava morna. — A beirada da sopa esfria primeiro, porque fica do lado de fora. O meio fica lá dentro, com sopa quente por todos os lados, e é o último a esfriar. A Terra é igual a este prato, tio. A gente mora aqui, na beirada. E o senhor está querendo ir para o meio!
+
+                    Ainda faltava uma pista, e eu achei em cima da mesa. Era o pão. Enfiei o dedo na casca e fui cavando, cada vez mais fundo, para mostrar como é. — Tem gente que trabalha em {{MINAS|MI • NAS|⛏️}}, que são buracos compridos, cavados para buscar pedras e metais — contei. — E todos dizem a mesma coisa: quanto mais fundo eles descem, mais calor sentem. Tem mina em que é preciso levar vento lá para baixo, senão ninguém aguenta trabalhar!
+
+                    Meu tio ficou um tempão pensando, com a língua de fora, para ver se ela parava de arder. — Vulcão, sopa e mina — disse ele, por fim. — São três boas pistas, Axel. — Ganhei, pensei. Não ia ter viagem nenhuma! Eu já estava até escolhendo a gaveta para guardar a corda. — Mas... — disse meu tio, e levantou um dedo. Minha colher parou no ar.`,
+                cena: {
+                    real: 'p6-real.webp', emoji: '🍲',
+                    alt: 'À mesa, o tio de Axel queima a língua com a sopa tirada do meio da tigela, e Axel, com a colher na beirada, levanta um dedo; entre os dois, uma pedra preta furadinha e um pão',
+                    legendaReal: 'A beirada esfria primeiro',
+                    hotspots: [
+                        { x: 31, y: 79, w: 12, h: 16, palavra: 'PEDRA', emoji: '🪨' },
+                        { x: 44, y: 78, w: 17, h: 17, palavra: 'PÃO', emoji: '🥖' },
+                        { x: 51, y: 46, w: 9, h: 24, palavra: 'COLHER', emoji: '🥄' }
+                    ]
+                }
+            },
+            {
+                capitulo: '🏖️ Capítulo 6 • A Terra é uma praia', corCapitulo: 'text-sky-700',
+                titulo: 'Três a três',
+                texto: `— Você se lembra da praia? — perguntou meu tio. Claro que eu me lembrava. Fazia tanto sol que a areia queimava o pé, e nós dois atravessamos a praia pulando feito pipoca. Aí meu tio se ajoelhou e começou a cavar com as mãos, jogando areia para todo lado. A areia de cima pelava, mas a de baixo era fria! Era tão gostosa que enfiei os dois pés no buraco e não quis mais sair de lá. — Em cima, quente. Embaixo, fria — disse ele. — Quem garante que a Terra não é assim também? — Que raiva. Era verdade.
+
+                    E meu tio tinha mais. Ele virou o prato vazio de boca para baixo e enfiou a mão ali dentro. — Isto é uma {{CAVERNA|CA • VER • NA|🕳️}}. No dia mais quente do verão, quem entra numa caverna sente frio! — disse. Depois mergulhou a colher na jarra de água, até o cabo. — E isto é o mar. Lá no fundo, bem no fundo, a água é gelada! Praia, caverna e fundo do mar. Eu também tenho três pistas!
+
+                    — Mas e as {{MINAS|MI • NAS|⛏️}}, tio? Lá embaixo faz calor! — insisti. Meu tio pegou uma maçã e espetou a casca de leve, com a pontinha do garfo. — Faz calor, sim. Só que as minas não chegam nem perto do meio. Se a Terra fosse do tamanho desta maçã, o buraco mais fundo que já cavaram mal furava a casca — explicou ele, e largou a maçã na mesa. Eu ainda estava com fome. Dei uma mordida, depois outra, depois mais uma. — Então me diga, Axel: quem é que já viu o miolo? — perguntou meu tio. — Eu! — respondi, de boca cheia, e mostrei o que tinha sobrado da maçã. — O miolo da Terra, menino! — disse ele. Parei de mastigar. Esse, ninguém tinha visto.
+
+                    — Então quem tem razão, o senhor ou eu? — perguntei. — Não sei! — gritou meu tio, e jogou os braços para cima, tão feliz que o garfo voou da mão dele. Eu não entendi aquela alegria toda. Quando eu não sei uma coisa, fico com dor de barriga. Quando meu tio não sabe, parece que ele ganhou um presente.
+
+                    Fiz uma lista, para ver se a dor de barriga passava. De um lado, escrevi QUENTE: vulcão, sopa e mina. Do outro, escrevi FRIO: praia, caverna e fundo do mar. Três a três! Estava empatado. Então deixei um lugar vazio embaixo, para mais um palpite, e esse é o seu. O que você acha: no meio da Terra é quente ou é frio? Guarde bem o seu palpite. Se mudar de ideia no caminho, não faz mal nenhum.
+
+                    Fiquei olhando o que tinha sobrado da maçã. A maçã a gente abre e olha. Mas ninguém pode abrir a Terra! — Tio, dá para saber o que tem dentro de uma coisa sem abrir? — perguntei. Meu tio adorou a pergunta. Já ia responder, quando bateram à porta.
+
+                    Abri e não vi ninguém. No chão havia uma caixa fechada, amarrada com uma fita verde, e um recado: “Adivinhem o que tem dentro. Mas sem abrir! Grauben.” Grauben é a minha melhor amiga e adora um mistério. Parecia até que ela tinha escutado a nossa conversa. Levei a caixa para dentro e encostei o ouvido na tampa.`,
+                cena: {
+                    real: 'p7-praia.webp', emoji: '🏖️',
+                    alt: 'Na praia, o tio de Axel cava a areia com as mãos e Axel enfia os pés no buraco, onde a areia é fria; depois, à mesa, o tio ergue os braços de alegria e Axel segura uma maçã roída; por fim, uma lista com três pistas para QUENTE, três para FRIO e um lugar vazio',
+                    legendaReal: 'Embaixo, a areia é fria',
+                    hotspots: [
+                        { x: 28, y: 78, w: 44, h: 20, palavra: 'AREIA', emoji: '🏖️' },
+                        { x: 28, y: 48, w: 14, h: 20, palavra: 'MAÇÃ', emoji: '🍎' },
+                        { x: 81, y: 14, w: 16, h: 28, palavra: 'MAÇÃ', emoji: '🍎' }
+                    ],
+                    realCena: VG.pagina(7, [{ src: 'p7-praia.webp', legenda: 'Embaixo, a areia é fria' }, { src: 'p7-real.webp', legenda: 'Não sei!' }, { src: 'p7-lista.webp', legenda: 'Três a três! E o seu palpite?' }]),
+                    precarregar: ['p7-real.webp', 'p7-lista.webp'],
+                    extra: `<svg class="vg-letras " data-q="2" viewBox="0 0 1344 756" aria-hidden="true"><text x="485" y="190" font-size="58" text-anchor="middle" fill="#B91C1C">QUENTE</text><text x="335" y="268" font-size="42" fill="#3B2314">🌋 vulcão</text><text x="335" y="340" font-size="42" fill="#3B2314">🍲 sopa</text><text x="335" y="412" font-size="42" fill="#3B2314">⛏️ mina</text><text x="870" y="190" font-size="58" text-anchor="middle" fill="#0369A1">FRIO</text><text x="720" y="268" font-size="42" fill="#3B2314">🏖️ praia</text><text x="720" y="340" font-size="42" fill="#3B2314">🦇 caverna</text><text x="720" y="412" font-size="42" fill="#3B2314">🌊 fundo do mar</text><path d="M677 150V430M320 470H1030" stroke="#3B2314" stroke-width="4" stroke-linecap="round"/><rect x="560" y="508" width="230" height="120" rx="18" fill="none" stroke="#B45309" stroke-width="5" stroke-dasharray="14 12"/><text x="675" y="595" font-size="76" text-anchor="middle" fill="#B45309">?</text></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="7" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🏖️</span>A praia</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🍎</span>A maçã</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">📝</span>A lista</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'virou o prato' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'Fiz uma lista' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 2 • A caixa que não abre', corCapitulo: 'text-teal-700',
+                titulo: 'Toc, toc, toc',
+                texto: `Encoste o ouvido aqui comigo. Como é que a gente descobre o que tem dentro de uma caixa sem abrir?
+
+                    Experimente em casa. Peça a um adulto para esconder uma coisa numa caixa e fechar bem. Primeiro, sinta o peso com as mãos. Depois, sacuda devagarinho e escute. A coisa rola ou escorrega? Faz tlim ou faz toc? Diga o seu palpite e conte por que você pensou nisso. Só então abra a caixa.`,
+                cena: {
+                    real: 'p8-real.webp', emoji: '🔬',
+                    alt: 'Uma caixa fechada com fita verde em cima da mesa, ao lado de uma balança de dois pratos, um copo e uma almofada',
+                    legendaReal: 'A caixa que não abre',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="caixa"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '🌡️ Capítulo 7 • Vou medir', corCapitulo: 'text-emerald-700',
+                titulo: 'É a Terra',
+                texto: `Pesei a caixa com as mãos, sacudi e escutei. Era leve demais para ser uma pedra. Não fazia tique-taque, então relógio também não era. Eu ainda não sabia o que era. Mas já sabia que não era pedra nem relógio, e sem abrir! Meu tio, que não aguenta esperar, já vinha buscar a resposta com um martelo! Por sorte, Grauben entrou bem nessa hora. Ela mora na casa ao lado da nossa e gosta tanto de pedras que anda com os bolsos cheios delas. Meu tio escondeu depressa o martelo atrás das costas.
+
+                    Grauben olhou para a nossa mesa. Havia um resto de sopa, uma pedra preta, um pão furado, uma maçã roída e um rolo de corda. — Que bagunça é essa? — perguntou ela. — É a Terra — expliquei. Grauben olhou de novo, para ver se entendia. — E a corda? Aonde vocês vão? — perguntou. Fiquei com vergonha de dizer em voz alta. Só apontei para baixo. — Ao porão? — perguntou ela. — Mais embaixo — respondi.
+
+                    Então contamos tudo: o bilhete, a {{SOMBRA|SOM • BRA|⛰️}}, a sopa e a praia. Grauben leu a minha lista e achou logo o problema. — Está empatada porque vocês só deram palpites — disse ela. — Falta ir lá e medir! — E desamarrou a fita da caixa. Era um {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}}, com um risquinho vermelho que sobe quando esquenta e desce quando esfria. Era um presente para mim. Fechei a mão em volta dele, e o risquinho subiu um pouquinho.
+
+                    Fiquei esperando meu tio gritar “Axel, venha!”. Ele até abriu a boca. Mas fechou de novo, puxou uma cadeira e se sentou na minha frente. — Axel, você quer ir? — perguntou. — Pode dizer que não. — Meu tio nunca tinha me perguntado isso antes.
+
+                    Pensei na altura. Pensei no escuro. Pensei em virar sopa. Eu ia dizer que não. Aí vi o tinteiro, com o pão ainda enfiado lá dentro. Se meu tio fosse sozinho, quem ia empurrar o pão para perto dele? E havia a lista, três de um lado e três do outro. Eu tinha medo de ir e tinha vontade de saber, as duas coisas ao mesmo tempo. — Eu vou — falei, afinal. — Mas vou para medir. E, se aparecer um bom motivo, a gente volta para casa. — Combinado! — disse meu tio, e apertou a minha mão.
+
+                    Antes de ir embora, Grauben me deu um caderno de capa vermelha, para eu anotar as medidas. No meio dele, uma das páginas estava dobrada. Fiquei curioso e já ia puxando a pontinha, quando vi o que ela tinha escrito na dobra: “Abrir quando chegar ao centro.”`,
+                cena: {
+                    real: 'p9-real.webp', emoji: '🌡️',
+                    alt: 'Grauben, de óculos, tranças e macacão verde, olha a mesa cheia de sopa, pedra, pão furado e maçã roída; Axel aponta para baixo, e o tio de Axel esconde um martelo; depois, um caderno aberto com uma página dobrada, ao lado do termômetro',
+                    legendaReal: 'Que bagunça é essa?',
+                    hotspots: [
+                        { x: 12, y: 30, w: 13, h: 58, palavra: 'TERMÔMETRO', emoji: '🌡️' }
+                    ],
+                    realCena: VG.pagina(9, [{ src: 'p9-real.webp', legenda: 'Que bagunça é essa?' }, { src: 'p9-dobra.webp', legenda: 'A página dobrada' }]),
+                    precarregar: ['p9-dobra.webp'],
+                    extra: `<svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><text x="760" y="332" font-size="32" text-anchor="middle" fill="#3B2314">Abrir</text><text x="760" y="382" font-size="32" text-anchor="middle" fill="#3B2314">quando</text><text x="760" y="432" font-size="32" text-anchor="middle" fill="#3B2314">chegar</text><text x="760" y="482" font-size="32" text-anchor="middle" fill="#3B2314">ao centro.</text></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="9" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">📦</span>A mesa</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📓</span>O caderno</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 6, palavra: 'me deu um caderno' }, acao: 'momento', momento: 1, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔔 Capítulo 8 • Lições de abismo', corCapitulo: 'text-indigo-700',
+                titulo: 'Bom dia outra vez!',
+                texto: `Na véspera da viagem, Grauben veio se despedir. Ela também queria ir, mas tinha pensado muito e resolvido ficar. — Se vocês sumirem lá embaixo, alguém aqui em cima precisa saber onde procurar — disse ela. — Eu fico com o mapa. — Depois tirou do bolso duas {{BÚSSOLAS|BÚS • SO • LAS|🧭}} iguaizinhas, uma para ela e outra para mim. Bússola tem uma agulha que gira sozinha e, nas nossas, a ponta vermelha mostra para que lado fica o norte. Pusemos as duas juntas em cima do mapa. As agulhas balançaram um pouco e pararam, apontando para o mesmo lado.
+
+                    — E não se esqueça da nossa regra — disse Grauben. É a regra de quando a gente brinca no mato: quem se perde, para. Não sai correndo, não fica procurando o caminho. Para e espera, que o outro vem buscar. Repeti baixinho, para guardar bem: quem se perde, para.
+
+                    Chegamos ao porto cedinho, e havia uma má notícia: o barco para a Islândia só saía dali a três dias. Para quem não sabe esperar, três dias não acabam nunca. Meu tio andou de um lado para o outro do porto até que teve uma ideia. — Axel, nós vamos descer num {{ABISMO|A • BIS • MO|⛰️}}, e você tem medo de altura. Então vamos treinar. Vamos tomar lições de abismo! — disse ele. Abismo é um buraco tão fundo que não se vê o fim. Como não havia nenhum por ali, meu tio me levou a uma torre muito alta, com a escada do lado de fora.
+
+                    Subi de olhos fechados, agarrado ao corrimão. A moça que toca o sino passou por mim, a caminho lá de cima. — Bom dia! — disse ela. Continuei firme. O vento assobiava no meu ouvido. Lá no alto, o sino tocou: blém, blém, blém! Depois ouvi os passos da moça, que já vinha descendo. — Bom dia outra vez! — disse ela. Eu devia estar quase nas nuvens! Abri um olho, só um, para espiar. Eu não tinha saído do primeiro degrau.
+
+                    — Chega, tio — pedi, com as pernas bambas. Pensei que ele fosse insistir. Mas meu tio parou na mesma hora, desceu e me deu a mão. No dia seguinte, quem quis voltar à torre fui eu. Fui subindo e contando os degraus: um, dois, três, quatro... Com a cabeça ocupada em contar, sobrava menos lugar para o medo. Eram quarenta.
+
+                    No terceiro dia, cheguei lá em cima antes da moça do sino. — Bom dia! — gritei para ela, todo orgulhoso. Do alto, as nuvens pareciam paradas, e a torre é que parecia correr pelo céu. Não soltei o corrimão nem um instante. Mas estiquei o outro braço, fechei um olho, e o meu polegar cobriu inteirinho o barco que ia nos levar.`,
+                cena: {
+                    real: 'p10-bussolas.webp', emoji: '🔔',
+                    alt: 'Grauben e Axel olham duas bússolas iguais sobre um mapa; depois, Axel, de olhos fechados, abraça o corrimão no primeiro degrau da torre, e a moça do sino acena; por fim, do alto, ele cobre o barco com o polegar',
+                    legendaReal: 'Duas bússolas iguais',
+                    hotspots: [
+                        { x: 34, y: 74, w: 34, h: 24, palavra: 'BÚSSOLAS', emoji: '🧭' },
+                        { x: 48, y: 0, w: 10, h: 12, palavra: 'SINO', emoji: '🔔' },
+                        { x: 24, y: 14, w: 24, h: 40, palavra: 'TORRE', emoji: '🗼' }
+                    ],
+                    realCena: VG.pagina(10, [{ src: 'p10-bussolas.webp', legenda: 'Duas bússolas iguais' }, { src: 'p10-real.webp', legenda: 'Bom dia!' }, { src: 'p10-vista.webp', legenda: 'Um barco do tamanho do polegar' }]),
+                    precarregar: ['p10-real.webp', 'p10-vista.webp'],
+                    extra: `<div class="vg-braco" data-q="2" aria-hidden="true" style="top:43.5%;width:29%"><img src="./imagens/parte-1/camadas/p16-braco.webp" alt="" draggable="false"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="10" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🧭</span>As bússolas</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🔔</span>A torre</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">👍</span>Lá no alto</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'Subi de olhos fechados' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Estiquei o outro braço' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🧶 Capítulo 9 • Hans fala pouco', corCapitulo: 'text-rose-700',
+                titulo: 'Sábado',
+                texto: `O mar balançou tanto que meu tio passou a viagem inteira enjoado, sem dizer uma palavra. Quando chegamos à Islândia e ele pisou em terra firme, disse todas de uma vez. Hans, o nosso guia, já esperava na praia. Era um homem enorme, de barba vermelha, que conhecia cada pedra daquela ilha. Meu tio explicou a viagem para ele, sacudindo os braços: o {{VULCÃO|VUL • CÃO|🌋}}, a escuridão, os perigos! Eu torcia em silêncio. Hans parecia uma pessoa ajuizada. Com certeza ia dizer que aquilo era uma loucura, e nós voltaríamos para casa.
+
+                    Hans escutou até o fim. Pensou. Olhou para as nossas botas, para ver se eram boas de andar. E disse uma palavra só: — Sábado. — Não entendi nada. Meu tio entendeu e começou a pular de alegria: — Ele aceitou, Axel! Só está dizendo que quer receber o pagamento todo sábado! — Eu ainda não acreditava. — Mas o senhor vai mesmo com a gente até lá embaixo, até o fim? — perguntei. — Sábado — disse Hans outra vez. Descobri, naquele dia, que Hans não gasta palavra à toa.
+
+                    Naquela noite, fomos jantar na casa da irmã dele, que tinha dezenove filhos. Dezenove! Nem cabiam todos em volta da mesa. Alguns comiam em pé, e os pequenos já tinham ido dormir. Mesmo assim, eles se apertaram mais um pouco e abriram lugar para nós. Havia livros por todo lado, e o pão passava de mão em mão. Todos falavam ao mesmo tempo. Menos Hans, que comia sossegado no canto dele.
+
+                    A irmã de Hans era a professora da vila. Achei que ela podia me ajudar. — Arne Saknussemm existiu mesmo? — perguntei. — Existiu, sim — disse a professora. — Era um sábio que viajava pelo mundo e escrevia sobre tudo o que via. Mas quem mandava na ilha, naquele tempo, tinha medo de ideias novas. Proibiram as pessoas de ler os livros dele, e quase todos se perderam. — Meu tio largou a colher. — O nosso escapou! — disse ele. — Então foi por isso que Saknussemm escreveu em {{CÓDIGO|CÓ • DI • GO|🔐}}: para ninguém descobrir! — E era verdade o que ele contava? — perguntei ainda. A professora pensou um pouco antes de responder. — Isso eu não sei, Axel. Ninguém pôde perguntar a ele — disse ela.
+
+                    Fomos deitar quase à meia-noite, e ainda dava para ler sem acender a luz. Lá, no começo do verão, a noite não fica escura. O sol se esconde só um pouquinho e logo volta. Para quem tem medo de escuro, não podia haver noite melhor. Mesmo assim, não consegui dormir. E se fosse tudo verdade? E se um homem tivesse mesmo chegado ao centro da Terra? Quis virar para o outro lado, para pensar melhor, mas não deu. Havia quatro crianças dormindo em cima de mim.`,
+                cena: {
+                    real: 'p11-real.webp', emoji: '🧶',
+                    alt: 'Na praia de uma vila da Islândia, o tio de Axel fala com os braços abertos, e Hans, grande e ruivo, olha calado para as botas deles; depois, uma mesa cheia de crianças, pão e livros; por fim, Axel acordado na cama, com quatro crianças dormindo em cima dele',
+                    legendaReal: 'Sábado',
+                    hotspots: [
+                        { x: 23, y: 84, w: 34, h: 14, palavra: 'BOTAS', emoji: '🥾' },
+                        { x: 10, y: 68, w: 70, h: 26, palavra: 'MESA', emoji: '🍲' },
+                        { x: 12, y: 10, w: 20, h: 40, palavra: 'NOITE', emoji: '🌙' }
+                    ],
+                    realCena: VG.pagina(11, [{ src: 'p11-real.webp', legenda: 'Sábado' }, { src: 'p11-mesa.webp', legenda: 'Dezenove filhos e um lugar na mesa' }, { src: 'p11-noite.webp', legenda: 'A noite que não escurece' }]),
+                    precarregar: ['p11-mesa.webp', 'p11-noite.webp'],
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="11" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🥾</span>Hans</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🍞</span>O jantar</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🌙</span>A noite</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'dezenove filhos' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'Fomos deitar' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🏔️ Capítulo 10 • A montanha que dorme', corCapitulo: 'text-sky-700',
+                titulo: 'Almoço',
+                texto: `Eu achava que todo {{VULCÃO|VUL • CÃO|🌋}} era uma montanha de fogo. Por isso levei um susto quando vi o Sneffels: ele estava coberto de neve! — É um vulcão que está dormindo — explicou meu tio. — Faz mais de mil anos que ele não solta fogo. — Abri o caderno para pôr aquilo na minha lista e fiquei com o lápis parado no ar. Um vulcão com neve vai no lado do QUENTE ou no lado do FRIO? Não escrevi nada. Hans subia na nossa frente. De vez em quando, parava, empilhava umas pedras e seguia. Eram marcas, para a gente achar o caminho da volta. Gostei tanto daquelas pilhas que contei todas.
+
+                    De repente, bem perto da minha bota, saiu uma fumaça do chão: fssss! — O vulcão acordou! Vamos embora! — gritei, e saí correndo montanha abaixo, com os braços para cima. Corri, corri, até notar que não vinha ninguém atrás de mim. Parei e olhei. Lá em cima, Hans tinha se sentado numa pedra e abria a sacola, com toda a calma do mundo. Tirou de lá um pão e um queijo. — Almoço — disse ele. Subi tudo de novo, assobiando, como quem só tinha ido dar um passeio.
+
+                    Meu tio me passou um pedaço de queijo. — Na vila, eu perguntei sobre essa fumaça — contou ele. — Ela sai assim, sempre do mesmo jeito, desde o tempo dos avós deles. É um bom sinal. Mas com vulcão a gente nunca tem certeza. Se a fumaça mudar, voltamos na mesma hora. — E quem vai tomar conta dela? — perguntei. — Você — disse meu tio. — Ninguém aqui presta tanta atenção nas coisas. — Comi virado para a fumaça, piscando o menos possível.
+
+                    Quando a subida acabou, Hans prendeu nós três com uma corda, e descemos à {{CRATERA|CRA • TE • RA|🌋}}. Cratera é a boca do vulcão. Parecia uma tigela gigante, tão grande que a nossa rua inteira cabia lá dentro. No fundo havia três poços. Ninguém cavou aqueles buracos: foi o próprio vulcão que abriu, há muito tempo. — É por este que se desce! — gritou meu tio, e saiu correndo para um deles. No meio do caminho, mudou de ideia. — Não, é por aquele! — disse. Hans nem se apressou. Esticou o braço e segurou meu tio pelo casaco.
+
+                    Olhei para cima. Na beirada da cratera havia uma ponta de pedra muito fina, virada para o céu. Reconheci na hora: era o bico da montanha do desenho! Então o lugar era aquele mesmo. Olhei para baixo. Os três poços estavam ali, um ao lado do outro, todos escuros, todos parecidos. Qual deles seria o certo?`,
+                cena: {
+                    real: 'p12-real.webp', emoji: '🏔️',
+                    alt: 'Na encosta do vulcão nevado, Hans tira pão e queijo da sacola, ao lado do tio e de um fio de fumaça, enquanto Axel foge correndo; depois, na cratera, com três poços e um bico de pedra na beirada, Hans segura o tio de Axel pelo casaco',
+                    legendaReal: 'Almoço',
+                    hotspots: [
+                        { x: 55, y: 10, w: 28, h: 24, palavra: 'NEVE', emoji: '❄️' },
+                        { x: 66, y: 72, w: 10, h: 22, palavra: 'FUMAÇA', emoji: '💨' },
+                        { x: 42, y: 44, w: 20, h: 18, palavra: 'CORDA', emoji: '🪢' }
+                    ],
+                    realCena: VG.pagina(12, [{ src: 'p12-real.webp', legenda: 'Almoço' }, { src: 'p12-pocos.webp', legenda: 'Três poços, e qual é o certo?' }]),
+                    precarregar: ['p12-pocos.webp'],
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="12" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🧀</span>O almoço</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🕳️</span>A cratera</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'descemos à cratera' }, acao: 'momento', momento: 1, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🪨 Capítulo 11 • O nome na pedra', corCapitulo: 'text-orange-700',
+                titulo: 'A, R, N, E',
+                texto: `Três poços, e nenhuma placa. Só a {{SOMBRA|SOM • BRA|⛰️}} do bico podia mostrar qual era o certo, e naquele dia não havia sombra nenhuma, porque as nuvens tinham tapado o sol. Fiquei muito contente. — Que pena, tio! — falei. — Sem sol não tem sombra, e sem sombra ninguém pode escolher o poço. E tem mais: a sombra muda de tamanho o dia todo. De manhã é de um jeito, de tarde é de outro. Como é que a gente vai saber qual delas vale?
+
+                    Meu tio coçou a cabeça, e eu aproveitei. — E quem garante que esse Saknussemm esteve aqui? A montanha dá para ver de longe. Qualquer pessoa podia desenhar o bico dela e fazer uma brincadeira com a gente! — falei. Meu tio não soube o que responder. Encostei a mão numa pedra enorme, para descansar um pouco da minha vitória.
+
+                    Foi aí que senti uns riscos debaixo dos dedos. Eram retos e fundos, certinhos demais para a chuva ter feito. Fui seguindo os riscos devagar. Primeiro, um A. Depois, um R. Um N. Um E. Segui até o fim e, sem pensar, li tudo em voz alta: — Arne Saknussemm! — Que arrependimento! Ainda tentei tapar o nome com as costas, mas não adiantou. Meu tio já vinha correndo, com os braços para cima.
+
+                    Junto do nome havia um desenho riscado na pedra. Encostei nele o nosso papel e comparei com calma. Era a mesma montanha, com o mesmo bico. E o nome era o mesmo da capa do livro velho. Uma coisa igual podia ser por acaso. Duas, não. Quem escreveu o bilhete foi a mesma pessoa que riscou aquela pedra.
+
+                    E ninguém risca uma pedra de longe. Saknussemm teve de subir a montanha, descer à {{CRATERA|CRA • TE • RA|🌋}} e pôr a mão bem naquele lugar, onde agora estava a minha. Então não era brincadeira. Ele tinha vindo mesmo! Deixei a mão na pedra mais um pouco.
+
+                    — Ele chegou ao centro da Terra! — gritou meu tio. — Isso a gente ainda não sabe — falei, com o caderno aberto na outra mão. — A pedra prova que ele chegou até aqui. O que aconteceu dali para baixo, ela não conta. — Esperei uma bronca. Mas meu tio abriu um sorriso enorme. — Muito bem, Axel! É assim que se pensa! — disse ele. — Então só falta a gente descer para descobrir o resto! — Eu queria voltar para casa e tinha acabado de achar o melhor motivo do mundo para continuar.
+
+                    Só que ainda eram três poços. — A sombra mostra qual é! — disse meu tio. — Mas qual sombra, tio? A da manhã, a do meio do dia ou a da tarde? — perguntei. Meu tio abriu a boca, e não saiu nada.
+
+                    De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um abrigo. Cabíamos os três lá dentro, desde que ninguém se coçasse. Lá fora, a noite continuava clara, mas debaixo do pano ficou bem escurinho. Meu tio acendeu a lanterna para pensar melhor, e a sombra do nariz dele subiu pelo pano, grande como uma montanha.
+
+                    Grande como uma montanha! Foi aí que eu tive uma ideia. Procurei no chão uma pedrinha de bico fino e a pus bem na frente da luz.`,
+                cena: {
+                    real: 'p13-real.webp', emoji: '🪨',
+                    alt: 'Axel encosta o dedo numa pedra enorme em que estão riscados o nome Arne Saknussemm e uma montanha de bico fino, e o tio de Axel vem correndo; depois, o papel ao lado da pedra, com a mesma montanha nos dois; por fim, de noite, os três sentados no abrigo de pedras, com a lanterna acesa, e a sombra do narigão do tio enorme no pano',
+                    legendaReal: 'Arne Saknussemm',
+                    hotspots: [
+                        { x: 40, y: 33, w: 37, h: 54, palavra: 'PEDRA', emoji: '🪨' },
+                        { x: 30, y: 34, w: 20, h: 34, palavra: 'DESENHO', emoji: '✏️' },
+                        { x: 53, y: 12, w: 23, h: 76, palavra: 'DESENHO', emoji: '✏️' }
+                    ],
+                    realCena: VG.pagina(13, [{ src: 'p13-real.webp', legenda: 'Arne Saknussemm' }, { src: 'p13-prova.webp', legenda: 'A mesma montanha, bico com bico' }, { src: 'p13-abrigo.webp', legenda: 'Grande como uma montanha' }]),
+                    precarregar: ['p13-prova.webp', 'p13-abrigo.webp'],
+                    extra: `<svg class="vg-letras " data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="790" y="375" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="427" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="790" y="375" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="790" y="427" font-size="46" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(690 440) scale(1.25)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(690 440) scale(1.25)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g></svg><svg class="vg-letras " data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><text x="500" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="500" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g stroke="#15161a" fill="#15161a"><text x="500" y="150" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">ARNE</text><text x="500" y="220" font-size="60" text-anchor="middle" stroke="none" letter-spacing="2">SAKNUSSEMM</text></g><g transform="translate(2.5 2.5)" stroke="rgba(255,255,255,.38)" fill="rgba(255,255,255,.38)"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(382 262) scale(1.95)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g stroke="#15161a" fill="#15161a"><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z" transform="translate(382 262) scale(1.95)" fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></g><g transform="translate(733 236) scale(1.95)"><g fill="none" stroke="#3B2314" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="124" cy="30" r="12"/><path d="M141.0 30.0L148.0 30.0"/><path d="M136.0 42.0L141.0 47.0"/><path d="M124.0 47.0L124.0 54.0"/><path d="M112.0 42.0L107.0 47.0"/><path d="M107.0 30.0L100.0 30.0"/><path d="M112.0 18.0L107.0 13.1"/><path d="M124.0 13.0L123.9 6.0"/><path d="M136.0 17.9L140.9 13.0"/><path d="M20 118 L52 70 L64 77 L73 20 L83 79 L97 72 L140 118 Z"/></g><path class="vg-sombra-papel" d="M66 118 L82 118 L150 146 Z" fill="#3B2314"/><text x="36" y="151" font-size="24" text-anchor="middle" fill="#3B2314">JUNHO</text></g></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="13" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🪨</span>O nome</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">📜</span>O papel</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">⛺</span>O abrigo</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'Encostei nele o nosso papel' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 8, palavra: 'acendeu a lanterna' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔬 Laboratório 3 • O relógio de sombra', corCapitulo: 'text-teal-700',
+                titulo: 'Uma pedrinha e uma lanterna',
+                texto: `Faz de conta que esta pedrinha é a montanha e que a lanterna é o sol. A {{SOMBRA|SOM • BRA|⛰️}} dela não para quieta. Saknussemm deixou um recado e não disse a hora. Qual sombra ele escolheu? Leve o sol para mim, que Hans marca o chão.
+
+                    Dá para brincar em casa também. Num quarto escurinho, ponha um lápis em pé na mesa e faça de conta que ele é a montanha. Peça a um adulto para acender a lanterna bem baixo, a um passo da mesa, e depois subir com ela devagar, sem chegar mais perto. Fique de olho na sombra do lápis: ela cresce ou encolhe? Onde estava o seu sol quando a sombra ficou mais curta?`,
+                cena: {
+                    real: 'p14-real.webp', emoji: '🔬',
+                    alt: 'De noite, dentro do abrigo de pedras, uma lanterna acesa ao lado de uma pedra fina e pontuda; atrás dela, a sombra da pedra aparece no pano de remendos, como uma montanha',
+                    legendaReal: 'O relógio de sombra',
+                    extraAbaixo: `<div class="vg-porta"><button type="button" class="vg-entrar" data-laboratorio="sombra"><span aria-hidden="true">🔬</span>Entrar no laboratório</button></div>`
+                }
+            },
+            {
+                capitulo: '☀️ Capítulo 12 • A sombra', corCapitulo: 'text-amber-700',
+                titulo: 'Na ponta dos pés',
+                texto: `De manhã, a pedrinha de bico fino ainda estava no chão do abrigo. Em volta dela estavam as marcas que fizemos na ponta de cada {{SOMBRA|SOM • BRA|⛰️}}, levando a lanterna de um lado para o outro. Foi ela que nos ensinou. Quando o sol está baixo, a sombra é comprida. Ele vai subindo, e ela vai encolhendo. Ao meio-dia, com o sol no ponto mais alto, a sombra fica a mais curta de todas, e depois começa a crescer outra vez.
+
+                    — Toda sombra da manhã volta de tarde, do mesmo tamanho, só que do outro lado — falei. — Todas têm um par. Só a mais curta não tem. — Então é essa que conta! — disse meu tio. — Com ela, Saknussemm nem precisava escrever a hora!
+
+                    Agora só faltava o sol. As nuvens ficaram em cima da {{CRATERA|CRA • TE • RA|🌋}} um dia, dois dias, três dias. Meu tio subia numa pedra e brigava com elas, de dedo em pé: — Saiam daí! Vocês não têm mais nada para fazer? — As nuvens nem ligavam.
+
+                    E junho estava acabando. Depois de junho, a sombra do meio-dia vai ficando mais comprida a cada dia que passa. Ela ia acabar apontando para o lugar errado, e aí só daria para tentar de novo no ano que vem. Era o bom motivo que eu queria para voltar para casa. Eu devia estar contente. Abri o caderno e vi a minha lista. QUENTE, três pistas. FRIO, três pistas. Se a gente fosse embora, eu nunca ia saber quem tinha razão. Fechei o caderno e fiquei olhando para as nuvens também.
+
+                    No quarto dia, o sol apareceu. Meu tio estava de costas, brigando com a última nuvem. Hans arrumava a sacola. Só eu vi: no chão da cratera, escura e fininha, lá estava a sombra do bico. Era só ficar calado. Eu já tinha feito isso uma vez, no dia em que escondi a folha. Minhas mãos até foram sozinhas para trás das costas e ficaram lá um pouquinho. Então estiquei o braço, apontei para o chão e gritei: — Tio! A sombra!
+
+                    A sombra andava devagar, tão devagar que nem parecia andar. Meu tio ia ao lado dela, na ponta dos pés, com medo de que ela se assustasse e fugisse. Ela passou por uma pedra. Passou por outra. Foi ficando mais curta, mais curta e, ao meio-dia em ponto, a ponta dela encostou na beirada do poço do meio. — Onde ela encostar, é ali que se entra — disse meu tio, baixinho.
+
+                    Ficamos parados, olhando: a ponta da sombra e, ao lado dela, três pares de botas. Então meu tio se virou para mim. — Vamos? — perguntou ele. E ficou esperando a minha resposta, sem me puxar pela mão. — Vamos — falei. — Em frente — disse Hans.`,
+                cena: {
+                    real: 'p15-nuvens.webp', emoji: '☀️',
+                    alt: 'O tio de Axel, em cima de uma pedra, briga com as nuvens, e Hans e Axel esperam num abrigo de pedras; depois, com sol, a sombra do bico anda pelo chão até o poço do meio; por fim, a ponta da sombra na beirada, com três pares de botas ao lado',
+                    legendaReal: 'Meu tio briga com as nuvens',
+                    hotspots: [
+                        { x: 0, y: 0, w: 100, h: 18, palavra: 'NUVENS', emoji: '☁️' },
+                        { x: 43, y: 72, w: 13, h: 14, palavra: 'POÇO', emoji: '🕳️' }
+                    ],
+                    realCena: VG.pagina(15, [{ src: 'p15-nuvens.webp', legenda: 'Meu tio briga com as nuvens' }, { src: 'p15-real.webp', legenda: 'Tio! A sombra!' }, { src: 'p15-botas.webp', legenda: 'Bem na beirada' }]),
+                    precarregar: ['p15-real.webp', 'p15-botas.webp'],
+                    extra: `<svg class="vg-letras vg-sombra" data-q="1" viewBox="0 0 1344 756" aria-hidden="true"><defs><filter id="vg-borda" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3"/></filter></defs><path d="M520 335 L680 335 L890 540 Z" fill="#6b5a50" fill-opacity="0.8" filter="url(#vg-borda)"/></svg>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="15" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">☁️</span>As nuvens</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">☀️</span>A sombra</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🥾</span>As botas</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 5, palavra: 'Só eu vi' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'andava devagar' }, acao: 'sombraAnda', tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'três pares de botas' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🔦 Capítulo 13 • Para baixo', corCapitulo: 'text-indigo-700',
+                titulo: 'Já chegamos?',
+                texto: `A primeira coisa que Hans fez foi nos afastar da beira. Ninguém ia espiar aquele poço sem estar bem preso. Ele amarrou nós três na mesma corda, experimentou cada nó e só então deixou a gente chegar perto. Olhei para baixo. Não devia ter olhado! Era tão fundo que o mundo começou a rodar. Mas a mão de Hans já estava no meu ombro, pesada e firme. — E como é que a gente volta depois? — perguntei. Hans me mostrou a parede do poço. Quando a {{LAVA|LA • VA|🔥}} esfriou ali, muito tempo atrás, deixou uns degraus de pedra, alguns largos, outros tortos. — Por aqui — disse ele.
+
+                    Fomos descendo, um degrau de cada vez. Hans ia na frente, com a lanterna. Eu ia no meio, olhando só para as minhas botas. Meu tio vinha atrás, louco para chegar. De tempos em tempos, a gente parava para descansar, e eu contava as paradas, do mesmo jeito que tinha contado os degraus da torre. Na primeira parada, meu tio perguntou: — Já chegamos? — Não — disse Hans. Na segunda, meu tio perguntou de novo: — E agora, já chegamos? — Não — disse Hans. Na quinta, meu tio só abriu a boca. — Não — disse Hans.
+
+                    Em cada parada, eu olhava para cima, para a boca do poço. No começo, ela parecia uma lagoa de céu azul em cima da nossa cabeça. Mais para baixo, já era do tamanho de um prato. Mais para baixo ainda, virou uma moeda. O céu não estava encolhendo. Nós é que estávamos cada vez mais longe dele. Na parada catorze, meu tio, de tão cansado, nem perguntou nada. Quem falou foi Hans: — Chão.
+
+                    Estávamos no fundo do poço! Tirei o {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}} do bolso, para fazer a minha primeira medida. O risquinho vermelho estava lá no alto. — Calma, Axel — disse meu tio. — Ele veio o dia inteiro no seu bolso, encostado em você. Por enquanto, só sabe dizer que você é quentinho. Deixe o termômetro passar a noite em cima da pedra, e amanhã ele conta como é este lugar. — Olhei bem para ele. Meu tio, querendo esperar até amanhã!
+
+                    Comemos um pouco de pão e nos ajeitamos para dormir. Eu nunca tinha estado num lugar tão escuro. Meu tio se deitou, se enrolou no casaco e fechou os olhos. Mas a lanterna ficou acesa, bem do meu lado. — Que cabeça a minha — resmungou ele, sem abrir os olhos. — Esqueci a luz acesa de novo. — Não falei nada. Só empurrei o pão para perto dele.
+
+                    Depois me deitei de costas. Lá no alto, muito longe, a moeda de céu continuava clara. Estiquei o braço, fechei um olho, e o meu polegar quase cobriu o céu inteiro.`,
+                cena: {
+                    real: 'p16-descida.webp', emoji: '🔦',
+                    alt: 'Hans, com uma lanterna, Axel e o tio de Axel descem amarrados por degraus de pedra dentro do poço; a boca do poço encolhe lá no alto; no fundo, o tio finge que dorme ao lado da lanterna acesa; e o polegar de Axel quase cobre o céu',
+                    legendaReal: 'Já chegamos?',
+                    hotspots: [
+                        { x: 34, y: 44, w: 28, h: 24, palavra: 'CORDA', emoji: '🪢' },
+                        { x: 17, y: 60, w: 60, h: 34, palavra: 'DEGRAUS', emoji: '🪜' },
+                        { x: 42, y: 36, w: 16, h: 28, palavra: 'MOEDA', emoji: '🪙' }
+                    ],
+                    realCena: VG.pagina(16, [{ src: 'p16-descida.webp', legenda: 'Já chegamos?' }, { src: 'p16-boca.webp', legenda: 'Uma lagoa, um prato, uma moeda' }, { src: 'p16-fundo.webp', legenda: 'Esqueci de novo' }, { src: 'p16-boca.webp', legenda: 'O céu inteiro, quase' }]),
+                    precarregar: ['p16-boca.webp', 'p16-fundo.webp', 'p16-boca.webp'],
+                    extra: `<div class="vg-boca" aria-hidden="true"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(24)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(12)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(6)"><img src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" loading="lazy" style="transform:scale(3)"></div><div class="vg-braco" data-q="3" aria-hidden="true" style="top:46.2%;width:15.5%"><img src="./imagens/parte-1/camadas/p16-braco.webp" alt="" draggable="false"></div>`,
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="16" role="group" aria-label="Os momentos desta página"><button type="button" class="vg-momento" data-vg-ir="0" aria-pressed="true"><span aria-hidden="true">🪜</span>Os degraus</button><button type="button" class="vg-momento" data-vg-ir="1" aria-pressed="false"><span aria-hidden="true">🪙</span>A boca do poço</button><button type="button" class="vg-momento" data-vg-ir="2" aria-pressed="false"><span aria-hidden="true">🔦</span>A lanterna</button><button type="button" class="vg-momento" data-vg-ir="3" aria-pressed="false"><span aria-hidden="true">👍</span>O polegar</button></div>`,
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'uma lagoa' }, acao: 'boca', escala: 3, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'um prato' }, acao: 'boca', escala: 1, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'moeda' }, acao: 'boca', escala: 0.27 },
+                        { em: { paragrafo: 4, palavra: 'Tirei o termômetro' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Estiquei o braço' }, acao: 'polegar', tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            }
+        ]
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="./enciclopedia.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>

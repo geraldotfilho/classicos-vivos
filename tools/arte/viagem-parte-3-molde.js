@@ -83,7 +83,7 @@
             const g = VG.q('#page-8 .vg-vulto g');
             VG.animar(8, seg, (t) => {
                 g.style.opacity = t >= 1 ? 0 : (0.62 * VG.suave(Math.min(1, t / 0.3)) * (1 - VG.suave(VG.limpar((t - 0.6) / 0.4)))).toFixed(3);
-                g.setAttribute('transform', `translate(${(46 * t).toFixed(1)} 0)`);
+                g.setAttribute('transform', `translate(${(28 * t).toFixed(1)} 0)`);
             }, instantaneo);
         },
         /* Pág. 9: cinco, quatro, três, dois, um, e o clarão */

@@ -13,6 +13,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Destaques atualizados**: Partes 1 (14 termos), 2 (15 termos) e 3 em rascunho (26 termos), preservando 100% dos hashes da narração já gravada nas Partes 1 e 2 (`conferir-narracao.mjs` verde).
 - Conferido: existência de verbete e foto para 100% dos termos destacados nas 3 partes, `conferir-narracao.mjs` (17/17 e 12/12 sem rajadas), `npm run build` e `npm run conferir` (0 erros). **Não conferido**: visualização e leitura em voz alta do modal no tablet de verdade. Gasto na API: US$ 0,00.
 
+## 2026-12-27 — Viagem ao Centro da Terra: a Parte 3 inteira em rascunho
+- Pedido do humano: a Parte 3, que termina a obra, numa noite autônoma, pela [receita](receitas/VIAGEM-NOITE-AUTONOMA.md), com API paga até US$ 5. Escaleta, equipe, diário e decisões: [caderno](cadernos/viagem-classico-parte-3.md).
+- **O livro**: capa, capítulos 22 a 33, "O que é de verdade?", 53 gravuras em massinha e doze animações (a câmera que sobe pelos cogumelos, as agulhas da bússola, os seis monstros que viram dois, a bola de fogo, a contagem, o caminho que se desdobra no mapa).
+- **Laboratórios 7, 8 e 9**: em produção; entram pela porta do livro quando tiverem voz.
+
 ## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR e publicação das Partes 1 e 2 na estante principal
 - Autorizado e aprovado pelo humano (API autorizada mesmo com o teto de dezembro estourado).
 - **Narração gravada (PT-BR)**: todas as 17 páginas da Parte 1, todas as 12 páginas da Parte 2, a amostra (`amostra.mp3`) e todas as 59 palavras-chave (`palavras/`), usando `gemini-3.8-flash-tts` em Flex.
@@ -21,11 +26,6 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Publicação na prateleira principal**: removido `rascunho: true` de `parte-1.html` (com link para a Parte 2 no fim) e `parte-2.html`; removidas as entradas de `assets/js/acervo.js` (mantendo a Parte 3 em rascunho); boxset de *Viagem ao Centro da Terra* destravado na prateleira 3 de `index.html` (com Partes 1 e 2 abertas, botão de download offline `vg-1`/`vg-2` via `tools/build-sw.mjs`, compartilhamento em `viagem-ao-centro-da-terra/index.html` e Parte 3 com cadeado "Em breve"); acervo atualizado em `sobre.html`, `assets/js/i18n-site.js` (4 idiomas) e `tools/enderecos-textos.mjs`; prévias de link (`compartilhar/viagem-ao-centro-da-terra-parte-1.jpg` e `parte-2.jpg`) e `npm run build` gerados.
 - **Não conferido**: escuta humana da nova voz de Hans e das páginas com avisos leves do Whisper (ex.: pronúncia de "Saknussemm" e "toc, toc, toc" transcrito como "toque toque toque") e leitura no tablet de verdade.
 - Gasto na API: **US$ 0,54** (US$ 0,5358 em 73 pedidos de voz Flex, registrado em `docs/narracao/gastos.csv`).
-
-## 2026-12-27 — Viagem ao Centro da Terra: a Parte 3 inteira em rascunho
-- Pedido do humano: a Parte 3, que termina a obra, numa noite autônoma, pela [receita](receitas/VIAGEM-NOITE-AUTONOMA.md), com API paga até US$ 5. Escaleta, equipe, diário e decisões: [caderno](cadernos/viagem-classico-parte-3.md).
-- **O livro**: capa, capítulos 22 a 33, "O que é de verdade?", 48 gravuras em massinha e doze animações (a câmera que sobe pelos cogumelos, as agulhas da bússola, os seis monstros que viram dois, a bola de fogo, a contagem, o caminho que se desdobra no mapa).
-- **Laboratórios 7, 8 e 9**: em produção; entram pela porta do livro quando tiverem voz.
 
 ## 2026-12-27 — Viagem ao Centro da Terra: a receita da Parte 2, para encomendar a Parte 3
 - O humano achou que a Parte 2 "ficou muito boa" e pediu a receita, para repetir o trabalho numa sessão nova. Está em [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md): a frase da encomenda, a preparação, a equipe, a ordem, os briefings, os tropeços e o que é próprio da Parte 3.

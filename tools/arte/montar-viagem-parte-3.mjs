@@ -27,7 +27,7 @@ const P = [
       a: [['Aí a jangada subiu', 'contar'], ['Hans olhava também', 'dois'], ['estava em pé, agarrado no mastro', 'momento', 1], ['Deitamos os três', 'momento', 2], ['O mar foi alisando', 'momento', 3]], extra: 'conta' },
     { sec: '25.', cap: '🏝️ Capítulo 25 • A ilha que soprava', cor: 'text-emerald-700', emoji: '🏝️', m: [['p5-real', 'Uma chaleira enterrada', '⛲', 'A ilha'], ['p5-medida', 'Seis a cinco!', '🌡️', 'A poça'], ['p5-sabado', 'Sábado', '🪙', 'O sábado'], ['p5-cabelo', 'Por que está me olhando assim?', '⚡', 'O cabelo']],
       alt: 'Axel pula da jangada para uma ilha de pedra, onde um jato de água sobe até as nuvens; depois, ajoelhado ao lado de uma poça quente, ele mergulha o termômetro num barbante e comemora, e o tio põe na boca o dedo queimado; na jangada, Hans estende a mão e o tio vira a bolsa molhada; por fim, o cabelo do tio está todo em pé, e uma nuvem preta cresce atrás dele',
-      h: [[0, 'GÊISER', '⛲', 31, 4, 13, 54], [0, 'ILHA', '🏝️', 5, 62, 34, 32]],
+      h: [[0, 'GÊISER', '⛲', 22, 26, 17, 46], [0, 'ILHA', '🏝️', 1, 72, 40, 22]],
       a: [['Pendurei o termômetro num barbante', 'momento', 1], ['Nisso, Hans estendeu a mão', 'momento', 2], ['Voltamos para a jangada', 'momento', 3]], extra: 'jato' },
     { sec: '26.', cap: '⚡ Capítulo 26 • A bola de fogo', cor: 'text-violet-700', emoji: '⚡', m: [['p6-vento', 'Vai ter bolo?', '🌧️', 'A tempestade'], ['p6-real', 'Uma visita que quer conhecer a casa', '⚪', 'A bola'], ['p6-bota', 'A bota ficou', '🥾', 'A bota'], ['p6-areia', 'Areia!', '🏖️', 'A areia']],
       alt: 'Na jangada, debaixo de chuva, Hans amarra Axel no mastro, e o tio berra alguma coisa para ele; depois, os três, amarrados e quietinhos, olham uma bola de luz que passeia e para em cima da bússola; o tio puxa Axel pela cintura, e a bota dele fica grudada na caixa de ferro; por fim, Axel e o tio, de mãos dadas, na jangada encalhada na areia',
@@ -43,16 +43,16 @@ const P = [
       a: [['Um galho estalou', 'momento', 1], ['Então fez a coisa mais difícil', 'momento', 2], ['Bem no fundo da mata', 'vulto']], extra: 'vulto' },
     { sec: '29.', cap: '💥 Capítulo 29 • A pressa de Axel', cor: 'text-red-700', emoji: '🌀', m: [['p9-real', 'O dedo se lembrou antes de mim', '👆', 'Os riscos'], ['p9-pressa', 'Depois, tio, depois!', '🪨', 'A pedra'], ['p9-longe', 'Cinco, quatro, três...', '⏱️', 'A contagem'], ['p9-ralo', 'Um mar na banheira', '🌀', 'O ralo']],
       alt: 'Axel passa o dedo nos riscos de uma pedra, e o tio levanta os braços de alegria; depois, uma pedra enorme tapa o túnel, Axel sacode os braços com pressa, e o tio pede calma; na jangada, longe da praia, Axel e o tio tapam os ouvidos um do outro; por fim, o mar gira como a água de uma banheira e leva a jangada',
-      h: [[0, 'NOME', '✍️', 15, 24, 18, 26], [1, 'PEDRA', '🪨', 31, 9, 38, 30], [3, 'RALO', '🌀', 44, 44, 36, 36]],
+      h: [[0, 'NOME', '✍️', 15, 24, 18, 26], [1, 'PEDRA', '🪨', 31, 9, 38, 30], [3, 'RALO', '🌀', 50, 57, 32, 26]],
       a: [['Nunca tinha me acontecido aquilo', 'momento', 1], ['Meu tio contou no relógio', 'contagem'], ['A pedra sumiu', 'momento', 3]], extra: 'explosao' },
     { sec: '30.', cap: '🌋 Capítulo 30 • Que sorte, um vulcão!', cor: 'text-orange-700', emoji: '🌋', m: [['p10-queda', 'Foi culpa minha!', '🌊', 'A descida'], ['p10-pao', 'Gostinho de mar', '🥖', 'O pão'], ['p10-real', 'Que sorte!', '🌋', 'O calor'], ['p10-relogio', 'Quando vem o próximo?', '⏱️', 'A espera']],
       alt: 'Os três descem na jangada por um túnel cheio de água, como num escorregador; depois, com a água parada, Axel reparte o último pão em três pedaços; está tudo vermelho e quente, Axel abana a fumaça e o tio bate palmas de alegria; por fim, os dois esperam, o tio com o relógio na mão e Axel olhando para cima',
-      h: [[1, 'PÃO', '🥖', 37, 63, 29, 14], [2, 'FUMAÇA', '💨', 14, 16, 20, 45]],
+      h: [[1, 'PÃO', '🥖', 37, 40, 28, 30], [2, 'FUMAÇA', '💨', 14, 25, 18, 45]],
       a: [['De repente, o barulho acabou', 'momento', 1], ['Só que foi esquentando', 'esquentar'], ['O que será que empurrava', 'momento', 3]], extra: 'calor' },
     LAB(8, 'O fôlego do vulcão', 'folego', 'p11-real', 'Um corte numa montanha mostra um cano comprido, cheio de pedra derretida cor de laranja, com bolhas de vários tamanhos presas dentro dela'),
     { sec: '31.', cap: '🍇 Capítulo 31 • Que lugar é este?', cor: 'text-purple-700', emoji: '🍇', m: [['p12-luz', 'Ainda não, tio...', '🫧', 'O tranco'], ['p12-uvas', 'Neve não dá em cacho', '👁️', 'Um olho só'], ['p12-crianca', 'Stromboli!', '🌋', 'A menina'], ['p12-letra', 'Uma letra bem pequena', '📓', 'O caderno'], ['p12-hans', 'Sábado', '⛵', 'Hans']],
       alt: 'A jangada sobe com um tranco, e Axel, de cachecol até o nariz, levanta o braço para pedir que esperem; depois, sentado na grama, ele abre um olho só diante de um cacho de uvas; uma menina de chapéu de palha aponta para a montanha que solta fumaça; o tio olha para o outro lado, e Axel encosta o nariz no caderno; por fim, Hans, num barco, acena e sorri',
-      h: [[0, 'CACHECOL', '🧣', 45, 32, 12, 24], [1, 'UVAS', '🍇', 54, 13, 12, 27], [2, 'STROMBOLI', '🌋', 53, 8, 24, 38]],
+      h: [[0, 'CACHECOL', '🧣', 45, 42, 12, 14], [1, 'UVAS', '🍇', 54, 13, 12, 27], [2, 'STROMBOLI', '🌋', 53, 8, 24, 38]],
       a: [['Abri um olho, só um', 'olhos'], ['uma menina de chapéu de palha', 'momento', 2], ['me empresta o caderno', 'momento', 3], ['Na beira da água', 'momento', 4]], extra: 'olhos' },
     { sec: '32.', cap: '🐜 Capítulo 32 • Quem está mentindo?', cor: 'text-teal-700', emoji: '🐜', m: [['p13-pulga', 'Uma pulga atrás da orelha', '🍇', 'A pulga'], ['p13-real', 'Cadê as pegadas?', '☝️', 'O dedo'], ['p13-agulhas', 'Uma para cá, outra para lá', '🧭', 'As duas bússolas']],
       alt: 'No tapete da sala, ao lado das pedras em fila e de um prato de uvas, Axel coça atrás da orelha; depois, Grauben, à mesa, aponta para uma página do caderno, enquanto Axel e o tio olham; por fim, as duas bússolas em cima do mapa, com as pontas vermelhas viradas para lados contrários',
@@ -71,19 +71,19 @@ const img = (n) => `./imagens/parte-3/${n}.webp`;
 const agulha = (classe, x, y, r) => `<g transform="translate(${x} ${y})"><g class="${classe}"><path d="M0 ${-r}L${r * .13} 0H${-r * .13}Z" fill="#DC2626" stroke="#7F1D1D" stroke-width="2.5" stroke-linejoin="round"/><path d="M0 ${r}L${r * .13} 0H${-r * .13}Z" fill="#FFFBEB" stroke="#78350F" stroke-width="2.5" stroke-linejoin="round"/></g><circle r="${r * .12}" fill="#B08642" stroke="#5B3A12" stroke-width="2.5"/></g>`;
 const svg = (q, dentro, classe = '') => `<svg class="vg-letras ${classe}" data-q="${q}" viewBox="0 0 1344 756" aria-hidden="true">${dentro}</svg>`;
 /* pág. 4: os seis pedaços, na ordem em que saem da água; o terceiro número diz de quem é cada um */
-const PEDACOS = [[226, 262, 1], [1142, 262, 2], [905, 34, 2], [1080, 500, 2], [300, 452, 1], [340, 70, 1]];
+const PEDACOS = [[226, 262, 1], [1142, 262, 2], [905, 34, 2], [1080, 500, 2], [300, 452, 1], [340, 118, 1]];
 const EXTRA = {
     alto: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="${img('p1-cogumelos')}" alt="" draggable="false" loading="lazy"></div>`,
     agulha2: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
     agulha7: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
     conta: svg(0, PEDACOS.map(([x, y, de], k) => `<g class="vg-conta" data-de="${de}" transform="translate(${x} ${y})" style="opacity:0"><circle r="34"/><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-seis">${k + 1}</text><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-dois">${de}</text></g>`).join(''), 'vg-contas'),
-    jato: svg(0, [[492, 330], [522, 360], [556, 340], [508, 300], [540, 310], [476, 372], [570, 372]].map(([x, y], k) => `<circle style="animation-delay:${(k * .31).toFixed(2)}s" cx="${x}" cy="${y}" r="${10 + k % 3 * 3}"/>`).join(''), 'vg-jato'),
+    jato: svg(0, [[398, 500], [410, 520], [424, 505], [404, 470], [418, 480], [380, 525], [440, 525]].map(([x, y], k) => `<circle style="animation-delay:${(k * .31).toFixed(2)}s" cx="${x}" cy="${y}" r="${10 + k % 3 * 3}"/>`).join(''), 'vg-jato'),
     bola: svg(1, `<path class="vg-caminho" d="M1190 30 C1090 90 900 20 760 90 C640 150 560 120 520 230 C500 300 560 300 620 260 C680 220 740 300 800 270 C880 240 960 330 1066 420" fill="none"/><g transform="translate(1066 458) scale(1 .45)"><g class="vg-piao"><path d="M0 -24L6 0H-6Z" fill="#DC2626"/><path d="M0 24L6 0H-6Z" fill="#fff"/></g></g><g class="vg-bola" style="opacity:0"><circle r="70" fill="#BFDBFE" opacity=".16"/><circle r="44" fill="#DBEAFE" opacity=".38"/><circle r="25" fill="#F8FAFC"/><path d="M-12 -4Q0 -16 12 -4" stroke="#93C5FD" stroke-width="3" fill="none"/></g>`),
-    vulto: `<svg class="vg-letras vg-vulto" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><g style="opacity:0"><ellipse cx="960" cy="96" rx="30" ry="36"/><path d="M960 128C1006 130 1026 170 1022 250L1012 430H974L960 320L946 430H908L898 250C894 170 914 130 960 128Z"/></g></svg>`,
+    vulto: `<svg class="vg-letras vg-vulto" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><g style="opacity:0"><ellipse cx="655" cy="84" rx="15" ry="19"/><path d="M655 100C679 101 688 122 686 166L682 330H664L655 214L646 330H628L624 166C622 122 631 101 655 100Z"/></g></svg>`,
     explosao: svg(0, `<g font-size="96" text-anchor="middle">${[['A', 232], ['S', 318]].map(([l, x]) => `<text x="${x + 2.5}" y="${322.5}" fill="#D6D3D1" opacity=".55">${l}</text><text x="${x}" y="320" fill="#23262F">${l}</text>`).join('')}</g>`)
         + svg(2, `<text class="vg-numero" x="672" y="170" font-size="150" text-anchor="middle" fill="#FFFBEB" stroke="#7C2D12" stroke-width="10" paint-order="stroke" stroke-linejoin="round"></text>`)
         + `<div class="vg-camada vg-clarao" data-q="2" aria-hidden="true"></div>`
-        + svg(3, `<g transform="translate(874 452) scale(1 .46)">${[60, 104, 152, 204].map((r, k) => `<circle r="${r}" style="animation-duration:${2.2 + k * .9}s" stroke-dasharray="${r * 1.5} ${r * .9} ${r * .7} ${r * 1.1}"/>`).join('')}</g>`, 'vg-giro'),
+        + svg(3, `<g transform="translate(886 548) scale(1 .36)">${[60, 104, 152, 204].map((r, k) => `<circle r="${r}" style="animation-duration:${2.2 + k * .9}s" stroke-dasharray="${r * 1.5} ${r * .9} ${r * .7} ${r * 1.1}"/>`).join('')}</g>`, 'vg-giro'),
     calor: `<div class="vg-camada vg-frio" data-q="2" aria-hidden="true"></div>`,
     olhos: `<div class="vg-camada vg-clarao" data-q="1" aria-hidden="true"></div><div class="vg-camada vg-olhos" data-q="1" aria-hidden="true"></div>`,
     agulhas: svg(2, agulha('vg-ponteiro vg-certa', 435, 407, 122) + agulha('vg-ponteiro vg-torta', 904, 407, 122)),
@@ -134,11 +134,11 @@ const CSS = cssComum.replace(`.drop-zone-target:not([data-vg]) .vg-letras`, `.dr
 
         /* Pág. 5: pingos que sobem no jato */
         .vg-jato circle { fill: #fff; opacity: 0; animation: vgJato 2.2s ease-out infinite; }
-        @keyframes vgJato { 0% { opacity: 0; transform: translateY(60px); } 25% { opacity: 0.85; } 100% { opacity: 0; transform: translateY(-300px); } }
+        @keyframes vgJato { 0% { opacity: 0; transform: translateY(60px); } 25% { opacity: 0.85; } 100% { opacity: 0; transform: translateY(-240px); } }
 
         /* Pág. 8: o vulto no fundo da mata */
         .drop-zone-target[data-vg="3"] .vg-vulto { opacity: 1; }
-        .vg-vulto g { fill: #8d8673; filter: blur(9px); }
+        .vg-vulto g { fill: #6f6a5c; filter: blur(6px); }
 
         /* Pág. 9: a contagem, o clarão e o mar que gira */
         .vg-clarao { --claro: 0; background: radial-gradient(circle at 50% 42%, #fff 0%, #FFF7D6 45%, #FDBA74 100%); opacity: var(--claro); }

@@ -222,7 +222,8 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 | :--- | :--- | :--- |
 | 15h30 | Quatro retomadas agendadas (17h40, 20h25, 1h30, 5h15), escaleta e plano da equipe | US$ 0,00 |
 | 15h45 | Texto em 1ª versão, cinco cenários, 42 gravuras, protótipos dos três laboratórios | US$ 1,50 |
-| 16h | Texto relido com 19 notas de um leitor de fora; 13 gravuras refeitas ou novas; livro montado e aberto nos dois tamanhos; laboratórios com arte entrando; crítico de imagem lendo | US$ 2,59 |
+| 15h55 | Texto relido com 19 notas de um leitor de fora; 13 gravuras refeitas ou novas; livro montado e aberto nos dois tamanhos; laboratórios com arte entrando; crítico de imagem lendo; 1ª entrega na `main` | US$ 2,59 |
+| 16h05 | Crítico reprovou 14 gravuras: 13 refeitas (contas erradas, gêiser que parecia cachoeira, gente trocada, cauda de baleia no ictiossauro) e uma corrigida sem API (formigas gigantes) | US$ 3,12 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes (§2) entram aqui.
@@ -236,4 +237,5 @@ O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cor
 7. **Axel dorme de calça e casaco, com o cachecol na cadeira**: cachecol no pescoço, na cama, é perigoso de imitar.
 8. **O bolo**: na tempestade, Axel ouve "bolo" quando o tio diz "logo". A piada volta no 27 e fecha no 32.
 9. **O vulto** da floresta aparece borrado por uns segundos e some. Ninguém explica, e o texto diz que ele não veio atrás.
-10. **O raio que vira bússola** é fato: aconteceu com um navio em 1681 (ficha do laboratório 9).
+10. **Os mastodontes são três**, e não sete: o texto seguiu a gravura.
+11. **O raio que vira bússola** é fato: aconteceu com um navio em 1681 (ficha do laboratório 9).

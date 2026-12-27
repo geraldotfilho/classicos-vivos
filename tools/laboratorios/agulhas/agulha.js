@@ -45,8 +45,8 @@ export const certo = (paginas) => paginas.every(p => p.sem || !!p.mente === !!p.
 /* A viagem deles. Mapa de 10 × 8, com o norte em cima; a margem dos cogumelos em y = 2,25 e a outra em y = 6,1 */
 export const MARGEM = 2.25, OUTRA = 6.1, PORTO = { x: 7.1, y: MARGEM };
 export const VIAGEM = () => [
-    { nome: 'porto', rumo: 207 * GRAU, anda: 0.76 }, { nome: 'jangada', rumo: 214 * GRAU, anda: 0.76 }, { nome: 'ilha', rumo: 205 * GRAU, anda: 0.68 },
-    { nome: 'tempestade', sem: true, bola: true }, { nome: 'praia', rumo: 189 * GRAU, anda: 1.96, mente: true }, { nome: 'pedra', rumo: 172 * GRAU, anda: 0.55, mente: true }
+    { nome: 'porto', rumo: 199 * GRAU, anda: 0.7 }, { nome: 'jangada', rumo: 204 * GRAU, anda: 0.71 }, { nome: 'ilha', rumo: 197 * GRAU, anda: 0.65 },
+    { nome: 'tempestade', sem: true, bola: true }, { nome: 'praia', rumo: 174 * GRAU, anda: 1.9, mente: true }, { nome: 'pedra', rumo: 196 * GRAU, anda: 0.55, mente: true }
 ];
 /* Outra viagem, inventada: a bola passa nos `dias` marcados, e a agulha mente entre um e outro */
 export function inventar(rumos, dias, anda = 1.15) { let mente = false; return rumos.map((r, i) => { const p = { rumo: r * GRAU, anda, mente, bola: dias.includes(i) }; if (p.bola) mente = !mente; return p; }); }
