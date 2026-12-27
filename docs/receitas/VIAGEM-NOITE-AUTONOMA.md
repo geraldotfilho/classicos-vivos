@@ -13,6 +13,8 @@ O humano cola isto numa sessão nova, no Claude Code na nuvem, com este reposit�
 
 **Previsão para a Parte 3** (10 capítulos; a 2 teve 8): cerca de US$ 3 em imagens e vozes. A Parte 2 custou US$ 2,31: gravuras do livro 1,51, arte dos laboratórios 0,74, vozes 0,07. Levou 1h10 de relógio, e nenhuma das cinco retomadas chegou a ser usada.
 
+**O que a Parte 3 custou** (12 capítulos): US$ 3,47, sendo 3,40 de imagens (três laboratórios, 53 gravuras e as refeitas) e 0,08 de vozes. Foram cerca de 1h30 de trabalho, mais 2h20 parados: a cota do Claude acabou com um laboratório por fechar. Nada se perdeu, porque cada agente salvava com `tools/salvar.sh`, e bastou mandar a oficina continuar.
+
 ## 2. O que fez dar certo
 1. **Uma fonte única antes de lançar alguém.** O coordenador leu tudo e escreveu o caderno (escaleta, regras, equipe, conceito dos laboratórios). Todos partiram dele.
 2. **Uma escritora só, do começo ao fim.** A voz não muda no meio.
@@ -200,6 +202,9 @@ Devolva só o que está errado, do mais grave ao menos: arquivo · problema · o
 | A API recusou (`PROHIBITED_CONTENT`) duas cenas inocentes: criança de pijama no chão e criança curvada com as mãos nos joelhos | Roupa de sempre e corpo em pé; não insista no mesmo pedido |
 | Pedido de detalhe numa imagem pronta (`Repeat the FIRST reference image… ONE change`) | Funciona quase sempre, e custa o mesmo que uma nova |
 | A oficina e o coordenador rodaram `--seco` ao mesmo tempo e criaram `voz/indice.json` | Inofensivo, mas espere a oficina terminar para gravar: a fala ainda muda |
+| O Hugging Face recusou baixar o modelo do Whisper (429) | Baixe os arquivos do `faster-whisper-small` com `curl` para uma pasta e rode com `MODELO_WHISPER=<pasta>` |
+| Outra sessão mexeu na mesma parte durante a noite (a Mini Enciclopédia trocou as palavras destacadas) | O montador apagaria o trabalho dela. Depois da 1ª entrega na `main`, edite o HTML direto e aposente o montador |
+| Partidas de quatro ou cinco jogos ao mesmo tempo "travaram" | Sem placa de vídeo, o 3D desenha uns 2 quadros por segundo. Rode duas por vez e dê tempo; a do laboratório 7 passa de 2 minutos |
 | O teste do laboratório 4 parou uma vez, sem repetir | Está no backlog (M-20); não perca a noite com isso |
 
 ## 9. Só da Parte 3

@@ -33,7 +33,10 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 ## 2026-12-27 — Viagem ao Centro da Terra: a Parte 3 inteira em rascunho
 - Pedido do humano: a Parte 3, que termina a obra, numa noite autônoma, pela [receita](receitas/VIAGEM-NOITE-AUTONOMA.md), com API paga até US$ 5. Escaleta, equipe, diário e decisões: [caderno](cadernos/viagem-classico-parte-3.md).
 - **O livro**: capa, capítulos 22 a 33, "O que é de verdade?", 53 gravuras em massinha e doze animações (a câmera que sobe pelos cogumelos, as agulhas da bússola, os seis monstros que viram dois, a bola de fogo, a contagem, o caminho que se desdobra no mapa).
-- **Laboratório 8**, "O fôlego do vulcão" (41 falas), e **laboratório 9**, "Qual delas mente?" (47 falas), jogáveis e com voz. O laboratório 7 está recebendo as vozes.
+- **Três laboratórios**, com arte, 133 falas gravadas e três degraus cada um: 7, "A mordida" (cada dente deixa um desenho); 8, "O fôlego do vulcão" (bolhas que se juntam e empurram); 9, "Qual delas mente?" (quando e onde a agulha virou). Fichas em `tools/laboratorios/`.
+- **Mini Enciclopédia**: feita por outra sessão enquanto a parte era montada; juntada sem perda, e as 51 palavras destacadas da parte abrem um verbete.
+- **Ferramentas**: `tools/noite/` ganhou os consertos da noite; o montador da parte ficou só no histórico do Git (`43e76e7`), porque o livro agora se edita direto.
+- Conferido no navegador, em pé e deitado: todas as páginas e gravuras, as frases e os pontos tocáveis, Recomeçar, os verbetes, a porta dos três laboratórios e as partidas inteiras por toques, já com vozes; `npm run testar:laboratorios` e `npm run conferir`. As falas, com o Whisper local: 11 regravadas uma vez, e as 133 ficaram inteligíveis. **Não conferido**: tablet de verdade (fluidez, toque), vozes e sons por ouvido humano, a leitura em voz alta comandando as cenas, e nenhuma criança leu nem jogou. Gasto na API: **US$ 3,47** (imagens 3,40; vozes 0,08).
 
 ## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR e publicação das Partes 1 e 2 na estante principal
 - Autorizado e aprovado pelo humano (API autorizada mesmo com o teto de dezembro estourado).

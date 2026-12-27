@@ -225,6 +225,8 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 | 15h55 | Texto relido com 19 notas de um leitor de fora; 13 gravuras refeitas ou novas; livro montado e aberto nos dois tamanhos; laboratórios com arte entrando; crítico de imagem lendo; 1ª entrega na `main` | US$ 2,59 |
 | 16h05 | Crítico reprovou 14 gravuras: 13 refeitas (contas erradas, gêiser que parecia cachoeira, gente trocada, cauda de baleia no ictiossauro) e uma corrigida sem API (formigas gigantes) | US$ 3,12 |
 | 16h15 | Laboratório 9 com 47 falas gravadas e ouvidas, ligado ao livro; página de notas pronta; juntado o que outra sessão fez na `main` (Partes 1 e 2 narradas e publicadas) | US$ 3,40 |
+| 16h30 | Laboratório 8 com 41 falas; a cota do Claude acabou e a noite parou até 18h50 | US$ 3,42 |
+| 19h05 | Laboratório 7 com 45 falas (6 regravadas); as três portas abertas e as partidas feitas com voz; documentos e entrega final | US$ 3,47 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes (§2) entram aqui.
@@ -240,3 +242,18 @@ O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cor
 9. **O vulto** da floresta aparece borrado por uns segundos e some. Ninguém explica, e o texto diz que ele não veio atrás.
 10. **Os mastodontes são três**, e não sete: o texto seguiu a gravura.
 11. **O raio que vira bússola** é fato: aconteceu com um navio em 1681 (ficha do laboratório 9).
+12. **Vozes**: Hans, nos jogos, já com a voz grave e rouca escolhida para o livro. Os três jogos somam 133 falas; 11 foram regravadas uma vez.
+
+## 8. O que não foi conferido
+- Tablet de verdade: fluidez dos três jogos (o 7 é o mais pesado), toque e vibração.
+- Vozes e sons por ouvido humano. O sino do laboratório 9 é improvisado.
+- A leitura em voz alta comandando as cenas.
+- Nenhuma criança leu nem jogou.
+- Toleradas nas gravuras: Axel com uma bota só na areia (o texto explica), a cauda do ictiossauro ainda lembrando a de uma baleia, e o tio de casaco na contagem do vulcão.
+- No laboratório 7, em 1280 × 672, a legenda encosta na boca amarela no degrau "Duas mordidas".
+
+## 9. O que observar com a criança
+- **7, A mordida**: descobre sozinha que a boca se toca ou se arrasta? Quando a boca não entra no ferro, procura o porquê ou acha que travou? Conta as cabeças em voz alta? A sombra comprida dá curiosidade ou medo?
+- **8, O fôlego do vulcão**: percebe que a bolha grande foge do dedo e empurra mais? Avisa antes do tranco? Explica com as palavras dela por que o vulcão para?
+- **9, Qual delas mente?**: vê sozinha que a ponta trocou no caderno? Fala alguma coisa quando o caminho se desdobra? Sabe contar por que não havia pegada?
+- **No livro**: alguém desconfia da bússola antes de Axel?
