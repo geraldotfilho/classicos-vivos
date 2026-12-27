@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-50bc05d458c3';
+const CACHE = 'classicos-vivos-90249387f99a';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -105,7 +105,7 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "67642583"
+        "88a2ae32"
     ],
     [
         "./assets/js/livro.js",
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "875dd899"
+        "9b6da05d"
     ],
     [
         "./assets/js/texto.js",
@@ -1109,7 +1109,7 @@ const FILES = [
     ],
     [
         "./index.html",
-        "dfd1d059"
+        "6b9f0e5b"
     ],
     [
         "./manifest.webmanifest",
@@ -2317,7 +2317,7 @@ const FILES = [
     ],
     [
         "./sobre.html",
-        "c0e97c6a"
+        "610dda42"
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",
@@ -2953,15 +2953,15 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "f36e5814"
+        "426efcf3"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
-        "de7110fe"
+        "fcfa8d26"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "e57e19fa"
+        "7f95bac4"
     ]
 ];
 

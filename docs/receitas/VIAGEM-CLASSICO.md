@@ -88,7 +88,7 @@ Aí, **um laboratório por vez**, uma equipe de agentes trabalha só nele:
 | Papel | O que faz | O que entrega |
 | :--- | :--- | :--- |
 | **Pesquisador de ciências** | busca na internet a ciência e experimentos reais para crianças | fatos com fonte na pesquisa da obra, o que simplificar e o que nunca dizer |
-| **Especialista em ensino para 5 a 8 anos** | confere se experimento, explicação e passos servem à idade; erros comuns das crianças sobre o assunto | o que a criança já sabe, o que vai descobrir, a fala de cada passo |
+| **Especialista em ensino para 6 a 10 anos** | confere se experimento, explicação e passos servem à idade (decisão do humano, 2026-12-27: faixa de *Viagem* ampliada de 5–8 para **6 a 10 anos**, mantendo 5–8 nas obras de alfabetização); erros comuns das crianças sobre o assunto | o que a criança já sabe, o que vai descobrir, a fala de cada passo |
 | **Designer de jogos** | faz o experimento **virar jogo de verdade**: vontade de mexer, surpresa, desafio que cresce, gosto de repetir | a ficha do jogo: ambiente, ação principal, degraus, sons, entrada e volta |
 | **Crítico de contexto limpo** | joga no papel com os olhos de uma criança de 6 anos e passa o crivo acima | o que aborrece, confunde ou está errado |
 

@@ -90,15 +90,15 @@ export const PARTES = {
         en: 'Robin Hood for children: the hooded guest, the evidence on the table, fairer laws and a great party for everyone. A free, narrated interactive book, with a final song.'
     },
     'viagem-ao-centro-da-terra/parte-1': {
-        pt: 'Viagem ao Centro da Terra para crianças: um papel em código, a dúvida se o centro da Terra é quente ou frio, três laboratórios de ciência e a descida no vulcão.',
-        en: 'Journey to the Center of the Earth for children: a coded note, the mystery of whether Earth’s core is hot or cold, three science labs and the descent into the volcano.'
+        pt: 'Viagem ao Centro da Terra para crianças de 6 a 10 anos: um papel em código, a dúvida se o centro da Terra é quente ou frio, Mini Enciclopédia, três laboratórios de ciência e a descida no vulcão.',
+        en: 'Journey to the Center of the Earth for children aged 6 to 10: a coded note, the mystery of whether Earth’s core is hot or cold, Mini Encyclopedia, three science labs and the descent into the volcano.'
     },
     'viagem-ao-centro-da-terra/parte-2': {
-        pt: 'Viagem ao Centro da Terra para crianças: túneis que brilham, fósseis nas paredes, o riacho de Hans, a voz que viaja na pedra e três laboratórios de ciência.',
-        en: 'Journey to the Center of the Earth for children: glowing tunnels, fossils in the walls, Hans’s stream, a voice travelling through stone and three science labs.'
+        pt: 'Viagem ao Centro da Terra para crianças de 6 a 10 anos: túneis que brilham, fósseis nas paredes, o riacho de Hans, a voz que viaja na pedra, Mini Enciclopédia e três laboratórios de ciência.',
+        en: 'Journey to the Center of the Earth for children aged 6 to 10: glowing tunnels, fossils in the walls, Hans’s stream, a voice travelling through stone, Mini Encyclopedia and three science labs.'
     },
     'viagem-ao-centro-da-terra/parte-3': {
-        pt: 'Viagem ao Centro da Terra para crianças: o mar subterrâneo, cogumelos gigantes, ictiossauro e plesiossauro, o gêiser, a bola de fogo, o vulcão Stromboli, o mistério da bússola e três laboratórios de ciência.',
-        en: 'Journey to the Center of the Earth for children: the underground sea, giant mushrooms, ichthyosaur and plesiosaur, the geyser, the fireball, Mount Stromboli, the compass mystery and three science labs.'
+        pt: 'Viagem ao Centro da Terra para crianças de 6 a 10 anos: o mar subterrâneo, cogumelos gigantes, ictiossauro e plesiossauro, o gêiser, a bola de fogo, o vulcão Stromboli, o mistério da bússola e três laboratórios de ciência.',
+        en: 'Journey to the Center of the Earth for children aged 6 to 10: the underground sea, giant mushrooms, ichthyosaur and plesiosaur, the geyser, the fireball, Mount Stromboli, the compass mystery and three science labs.'
     }
 };
