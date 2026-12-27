@@ -147,3 +147,6 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-26T01:04,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-6.mjs --ids caverna-p",1,1,2690,1120,1424,0.0242
 2026-12-26T01:05,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-4.mjs --ids tio-espera",1,1,2545,1120,1083,0.0228
 2026-12-27T18:28,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids praia-de-baixo,floresta-de-cogumelos,jangada,mata-sem-cor,p12-uvas,p13-agulhas,p15-real",7,7,14995,9520,15448,0.2120
+2026-12-27T18:31,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p9-real,p9-pressa,p9-longe,p9-ralo,p10-queda,p12-crianca,p12-letra,p12-hans,p13-pulga,p13-real,p14-real,p15-caderno,p15-mapa,p15-danca,p16-real,p0-real",16,15,61193,18480,29629,0.4342
+2026-12-27T18:31,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids chamine,p1-real,p1-cogumelos,p1-medida,p1-osso,p2-real,p2-bussola,p2-peixe,p2-ferro,p3-real,p4-seis,p4-ondas,p4-coluna",13,13,57304,16240,29717,0.3980
+2026-12-27T18:31,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p5-real,p5-sabado,p5-cabelo,p6-real,p6-vento,p6-bota,p6-areia,p7-real,p7-pegadas,p7-trilha,p8-real,p8-mastodontes,p8-cochicho,p8-vulto",14,14,55026,16800,43995,0.4583
