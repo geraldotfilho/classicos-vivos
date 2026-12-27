@@ -1,4 +1,4 @@
-**Onde parei**: escritos da capa ao 26; falta do 27 em diante (a pista da bússola segue `tools/laboratorios/agulhas/FICHA.md`).
+**Onde parei**: escritos da capa ao laboratório 8; falta do 31 em diante (a pista da bússola segue `tools/laboratorios/agulhas/FICHA.md`).
 
 # Viagem ao Centro da Terra, Parte 3: O que havia lá embaixo (texto)
 
@@ -107,3 +107,77 @@ Depois parou bem em cima da bússola. A agulha rodou, rodou, rodou feito um piã
 A bola chegou pertinho da bota vazia. Parou. E puf! Foi um clarão branco, uma chuva de faíscas, um cheiro esquisito, e acabou. Ninguém se machucou. Mexi os dedos dentro da meia, e estavam todos lá. O martelo tinha grudado no machado. A colher tinha grudado na panela. Hans puxou a colher, e a panela veio junto. — Virou tudo {{ÍMÃ|Í • MÃ|🧲}}! — disse meu tio. Ímã é o que puxa o ferro e não quer mais largar. O raio, quando passa pelo ferro, às vezes faz isso com ele.
 
 O vento só estava tomando fôlego. Voltou com toda a força e foi levando a jangada, um dia, outro dia, mais outro, não sei para onde. Não dava nem para ficar em pé. Hans desgrudou a minha bota com as duas mãos e me devolveu. Eu, debaixo do casaco, desenhei tudo no caderno, bem torto: a bota, a bola, a colher na panela. A outra mão eu não podia usar, porque meu tio não soltava. Não soltou nem para dormir. Até que, uma hora, senti uma coisa debaixo de mim: rrrrrc. O fundo da jangada estava raspando em areia.
+
+## 27. A bússola diz que voltamos
+
+*Subtítulo*: Que bolo?
+
+— Terra! — gritou meu tio. Pulou na areia, caiu de joelhos, levantou e saiu dançando. — Atravessamos, Axel! Atravessamos o mar inteiro! — Fui atrás dele, meio tonto. A praia ainda balançava um pouco. — E o bolo? — perguntei. — Que bolo? — O senhor disse que ia ter bolo. Na tempestade. — Eu disse que ia passar LOGO! — Que pena. Hans deu a volta na jangada. O mastro tinha quebrado, e faltava um pedaço da beirada. — Conserta — disse ele, e foi buscar a corda.
+
+— Para que lado, Axel? — perguntou meu tio, que já queria ir andando. Era a minha vez! Soltei a bússola da caixa e abri o caderno no primeiro desenho. — É fácil. O Porto de Grauben ficou lá, do outro lado do mar — expliquei. — A ponta vermelha mostra o que ficou para trás. Então agora ela tem de mostrar o {{MAR|MAR|🌊}}. — Fiquei em pé na areia, com o mar nas costas e a terra na frente. Até preparei o polegar, por cima do ombro. E esperei a agulha sossegar.
+
+Ela sossegou, e o meu polegar ficou apontando sozinho. A ponta vermelha mostrava a terra. Bem na minha frente! Dei uma volta inteira e parei de novo. Terra. Soprei. Terra. Meu tio bateu no vidro, toc, toc. Terra. Olhei para o desenho do primeiro dia. Lá, a ponta vermelha também mostrava a terra: a terra dos cogumelos. — Tio — falei, bem devagar —, se ela mostra esta terra, então é esta a terra do porto. A gente não atravessou. O vento virou a jangada no meio do mar e trouxe a gente de volta!
+
+Meu tio ficou vermelho. Depois ficou roxo. Tanto trovão, tanta onda, tanto dia amarrado, para chegar ao mesmo lugar! Ele brigou com o {{VENTO|VEN • TO|🍃}}, de dedo em pé, como naquela vez em que brigou com as nuvens. — Isso são modos? Eu estava com pressa! — Depois foi até a beirada e brigou com o mar: — E o senhor, desse tamanho todo, não tem vergonha? — O mar veio vindo, bem mansinho, e molhou a bota dele até em cima. — Está vendo, Axel? Nem pede desculpa!
+
+Enquanto ele brigava, fui dar uma olhada. As pedras eram parecidas com as do porto. A areia era igualzinha. Mas eu tinha corrido por aquela praia, tinha caído, tinha até deitado do lado de um osso. Onde estavam as minhas {{PEGADAS|PE • GA • DAS|👣}}? Procurei. Não achei nenhuma, nem minha, nem do meu tio, nem as de Hans, que são enormes. As lascas da jangada, que ele deixou aos montes? Nada. O riacho? Escutei com atenção, e nada. — O vento varreu — disse meu tio, que naquele dia punha a culpa de tudo no vento. — Ou a gente parou um pouco mais para lá. — Podia ser.
+
+Mesmo assim, desenhei a praia no caderno. Embaixo, o mar. Em cima, a terra. E a flechinha, desta vez, para cima. Do lado, escrevi: nenhuma pegada. Eu não estava entendendo. E, quando não entendo uma coisa, em vez de fingir que ela não existe, eu anoto. Pus um ponto de interrogação do tamanho da página.
+
+Hans já martelava. O conserto ia demorar, e meu tio não sabe ficar bravo sentado. — Vamos andar um pouco, até a raiva passar — disse ele. Eu fui, porque tinha um plano: achar alguma coisa conhecida, nem que fosse um cogumelo. Antes de entrar na mata, olhei para trás. Na areia lisinha havia duas fileiras de pegadas, uma grande e uma pequena, novinhas. E mais nenhuma, até onde a vista alcançava.
+
+## 28. A floresta sem sombra
+
+*Subtítulo*: Mais perto! Mais longe!
+
+Eu só precisava de um cogumelo. Era achar um, e pronto: a praia era a mesma. Mas, em vez de cogumelos, havia uma {{FLORESTA|FLO • RES • TA|🌳}} com tronco, com galho, com folha e sem cor nenhuma. Parecia um desenho que ninguém tinha pintado ainda. As folhas eram cor de papel, e as flores também. Peguei uma. — Tio, eu conheço esta folha! — Era igual à que achei num pedaço de carvão, na parede do túnel, fininha como se fosse a lápis. Só que aquela era de pedra, e esta balançava.
+
+Foi ali que senti falta de alguma coisa. Olhei para o chão, na frente, atrás, dos dois lados. — Tio, cadê a minha {{SOMBRA|SOM • BRA|👤}}? — Meu tio procurou a dele. Levantou um pé. Levantou o outro, para ver se ela estava escondida embaixo. Nada! As árvores também não tinham. Então me lembrei da pedrinha e da lanterna, na noite em que aprendemos a sombra do vulcão. A luz vinha de um lado, e a sombra se deitava do outro. — Já sei! — falei. — Aqui a luz vem de todos os lados. Não sobra nenhum para a sombra se deitar! — Muito bem — disse meu tio. Mas não se conformou. A cada três passos dava um pulo e olhava depressa para baixo, para ver se ela aparecia.
+
+Crec! Um galho estalou. Não fui eu, que estava parado. Não foi meu tio, que estava no ar. Entre duas árvores, uma coisa comprida e peluda se enrolou num galho e levou embora todas as folhas. Era uma {{TROMBA|TROM • BA|🐘}}! Atrás da tromba vinha o resto, e o resto era do tamanho de um celeiro. Havia outro atrás dele, e mais outro, marrons, peludos, de dentes compridos e curvos, mastigando sem pressa nenhuma. — Mas-to-don-tes — disse meu tio, aos pedacinhos. São parentes dos elefantes, tão antigos que lá em cima já não existe nenhum. E ali eu contei sete! Um deles era {{FILHOTE|FI • LHO • TE|🐾}} e puxava o rabo da mãe. Os ossos da praia tinham dono.
+
+Meu tio estava tão feliz que precisava gritar. E não podia. Então fez a coisa mais difícil da vida dele: cochichou. — Mais perto! — cochichou. — Mais longe! — cochichei. — Só até aquela árvore! — Só até a nossa casa! — Um passinho! — Para trás! — Briga cochichada é igual às outras. A gente fica vermelho e sacode os braços do mesmo jeito. Só cansa mais. Um mastodonte virou a orelha para o nosso lado, e fizemos as pazes na mesma hora.
+
+Aí eu vi uma coisa. Bem no fundo da mata, muito depois dos bichos, havia um vulto. Vulto é uma forma que a gente vê sem conseguir ver direito. Estava em pé, no meio dos troncos, e era alto demais. Uma árvore seca? Puxei a manga do meu tio e apontei. Ele apertou os olhos. O vulto se mexeu. Ou foi uma folha, que passou na frente. Meu tio, que nunca volta para trás, pegou a minha mão. Fomos saindo de costas, um pé, depois o outro, sem quebrar nem um graveto.
+
+— O que era aquilo? — perguntei, quando já dava para falar. — Não sei — disse meu tio. Ele sempre diz “não sei” com os braços para cima, como quem ganhou um presente. Desta vez, os braços ficaram embaixo, e a mão dele continuou na minha. Eu também não sei. Não sei até hoje. Na beira da mata, olhei para trás mais uma vez. Os mastodontes comiam, sossegados. Lá no fundo só havia troncos, um do lado do outro, todos quietos. Procurei o que era alto demais. Não achei mais.
+
+## 29. A pressa de Axel
+
+*Subtítulo*: A frase era do meu tio
+
+Voltamos pela beira do mar. Perto de uns rochedos, a minha bota fez tlim. Cavei com o pé e achei uma faca de viajante, muito velha, sem fio nenhum, com tanta ferrugem que parecia feita de biscoito. — É sua, tio? — Não era. De Hans também não, porque Hans não perde nada. Meu tio passou o dedo na ferrugem. — Isto aqui não enferrujou em um ano, Axel. Nem em cem. Está na areia há séculos! — Então alguém tinha passado por ali, muito antes de nós. Alguém com uma ponta de ferro na mão, boa para riscar pedra. Olhei para a pedra mais próxima.
+
+Ela tinha uns riscos, retos e fundos, certinhos demais para o mar ter feito. Fui seguindo com o dedo. Primeiro, um A. Depois, um S. Eu já tinha feito isso uma vez, na boca do vulcão da neve, e o meu dedo se lembrou antes de mim. — Arne Saknussemm! — gritamos os dois juntos. O viajante do bilhete! Ele também esteve ali! E, do lado do {{NOME|NO • ME|✍️}}, havia a entrada de um túnel, que descia. — É por aqui que se vai para o centro! — falei. — Ainda bem que o vento trouxe a gente de volta! — Desenhei a pedra no caderno, com a flechinha para cima, igual à da praia, e saí correndo para chamar Hans.
+
+Nunca tinha me acontecido aquilo. Parecia que eu tinha formiga nas pernas. Hans mal encostou a jangada consertada, e eu já estava dentro do túnel, com a lanterna. Um, dois, três, quatro, cinco, seis passos, e dei com o nariz numa {{PEDRA|PE • DRA|🪨}}. Era enorme e tapava tudo. — Calma — disse meu tio, passando a mão nela. — Vamos olhar direito. Pode haver uma volta. Ou então a gente bate de leve, no lugar certo, como Hans fez para achar a água... — E isso demora? — perguntei. — Uns dois dias. — Dois dias! — Depois, tio, depois! — gritei. — Vamos explodir logo!
+
+Fiquei de boca aberta. A voz era minha. Mas a frase era do meu tio. Ele olhou para mim como quem encontra o próprio chapéu na cabeça de outra pessoa. — Axel, eu falo assim? — perguntou. — Fala — disse Hans.
+
+Meu tio podia ter dito que não. Mas olhou de novo para o A e para o S, e a {{PRESSA|PRES • SA|💨}} dele, que estava só cochilando, acordou. — Hans, dá para tirar essa pedra daí? — Hans pensou muito tempo. Explosão é trabalho para quem sabe, e ali só ele sabia. — Longe — disse, e apontou para o mar. Fomos para a jangada, meu tio e eu, e esperamos na água rasa, sem ver nada. Hans demorou. Depois veio andando, subiu com a gente, amarrou nós três com a corda e remou, remou, até a praia ficar pequenininha.
+
+Meu tio contou no relógio: — Cinco, quatro, três... — Tapou os meus ouvidos com as mãos. Eu tapei os dele. — ...dois, um! — BUM! A pedra sumiu, e a parede inteira se abriu, como uma cortina. Só que atrás não havia túnel nenhum. Havia um buraco sem fundo. E a água, que sempre corre para baixo, achou o buraco. Já viu a banheira quando alguém tira a tampa do {{RALO|RA • LO|🌀}}? Era assim, só que na banheira cabia um mar. A jangada andou um pouquinho para a frente. Depois andou de lado. Depois começou a rodar, cada vez mais perto do buraco, e eu via passar a praia, o mar, a praia, o mar, a praia. — Segura! — disse Hans. E ficou tudo escuro. No meio do escuro, uma mão procurou a minha e achou.
+
+## 30. Que sorte, um vulcão!
+
+*Subtítulo*: Seis a cinco para o FRIO
+
+Era como descer num escorregador de olhos fechados. Só que o escorregador não acabava nunca e era todo de água. A jangada batia aqui, pulava ali, e nós três, amarrados, íamos juntos. Eu precisava dizer uma coisa e achei melhor dizer logo. — FOI CULPA MINHA! — berrei. — O QUÊ? — A PRESSA! FOI CULPA MINHA! ME DESCULPE! — Veio um solavanco. Veio água na cara. Só depois veio a voz do meu tio: — E QUEM FOI QUE ENSINOU VOCÊ A TER PRESSA? — E a mão dele apertou a minha com mais força.
+
+De repente, o barulho acabou. A jangada boiava, paradinha. — Luz — disse Hans, e acendeu a lanterna. Estávamos dentro de um poço comprido, de parede escura. Os caixotes tinham ido embora, e a panela também. Apalpei o casaco: caderno, bússola e termômetro, todos no bolso. Ufa! Foi aí que reparei na parede. Ela estava descendo! Uma mancha clara passou pelo meu nariz, passou pelas minhas botas e sumiu na água. Parede não desce. — Nós é que estamos subindo! — gritei. O buraco tinha enchido até a boca, e agora a água subia pelo poço, com a gente em cima, como uma rolha numa garrafa que alguém está enchendo.
+
+Subir era bom. Para cima ficava a nossa casa! No outro bolso achei um {{PÃO|PÃO|🥖}} todo molhado, o último. Reparti em três pedaços iguais e empurrei um para perto do meu tio. Já ia dizer “coma, tio”, porque de comer ele sempre esquece. Nem precisei. Ele comeu tudo e ainda catou as migalhas do joelho. — Gostinho de mar — disse, de boca cheia.
+
+Só que foi esquentando. Tirei o cachecol. Tirei o casaco. Meu tio tirou o dele. Hans, com toda a calma, pingava. Encostei na parede e puxei a mão depressa: a pedra estava quente! A água também, e borbulhava em volta da jangada, como uma sopa no fogo. O risquinho do termômetro foi subindo, foi subindo, chegou à pontinha de cima e parou, porque não tinha mais para onde ir. Estávamos os três cozinhando. — E o FRIO ganhando de seis a cinco! — falei. Meu tio só abanou o bigode com a mão.
+
+A parede tremeu. — É um terremoto! — gritei. Então senti um cheiro que eu conhecia. Pelas rachaduras da pedra estava saindo {{FUMAÇA|FU • MA • ÇA|💨}}. De fumaça eu entendo. Tomar conta dela é o meu trabalho, desde o dia em que subimos a montanha de neve. — Tio, a fumaça mudou! — Meu tio olhou. Cheirou. Encostou a orelha perto da pedra, como Hans faz. E abriu um sorriso de orelha a orelha. — Que sorte, Axel! É um {{VULCÃO|VUL • CÃO|🌋}}! E este está acordado! — Sorte?! — berrei. — Vulcão é por onde a Terra põe as coisas para fora — disse ele, e apontou para mim, para Hans e para ele mesmo. — E nós estamos dentro!
+
+Nem deu tempo de brigar. PUF! Veio um tranco, de baixo para cima, e a jangada disparou. Agarrei as cordas. E ela parou. Assim, de uma vez. Lá embaixo havia uma luz vermelha: era pedra derretida. O que será que empurrava a gente? A água, que subia? Aquele borbulhar? — É o fogo! — apostou meu tio, com o relógio na mão. — E já vem outro. Agora! — Seguramos com toda a força. Nada. Os braços cansaram, soltamos as cordas, e, PUF! O tranco nos pegou de surpresa, e rolamos uns por cima dos outros. E a jangada parou outra vez. Se eu soubesse a hora certa, ninguém caía. Por que ele para? E quando vem o próximo?
+
+## Laboratório 8. O fôlego do vulcão
+
+*Subtítulo*: Agora! Quer dizer, ainda não
+
+Espia comigo, de longe, a pedra derretida lá embaixo? Ela é grossa como mingau. Meu tio acha que é o fogo que empurra. Eu queria experimentar. Mexa em tudo o que você achar e fique de olho na jangada. Quando descobrir a hora do tranco, grite para a gente segurar!
+
+Em casa, com um adulto, ponha umas passas num copo transparente com água com gás. Elas descem, sobem e descem outra vez. Olhe bem de perto. O que gruda na passa logo antes de ela subir?
