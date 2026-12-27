@@ -7,17 +7,13 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-cf849310d6c3';
+const CACHE = 'classicos-vivos-18bf146c2c4f';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
     [
-        "./assets/icones/icone-192.png",
-        "bb91b0bf"
-    ],
-    [
         "./assets/css/desafios.css",
-        "86bb8b96"
+        "1148a983"
     ],
     [
         "./assets/css/fonts.css",
@@ -29,7 +25,7 @@ const FILES = [
     ],
     [
         "./assets/css/livro.css",
-        "8a32ae24"
+        "75942294"
     ],
     [
         "./assets/css/tailwind.css",
@@ -73,83 +69,87 @@ const FILES = [
     ],
     [
         "./assets/icones/bandeiras/br.svg",
-        "98fb53db"
+        "e3994333"
     ],
     [
         "./assets/icones/bandeiras/es.svg",
-        "9dfeedd4"
+        "38e60176"
     ],
     [
         "./assets/icones/bandeiras/fr.svg",
-        "4f0040f0"
+        "3823b101"
     ],
     [
         "./assets/icones/bandeiras/gb.svg",
-        "e33cb4ca"
+        "b3a36204"
+    ],
+    [
+        "./assets/icones/icone-192.png",
+        "bb91b0bf"
     ],
     [
         "./assets/js/acervo.js",
-        "c0927eed"
+        "4fab8a12"
     ],
     [
         "./assets/js/colaboracao.js",
-        "5aa3a0e0"
+        "822877e4"
     ],
     [
         "./assets/js/contador.js",
-        "e7e5d2c1"
+        "05b7a43c"
     ],
     [
         "./assets/js/desafios.js",
-        "b31d1223"
+        "ca986cc1"
     ],
     [
         "./assets/js/i18n-site.js",
-        "4fb1ad4f"
+        "bfaec0cd"
     ],
     [
         "./assets/js/livro.js",
-        "c30716f7"
+        "8884d2d0"
     ],
     [
         "./assets/js/offline-manager.js",
-        "eb0ea392"
+        "9f9a47c8"
     ],
     [
         "./assets/js/texto.js",
-        "4323bff5"
+        "abcd64d0"
     ],
     [
         "./dom-quixote/desafios/parte-1.js",
-        "9b5d7fba"
+        "daacebed"
     ],
     [
         "./dom-quixote/desafios/parte-2.js",
-        "4b79e06d"
+        "c1af6bc2"
     ],
     [
         "./dom-quixote/desafios/parte-3.js",
-        "89220547"
+        "0cd62d5a"
     ],
     [
         "./dom-quixote/desafios/parte-4.js",
-        "ad76ef8c"
+        "113ee8fd"
     ],
     [
         "./dom-quixote/desafios/parte-5.js",
-        "231df85d"
+        "864209f3"
     ],
     [
         "./dom-quixote/desafios/parte-6.js",
-        "b0084908"
+        "8e11adbd"
     ],
     [
         "./dom-quixote/desafios/parte-7.js",
-        "42b1cfee"
+        "c85f1f07"
     ],
     [
         "./dom-quixote/desafios/parte-8.js",
-        "f5e21c7e"
+        "bb1d334d"
     ],
     [
         "./dom-quixote/imagens/camadas/p4-estalajadeiro-acenando.webp",
@@ -185,55 +185,55 @@ const FILES = [
     ],
     [
         "./dom-quixote/imagens/objetos/armadura-peitoral.svg",
-        "e8a86c17"
+        "774598e7"
     ],
     [
         "./dom-quixote/imagens/objetos/bacia-elmo.svg",
-        "fd88e9fc"
+        "7802ef22"
     ],
     [
         "./dom-quixote/imagens/objetos/cenoura.svg",
-        "366b1965"
+        "30cdcce0"
     ],
     [
         "./dom-quixote/imagens/objetos/escova.svg",
-        "7fc4af11"
+        "4111052e"
     ],
     [
         "./dom-quixote/imagens/objetos/escudo-panelao.svg",
-        "27a539ef"
+        "7b4f91d4"
     ],
     [
         "./dom-quixote/imagens/objetos/lanca-bandeirola.svg",
-        "9a0536ea"
+        "20795593"
     ],
     [
         "./dom-quixote/imagens/objetos/livro-castelos.svg",
-        "3ad5be96"
+        "f7f451ae"
     ],
     [
         "./dom-quixote/imagens/objetos/livro-cavaleiros.svg",
-        "81656112"
+        "0af820c9"
     ],
     [
         "./dom-quixote/imagens/objetos/livro-dragoes.svg",
-        "e3b154af"
+        "e69f36d2"
     ],
     [
         "./dom-quixote/imagens/objetos/maca.svg",
-        "1d4387bd"
+        "cf3d670b"
     ],
     [
         "./dom-quixote/imagens/objetos/sopa-banquete.svg",
-        "b4fbaad2"
+        "ae09842a"
     ],
     [
         "./dom-quixote/imagens/objetos/trombeta-flauta.svg",
-        "2b4048be"
+        "355584bb"
     ],
     [
         "./dom-quixote/imagens/objetos/vento-sopro.svg",
-        "d0b4e11a"
+        "8a662082"
     ],
     [
         "./dom-quixote/imagens/p0-imag.webp",
@@ -981,139 +981,139 @@ const FILES = [
     ],
     [
         "./dom-quixote/parte-1.html",
-        "3b5d93aa"
+        "3a140554"
     ],
     [
         "./dom-quixote/parte-2.html",
-        "3b53c0ae"
+        "3e93f601"
     ],
     [
         "./dom-quixote/parte-3.html",
-        "1b5ae6fb"
+        "1e2b2a69"
     ],
     [
         "./dom-quixote/parte-4.html",
-        "ca215f42"
+        "4782d9b3"
     ],
     [
         "./dom-quixote/parte-5.html",
-        "fc4159ef"
+        "6818d14e"
     ],
     [
         "./dom-quixote/parte-6.html",
-        "fde0946f"
+        "e87e5cda"
     ],
     [
         "./dom-quixote/parte-7.html",
-        "a74aada8"
+        "22796195"
     ],
     [
         "./dom-quixote/parte-8.html",
-        "b96f4c82"
+        "0dbef674"
     ],
     [
         "./dom-quixote/traducoes/parte-1.en.js",
-        "bd530027"
+        "0389eecf"
     ],
     [
         "./dom-quixote/traducoes/parte-1.es.js",
-        "dd9be3cb"
+        "66a206ed"
     ],
     [
         "./dom-quixote/traducoes/parte-1.fr.js",
-        "4a89cf98"
+        "c00e77e8"
     ],
     [
         "./dom-quixote/traducoes/parte-2.en.js",
-        "8a2af6e8"
+        "aa0d2392"
     ],
     [
         "./dom-quixote/traducoes/parte-2.es.js",
-        "4923bc17"
+        "509adbad"
     ],
     [
         "./dom-quixote/traducoes/parte-2.fr.js",
-        "6146171c"
+        "57d808a9"
     ],
     [
         "./dom-quixote/traducoes/parte-3.en.js",
-        "3d75cebd"
+        "128b7c8e"
     ],
     [
         "./dom-quixote/traducoes/parte-3.es.js",
-        "328db54f"
+        "00e40a48"
     ],
     [
         "./dom-quixote/traducoes/parte-3.fr.js",
-        "1318bf15"
+        "464b44fa"
     ],
     [
         "./dom-quixote/traducoes/parte-4.en.js",
-        "af08ca9e"
+        "3cb181a5"
     ],
     [
         "./dom-quixote/traducoes/parte-4.es.js",
-        "d548edc7"
+        "d7f69264"
     ],
     [
         "./dom-quixote/traducoes/parte-4.fr.js",
-        "d545812a"
+        "fa68fcbd"
     ],
     [
         "./dom-quixote/traducoes/parte-5.en.js",
-        "ccfb523f"
+        "65dfb87f"
     ],
     [
         "./dom-quixote/traducoes/parte-5.es.js",
-        "925a78ed"
+        "dfd005b2"
     ],
     [
         "./dom-quixote/traducoes/parte-5.fr.js",
-        "f3e05660"
+        "a1478f7c"
     ],
     [
         "./dom-quixote/traducoes/parte-6.en.js",
-        "6044571a"
+        "5a5133e3"
     ],
     [
         "./dom-quixote/traducoes/parte-6.es.js",
-        "8e638a96"
+        "e8502a27"
     ],
     [
         "./dom-quixote/traducoes/parte-6.fr.js",
-        "4b498ce6"
+        "f0a64162"
     ],
     [
         "./dom-quixote/traducoes/parte-7.en.js",
-        "8a39a80f"
+        "e5de1833"
     ],
     [
         "./dom-quixote/traducoes/parte-7.es.js",
-        "22dedee5"
+        "9a18798b"
     ],
     [
         "./dom-quixote/traducoes/parte-7.fr.js",
-        "0727a83b"
+        "588fb5f1"
     ],
     [
         "./dom-quixote/traducoes/parte-8.en.js",
-        "3eeb03c5"
+        "b4521aa4"
     ],
     [
         "./dom-quixote/traducoes/parte-8.es.js",
-        "c9a868bb"
+        "def8b371"
     ],
     [
         "./dom-quixote/traducoes/parte-8.fr.js",
-        "0da75080"
+        "3bb6fc9a"
     ],
     [
         "./index.html",
-        "f3b50875"
+        "a40d53b0"
     ],
     [
         "./manifest.webmanifest",
-        "0a3da84b"
+        "638d778e"
     ],
     [
         "./robin-hood/audio/efeitos/p1-passos-escada.mp3",
@@ -2269,59 +2269,59 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-1.html",
-        "44f9970c"
+        "729b6ea9"
     ],
     [
         "./robin-hood/parte-2.html",
-        "23894aba"
+        "77cfe10a"
     ],
     [
         "./robin-hood/parte-3.html",
-        "82057670"
+        "0f4b6eb5"
     ],
     [
         "./robin-hood/parte-4.html",
-        "e4eb66ba"
+        "3ed95662"
     ],
     [
         "./robin-hood/parte-5.html",
-        "a829c3e2"
+        "df57bebc"
     ],
     [
         "./robin-hood/parte-6.html",
-        "c2abfeac"
+        "932e89fb"
     ],
     [
         "./robin-hood/traducoes/parte-1.en.js",
-        "f4aae376"
+        "028f475e"
     ],
     [
         "./robin-hood/traducoes/parte-2.en.js",
-        "05d9ac5b"
+        "69c0de46"
     ],
     [
         "./robin-hood/traducoes/parte-3.en.js",
-        "9d729a38"
+        "c8fee0a9"
     ],
     [
         "./robin-hood/traducoes/parte-4.en.js",
-        "d707b9aa"
+        "cd9dfc69"
     ],
     [
         "./robin-hood/traducoes/parte-5.en.js",
-        "506d07ac"
+        "9fb67b4a"
     ],
     [
         "./robin-hood/traducoes/parte-6.en.js",
-        "5274d3e5"
+        "7893cda8"
     ],
     [
         "./sobre.html",
-        "02d82013"
+        "d7107cb0"
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",
-        "94b30db1"
+        "3354bf64"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
@@ -2953,15 +2953,15 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "f36e5814"
+        "0e14ac60"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
-        "8987dc7d"
+        "e2c89179"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "a06732aa"
+        "93658c2f"
     ]
 ];
 
