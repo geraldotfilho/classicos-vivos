@@ -1,7 +1,7 @@
 # Laboratório 9: Qual delas mente? (entre o 32 e o 33)
 
 ## Onde parei
-- [x] Pesquisa, roteiro e crivo · [ ] Contas sem tela e testes · [ ] Jogo · [ ] Degraus · [ ] Arte · [ ] Polimento
+- [x] Pesquisa, roteiro e crivo · [x] Contas sem tela e testes · [x] Jogo inteiro e três degraus, com arte provisória · [x] Partida por toques nos quatro tamanhos · [ ] Arte · [ ] Polimento
 
 ## A ideia em três linhas
 - **A criança faz**: gira as caixinhas, folheia o caderno, passeia com a bola de luz por cima de muitas agulhas e desvira as flechinhas que mentem.
