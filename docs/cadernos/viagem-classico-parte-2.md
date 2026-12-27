@@ -1,15 +1,14 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 2: Por dentro da pedra
 
-Arquivo: `viagem-ao-centro-da-terra/parte-2.html` (rascunho) · Verne: caps. XVIII a XXX · Nossos capítulos: 14 a 21
+Arquivo: `viagem-ao-centro-da-terra/parte-2.html` (**publicada**) · Verne: caps. XVIII a XXX · Nossos capítulos: 14 a 21
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
-| 1 Escaleta e texto | 🟡 prontos na noite autônoma (§1); o humano ainda não leu | 2026-12-26 | — |
-| 2 Laboratórios 4, 5 e 6 | 🟡 jogáveis no rascunho, com arte e vozes (§5) | 2026-12-26 | ver §6 |
-| 4 Ilustrações | 🟡 35 gravuras no livro; o humano ainda não viu | 2026-12-26 | ver §6 |
-| **5 Leitura do humano 🛑** | **próximo passo**: ler, jogar e anotar no artefato "Viagem ao Centro da Terra: a Parte 2 para ler" | — | — |
-| 6 Narração dos capítulos | espera o texto aprovado | — | — |
+| 1 Escaleta e texto | ✅ aprovados pelo humano | 2026-12-27 | — |
+| 2 Laboratórios 4, 5 e 6 | ✅ jogáveis com arte e vozes (§5) | 2026-12-26 | ver §6 |
+| 4 Ilustrações | ✅ 35 gravuras no livro | 2026-12-26 | ver §6 |
+| 6 Narração e publicação | ✅ 12/12 páginas + 28/28 palavras gravadas (0 cortes no fim, 0 rajadas, `minutagem.json`) e publicada na estante principal | 2026-12-27 | US$ 0,24 |
 
 **Pedido do humano (2026-12-26)**: coordenar tudo, da escaleta à narração das atividades, com uma equipe mínima em paralelo, sem paradas, para ele ler de manhã, "no mesmo nível de qualidade (ou superior)" da Parte 1. API paga autorizada; dezembro tem R$ 50 livres a contar desse dia. **Teto que o coordenador se impôs: US$ 5.** Gasto: §6.
 

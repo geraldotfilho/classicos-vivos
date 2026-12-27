@@ -304,3 +304,11 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-26T01:31,"falas do laboratório camadas (Viagem)",43,5029,0,0.0226
 2026-12-26T01:36,"falas do laboratório calor (Viagem)",54,5637,0,0.0254
 2026-12-26T01:38,"falas do laboratório calor (Viagem)",3,310,0,0.0014
+2026-12-27T18:16,"--livro viagem-ao-centro-da-terra --voz narracao --amostra --autorizado",1,129,0,0.0006
+2026-12-27T18:20,"--livro viagem-ao-centro-da-terra --voz narracao --parte 1 --pagina-inteira --max-letras 1800 --paralelo 6 --autorizado",24,46744,0,0.2141
+2026-12-27T18:20,"--livro viagem-ao-centro-da-terra --voz narracao --parte 2 --pagina-inteira --max-letras 1800 --paralelo 6 --autorizado",3,4772,0,0.0218
+2026-12-27T18:21,"--livro viagem-ao-centro-da-terra --voz palavras --parte 1,2 --paralelo 3 --autorizado",2,3770,0,0.0171
+2026-12-27T18:39,"--livro viagem-ao-centro-da-terra --voz narracao --parte 1 --pagina-inteira --max-letras 1800 --paralelo 6 --autorizado",11,16476,0,0.0754
+2026-12-27T18:42,"--livro viagem-ao-centro-da-terra --voz narracao --parte 2 --pagina-inteira --max-letras 1800 --paralelo 6 --autorizado",26,42363,0,0.1939
+2026-12-27T18:43,"--livro viagem-ao-centro-da-terra --voz palavras --parte 1,2 --paralelo 3 --autorizado",1,2116,0,0.0096
+2026-12-27T18:43,"--livro viagem-ao-centro-da-terra --voz palavras --parte 1,2 --agrupar 1 --paralelo 5 --autorizado",5,735,0,0.0033

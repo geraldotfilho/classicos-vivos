@@ -1,14 +1,14 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 1: O papel que caiu do livro
 
-Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (rascunho) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13
+Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (**publicada**) · Verne: caps. I a XVII · Nossos capítulos: 1 a 13
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 0 Enredo da obra inteira | ✅ aprovado em princípio pelo humano ([plano](../PLANO-VIAGEM-CLASSICO.md) §3) | 2026-12-24 | — |
 | 1a Escaleta | ✅ aprovada pelo humano: "Sim para tudo. Aprovado." (§1) | 2026-12-25 | US$ 0,00 |
-| 1b Texto em rascunho | ✅ escrito na noite autônoma (§6) | 2026-12-25 | — |
-| 2 Laboratórios e visual | 🟡 os três laboratórios jogáveis no rascunho, com arte e vozes (§7) | 2026-12-25 | ver o Diário da noite |
-| **3 Revisão humana 🛑** | 🟡 capa e capítulo 1 lidos por ele; livro todo reescrito a partir das notas (§9). **Próximo passo: ele reler** | 2026-12-25 | US$ 0,02 |
+| 1b Texto | ✅ aprovado pelo humano | 2026-12-27 | — |
+| 2 Laboratórios e visual | ✅ 3 laboratórios jogáveis com arte e vozes (§7) | 2026-12-25 | ver Diário |
+| 6 Narração e publicação | ✅ 17/17 páginas + 37/37 palavras gravadas (0 cortes no fim, 0 rajadas, `minutagem.json`) e publicada na estante principal | 2026-12-27 | US$ 0,30 |
 
 ## 1. Escaleta (aprovada em 2026-12-25)
 É só o que acontece; o texto do livro vem depois. Mudança de enredo agora precisa de um sim do humano.

@@ -880,27 +880,98 @@
             </div>
         </section>
 
-        <!-- Prateleira 3: Viagem ao Centro da Terra -->
+        <!-- Prateleira 3: Viagem ao Centro da Terra (Partes 1 e 2 publicadas; Parte 3 em breve) -->
         <section id="shelf-viagem" class="shelf" aria-label="Viagem ao Centro da Terra" data-i18n-aria="shelfViagem">
-            <div class="w-full flex justify-center">
-                <div class="flex flex-col items-center justify-end">
-                    <button id="boxset-viagem" type="button" class="boxset-card boxset-noturno boxset-trancado boxset-viagem" data-em-producao="viagem-ao-centro-da-terra" aria-label="Viagem ao Centro da Terra. Nova adaptação na fila, com cadeado até ser liberada." data-i18n-aria="boxsetViagemAria">
+            <div id="container-boxset-viagem" class="w-full flex justify-center">
+                <div class="relative flex flex-col items-center justify-end">
+                    <button type="button" class="btn-share-boxset" data-compartilhar-obra="viagem-ao-centro-da-terra" aria-label="Compartilhar Viagem ao Centro da Terra" title="Compartilhar Viagem ao Centro da Terra" data-i18n-aria="compartilharViagemAria" data-i18n-title="compartilharViagemAria">
+                        <i class="ph-bold ph-share-network"></i>
+                    </button>
+                    <button id="boxset-viagem" type="button" class="boxset-card boxset-noturno boxset-viagem" aria-expanded="false" aria-label="Coleção Viagem ao Centro da Terra: Partes 1 e 2 disponíveis. Toque para abrir." data-i18n-aria="boxsetViagemAria">
                         <span class="boxset-layer boxset-layer-3" aria-hidden="true"></span>
                         <span class="boxset-layer boxset-layer-2" aria-hidden="true"></span>
                         <span class="boxset-layer boxset-layer-1" aria-hidden="true"></span>
                         <span class="boxset-front">
-                            <span class="viagem-arte" aria-hidden="true"></span>
-                            <span class="absolute inset-x-0 top-14 flex justify-center text-7xl opacity-40 select-none pointer-events-none" aria-hidden="true">🌋</span>
+                            <img src="./viagem-ao-centro-da-terra/imagens/parte-1/p0-real.webp" alt="Axel e seu tio diante do papel misterioso de Viagem ao Centro da Terra" class="v2-arte" />
                             <span class="v2-veu"></span>
-                            <span class="v2-selo" data-i18n="emBreveNovaObra">Em breve · Nova Adaptação</span>
-                            <span class="v2-cadeado" aria-hidden="true">🔒</span>
+                            <span class="v2-selo" data-i18n="vgBadgeDisponivel">Partes 1 e 2 · Disponíveis</span>
                             <span class="v2-rodape">
                                 <span class="v2-titulo" data-i18n="viagemCentroTerra">Viagem ao Centro da Terra</span>
                                 <span class="v2-sub" data-i18n="viagemCentroTerraSub">Júlio Verne</span>
-                                <span class="v2-embreve" data-i18n="emBreve">Em breve</span>
+                                <span class="v2-abrir">
+                                    <i class="ph-bold ph-arrow-down text-xs"></i>
+                                    <span data-i18n="toqueParaAbrir">Toque para abrir a coleção</span>
+                                </span>
                             </span>
                         </span>
                     </button>
+                </div>
+            </div>
+
+            <div id="colecao-expandida-viagem" class="hidden w-full flex-col items-center">
+                <div class="flex items-center justify-between w-full max-w-4xl mb-2 sm:mb-3 px-2">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl sm:text-3xl" aria-hidden="true">🌋</span>
+                        <div>
+                            <h2 class="font-display font-bold text-base sm:text-xl text-orange-200 leading-tight">
+                                <span data-i18n="viagemCentroTerra">Viagem ao Centro da Terra</span> · <span data-i18n="viagemCentroTerraSub">Júlio Verne</span>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button type="button" class="btn-round bg-white/15 hover:bg-white/25 text-orange-100 font-display font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl border border-orange-300/60 flex items-center justify-center gap-1.5 shadow min-h-[44px] min-w-[44px] cursor-pointer" data-compartilhar-obra="viagem-ao-centro-da-terra" aria-label="Compartilhar Viagem ao Centro da Terra" title="Compartilhar Viagem ao Centro da Terra" data-i18n-aria="compartilharViagemAria" data-i18n-title="compartilharViagemAria">
+                            <i class="ph-bold ph-share-network text-base"></i>
+                            <span class="hidden sm:inline" data-i18n="compartilhar">Compartilhar</span>
+                        </button>
+                        <button id="btn-fechar-colecao-viagem" type="button" class="btn-round bg-orange-400 hover:bg-orange-300 text-amber-950 font-display font-bold text-xs sm:text-sm px-3.5 py-1.5 rounded-xl border border-orange-600 flex items-center gap-1.5 shadow min-h-[44px] cursor-pointer" aria-label="Recolher coleção" data-i18n-aria="fecharColecaoAria">
+                            <i class="ph-bold ph-x text-base"></i>
+                            <span data-i18n="fecharColecao">Recolher</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="viagem-parts-shelf" class="flex flex-nowrap overflow-x-auto sm:overflow-x-visible justify-start sm:justify-center items-end gap-3 sm:gap-4 md:gap-5 w-full max-w-4xl mx-auto px-2 pb-1">
+                    <!-- Parte 1 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter">
+                        <a id="link-vg-parte-1" href="./viagem-ao-centro-da-terra/parte-1.html" class="book w-full flex flex-col" aria-label="Ler Viagem ao Centro da Terra, parte 1" data-i18n-aria="vgLerParte1">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-orange-400 bg-amber-950 shadow-md">
+                                <img src="./viagem-ao-centro-da-terra/imagens/parte-1/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-vg-parte-1" class="absolute top-2 right-2 bg-orange-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte1Badge">Parte 1</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-vg-parte-1" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="vg1TituloCurto">O papel que caiu do livro</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-vg-1" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 2 (Publicada) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -0.5s">
+                        <a id="link-vg-parte-2" href="./viagem-ao-centro-da-terra/parte-2.html" class="book w-full flex flex-col" aria-label="Ler Viagem ao Centro da Terra, parte 2" data-i18n-aria="vgLerParte2">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-orange-400 bg-amber-950 shadow-md">
+                                <img src="./viagem-ao-centro-da-terra/imagens/parte-2/p0-real.webp" alt="" class="absolute inset-0 w-full h-full object-cover" />
+                                <span id="badge-vg-parte-2" class="absolute top-2 right-2 bg-orange-600 text-white font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-white shadow" data-i18n="parte2Badge">Parte 2</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-amber-950/95 via-amber-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <h3 id="titulo-vg-parte-2" class="font-display font-bold text-xs sm:text-sm text-amber-200 leading-tight" data-i18n="vg2TituloCurto">Por dentro da pedra</h3>
+                                </div>
+                            </div>
+                        </a>
+                        <div id="offline-ctrl-vg-2" class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
+
+                    <!-- Parte 3 (Em breve) -->
+                    <div class="volume-item flex flex-col items-center w-36 sm:w-40 md:w-44 shrink-0 book-spread-enter" style="animation-delay: -1.0s">
+                        <button type="button" class="book parte-trancada w-full flex flex-col text-left cursor-pointer" data-em-producao="viagem-ao-centro-da-terra-3" aria-label="Viagem ao Centro da Terra, parte 3: em breve" data-i18n-aria="vgEmProducaoAria3">
+                            <div class="book-cover relative aspect-[3/4] rounded-r-2xl rounded-l-md overflow-hidden border-3 border-orange-500/60 bg-gradient-to-b from-amber-900 to-slate-900 shadow-md">
+                                <span class="absolute inset-0 flex items-center justify-center text-4xl opacity-80" aria-hidden="true">🔒</span>
+                                <span class="absolute top-2 right-2 bg-orange-700/90 text-amber-100 font-display font-bold text-xs sm:text-sm px-2.5 py-0.5 rounded-full border-2 border-orange-300/70 shadow" data-i18n="parte3Badge">Parte 3</span>
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/80 to-transparent pt-6 pb-2.5 px-2 text-center">
+                                    <span class="font-display font-bold text-xs sm:text-sm text-orange-200 leading-tight block" data-i18n="emBreve">Em breve</span>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="offline-ctrl-bar w-full mt-2 flex items-center justify-center gap-1.5 min-h-[44px]"></div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1058,7 +1129,7 @@
             const txtBaixado = d?.volumeBaixado || 'Offline';
             const txtAtualizar = d?.atualizarVolume || 'Atualizar';
             const txtBaixando = d?.baixandoVolume || 'Baixando...';
-            const numParte = String(parte).replace(/^rh-/, '');
+            const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
             const ariaBaixar = d?.baixarVolumeAria ? d.baixarVolumeAria(numParte) : `Baixar Parte ${numParte}`;
             const ariaLimpar = d?.limparVolumeAria ? d.limparVolumeAria(numParte) : `Limpar Parte ${numParte}`;
             const ariaAtualizar = d?.atualizarVolumeAria ? d.atualizarVolumeAria(numParte) : `Atualizar Parte ${numParte}`;
@@ -1123,7 +1194,7 @@
                     await window.CV_OFFLINE.baixarVolume(parte);
                     renderControlesOffline(parte);
                     playPortalSound('download-success');
-                    const numParte = String(parte).replace(/^rh-/, '');
+                    const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
                     const msg = d?.toastBaixado ? d.toastBaixado(numParte) : `Parte ${numParte} pronta para leitura offline! ✨`;
                     showToast(msg);
                 } catch (err) {
@@ -1135,7 +1206,7 @@
                     await window.CV_OFFLINE.excluirVolume(parte);
                     renderControlesOffline(parte);
                     playPortalSound('trash');
-                    const numParte = String(parte).replace(/^rh-/, '');
+                    const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
                     const msg = d?.toastLimpo ? d.toastLimpo(numParte) : `Arquivos locais da Parte ${numParte} removidos do tablet.`;
                     showToast(msg);
                 }
@@ -1205,6 +1276,33 @@
         document.getElementById('boxset-robin-hood')?.addEventListener('click', () => setRobinExpandido(true, true));
         document.getElementById('btn-fechar-colecao-robin')?.addEventListener('click', () => setRobinExpandido(false, true));
 
+        function setViagemExpandido(expandir, emitirSom = true) {
+            const box = document.getElementById('container-boxset-viagem');
+            const exp = document.getElementById('colecao-expandida-viagem');
+            const btn = document.getElementById('boxset-viagem');
+            if (!box || !exp) return;
+            if (expandir) {
+                if (emitirSom) playPortalSound('expand');
+                box.classList.add('hidden');
+                exp.classList.remove('hidden');
+                exp.classList.add('flex');
+                if (btn) btn.setAttribute('aria-expanded', 'true');
+                renderTodosControlesOffline();
+                document.getElementById('link-vg-parte-1')?.focus();
+            } else {
+                if (emitirSom) playPortalSound('collapse');
+                exp.classList.add('hidden');
+                exp.classList.remove('flex');
+                box.classList.remove('hidden');
+                if (btn) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    btn.focus();
+                }
+            }
+        }
+        document.getElementById('boxset-viagem')?.addEventListener('click', () => setViagemExpandido(true, true));
+        document.getElementById('btn-fechar-colecao-viagem')?.addEventListener('click', () => setViagemExpandido(false, true));
+
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 [1, 2].forEach(v => {
@@ -1213,11 +1311,13 @@
                 });
                 const robinExp = document.getElementById('colecao-expandida-robin');
                 if (robinExp && !robinExp.classList.contains('hidden')) setRobinExpandido(false, true);
+                const viagemExp = document.getElementById('colecao-expandida-viagem');
+                if (viagemExp && !viagemExp.classList.contains('hidden')) setViagemExpandido(false, true);
             }
         });
 
         // Delegação de cliques nos botões de controle offline
-        ['quixote-parts-shelf', 'quixote-parts-shelf-2', 'robin-parts-shelf'].forEach(id => document.getElementById(id)?.addEventListener('click', (e) => {
+        ['quixote-parts-shelf', 'quixote-parts-shelf-2', 'robin-parts-shelf', 'viagem-parts-shelf'].forEach(id => document.getElementById(id)?.addEventListener('click', (e) => {
             const btn = e.target.closest('[data-acao]');
             if (!btn) return;
             e.preventDefault();
@@ -1250,6 +1350,13 @@
                 texto: 'Leia Robin Hood no Clássicos Vivos!',
                 nomePadrao: 'Robin Hood',
                 chaveNome: 'robinHood'
+            },
+            'viagem-ao-centro-da-terra': {
+                caminho: './viagem-ao-centro-da-terra/',
+                titulo: 'Viagem ao Centro da Terra — Clássicos Vivos',
+                texto: 'Leia Viagem ao Centro da Terra no Clássicos Vivos!',
+                nomePadrao: 'Viagem ao Centro da Terra',
+                chaveNome: 'viagemCentroTerra'
             }
         };
 
@@ -1331,6 +1438,9 @@
             if (obra === 'robin-hood') {
                 setRobinExpandido(true, false);
                 alvo = document.getElementById('shelf-robin-hood');
+            } else if (obra === 'viagem-ao-centro-da-terra') {
+                setViagemExpandido(true, false);
+                alvo = document.getElementById('shelf-viagem');
             } else if (obra === 'dom-quixote' || obra === 'dom-quixote-1') {
                 setColecaoExpandida(true, false, 1);
                 alvo = document.getElementById('shelf-quixote');

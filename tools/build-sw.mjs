@@ -93,6 +93,20 @@ try {
             ...globSync(`robin-hood/desafios/parte-${n}.*.js`)
         ].map(f => f.startsWith('./') ? f : `./${f.replace(/\\/g, '/')}`);
     }
+    for (const html of globSync('viagem-ao-centro-da-terra/parte-*.html').sort()) {
+        const n = (html.match(/parte-(\d+)\.html$/) || [])[1];
+        const conteudo = readFileSync(html, 'utf8');
+        if (!n || /rascunho:\s*true/.test(conteudo)) continue;
+        const efeitos = [...new Set([...conteudo.matchAll(/audio\/efeitos\/[a-z0-9._-]+\.mp3/gi)].map(m => `viagem-ao-centro-da-terra/${m[0]}`))]
+            .filter(f => existsSync(f)).sort();
+        ordenado[`vg-${n}`] = [
+            ...comuns,
+            ...globSync(`viagem-ao-centro-da-terra/imagens/parte-${n}/**/*.{webp,svg,png}`).sort(),
+            ...efeitos,
+            html,
+            ...globSync(`viagem-ao-centro-da-terra/traducoes/parte-${n}.*.js`).sort()
+        ].map(f => f.startsWith('./') ? f : `./${f.replace(/\\/g, '/')}`);
+    }
     offContent = offContent.slice(0, ini) + JSON.stringify(ordenado, null, 4) + offContent.slice(fim);
     writeFileSync(offPath, offContent);
 } catch (e) { console.warn('offline-manager.js não atualizado:', e.message); }
