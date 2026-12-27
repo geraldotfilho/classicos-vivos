@@ -15,6 +15,7 @@ const files = [
     'assets/icones/icone-192.png',
     ...globSync('assets/icones/bandeiras/*.svg'),
     ...globSync('*/parte-*.html').filter(semIdioma),
+    ...globSync('*/enciclopedia.js'),
     ...globSync('*/traducoes/*.js'),
     // Modo Desafio (segunda camada, docs/DESAFIOS.md): os dados de cada parte; o motor já entra por assets/
     ...globSync('*/desafios/*.js'),
@@ -101,6 +102,8 @@ try {
             .filter(f => existsSync(f)).sort();
         ordenado[`vg-${n}`] = [
             ...comuns,
+            ...globSync('viagem-ao-centro-da-terra/enciclopedia.js'),
+            ...globSync('viagem-ao-centro-da-terra/imagens/enciclopedia/*.{webp,jpg,png}').sort(),
             ...globSync(`viagem-ao-centro-da-terra/imagens/parte-${n}/**/*.{webp,svg,png}`).sort(),
             ...efeitos,
             html,
