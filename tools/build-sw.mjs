@@ -104,6 +104,7 @@ try {
             ...comuns,
             ...globSync('viagem-ao-centro-da-terra/enciclopedia.js'),
             ...globSync('viagem-ao-centro-da-terra/imagens/enciclopedia/*.{webp,jpg,png}').sort(),
+            ...globSync('viagem-ao-centro-da-terra/audio/enciclopedia/*.mp3').sort(),
             ...globSync(`viagem-ao-centro-da-terra/imagens/parte-${n}/**/*.{webp,svg,png}`).sort(),
             ...efeitos,
             html,
