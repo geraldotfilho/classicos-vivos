@@ -11,7 +11,7 @@ import GRAVADAS from './voz/indice.json';
 const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search);
 const espera = (s) => new Promise(r => setTimeout(r, RAPIDO ? Math.min(50, s * 100) : s * 1000));
 const estado = { fase: 'abrindo', palpite: null, mexe: false, cortina: 0, luz: 0, calor: 0, avisa: false, seguro: null, cedos: 0, avisos: 0, sustos: 0, trancos: [], pede: null, escolhe: null, casa: 5 };
-let tela, cena, v, vez = 0, auto = null, toque = null, falaAtual = null, falante = 'axel', maoAte = null, cam = 0, camPreso = null, pulso = 0, ouvintes = [], largouEm = 0;
+let tela, cena, v, vez = 0, auto = null, toque = null, falaAtual = null, falante = 'axel', maoAte = null, cam = 0, camPreso = null, pulso = 0, ouvintes = [];
 
 /* ---------- Sons: gravações reais, com o tom mudado ---------- */
 const AC = window.AudioContext || window.webkitAudioContext, sons = {}; let ac = null;
@@ -54,7 +54,7 @@ function moverMao(t) {
 const mostraJuntar = (t) => { const b = v.bolhas.filter(b => b.n < 4 && !b.solta); if (b.length < 2) return null; const a = b[0], c = b.slice(1).sort((p, q) => Math.hypot(p.x - a.x, p.y - a.y) - Math.hypot(q.x - a.x, q.y - a.y))[0], u = (Math.sin(t * 1.7) + 1) / 2; return naTela(a.x + (c.x - a.x) * u, a.y + (c.y - a.y) * u); };
 
 function limpar(mantem = false) {
-    Object.assign(estado, { mexe: false, avisa: false, seguro: null, pede: null, escolhe: null, calor: 0 }); toque = null; camPreso = null; largouEm = 0;
+    Object.assign(estado, { mexe: false, avisa: false, seguro: null, pede: null, escolhe: null, calor: 0 }); toque = null; camPreso = null;
     for (const i of ['fim', 'palpites', 'segura', 'passar', 'lousa', 'pronto', 'qual']) $(i).hidden = true; cena.fazer('espera');
     if (!mantem) { v = new Vulcao({ L: 290, F: 500 }); cam = 0; cena.vapores.length = 0; medir(); }
 }
@@ -111,10 +111,10 @@ async function volta(vivo, cs, prox, { ouvir = false } = {}) {
     if (!await quando(['parou'], vivo)) return null; for (const c of novos) c.vem = 0; v.cantos = v.cantos.filter(c => !c.velho); estado.seguro = null; cena.fazer(estado.firme ? 'alegre' : 'susto'); return { firme: estado.firme, novos };
 }
 function segurar(por = 'crianca') {
-    if (!estado.avisa && por === 'crianca' || estado.seguro) return; estado.avisos++; const f = estado.quantoFalta ? estado.quantoFalta() : v.quantoFalta(); estado.seguro = { ate: aHora(f) ? Infinity : v.relogio + CANSA }; cena.fazer('segura'); som('tof', 0.6); vibrar(25); $('segura').classList.add('firme');
+    if (!estado.avisa && por === 'crianca' || estado.seguro) return; estado.avisos++; const f = estado.quantoFalta ? estado.quantoFalta() : v.quantoFalta(); estado.seguro = { por, ate: aHora(f) ? Infinity : v.relogio + CANSA }; cena.fazer('segura'); som('tof', 0.6); vibrar(25); $('segura').classList.add('firme');
     if (por === 'crianca' && aHora(f)) { estado.certos = (estado.certos || 0) + 1; }
 }
-function cansar() { if (estado.seguro && v.relogio > estado.seguro.ate && !v.tranco) { estado.seguro = null; estado.cedos++; largouEm = v.relogio; cena.fazer('espera'); $('segura').classList.remove('firme'); som('puf', 0.35); estado.aoCansar?.(); } if (!estado.seguro) $('segura').classList.remove('firme'); }
+function cansar() { if (estado.seguro && v.relogio > estado.seguro.ate && !v.tranco) { const crianca = estado.seguro.por === 'crianca'; estado.seguro = null; if (crianca) estado.cedos++; cena.fazer('espera'); $('segura').classList.remove('firme'); som('puf', 0.35); if (crianca) estado.aoCansar?.(); } if (!estado.seguro) $('segura').classList.remove('firme'); }
 
 /* ---------- 4. Sozinhas: olhar o ritmo ---------- */
 async function sozinhas(segue = false) {
