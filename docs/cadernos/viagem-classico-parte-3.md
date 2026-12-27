@@ -221,6 +221,19 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 | Hora | O que ficou pronto | Gasto somado |
 | :--- | :--- | :--- |
 | 15h30 | Quatro retomadas agendadas (17h40, 20h25, 1h30, 5h15), escaleta e plano da equipe | US$ 0,00 |
+| 15h45 | Texto em 1ª versão, cinco cenários, 42 gravuras, protótipos dos três laboratórios | US$ 1,50 |
+| 16h | Texto relido com 19 notas de um leitor de fora; 13 gravuras refeitas ou novas; livro montado e aberto nos dois tamanhos; laboratórios com arte entrando; crítico de imagem lendo | US$ 2,59 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes (§2) entram aqui.
+
+1. **Doze capítulos, e não dez** (22 a 33). O fim da obra tinha sido achado lotado; assim cada laboratório fica entre dois capítulos e a despedida de Hans respira.
+2. **Placar**: 6 a 4 nos cogumelos, 6 a 5 na poça quente da ilha. O FRIO chega ao fim ganhando, e é o tio quem escreve, em letra pequena, "Axel tinha razão": o respingo do vulcão vem de mais fundo que todas as outras pistas.
+3. **A bola de fogo vira a agulha.** O livro nunca diz antes que ela mudou, mas mostra: a bola para em cima da bússola, e cada parada ganha o mesmo desenho, com a ponta vermelha "mostrando o que ficou para trás".
+4. **Axel é quem tem pressa** diante da pedra (29) e reconhece a frase do tio na própria boca. A explosão é de Hans, longe, sem material nem preparo.
+5. **Hans sorri uma vez**, na despedida ("Sábado").
+6. **A página dobrada continua fechada**: "Ainda não", diz Axel. "Eu espero", diz Grauben.
+7. **Axel dorme de calça e casaco, com o cachecol na cadeira**: cachecol no pescoço, na cama, é perigoso de imitar.
+8. **O bolo**: na tempestade, Axel ouve "bolo" quando o tio diz "logo". A piada volta no 27 e fecha no 32.
+9. **O vulto** da floresta aparece borrado por uns segundos e some. Ninguém explica, e o texto diz que ele não veio atrás.
+10. **O raio que vira bússola** é fato: aconteceu com um navio em 1681 (ficha do laboratório 9).

@@ -7,8 +7,8 @@ export const carregar = (nomes) => Promise.all(nomes.map(n => new Promise((ok) =
 
 /* O quarto, em frações da pintura: janela, torre e beira da mesa */
 export const QUARTO = {
-    d: { img: 'quarto-d', janela: [0.35, 0.08, 0.65, 0.47], torre: [0.5, 0.33], mesa: 0.55 },
-    p: { img: 'quarto-p', janela: [0.27, 0.09, 0.73, 0.37], torre: [0.5, 0.27], mesa: 0.47 }
+    d: { img: 'quarto-d', janela: [0.348, 0.075, 0.652, 0.462], torre: [0.502, 0.315], mesa: 0.565 },
+    p: { img: 'quarto-p', janela: [0.248, 0.052, 0.752, 0.322], torre: [0.503, 0.216], mesa: 0.47 }
 };
 /* Cobre a tela inteira com a pintura, sem esticar; devolve a conta de fração da pintura para ponto da tela */
 export function cobrir(nome, w, h, cy = 0.5) { const i = IMG[nome], iw = i?.naturalWidth || 16, ih = i?.naturalHeight || 9, k = Math.max(w / iw, h / ih), W = iw * k, H = ih * k, x = (w - W) / 2, y = (h - H) * cy; return { i, x, y, W, H, em: (u, v) => [x + u * W, y + v * H] }; }
@@ -31,7 +31,7 @@ export function agulha(c, x, y, l, a, { alfa = 1, sombra = true } = {}) {
 }
 
 /* A bússola: a caixinha roda com o dedo; a agulha, não. (x, y) é o meio do mostrador, r o raio da caixa */
-export const MOSTRADOR = { axel: [0.5, 0.5, 0.5], grauben: [0.5, 0.5, 0.5], tio: [0.5, 0.5, 0.5] };
+export const MOSTRADOR = { axel: [0.539, 0.72, 0.454], grauben: [0.516, 0.69, 0.486], tio: [0.524, 0.692, 0.465] };   // meio e raio da caixa em cada pintura (montar.py mede)
 export function bussola(c, de, x, y, r, caixa, a, { alfa = 1 } = {}) {
     const i = IMG['bussola-' + de], [mx, my, mr] = MOSTRADOR[de], w = r / mr, h = i ? w * i.naturalHeight / i.naturalWidth : w; if (alfa !== 1) c.globalAlpha = alfa;
     c.fillStyle = 'rgba(35,18,8,0.35)'; c.beginPath(); c.ellipse(x + r * 0.06, y + r * 0.12, r * 1.02, r, 0, 0, 7); c.fill();
@@ -49,19 +49,17 @@ export function pagina(c, k, x, y, l, { a = null, alfa = 1, dia = null, acesa = 
     if (acesa > 0) { c.fillStyle = `rgba(255,190,60,${0.9 * acesa})`; redondo(c, -m - b, -m - b, l + 2 * b, l + 2 * b, l * 0.08); c.fill(); }
     c.fillStyle = '#fbf3df'; redondo(c, -m, -m, l, l, l * 0.05); c.fill();
     c.save(); redondo(c, -m + b, -m + b, l - 2 * b, l - 2 * b, l * 0.035); c.clip(); const i = IMG[neutra ? 'mapa' : 'pag-' + k];
-    if (i && neutra) c.drawImage(i, i.naturalWidth * 0.28, i.naturalHeight * 0.33, i.naturalHeight * 0.38, i.naturalHeight * 0.38, -m, -m, l, l); else if (i) c.drawImage(i, -m, -m, l, l); c.restore();
+    if (i && neutra) c.drawImage(i, i.naturalWidth * 0.06, i.naturalHeight * 0.32, i.naturalHeight * 0.36, i.naturalHeight * 0.36, -m, -m, l, l); else if (i) c.drawImage(i, -m, -m, l, l); c.restore();
     if (neutra) { c.save(); c.translate(-l * 0.17, l * 0.02); esteira(c, l); jangada(c, 0, 0, l * 0.24); c.restore(); }
     if (interroga) { c.fillStyle = 'rgba(47,95,168,0.92)'; c.font = `700 ${l * 0.62}px Fredoka, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('?', -l * 0.2, l * 0.02); }
-    if (bola) bolaDeLuz(c, neutra ? l * 0.3 : -l * 0.2, neutra ? -l * 0.32 : -l * 0.02, l * (neutra ? 0.09 : 0.12), t);
+    if (bola) bolaDeLuz(c, neutra ? l * 0.3 : l * 0.22, neutra ? -l * 0.32 : -l * 0.06, l * (neutra ? 0.09 : 0.12), t);
     if (a !== null) { const [cx, cy, r] = CIRCULO; c.fillStyle = 'rgba(30,15,6,0.25)'; c.beginPath(); c.arc(cx * l + l * 0.008, cy * l + l * 0.014, r * l, 0, 7); c.fill(); c.fillStyle = '#fffaf0'; c.beginPath(); c.arc(cx * l, cy * l, r * l, 0, 7); c.fill(); c.lineWidth = l * 0.012; c.strokeStyle = '#c98f3a'; c.stroke(); agulha(c, cx * l, cy * l, l * r * 1.75, a); }
     if (dia !== null) for (let n = 0; n <= dia; n++) { c.fillStyle = COR.tinta; c.beginPath(); c.arc((n - dia / 2) * l * 0.055, -m + l * 0.075, l * 0.019, 0, 7); c.fill(); }
     c.restore();
 }
 function esteira(c, l) { c.strokeStyle = 'rgba(255,255,255,0.75)'; c.lineCap = 'round'; for (let n = 0; n < 3; n++) { const y = l * (0.17 + n * 0.09), r = l * (0.05 + n * 0.02); c.lineWidth = l * 0.014; c.beginPath(); c.moveTo(-r, y + r * 0.5); c.quadraticCurveTo(0, y - r * 0.4, r, y + r * 0.5); c.stroke(); } }
-export function jangada(c, x, y, l) {
-    c.save(); c.translate(x, y); c.lineCap = 'round'; for (let n = -2; n <= 2; n++) { c.strokeStyle = n % 2 ? '#a9753f' : '#8f5f31'; c.lineWidth = l * 0.17; c.beginPath(); c.moveTo(n * l * 0.18, -l * 0.42); c.lineTo(n * l * 0.18, l * 0.42); c.stroke(); }
-    c.strokeStyle = '#e6cf9b'; c.lineWidth = l * 0.07; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(-l * 0.44, s * l * 0.22); c.lineTo(l * 0.44, s * l * 0.22); c.stroke(); } c.fillStyle = '#efe6d0'; redondo(c, -l * 0.34, -l * 0.16, l * 0.68, l * 0.2, l * 0.08); c.fill(); c.restore();
-}
+/* A jangada vista de cima, recortada da folha 2 do caderno */
+export function jangada(c, x, y, l) { const i = IMG.jangada; if (!i) return; const h = l * 1.25, w = h * i.naturalWidth / i.naturalHeight; c.drawImage(i, x - w / 2, y - h / 2, w, h); }
 
 /* ---------- A bola de luz ---------- */
 export function bolaDeLuz(c, x, y, r, t, f = 1) {
@@ -78,7 +76,7 @@ export function fio(c, x0, y0, x1, y1, t, cor, l = 5, f = 1) { const d = Math.hy
 export const noMapa = (Q, p) => [Q.x + p.x / 10 * Q.w, Q.y + p.y / 8 * Q.h];
 export function mapa(c, Q, mar = false) {
     const b = Q.w * 0.014; c.fillStyle = 'rgba(30,15,6,0.35)'; redondo(c, Q.x - b + 4, Q.y - b + 8, Q.w + 2 * b, Q.h + 2 * b, b * 1.6); c.fill(); c.fillStyle = '#fbf3df'; redondo(c, Q.x - b, Q.y - b, Q.w + 2 * b, Q.h + 2 * b, b * 1.6); c.fill();
-    c.save(); redondo(c, Q.x, Q.y, Q.w, Q.h, b); c.clip(); const i = IMG.mapa; if (i && mar) c.drawImage(i, i.naturalWidth * 0.22, i.naturalHeight * 0.33, i.naturalWidth * 0.36, i.naturalHeight * 0.36, Q.x, Q.y, Q.w, Q.h); else if (i) c.drawImage(i, Q.x, Q.y, Q.w, Q.h); c.restore();
+    c.save(); redondo(c, Q.x, Q.y, Q.w, Q.h, b); c.clip(); const i = IMG.mapa; if (i && mar) c.drawImage(i, i.naturalWidth * 0.33, i.naturalHeight * 0.32, i.naturalWidth * 0.36, i.naturalHeight * 0.36, Q.x, Q.y, Q.w, Q.h); else if (i) c.drawImage(i, Q.x, Q.y, Q.w, Q.h); c.restore();
 }
 /* A linha do caminho até o ponto `ate` (0 a pts.length - 1); devolve onde ela está */
 export function trilha(c, Q, pts, ate, { acesa = 0, pe = 99, l = 1 } = {}) {

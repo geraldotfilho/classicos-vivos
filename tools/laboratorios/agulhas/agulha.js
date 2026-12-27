@@ -42,11 +42,11 @@ export const rumoLido = (p) => volta(-flecha(p));
 export function caminho(paginas, inicio) { const pts = [{ ...inicio }]; for (const p of paginas) { const u = pts[pts.length - 1]; if (p.sem) { pts.push({ ...u }); continue; } const r = rumoLido(p); pts.push({ x: u.x + Math.sin(r) * p.anda, y: u.y - Math.cos(r) * p.anda }); } return pts; }
 export const certo = (paginas) => paginas.every(p => p.sem || !!p.mente === !!p.desvirada);
 
-/* A viagem deles. Mapa de 10 × 8, com o norte em cima; a margem dos cogumelos em y = 1,7 e a outra em y = 6,3 */
-export const MARGEM = 1.7, OUTRA = 6.3, PORTO = { x: 3.5, y: MARGEM };
+/* A viagem deles. Mapa de 10 × 8, com o norte em cima; a margem dos cogumelos em y = 2,25 e a outra em y = 6,1 */
+export const MARGEM = 2.25, OUTRA = 6.1, PORTO = { x: 7.1, y: MARGEM };
 export const VIAGEM = () => [
-    { nome: 'porto', rumo: 153 * GRAU, anda: 0.9 }, { nome: 'jangada', rumo: 146 * GRAU, anda: 0.9 }, { nome: 'ilha', rumo: 155 * GRAU, anda: 0.83 },
-    { nome: 'tempestade', sem: true, bola: true }, { nome: 'praia', rumo: 171 * GRAU, anda: 2.34, mente: true }, { nome: 'pedra', rumo: 162 * GRAU, anda: 0.55, mente: true }
+    { nome: 'porto', rumo: 207 * GRAU, anda: 0.76 }, { nome: 'jangada', rumo: 214 * GRAU, anda: 0.76 }, { nome: 'ilha', rumo: 205 * GRAU, anda: 0.68 },
+    { nome: 'tempestade', sem: true, bola: true }, { nome: 'praia', rumo: 189 * GRAU, anda: 1.96, mente: true }, { nome: 'pedra', rumo: 172 * GRAU, anda: 0.55, mente: true }
 ];
 /* Outra viagem, inventada: a bola passa nos `dias` marcados, e a agulha mente entre um e outro */
 export function inventar(rumos, dias, anda = 1.15) { let mente = false; return rumos.map((r, i) => { const p = { rumo: r * GRAU, anda, mente, bola: dias.includes(i) }; if (p.bola) mente = !mente; return p; }); }

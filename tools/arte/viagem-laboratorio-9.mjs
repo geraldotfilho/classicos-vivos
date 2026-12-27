@@ -1,7 +1,7 @@
 // Laboratório 9 (Qual delas mente?): o quarto com a janela, as três bússolas sem agulha, a cortina e a torre, as seis folhas do caderno,
 // o mapa, a tempestade vista de cima, o campo e Grauben. Autorizado pelo humano em 2026-12-27 (noite da Parte 3, até US$ 5 no total);
 // teto desta lista: US$ 0,45, até 12 imagens. Agulhas, flechas, letras e a bola de luz são desenhadas pelo jogo: nunca pintadas.
-// Ordem: quarto-p usa quarto-d, e grauben-alegre usa grauben-fala. Montagem: tools/laboratorios/agulhas/montar.py.
+// Ordem: grauben-alegre usa grauben-fala. O quarto em pé sai de um recorte do deitado. Montagem: tools/laboratorios/agulhas/montar.py.
 import parte1, { FICHA } from './viagem-classico-parte-1.mjs';
 const LAB = 'tools/laboratorios/agulhas/', DESTINO = LAB + 'pintura/', UM = 'viagem-ao-centro-da-terra/imagens/parte-1/', CENARIO = 'viagem-ao-centro-da-terra/biblioteca/referencias/cenarios/';
 const SEM = 'NO people, NO animals, NO text, NO letters, NO numbers, NO arrows, NO compass needle.';
@@ -47,10 +47,6 @@ const pedidos = [
         prompt: `BACKGROUND seen from above, filling the whole picture: a green meadow of matte clay with soft hills, a few small round bushes and tiny flowers near the edges, two thin sandy paths that cross in the middle. Even soft light, low contrast, calm. No houses, no tower, no sky, no fog. ${SEM}`
     },
     boneco('grauben-fala', 'POSE: turned a little to the LEFT side of the picture, she speaks with a clever little smile, one hand open in front of her as if explaining, the other hand holding the strap of her overalls. Bright open eyes behind the round glasses.', [FICHA + 'grauben.webp']),
-    {
-        id: 'quarto-p', destino: DESTINO + 'quarto-p.webp', refs: [LAB + 'esboco/quarto-p.webp', DESTINO + 'quarto-d.webp'], proporcao: '3:4',
-        prompt: `SCENE, NO PEOPLE: the SAME cozy clay study as in the SECOND reference image (same window frame, same white bell tower far away in the exact center of the window, same shelves, colors, light and wooden table), now in an UPRIGHT picture. The FIRST reference image is only a rough LAYOUT SKETCH: keep the position and size of its window and of the table EXACTLY. The window has no curtains and no glass bars. The whole lower half is the plain EMPTY TOP of the wooden table, seen from above, with a straight horizontal back edge from the left border to the right border, nothing on it. ${SEM}`
-    },
     boneco('grauben-alegre', 'Same puppet, same size and same place in the picture as in the FIRST reference image. NEW POSE: she has just discovered something wonderful: one arm raised high, the index finger pointing UP to the upper LEFT, mouth open in a big happy smile, eyebrows up, eyes bright behind the round glasses; the other hand on her hip.', [DESTINO + 'grauben-fala.webp', FICHA + 'grauben.webp'])
 ];
 export default { ...parte1, pedidos };

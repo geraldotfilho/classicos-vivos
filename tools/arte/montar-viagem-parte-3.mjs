@@ -34,7 +34,7 @@ const P = [
       h: [[0, 'RAIO', '⚡', 60, 14, 18, 34], [2, 'BOTA', '🥾', 40, 69, 9, 18], [2, 'ÍMÃ', '🧲', 30, 64, 10, 22]],
       a: [['De repente, tudo parou', 'bola'], ['Fui tirar o pé', 'momento', 2], ['senti uma coisa debaixo de mim', 'momento', 3]], extra: 'bola' },
     { sec: '27.', cap: '🧭 Capítulo 27 • A bússola diz que voltamos', cor: 'text-rose-700', emoji: '🧭', m: [['p7-real', 'Nem pede desculpa!', '☝️', 'A bronca'], ['p7-bussola', 'A ponta vermelha mostra a terra', '🧭', 'A bússola'], ['p7-pegadas', 'Nenhuma pegada', '🔎', 'A areia'], ['p7-trilha', 'Duas fileiras de pegadas', '👣', 'A trilha']],
-      alt: 'O tio de Axel briga com o mar, de dedo em pé, e uma onda molha as botas dele, enquanto Axel anota no caderno; vista do alto, a bússola na areia, com o mar embaixo e a mata em cima, e a ponta vermelha virada para a mata; Axel, abaixado, procura pegadas na areia lisa; por fim, duas fileiras de pegadas novas entram numa mata sem cor',
+      alt: 'O tio de Axel briga com o mar, de dedo em pé, e uma onda molha as botas dele, enquanto Axel anota no caderno; vista do alto, a bússola na areia, com o mar embaixo e a mata em cima, e a ponta vermelha virada para a mata; Axel, sozinho, de caderno na mão, procura pegadas na areia lisa; por fim, duas fileiras de pegadas novas entram numa mata sem cor',
       h: [[0, 'MAR', '🌊', 66, 52, 33, 38], [3, 'PEGADAS', '👣', 32, 42, 34, 57]],
       ini: 0, a: [['Fiquei em pé na areia', 'agulha'], ['ficou vermelho. Depois ficou roxo', 'momento', 0], ['fui dar uma olhada', 'momento', 2], ['Na areia lisinha', 'momento', 3]], extra: 'agulha7' },
     { sec: '28.', cap: '🌫️ Capítulo 28 • A floresta sem sombra', cor: 'text-stone-600', emoji: '🐘', m: [['p8-real', 'Cadê a minha sombra?', '👤', 'A sombra'], ['p8-mastodontes', 'Mas-to-don-tes', '🐘', 'Os bichos'], ['p8-cochicho', 'Mais perto! Mais longe!', '🤫', 'O cochicho'], ['p8-vulto', 'Não sei até hoje', '🌫️', 'O vulto']],
@@ -77,10 +77,10 @@ const EXTRA = {
     agulha2: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
     agulha7: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
     conta: svg(0, PEDACOS.map(([x, y, de], k) => `<g class="vg-conta" data-de="${de}" transform="translate(${x} ${y})" style="opacity:0"><circle r="34"/><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-seis">${k + 1}</text><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-dois">${de}</text></g>`).join(''), 'vg-contas'),
-    jato: svg(0, [[492, 330], [522, 360], [556, 340], [508, 300], [540, 310], [476, 372], [570, 372]].map(([x, y], k) => `<circle style="animation-delay:${(k * .31).toFixed(2)}s" cx="${x}" cy="${y}" r="${5 + k % 3 * 2}"/>`).join(''), 'vg-jato'),
+    jato: svg(0, [[492, 330], [522, 360], [556, 340], [508, 300], [540, 310], [476, 372], [570, 372]].map(([x, y], k) => `<circle style="animation-delay:${(k * .31).toFixed(2)}s" cx="${x}" cy="${y}" r="${10 + k % 3 * 3}"/>`).join(''), 'vg-jato'),
     bola: svg(1, `<path class="vg-caminho" d="M1190 30 C1090 90 900 20 760 90 C640 150 560 120 520 230 C500 300 560 300 620 260 C680 220 740 300 800 270 C880 240 960 330 1066 420" fill="none"/><g transform="translate(1066 458) scale(1 .45)"><g class="vg-piao"><path d="M0 -24L6 0H-6Z" fill="#DC2626"/><path d="M0 24L6 0H-6Z" fill="#fff"/></g></g><g class="vg-bola" style="opacity:0"><circle r="70" fill="#BFDBFE" opacity=".16"/><circle r="44" fill="#DBEAFE" opacity=".38"/><circle r="25" fill="#F8FAFC"/><path d="M-12 -4Q0 -16 12 -4" stroke="#93C5FD" stroke-width="3" fill="none"/></g>`),
-    vulto: `<svg class="vg-letras vg-vulto" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><g style="opacity:0"><ellipse cx="724" cy="96" rx="30" ry="36"/><path d="M724 128C770 130 790 170 786 250L776 400H738L724 300L710 400H672L662 250C658 170 678 130 724 128Z"/></g></svg>`,
-    explosao: svg(0, `<g font-size="92" text-anchor="middle"><text x="366" y="296" fill="#1F2430">A</text><text x="286" y="300" fill="none"></text><text x="363" y="293" fill="none" stroke="#D6D3D1" stroke-width="1.5" opacity=".5">A</text></g>`)
+    vulto: `<svg class="vg-letras vg-vulto" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><g style="opacity:0"><ellipse cx="960" cy="96" rx="30" ry="36"/><path d="M960 128C1006 130 1026 170 1022 250L1012 430H974L960 320L946 430H908L898 250C894 170 914 130 960 128Z"/></g></svg>`,
+    explosao: svg(0, `<g font-size="96" text-anchor="middle">${[['A', 232], ['S', 318]].map(([l, x]) => `<text x="${x + 2.5}" y="${322.5}" fill="#D6D3D1" opacity=".55">${l}</text><text x="${x}" y="320" fill="#23262F">${l}</text>`).join('')}</g>`)
         + svg(2, `<text class="vg-numero" x="672" y="170" font-size="150" text-anchor="middle" fill="#FFFBEB" stroke="#7C2D12" stroke-width="10" paint-order="stroke" stroke-linejoin="round"></text>`)
         + `<div class="vg-camada vg-clarao" data-q="2" aria-hidden="true"></div>`
         + svg(3, `<g transform="translate(874 452) scale(1 .46)">${[60, 104, 152, 204].map((r, k) => `<circle r="${r}" style="animation-duration:${2.2 + k * .9}s" stroke-dasharray="${r * 1.5} ${r * .9} ${r * .7} ${r * 1.1}"/>`).join('')}</g>`, 'vg-giro'),
@@ -142,11 +142,11 @@ const CSS = cssComum.replace(`.drop-zone-target:not([data-vg]) .vg-letras`, `.dr
 
         /* Pág. 9: a contagem, o clarão e o mar que gira */
         .vg-clarao { --claro: 0; background: radial-gradient(circle at 50% 42%, #fff 0%, #FFF7D6 45%, #FDBA74 100%); opacity: var(--claro); }
-        .vg-giro circle { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; opacity: 0.5; animation: vgGira 3s linear infinite; }
+        .vg-giro circle { fill: none; stroke: #fff; stroke-width: 9; stroke-linecap: round; opacity: 0.75; animation: vgGira 3s linear infinite; }
         @keyframes vgGira { to { transform: rotate(360deg); } }
 
         /* Pág. 10: o frio do túnel, que vai embora */
-        .vg-frio { --frio: 0; background: #0b2a4a; opacity: calc(var(--frio) * 0.78); }
+        .vg-frio { --frio: 0; background: #0b2a4a; opacity: calc(var(--frio) * 0.62); }
 
         /* Pág. 12: os olhos de Axel, que se abrem para o que está lá fora */
         .vg-olhos { --abre: 0; background: radial-gradient(ellipse calc(62% + var(--abre) * 60%) calc(var(--abre) * 78%) at 50% 52%, transparent 58%, #2a1712 100%); opacity: 0; }

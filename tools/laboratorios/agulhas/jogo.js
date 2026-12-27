@@ -4,7 +4,7 @@
 import { Tela, mancha, redondo } from '../calor/tela.js';
 import { Voz, RAPIDO } from '../nucleo/voz.js';
 import { FALAS } from './dados.js';
-import { PI, volta, longe, Agulha, correr, flecha, rumoLido, caminho, certo, VIAGEM, PORTO, OUTRA, OUTRAS, inventar, discorda, FIGURAS } from './agulha.js';
+import { PI, volta, longe, Agulha, correr, flecha, rumoLido, caminho, certo, VIAGEM, PORTO, MARGEM, OUTRA, OUTRAS, inventar, discorda, FIGURAS } from './agulha.js';
 import * as C from './cena.js';
 import GRAVADAS from './voz/indice.json';
 
@@ -195,7 +195,7 @@ function ligarToques() {
         }
         if (estado.cena === 'agulhas') { if (estado.livre) { toque = { ...T, que: 'luz' }; porBola(x, y); } return; }
         if (estado.vira) { toque = { ...T, que: 'folha' }; return; }
-        if (estado.onde) { const Q = painel(); if (x > Q.x && x < Q.x + Q.w && y > Q.y && y < Q.y + Q.h) { const my = (y - Q.y) / Q.h * 8; if (my > 5.3) estado.praia = 'outra'; else if (my < 2.7) estado.praia = 'saida'; } return; }
+        if (estado.onde) { const Q = painel(); if (x > Q.x && x < Q.x + Q.w && y > Q.y && y < Q.y + Q.h) { const my = (y - Q.y) / Q.h * 8; if (my > 4.9) estado.praia = 'outra'; else if (my < 3.1) estado.praia = 'saida'; } return; }
         const k = naFolha(x, y); if (k < 0) return; if (estado.pergunta) estado.dia = k; else if (estado.desvira) desvirar(k);
     });
     c.addEventListener('pointermove', (e) => {
@@ -256,8 +256,9 @@ function madeira(c) { tela.por(tela.camada('madeira', 'm', k => { const { w, h }
 function cenaMapa(c, dt, t) {
     madeira(c); const Q = painel(), u = U(); C.mapa(c, Q, estado.mar); const pts = pontos(), px = (p) => C.noMapa(Q, p), s = Q.w * 0.055;
     if (estado.mar) { const [x, y] = px(estado.fimCerto); C.brilho(c, x, y, s * (3.2 + Math.sin(t * 3) * 0.2 + estado.chegou), C.COR.ouro, 0.35 + estado.chegou * 0.4); C.ilha(c, x, y, s * 0.95, t); const [a, b] = px(estado.inicio); c.fillStyle = '#d9b977'; c.beginPath(); c.arc(a, b, s * 0.5, 0, 7); c.fill(); }
-    if (estado.onde || estado.chegou && !estado.mar) for (const [y, on] of [[1.72, estado.onde], [OUTRA, true]]) if (on) { c.globalCompositeOperation = 'lighter'; c.globalAlpha = 0.28 + Math.sin(t * 4 + y) * 0.1; const [a, b] = px({ x: 5, y }); c.drawImage(mancha(C.COR.ouro), a - Q.w * 0.52, b - s * 1.7, Q.w * 1.04, s * 3.4); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; }
+    if (estado.onde || estado.chegou && !estado.mar) for (const [y, on] of [[MARGEM, estado.onde], [OUTRA, true]]) if (on) { c.globalCompositeOperation = 'lighter'; c.globalAlpha = 0.28 + Math.sin(t * 4 + y) * 0.1; const [a, b] = px({ x: 5, y }); c.drawImage(mancha(C.COR.ouro), a - Q.w * 0.52, b - s * 1.7, Q.w * 1.04, s * 3.4); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; }
     const [x, y] = C.trilha(c, Q, pts, estado.traco, { acesa: estado.chegou, pe: estado.mar ? 99 : 5 });
+    if (estado.chegou && estado.traco >= pts.length - 1) { const v = (t * 1.5) % (pts.length + 1), k = Math.min(pts.length - 2, Math.floor(v)), f = Math.min(1, v - k), p = px({ x: pts[k].x + (pts[k + 1].x - pts[k].x) * f, y: pts[k].y + (pts[k + 1].y - pts[k].y) * f }); C.brilho(c, ...p, s * 1.5, C.COR.ouro, estado.chegou); }
     // onde a bola passou, no caminho
     estado.folhas.forEach((f, k) => { if (f.bola && estado.traco > k) { const p = px(f.sem ? pts[k] : { x: (pts[k].x + pts[k + 1].x) / 2, y: (pts[k].y + pts[k + 1].y) / 2 }); C.bolaDeLuz(c, ...p, s * 0.32, t); } });
     if (estado.traco < 5 || estado.mar) { const k = Math.min(estado.folhas.length - 1, Math.floor(Math.min(estado.traco, estado.folhas.length - 0.01))); c.save(); c.translate(x, y); c.rotate(estado.folhas[k].sem ? estado.folhas[k - 1].g : estado.folhas[k].g); C.jangada(c, 0, 0, s * 0.95); c.restore(); }
@@ -270,10 +271,10 @@ function cenaAgulhas(c, dt, t) {
     }));
     if (estado.bola) { estado.passeio += dt; correr(grade.v, dt, estado.bola); estado.bola.de = { x: estado.bola.x, y: estado.bola.y }; } else correr(grade.v, dt * (RAPIDO ? 3 : 1), null);
     for (const a of grade.v) { if (a.viradas !== (a.ouvi || 0)) { a.ouvi = a.viradas; a.pulo = 1; som('toc', 0.35, a.virada ? 0.85 : 1.3); } a.pulo = Math.max(0, (a.pulo || 0) - dt * 2.2); }
-    const mi = estado.minha && aMinha(); if (estado.bola) { const p = naMalha(estado.bola); C.brilho(c, p.x, p.y, s * 3.4, C.COR.luz, 0.35); }
+    const mi = estado.minha && aMinha(); if (estado.bola) { const p = naMalha(estado.bola); C.brilho(c, p.x, p.y, s * 3.4, C.COR.luz, 0.35); if (!mi) C.bolaDeLuz(c, p.x, p.y, s * 0.42, t); }   // a luz por baixo, para se ver a agulha rodando
     for (const a of grade.v) { if (a === mi) continue; const p = naMalha(a); if (a.pulo > 0) C.brilho(c, p.x, p.y, s * 0.9, C.COR.ouro, a.pulo * 0.8); C.agulha(c, p.x, p.y, s * 0.74 * (1 + a.pulo * 0.18), a.a, { alfa: mi ? 0.55 : 1 }); }
     if (mi) { const p = naMalha(mi); C.brilho(c, p.x, p.y, s * (2 + Math.sin(t * 3) * 0.15), C.COR.ouro, 0.55); C.bussola(c, 'axel', p.x, p.y, s * 0.78, 0, mi.a); }
-    if (estado.bola) { const p = naMalha(estado.bola); C.bolaDeLuz(c, p.x, p.y, s * 0.42, t); } faisca = Math.max(0, faisca - dt * 2.6); if (faisca > 0 && estado.cai) C.bolaDeLuz(c, estado.cai.x, estado.cai.y, s * (0.42 + (1 - faisca) * 0.7), t, faisca * 0.8);
+    if (estado.bola) { const p = naMalha(estado.bola); C.bolaDeLuz(c, p.x, p.y, s * 0.42, t, mi ? 0.75 : 0.3); if (mi && mi.embaixo) { const m = naMalha(mi); C.agulha(c, m.x, m.y, s * 0.92, mi.a); } } faisca = Math.max(0, faisca - dt * 2.6); if (faisca > 0 && estado.cai) C.bolaDeLuz(c, estado.cai.x, estado.cai.y, s * (0.42 + (1 - faisca) * 0.7), t, faisca * 0.8);
 }
 function cenaNevoa(c, dt, t) {
     const { w, h } = tela, u = U(); tela.por(tela.camada('campo', 'c', k => { const f = C.cobrir('campo', w, h); if (f.i) k.drawImage(f.i, f.x, f.y, f.W, f.H); }));
@@ -294,7 +295,7 @@ function arrumar() {
 }
 async function comecar() {
     const passo = (f) => { window.arrumando?.(f); return new Promise(r => requestAnimationFrame(() => setTimeout(r))); }; await passo(0.88); await Promise.all(['600 40px Fredoka', '700 40px Fredoka'].map(f => document.fonts.load(f).catch(() => {})));
-    await C.carregar(['quarto-d', 'quarto-p', 'cortina', 'torre', 'bussola-axel', 'bussola-grauben', 'bussola-tio', 'pag-0', 'pag-1', 'pag-2', 'pag-3', 'pag-4', 'pag-5', 'mapa', 'tempestade', 'campo', 'grauben-fala', 'grauben-alegre', 'axel-fala', 'axel-ouve', 'axel-espanto', 'tio-contente']); await passo(0.94);
+    await C.carregar(['quarto-d', 'quarto-p', 'cortina', 'torre', 'bussola-axel', 'bussola-grauben', 'bussola-tio', 'pag-0', 'pag-1', 'pag-2', 'pag-3', 'pag-4', 'pag-5', 'mapa', 'jangada', 'tempestade', 'campo', 'grauben-fala', 'grauben-alegre', 'axel-fala', 'axel-ouve', 'axel-espanto', 'tio-contente']); await passo(0.94);
     tela = new Tela($('tela'), { nivel: q.has('q') ? Number(q.get('q')) : null }); tela.aoMedir = arrumar; arrumar(); tela.desenhar = desenhar; tela.aoContar = (n) => { ritmo.push(n); if (ritmo.length > 900) ritmo.shift(); if (q.get('medir') === '1') { $('medida').hidden = false; $('medida').textContent = `${n} q/s · nível ${tela.nivel}`; } };
     let tinha = alcas(); setInterval(() => { if (alcas() !== tinha) { tinha = alcas(); tela.medir(); } }, 1000);
     ligarToques(); window.LAB = { estado, get tela() { return tela; }, get grade() { return grade; }, posto: (k) => posto(k), folha: (k) => ({ x: estado.folhas[k].x, y: estado.folhas[k].y, l: estado.folhas[k].l }), flechinha, naMalha: (a) => naMalha(a), minha: () => naMalha(aMinha()), lugar, noMapa: (p) => { const m = C.noMapa(painel(), p); return { x: m[0], y: m[1] }; }, pontos, cortina: () => { const f = fundo(), j = QT().janela; return { x: tela.w / 2, y: f.em(0, (j[1] + j[3]) / 2)[1] }; }, ajudar: () => auto && auto() };

@@ -23,9 +23,10 @@ Atualizado em **2026-12-27**. Só o que vale hoje: o passado está em [`HISTORIC
 | Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en | pt, en | não |
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | 📝 rascunho | pt | voz do aparelho | não |
 | Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | 📝 rascunho | pt | voz do aparelho | não |
+| Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | 📝 rascunho | pt | voz do aparelho | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em rascunho, completa**, com texto e ilustração, e espera a leitura do humano ([caderno](cadernos/viagem-classico-parte-1.md) §6). A **Parte 2 também está em rascunho completo** desde 2026-12-26, com texto, gravuras e os laboratórios 4 a 6 com voz ([caderno](cadernos/viagem-classico-parte-2.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em rascunho, completa**, com texto e ilustração, e espera a leitura do humano ([caderno](cadernos/viagem-classico-parte-1.md) §6). A **Parte 2 também está em rascunho completo** desde 2026-12-26, com texto, gravuras e os laboratórios 4 a 6 com voz ([caderno](cadernos/viagem-classico-parte-2.md)). A **Parte 3**, a última, tem texto e gravuras em rascunho desde 2026-12-27 ([caderno](cadernos/viagem-classico-parte-3.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
 
 ## 2. Próximo passo
 
@@ -33,10 +34,11 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em
 
 1. **Escolher o acorde** da Parte 4, pág. 17 (`BACKLOG.md` M-17). Os outros 14 sons escolhidos por ele já entraram.
 2. ***Viagem ao Centro da Terra***, o clássico (A-20): a **Parte 1 está em rascunho completo**, com o texto reescrito em 2026-12-25 a partir das Issues #129 a #136. Próximo: ele reler do capítulo 1 em diante; os três laboratórios estão jogáveis no rascunho, com arte e vozes (caderno §7). As narrações estão com outra sessão (caderno §10). Depois, a narração cortada de *Dom Quixote* (A-12). A tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
-3. **Parte 3 de *Viagem***: em produção na noite de 2026-12-27, encomendada pelo humano. Se a sessão caiu, comece pelo Diário da noite do [caderno](cadernos/viagem-classico-parte-3.md) §6 e pelo `git log` da branch; o método está na [receita](receitas/VIAGEM-NOITE-AUTONOMA.md).
+3. **Parte 3 de *Viagem***: texto e gravuras em rascunho desde 2026-12-27; os laboratórios 7 a 9 estão sendo gravados na mesma noite. Se a sessão caiu, comece pelo Diário da noite do [caderno](cadernos/viagem-classico-parte-3.md) §6 e pelo `git log` da branch; o método está na [receita](receitas/VIAGEM-NOITE-AUTONOMA.md).
 
 ## 3. O que espera o humano 🛑
 
+- **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra. As dez decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Ler a Parte 2 de *Viagem*** e anotar no artefato "Viagem ao Centro da Terra: a Parte 2 para ler", que começa com seis decisões. O livro abre por `sobre.html` → Livros em produção → "Mostrar os rascunhos".
 - **Jogar os laboratórios 4, 5 e 6** no tablet, de preferência com o filho (Parte 2, `?page=2`, `4` e `9`), e ouvir as vozes. O que observar está no fim de cada `FICHA.md`.
 - **Narração dos capítulos da Parte 2**: espera o texto aprovado. A tabela de preços prevê o dobro a partir de 2027-01-01.

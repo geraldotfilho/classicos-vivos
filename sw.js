@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-80cc233f8da5';
+const CACHE = 'classicos-vivos-b2b34aa124ee';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -29,7 +29,7 @@ const FILES = [
     ],
     [
         "./assets/css/tailwind.css",
-        "8af1ecdf"
+        "320c4db0"
     ],
     [
         "./assets/fonts/fredoka-latin-400-normal.woff2",
@@ -89,7 +89,7 @@ const FILES = [
     ],
     [
         "./assets/js/acervo.js",
-        "54e0d6f2"
+        "d1c200d8"
     ],
     [
         "./assets/js/colaboracao.js",
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "9f3d122e"
+        "5de79dfc"
     ],
     [
         "./assets/js/texto.js",
@@ -2604,12 +2604,228 @@ const FILES = [
         "104d14c9"
     ],
     [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p0-real.webp",
+        "9aafae3b"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p1-cogumelos.webp",
+        "7179b61f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p1-medida.webp",
+        "856e51cd"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p1-osso.webp",
+        "25335496"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p1-real.webp",
+        "89b3e713"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p10-pao.webp",
+        "cd330938"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p10-queda.webp",
+        "84d75ad1"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p10-real.webp",
+        "1be26532"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p10-relogio.webp",
+        "fa6c7473"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p11-real.webp",
+        "1c5d0af6"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p12-crianca.webp",
+        "2959a3e8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p12-hans.webp",
+        "ac2888e6"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p12-letra.webp",
+        "4c75745a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p12-luz.webp",
+        "4f0ece0b"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p12-uvas.webp",
+        "968d262a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p13-agulhas.webp",
+        "ead9ea69"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p13-pulga.webp",
+        "260f58b2"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p13-real.webp",
+        "9ddd07da"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p14-real.webp",
+        "43842619"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p15-caderno.webp",
+        "43ca6a59"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p15-danca.webp",
+        "4ef85003"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p15-mapa.webp",
+        "ebfc87d9"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p15-real.webp",
+        "3aec46a0"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p16-real.webp",
+        "dbc0fa89"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p2-bussola.webp",
+        "0b35043a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p2-ferro.webp",
+        "2a79d74d"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p2-peixe.webp",
+        "b486edb1"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p2-real.webp",
+        "9efa9eab"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p3-real.webp",
+        "2466c64c"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p4-coluna.webp",
+        "5eddbec8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p4-dois.webp",
+        "8e5f45ec"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p4-ondas.webp",
+        "1f8479ee"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p4-seis.webp",
+        "b1bfd25f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p5-cabelo.webp",
+        "4474ff10"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p5-medida.webp",
+        "59825b9f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p5-real.webp",
+        "e5aa55d0"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p5-sabado.webp",
+        "63e9ff7a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p6-areia.webp",
+        "ec1f1028"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p6-bota.webp",
+        "4ab21199"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p6-real.webp",
+        "13f350a8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p6-vento.webp",
+        "5a959878"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p7-bussola.webp",
+        "348de4bf"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p7-pegadas.webp",
+        "7eaecc25"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p7-real.webp",
+        "20f78e09"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p7-trilha.webp",
+        "36f2e522"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p8-cochicho.webp",
+        "b8aaf415"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p8-mastodontes.webp",
+        "164e60c5"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p8-real.webp",
+        "fb0d021f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p8-vulto.webp",
+        "3048d789"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p9-longe.webp",
+        "88f0eedc"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p9-pressa.webp",
+        "c20d1646"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p9-ralo.webp",
+        "69fa010d"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-3/p9-real.webp",
+        "6ce2ba76"
+    ],
+    [
         "./viagem-ao-centro-da-terra/parte-1.html",
         "40d55fac"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
         "c7637fa9"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/parte-3.html",
+        "96066b40"
     ]
 ];
 

@@ -155,3 +155,6 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:37,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids fundo,corte,lava,jangada-espera,figuras",5,5,10890,5600,8952,0.1257
 2026-12-27T18:38,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p15-real-v2",1,1,3649,1680,1339,0.0330
 2026-12-27T18:38,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p12-luz",1,1,6202,1120,3631,0.0351
+2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p7-pegadas-v3",1,1,2637,1120,1112,0.0229
+2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-9.mjs --ids quarto-d,bussolas,cortina-torre,folhas-1,folhas-2,folhas-3,mapa,tempestade,campo,grauben-fala",10,10,23740,11200,21111,0.2650
+2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids jangada-espera-pes",1,1,2917,1120,1615,0.0250
