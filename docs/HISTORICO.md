@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: Parte 3 publicada na estante principal (coleção completa!)
+- Autorizado pelo humano: liberada a Parte 3 (*O que havia lá embaixo*) para a estante principal, completando a coleção de *Viagem ao Centro da Terra* (Partes 1, 2 e 3 publicadas com narração PT-BR, Mini Enciclopédia narrada e 9 laboratórios de ciências).
+- **Publicação**: removidos `rascunho: true` e `narracaoNoRascunho: true` de `viagem-ao-centro-da-terra/parte-3.html`; Parte 2 (`parte-2.html`) agora liga para `./parte-3.html` no bloco final; Parte 3 destrancada no `#boxset-viagem` de `index.html` (selo "Coleção Completa · 3 Partes" e botão offline `vg-3`); removida de `assets/js/acervo.js`; descrições atualizadas em `sobre.html`, `assets/js/i18n-site.js` (4 idiomas) e `tools/enderecos-textos.mjs`; `minutagem.json` da pág. 1 sincronizada com o `p1.mp3` atual (100% das palavras ouvidas).
+- **Backlog**: registrada em `docs/BACKLOG.md` (`B-8`) a ideia futura de regravar *Viagem* com `--vozes-separadas` quando houver verba sobrando.
+- Conferido: `npm run build` (`sw.js`, `offline-manager.js`, `sitemap.xml` e `situacao.mjs`) e `npm run conferir` (0 erros). Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Rascunho com narração própria (`narracaoNoRascunho: true`) na Parte 3 de Viagem
 - Retorno do humano: a Parte 3 continuava abrindo com voz do aparelho no tablet porque `rascunho: true` em `assets/js/livro.js` só liberava a narração gravada com `?narracao=1` na URL.
 - **Mudança**: `assets/js/livro.js` agora aceita `LIVRO.narracaoNoRascunho: true` (além de `?narracao=1`), habilitado em `viagem-ao-centro-da-terra/parte-3.html` para o rascunho abrir direto com as vozes gravadas sem precisar mexer na URL.

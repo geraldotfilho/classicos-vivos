@@ -96,5 +96,9 @@ export const PARTES = {
     'viagem-ao-centro-da-terra/parte-2': {
         pt: 'Viagem ao Centro da Terra para crianças: túneis que brilham, fósseis nas paredes, o riacho de Hans, a voz que viaja na pedra e três laboratórios de ciência.',
         en: 'Journey to the Center of the Earth for children: glowing tunnels, fossils in the walls, Hans’s stream, a voice travelling through stone and three science labs.'
+    },
+    'viagem-ao-centro-da-terra/parte-3': {
+        pt: 'Viagem ao Centro da Terra para crianças: o mar subterrâneo, cogumelos gigantes, ictiossauro e plesiossauro, o gêiser, a bola de fogo, o vulcão Stromboli, o mistério da bússola e três laboratórios de ciência.',
+        en: 'Journey to the Center of the Earth for children: the underground sea, giant mushrooms, ichthyosaur and plesiosaur, the geyser, the fireball, Mount Stromboli, the compass mystery and three science labs.'
     }
 };

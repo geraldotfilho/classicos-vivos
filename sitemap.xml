@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- GERADO por tools/build-enderecos.mjs: não edite à mão. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/</loc><lastmod>2026-12-27</lastmod></url> <!-- f3b5087515 -->
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/index.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 0545284658 -->
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 02d820136d -->
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- be04a8a914 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/</loc><lastmod>2026-12-27</lastmod></url> <!-- dfd1d059e1 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/index.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- aed77aa00a -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.html</loc><lastmod>2026-12-27</lastmod></url> <!-- c0e97c6ad8 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/sobre.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- a554b8c391 -->
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-1.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 3b5d93aa2d -->
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-1.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 5d5aa1365c -->
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/dom-quixote/parte-2.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 3b53c0ae89 -->
@@ -34,5 +34,6 @@
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.html</loc><lastmod>2026-12-27</lastmod></url> <!-- c2abfeacdc -->
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/robin-hood/parte-6.en.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 437e5d4740 -->
   <url><loc>https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-1.html</loc><lastmod>2026-12-27</lastmod></url> <!-- f36e58144d -->
-  <url><loc>https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-2.html</loc><lastmod>2026-12-27</lastmod></url> <!-- 8987dc7d6f -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-2.html</loc><lastmod>2026-12-27</lastmod></url> <!-- de7110fe00 -->
+  <url><loc>https://geraldotfilho.github.io/classicos-vivos/viagem-ao-centro-da-terra/parte-3.html</loc><lastmod>2026-12-27</lastmod></url> <!-- e57e19faa5 -->
 </urlset>

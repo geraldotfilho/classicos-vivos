@@ -529,6 +529,12 @@
       "onde": [
         "mensagem do fim da parte"
       ]
+    },
+    {
+      "texto": "🌊 Ir para a Parte 3",
+      "onde": [
+        "botão para a próxima parte"
+      ]
     }
   ]
 }

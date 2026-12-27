@@ -16,17 +16,4 @@
    Regra do humano (2026-10-25): só entra aqui o que já é rascunho ou está
    na fila para virar rascunho em breve. Nada de "próximos clássicos" vagos.
    ===================================================================== */
-window.ACERVO_PRODUCAO = [
-    {
-        id: 'viagem-ao-centro-da-terra-3',
-        obra: 'Viagem ao Centro da Terra',
-        parte: 3,
-        titulo: 'Viagem ao Centro da Terra: O que havia lá embaixo',
-        nota: 'Em produção: texto e ilustrações em rascunho. Obra de Júlio Verne.',
-        situacao: 'rascunho',
-        estante: null,
-        emoji: '🌊',
-        cor: 'from-sky-600 to-teal-800',
-        href: './viagem-ao-centro-da-terra/parte-3.html'
-    }
-];
+window.ACERVO_PRODUCAO = [];
