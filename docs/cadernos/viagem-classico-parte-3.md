@@ -224,6 +224,7 @@ Horas de Brasília. Quem acorda lê isto e o `git log`.
 | 15h45 | Texto em 1ª versão, cinco cenários, 42 gravuras, protótipos dos três laboratórios | US$ 1,50 |
 | 15h55 | Texto relido com 19 notas de um leitor de fora; 13 gravuras refeitas ou novas; livro montado e aberto nos dois tamanhos; laboratórios com arte entrando; crítico de imagem lendo; 1ª entrega na `main` | US$ 2,59 |
 | 16h05 | Crítico reprovou 14 gravuras: 13 refeitas (contas erradas, gêiser que parecia cachoeira, gente trocada, cauda de baleia no ictiossauro) e uma corrigida sem API (formigas gigantes) | US$ 3,12 |
+| 16h15 | Laboratório 9 com 47 falas gravadas e ouvidas, ligado ao livro; página de notas pronta; juntado o que outra sessão fez na `main` (Partes 1 e 2 narradas e publicadas) | US$ 3,40 |
 
 ## 7. Decisões da noite
 O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cortes (§2) entram aqui.

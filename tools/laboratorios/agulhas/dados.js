@@ -40,7 +40,7 @@ export const FALAS = {
 
     viagem: ['grauben', 'Inventei outra viagem! Leve a jangada até a ilha. A bola passou neste dia.'],
     duasBolas: ['grauben', 'Agora a bola passou duas vezes! Quais flechinhas mentem?'],
-    chegou: ['axel', 'Chegou à ilha! Mentiam só as de depois da bola.'],
+    chegou: ['axel', 'Chegou à ilha! Só mentiam as flechinhas de depois da bola.'],
     entre: ['axel', 'Mentiam só as do meio! Na segunda vez, a bola desvirou a agulha.'],
 
     nevoeiro: ['axel', 'Que nevoeiro! Não se vê a torre. Uma das três mente. Qual?'],
@@ -48,7 +48,7 @@ export const FALAS = {
     concorda: ['grauben', 'Essa concorda com uma colega. Procure a que ficou sozinha.'],
     sobrou: ['tio', 'Só sobrou a mentirosa! Para que lado fica a torre?'],
     contrario: ['grauben', 'Quem mente sempre igual também ajuda: é só ir ao contrário!'],
-    aliNao: ['axel', 'Ali não está. Lembre que esta bússola mente!'],
+    aliNao: ['axel', 'Ali não está. Lembre: esta bússola mente!'],
 
     figura: ['grauben', 'Vire só as agulhas marcadas. Se passar duas vezes, ela desvira!'],
     igual: ['axel', 'Ficou igualzinho!'],

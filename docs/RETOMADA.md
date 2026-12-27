@@ -30,7 +30,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 
 
 ## 2. Próximo passo
 
-1. ***Viagem ao Centro da Terra***, o clássico (A-20): Partes 1 e 2 publicadas e narradas em PT-BR (2026-12-27). **Parte 3** em rascunho desde 2026-12-27; os laboratórios 7 a 9 estão em produção ([caderno](cadernos/viagem-classico-parte-3.md) §6, [receita](receitas/VIAGEM-NOITE-AUTONOMA.md)).
+1. ***Viagem ao Centro da Terra***, o clássico (A-20): Partes 1 e 2 publicadas e narradas em PT-BR (2026-12-27). **Parte 3** em rascunho desde 2026-12-27; o laboratório 9 já abre pelo livro, e os 7 e 8 estão em acabamento ([caderno](cadernos/viagem-classico-parte-3.md) §6, [receita](receitas/VIAGEM-NOITE-AUTONOMA.md)).
 2. **Escolher o acorde** de *Robin Hood*, Parte 4, pág. 17 (`BACKLOG.md` M-17).
 3. **Narração cortada de *Dom Quixote*** (A-12): a tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 

@@ -3,7 +3,8 @@
 
 Uso: python3 tools/noite/ouvir-falas.py <laboratório> [id...]      (com ids, só essas; precisa de: pip install faster-whisper)
 
-Semelhança baixa nem sempre é erro: "Ronc" e uma palavra só enganam o Whisper. Leia o par "quer / ouve" antes de regravar.
+MODELO_WHISPER=pasta usa um modelo já baixado (se o Hugging Face limitar o acesso, baixe com curl config.json, tokenizer.json,
+vocabulary.txt e model.bin de Systran/faster-whisper-small). Semelhança baixa nem sempre é erro: "Ronc" e uma palavra só enganam o Whisper. Leia o par "quer / ouve" antes de regravar.
 """
 import difflib, json, os, re, subprocess, sys, unicodedata
 import numpy as np
@@ -12,7 +13,7 @@ from faster_whisper import WhisperModel
 if len(sys.argv) < 2: sys.exit(__doc__)
 pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'laboratorios', sys.argv[1], 'voz')
 falas = json.load(open(f'{pasta}/indice.json')); ids = sys.argv[2:]
-modelo = WhisperModel('small', device='cpu', compute_type='int8')
+modelo = WhisperModel(os.environ.get('MODELO_WHISPER', 'small'), device='cpu', compute_type='int8')
 
 def palavras(t):
     sem_acento = ''.join(c for c in unicodedata.normalize('NFD', t.lower()) if not unicodedata.combining(c))

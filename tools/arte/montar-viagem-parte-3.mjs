@@ -8,7 +8,7 @@ const semChave = (t) => t.replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '$1');
 const js = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 /* Cada página: gravuras (m), pontos de toque (h: momento, palavra, emoji, x, y, w, h em %), gatilhos da narração (a: frase, momento ou ação) */
-const PRONTOS = (process.env.PRONTOS || '').split(',').filter(Boolean);   // laboratórios que já podem abrir pelo livro
+const PRONTOS = (process.env.PRONTOS || 'agulhas').split(',').filter(Boolean);   // laboratórios que já podem abrir pelo livro
 const LAB = (n, nome, pasta, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt });
 const P = [
     { sec: 'Capa', titulo: 'Parte 3: O que havia lá embaixo', emoji: '🌊', m: [['p0-real', 'Esta parte balança']], alt: 'Num mar imenso debaixo da terra, Axel, o tio dele e Hans navegam numa jangada com vela de cobertor; atrás, uma floresta de cogumelos gigantes; em cima, nuvens brancas sob um teto de pedra', h: [] },
