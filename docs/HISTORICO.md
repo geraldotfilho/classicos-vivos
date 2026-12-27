@@ -6,6 +6,9 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: começa a noite da Parte 3
+- Pedido do humano: a Parte 3 inteira, pela [receita da noite autônoma](receitas/VIAGEM-NOITE-AUTONOMA.md), com API paga até US$ 5. Escaleta de 12 capítulos (o plano previa 10), conceito dos laboratórios 7 a 9 e equipe: [caderno](cadernos/viagem-classico-parte-3.md).
+
 ## 2026-12-27 — Viagem ao Centro da Terra: a receita da Parte 2, para encomendar a Parte 3
 - O humano achou que a Parte 2 "ficou muito boa" e pediu a receita, para repetir o trabalho numa sessão nova. Está em [`receitas/VIAGEM-NOITE-AUTONOMA.md`](receitas/VIAGEM-NOITE-AUTONOMA.md): a frase da encomenda, a preparação, a equipe, a ordem, os briefings, os tropeços e o que é próprio da Parte 3.
 - Os programas de apoio daquela noite, que só existiam na máquina da sessão, entraram em `tools/noite/`: ver e aceitar gravuras, fotografar o livro, testar a porta dos laboratórios, ouvir as falas, montar a página de notas e entregar.
