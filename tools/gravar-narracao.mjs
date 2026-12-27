@@ -162,7 +162,7 @@ function opcoes(argv) {
     const o = { livro: 'dom-quixote' };
     for (let i = 0; i < argv.length; i++) {
         const a = argv[i].replace(/^--/, '');
-        if (['seco', 'forcar', 'amostra', 'sem-qa', 'pagina-inteira', 'autorizado', 'standard', 'so-cache', 'remontar', 'sem-reparo', 'chave-reserva', 'lote'].includes(a)) o[a] = true;
+        if (['seco', 'forcar', 'amostra', 'sem-qa', 'pagina-inteira', 'autorizado', 'standard', 'so-cache', 'remontar', 'sem-reparo', 'chave-reserva', 'lote', 'vozes-separadas'].includes(a)) o[a] = true;
         else o[a] = argv[++i];
     }
     return o;
@@ -751,8 +751,8 @@ async function sintetizarBloco(frases, roteiro, personagem, estilo = ELENCO.NARR
         if (ultima && ultima.falante === t.falante) ultima.texto += sep + t.texto;
         else falas.push({ falante: t.falante, texto: t.texto });
     }));
-    if (!ELENCO[personagem].voz.startsWith('voice_')) return sintetizarDialogo(falas);
-    // Voz criada por descrição não entra em diálogo: cada fala é gravada sozinha e as falas são emendadas
+    if (!o['vozes-separadas'] && !ELENCO[personagem].voz.startsWith('voice_')) return sintetizarDialogo(falas);
+    // Voz criada por descrição (ou --vozes-separadas, para preservar o `style` de cada personagem): cada fala é gravada sozinha e emendada
     const partes = [];
     for (const f of falas) {
         const a = amostrasDe(await sintetizar(f.texto, ELENCO[f.falante].estilo, ELENCO[f.falante].voz));
@@ -856,7 +856,7 @@ async function tentarBloco(bloco, roteiro) {
 const CACHE = join(RAIZ, '.cache-narracao');
 function chaveBloco(bloco, roteiro) {
     const vozes = [...new Set(bloco.frases.flatMap(f => (roteiro[f.id] || [['NARRADORA']]).map(t => t[0])))].map(f => ELENCO[f]);
-    return createHash('sha1').update(JSON.stringify([MODELO_TTS, bloco.estilo || null, vozes, bloco.frases.map(f => [f.id, f.fala, f.paragrafo ?? null, f.pagina ?? null, roteiro[f.id] || null])])).digest('hex').slice(0, 16);
+    return createHash('sha1').update(JSON.stringify([MODELO_TTS, bloco.estilo || null, !!o['vozes-separadas'], vozes, bloco.frases.map(f => [f.id, f.fala, f.paragrafo ?? null, f.pagina ?? null, roteiro[f.id] || null])])).digest('hex').slice(0, 16);
 }
 
 /* Reparo cirúrgico: frases com defeito de verdade (mais que RETENTAR_ACIMA palavras diferentes, ex.: um trecho que a voz
@@ -1014,7 +1014,7 @@ async function gravarPaginas(fonte, pasta, paginas, ids) {
         unidades.push({ n, id, frases, hash, blocos: [] });
     }
     if (!unidades.length) { console.log('nada a gravar: todas as páginas pedidas já estão gravadas'); return; }
-    let blocos = blocosDe(unidades.flatMap(u => u.frases), roteiro, { cap: MAX_LETRAS, porPagina: !!ids });
+    let blocos = blocosDe(unidades.flatMap(u => u.frases), roteiro, { cap: MAX_LETRAS, porPagina: !!ids || !!o['vozes-separadas'] });
     // Nas rodadas seguintes do lote, só sobram algumas páginas: dividir de novo só elas mudava os blocos e pedia (e pagava)
     // áudio que já estava no cache. Se algum bloco da divisão da parte inteira está no cache, vale a divisão inteira.
     if (!ids) {

@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Teste `--vozes-separadas` em Viagem P3 p1 (vozes do livro idênticas às dos laboratórios)
+- Retorno do humano ao ouvir o livro: Axel e o tio soavam mais adultos/diferentes dos laboratórios. Diagnóstico confirmado de ouvido: no modo multi-falante (2 vozes) da API `interactions`, o `gemini-3.8-flash-tts` quase ignora o `style` e nivela as vozes; no modo 1 voz (usado nos laboratórios e na `amostra.mp3`), o `style` é obedecido com fidelidade.
+- **Mudança**: adicionada a opção `--vozes-separadas` em `tools/gravar-narracao.mjs` (usa a síntese de 1 voz por turno, já existente para vozes desenhadas, e emenda os turnos) e alinhado o `estilo` de Axel em `viagem-ao-centro-da-terra/audio/narracao/elenco.json`.
+- **Teste de 1 página**: regravada apenas `viagem-ao-centro-da-terra/audio/narracao/parte-3/p1.mp3` (Capítulo 22, rascunho — tem Axel, Tio e Hans) para comparação A/B com `p2` no tablet antes de decidir regravar as 3 partes.
+- Conferido: escuta direta de `p1.mp3` (Axel jovem/vivo, Tio velho/grave e Hans bem grave/rouco, idênticos aos laboratórios), `npm run build` e `npm run conferir` (0 erros). **Não conferido**: escuta humana no tablet. Gasto na API: **US$ 0,03** (US$ 0,0311 em 20 pedidos Flex).
+
 ## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR completa da Parte 3 (ainda em rascunho)
 - Autorizado pelo humano para ler e ouvir a Parte 3 com o filho no tablet antes da aprovação final e publicação.
 - **Roteiro e elenco**: criado `viagem-ao-centro-da-terra/audio/narracao/parte-3/roteiro.json` (149 falas de personagens entre Axel, Tio, Hans e Grauben) e atualizados os nomes de pronúncia em `elenco.json`; Parte 3 habilitada em `viagem-ao-centro-da-terra/audio/vozes.js` (`partes: [1, 2, 3]`, `minutagem: [1, 2, 3]`).

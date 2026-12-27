@@ -37,6 +37,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem as **Partes 1 
 ## 3. O que espera o humano 🛑
 
 - **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (após esta atualização, o tablet passa a baixar e aplicar versões novas automaticamente sempre que estiver online), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
+- **Ouvir o teste `--vozes-separadas` na pág. 1 da Parte 3** (`viagem-ao-centro-da-terra/parte-3.html?page=1`) comparando com a pág. 2 (`?page=2`) para decidir se regravamos as Partes 1, 2 e 3 nesse modo (vozes de Axel, Tio e Hans idênticas às dos laboratórios).
 - **Ler e ouvir a Parte 3 de *Viagem*** (rascunho já narrado em PT-BR com Axel, Tio, Hans e Grauben, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra, e anotar na página "Viagem ao Centro da Terra: a Parte 3 para ler", na conta dele. As decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Jogar com o filho os laboratórios 7, 8 e 9** (`parte-3.html?page=3`, `?page=11`, `?page=14`) e ouvir as vozes. O que observar: caderno §9.
 - **Ouvir** as páginas regravadas em 2026-12-23 de *Robin Hood*: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
