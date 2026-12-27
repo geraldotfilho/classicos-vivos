@@ -17,7 +17,7 @@
       "id": "p0-s1",
       "pagina": 0,
       "paragrafo": 0,
-      "texto": "Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra.",
+      "texto": "Eu me chamo Axel e moro com meu tio, que é GEÓLOGO: um cientista que estuda as pedras e a Terra.",
       "fala": "Eu me chamo Axel e moro com meu tio, que é geólogo: um cientista que estuda as pedras e a Terra.",
       "hash": "f3387e6ede"
     },
@@ -25,7 +25,7 @@
       "id": "p0-s2",
       "pagina": 0,
       "paragrafo": 0,
-      "texto": "Um dia, de dentro de um livro muito velho, caiu um PAPEL cheio de letras embaralhadas.",
+      "texto": "Um dia, de dentro de um livro muito velho, caiu um papel cheio de letras embaralhadas.",
       "fala": "Um dia, de dentro de um livro muito velho, caiu um papel cheio de letras embaralhadas.",
       "hash": "093047e4a1"
     },
@@ -57,7 +57,7 @@
       "id": "p0-s6",
       "pagina": 0,
       "paragrafo": 1,
-      "texto": "E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da TERRA, é quente ou é frio?",
+      "texto": "E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da terra, é quente ou é frio?",
       "fala": "E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da terra, é quente ou é frio?",
       "hash": "bcb646c629"
     },
@@ -122,7 +122,7 @@
       "id": "p1-s1",
       "pagina": 1,
       "paragrafo": 0,
-      "texto": "Eu já andei de trem de PIJAMA.",
+      "texto": "Eu já andei de trem de pijama.",
       "fala": "Eu já andei de trem de pijama.",
       "hash": "eba672412a"
     },
@@ -226,7 +226,7 @@
       "id": "p1-s14",
       "pagina": 1,
       "paragrafo": 1,
-      "texto": "Ele é geólogo, que é o nome do cientista que estuda as pedras e tudo o que existe debaixo do chão.",
+      "texto": "Ele é GEÓLOGO, que é o nome do cientista que estuda as pedras e tudo o que existe debaixo do chão.",
       "fala": "Ele é geólogo, que é o nome do cientista que estuda as pedras e tudo o que existe debaixo do chão.",
       "hash": "9929b63926"
     },
@@ -378,7 +378,7 @@
       "id": "p1-s33",
       "pagina": 1,
       "paragrafo": 3,
-      "texto": "Sentei no tapete, de pijama mesmo, e fui pondo as nossas PEDRAS em fila, uma por uma.",
+      "texto": "Sentei no tapete, de pijama mesmo, e fui pondo as nossas pedras em fila, uma por uma.",
       "fala": "Sentei no tapete, de pijama mesmo, e fui pondo as nossas pedras em fila, uma por uma.",
       "hash": "c31dcbf636"
     },
@@ -482,7 +482,7 @@
       "id": "p1-s46",
       "pagina": 1,
       "paragrafo": 5,
-      "texto": "Se a gente fosse viajar de novo, desta vez eu ia de CALÇA!",
+      "texto": "Se a gente fosse viajar de novo, desta vez eu ia de calça!",
       "fala": "Se a gente fosse viajar de novo, desta vez eu ia de calça!",
       "hash": "934c36a9ed"
     },
@@ -539,7 +539,7 @@
       "id": "p2-s6",
       "pagina": 2,
       "paragrafo": 0,
-      "texto": "O livro chacoalhou, chacoalhou, e lá de dentro escapou um PAPEL.",
+      "texto": "O livro chacoalhou, chacoalhou, e lá de dentro escapou um papel.",
       "fala": "O livro chacoalhou, chacoalhou, e lá de dentro escapou um papel.",
       "hash": "ac6a30af26"
     },
@@ -619,7 +619,7 @@
       "id": "p2-s16",
       "pagina": 2,
       "paragrafo": 2,
-      "texto": "É lá que ficam a LUPA, o ímã e os potes com a areia que a gente traz das viagens, cada um com sua etiqueta: praia, duna, deserto, rio e vulcão.",
+      "texto": "É lá que ficam a LUPA, o ÍMÃ e os potes com a areia que a gente traz das viagens, cada um com sua etiqueta: praia, duna, deserto, rio e VULCÃO.",
       "fala": "É lá que ficam a lupa, o ímã e os potes com a areia que a gente traz das viagens, cada um com sua etiqueta: praia, duna, deserto, rio e vulcão.",
       "hash": "d7f8ada949"
     },
@@ -683,7 +683,7 @@
       "id": "p2-s24",
       "pagina": 2,
       "paragrafo": 3,
-      "texto": "E quem escreve em código, Axel, é porque tem um segredo para guardar!",
+      "texto": "E quem escreve em CÓDIGO, Axel, é porque tem um segredo para guardar!",
       "fala": "E quem escreve em código, Axel, é porque tem um segredo para guardar!",
       "hash": "156c041a13"
     },
@@ -747,7 +747,7 @@
       "id": "p2-s32",
       "pagina": 2,
       "paragrafo": 4,
-      "texto": "Fui juntar a AREIA que tinha caído no chão, e um grãozinho grudou no meu dedo.",
+      "texto": "Fui juntar a areia que tinha caído no chão, e um grãozinho grudou no meu dedo.",
       "fala": "Fui juntar a areia que tinha caído no chão, e um grãozinho grudou no meu dedo.",
       "hash": "9978dc1090"
     },
@@ -763,7 +763,7 @@
       "id": "p2-s34",
       "pagina": 2,
       "paragrafo": 4,
-      "texto": "Ele era preto como carvão e brilhava.",
+      "texto": "Ele era preto como CARVÃO e brilhava.",
       "fala": "Ele era preto como carvão e brilhava.",
       "hash": "52b227cf96"
     },
@@ -804,7 +804,7 @@
       "id": "p3-s3",
       "pagina": 3,
       "paragrafo": 0,
-      "texto": "Segure a lupa e olhe bem de perto, que eu passo o ímã.",
+      "texto": "Segure a LUPA e olhe bem de perto, que eu passo o ÍMÃ.",
       "fala": "Segure a lupa e olhe bem de perto, que eu passo o ímã.",
       "hash": "488c36f7d2"
     },
@@ -869,7 +869,7 @@
       "id": "p4-s1",
       "pagina": 4,
       "paragrafo": 0,
-      "texto": "O grão era igualzinho à areia do pote do vulcão.",
+      "texto": "O grão era igualzinho à areia do pote do VULCÃO.",
       "fala": "O grão era igualzinho à areia do pote do vulcão.",
       "hash": "a23f3b96f9"
     },
@@ -917,7 +917,7 @@
       "id": "p4-s7",
       "pagina": 4,
       "paragrafo": 0,
-      "texto": "Então copiei as letras, bem grandes, numa FOLHA de papel fino, e nos sentamos para tentar.",
+      "texto": "Então copiei as letras, bem grandes, numa folha de papel fino, e nos sentamos para tentar.",
       "fala": "Então copiei as letras, bem grandes, numa folha de papel fino, e nos sentamos para tentar.",
       "hash": "a7bd1893be"
     },
@@ -965,7 +965,7 @@
       "id": "p4-s13",
       "pagina": 4,
       "paragrafo": 1,
-      "texto": "Decifrei o código! — gritou ele.",
+      "texto": "Decifrei o CÓDIGO! — gritou ele.",
       "fala": "Decifrei o código! gritou ele.",
       "hash": "6a9f261bae"
     },
@@ -1069,7 +1069,7 @@
       "id": "p4-s26",
       "pagina": 4,
       "paragrafo": 3,
-      "texto": "Encostei na JANELA e comecei a me abanar com ela, para lá e para cá.",
+      "texto": "Encostei na janela e comecei a me abanar com ela, para lá e para cá.",
       "fala": "Encostei na janela e comecei a me abanar com ela, para lá e para cá.",
       "hash": "e2a1f2a647"
     },
@@ -1077,7 +1077,7 @@
       "id": "p4-s27",
       "pagina": 4,
       "paragrafo": 3,
-      "texto": "Numa dessas, o sol bateu por trás do papel, e eu enxerguei as letras pelo avesso, viradas como num ESPELHO.",
+      "texto": "Numa dessas, o sol bateu por trás do papel, e eu enxerguei as letras pelo avesso, viradas como num espelho.",
       "fala": "Numa dessas, o sol bateu por trás do papel, e eu enxerguei as letras pelo avesso, viradas como num espelho.",
       "hash": "c8a6a64516"
     },
@@ -1262,7 +1262,7 @@
       "id": "p5-s2",
       "pagina": 5,
       "paragrafo": 0,
-      "texto": "Ele trancou a porta da rua, guardou a CHAVE no bolso e voltou para as letras.",
+      "texto": "Ele trancou a porta da rua, guardou a chave no bolso e voltou para as letras.",
       "fala": "Ele trancou a porta da rua, guardou a chave no bolso e voltou para as letras.",
       "hash": "caeb1bdee9"
     },
@@ -1470,7 +1470,7 @@
       "id": "p5-s28",
       "pagina": 5,
       "paragrafo": 3,
-      "texto": "Mas chave também é o nome que se dá ao jeito de ler um código, e era dessa que eu estava falando.",
+      "texto": "Mas chave também é o nome que se dá ao jeito de ler um CÓDIGO, e era dessa que eu estava falando.",
       "fala": "Mas chave também é o nome que se dá ao jeito de ler um código, e era dessa que eu estava falando.",
       "hash": "f8209ac30c"
     },
@@ -1727,7 +1727,7 @@
       "id": "p6-s2",
       "pagina": 6,
       "paragrafo": 0,
-      "texto": "Molhou o dedo no caldo e foi desenhando a nossa viagem em cima da mesa: a casa, o mar, a ilha, o vulcão.",
+      "texto": "Molhou o dedo no caldo e foi desenhando a nossa viagem em cima da mesa: a casa, o mar, a ilha, o VULCÃO.",
       "fala": "Molhou o dedo no caldo e foi desenhando a nossa viagem em cima da mesa: a casa, o mar, a ilha, o vulcão.",
       "hash": "dbe35e8e20"
     },
@@ -1807,7 +1807,7 @@
       "id": "p6-s12",
       "pagina": 6,
       "paragrafo": 1,
-      "texto": "Fui até a estante e voltei com uma PEDRA preta, cheia de furinhos.",
+      "texto": "Fui até a estante e voltei com uma pedra preta, cheia de furinhos.",
       "fala": "Fui até a estante e voltei com uma pedra preta, cheia de furinhos.",
       "hash": "5fb5fa0803"
     },
@@ -1863,7 +1863,7 @@
       "id": "p6-s19",
       "pagina": 6,
       "paragrafo": 1,
-      "texto": "E, sem esperar a resposta, enfiou a COLHER bem no meio da sopa e pôs na boca.",
+      "texto": "E, sem esperar a resposta, enfiou a colher bem no meio da sopa e pôs na boca.",
       "fala": "E, sem esperar a resposta, enfiou a colher bem no meio da sopa e pôs na boca.",
       "hash": "bfc6096a99"
     },
@@ -1959,7 +1959,7 @@
       "id": "p6-s31",
       "pagina": 6,
       "paragrafo": 3,
-      "texto": "Era o PÃO.",
+      "texto": "Era o pão.",
       "fala": "Era o pão.",
       "hash": "6192481ea7"
     },
@@ -1975,7 +1975,7 @@
       "id": "p6-s33",
       "pagina": 6,
       "paragrafo": 3,
-      "texto": "— Tem gente que trabalha em minas, que são buracos compridos, cavados para buscar pedras e metais — contei.",
+      "texto": "— Tem gente que trabalha em MINAS, que são buracos compridos, cavados para buscar pedras e metais — contei.",
       "fala": "Tem gente que trabalha em minas, que são buracos compridos, cavados para buscar pedras e metais, contei.",
       "hash": "d21a2aef8d"
     },
@@ -2104,7 +2104,7 @@
       "id": "p7-s5",
       "pagina": 7,
       "paragrafo": 0,
-      "texto": "A AREIA de cima pelava, mas a de baixo era fria!",
+      "texto": "A areia de cima pelava, mas a de baixo era fria!",
       "fala": "A areia de cima pelava, mas a de baixo era fria!",
       "hash": "3809174f25"
     },
@@ -2176,7 +2176,7 @@
       "id": "p7-s14",
       "pagina": 7,
       "paragrafo": 1,
-      "texto": "— Isto é uma caverna.",
+      "texto": "— Isto é uma CAVERNA.",
       "fala": "Isto é uma caverna.",
       "hash": "1afdeeb535"
     },
@@ -2232,7 +2232,7 @@
       "id": "p7-s21",
       "pagina": 7,
       "paragrafo": 2,
-      "texto": "— Mas e as minas, tio?",
+      "texto": "— Mas e as MINAS, tio?",
       "fala": "Mas e as minas, tio?",
       "hash": "be0755c1f2"
     },
@@ -2248,7 +2248,7 @@
       "id": "p7-s23",
       "pagina": 7,
       "paragrafo": 2,
-      "texto": "Meu tio pegou uma MAÇÃ e espetou a casca de leve, com a pontinha do garfo.",
+      "texto": "Meu tio pegou uma maçã e espetou a casca de leve, com a pontinha do garfo.",
       "fala": "Meu tio pegou uma maçã e espetou a casca de leve, com a pontinha do garfo.",
       "hash": "1cebc9bb75"
     },
@@ -2504,7 +2504,7 @@
       "id": "p7-s55",
       "pagina": 7,
       "paragrafo": 6,
-      "texto": "No chão havia uma CAIXA fechada, amarrada com uma fita verde, e um recado: “Adivinhem o que tem dentro.",
+      "texto": "No chão havia uma caixa fechada, amarrada com uma fita verde, e um recado: “Adivinhem o que tem dentro.",
       "fala": "No chão havia uma caixa fechada, amarrada com uma fita verde, e um recado: Adivinhem o que tem dentro.",
       "hash": "d760091ddc"
     },
@@ -2810,7 +2810,7 @@
       "id": "p9-s21",
       "pagina": 9,
       "paragrafo": 2,
-      "texto": "Então contamos tudo: o bilhete, a sombra, a sopa e a praia.",
+      "texto": "Então contamos tudo: o bilhete, a SOMBRA, a sopa e a praia.",
       "fala": "Então contamos tudo: o bilhete, a sombra, a sopa e a praia.",
       "hash": "cdb1260197"
     },
@@ -2954,7 +2954,7 @@
       "id": "p9-s39",
       "pagina": 9,
       "paragrafo": 4,
-      "texto": "Aí vi o TINTEIRO, com o pão ainda enfiado lá dentro.",
+      "texto": "Aí vi o tinteiro, com o pão ainda enfiado lá dentro.",
       "fala": "Aí vi o tinteiro, com o pão ainda enfiado lá dentro.",
       "hash": "f979342795"
     },
@@ -3179,7 +3179,7 @@
       "id": "p10-s17",
       "pagina": 10,
       "paragrafo": 2,
-      "texto": "— Axel, nós vamos descer num abismo, e você tem medo de altura.",
+      "texto": "— Axel, nós vamos descer num ABISMO, e você tem medo de altura.",
       "fala": "Axel, nós vamos descer num abismo, e você tem medo de altura.",
       "hash": "be26b31089"
     },
@@ -3211,7 +3211,7 @@
       "id": "p10-s21",
       "pagina": 10,
       "paragrafo": 2,
-      "texto": "Como não havia nenhum por ali, meu tio me levou a uma TORRE muito alta, com a escada do lado de fora.",
+      "texto": "Como não havia nenhum por ali, meu tio me levou a uma torre muito alta, com a escada do lado de fora.",
       "fala": "Como não havia nenhum por ali, meu tio me levou a uma torre muito alta, com a escada do lado de fora.",
       "hash": "96584dd055"
     },
@@ -3259,7 +3259,7 @@
       "id": "p10-s27",
       "pagina": 10,
       "paragrafo": 3,
-      "texto": "Lá no alto, o SINO tocou: blém, blém, blém!",
+      "texto": "Lá no alto, o sino tocou: blém, blém, blém!",
       "fala": "Lá no alto, o sino tocou: blém, blém, blém!",
       "hash": "6fbada2949"
     },
@@ -3444,7 +3444,7 @@
       "id": "p11-s5",
       "pagina": 11,
       "paragrafo": 0,
-      "texto": "Meu tio explicou a viagem para ele, sacudindo os braços: o vulcão, a escuridão, os perigos!",
+      "texto": "Meu tio explicou a viagem para ele, sacudindo os braços: o VULCÃO, a escuridão, os perigos!",
       "fala": "Meu tio explicou a viagem para ele, sacudindo os braços: o vulcão, a escuridão, os perigos!",
       "hash": "51b899ed38"
     },
@@ -3492,7 +3492,7 @@
       "id": "p11-s11",
       "pagina": 11,
       "paragrafo": 1,
-      "texto": "Olhou para as nossas BOTAS, para ver se eram boas de andar.",
+      "texto": "Olhou para as nossas botas, para ver se eram boas de andar.",
       "fala": "Olhou para as nossas botas, para ver se eram boas de andar.",
       "hash": "5d2713eb2a"
     },
@@ -3580,7 +3580,7 @@
       "id": "p11-s22",
       "pagina": 11,
       "paragrafo": 2,
-      "texto": "Nem cabiam todos em volta da MESA.",
+      "texto": "Nem cabiam todos em volta da mesa.",
       "fala": "Nem cabiam todos em volta da mesa.",
       "hash": "168227b0ee"
     },
@@ -3700,7 +3700,7 @@
       "id": "p11-s37",
       "pagina": 11,
       "paragrafo": 3,
-      "texto": "— Então foi por isso que Saknussemm escreveu em código: para ninguém descobrir!",
+      "texto": "— Então foi por isso que Saknussemm escreveu em CÓDIGO: para ninguém descobrir!",
       "fala": "Então foi por isso que Saknussemm escreveu em código: para ninguém descobrir!",
       "hash": "94216420d0"
     },
@@ -3748,7 +3748,7 @@
       "id": "p11-s43",
       "pagina": 11,
       "paragrafo": 4,
-      "texto": "Lá, no começo do verão, a NOITE não fica escura.",
+      "texto": "Lá, no começo do verão, a noite não fica escura.",
       "fala": "Lá, no começo do verão, a noite não fica escura.",
       "hash": "5bd241bdc7"
     },
@@ -3821,7 +3821,7 @@
       "id": "p12-s1",
       "pagina": 12,
       "paragrafo": 0,
-      "texto": "Eu achava que todo vulcão era uma montanha de fogo.",
+      "texto": "Eu achava que todo VULCÃO era uma montanha de fogo.",
       "fala": "Eu achava que todo vulcão era uma montanha de fogo.",
       "hash": "d042623632"
     },
@@ -3829,7 +3829,7 @@
       "id": "p12-s2",
       "pagina": 12,
       "paragrafo": 0,
-      "texto": "Por isso levei um susto quando vi o Sneffels: ele estava coberto de NEVE!",
+      "texto": "Por isso levei um susto quando vi o Sneffels: ele estava coberto de neve!",
       "fala": "Por isso levei um susto quando vi o Sneffels: ele estava coberto de neve!",
       "hash": "f896258cb4"
     },
@@ -3909,7 +3909,7 @@
       "id": "p12-s12",
       "pagina": 12,
       "paragrafo": 1,
-      "texto": "De repente, bem perto da minha bota, saiu uma FUMAÇA do chão: fssss!",
+      "texto": "De repente, bem perto da minha bota, saiu uma fumaça do chão: fssss!",
       "fala": "De repente, bem perto da minha bota, saiu uma fumaça do chão: fssss!",
       "hash": "a4f1391ee7"
     },
@@ -4061,7 +4061,7 @@
       "id": "p12-s31",
       "pagina": 12,
       "paragrafo": 3,
-      "texto": "Quando a subida acabou, Hans prendeu nós três com uma CORDA, e descemos à cratera.",
+      "texto": "Quando a subida acabou, Hans prendeu nós três com uma corda, e descemos à CRATERA.",
       "fala": "Quando a subida acabou, Hans prendeu nós três com uma corda, e descemos à cratera.",
       "hash": "fcaada144f"
     },
@@ -4214,7 +4214,7 @@
       "id": "p13-s2",
       "pagina": 13,
       "paragrafo": 0,
-      "texto": "Só a sombra do bico podia mostrar qual era o certo, e naquele dia não havia sombra nenhuma, porque as nuvens tinham tapado o sol.",
+      "texto": "Só a SOMBRA do bico podia mostrar qual era o certo, e naquele dia não havia sombra nenhuma, porque as nuvens tinham tapado o sol.",
       "fala": "Só a sombra do bico podia mostrar qual era o certo, e naquele dia não havia sombra nenhuma, porque as nuvens tinham tapado o sol.",
       "hash": "7156ca1a61"
     },
@@ -4310,7 +4310,7 @@
       "id": "p13-s14",
       "pagina": 13,
       "paragrafo": 1,
-      "texto": "Encostei a mão numa PEDRA enorme, para descansar um pouco da minha vitória.",
+      "texto": "Encostei a mão numa pedra enorme, para descansar um pouco da minha vitória.",
       "fala": "Encostei a mão numa pedra enorme, para descansar um pouco da minha vitória.",
       "hash": "0787ee24c0"
     },
@@ -4406,7 +4406,7 @@
       "id": "p13-s26",
       "pagina": 13,
       "paragrafo": 3,
-      "texto": "Junto do nome havia um DESENHO riscado na pedra.",
+      "texto": "Junto do nome havia um desenho riscado na pedra.",
       "fala": "Junto do nome havia um desenho riscado na pedra.",
       "hash": "ee15b48a4a"
     },
@@ -4470,7 +4470,7 @@
       "id": "p13-s34",
       "pagina": 13,
       "paragrafo": 4,
-      "texto": "Saknussemm teve de subir a montanha, descer à cratera e pôr a mão bem naquele lugar, onde agora estava a minha.",
+      "texto": "Saknussemm teve de subir a montanha, descer à CRATERA e pôr a mão bem naquele lugar, onde agora estava a minha.",
       "fala": "Saknussemm teve de subir a montanha, descer à cratera e pôr a mão bem naquele lugar, onde agora estava a minha.",
       "hash": "0d55cec9d7"
     },
@@ -4510,7 +4510,7 @@
       "id": "p13-s39",
       "pagina": 13,
       "paragrafo": 5,
-      "texto": "— Isso a gente ainda não sabe — falei, com o CADERNO aberto na outra mão.",
+      "texto": "— Isso a gente ainda não sabe — falei, com o caderno aberto na outra mão.",
       "fala": "Isso a gente ainda não sabe, falei, com o caderno aberto na outra mão.",
       "hash": "8e1e4aff44"
     },
@@ -4622,7 +4622,7 @@
       "id": "p13-s53",
       "pagina": 13,
       "paragrafo": 7,
-      "texto": "De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um ABRIGO.",
+      "texto": "De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um abrigo.",
       "fala": "De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um abrigo.",
       "hash": "675e6ad902"
     },
@@ -4695,7 +4695,7 @@
       "id": "p14-s2",
       "pagina": 14,
       "paragrafo": 0,
-      "texto": "A sombra dela não para quieta.",
+      "texto": "A SOMBRA dela não para quieta.",
       "fala": "A sombra dela não para quieta.",
       "hash": "74a793c073"
     },
@@ -4784,7 +4784,7 @@
       "id": "p15-s2",
       "pagina": 15,
       "paragrafo": 0,
-      "texto": "Em volta dela estavam as marcas que fizemos na ponta de cada sombra, levando a lanterna de um lado para o outro.",
+      "texto": "Em volta dela estavam as marcas que fizemos na ponta de cada SOMBRA, levando a lanterna de um lado para o outro.",
       "fala": "Em volta dela estavam as marcas que fizemos na ponta de cada sombra, levando a lanterna de um lado para o outro.",
       "hash": "eaf8ca77b3"
     },
@@ -4872,7 +4872,7 @@
       "id": "p15-s13",
       "pagina": 15,
       "paragrafo": 2,
-      "texto": "As NUVENS ficaram em cima da cratera um dia, dois dias, três dias.",
+      "texto": "As nuvens ficaram em cima da CRATERA um dia, dois dias, três dias.",
       "fala": "As nuvens ficaram em cima da cratera um dia, dois dias, três dias.",
       "hash": "78bd70fa01"
     },
@@ -4984,7 +4984,7 @@
       "id": "p15-s27",
       "pagina": 15,
       "paragrafo": 4,
-      "texto": "No quarto dia, o SOL apareceu.",
+      "texto": "No quarto dia, o sol apareceu.",
       "fala": "No quarto dia, o sol apareceu.",
       "hash": "0e1a3064df"
     },
@@ -5088,7 +5088,7 @@
       "id": "p15-s40",
       "pagina": 15,
       "paragrafo": 5,
-      "texto": "Foi ficando mais curta, mais curta e, ao meio-dia em ponto, a ponta dela encostou na beirada do POÇO do meio.",
+      "texto": "Foi ficando mais curta, mais curta e, ao meio-dia em ponto, a ponta dela encostou na beirada do poço do meio.",
       "fala": "Foi ficando mais curta, mais curta e, ao meio-dia em ponto, a ponta dela encostou na beirada do poço do meio.",
       "hash": "47720f5e3d"
     },
@@ -5177,7 +5177,7 @@
       "id": "p16-s3",
       "pagina": 16,
       "paragrafo": 0,
-      "texto": "Ele amarrou nós três na mesma CORDA, experimentou cada nó e só então deixou a gente chegar perto.",
+      "texto": "Ele amarrou nós três na mesma corda, experimentou cada nó e só então deixou a gente chegar perto.",
       "fala": "Ele amarrou nós três na mesma corda, experimentou cada nó e só então deixou a gente chegar perto.",
       "hash": "32d05640f8"
     },
@@ -5233,7 +5233,7 @@
       "id": "p16-s10",
       "pagina": 16,
       "paragrafo": 0,
-      "texto": "Quando a lava esfriou ali, muito tempo atrás, deixou uns degraus de pedra, alguns largos, outros tortos.",
+      "texto": "Quando a LAVA esfriou ali, muito tempo atrás, deixou uns degraus de pedra, alguns largos, outros tortos.",
       "fala": "Quando a lava esfriou ali, muito tempo atrás, deixou uns degraus de pedra, alguns largos, outros tortos.",
       "hash": "36ab1dfd7d"
     },
@@ -5281,7 +5281,7 @@
       "id": "p16-s16",
       "pagina": 16,
       "paragrafo": 1,
-      "texto": "De tempos em tempos, a gente parava para descansar, e eu contava as paradas, do mesmo jeito que tinha contado os DEGRAUS da torre.",
+      "texto": "De tempos em tempos, a gente parava para descansar, e eu contava as paradas, do mesmo jeito que tinha contado os degraus da torre.",
       "fala": "De tempos em tempos, a gente parava para descansar, e eu contava as paradas, do mesmo jeito que tinha contado os degraus da torre.",
       "hash": "0efb4996ff"
     },
@@ -5361,7 +5361,7 @@
       "id": "p16-s26",
       "pagina": 16,
       "paragrafo": 2,
-      "texto": "Mais para baixo ainda, virou uma MOEDA.",
+      "texto": "Mais para baixo ainda, virou uma moeda.",
       "fala": "Mais para baixo ainda, virou uma moeda.",
       "hash": "20b3fd6197"
     },
@@ -5409,7 +5409,7 @@
       "id": "p16-s32",
       "pagina": 16,
       "paragrafo": 3,
-      "texto": "Tirei o termômetro do bolso, para fazer a minha primeira medida.",
+      "texto": "Tirei o TERMÔMETRO do bolso, para fazer a minha primeira medida.",
       "fala": "Tirei o termômetro do bolso, para fazer a minha primeira medida.",
       "hash": "d5f9b25ab7"
     },
@@ -5560,39 +5560,11 @@
   ],
   "palavras": [
     {
-      "slug": "papel",
-      "palavra": "PAPEL",
-      "silabas": "PA • PEL",
-      "fala": "pa... pel... papel!",
-      "hash": "c1fcc05b74"
-    },
-    {
-      "slug": "terra",
-      "palavra": "TERRA",
-      "silabas": "TER • RA",
-      "fala": "ter... ra... terra!",
-      "hash": "0aeb5a3c9c"
-    },
-    {
-      "slug": "pijama",
-      "palavra": "PIJAMA",
-      "silabas": "PI • JA • MA",
-      "fala": "pi... ja... ma... pijama!",
-      "hash": "a0d273a531"
-    },
-    {
-      "slug": "pedras",
-      "palavra": "PEDRAS",
-      "silabas": "PE • DRAS",
-      "fala": "pe... dras... pedras!",
-      "hash": "c37c13c427"
-    },
-    {
-      "slug": "calca",
-      "palavra": "CALÇA",
-      "silabas": "CAL • ÇA",
-      "fala": "cal... ça... calça!",
-      "hash": "afd20b7a6c"
+      "slug": "geologo",
+      "palavra": "GEÓLOGO",
+      "silabas": "GE • Ó • LO • GO",
+      "fala": "ge... ó... lo... go... geólogo!",
+      "hash": "bb921f2078"
     },
     {
       "slug": "lupa",
@@ -5602,39 +5574,11 @@
       "hash": "acacfa50b0"
     },
     {
-      "slug": "areia",
-      "palavra": "AREIA",
-      "silabas": "A • REI • A",
-      "fala": "a... rei... a... areia!",
-      "hash": "e2f9b000df"
-    },
-    {
-      "slug": "folha",
-      "palavra": "FOLHA",
-      "silabas": "FO • LHA",
-      "fala": "fo... lha... folha!",
-      "hash": "4422dce449"
-    },
-    {
-      "slug": "janela",
-      "palavra": "JANELA",
-      "silabas": "JA • NE • LA",
-      "fala": "ja... ne... la... janela!",
-      "hash": "bbe7f34242"
-    },
-    {
-      "slug": "espelho",
-      "palavra": "ESPELHO",
-      "silabas": "ES • PE • LHO",
-      "fala": "es... pe... lho... espelho!",
-      "hash": "44625caf88"
-    },
-    {
-      "slug": "chave",
-      "palavra": "CHAVE",
-      "silabas": "CHA • VE",
-      "fala": "cha... ve... chave!",
-      "hash": "8aa296e4c1"
+      "slug": "ima",
+      "palavra": "ÍMÃ",
+      "silabas": "Í • MÃ",
+      "fala": "í... mã... ímã!",
+      "hash": "fd80772e75"
     },
     {
       "slug": "vulcao",
@@ -5644,6 +5588,20 @@
       "hash": "dbfeba54b1"
     },
     {
+      "slug": "codigo",
+      "palavra": "CÓDIGO",
+      "silabas": "CÓ • DI • GO",
+      "fala": "có... di... go... código!",
+      "hash": "c214e4791e"
+    },
+    {
+      "slug": "carvao",
+      "palavra": "CARVÃO",
+      "silabas": "CAR • VÃO",
+      "fala": "car... vão... carvão!",
+      "hash": "249bdf6f6e"
+    },
+    {
       "slug": "sombra",
       "palavra": "SOMBRA",
       "silabas": "SOM • BRA",
@@ -5651,39 +5609,18 @@
       "hash": "6f90246e4b"
     },
     {
-      "slug": "pedra",
-      "palavra": "PEDRA",
-      "silabas": "PE • DRA",
-      "fala": "pe... dra... pedra!",
-      "hash": "33e255fd2c"
+      "slug": "minas",
+      "palavra": "MINAS",
+      "silabas": "MI • NAS",
+      "fala": "mi... nas... minas!",
+      "hash": "b912947aab"
     },
     {
-      "slug": "colher",
-      "palavra": "COLHER",
-      "silabas": "CO • LHER",
-      "fala": "co... lher... colher!",
-      "hash": "2c48e1e03f"
-    },
-    {
-      "slug": "pao",
-      "palavra": "PÃO",
-      "silabas": "PÃO",
-      "fala": "pão... pão!",
-      "hash": "ae3e43ec9a"
-    },
-    {
-      "slug": "maca",
-      "palavra": "MAÇÃ",
-      "silabas": "MA • ÇÃ",
-      "fala": "ma... çã... maçã!",
-      "hash": "381cd99325"
-    },
-    {
-      "slug": "caixa",
-      "palavra": "CAIXA",
-      "silabas": "CAI • XA",
-      "fala": "cai... xa... caixa!",
-      "hash": "343bad5274"
+      "slug": "caverna",
+      "palavra": "CAVERNA",
+      "silabas": "CA • VER • NA",
+      "fala": "ca... ver... na... caverna!",
+      "hash": "2f7a2708af"
     },
     {
       "slug": "termometro",
@@ -5693,13 +5630,6 @@
       "hash": "a86658e17f"
     },
     {
-      "slug": "tinteiro",
-      "palavra": "TINTEIRO",
-      "silabas": "TIN • TEI • RO",
-      "fala": "tin... tei... ro... tinteiro!",
-      "hash": "1ec95d349e"
-    },
-    {
       "slug": "bussolas",
       "palavra": "BÚSSOLAS",
       "silabas": "BÚS • SO • LAS",
@@ -5707,116 +5637,25 @@
       "hash": "7cb45c1f29"
     },
     {
-      "slug": "torre",
-      "palavra": "TORRE",
-      "silabas": "TOR • RE",
-      "fala": "tor... re... torre!",
-      "hash": "41feac62a2"
+      "slug": "abismo",
+      "palavra": "ABISMO",
+      "silabas": "A • BIS • MO",
+      "fala": "a... bis... mo... abismo!",
+      "hash": "3434dccd0e"
     },
     {
-      "slug": "sino",
-      "palavra": "SINO",
-      "silabas": "SI • NO",
-      "fala": "si... no... sino!",
-      "hash": "e255d14092"
+      "slug": "cratera",
+      "palavra": "CRATERA",
+      "silabas": "CRA • TE • RA",
+      "fala": "cra... te... ra... cratera!",
+      "hash": "8115bfd027"
     },
     {
-      "slug": "botas",
-      "palavra": "BOTAS",
-      "silabas": "BO • TAS",
-      "fala": "bo... tas... botas!",
-      "hash": "0cf26b58a9"
-    },
-    {
-      "slug": "mesa",
-      "palavra": "MESA",
-      "silabas": "ME • SA",
-      "fala": "me... sa... mesa!",
-      "hash": "9c48d7a211"
-    },
-    {
-      "slug": "noite",
-      "palavra": "NOITE",
-      "silabas": "NOI • TE",
-      "fala": "noi... te... noite!",
-      "hash": "dc9ba5cce4"
-    },
-    {
-      "slug": "neve",
-      "palavra": "NEVE",
-      "silabas": "NE • VE",
-      "fala": "ne... ve... neve!",
-      "hash": "97ccd6fedb"
-    },
-    {
-      "slug": "fumaca",
-      "palavra": "FUMAÇA",
-      "silabas": "FU • MA • ÇA",
-      "fala": "fu... ma... ça... fumaça!",
-      "hash": "4b1cc03dcd"
-    },
-    {
-      "slug": "corda",
-      "palavra": "CORDA",
-      "silabas": "COR • DA",
-      "fala": "cor... da... corda!",
-      "hash": "b020f0bafb"
-    },
-    {
-      "slug": "desenho",
-      "palavra": "DESENHO",
-      "silabas": "DE • SE • NHO",
-      "fala": "de... se... nho... desenho!",
-      "hash": "e546589b93"
-    },
-    {
-      "slug": "caderno",
-      "palavra": "CADERNO",
-      "silabas": "CA • DER • NO",
-      "fala": "ca... der... no... caderno!",
-      "hash": "471cd4ecc7"
-    },
-    {
-      "slug": "abrigo",
-      "palavra": "ABRIGO",
-      "silabas": "A • BRI • GO",
-      "fala": "a... bri... go... abrigo!",
-      "hash": "1c308d4b96"
-    },
-    {
-      "slug": "nuvens",
-      "palavra": "NUVENS",
-      "silabas": "NU • VENS",
-      "fala": "nu... vens... nuvens!",
-      "hash": "fed26024fe"
-    },
-    {
-      "slug": "sol",
-      "palavra": "SOL",
-      "silabas": "SOL",
-      "fala": "sol... sol!",
-      "hash": "5caf62891b"
-    },
-    {
-      "slug": "poco",
-      "palavra": "POÇO",
-      "silabas": "PO • ÇO",
-      "fala": "po... ço... poço!",
-      "hash": "244d70df05"
-    },
-    {
-      "slug": "degraus",
-      "palavra": "DEGRAUS",
-      "silabas": "DE • GRAUS",
-      "fala": "de... graus... degraus!",
-      "hash": "48ed3e4a0b"
-    },
-    {
-      "slug": "moeda",
-      "palavra": "MOEDA",
-      "silabas": "MO • E • DA",
-      "fala": "mo... e... da... moeda!",
-      "hash": "b19701288f"
+      "slug": "lava",
+      "palavra": "LAVA",
+      "silabas": "LA • VA",
+      "fala": "la... va... lava!",
+      "hash": "8a14a4c5d5"
     }
   ],
   "audioFalas": "viagem-ao-centro-da-terra/audio/falas/<id>.mp3",

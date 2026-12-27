@@ -52,8 +52,9 @@ for (const idioma of idiomas) {
             const hash = createHash('sha1').update(frases.map(f => f.hash).join() + JSON.stringify(frases.map(f => roteiro[f.id] || null)) + JSON.stringify(falantes.map(q => [q, elenco[q]]))).digest('hex').slice(0, 10);
             return !(registro[`p${n}`]?.hash === hash && existsSync(join(pasta, `p${n}.mp3`)));
         });
+        const temEnc = existsSync(join(RAIZ, livro, 'enciclopedia.js'));
         const indice = lerJson(join(RAIZ, livro, 'audio', `palavras${sufixo}`, 'indice.json'), { frases: {} }).frases;
-        const faltam = (fonte.palavras || []).filter(w => !(indice[w.slug] === w.hash && existsSync(join(RAIZ, livro, 'audio', `palavras${sufixo}`, `${w.slug}.mp3`)))).map(w => w.slug);
+        const faltam = temEnc ? [] : (fonte.palavras || []).filter(w => !(indice[w.slug] === w.hash && existsSync(join(RAIZ, livro, 'audio', `palavras${sufixo}`, `${w.slug}.mp3`)))).map(w => w.slug);
         const voz = vozesLigadas[`narracao${sufixo}`] || {};
         const n = Number(parte);
         const ligada = (voz.partes || []).includes(n) ? 'ligada' : (voz.previa || []).includes(n) ? 'prévia' : 'fora';

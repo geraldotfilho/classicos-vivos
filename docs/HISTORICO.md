@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: Mini Enciclopédia ilustrada nas Partes 1, 2 e 3
+- Pedido do humano: como a obra tem enfoque científico (e não de alfabetização), substituir o cartão de sílabas por uma **Mini Enciclopédia** simplificada para crianças ao tocar nas palavras destacadas, com curadoria de termos científicos, geográficos e técnicos e fotografias reais de bancos públicos.
+- **Motor único** (`assets/js/livro.js`, `assets/css/livro.css`): quando o livro carrega `window.ENCICLOPEDIA`, tocar numa palavra destacada abre o modal da Mini Enciclopédia (título, fotografia real em WebP com crédito, explicação simples para 5–8 anos, curiosidade/exemplo concreto e botão 🔊 "Ouvir explicação" pela voz do aparelho). *Dom Quixote* e *Robin Hood* seguem intactos com o cartão de sílabas. Etiqueta do topo adaptada nos 4 idiomas.
+- **Curadoria e verbetes** (`viagem-ao-centro-da-terra/enciclopedia.js`, compartilhado pelas 3 partes): 33 verbetes científicos/geográficos/técnicos (com aliases) e 33 fotografias reais em domínio público / Creative Commons baixadas do Wikimedia Commons e convertidas em WebP (`viagem-ao-centro-da-terra/imagens/enciclopedia/`, 100% offline, incluídas no `sw.js` e `offline-manager.js` via `tools/build-sw.mjs`).
+- **Destaques atualizados**: Partes 1 (14 termos), 2 (15 termos) e 3 em rascunho (26 termos), preservando 100% dos hashes da narração já gravada nas Partes 1 e 2 (`conferir-narracao.mjs` verde).
+- Conferido: existência de verbete e foto para 100% dos termos destacados nas 3 partes, `conferir-narracao.mjs` (17/17 e 12/12 sem rajadas), `npm run build` e `npm run conferir` (0 erros). **Não conferido**: visualização e leitura em voz alta do modal no tablet de verdade. Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR e publicação das Partes 1 e 2 na estante principal
 - Autorizado e aprovado pelo humano (API autorizada mesmo com o teto de dezembro estourado).
 - **Narração gravada (PT-BR)**: todas as 17 páginas da Parte 1, todas as 12 páginas da Parte 2, a amostra (`amostra.mp3`) e todas as 59 palavras-chave (`palavras/`), usando `gemini-3.8-flash-tts` em Flex.

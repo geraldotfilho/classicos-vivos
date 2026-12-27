@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-c5ea2f63a33e';
+const CACHE = 'classicos-vivos-7debcfd8bde7';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -29,11 +29,11 @@ const FILES = [
     ],
     [
         "./assets/css/livro.css",
-        "76163ea9"
+        "8a32ae24"
     ],
     [
         "./assets/css/tailwind.css",
-        "758b5528"
+        "49f93c88"
     ],
     [
         "./assets/fonts/fredoka-latin-400-normal.woff2",
@@ -109,11 +109,11 @@ const FILES = [
     ],
     [
         "./assets/js/livro.js",
-        "b152c42b"
+        "ea9ad813"
     ],
     [
         "./assets/js/offline-manager.js",
-        "9af87e27"
+        "c47d6854"
     ],
     [
         "./assets/js/texto.js",
@@ -2320,6 +2320,142 @@ const FILES = [
         "02d82013"
     ],
     [
+        "./viagem-ao-centro-da-terra/enciclopedia.js",
+        "427ff7e8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
+        "bcfef275"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
+        "8e2e5771"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
+        "e790c075"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/carvao.webp",
+        "ce10eeae"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/caverna.webp",
+        "fcc3b5f2"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/codigo.webp",
+        "72cd8bca"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/cogumelo.webp",
+        "e3b66ee8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/concha.webp",
+        "953686af"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/cratera.webp",
+        "0cf0f4a3"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/ferrugem.webp",
+        "979ac688"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/fossil.webp",
+        "c06a6503"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/geiser.webp",
+        "25d762ec"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/geologo.webp",
+        "6f16fa6c"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/ictiossauro.webp",
+        "4a15920a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/ima.webp",
+        "15b22bee"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/inge-lehmann.webp",
+        "c7bf5f18"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/islandia.webp",
+        "ef499409"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/lava.webp",
+        "dde3627f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/lupa.webp",
+        "f8cab80e"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/mastodonte.webp",
+        "98248b96"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/mina.webp",
+        "efebc321"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/oceano.webp",
+        "a39b7523"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/plesiossauro.webp",
+        "372db75b"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/polo-norte.webp",
+        "e8043f10"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/quilometro.webp",
+        "ee3cfbb5"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/raio.webp",
+        "c8c22bd6"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/sneffels.webp",
+        "bfe8dd13"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/sombra.webp",
+        "b20f42c1"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/stromboli.webp",
+        "8a836ddc"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/termometro.webp",
+        "ead769fa"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/terremoto.webp",
+        "70439ac1"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/trovao.webp",
+        "f527a4eb"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/enciclopedia/vulcao.webp",
+        "d99743c1"
+    ],
+    [
         "./viagem-ao-centro-da-terra/imagens/parte-1/camadas/p16-braco.webp",
         "86be91e4"
     ],
@@ -2817,15 +2953,15 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "87a681ad"
+        "0607e29f"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
-        "c5482399"
+        "542e57bb"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "8a0a7b47"
+        "64118e6f"
     ]
 ];
 
