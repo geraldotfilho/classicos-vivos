@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '66684c1f0a97';
+    const VERSAO_ATUAL = 'c4bf9e0ee0d9';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -1236,7 +1236,9 @@
                         // Verifica se o Service Worker já cacheou a página
                         const alvo = key.startsWith('rh-')
                             ? './robin-hood/parte-' + key.slice(3) + '.html'
-                            : './dom-quixote/parte-' + key + '.html';
+                            : key.startsWith('vg-')
+                                ? './viagem-ao-centro-da-terra/parte-' + key.slice(3) + '.html'
+                                : './dom-quixote/parte-' + key + '.html';
                         const hit = await caches.match(alvo, { ignoreSearch: true });
                         if (hit) {
                             localStorage.setItem(PREFIXO_STORAGE + key, JSON.stringify({
@@ -1319,6 +1321,17 @@
             return this.baixarVolume(parte, onProgresso);
         },
 
+        async atualizarVolumesDesatualizados() {
+            if (navigator.onLine === false || !('caches' in window)) return;
+            for (const key of Object.keys(ARQUIVOS_PARTE)) {
+                const info = this.obterInfo(key);
+                if (!info || info.versao === VERSAO_ATUAL || estadoDownload[key]?.baixando) continue;
+                try {
+                    await this.baixarVolume(key);
+                } catch (e) {}
+            }
+        },
+
         adicionarListener(callback) {
             if (typeof callback === 'function') listeners.add(callback);
         },
@@ -1330,10 +1343,16 @@
 
     window.CV_OFFLINE = OfflineManager;
 
-    // Inicializa verificação ao carregar a página
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', () => OfflineManager.verificarCachesExistentes());
-    } else {
-        OfflineManager.verificarCachesExistentes();
+    // Inicializa verificação e atualiza volumes já baixados em segundo plano quando online
+    function iniciarOffline() {
+        OfflineManager.verificarCachesExistentes().then(() => {
+            OfflineManager.atualizarVolumesDesatualizados();
+        });
     }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', iniciarOffline);
+    } else {
+        iniciarOffline();
+    }
+    window.addEventListener('online', () => OfflineManager.atualizarVolumesDesatualizados());
 })();

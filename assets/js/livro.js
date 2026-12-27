@@ -5298,8 +5298,35 @@ function monitorarAtualizacoesSW(reg) {
         document.body.appendChild(toast);
     }
 
-    if (reg.waiting && navigator.serviceWorker.controller) {
+    const abertoEm = Date.now();
+    let atualizacaoPendente = false;
+    let recarregando = false;
+
+    function recarregarSeguro() {
+        if (recarregando) return;
+        try {
+            const ultimo = Number(sessionStorage.getItem('cv-sw-reload') || 0);
+            if (Date.now() - ultimo < 10000) { exibirAviso(); return; }
+            sessionStorage.setItem('cv-sw-reload', String(Date.now()));
+        } catch {}
+        recarregando = true;
+        window.location.reload();
+    }
+
+    function lidarComNovaVersao() {
+        const modalAberto = !!document.querySelector('.phonics-backdrop.is-open');
+        // Se acabou de abrir o livro ou está na capa sem leitura em andamento, aplica na hora sem incomodar
+        if (!isReadingPage && !modalAberto && (currentPage === 0 || Date.now() - abertoEm < 8000)) {
+            recarregarSeguro();
+            return;
+        }
+        // No meio da leitura, não interrompe a criança: mostra o aviso e aplica ao voltar do segundo plano
+        atualizacaoPendente = true;
         exibirAviso();
+    }
+
+    if (reg.waiting && navigator.serviceWorker.controller) {
+        reg.waiting.postMessage({ type: 'SKIP_WAITING' });
     }
 
     reg.addEventListener('updatefound', () => {
@@ -5307,21 +5334,31 @@ function monitorarAtualizacoesSW(reg) {
         if (!novo) return;
         novo.addEventListener('statechange', () => {
             if (novo.state === 'installed' && navigator.serviceWorker.controller) {
-                exibirAviso();
+                novo.postMessage({ type: 'SKIP_WAITING' });
             }
         });
     });
 
-    // O navegador só procura versão nova ao abrir uma página; o tablet volta do segundo plano sem abrir
-    // nenhuma. Procura de novo ao voltar à tela (no máximo a cada 5 min).
-    let ultimaBusca = Date.now();
-    document.addEventListener('visibilitychange', () => {
-        if (document.visibilityState !== 'visible' || Date.now() - ultimaBusca < 5 * 60 * 1000) return;
+    // Procura versão nova ao abrir, ao voltar do segundo plano (a cada 30 s) e ao reconectar à internet
+    let ultimaBusca = 0;
+    function checarAtualizacao(forcar = false) {
+        if (navigator.onLine === false) return;
+        if (!forcar && Date.now() - ultimaBusca < 30 * 1000) return;
         ultimaBusca = Date.now();
         reg.update().catch(() => {});
+    }
+    checarAtualizacao(true);
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState !== 'visible') return;
+        if (atualizacaoPendente && !isReadingPage) { recarregarSeguro(); return; }
+        checarAtualizacao();
     });
+    window.addEventListener('online', () => checarAtualizacao(true));
+
     const tinhaControle = !!navigator.serviceWorker.controller;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (tinhaControle) exibirAviso(); });
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (tinhaControle) lidarComNovaVersao();
+    });
 }
 
 function iniciarLivro() {
@@ -5400,7 +5437,7 @@ function iniciarLivro() {
 
     // Leitura offline: registra o service worker quando servido por http(s) (ex.: GitHub Pages)
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-        navigator.serviceWorker.register(LIVRO.serviceWorker || '../sw.js').then(reg => monitorarAtualizacoesSW(reg)).catch(() => {});
+        navigator.serviceWorker.register(LIVRO.serviceWorker || '../sw.js', { updateViaCache: 'none' }).then(reg => monitorarAtualizacoesSW(reg)).catch(() => {});
     }
 }
 
