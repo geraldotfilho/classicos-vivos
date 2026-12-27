@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Mini Enciclopédia: o verbete RAIO não entrega mais o mistério da bússola
+- Aprovado pelo humano, texto e áudio. O exemplo dizia que uma descarga elétrica transforma ferro em ímã, e o verbete se abre no capítulo da tempestade da Parte 3: era a resposta que Axel só descobre no 33. Agora conta que o raio é umas cinco vezes mais quente do que a superfície do Sol e que, quando troveja, o melhor lugar é dentro de casa.
+- Regravado só esse verbete, com a voz da Grauben. Aviso para a próxima vez: `tools/gravar-enciclopedia.mjs` precisa do `imageio-ffmpeg` (`pip install imageio-ffmpeg`); sem ele, o pedido é pago e o áudio se perde. Aconteceu uma vez aqui.
+- Conferido: transcrição no Whisper local, nenhuma rajada, `npm run conferir`. **Não conferido**: a voz por ouvido humano. Gasto na API: US$ 0,006 (dois pedidos).
+
 ## 2026-12-27 — PWA: atualização automática sempre que online (estante, livros e volumes offline)
 - Pedido do humano: baixar e aplicar automaticamente a versão mais nova sempre que o tablet estiver online, sem depender de clicar em 🔄 "Buscar a versão mais nova".
 - **Service Worker sem atraso de cache HTTP**: `register('./sw.js', { updateViaCache: 'none' })` em `assets/js/i18n-site.js` e `assets/js/livro.js` (elimina a espera de até 10 min do cache HTTP do GitHub Pages), com checagem imediata ao abrir, ao reconectar (`online`) e ao voltar do segundo plano (intervalo reduzido de 5 min para 30 s).
