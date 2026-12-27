@@ -52,7 +52,7 @@ for i in (1, 2, 3):
     col, lin = mag.mean(0) > .5, mag.mean(1) > .8; W = c.shape[1]; faixa = [x for x in range(W) if col[x]]; meio = [x for x in faixa if W * .35 < x < W * .65]; ys = [y for y in range(c.shape[0]) if not lin[y]]; print(f'folhas-{i}: faixa', meio[0], meio[-1])
     esq = [x for x in range(meio[0]) if not col[x]]; dir_ = [x for x in range(meio[-1], W) if not col[x]]
     for k, (a, b) in enumerate(((esq[0], esq[-1]), (dir_[0], dir_[-1]))):
-        a, b, y0, y1 = a + 5, b - 5, ys[0] + 5, ys[-1] - 5; l = min(b - a, y1 - y0); x = a if b - a <= l else a + (b - a - l) // 3; salvar(Image.open(nova(f'folhas-{i}')).convert('RGB').crop((x, y0 + (y1 - y0 - l) // 2, x + l, y0 + (y1 - y0 - l) // 2 + l)), f'pag-{2 * i - 2 + k}', 640, 86)
+        a, b, y0, y1 = a + 5, b - 5, ys[0] + 5, ys[-1] - 5; l = min(b - a, y1 - y0); x = a if b - a <= l else a + (b - a - l) // 3; y = y0 + round((y1 - y0 - l) * (1 if i == 1 and k == 0 else 0 if i == 2 and k == 0 else .5)); salvar(Image.open(nova(f'folhas-{i}')).convert('RGB').crop((x, y, x + l, y + l)), f'pag-{2 * i - 2 + k}', 640, 86)
 gr = [n for n in ('grauben-fala', 'grauben-alegre') if quer(n)]
 for n in gr:   # a caixa inteira do pedido, para as duas poses ficarem com os pés no mesmo lugar
     q = recorte(n); ys, xs = np.where(q[..., 3] > 127); pe, alt = ys.max(), ys.max() - ys.min(); cx = int(np.median(xs[ys > pe - alt * .12])); w = max(cx - xs.min(), xs.max() - cx) + 10; salvar(np.pad(q, ((0, 0), (w, w), (0, 0)))[ys.min():pe + 1, cx:cx + 2 * w], n, 832)

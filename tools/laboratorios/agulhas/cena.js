@@ -51,9 +51,10 @@ export function pagina(c, k, x, y, l, { a = null, alfa = 1, dia = null, acesa = 
     c.save(); redondo(c, -m + b, -m + b, l - 2 * b, l - 2 * b, l * 0.035); c.clip(); const i = IMG[neutra ? 'mapa' : 'pag-' + k];
     if (i && neutra) c.drawImage(i, i.naturalWidth * 0.06, i.naturalHeight * 0.32, i.naturalHeight * 0.36, i.naturalHeight * 0.36, -m, -m, l, l); else if (i) c.drawImage(i, -m, -m, l, l); c.restore();
     if (neutra) { c.save(); c.translate(-l * 0.17, l * 0.02); esteira(c, l); jangada(c, 0, 0, l * 0.24); c.restore(); }
-    if (interroga) { c.fillStyle = 'rgba(47,95,168,0.92)'; c.font = `700 ${l * 0.62}px Fredoka, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('?', -l * 0.2, l * 0.02); }
+    if (interroga) { c.fillStyle = 'rgba(47,95,168,0.88)'; c.font = `700 ${l * 0.62}px Fredoka, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('?', -l * 0.2, -l * 0.1); }
     if (bola) bolaDeLuz(c, neutra ? l * 0.3 : l * 0.22, neutra ? -l * 0.32 : -l * 0.06, l * (neutra ? 0.09 : 0.12), t);
     if (a !== null) { const [cx, cy, r] = CIRCULO; c.fillStyle = 'rgba(30,15,6,0.25)'; c.beginPath(); c.arc(cx * l + l * 0.008, cy * l + l * 0.014, r * l, 0, 7); c.fill(); c.fillStyle = '#fffaf0'; c.beginPath(); c.arc(cx * l, cy * l, r * l, 0, 7); c.fill(); c.lineWidth = l * 0.012; c.strokeStyle = '#c98f3a'; c.stroke(); agulha(c, cx * l, cy * l, l * r * 1.75, a); }
+    if (dia !== null) { c.fillStyle = 'rgba(255,250,240,0.92)'; redondo(c, -(dia + 1.6) * l * 0.0275, -m + l * 0.045, (dia + 1.6) * l * 0.055, l * 0.06, l * 0.03); c.fill(); }
     if (dia !== null) for (let n = 0; n <= dia; n++) { c.fillStyle = COR.tinta; c.beginPath(); c.arc((n - dia / 2) * l * 0.055, -m + l * 0.075, l * 0.019, 0, 7); c.fill(); }
     c.restore();
 }
@@ -80,7 +81,7 @@ export function mapa(c, Q, mar = false) {
 }
 /* A linha do caminho até o ponto `ate` (0 a pts.length - 1); devolve onde ela está */
 export function trilha(c, Q, pts, ate, { acesa = 0, pe = 99, l = 1 } = {}) {
-    let q = noMapa(Q, pts[0]); const e = Q.w * 0.013 * l; c.lineCap = c.lineJoin = 'round';
+    let q = noMapa(Q, pts[0]); const e = Q.w * 0.016 * l; c.lineCap = c.lineJoin = 'round';
     for (const [cor, larg] of [['rgba(35,20,10,0.4)', e * 1.9], [acesa ? `rgb(255,${200 + 30 * acesa | 0},${120 + 60 * acesa | 0})` : '#fff3cf', e * 1.15]]) for (let k = 0; k < pts.length - 1 && k < ate; k++) { const a = noMapa(Q, pts[k]), b = noMapa(Q, pts[k + 1]), u = Math.min(1, ate - k); q = [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]; c.strokeStyle = cor; c.lineWidth = larg; c.setLineDash(k >= pe ? [0.1, larg * 1.9] : []); c.beginPath(); c.moveTo(...a); c.lineTo(...q); c.stroke(); }
     c.setLineDash([]); return q;
 }

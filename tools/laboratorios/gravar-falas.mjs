@@ -17,10 +17,10 @@ const AQUI = dirname(fileURLToPath(import.meta.url)), RAIZ = join(AQUI, '../..')
 const ELENCO = {
     axel: { voz: 'pt-br-training-6', estilo: 'curious, good-humored young teenager playing with a friend; natural, warm, playful, clear unhurried pace' },
     tio: { voz: 'pt-br-concierge-3', estilo: 'elderly, deep-voiced, playful uncle with a mischievous sense of humor, a rock scientist always in a hurry, almost laughing at his own jokes; warm, never angry; clear pace for young children' },
-    // Hans quase não fala: voz escolhida pelo Claude no catálogo (grave, "tranquila e segura"); o humano ainda vai ouvir
-    hans: { voz: 'pt-br-podcaster-7', estilo: 'big calm Icelandic mountain guide, a man of very few words; low, serene, unhurried, matter-of-fact' },
-    // Grauben só fala no laboratório 9: voz escolhida pelo Claude no catálogo (aguda, "luminosa, leve e jovem"); o humano ainda vai ouvir
-    grauben: { voz: 'pt-br-concierge-4', estilo: 'bright, clever young girl of about twelve, calm and curious, a good friend solving a mystery together; warm, light, a little amused, clear unhurried pace' }
+    // Hans e Grauben: as vozes da narração do livro (audio/narracao/elenco.json). O humano pediu Hans grave e rouco, bem diferente dos outros dois
+    // (2026-12-27); nos laboratórios 3 a 6 ele ainda está na voz antiga (pt-br-podcaster-7)
+    hans: { voz: 'pt-br-podcaster-5', estilo: 'very deep, low bass voice, slightly raspy and gravelly; big, weathered Icelandic mountain guide of very few words; slow, steady, calm, matter-of-fact' },
+    grauben: { voz: 'pt-br-concierge-6', estilo: 'bright, clever, warm young teenage girl talking to her best friend; natural, clear, friendly, unhurried' }
 };
 // Só no pedido, para a voz acertar; a legenda não muda
 const dito = (t) => t.replace(/ATCHIM/g, 'atchim').replace(/^Zzz\.\.\./, 'Hmmm...').replace(/ *Zzz\.\.\.$/, '').replace('Sem abrir! Grauben pediu.', 'Sem abrir! A Gráuben pediu.');

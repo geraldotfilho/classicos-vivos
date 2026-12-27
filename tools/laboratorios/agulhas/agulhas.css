@@ -4,7 +4,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #1a2033; fon
 #tela { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
 #veu { position: fixed; inset: 0; background: #1a2033; opacity: 0; pointer-events: none; transition: opacity 0.38s ease; }
 #veu.sim { opacity: 1; }
-#abrindo { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: #fff3d6; font: 600 26px Fredoka, sans-serif; text-shadow: 0 2px 6px rgba(20, 8, 0, 0.8); text-align: center; background: linear-gradient(rgba(16, 11, 26, 0.35), rgba(16, 11, 26, 0.72)), url(./pintura/quarto-d.webp) center / cover #1b2236; transition: opacity 0.5s; }
+#abrindo { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: #fff3d6; font: 600 26px Fredoka, sans-serif; text-shadow: 0 2px 6px rgba(20, 8, 0, 0.8); text-align: center; background: linear-gradient(rgba(16, 11, 26, 0.35), rgba(16, 11, 26, 0.72)), url(./pintura/tempestade.webp) center / cover #1b2236; transition: opacity 0.5s; }
 #abrindo.pronto { opacity: 0; pointer-events: none; }
 #abrindo p { margin: 0; padding: 0 16px; }
 #quanto { font-size: 20px; font-variant-numeric: tabular-nums; }
@@ -36,7 +36,15 @@ body.alcas .topo { top: 42px; }
 body.alcas #medida { top: 44px; }
 body.alcas #fala { bottom: 50px; }
 #ritmo { text-align: center; font: 600 13px Nunito, sans-serif; color: #fff3d6; text-shadow: 0 1px 3px #000; }
-#aqui, #apagar { position: fixed; z-index: 7; transform: translate(-50%, 0); left: 62%; }
-#apagar { left: 38%; }
-@media (orientation: landscape) { #fim.lado { left: 80%; } }
-@media (orientation: portrait) { #fim.lado { top: 72%; } }
+/* A agulha procura o norte enquanto o jogo chega */
+#procura { position: relative; width: 190px; height: 298px; background: url(./pintura/bussola-grauben.webp) center / contain no-repeat; }
+#procura svg { position: absolute; left: 22px; top: 132px; width: 148px; height: 148px; overflow: visible; animation: norte 3.2s ease-in-out infinite; filter: drop-shadow(3px 5px 2px rgba(40, 20, 5, 0.4)); }
+@keyframes norte { 0%, 100% { transform: rotate(-52deg); } 30% { transform: rotate(38deg); } 55% { transform: rotate(-20deg); } 75% { transform: rotate(12deg); } }
+@media (max-height: 640px) { #procura { zoom: 0.7; } }
+@media (prefers-reduced-motion: reduce) { #procura svg { animation: none; } }
+#fim { width: max-content; }
+#aqui, #apagar { position: fixed; z-index: 7; top: 8px; transform: translate(-50%, 0); left: 63%; }
+#apagar { left: 37%; }
+body.alcas #aqui, body.alcas #apagar { top: 40px; }
+@media (orientation: landscape) { #fim.lado { left: 81%; } }
+@media (orientation: portrait) { #fim.lado { top: 74%; left: 38%; } }
