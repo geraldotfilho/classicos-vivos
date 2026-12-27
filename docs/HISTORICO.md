@@ -33,7 +33,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 ## 2026-12-27 — Viagem ao Centro da Terra: a Parte 3 inteira em rascunho
 - Pedido do humano: a Parte 3, que termina a obra, numa noite autônoma, pela [receita](receitas/VIAGEM-NOITE-AUTONOMA.md), com API paga até US$ 5. Escaleta, equipe, diário e decisões: [caderno](cadernos/viagem-classico-parte-3.md).
 - **O livro**: capa, capítulos 22 a 33, "O que é de verdade?", 53 gravuras em massinha e doze animações (a câmera que sobe pelos cogumelos, as agulhas da bússola, os seis monstros que viram dois, a bola de fogo, a contagem, o caminho que se desdobra no mapa).
-- **Laboratório 9**, "Qual delas mente?", jogável e com voz (47 falas). Os laboratórios 7 e 8 estão em acabamento.
+- **Laboratório 8**, "O fôlego do vulcão" (41 falas), e **laboratório 9**, "Qual delas mente?" (47 falas), jogáveis e com voz. O laboratório 7 está recebendo as vozes.
 
 ## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR e publicação das Partes 1 e 2 na estante principal
 - Autorizado e aprovado pelo humano (API autorizada mesmo com o teto de dezembro estourado).
