@@ -9,7 +9,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-3.html` (rascunho) · Verne: caps. XXX
 | 2 Laboratórios 7, 8 e 9 | 🟡 em produção (§5) | 2026-12-27 | ver §6 |
 | 4 Ilustrações | 🟡 em produção | 2026-12-27 | ver §6 |
 | **5 Leitura do humano 🛑** | depois da noite | — | — |
-| 6 Narração dos capítulos | espera o texto aprovado | — | — |
+| 6 Narração dos capítulos | ✅ gravada em PT-BR (17/17 + minutagem; autorizada antes da leitura) | 2026-12-27 | US$ 0,37 |
 
 **Pedido do humano (2026-12-27)**: a Parte 3 inteira pela [receita da noite autônoma](../receitas/VIAGEM-NOITE-AUTONOMA.md), sem paradas, com subagentes, retomadas agendadas e **API paga até US$ 5**, para as imagens e as vozes dos laboratórios. As páginas de notas das Partes 1 e 2 estavam vazias.
 

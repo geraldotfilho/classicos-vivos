@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-27 — Viagem ao Centro da Terra: narração PT-BR completa da Parte 3 (ainda em rascunho)
+- Autorizado pelo humano para ler e ouvir a Parte 3 com o filho no tablet antes da aprovação final e publicação.
+- **Roteiro e elenco**: criado `viagem-ao-centro-da-terra/audio/narracao/parte-3/roteiro.json` (149 falas de personagens entre Axel, Tio, Hans e Grauben) e atualizados os nomes de pronúncia em `elenco.json`; Parte 3 habilitada em `viagem-ao-centro-da-terra/audio/vozes.js` (`partes: [1, 2, 3]`, `minutagem: [1, 2, 3]`).
+- **Áudio e qualidade**: todas as 17 páginas (`p0.mp3` a `p16.mp3`) gravadas em `gemini-3.8-flash-tts` (Flex), rajada em `p5.mp3` limpa com `audio_gate.py`, reparos pontuais em `p9-s54` e `p16-s29`, e `minutagem.json` gerada com Whisper GPU local (**96% a 100% das palavras ouvidas**; `p16` com 100%).
+- Conferido: `conferir-narracao.mjs --fim` (**46/46 páginas inteiras, 0 cortes no fim, 0 rajadas** nas 3 partes), `npm run build` e `npm run conferir` (0 erros). **Não conferido**: escuta humana no tablet. Gasto na API: **US$ 0,37** (US$ 0,3734 em 59 pedidos Flex, 81.563 tokens, registrados em `docs/narracao/gastos.csv`).
+
 ## 2026-12-27 — PWA: atualização automática sempre que online (estante, livros e volumes offline)
 - Pedido do humano: baixar e aplicar automaticamente a versão mais nova sempre que o tablet estiver online, sem depender de clicar em 🔄 "Buscar a versão mais nova".
 - **Service Worker sem atraso de cache HTTP**: `register('./sw.js', { updateViaCache: 'none' })` em `assets/js/i18n-site.js` e `assets/js/livro.js` (elimina a espera de até 10 min do cache HTTP do GitHub Pages), com checagem imediata ao abrir, ao reconectar (`online`) e ao voltar do segundo plano (intervalo reduzido de 5 min para 30 s).

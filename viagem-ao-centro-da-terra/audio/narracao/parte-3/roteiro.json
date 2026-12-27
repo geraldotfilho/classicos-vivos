@@ -1,0 +1,529 @@
+{
+  "_sobre": "Quem fala cada trecho das frases com fala de personagem (texto no formato do campo `fala`, sem mudar palavras). Axel é a NARRADORA; frases fora daqui são dele. Elenco em viagem-ao-centro-da-terra/audio/narracao/elenco.json.",
+  "p1-s8": [
+    ["TIO", "E então?"]
+  ],
+  "p1-s9": [
+    ["TIO", "E então?"],
+    ["NARRADORA", "perguntava meu tio, pulando de um pé para o outro."]
+  ],
+  "p1-s13": [
+    ["TIO", "Eu vi primeiro!"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p1-s15": [
+    ["TIO", "Quer dizer, Hans viu primeiro."]
+  ],
+  "p1-s16": [
+    ["TIO", "Eu vi em segundo!"],
+    ["NARRADORA", "consertou meu tio, e foi mostrando tudo, como se fosse o dono da casa."]
+  ],
+  "p1-s17": [
+    ["TIO", "Aqui fica a areia."]
+  ],
+  "p1-s18": [
+    ["TIO", "Ali ficam as ondas."]
+  ],
+  "p1-s19": [
+    ["TIO", "E lá em cima, olhe só, as nuvens!"]
+  ],
+  "p1-s26": [
+    ["TIO", "Não sei!"],
+    ["NARRADORA", "gritou ele, e jogou os braços para cima, feliz da vida."]
+  ],
+  "p1-s39": [
+    ["HANS", "Bom,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p1-s46": [
+    ["TIO", "São cogumelos!"],
+    ["NARRADORA", "gritou meu tio."]
+  ],
+  "p1-s53": [
+    ["TIO", "Se o meio da Terra fosse quente, a gente já estava assado!"],
+    ["NARRADORA", "disse meu tio, esfregando as mãos."]
+  ],
+  "p1-s57": [
+    ["TIO", "Obrigado."]
+  ],
+  "p1-s58": [
+    ["TIO", "Obrigado."]
+  ],
+  "p1-s59": [
+    ["TIO", "Muito obrigado, viu?"]
+  ],
+  "p2-s5": [
+    ["TIO", "Já é amanhã!"],
+    ["NARRADORA", "disse."]
+  ],
+  "p2-s6": [
+    ["HANS", "Não,"],
+    ["NARRADORA", "disse Hans."]
+  ],
+  "p2-s42": [
+    ["TIO", "É que lá no fundo é tudo escuro,"],
+    ["NARRADORA", "disse meu tio, encantado."]
+  ],
+  "p2-s43": [
+    ["TIO", "Para que olho, se não há nada para ver?"]
+  ],
+  "p2-s47": [
+    ["TIO", "Eu quero descer!"],
+    ["NARRADORA", "reclamou."]
+  ],
+  "p2-s48": [
+    ["TIO", "Não vim de tão longe para passear de barco num laguinho!"]
+  ],
+  "p2-s61": [
+    ["NARRADORA", "Depois disse uma palavra:"],
+    ["HANS", "Dentes."]
+  ],
+  "p4-s6": [
+    ["TIO", "Dente de segurar peixe,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p4-s7": [
+    ["TIO", "Então ele não gosta de ferro."]
+  ],
+  "p4-s8": [
+    ["TIO", "Mordeu por engano!"]
+  ],
+  "p4-s30": [
+    ["HANS", "Dois,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p4-s44": [
+    ["TIO", "Axel!"]
+  ],
+  "p4-s45": [
+    ["TIO", "É um ic..."]
+  ],
+  "p4-s48": [
+    ["TIO", "Um ic-ti..."]
+  ],
+  "p4-s51": [
+    ["NARRADORA", "Ele fechou os olhos, respirou e foi aos pedacinhos:"],
+    ["TIO", "Ic-ti-os-sau-ro!"]
+  ],
+  "p4-s54": [
+    ["TIO", "Deles só existem os ossos, Axel!"],
+    ["NARRADORA", "gritava meu tio, feliz da vida."]
+  ],
+  "p4-s59": [
+    ["HANS", "Deita!"],
+    ["NARRADORA", "disse Hans."]
+  ],
+  "p5-s6": [
+    ["TIO", "Vamos lá ver!"],
+    ["NARRADORA", "disse meu tio, na mesma hora."]
+  ],
+  "p5-s17": [
+    ["NARRADORA", "Quem respondeu foi Hans:"],
+    ["HANS", "Ilha."]
+  ],
+  "p5-s28": [
+    ["HANS", "Aqui,"],
+    ["NARRADORA", "disse Hans, e riscou uma linha na pedra, bem longe do jato."]
+  ],
+  "p5-s40": [
+    ["TIO", "Estou pensando,"],
+    ["NARRADORA", "respondeu ele, e guardou o dedo no bolso, por segurança."]
+  ],
+  "p5-s42": [
+    ["HANS", "Sábado,"],
+    ["NARRADORA", "disse."]
+  ],
+  "p5-s47": [
+    ["TIO", "Toda ilha precisa de um nome,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p5-s49": [
+    ["TIO", "Ilha do Axel,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p5-s50": [
+    ["TIO", "Quem chegou primeiro foi você."]
+  ],
+  "p5-s63": [
+    ["TIO", "Por que você está me olhando assim?"],
+    ["NARRADORA", "perguntou ele."]
+  ],
+  "p6-s1": [
+    ["TIO", "O seu cabelo também,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p6-s11": [
+    ["HANS", "Segura,"],
+    ["NARRADORA", "disse."]
+  ],
+  "p6-s21": [
+    ["NARRADORA", "Só entendi um pedaço:"],
+    ["TIO", "...BOLO!"]
+  ],
+  "p6-s40": [
+    ["TIO", "Axel, o pé!"],
+    ["NARRADORA", "cochichou meu tio."]
+  ],
+  "p6-s60": [
+    ["TIO", "Virou tudo ímã!"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p7-s1": [
+    ["TIO", "Terra!"],
+    ["NARRADORA", "gritou meu tio."]
+  ],
+  "p7-s3": [
+    ["TIO", "Atravessamos, Axel!"]
+  ],
+  "p7-s4": [
+    ["TIO", "Atravessamos o mar inteiro!"]
+  ],
+  "p7-s8": [
+    ["TIO", "Que bolo?"]
+  ],
+  "p7-s11": [
+    ["TIO", "Eu disse que ia passar LOGO!"]
+  ],
+  "p7-s15": [
+    ["HANS", "Conserta,"],
+    ["NARRADORA", "disse ele, e foi buscar a corda."]
+  ],
+  "p7-s16": [
+    ["TIO", "Para que lado, Axel?"],
+    ["NARRADORA", "perguntou meu tio, que já queria ir andando."]
+  ],
+  "p7-s44": [
+    ["TIO", "Isso são modos?"]
+  ],
+  "p7-s45": [
+    ["TIO", "Eu estava com pressa!"]
+  ],
+  "p7-s46": [
+    ["NARRADORA", "Depois foi até a beirada e brigou com o mar:"],
+    ["TIO", "E o senhor, desse tamanho todo, não tem vergonha?"]
+  ],
+  "p7-s48": [
+    ["TIO", "Está vendo, Axel?"]
+  ],
+  "p7-s49": [
+    ["TIO", "Nem pede desculpa!"]
+  ],
+  "p7-s61": [
+    ["TIO", "O vento varreu,"],
+    ["NARRADORA", "disse meu tio, que naquele dia punha a culpa de tudo no vento."]
+  ],
+  "p7-s62": [
+    ["TIO", "Ou a gente parou um pouco mais para lá."]
+  ],
+  "p7-s74": [
+    ["TIO", "Vamos andar um pouco, até a raiva passar,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p8-s25": [
+    ["TIO", "Muito bem,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p8-s36": [
+    ["TIO", "Mas-to-don-tes,"],
+    ["NARRADORA", "disse meu tio, aos pedacinhos."]
+  ],
+  "p8-s44": [
+    ["TIO", "Mais perto!"]
+  ],
+  "p8-s46": [
+    ["TIO", "Só até aquela árvore!"]
+  ],
+  "p8-s48": [
+    ["TIO", "Um passinho!"]
+  ],
+  "p8-s66": [
+    ["TIO", "Não sei,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p9-s8": [
+    ["TIO", "Isto aqui não enferrujou em um ano, Axel."]
+  ],
+  "p9-s9": [
+    ["TIO", "Nem em cem."]
+  ],
+  "p9-s10": [
+    ["TIO", "Está na areia há séculos!"]
+  ],
+  "p9-s31": [
+    ["TIO", "Calma,"],
+    ["NARRADORA", "disse meu tio, passando a mão nela."]
+  ],
+  "p9-s32": [
+    ["TIO", "Vamos olhar direito."]
+  ],
+  "p9-s33": [
+    ["TIO", "Pode haver uma volta."]
+  ],
+  "p9-s34": [
+    ["TIO", "Ou então a gente bate de leve, no lugar certo, como Hans fez para achar a água..."]
+  ],
+  "p9-s36": [
+    ["TIO", "Uns dois dias."]
+  ],
+  "p9-s45": [
+    ["TIO", "Axel, eu falo assim?"],
+    ["NARRADORA", "perguntou."]
+  ],
+  "p9-s46": [
+    ["HANS", "Fala,"],
+    ["NARRADORA", "disse Hans."]
+  ],
+  "p9-s49": [
+    ["TIO", "Hans, dá para tirar essa pedra daí?"]
+  ],
+  "p9-s52": [
+    ["HANS", "Longe,"],
+    ["NARRADORA", "disse, e apontou para o mar."]
+  ],
+  "p9-s56": [
+    ["NARRADORA", "Meu tio contou no relógio:"],
+    ["TIO", "Cinco, quatro, três..."]
+  ],
+  "p9-s59": [
+    ["TIO", "...dois, um!"]
+  ],
+  "p9-s70": [
+    ["HANS", "Segura!"],
+    ["NARRADORA", "disse Hans."]
+  ],
+  "p10-s6": [
+    ["TIO", "O QUÊ?"]
+  ],
+  "p10-s11": [
+    ["NARRADORA", "Só depois veio a voz do meu tio:"],
+    ["TIO", "E QUEM FOI QUE ENSINOU VOCÊ A TER PRESSA?"]
+  ],
+  "p10-s13": [
+    ["TIO", "ENTÃO ME DESCULPE TAMBÉM!"]
+  ],
+  "p10-s18": [
+    ["HANS", "Luz,"],
+    ["NARRADORA", "disse Hans, e acendeu a lanterna."]
+  ],
+  "p10-s22": [
+    ["TIO", "Axel,"],
+    ["NARRADORA", "disse meu tio,"],
+    ["TIO", "a parede está descendo."]
+  ],
+  "p10-s35": [
+    ["TIO", "Tem mais?"],
+    ["NARRADORA", "perguntou."]
+  ],
+  "p10-s37": [
+    ["TIO", "Que pena!"]
+  ],
+  "p10-s38": [
+    ["TIO", "Logo hoje, que eu me lembrei de comer."]
+  ],
+  "p10-s46": [
+    ["TIO", "Um pouquinho,"],
+    ["NARRADORA", "disse meu tio, torcendo o bigode, que pingava."]
+  ],
+  "p10-s49": [
+    ["TIO", "Estou pensando,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p10-s60": [
+    ["TIO", "Que sorte, Axel!"]
+  ],
+  "p10-s61": [
+    ["TIO", "É um vulcão!"]
+  ],
+  "p10-s62": [
+    ["TIO", "E este está acordado!"]
+  ],
+  "p10-s64": [
+    ["TIO", "Vulcão é por onde a Terra põe as coisas para fora,"],
+    ["NARRADORA", "disse ele, e apontou para mim, para Hans e para ele mesmo."]
+  ],
+  "p10-s65": [
+    ["TIO", "E nós estamos dentro!"]
+  ],
+  "p10-s76": [
+    ["TIO", "É o fogo!"],
+    ["NARRADORA", "apostou meu tio, com o relógio na mão."]
+  ],
+  "p10-s77": [
+    ["TIO", "E já vem outro."]
+  ],
+  "p10-s78": [
+    ["TIO", "Agora!"]
+  ],
+  "p10-s81": [
+    ["TIO", "Agora!"]
+  ],
+  "p10-s85": [
+    ["TIO", "Eu não disse?"],
+    ["NARRADORA", "falou meu tio, debaixo de Hans."]
+  ],
+  "p12-s7": [
+    ["TIO", "Agora!"],
+    ["NARRADORA", "gritou meu tio, já agarrado na corda."]
+  ],
+  "p12-s18": [
+    ["TIO", "Agora?"],
+    ["NARRADORA", "perguntou meu tio, muito obediente."]
+  ],
+  "p12-s47": [
+    ["TIO", "Está com frio, Axel?"],
+    ["NARRADORA", "perguntou."]
+  ],
+  "p12-s49": [
+    ["TIO", "Que lugar é este?"],
+    ["NARRADORA", "perguntou meu tio, em todas as línguas que ele sabia."]
+  ],
+  "p12-s53": [
+    ["GRAUBEN", "stromboli!"],
+    ["NARRADORA", "disse, e me deu um cacho de uvas."]
+  ],
+  "p12-s60": [
+    ["TIO", "Axel, me empresta o caderno?"]
+  ],
+  "p12-s64": [
+    ["TIO", "Eu estou ganhando,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p12-s65": [
+    ["TIO", "Mas a Terra é como uma maçã, lembra?"]
+  ],
+  "p12-s66": [
+    ["TIO", "E as minhas pistas, a praia, a caverna, o fundo do mar, são só da casquinha."]
+  ],
+  "p12-s67": [
+    ["TIO", "Aquele respingo vem de muito mais fundo."]
+  ],
+  "p12-s68": [
+    ["TIO", "Vale mais do que as minhas seis juntas."]
+  ],
+  "p12-s77": [
+    ["TIO", "Ah, isso ninguém explicou ainda!"],
+    ["NARRADORA", "gritou ele, e jogou os braços para cima."]
+  ],
+  "p12-s79": [
+    ["HANS", "Sábado."]
+  ],
+  "p12-s86": [
+    ["HANS", "Sábado,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p13-s17": [
+    ["TIO", "Viu?"]
+  ],
+  "p13-s18": [
+    ["TIO", "Eu falei que ia ter bolo,"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p13-s22": [
+    ["GRAUBEN", "E a página dobrada?"],
+    ["NARRADORA", "perguntou, no fim."]
+  ],
+  "p13-s33": [
+    ["GRAUBEN", "Nenhuma pegada,"],
+    ["NARRADORA", "leu."]
+  ],
+  "p13-s34": [
+    ["GRAUBEN", "Se vocês voltaram para a mesma praia, cadê as pegadas?"]
+  ],
+  "p13-s35": [
+    ["TIO", "O vento varreu,"],
+    ["NARRADORA", "disse meu tio."]
+  ],
+  "p13-s36": [
+    ["GRAUBEN", "E os cogumelos?"]
+  ],
+  "p13-s37": [
+    ["GRAUBEN", "Mais altos que uma casa?"],
+    ["NARRADORA", "perguntou Grauben."]
+  ],
+  "p13-s38": [
+    ["GRAUBEN", "O vento varreu os cogumelos também?"]
+  ],
+  "p13-s41": [
+    ["GRAUBEN", "Como é que vocês sabem que era a mesma praia?"]
+  ],
+  "p13-s45": [
+    ["GRAUBEN", "Me empresta a sua bússola?"]
+  ],
+  "p13-s60": [
+    ["TIO", "Este mapa está com defeito!"],
+    ["NARRADORA", "disse meu tio, e já ia buscar outro."]
+  ],
+  "p13-s65": [
+    ["GRAUBEN", "Não é o mapa,"],
+    ["NARRADORA", "disse Grauben, baixinho."]
+  ],
+  "p13-s66": [
+    ["GRAUBEN", "Uma das duas está mentindo."]
+  ],
+  "p13-s67": [
+    ["GRAUBEN", "Mas qual?"]
+  ],
+  "p13-s68": [
+    ["GRAUBEN", "E desde quando?"]
+  ],
+  "p15-s9": [
+    ["GRAUBEN", "Mas ela já foi certa,"],
+    ["NARRADORA", "disse Grauben."]
+  ],
+  "p15-s10": [
+    ["GRAUBEN", "Aqui, nesta mesa, as duas eram iguais."]
+  ],
+  "p15-s11": [
+    ["GRAUBEN", "Em que dia ela mudou?"]
+  ],
+  "p15-s24": [
+    ["NARRADORA", "Meu tio acabou a frase, quase sem voz:"],
+    ["TIO", "...da agulha."]
+  ],
+  "p15-s39": [
+    ["GRAUBEN", "A ponta vermelha mostra o que ficou para trás,"],
+    ["NARRADORA", "disse Grauben."]
+  ],
+  "p15-s40": [
+    ["GRAUBEN", "Então, naquela praia, o que ficou para trás era..."]
+  ],
+  "p15-s50": [
+    ["TIO", "Por isso não tinha pegada!"],
+    ["NARRADORA", "disse ele."]
+  ],
+  "p15-s51": [
+    ["GRAUBEN", "Nem cogumelo!"],
+    ["NARRADORA", "disse Grauben."]
+  ],
+  "p15-s52": [
+    ["GRAUBEN", "Nem o Riacho do Hans!"]
+  ],
+  "p15-s53": [
+    ["TIO", "E o nome de Saknussemm estava do lado de lá!"],
+    ["NARRADORA", "gritou meu tio, já em pé outra vez."]
+  ],
+  "p15-s54": [
+    ["TIO", "Ele também atravessou!"]
+  ],
+  "p15-s60": [
+    ["TIO", "Atravessamos, Axel!"]
+  ],
+  "p15-s61": [
+    ["TIO", "Eu disse!"],
+    ["NARRADORA", "gritou meu tio."]
+  ],
+  "p15-s74": [
+    ["GRAUBEN", "Eu sei,"],
+    ["NARRADORA", "disse Grauben."]
+  ],
+  "p15-s75": [
+    ["GRAUBEN", "Eu espero."]
+  ],
+  "p15-s77": [
+    ["TIO", "Que cabeça a minha!"],
+    ["NARRADORA", "disse meu tio, lá do quarto dele."]
+  ],
+  "p15-s78": [
+    ["TIO", "Esqueci de apagar a luz de novo!"]
+  ]
+}

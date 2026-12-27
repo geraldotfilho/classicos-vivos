@@ -318,3 +318,7 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-27T19:49,"enciclopedia viagem-ao-centro-da-terra (pt-br-concierge-6)",33,17504,0,0.0788
 2026-12-27T21:57,"falas do laboratório mordida (Viagem)",45,5200,0,0.0234
 2026-12-27T22:00,"falas do laboratório mordida (Viagem)",6,764,0,0.0034
+2026-12-27T22:19,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --autorizado",55,80725,0,0.3696
+2026-12-27T22:20,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 9 --remontar --refazer p9-s54 --autorizado",2,453,0,0.0021
+2026-12-27T22:21,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 16 --remontar --refazer p16-s29 --autorizado",1,182,0,0.0008
+2026-12-27T22:25,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 16 --remontar --refazer p16-s29 --autorizado",1,203,0,0.0009
