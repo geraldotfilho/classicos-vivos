@@ -1,4 +1,4 @@
-**Onde parei**: escritos da capa ao laboratório 8; falta do 31 em diante (a pista da bússola segue `tools/laboratorios/agulhas/FICHA.md`).
+**Onde parei**: primeira versão inteira escrita; em releitura (28 a 33 primeiro).
 
 # Viagem ao Centro da Terra, Parte 3: O que havia lá embaixo (texto)
 
@@ -132,7 +132,7 @@ Hans já martelava. O conserto ia demorar, e meu tio não sabe ficar bravo senta
 
 Eu só precisava de um cogumelo. Era achar um, e pronto: a praia era a mesma. Mas, em vez de cogumelos, havia uma {{FLORESTA|FLO • RES • TA|🌳}} com tronco, com galho, com folha e sem cor nenhuma. Parecia um desenho que ninguém tinha pintado ainda. As folhas eram cor de papel, e as flores também. Peguei uma. — Tio, eu conheço esta folha! — Era igual à que achei num pedaço de carvão, na parede do túnel, fininha como se fosse a lápis. Só que aquela era de pedra, e esta balançava.
 
-Foi ali que senti falta de alguma coisa. Olhei para o chão, na frente, atrás, dos dois lados. — Tio, cadê a minha {{SOMBRA|SOM • BRA|👤}}? — Meu tio procurou a dele. Levantou um pé. Levantou o outro, para ver se ela estava escondida embaixo. Nada! As árvores também não tinham. Então me lembrei da pedrinha e da lanterna, na noite em que aprendemos a sombra do vulcão. A luz vinha de um lado, e a sombra se deitava do outro. — Já sei! — falei. — Aqui a luz vem de todos os lados. Não sobra nenhum para a sombra se deitar! — Muito bem — disse meu tio. Mas não se conformou. A cada três passos dava um pulo e olhava depressa para baixo, para ver se ela aparecia.
+Foi ali que senti falta de alguma coisa. Olhei para o chão, na frente, atrás, dos dois lados. — Tio, cadê a minha {{SOMBRA|SOM • BRA|👤}}? — Meu tio procurou a dele. Levantou um pé. Levantou o outro, para ver se ela estava escondida embaixo. Nada! As árvores também não tinham. Então me lembrei da pedrinha e da lanterna, naquela noite no alto da montanha. A luz vinha de um lado, e a sombra se deitava do outro. — Já sei! — falei. — Aqui a luz vem de todos os lados. Não sobra nenhum para a sombra se deitar! — Muito bem — disse meu tio. Mas não se conformou. A cada três passos dava um pulo e olhava depressa para baixo, para ver se ela aparecia.
 
 Crec! Um galho estalou. Não fui eu, que estava parado. Não foi meu tio, que estava no ar. Entre duas árvores, uma coisa comprida e peluda se enrolou num galho e levou embora todas as folhas. Era uma {{TROMBA|TROM • BA|🐘}}! Atrás da tromba vinha o resto, e o resto era do tamanho de um celeiro. Havia outro atrás dele, e mais outro, marrons, peludos, de dentes compridos e curvos, mastigando sem pressa nenhuma. — Mas-to-don-tes — disse meu tio, aos pedacinhos. São parentes dos elefantes, tão antigos que lá em cima já não existe nenhum. E ali eu contei sete! Um deles era {{FILHOTE|FI • LHO • TE|🐾}} e puxava o rabo da mãe. Os ossos da praia tinham dono.
 
@@ -148,7 +148,7 @@ Aí eu vi uma coisa. Bem no fundo da mata, muito depois dos bichos, havia um vul
 
 Voltamos pela beira do mar. Perto de uns rochedos, a minha bota fez tlim. Cavei com o pé e achei uma faca de viajante, muito velha, sem fio nenhum, com tanta ferrugem que parecia feita de biscoito. — É sua, tio? — Não era. De Hans também não, porque Hans não perde nada. Meu tio passou o dedo na ferrugem. — Isto aqui não enferrujou em um ano, Axel. Nem em cem. Está na areia há séculos! — Então alguém tinha passado por ali, muito antes de nós. Alguém com uma ponta de ferro na mão, boa para riscar pedra. Olhei para a pedra mais próxima.
 
-Ela tinha uns riscos, retos e fundos, certinhos demais para o mar ter feito. Fui seguindo com o dedo. Primeiro, um A. Depois, um S. Eu já tinha feito isso uma vez, na boca do vulcão da neve, e o meu dedo se lembrou antes de mim. — Arne Saknussemm! — gritamos os dois juntos. O viajante do bilhete! Ele também esteve ali! E, do lado do {{NOME|NO • ME|✍️}}, havia a entrada de um túnel, que descia. — É por aqui que se vai para o centro! — falei. — Ainda bem que o vento trouxe a gente de volta! — Desenhei a pedra no caderno, com a flechinha para cima, igual à da praia, e saí correndo para chamar Hans.
+Ela tinha uns riscos, retos e fundos, certinhos demais para o mar ter feito. Fui seguindo com o dedo. Primeiro, um A. Depois, um S. Eu já tinha feito isso uma vez, na montanha da neve, e o meu dedo se lembrou antes de mim. — Arne Saknussemm! — gritamos os dois juntos. O viajante do bilhete! Ele também esteve ali! E, do lado do {{NOME|NO • ME|✍️}}, havia a entrada de um túnel, que descia. — É por aqui que se vai para o centro! — falei. — Ainda bem que o vento trouxe a gente de volta! — Desenhei a pedra no caderno, com a flechinha para cima, igual à da praia, e saí correndo para chamar Hans.
 
 Nunca tinha me acontecido aquilo. Parecia que eu tinha formiga nas pernas. Hans mal encostou a jangada consertada, e eu já estava dentro do túnel, com a lanterna. Um, dois, três, quatro, cinco, seis passos, e dei com o nariz numa {{PEDRA|PE • DRA|🪨}}. Era enorme e tapava tudo. — Calma — disse meu tio, passando a mão nela. — Vamos olhar direito. Pode haver uma volta. Ou então a gente bate de leve, no lugar certo, como Hans fez para achar a água... — E isso demora? — perguntei. — Uns dois dias. — Dois dias! — Depois, tio, depois! — gritei. — Vamos explodir logo!
 
@@ -170,7 +170,7 @@ Subir era bom. Para cima ficava a nossa casa! No outro bolso achei um {{PÃO|PÃ
 
 Só que foi esquentando. Tirei o cachecol. Tirei o casaco. Meu tio tirou o dele. Hans, com toda a calma, pingava. Encostei na parede e puxei a mão depressa: a pedra estava quente! A água também, e borbulhava em volta da jangada, como uma sopa no fogo. O risquinho do termômetro foi subindo, foi subindo, chegou à pontinha de cima e parou, porque não tinha mais para onde ir. Estávamos os três cozinhando. — E o FRIO ganhando de seis a cinco! — falei. Meu tio só abanou o bigode com a mão.
 
-A parede tremeu. — É um terremoto! — gritei. Então senti um cheiro que eu conhecia. Pelas rachaduras da pedra estava saindo {{FUMAÇA|FU • MA • ÇA|💨}}. De fumaça eu entendo. Tomar conta dela é o meu trabalho, desde o dia em que subimos a montanha de neve. — Tio, a fumaça mudou! — Meu tio olhou. Cheirou. Encostou a orelha perto da pedra, como Hans faz. E abriu um sorriso de orelha a orelha. — Que sorte, Axel! É um {{VULCÃO|VUL • CÃO|🌋}}! E este está acordado! — Sorte?! — berrei. — Vulcão é por onde a Terra põe as coisas para fora — disse ele, e apontou para mim, para Hans e para ele mesmo. — E nós estamos dentro!
+A parede tremeu. — É um terremoto! — gritei. Então senti um cheiro que eu conhecia. Pelas rachaduras da pedra estava saindo {{FUMAÇA|FU • MA • ÇA|💨}}. De fumaça eu entendo. Tomar conta dela é o meu trabalho, desde o dia em que subimos a montanha de neve. — Tio, a fumaça mudou! — Meu tio olhou. Cheirou. Encostou a orelha perto da pedra, como Hans faz. E abriu um sorriso enorme. — Que sorte, Axel! É um {{VULCÃO|VUL • CÃO|🌋}}! E este está acordado! — Sorte?! — berrei. — Vulcão é por onde a Terra põe as coisas para fora — disse ele, e apontou para mim, para Hans e para ele mesmo. — E nós estamos dentro!
 
 Nem deu tempo de brigar. PUF! Veio um tranco, de baixo para cima, e a jangada disparou. Agarrei as cordas. E ela parou. Assim, de uma vez. Lá embaixo havia uma luz vermelha: era pedra derretida. O que será que empurrava a gente? A água, que subia? Aquele borbulhar? — É o fogo! — apostou meu tio, com o relógio na mão. — E já vem outro. Agora! — Seguramos com toda a força. Nada. Os braços cansaram, soltamos as cordas, e, PUF! O tranco nos pegou de surpresa, e rolamos uns por cima dos outros. E a jangada parou outra vez. Se eu soubesse a hora certa, ninguém caía. Por que ele para? E quando vem o próximo?
 
@@ -181,3 +181,81 @@ Nem deu tempo de brigar. PUF! Veio um tranco, de baixo para cima, e a jangada di
 Espia comigo, de longe, a pedra derretida lá embaixo? Ela é grossa como mingau. Meu tio acha que é o fogo que empurra. Eu queria experimentar. Mexa em tudo o que você achar e fique de olho na jangada. Quando descobrir a hora do tranco, grite para a gente segurar!
 
 Em casa, com um adulto, ponha umas passas num copo transparente com água com gás. Elas descem, sobem e descem outra vez. Olhe bem de perto. O que gruda na passa logo antes de ela subir?
+
+## 31. Que lugar é este?
+
+*Subtítulo*: De cachecol
+
+Eram as {{BOLHAS|BO • LHAS|🫧}}! A pedra derretida é grossa, e as bolhas de gás ficam presas dentro dela. Uma sozinha não empurra nada. Mas elas vão se juntando, se juntando, até que empurram tudo de uma vez, água, jangada e três pessoas. Depois escapam, e o vulcão fica quieto, até juntar outras. Quanto mais bolhas, mais demora. E, quanto mais demora, maior é o tranco! — Agora! — gritou meu tio, já agarrado na corda. — Ainda não, tio — falei, contando. — Ainda não... Agora! — PUF! Subimos, e ninguém caiu.
+
+Meu tio obedecia direitinho. — Agora? — Ainda não. — E agora? — Agora! — PUF! Lá no alto apareceu uma luz do tamanho de uma moeda. Uma saída! Aí me lembrei de uma coisa muito séria. A bússola disse que o vento nos levou de volta para a praia do porto, e aquela praia fica embaixo da Islândia. A gente ia sair na neve! Vestimos os casacos depressa, e enrolei o {{CACHECOL|CA • CHE • COL|🧣}} até o nariz. O vulcão ficou quieto. Contei, contei, contei, e nada. Aquela era a pausa mais comprida de todas. — Então vem o maior de todos — falei. Hans me segurou pelo cinto. — Ainda não... Ainda não... AGORA!
+
+Vi um clarão. Depois, silêncio. O chão não balançava mais. Mexi um braço, mexi o outro, mexi os dez dedos. Estava tudo no lugar, e a mão de Hans continuava no meu cinto. Não abri os olhos. Para quê? Eu já sabia: neve por todo lado. Fiquei encolhido, esperando o frio chegar. Esperei. Uma gota de suor escorreu pela minha testa. Esperei mais um pouco. Outra gota. Por que é que eu estava suando?
+
+Abri um olho, só um. Bem na frente dele havia uma bolinha roxa. Do lado dela, mais uma, e mais outra, um cacho inteiro. Neve não dá em cacho! Eram {{UVAS|U • VAS|🍇}}. Abri o outro olho. Vi sol, sol de verdade, num céu sem teto nenhum. Vi árvores cheias de azeitonas e, lá embaixo, um mar azul, com barquinhos. Tínhamos escorregado por uma ladeira de cinza macia até parar no meio de uma plantação. Meu tio estava sentado do meu lado, com fumaça saindo do cabelo. Olhou para as uvas. Olhou para o meu cachecol. — Está com frio, Axel? — perguntou.
+
+Atrás das folhas, uma menina de chapéu de palha olhava para nós, com uma cesta no braço. — Que lugar é este? — perguntou meu tio. Ela não entendeu. Ele perguntou em outra língua, e em outra, e em mais outra, até acabarem todas as que ele sabia. A menina só olhava para a fumaça. Então apontei para a montanha, levantei os ombros e abri as mãos. Ela riu. — {{STROMBOLI|STROM • BO • LI|🌋}}! — disse, e me deu um cacho da cesta. Stromboli! É uma ilha da Itália, lá no sul, onde faz calor, longe, muito longe da neve. Entramos num vulcão no alto do mapa e saímos por outro, lá embaixo. E a bússola, que mandava esperar neve? Olhei para meu tio. Meu tio olhou para mim. Nenhum dos dois sabia, e as uvas estavam uma delícia.
+
+Comemos na sombra. Que saudade de uma sombra! Lá em cima, a montanha soltava uma fumacinha e, de vez em quando, um respingo vermelho. Meu tio ficou muito tempo olhando para ele. — Axel, me empresta o caderno e o lápis? — Abriu na nossa lista. FRIO, seis. QUENTE, cinco. — Eu estou ganhando — disse ele. — Mas você se lembra da maçã? A praia, a caverna, o fundo do mar... As minhas pistas são todas da casquinha. Aquele respingo vem de muito mais fundo. Vale mais do que as minhas seis juntas. — Escreveu uma coisa e me devolveu o caderno, olhando para o outro lado. Era a letra que eu uso quando perco um ponto, tão pequena que precisei encostar o nariz. “Axel tinha razão.” Eu tinha até uma dança guardada para aquela hora. Não dancei. Empurrei o maior cacho para perto dele. — E lá embaixo, tio? Por que o túnel era friozinho? — Ah, isso ninguém explicou ainda! — gritou meu tio, e jogou os braços para cima.
+
+Na beira da água, Hans estendeu a mão. — Sábado. — Meu tio pagou e, já que estava ali, aproveitou e deu um abraço nele. Hans esperou o abraço acabar. Demorou um pouco. O barco dele ia para o norte, para a casa cheia de sobrinhos. O nosso ia para casa. Eu tinha preparado um monte de palavras, e só saíram estas: — Hans, quando é que a gente se vê de novo? — Hans pensou. — Sábado — disse ele. E sorriu! Eu nunca tinha visto Hans sorrir. O barco foi indo, e ele ficou em pé, lá atrás, enorme, de barba vermelha. Estiquei o braço, fechei um olho, e o meu polegar já cobria Hans inteirinho. Tirei o polegar. O sorriso ainda estava lá.
+
+## 32. Quem está mentindo?
+
+*Subtítulo*: Uma pulga atrás da orelha
+
+Eu tinha resolvido que ia ter uma semana inteira sem nenhuma surpresa. Na segunda-feira, abri a janela do quarto, e estava tudo no lugar: o muro, os telhados e, lá longe, menor que o meu polegar, a torre do sino, aquela em que aprendi a não ter medo de altura. Na terça, nada. Na quarta, meu tio, que atravessou a Terra sem se machucar, tropeçou no tapete da sala, e isso nem conta como surpresa. No domingo de manhã, eu estava de pijama, sentado naquele tapete, com um pratinho de uvas do lado, pondo as pedras em fila. Era para eu estar feliz da vida.
+
+Só que eu tinha uma {{PULGA|PUL • GA|🐜}} atrás da orelha. Não era pulga de verdade. É o que se diz quando uma dúvida fica coçando e não deixa a gente em paz. A bússola disse que a gente tinha voltado para baixo da Islândia. A Islândia tem neve. E eu saí no meio das uvas! Comi mais uma, para pensar melhor. Não ajudou.
+
+Grauben entrou sem bater, com os bolsos cheios de pedras e um bolo na mão. Meu tio ficou olhando para o bolo e depois para mim. — Viu? Eu falei que ia ter — disse ele. Grauben queria ouvir a viagem toda, desde o começo, sem pular nenhum pedaço. No osso, arregalou os olhos. Nos mastodontes, esqueceu de mastigar. O sorriso de Hans, tive de contar duas vezes. — E a página dobrada? — perguntou, no fim. Mostrei o caderno, com a dobra fechada, do jeito que ela fez. — Eu não cheguei ao centro — falei. Pensei que ela fosse ficar triste. Ela só sorriu e não disse nada.
+
+Depois pegou o {{CADERNO|CA • DER • NO|📓}} e foi lendo, folha por folha, do jeito dela, que é devagar. Chegou ao Porto de Grauben e ficou vermelha. Passou pela ilha, passou pela tempestade. Meu tio dava voltas pela sala, procurando o chapéu, que estava na cabeça dele. De repente, ela parou. Era a página do ponto de interrogação gigante. — “Nenhuma pegada” — leu. — Se vocês voltaram para a mesma praia, cadê as pegadas? — O vento varreu — disse meu tio. — E os cogumelos? Mais altos que uma casa? — perguntou Grauben. — O vento varreu os cogumelos também? — Meu tio abriu a boca e não saiu nada. Ela pôs o dedo bem em cima do ponto de interrogação e não tirou mais. — Como é que vocês sabem que era a mesma praia? — A bússola mostrou — respondi.
+
+Grauben ficou quieta. Depois estendeu a outra mão, aberta, igualzinha a Hans no sábado. — Me empresta a sua bússola? — Fui buscar no bolso do casaco. Coitada, voltou toda arranhada e suja de fuligem. Grauben tirou a dela do bolso, do meio das pedras. Eram as mesmas duas da véspera da viagem. Naquele dia, pusemos as duas em cima do mapa, e elas apontaram para o mesmo lado, como duas irmãs. O sol batia na mesa e fazia o vidro brilhar. Fechei a cortina. Meu tio abriu o {{MAPA|MA • PA|🗺️}}, Grauben pôs a bússola dela numa ponta, e eu pus a minha na outra.
+
+As {{AGULHAS|A • GU • LHAS|🧭}} balançaram. Ninguém respirava. Balançaram menos. A de Grauben parou, com a ponta vermelha virada para a janela. A minha parou também, com a ponta vermelha virada para a porta. Para o lado contrário! — Este mapa está com defeito! — disse meu tio, e já ia buscar outro. Troquei as bússolas de lugar. A dela, janela. A minha, porta. A pulga deu um pulo atrás da minha orelha. — Não é o mapa — disse Grauben, baixinho. — Uma das duas está mentindo. Mas qual? E desde quando?
+
+## Laboratório 9. Qual delas mente?
+
+*Subtítulo*: E desde quando?
+
+Me ajuda aqui? São duas bússolas iguais, e cada uma diz uma coisa. Tenho muito medo de que a mentirosa seja a minha. Se for, preciso saber em que dia ela começou. Está tudo no caderno: é só olhar as flechinhas, página por página.
+
+Em casa, amanhã cedo, descubra com um adulto de que lado o sol nasce. Desenhe a sua casa num papel e faça uma flecha para esse lado. No outro dia, confira. A flecha continua dizendo a verdade?
+
+## 33. A página dobrada
+
+*Subtítulo*: Por via das dúvidas
+
+Era a minha. Grauben abriu a cortina, e lá estava a torre do sino. Na nossa cidade todo mundo sabe que ela fica no norte, e a ponta vermelha tem de mostrar o norte. A bússola de Grauben mostrava a torre direitinho. A minha mostrava a cozinha. Senti as orelhas pegarem fogo. Quando o termômetro disse uma coisa esquisita, eu sacudi, escutei, encostei na caneca de chá. E da bússola eu nem desconfiei! — Mas ela já foi certa — disse Grauben. — Aqui, nesta mesa, as duas eram iguais. Em que dia ela mudou?
+
+Fomos olhar no caderno. Em todos os meus desenhos, embaixo está o que ficou para trás. No Porto de Grauben, a flechinha era para baixo. Certo! Na ilha, para baixo. Certo! Virei a folha. Era a da tempestade, toda manchada de água, e nela não havia flechinha nenhuma. Só a minha bota sem mim, a colher grudada na panela e a bola de fogo. — Ela virou ímã tudo o que era de ferro — contei. — Passeou pela jangada e parou bem em cima da... — Parei de falar. Meu tio acabou a frase, quase sem voz: — ...da agulha. — A {{AGULHA|A • GU • LHA|🧭}} também é de ferro! Rodou feito um pião e parou virada ao contrário. E eu lá, olhando para a minha bota!
+
+Virei mais uma folha. A praia sem pegadas. Embaixo, o mar. Em cima, a terra. E a flechinha para cima. — Calma — falei. — Vamos devagar. Aqui a agulha já estava virada. — Peguei o lápis e desvirei a flechinha. Agora ela apontava para baixo. Apontava para o mar! — Então o porto não estava na terra — disse Grauben. — Estava do outro lado do mar — falei. E ouvi o que eu tinha acabado de dizer. — Do outro lado do mar, tio! Não era a mesma praia! A gente nunca voltou! Nós atravessamos o mar!
+
+Meu tio caiu sentado. Por sorte, havia uma cadeira. — Por isso não tinha pegada — disse ele. — A gente nunca tinha pisado lá! — falei. — Nem cogumelo! — disse Grauben. — Nem o Riacho do Hans! — E o A. S. estava do lado de lá! — gritou meu tio, já em pé outra vez. — Saknussemm também atravessou! — Cada coisa esquisita foi correndo para o seu lugar. Foi igualzinho ao bilhete, no dia em que descobrimos que era só ler ao contrário.
+
+No mapa, eu tinha riscado o nosso {{CAMINHO|CA • MI • NHO|🗺️}} do jeito que a bússola contou: ia até o meio do mar e dava meia-volta. Grauben apagou a volta. Pôs o lápis na Islândia, lá em cima, e foi descendo, sempre em frente, pelo mar, até a outra praia. E de lá até a ilha das uvas era um pulinho! — Atravessamos, Axel! Eu disse! — gritou meu tio. E era verdade. Ele disse, assim que pisou na areia. Dançou com Grauben, dançou comigo e, quando nós dois cansamos, dançou com a cadeira.
+
+De tarde, sobrou meio bolo, e Grauben e eu ficamos no tapete, com o caderno no meio. Abri na {{PÁGINA|PÁ • GI • NA|📄}} dobrada. “Abrir quando chegar ao centro.” Pus o dedo na dobra, como naquela vez em que fiquei sozinho no escuro. A gente foi longe. Muito longe! Mas o centro continua lá embaixo, quente, esperando. Se Saknussemm chegou até ele, isso nenhuma pedra me contou. Tirei o dedo. — Ainda não — falei. — Eu sei — disse Grauben. — Eu espero.
+
+De noite, a luz do corredor ficou acesa. — Que cabeça a minha! — disse meu tio, lá do quarto dele. — Esqueci de novo! — Eu finjo que acredito. Puxei a coberta e fechei os olhos. Do outro lado da parede vinha um barulhinho. Eram folhas virando. Viravam depressa, cada vez mais depressa, tanto que faziam vento. Meu tio estava lendo um livro novo. Abri um olho, só um. Eu já andei de trem de pijama, uma vez. Então me levantei, pus as botas do lado da cama, uma juntinho da outra, e me deitei de novo. De {{CALÇA|CAL • ÇA|👖}}, de casaco e de cachecol. Por via das dúvidas.
+
+## O que é de verdade?
+
+*Subtítulo*: Prometi a Grauben
+
+Grauben me fez prometer que eu ia contar o que é de verdade e o que só acontece no livro. Ela ficou do meu lado, conferindo.
+
+É de verdade que o meio da Terra é muito quente, quase tão quente quanto o lado de fora do Sol. E ninguém nunca foi até lá. Se a Terra fosse uma maçã, o buraco mais fundo já feito mal furava a casca. Então, como se sabe? Escutando! Quando há um terremoto, o tremor atravessa a Terra inteira. Uma cientista chamada Inge Lehmann estudou esses tremores e descobriu que, bem no meio, existe uma bola dura. Hans ia gostar dela.
+
+É de verdade que o Sneffels e o Stromboli existem. O Stromboli solta umas explosõezinhas várias vezes por hora, até hoje. Também existiram ictiossauros, plesiossauros e mastodontes, mas foi há muito, muito tempo, e nenhum sobrou. Existiu até um ser alto como uma casa, parecido com um tronco sem galhos. Muitos cientistas acham que era um cogumelo gigante. Outros acham que não. Estão discutindo, como meu tio e eu. E um raio pode mesmo estragar uma bússola.
+
+É inventado o túnel friozinho. É inventado o mar com ondas e com bichos antigos vivos. Existe água muito fundo, mas ela fica presa dentro das pedras. E é inventado sair por um vulcão. Isso não dá, de jeito nenhum! Vulcão a gente olha de longe, com quem entende dele.
+
+Meu tio, Hans, Grauben e eu também somos inventados, e eu acho uma pena. Mas ainda há uma porção de coisas que ninguém sabe sobre o que existe debaixo do seu pé. Você quer ir medir?
+
+## Mensagem do fim
+
+🍇 Fim da viagem! Entramos pela neve, saímos pelas uvas, e você segurou a lanterna. A página continua dobrada, e Grauben continua esperando. Quando der saudade, é só voltar para a primeira página. Meu tio já está na porta. E desta vez, você já sabe: vá de calça!
