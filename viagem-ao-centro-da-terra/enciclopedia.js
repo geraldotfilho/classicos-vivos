@@ -266,7 +266,7 @@ window.ENCICLOPEDIA = {
         alt: 'Raio luminoso cortando o céu escuro durante uma tempestade',
         credito: 'Foto: Wikimedia Commons (CC BY-SA 3.0)',
         texto: 'É uma faísca elétrica gigantesca que salta entre as nuvens de tempestade ou da nuvem até o chão. A eletricidade no ar é tão forte que às vezes até arrepia os cabelos antes de o raio cair!',
-        exemplo: 'Quando uma descarga elétrica muito forte passa perto de objetos de ferro, pode até transformá-los em ímãs!'
+        exemplo: 'Um raio é umas cinco vezes mais quente do que a superfície do Sol! Por isso, quando troveja, o melhor lugar para ficar é dentro de casa.'
     },
     'mastodonte': {
         titulo: 'Mastodonte',

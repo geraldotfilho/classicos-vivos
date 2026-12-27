@@ -12,6 +12,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Áudio e qualidade**: todas as 17 páginas (`p0.mp3` a `p16.mp3`) gravadas em `gemini-3.8-flash-tts` (Flex), rajada em `p5.mp3` limpa com `audio_gate.py`, reparos pontuais em `p9-s54` e `p16-s29`, e `minutagem.json` gerada com Whisper GPU local (**96% a 100% das palavras ouvidas**; `p16` com 100%).
 - Conferido: `conferir-narracao.mjs --fim` (**46/46 páginas inteiras, 0 cortes no fim, 0 rajadas** nas 3 partes), `npm run build` e `npm run conferir` (0 erros). **Não conferido**: escuta humana no tablet. Gasto na API: **US$ 0,37** (US$ 0,3734 em 59 pedidos Flex, 81.563 tokens, registrados em `docs/narracao/gastos.csv`).
 
+## 2026-12-27 — Mini Enciclopédia: o verbete RAIO não entrega mais o mistério da bússola
+- Aprovado pelo humano, texto e áudio. O exemplo dizia que uma descarga elétrica transforma ferro em ímã, e o verbete se abre no capítulo da tempestade da Parte 3: era a resposta que Axel só descobre no 33. Agora conta que o raio é umas cinco vezes mais quente do que a superfície do Sol e que, quando troveja, o melhor lugar é dentro de casa.
+- Regravado só esse verbete, com a voz da Grauben. Aviso para a próxima vez: `tools/gravar-enciclopedia.mjs` precisa do `imageio-ffmpeg` (`pip install imageio-ffmpeg`); sem ele, o pedido é pago e o áudio se perde. Aconteceu uma vez aqui.
+- Conferido: transcrição no Whisper local, nenhuma rajada, `npm run conferir`. **Não conferido**: a voz por ouvido humano. Gasto na API: US$ 0,006 (dois pedidos).
+
 ## 2026-12-27 — PWA: atualização automática sempre que online (estante, livros e volumes offline)
 - Pedido do humano: baixar e aplicar automaticamente a versão mais nova sempre que o tablet estiver online, sem depender de clicar em 🔄 "Buscar a versão mais nova".
 - **Service Worker sem atraso de cache HTTP**: `register('./sw.js', { updateViaCache: 'none' })` em `assets/js/i18n-site.js` e `assets/js/livro.js` (elimina a espera de até 10 min do cache HTTP do GitHub Pages), com checagem imediata ao abrir, ao reconectar (`online`) e ao voltar do segundo plano (intervalo reduzido de 5 min para 30 s).
