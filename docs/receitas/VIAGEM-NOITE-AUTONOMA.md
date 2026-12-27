@@ -1,8 +1,8 @@
 # 🌙 Receita da noite autônoma: uma parte inteira de *Viagem* numa sessão só
 
-Como a **Parte 2** foi feita, da escaleta às vozes dos laboratórios, sem paradas, com uma equipe de agentes no Claude Code. O humano achou que "ficou muito boa" e quer **repetir a receita na Parte 3**, numa sessão nova, com contexto limpo (decisão do humano, 2026-12-27).
+Como as **Partes 2 e 3** foram feitas, da escaleta às vozes dos laboratórios, sem paradas, com uma equipe de agentes no Claude Code. O humano achou que a Parte 2 "ficou muito boa" e pediu a mesma receita na 3 (decisão do humano, 2026-12-27). A obra terminou na Parte 3: o texto abaixo serve de molde para outra, trocando a obra e o número da parte.
 
-Este arquivo é o **método**. O que escrever e o que não pode: [receita da obra](VIAGEM-CLASSICO.md) e [plano](../PLANO-VIAGEM-CLASSICO.md). O exemplo pronto, com escaleta, decisões e diário: [caderno da Parte 2](../cadernos/viagem-classico-parte-2.md).
+Este arquivo é o **método**. O que escrever e o que não pode: [receita da obra](VIAGEM-CLASSICO.md) e [plano](../PLANO-VIAGEM-CLASSICO.md). O exemplo pronto, com escaleta, decisões e diário: cadernos da [Parte 2](../cadernos/viagem-classico-parte-2.md) e da [Parte 3](../cadernos/viagem-classico-parte-3.md).
 
 ## 1. A encomenda
 O humano cola isto numa sessão nova, no Claude Code na nuvem, com este repositório:
@@ -37,7 +37,7 @@ O humano cola isto numa sessão nova, no Claude Code na nuvem, com este reposit�
 4. **Assinatura dos commits**: grave em `.git/assinatura` as linhas finais que a sessão pede; `tools/salvar.sh` as acrescenta.
 5. **Gasto do mês**: some os dois `gastos.csv` e confira o teto que vale (`AGENTS.md` §2.7 e `docs/RETOMADA.md` §5).
 6. **Retomadas**: agende três a cinco mensagens para esta mesma sessão, uma logo depois de cada renovação da cota e outra antes de o humano acordar. Texto: *"Retomada da noite da Parte N. Leia o Diário da noite no caderno e o `git log` da branch. Se está andando, siga. Se parou, continue de onde parou, sem refazer o que está salvo; relance só o agente que falta. Se tudo foi entregue, apague os lembretes restantes."*
-7. **Um arquivo comum**: `VG` e `Laboratorio` estão repetidos em `parte-1.html` e `parte-2.html` ([backlog](../BACKLOG.md) M-20). Junte-os num arquivo da obra e teste as duas partes. Se passar de vinte minutos, desista, copie da Parte 2 e siga.
+7. **Não junte `VG` e `Laboratorio` numa noite dessas.** Estão repetidos nas três partes ([backlog](../BACKLOG.md) M-20), e juntá-los mexe em sete ferramentas e no modo offline. O montador copia da parte anterior.
 8. **O caderno da parte**, no molde do caderno da Parte 2: onde a anterior termina; escaleta (o que Axel quer, os acontecimentos, o assombro, a risada, a ciência, o que planta e colhe, a última imagem); o que mudou no plano e por quê; regras do texto; equipe; os três laboratórios em conceito; diário da noite com hora e gasto; decisões tomadas sem o humano.
 9. Envie o caderno, com `HISTORICO.md` e `RETOMADA.md`. Só então lance a equipe.
 
@@ -86,7 +86,7 @@ As horas são as da Parte 2, contadas do pedido.
 | Entregar na `main` | `bash tools/noite/entregar.sh "tipo: mensagem"` |
 
 - Cada uma explica o uso no topo do arquivo. Servidor para os testes: `python3 -m http.server 8123`, na raiz.
-- **Montagem do livro**: na Parte 2, um programa juntava texto, gravuras e gatilhos, e saiu do repositório no fim. Para reaproveitar: `git fetch --deepen=300 origin main` e `git show 121356f:tools/arte/montar-viagem-parte-2.mjs` (o molde das animações é o `viagem-parte-2-molde.js`, no mesmo commit). Vale a pena: refaz a página inteira a cada mudança do texto. No fim, tire-o de novo; depois disso o livro se edita direto.
+- **Montagem do livro**: na Parte 2, um programa juntava texto, gravuras e gatilhos, e saiu do repositório no fim. Para reaproveitar: `git fetch --deepen=300 origin main` e `git show <commit>:tools/arte/montar-viagem-parte-N.mjs` (o molde das animações é o `viagem-parte-N-molde.js`): Parte 2 no commit `121356f`; Parte 3, mais completa, no `8eb35fe`. Vale a pena: refaz a página inteira a cada mudança do texto. No fim, tire-o de novo; depois disso o livro se edita direto.
 - **Lista de arte**: parta de `tools/arte/viagem-classico-parte-2.mjs`, que já traz estilo, fichas e cenários.
 - **`package.json`**: ponha o teste de cada jogo novo em `testar:laboratorios`. As oficinas não mexem nele.
 
@@ -195,6 +195,11 @@ Devolva só o que está errado, do mais grave ao menos: arquivo · problema · o
 | Dois envios seguidos cancelaram a publicação do primeiro | Confira o site no ar só depois do último envio |
 | Um agente encerrou o servidor do outro | Porta e processo próprios |
 | "Zzz" e "Ronc" lidos ao pé da letra | `gravar-falas.mjs` já trata; fala de sono pede estilo próprio |
+| O crítico reprovou 14 de 53 gravuras na Parte 3, quase tudo por falta de uma conta no pedido: quantos bichos, quantos pães, para que lado a água vai, quem está na jangada | Antes de pintar, releia cada pedido contra a escaleta com as perguntas do §7.4; o que o texto **conta**, a gravura mostra no mesmo número |
+| Personagens muito pequenos numa cena aberta saíram outras pessoas | Ou grandes o bastante para ter rosto, com as fichas junto, ou sem gente |
+| A API recusou (`PROHIBITED_CONTENT`) duas cenas inocentes: criança de pijama no chão e criança curvada com as mãos nos joelhos | Roupa de sempre e corpo em pé; não insista no mesmo pedido |
+| Pedido de detalhe numa imagem pronta (`Repeat the FIRST reference image… ONE change`) | Funciona quase sempre, e custa o mesmo que uma nova |
+| A oficina e o coordenador rodaram `--seco` ao mesmo tempo e criaram `voz/indice.json` | Inofensivo, mas espere a oficina terminar para gravar: a fala ainda muda |
 | O teste do laboratório 4 parou uma vez, sem repetir | Está no backlog (M-20); não perca a noite com isso |
 
 ## 9. Só da Parte 3

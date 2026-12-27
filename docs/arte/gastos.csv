@@ -160,3 +160,6 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:40,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids jangada-espera-pes",1,1,2917,1120,1615,0.0250
 2026-12-27T18:44,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-8.mjs --ids jangada-segura,jangada-susto,jangada-alegre",3,3,8790,3360,6915,0.0829
 2026-12-27T18:44,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-9.mjs --ids grauben-alegre",1,1,2502,1120,949,0.0222
+2026-12-27T18:49,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p9-ralo-v2,p12-luz-v2,p10-pao-v2,p7-bussola-v2,p10-relogio-v2,p10-real-v2,p5-real-v2",7,7,30159,9520,14955,0.2215
+2026-12-27T18:50,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3.mjs --ids p5-medida-v2,p9-real-v2,p4-seis-v2,p4-dois-v2,p8-vulto-v2,p7-trilha-v2",6,6,14157,7280,21487,0.2004
+2026-12-27T18:51,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids tabua,jangada,agua,axel,tio,hans,axel-deitado,golfinho,comidas",9,9,18266,10080,11747,0.2090

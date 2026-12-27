@@ -38,7 +38,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **Parte 1 em
 
 ## 3. O que espera o humano 🛑
 
-- **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra. As dez decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
+- **Ler a Parte 3 de *Viagem*** (rascunho, `viagem-ao-centro-da-terra/parte-3.html`), que termina a obra. As onze decisões tomadas sem ele estão no [caderno](cadernos/viagem-classico-parte-3.md) §7.
 - **Ler a Parte 2 de *Viagem*** e anotar no artefato "Viagem ao Centro da Terra: a Parte 2 para ler", que começa com seis decisões. O livro abre por `sobre.html` → Livros em produção → "Mostrar os rascunhos".
 - **Jogar os laboratórios 4, 5 e 6** no tablet, de preferência com o filho (Parte 2, `?page=2`, `4` e `9`), e ouvir as vozes. O que observar está no fim de cada `FICHA.md`.
 - **Narração dos capítulos da Parte 2**: espera o texto aprovado. A tabela de preços prevê o dobro a partir de 2027-01-01.
