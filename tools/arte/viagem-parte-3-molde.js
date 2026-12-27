@@ -38,68 +38,112 @@
         },
         suave: (t) => t * t * (3 - 2 * t),
         q: (s) => document.querySelector(s),
-        /* Pág. 1: a lanterna de Hans sobe e as paredes acendem */
-        acender(seg = 3.2, instantaneo) {
-            const v = VG.q('#page-1 .vg-escuro'), b = VG.q('#page-1 .vg-brilhos');
-            VG.animar(1, seg, (t) => { const e = VG.suave(t); v.style.opacity = (0.9 * (1 - e)).toFixed(3); b.style.opacity = Math.max(0, e * 1.6 - 0.6).toFixed(3); }, instantaneo);
-        },
-        /* Pág. 6: o vapor das canecas vai sumindo, até a água ficar boa de beber */
-        esfriar(seg = 9, instantaneo) {
-            const v = VG.q('#page-6 .vg-vapor[data-q="3"]');
-            VG.animar(6, seg, (t) => { v.style.setProperty('--forca', (1 - 0.92 * t).toFixed(3)); }, instantaneo);
-        },
-        /* Pág. 7: a câmera sobe da gruta, atravessa a pedra e chega ao mar que está em cima */
-        subir(seg = 6, instantaneo) {
-            const m = VG.q('#page-7 .vg-corte img'), Z = 2.4;
-            VG.animar(7, seg, (t) => {
+        limpar: (t) => Math.min(1, Math.max(0, t)),
+        /* Pág. 1: a câmera começa nos três, lá no chão, sobe pelo cabo dos cogumelos e se abre */
+        subir(seg = 8, instantaneo) {
+            const m = VG.q('#page-1 .vg-corte img'), Z = 2.6;
+            VG.animar(1, seg, (t) => {
                 const sobe = VG.suave(Math.min(1, t / 0.62)), abre = VG.suave(Math.max(0, (t - 0.66) / 0.34));
-                const z = Z + (1 - Z) * abre, y = 100 * (1 - sobe);
-                m.style.transformOrigin = `50% ${y.toFixed(2)}%`;
-                m.style.transform = `scale(${z.toFixed(4)})`;
+                m.style.transformOrigin = `50% ${(100 * (1 - sobe)).toFixed(2)}%`;
+                m.style.transform = `scale(${(Z + (1 - Z) * abre).toFixed(4)})`;
             }, instantaneo);
         },
-        /* Pág. 8: a luz da lanterna encolhe em volta do caderno */
-        encolherLuz(ate, seg = 5, instantaneo) {
-            const v = VG.q('#page-8 .vg-luz'), de = VG.luzAgora;
-            VG.animar(8, seg, (t) => { VG.luzAgora = de + (ate - de) * VG.suave(t); v.style.setProperty('--luz', VG.luzAgora.toFixed(3)); }, instantaneo);
+        /* As bússolas do livro. Para onde a ponta vermelha vai (graus, 0 é para cima); depois da bola de fogo, a de Axel mostra o contrário */
+        rumos: { 2: [180], 7: [0], 13: [0, 180] },
+        agulha(i, seg = 4.5, instantaneo) {
+            const p = document.querySelectorAll(`#page-${i} .vg-ponteiro`), rumo = VG.rumos[i];
+            VG.animar(i, seg, (t) => p.forEach((g, k) => {
+                const treme = t >= 1 ? 0 : 150 * Math.exp(-4.2 * t) * Math.cos(t * (19 + k * 3));
+                g.setAttribute('transform', `rotate(${(rumo[k] + treme).toFixed(2)})`);
+            }), instantaneo);
         },
-        luzAgora: 1,
-        /* Pág. 10: a voz corre pelos túneis, de Axel a meu tio e de volta; o caminho é o mesmo na ida e na volta */
-        voz(vezes = 1, seg = 8, instantaneo) {
-            const c = VG.q('#page-10 .vg-caminho'), p = VG.q('#page-10 .vg-bola');
-            const L = c.getTotalLength();
-            VG.animar(10, seg * vezes, (t) => {
-                const u = (t * vezes) % 1, k = t >= 1 ? 0 : (u < 0.5 ? u * 2 : 2 - u * 2), a = c.getPointAtLength(L * k);
-                p.setAttribute('transform', `translate(${a.x.toFixed(1)} ${a.y.toFixed(1)})`);
-                p.style.opacity = t >= 1 ? 0 : 1;
+        /* Pág. 4: um número em cada pedaço que sai da água; depois, os seis viram dois */
+        contar(seg = 7, instantaneo) {
+            const c = [...document.querySelectorAll('#page-4 .vg-conta')];
+            VG.q('#page-4 .vg-contas').classList.remove('vg-juntos');
+            VG.animar(4, seg, (t) => c.forEach((g, k) => { g.style.opacity = t * c.length >= k + 0.5 || t >= 1 ? 1 : 0; }), instantaneo);
+        },
+        dois() {
+            VG.pararAnimacao(4);
+            document.querySelectorAll('#page-4 .vg-conta').forEach(g => { g.style.opacity = 1; });
+            VG.q('#page-4 .vg-contas').classList.add('vg-juntos');
+        },
+        /* Pág. 6: a bola de luz visita um por um e para em cima da bússola, que roda feito um pião */
+        bola(seg = 13, instantaneo) {
+            const c = VG.q('#page-6 .vg-caminho'), b = VG.q('#page-6 .vg-bola'), a = VG.q('#page-6 .vg-piao'), L = c.getTotalLength();
+            VG.animar(6, seg, (t) => {
+                const anda = VG.suave(Math.min(1, t / 0.72)), roda = VG.limpar((t - 0.7) / 0.3), p = c.getPointAtLength(L * anda);
+                b.setAttribute('transform', `translate(${p.x.toFixed(1)} ${(p.y + 7 * Math.sin(t * 40)).toFixed(1)}) scale(${(1 + 0.05 * Math.sin(t * 70)).toFixed(3)})`);
+                b.style.opacity = Math.min(1, t * 12);
+                a.setAttribute('transform', `rotate(${(1260 * roda * (2 - roda)).toFixed(1)})`);
             }, instantaneo);
         },
-        /* Pág. 10: a luz lá embaixo cresce (moeda, prato, lagoa), o contrário da boca do poço da Parte 1: quatro cópias da
-           mesma arte, cada uma com a metade do tamanho da de trás */
-        luzinha: 0.27,
-        crescer(alvo, seg, instantaneo) {
-            const copias = document.querySelectorAll('#page-10 .vg-boca img'), de = VG.luzinha;
-            VG.animar(10, seg, (t) => {
-                const e = VG.luzinha = de * Math.pow(alvo / de, VG.suave(t));
-                copias.forEach((c, k) => { c.style.transform = `scale(${(e * 2 ** (copias.length - 1 - k)).toFixed(4)})`; });
+        /* Pág. 8: aparece, espera um pouco e some na névoa */
+        vulto(seg = 7, instantaneo) {
+            const g = VG.q('#page-8 .vg-vulto g');
+            VG.animar(8, seg, (t) => {
+                g.style.opacity = t >= 1 ? 0 : (0.62 * VG.suave(Math.min(1, t / 0.3)) * (1 - VG.suave(VG.limpar((t - 0.6) / 0.4)))).toFixed(3);
+                g.setAttribute('transform', `translate(${(46 * t).toFixed(1)} 0)`);
             }, instantaneo);
         },
-        /* Pág. 11: Axel abre um olho, depois o outro */
+        /* Pág. 9: cinco, quatro, três, dois, um, e o clarão */
+        contagem(seg = 6, instantaneo) {
+            const n = VG.q('#page-9 .vg-numero'), c = VG.q('#page-9 .vg-clarao'), fim = seg / (seg + 1.6);
+            VG.animar(9, seg + 1.6, (t) => {
+                const k = 5 - Math.floor(t / fim * 5);
+                n.textContent = t < fim ? k : '';
+                c.style.setProperty('--claro', t < fim ? 0 : (1 - (t - fim) / (1 - fim)).toFixed(3));
+            }, instantaneo);
+        },
+        /* Pág. 10: o azul do frio vai embora, e o vermelho toma conta */
+        esquentar(seg = 8, instantaneo) {
+            const v = VG.q('#page-10 .vg-frio');
+            VG.animar(10, seg, (t) => { v.style.setProperty('--frio', (1 - VG.suave(t)).toFixed(3)); }, instantaneo);
+        },
+        /* Pág. 12: o clarão; depois Axel abre um olho, só um, e o outro */
         olhos(seg = 5, instantaneo) {
-            const v = VG.q('#page-11 .vg-olhos');
-            VG.animar(11, seg, (t) => {
-                const abre = t < 0.28 ? 0.34 * VG.suave(t / 0.28) : t < 0.44 ? 0.34 - 0.16 * VG.suave((t - 0.28) / 0.16) : 0.18 + 1.82 * VG.suave((t - 0.44) / 0.56);
+            const v = VG.q('#page-12 .vg-olhos'), c = VG.q('#page-12 .vg-clarao');
+            VG.animar(12, seg, (t) => {
+                const u = VG.limpar((t - 0.16) / 0.84);
+                const abre = u < 0.28 ? 0.34 * VG.suave(u / 0.28) : u < 0.44 ? 0.34 - 0.16 * VG.suave((u - 0.28) / 0.16) : 0.18 + 1.82 * VG.suave((u - 0.44) / 0.56);
+                c.style.setProperty('--claro', t < 0.08 ? 1 : VG.limpar(1 - (t - 0.08) / 0.08).toFixed(3));
                 v.style.setProperty('--abre', abre.toFixed(3)); v.style.opacity = t >= 1 ? 0 : 1;
+            }, instantaneo);
+        },
+        /* Pág. 15: `v` vai de 0 a 1 e diz quanto do traço aparece; no fim, com `doFim`, o traço some pela ponta */
+        traco(nome, v) {
+            const p = VG.q(`#page-15 .vg-${nome}`), L = p.getTotalLength();
+            p.style.strokeDasharray = `${(L * v).toFixed(1)} ${L.toFixed(1)}`;
+            p.style.opacity = v > 0.001 ? 1 : 0;
+        },
+        caminho(seg = 5, instantaneo) {
+            VG.animar(15, seg, (t) => {
+                VG.traco('ida', VG.limpar(t * 2)); VG.traco('volta', VG.limpar(t * 2 - 1)); VG.traco('segue', 0);
+                VG.q('#page-15 .vg-falsa').style.opacity = t >= 1 ? 1 : 0;
+                VG.q('#page-15 .vg-verdadeira').style.opacity = 0;
+            }, instantaneo);
+        },
+        /* Grauben apaga a volta e segue em frente, até a outra praia */
+        desdobrar(seg = 6, instantaneo) {
+            VG.animar(15, seg, (t) => {
+                VG.traco('ida', 1); VG.traco('volta', VG.limpar(1 - t / 0.4)); VG.traco('segue', VG.suave(VG.limpar((t - 0.45) / 0.5)));
+                VG.q('#page-15 .vg-falsa').style.opacity = 0;
+                VG.q('#page-15 .vg-verdadeira').style.opacity = t > 0.95 ? 1 : 0;
             }, instantaneo);
         },
         /* Botões das gravuras que fazem mais do que trocar a cena */
         aoIr: {
-            1: { 1: () => VG.acender() },
-            6: { 3: () => VG.esfriar() },
-            7: { 1: () => VG.subir() },
-            8: { 1: () => { VG.luzAgora = 1; VG.encolherLuz(0.5); } },
-            10: { 0: () => VG.voz(2), 1: () => { VG.luzinha = 0.27; VG.crescer(3, 6); } },
-            11: { 3: () => VG.olhos() }
+            1: { 1: () => VG.subir() },
+            2: { 1: () => VG.agulha(2) },
+            4: { 0: () => VG.contar() },
+            6: { 1: () => VG.bola() },
+            7: { 1: () => VG.agulha(7) },
+            8: { 3: () => VG.vulto() },
+            9: { 2: () => VG.contagem() },
+            10: { 2: () => VG.esquentar() },
+            12: { 1: () => VG.olhos() },
+            13: { 2: () => VG.agulha(13) },
+            15: { 1: () => VG.caminho() }
         }
     };
     if (typeof document !== 'undefined') document.addEventListener('click', (ev) => {

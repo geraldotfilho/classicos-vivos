@@ -1,69 +1,94 @@
-// PROVISÓRIO (noite de 2026-12-26): monta viagem-ao-centro-da-terra/parte-2.html a partir do texto do caderno. Sai do repositório
-// quando a parte estiver pronta; depois disso, parte-2.html se edita direto, como a Parte 1.
+// PROVISÓRIO (noite de 2026-12-27): monta viagem-ao-centro-da-terra/parte-3.html a partir do texto do caderno. Sai do repositório
+// quando a parte estiver pronta; depois disso, parte-3.html se edita direto, como a Parte 1.
 import { readFileSync, writeFileSync } from 'node:fs';
-const md = readFileSync('docs/cadernos/viagem-classico-parte-2-texto.md', 'utf8');
+const md = readFileSync('docs/cadernos/viagem-classico-parte-3-texto.md', 'utf8');
 const um = readFileSync('viagem-ao-centro-da-terra/parte-1.html', 'utf8');
 const secao = (t) => { const i = md.indexOf(`\n## ${t}`); if (i < 0) throw new Error('sem seção ' + t); const f = md.indexOf('\n## ', i + 4), b = md.slice(i + 1, f < 0 ? undefined : f).split('\n').slice(1).join('\n').trim(); const sub = (b.match(/^\*Subtítulo\*: *(.+)$/m) || [])[1]; return { sub, paras: b.replace(/^\*Subtítulo\*.*$/m, '').trim().split(/\n\s*\n/).map(p => p.trim()) }; };
 const semChave = (t) => t.replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '$1');
 const js = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
 /* Cada página: gravuras (m), pontos de toque (h: momento, palavra, emoji, x, y, w, h em %), gatilhos da narração (a: frase, momento ou ação) */
-const PRONTOS = ['calor', 'camadas', 'eco'];   // laboratórios que já podem abrir pelo livro
-const LAB = (n, nome, pasta, sub, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt, sub });
+const PRONTOS = (process.env.PRONTOS || '').split(',').filter(Boolean);   // laboratórios que já podem abrir pelo livro
+const LAB = (n, nome, pasta, src, alt) => ({ sec: `Laboratório ${n}`, cap: `🔬 Laboratório ${n} • ${nome}`, cor: 'text-teal-700', emoji: '🔬', lab: pasta, m: [[src, nome]], alt });
 const P = [
-    { sec: 'Capa', titulo: 'Parte 2: Por dentro da pedra', emoji: '🔦', m: [['p0-real', 'Lá embaixo é quente ou frio?']], alt: 'Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente', h: [[0, 'TERMÔMETRO', '🌡️', 50, 53, 9, 18]] },
-    { sec: '14.', cap: '✨ Capítulo 14 • O túnel que brilha', cor: 'text-amber-700', emoji: '✨', m: [['p1-raio', 'Um raio de sol no fundo do poço', '🌤️', 'O sol'], ['p1-real', 'As paredes se acenderam!', '✨', 'O túnel'], ['p1-escorrega', 'Volte aqui!', '💼', 'A pasta'], ['p1-caneca', 'Será que quebrou?', '🌡️', 'A caneca']],
-      alt: 'No fundo do poço, um raio de sol desce até Axel, ajoelhado diante do termômetro, enquanto o tio dança de alegria e Hans enrola a manta; depois, Hans levanta a lanterna num túnel de paredes vermelhas e douradas; o tio de Axel escorrega atrás da própria pasta; por fim, Axel encosta o termômetro no ouvido, ao lado de uma caneca de chá',
-      h: [[1, 'LANTERNAS', '🔦', 38, 44, 10, 18], [1, 'LAVA', '🌋', 4, 24, 24, 56]],
-      a: [['Hans tirou duas', 'momento', 0, 1], ['levantou a luz', 'acender'], ['Meu tio se sentou, pôs no colo', 'momento', 2], ['sentei num canto para pensar', 'momento', 3]],
-      extra: 'tunel' },
-    LAB(4, 'Está quente, está frio', 'calor', null, 'p2-real', 'Numa pedra lisa, dentro do túnel, uma caneca de chá que solta fumaça, um cantil, uma pedra e um termômetro antigo'),
-    { sec: '15.', cap: '🐚 Capítulo 15 • As paredes contam uma história', cor: 'text-orange-700', emoji: '🐚', m: [['p3-divisao', 'Como o senhor sabe?', '↔️', 'Os dois túneis'], ['p3-real', 'Uma concha dentro da montanha', '🐚', 'A concha'], ['p3-carvao', 'Achei melhor não contar', '🖐️', 'A mão preta'], ['p3-achados', 'O tatuzinho, o peixe e a folha', '🔦', 'Os achados']],
-      alt: 'O túnel se divide em dois, e o tio de Axel já entra por um deles, muito seguro, enquanto Axel aponta para os dois lados; depois, Axel toca uma concha de pedra numa parede de listras coloridas; Axel, de nariz preto de carvão, olha para o tio, que tem marcas de dedos pretos no rosto; por fim, três achados em fila: um bichinho parecido com um tatu-bola, um peixe e uma folha',
-      h: [[1, 'CONCHA', '🐚', 73, 34, 10, 16], [2, 'CARVÃO', '⚫', 8, 60, 30, 18], [3, 'FÓSSIL', '🦴', 18, 52, 60, 34]],
-      a: [['As paredes mudaram', 'momento', 1], ['a parede ficou preta', 'momento', 2], ['Pus os três achados em fila', 'momento', 3]] },
-    LAB(5, 'O bolo de pedra', 'camadas', null, 'p4-real', 'Um bloco de pedra em camadas coloridas, como um bolo, cortado ao meio com um fio; nas camadas aparecem conchas, um peixe e uma folha'),
-    { sec: '16.', cap: '💧 Capítulo 16 • O último gole', cor: 'text-sky-700', emoji: '💧', m: [['p5-parede', 'Ninguém veio abrir', '✊', 'A parede'], ['p5-cantil', 'Eu vi', '👀', 'O cantil'], ['p5-real', 'Guardei para você', '💧', 'O gole'], ['p5-maos', 'O túnel da esquerda', '🤝', 'As mãos']],
-      alt: 'O túnel acaba numa parede de pedra, e o tio de Axel bate nela como se fosse uma porta; depois, ele guarda o cantil dentro do casaco, e Axel, sentado longe, vê e fica triste; o tio, ajoelhado, dá o último gole de água a Axel; por fim, os três, de mãos dadas, diante de um túnel escuro',
-      h: [[1, 'CANTIL', '💧', 72, 38, 14, 24], [2, 'CANTIL', '💧', 42, 50, 11, 18], [3, 'TÚNEL', '🕳️', 36, 12, 26, 22]],
-      a: [['guardou o cantil dentro do casaco', 'momento', 1], ['Meu tio se ajoelhou', 'momento', 2], ['Hans me levantou do chão', 'momento', 3]] },
-    { sec: '17.', cap: '👂 Capítulo 17 • Hans escuta a pedra', cor: 'text-indigo-700', emoji: '👂', m: [['p6-lanterna', 'A luz foi embora', '🔦', 'A luz'], ['p6-real', 'Devagar', '👂', 'O ouvido'], ['p6-agua', 'Ponto para mim!', '💦', 'A água'], ['p6-espera', 'Já esfriou?', '☕', 'A espera']],
-      alt: 'De noite, Axel acorda e vê Hans se afastar pelo túnel com a lanterna, enquanto o tio dorme; depois, Hans encosta o ouvido na pedra, e Axel e o tio prendem a respiração; um fio de água fervendo pula da parede, o tio sacode a mão e Axel dança; por fim, os três olham três canecas que soltam fumaça',
-      h: [[1, 'OUVIDO', '👂', 68, 20, 14, 26], [2, 'RIO', '🏞️', 74, 44, 16, 48], [3, 'FUMAÇA', '💨', 28, 56, 46, 14]],
-      a: [['encostei a mão na parede', 'momento', 1], ['um fio de água pulou da pedra', 'momento', 2], ['Enchemos as canecas', 'esfriar']],
-      extra: 'vapor' },
-    { sec: '18.', cap: '🐋 Capítulo 18 • Um oceano no teto', cor: 'text-sky-700', emoji: '🐋', m: [['p7-sabado', 'Sábado', '🪙', 'O sábado'], ['p7-real', 'O que tem em cima da nossa cabeça?', '👆', 'O teto'], ['p7-frente', 'Quantas meias?', '🧦', 'Na frente'], ['p7-seco', 'O chão estava seco', '🔦', 'O chão']],
-      alt: 'Ao lado do riacho, o tio de Axel põe uma moeda na mão aberta de Hans; depois, um corte na terra mostra os três numa gruta pequena e, muito acima deles, o mar, com um navio e duas baleias; Axel anda sozinho, contando nos dedos; por fim, ele se abaixa com a lanterna e vê que o chão está seco',
-      h: [[0, 'MOEDA', '🪙', 47, 44, 9, 14], [1, 'OCEANO', '🌊', 2, 14, 34, 24], [1, 'BALEIA', '🐋', 38, 18, 28, 20]],
-      a: [['sabe o que tem em cima', 'subir'], ['No outro dia, o apressado era eu', 'momento', 2], ['Abaixei a lanterna', 'momento', 3]],
-      extra: 'corte' },
-    { sec: '19.', cap: '🌑 Capítulo 19 • Sozinho', cor: 'text-indigo-700', emoji: '🌑', m: [['p8-fim', 'O túnel acabou', '🧱', 'A parede'], ['p8-dobra', 'Abrir quando chegar ao centro', '📓', 'A dobra'], ['p8-caderno', 'Quem se perde, para', '✋', 'Parar'], ['p8-real', 'Era o meu nome!', '👂', 'O ouvido']],
-      alt: 'Axel, sozinho, de costas para uma parede que fecha o túnel, segura a lanterna de luz fraca; depois, à luz fraca, o dedo dele encosta na página dobrada do caderno, sem abrir; ele se senta e espera; por fim, no escuro, com o ouvido na pedra e os olhos fechados, ele sorri',
-      h: [[0, 'LANTERNA', '🔦', 38, 58, 9, 24], [1, 'CADERNO', '📓', 24, 24, 52, 56], [3, 'ORELHA', '👂', 68, 22, 12, 20]],
-      a: [['a luz começou a ficar amarela', 'encolherLuz'], ['Sentei no chão', 'momento', 2], ['um fiozinho de som', 'momento', 3]],
-      extra: 'luz' },
-    LAB(6, 'A voz que viaja', 'eco', null, 'p9-real', 'Uma gruta escura, de pedra azulada; círculos de luz se espalham pela parede e acendem os cristais'),
-    { sec: '20.', cap: '🗣️ Capítulo 20 • A voz na parede', cor: 'text-emerald-700', emoji: '🗣️', m: [['p10-real', 'Metade para ir, metade para voltar', '🗣️', 'A voz'], ['p10-luz', 'Uma moeda, um prato, uma lagoa', '💡', 'A luz'], ['p10-abraco', 'Meu tio, não', '🤗', 'Os braços']],
-      alt: 'Um corte na montanha mostra túneis que se juntam como os galhos de uma árvore; numa ponta, Axel, pequenininho, escuta a pedra; na outra, muito longe, o tio dele chama com as mãos em volta da boca; depois, uma luz dourada cresce no fundo do túnel; por fim, o tio, ajoelhado, abraça Axel, ao lado da lanterna acesa',
-      h: [[0, 'GALHOS', '🌳', 38, 10, 32, 52], [1, 'LUZ', '💡', 42, 34, 16, 32]],
-      a: [['a minha voz foi, e a dele voltou', 'voz'], ['Era do tamanho de uma moeda', 'crescer', null, null, 0.27], ['a moeda virou um prato', 'crescer', null, null, 1], ['o prato virou uma lagoa', 'crescer', null, null, 3], ['Caí bem nos braços dele', 'momento', 2]],
-      extra: 'voz' },
-    { sec: '21.', cap: '🍃 Capítulo 21 • Que barulho é esse?', cor: 'text-rose-700', emoji: '🍃', m: [['p11-acorda', 'Que nada, acabei de chegar', '🥖', 'O pão'], ['p11-beliscao', 'Ai!', '🤏', 'O beliscão'], ['p11-saida', 'Um olho só, como na torre', '👁️', 'A saída'], ['p11-mar', 'O outro olho', '👀', 'O outro olho']],
-      alt: 'Numa gruta clara, Axel, enrolado no casaco do tio, empurra um pão inteiro para ele, e Hans descansa ao fundo; depois, Axel se belisca, e o tio tapa a boca com as mãos para não contar o segredo; Axel sai da gruta com um olho aberto e o outro fechado; por fim, o que ele viu',
-      h: [[0, 'PÃO', '🥖', 34, 68, 15, 17], [1, 'VENTO', '🍃', 18, 46, 14, 14], [2, 'OLHO', '👁️', 38, 20, 14, 16], [3, 'ONDAS', '🌊', 20, 64, 70, 24]],
-      a: [['me belisquei', 'momento', 1], ['Calcei as botas', 'momento', 2], ['Depois abri o outro', 'olhos']],
-      extra: 'olhos' }
+    { sec: 'Capa', titulo: 'Parte 3: O que havia lá embaixo', emoji: '🌊', m: [['p0-real', 'Esta parte balança']], alt: 'Num mar imenso debaixo da terra, Axel, o tio dele e Hans navegam numa jangada com vela de cobertor; atrás, uma floresta de cogumelos gigantes; em cima, nuvens brancas sob um teto de pedra', h: [] },
+    { sec: '22.', cap: '🍄 Capítulo 22 • A floresta de cogumelos', cor: 'text-amber-700', emoji: '🍄', m: [['p1-real', 'Aqui ficam as ondas', '🌊', 'O mar'], ['p1-cogumelos', 'Como uma formiga no jardim', '🍄', 'Os cogumelos'], ['p1-medida', 'Muito obrigado, viu?', '🌡️', 'A medida'], ['p1-osso', 'E onde estão os bichos?', '🦴', 'O osso']],
+      alt: 'Na praia do mar de baixo, o tio de Axel mostra tudo de braços abertos, Axel olha espantado e Hans pega água num riacho; depois, os três, pequenininhos, no pé de cogumelos do tamanho de torres; o tio abraça um cogumelo, e Axel olha o termômetro de braços cruzados; por fim, os três olham para o mar, ao lado de um osso maior que Axel',
+      h: [[0, 'NUVENS', '☁️', 20, 10, 60, 28], [1, 'COGUMELOS', '🍄', 48, 2, 40, 45], [3, 'OSSO', '🦴', 19, 72, 34, 24]],
+      a: [['uma porção de guarda-sóis', 'olharAlto'], ['pendurei o termômetro', 'momento', 2], ['tropecei num galho branco', 'momento', 3]], extra: 'alto' },
+    { sec: '23.', cap: '🧭 Capítulo 23 • O porto de Grauben', cor: 'text-sky-700', emoji: '🧭', m: [['p2-real', 'Um nó muito bonito', '🪵', 'A jangada'], ['p2-bussola', 'A ponta vermelha mostra o que ficou para trás', '🧭', 'A bússola'], ['p2-peixe', 'Ele não tem olhos!', '🐟', 'O peixe'], ['p2-ferro', 'Dentes', '🦷', 'O ferro']],
+      alt: 'Na praia, os três amarram troncos para fazer a jangada; depois, vista do alto, a bússola na areia, com o mar em cima e os cogumelos embaixo, e a ponta vermelha virada para os cogumelos; na jangada, Hans segura um peixe sem olhos, e Axel abana a mão na frente dele; por fim, os três olham uma barra de ferro com cinco furos redondos em fila',
+      h: [[0, 'JANGADA', '🪵', 20, 70, 34, 23], [1, 'BÚSSOLA', '🧭', 33, 20, 34, 60], [2, 'PEIXE', '🐟', 34, 47, 15, 15], [3, 'DENTES', '🦷', 33, 57, 36, 16]],
+      a: [['Fiquei em pé na areia', 'agulha'], ['Hans pescou um', 'momento', 2], ['Puxamos de volta', 'momento', 3]], extra: 'agulha2' },
+    LAB(7, 'A mordida', 'mordida', 'p3-real', 'No chão da jangada, uma barra de ferro com cinco furos redondos em fila e três barras de massinha coloridas, cada uma com marcas de dentes diferentes'),
+    { sec: '24.', cap: '🦕 Capítulo 24 • Seis monstros, ou dois?', cor: 'text-indigo-700', emoji: '🦕', m: [['p4-seis', 'Um, dois, três, quatro, cinco, seis!', '👀', 'Os monstros'], ['p4-dois', 'Um ic-ti-os-sau-ro e um ple-si-os-sau-ro', '🌊', 'Os dois'], ['p4-ondas', 'Deita!', '🪢', 'As ondas'], ['p4-coluna', 'Outro!', '⛲', 'Lá longe']],
+      alt: 'Em volta da jangada saem da água um focinho, um olho, uma cauda, um pescoço comprido, umas costas redondas e uma nadadeira; depois, dois répteis marinhos gigantes, um azul com jeito de golfinho e um verde de pescoço comprido, se empurram na água; os três se seguram deitados na jangada, em cima de uma onda; por fim, com o mar calmo, Axel aponta uma coluna de água muito longe',
+      h: [[0, 'PESCOÇO', '🦕', 59, 6, 25, 27], [0, 'CAUDA', '🐋', 15, 60, 21, 32], [3, 'REMO', '🚣', 27, 57, 35, 38]],
+      a: [['Aí a jangada subiu', 'contar'], ['Hans olhava também', 'dois'], ['estava em pé, agarrado no mastro', 'momento', 1], ['Deitamos os três', 'momento', 2], ['O mar foi alisando', 'momento', 3]], extra: 'conta' },
+    { sec: '25.', cap: '🏝️ Capítulo 25 • A ilha que soprava', cor: 'text-emerald-700', emoji: '🏝️', m: [['p5-real', 'Uma chaleira enterrada', '⛲', 'A ilha'], ['p5-medida', 'Seis a cinco!', '🌡️', 'A poça'], ['p5-sabado', 'Sábado', '🪙', 'O sábado'], ['p5-cabelo', 'Por que está me olhando assim?', '⚡', 'O cabelo']],
+      alt: 'Axel pula da jangada para uma ilha de pedra, onde um jato de água sobe até as nuvens; depois, ajoelhado ao lado de uma poça quente, ele mergulha o termômetro num barbante e comemora, e o tio põe na boca o dedo queimado; na jangada, Hans estende a mão e o tio vira a bolsa molhada; por fim, o cabelo do tio está todo em pé, e uma nuvem preta cresce atrás dele',
+      h: [[0, 'GÊISER', '⛲', 31, 4, 13, 54], [0, 'ILHA', '🏝️', 5, 62, 34, 32]],
+      a: [['Pendurei o termômetro num barbante', 'momento', 1], ['Nisso, Hans estendeu a mão', 'momento', 2], ['Voltamos para a jangada', 'momento', 3]], extra: 'jato' },
+    { sec: '26.', cap: '⚡ Capítulo 26 • A bola de fogo', cor: 'text-violet-700', emoji: '⚡', m: [['p6-vento', 'Vai ter bolo?', '🌧️', 'A tempestade'], ['p6-real', 'Uma visita que quer conhecer a casa', '⚪', 'A bola'], ['p6-bota', 'A bota ficou', '🥾', 'A bota'], ['p6-areia', 'Areia!', '🏖️', 'A areia']],
+      alt: 'Na jangada, debaixo de chuva, Hans amarra Axel no mastro, e o tio berra alguma coisa para ele; depois, os três, amarrados e quietinhos, olham uma bola de luz que passeia e para em cima da bússola; o tio puxa Axel pela cintura, e a bota dele fica grudada na caixa de ferro; por fim, Axel e o tio, de mãos dadas, na jangada encalhada na areia',
+      h: [[0, 'RAIO', '⚡', 60, 14, 18, 34], [2, 'BOTA', '🥾', 40, 69, 9, 18], [2, 'ÍMÃ', '🧲', 30, 64, 10, 22]],
+      a: [['De repente, tudo parou', 'bola'], ['Fui tirar o pé', 'momento', 2], ['senti uma coisa debaixo de mim', 'momento', 3]], extra: 'bola' },
+    { sec: '27.', cap: '🧭 Capítulo 27 • A bússola diz que voltamos', cor: 'text-rose-700', emoji: '🧭', m: [['p7-real', 'Nem pede desculpa!', '☝️', 'A bronca'], ['p7-bussola', 'A ponta vermelha mostra a terra', '🧭', 'A bússola'], ['p7-pegadas', 'Nenhuma pegada', '🔎', 'A areia'], ['p7-trilha', 'Duas fileiras de pegadas', '👣', 'A trilha']],
+      alt: 'O tio de Axel briga com o mar, de dedo em pé, e uma onda molha as botas dele, enquanto Axel anota no caderno; vista do alto, a bússola na areia, com o mar embaixo e a mata em cima, e a ponta vermelha virada para a mata; Axel, abaixado, procura pegadas na areia lisa; por fim, duas fileiras de pegadas novas entram numa mata sem cor',
+      h: [[0, 'MAR', '🌊', 66, 52, 33, 38], [3, 'PEGADAS', '👣', 32, 42, 34, 57]],
+      ini: 0, a: [['Fiquei em pé na areia', 'agulha'], ['ficou vermelho. Depois ficou roxo', 'momento', 0], ['fui dar uma olhada', 'momento', 2], ['Na areia lisinha', 'momento', 3]], extra: 'agulha7' },
+    { sec: '28.', cap: '🌫️ Capítulo 28 • A floresta sem sombra', cor: 'text-stone-600', emoji: '🐘', m: [['p8-real', 'Cadê a minha sombra?', '👤', 'A sombra'], ['p8-mastodontes', 'Mas-to-don-tes', '🐘', 'Os bichos'], ['p8-cochicho', 'Mais perto! Mais longe!', '🤫', 'O cochicho'], ['p8-vulto', 'Não sei até hoje', '🌫️', 'O vulto']],
+      alt: 'Numa floresta sem cor, o tio de Axel pula para ver se a sombra dele aparece, e Axel olha para o chão; depois, uma família de mastodontes come folhas, e o filhote segura o rabo da mãe; escondidos atrás de uma folha, o tio aponta para a frente, e Axel puxa ele para trás; por fim, os dois vão embora de mãos dadas, e Axel olha para o fundo da mata',
+      h: [[0, 'SOMBRA', '👤', 26, 80, 36, 18], [0, 'FLORESTA', '🌳', 62, 8, 36, 60], [1, 'TROMBA', '🐘', 69, 41, 13, 22], [1, 'FILHOTE', '🐾', 50, 63, 11, 18]],
+      a: [['Um galho estalou', 'momento', 1], ['Então fez a coisa mais difícil', 'momento', 2], ['Bem no fundo da mata', 'vulto']], extra: 'vulto' },
+    { sec: '29.', cap: '💥 Capítulo 29 • A pressa de Axel', cor: 'text-red-700', emoji: '🌀', m: [['p9-real', 'O dedo se lembrou antes de mim', '👆', 'Os riscos'], ['p9-pressa', 'Depois, tio, depois!', '🪨', 'A pedra'], ['p9-longe', 'Cinco, quatro, três...', '⏱️', 'A contagem'], ['p9-ralo', 'Um mar na banheira', '🌀', 'O ralo']],
+      alt: 'Axel passa o dedo nos riscos de uma pedra, e o tio levanta os braços de alegria; depois, uma pedra enorme tapa o túnel, Axel sacode os braços com pressa, e o tio pede calma; na jangada, longe da praia, Axel e o tio tapam os ouvidos um do outro; por fim, o mar gira como a água de uma banheira e leva a jangada',
+      h: [[0, 'NOME', '✍️', 15, 24, 18, 26], [1, 'PEDRA', '🪨', 31, 9, 38, 30], [3, 'RALO', '🌀', 44, 44, 36, 36]],
+      a: [['Nunca tinha me acontecido aquilo', 'momento', 1], ['Meu tio contou no relógio', 'contagem'], ['A pedra sumiu', 'momento', 3]], extra: 'explosao' },
+    { sec: '30.', cap: '🌋 Capítulo 30 • Que sorte, um vulcão!', cor: 'text-orange-700', emoji: '🌋', m: [['p10-queda', 'Foi culpa minha!', '🌊', 'A descida'], ['p10-pao', 'Gostinho de mar', '🥖', 'O pão'], ['p10-real', 'Que sorte!', '🌋', 'O calor'], ['p10-relogio', 'Quando vem o próximo?', '⏱️', 'A espera']],
+      alt: 'Os três descem na jangada por um túnel cheio de água, como num escorregador; depois, com a água parada, Axel reparte o último pão em três pedaços; está tudo vermelho e quente, Axel abana a fumaça e o tio bate palmas de alegria; por fim, os dois esperam, o tio com o relógio na mão e Axel olhando para cima',
+      h: [[1, 'PÃO', '🥖', 37, 63, 29, 14], [2, 'FUMAÇA', '💨', 14, 16, 20, 45]],
+      a: [['De repente, o barulho acabou', 'momento', 1], ['Só que foi esquentando', 'esquentar'], ['O que será que empurrava', 'momento', 3]], extra: 'calor' },
+    LAB(8, 'O fôlego do vulcão', 'folego', 'p11-real', 'Um corte numa montanha mostra um cano comprido, cheio de pedra derretida cor de laranja, com bolhas de vários tamanhos presas dentro dela'),
+    { sec: '31.', cap: '🍇 Capítulo 31 • Que lugar é este?', cor: 'text-purple-700', emoji: '🍇', m: [['p12-luz', 'Ainda não, tio...', '🫧', 'O tranco'], ['p12-uvas', 'Neve não dá em cacho', '👁️', 'Um olho só'], ['p12-crianca', 'Stromboli!', '🌋', 'A menina'], ['p12-letra', 'Uma letra bem pequena', '📓', 'O caderno'], ['p12-hans', 'Sábado', '⛵', 'Hans']],
+      alt: 'A jangada sobe com um tranco, e Axel, de cachecol até o nariz, levanta o braço para pedir que esperem; depois, sentado na grama, ele abre um olho só diante de um cacho de uvas; uma menina de chapéu de palha aponta para a montanha que solta fumaça; o tio olha para o outro lado, e Axel encosta o nariz no caderno; por fim, Hans, num barco, acena e sorri',
+      h: [[0, 'CACHECOL', '🧣', 45, 32, 12, 24], [1, 'UVAS', '🍇', 54, 13, 12, 27], [2, 'STROMBOLI', '🌋', 53, 8, 24, 38]],
+      a: [['Abri um olho, só um', 'olhos'], ['uma menina de chapéu de palha', 'momento', 2], ['me empresta o caderno', 'momento', 3], ['Na beira da água', 'momento', 4]], extra: 'olhos' },
+    { sec: '32.', cap: '🐜 Capítulo 32 • Quem está mentindo?', cor: 'text-teal-700', emoji: '🐜', m: [['p13-pulga', 'Uma pulga atrás da orelha', '🍇', 'A pulga'], ['p13-real', 'Cadê as pegadas?', '☝️', 'O dedo'], ['p13-agulhas', 'Uma para cá, outra para lá', '🧭', 'As duas bússolas']],
+      alt: 'No tapete da sala, ao lado das pedras em fila e de um prato de uvas, Axel coça atrás da orelha; depois, Grauben, à mesa, aponta para uma página do caderno, enquanto Axel e o tio olham; por fim, as duas bússolas em cima do mapa, com as pontas vermelhas viradas para lados contrários',
+      h: [[0, 'PULGA', '🐜', 59, 45, 15, 24], [1, 'CADERNO', '📓', 42, 66, 20, 14], [2, 'MAPA', '🗺️', 5, 78, 88, 20], [2, 'AGULHAS', '🧭', 18, 30, 63, 47]],
+      a: [['foi lendo, folha por folha', 'momento', 1], ['balançaram. Ninguém respirava', 'agulhas']], extra: 'agulhas' },
+    LAB(9, 'Qual delas mente?', 'agulhas', 'p14-real', 'Em cima da mesa, duas bússolas iguais, um caderno aberto e uma porção de agulhinhas vermelhas e brancas em volta de uma luz azulada'),
+    { sec: '33.', cap: '🌙 Capítulo 33 • A página dobrada', cor: 'text-indigo-700', emoji: '🌙', m: [['p15-caderno', 'Em que dia ela mudou?', '📓', 'O caderno'], ['p15-mapa', 'A gente nunca voltou!', '🗺️', 'O caminho'], ['p15-danca', 'Eu disse!', '🪑', 'A dança'], ['p15-real', 'Por via das dúvidas', '👖', 'A cama']],
+      alt: 'Axel e Grauben, à mesa, entendem tudo de uma vez diante do caderno; depois, um mapa de massinha mostra o mar entre duas praias, uma com cogumelos e outra com árvores sem cor, e o caminho da jangada vai de uma até a outra; o tio dança com os dois pela sala; por fim, de noite, Axel está na cama vestido de calça e casaco, com o cachecol na cadeira e as botas no chão, e a luz do corredor entra pela porta',
+      h: [[1, 'CAMINHO', '🗺️', 38, 22, 42, 62], [3, 'CALÇA', '👖', 35, 45, 22, 16]],
+      a: [['No mapa, eu tinha riscado', 'caminho'], ['Grauben apagou a volta', 'desdobrar'], ['Dançou com Grauben', 'momento', 2], ['De noite, a luz do corredor', 'momento', 3]], extra: 'mapa' },
+    { sec: 'O que é de verdade?', cap: '🍎 O que é de verdade?', cor: 'text-lime-700', emoji: '🍎', m: [['p16-real', 'Prometi a Grauben']], alt: 'Em cima da mesa, um caderno aberto e, em volta, uma maçã cortada, um vulcão, a Terra aberta com o meio brilhante, um fóssil, um cogumelo e uma bússola', h: [] }
 ];
 
-const img = (n) => `./imagens/parte-2/${n}.webp`;
-const estrelas = [[505, 60, 1.1], [560, 118, .8], [610, 72, 1], [655, 150, .7], [700, 58, 1.2], [742, 128, .8], [790, 88, 1], [838, 150, .7], [880, 66, 1.1], [930, 120, .9], [975, 78, 1], [455, 118, .8], [690, 262, .6], [760, 268, .5], [300, 250, .7], [1060, 230, .8], [210, 420, .6], [1130, 430, .7]];
+const img = (n) => `./imagens/parte-3/${n}.webp`;
+/* A agulha é a mesma em todo o livro: ponta vermelha, ponta branca; r é o meio comprimento */
+const agulha = (classe, x, y, r) => `<g transform="translate(${x} ${y})"><g class="${classe}"><path d="M0 ${-r}L${r * .13} 0H${-r * .13}Z" fill="#DC2626" stroke="#7F1D1D" stroke-width="2.5" stroke-linejoin="round"/><path d="M0 ${r}L${r * .13} 0H${-r * .13}Z" fill="#FFFBEB" stroke="#78350F" stroke-width="2.5" stroke-linejoin="round"/></g><circle r="${r * .12}" fill="#B08642" stroke="#5B3A12" stroke-width="2.5"/></g>`;
+const svg = (q, dentro, classe = '') => `<svg class="vg-letras ${classe}" data-q="${q}" viewBox="0 0 1344 756" aria-hidden="true">${dentro}</svg>`;
+/* pág. 4: os seis pedaços, na ordem em que saem da água; o terceiro número diz de quem é cada um */
+const PEDACOS = [[226, 262, 1], [1142, 262, 2], [905, 34, 2], [1080, 500, 2], [300, 452, 1], [340, 70, 1]];
 const EXTRA = {
-    tunel: `<div class="vg-camada vg-escuro" data-q="1" aria-hidden="true"></div><svg class="vg-letras vg-brilhos" data-q="1" viewBox="0 0 1344 756" aria-hidden="true">${estrelas.map(([x, y, e], k) => `<g transform="translate(${x} ${y}) scale(${e})"><path style="animation-delay:${(k * 0.37 % 2.6).toFixed(2)}s" d="M0 -17L3 -3L17 0L3 3L0 17L-3 3L-17 0L-3 -3Z" fill="#FFF3C4"/></g>`).join('')}</svg>`,
-    vapor: `<svg class="vg-letras vg-vapor" data-q="2" viewBox="0 0 1344 756" aria-hidden="true">${[[1010, 640], [1070, 600], [1110, 650]].map(([x, y], k) => `<ellipse style="animation-delay:${k * 0.9}s" cx="${x}" cy="${y}" rx="44" ry="30"/>`).join('')}</svg><svg class="vg-letras vg-vapor" data-q="3" viewBox="0 0 1344 756" aria-hidden="true">${[[448, 525], [462, 525], [672, 520], [686, 520], [902, 530], [916, 530]].map(([x, y], k) => `<ellipse style="animation-delay:${(k * 0.7).toFixed(1)}s" cx="${x}" cy="${y}" rx="20" ry="34"/>`).join('')}</svg>`,
-    corte: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="${img('p7-real')}" alt="" draggable="false" loading="lazy"></div>`,
-    luz: `<svg class="vg-letras" data-q="1" viewBox="0 0 1344 756" aria-hidden="true">${['Abrir', 'quando', 'chegar', 'ao centro.'].map((t, k) => `<text x="758" y="${332 + k * 46}" font-size="30" text-anchor="middle" fill="#3B2314">${t}</text>`).join('')}</svg><div class="vg-camada vg-luz" data-q="1" aria-hidden="true"></div>`,
-    voz: `<svg class="vg-letras vg-voz" data-q="0" viewBox="0 0 1344 756" aria-hidden="true"><path class="vg-caminho" d="M1106 280 C1070 284 1040 280 1008 292 C970 308 930 334 896 350 C850 374 820 392 784 406 C740 428 710 446 672 462 C630 484 590 500 546 514 C500 532 460 542 420 553 C390 562 330 574 270 580" fill="none"/><g class="vg-bola" style="opacity:0"><circle r="34" fill="#FDE68A" opacity=".22"/><circle r="20" fill="#FDE68A" opacity=".5"/><circle r="9" fill="#FFFBEB"/></g></svg><div class="vg-boca" aria-hidden="true">${[8, 4, 2, 1].map(k => `<img src="${img('p10-luz')}" alt="" draggable="false" loading="lazy" style="transform:scale(${(k * 0.27).toFixed(3)})">`).join('')}</div>`,
-    olhos: `<div class="vg-camada vg-olhos" data-q="3" aria-hidden="true"></div>`
+    alto: `<div class="vg-camada vg-corte" data-q="1" aria-hidden="true"><img src="${img('p1-cogumelos')}" alt="" draggable="false" loading="lazy"></div>`,
+    agulha2: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
+    agulha7: svg(1, agulha('vg-ponteiro', 672, 379, 138)),
+    conta: svg(0, PEDACOS.map(([x, y, de], k) => `<g class="vg-conta" data-de="${de}" transform="translate(${x} ${y})" style="opacity:0"><circle r="34"/><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-seis">${k + 1}</text><text y="14" text-anchor="middle" font-size="42" fill="#fff" class="vg-dois">${de}</text></g>`).join(''), 'vg-contas'),
+    jato: svg(0, [[492, 330], [522, 360], [556, 340], [508, 300], [540, 310], [476, 372], [570, 372]].map(([x, y], k) => `<circle style="animation-delay:${(k * .31).toFixed(2)}s" cx="${x}" cy="${y}" r="${5 + k % 3 * 2}"/>`).join(''), 'vg-jato'),
+    bola: svg(1, `<path class="vg-caminho" d="M1190 30 C1090 90 900 20 760 90 C640 150 560 120 520 230 C500 300 560 300 620 260 C680 220 740 300 800 270 C880 240 960 330 1066 420" fill="none"/><g transform="translate(1066 458) scale(1 .45)"><g class="vg-piao"><path d="M0 -24L6 0H-6Z" fill="#DC2626"/><path d="M0 24L6 0H-6Z" fill="#fff"/></g></g><g class="vg-bola" style="opacity:0"><circle r="70" fill="#BFDBFE" opacity=".16"/><circle r="44" fill="#DBEAFE" opacity=".38"/><circle r="25" fill="#F8FAFC"/><path d="M-12 -4Q0 -16 12 -4" stroke="#93C5FD" stroke-width="3" fill="none"/></g>`),
+    vulto: `<svg class="vg-letras vg-vulto" data-q="3" viewBox="0 0 1344 756" aria-hidden="true"><g style="opacity:0"><ellipse cx="724" cy="96" rx="30" ry="36"/><path d="M724 128C770 130 790 170 786 250L776 400H738L724 300L710 400H672L662 250C658 170 678 130 724 128Z"/></g></svg>`,
+    explosao: svg(0, `<g font-size="92" text-anchor="middle"><text x="366" y="296" fill="#1F2430">A</text><text x="286" y="300" fill="none"></text><text x="363" y="293" fill="none" stroke="#D6D3D1" stroke-width="1.5" opacity=".5">A</text></g>`)
+        + svg(2, `<text class="vg-numero" x="672" y="170" font-size="150" text-anchor="middle" fill="#FFFBEB" stroke="#7C2D12" stroke-width="10" paint-order="stroke" stroke-linejoin="round"></text>`)
+        + `<div class="vg-camada vg-clarao" data-q="2" aria-hidden="true"></div>`
+        + svg(3, `<g transform="translate(874 452) scale(1 .46)">${[60, 104, 152, 204].map((r, k) => `<circle r="${r}" style="animation-duration:${2.2 + k * .9}s" stroke-dasharray="${r * 1.5} ${r * .9} ${r * .7} ${r * 1.1}"/>`).join('')}</g>`, 'vg-giro'),
+    calor: `<div class="vg-camada vg-frio" data-q="2" aria-hidden="true"></div>`,
+    olhos: `<div class="vg-camada vg-clarao" data-q="1" aria-hidden="true"></div><div class="vg-camada vg-olhos" data-q="1" aria-hidden="true"></div>`,
+    agulhas: svg(2, agulha('vg-ponteiro vg-certa', 435, 407, 122) + agulha('vg-ponteiro vg-torta', 904, 407, 122)),
+    /* pág. 15: a ida, a volta que a bússola inventou e o resto do caminho, que é a volta desvirada */
+    mapa: svg(1, `<path class="vg-ida" d="M842 178C800 250 600 260 560 330C536 372 590 400 660 420"/><path class="vg-volta" d="M660 420C770 440 900 400 960 330C1000 280 1040 220 1050 168"/><path class="vg-segue" d="M660 420C770 440 860 470 850 520C846 560 860 590 852 634"/><g class="vg-partida" transform="translate(842 178)"><circle r="17"/></g><g class="vg-chegada vg-falsa" transform="translate(1050 168)" style="opacity:0"><circle r="17"/></g><g class="vg-chegada vg-verdadeira" transform="translate(852 634)" style="opacity:0"><circle r="17"/><circle r="28" fill="none" stroke="#DC2626" stroke-width="5"/></g>`, 'vg-mapa')
 };
 const regras = []; const paginas = P.map((p, i) => {
     const s = secao(p.sec), texto = s.paras.map(t => p.lab ? semChave(t) : t);
@@ -94,46 +119,56 @@ const CSS = cssComum.replace(`.drop-zone-target:not([data-vg]) .vg-letras`, `.dr
     .replace(/        \.vg-lado[^\n]*\n/g, '').replace(/        \.vg-momento\.vg-extra[^\n]*\n/, '') + `
         /* Véus e cópias da cena que se mexem: só no momento deles */
         .vg-camada { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; visibility: hidden; contain: strict; }
-        .drop-zone-target[data-vg="1"] .vg-camada[data-q="1"], .drop-zone-target[data-vg="3"] .vg-camada[data-q="3"] { visibility: visible; }
+        .drop-zone-target[data-vg="1"] .vg-camada[data-q="1"], .drop-zone-target[data-vg="2"] .vg-camada[data-q="2"] { visibility: visible; }
 
-        /* Pág. 1: o túnel no escuro, e os pingos de vidro que piscam depois que a luz sobe */
-        .vg-escuro { opacity: 0; background: radial-gradient(circle at 43% 52%, rgba(6,5,12,0.35) 0%, rgba(6,5,12,0.97) 34%); }
-        .drop-zone-target:not([data-vg="1"]) .vg-brilhos { visibility: hidden; }
-        .vg-brilhos path { animation: vgPisca 2.6s ease-in-out infinite; }
-        @keyframes vgPisca { 0%, 100% { transform: scale(0.2); opacity: 0.1; } 50% { transform: scale(1); opacity: 1; } }
-
-        /* Pág. 6: vapor da água fervendo e das canecas; --forca cai enquanto a água esfria */
-        .vg-vapor { --forca: 1; }
-        .vg-vapor ellipse { fill: #fff; filter: blur(9px); opacity: 0; transform-box: fill-box; transform-origin: center; animation: vgVapor 3.6s ease-out infinite; }
-        @keyframes vgVapor { 0% { opacity: 0; transform: translateY(20px) scale(0.6); } 30% { opacity: calc(0.55 * var(--forca)); } 100% { opacity: 0; transform: translateY(-110px) scale(1.7); } }
-
-        /* Pág. 7: a câmera começa na gruta e sobe até o mar que está em cima */
+        /* Pág. 1: a câmera começa na areia, onde estão os três, e sobe até o chapéu dos cogumelos */
         .vg-corte img { width: 100%; height: 100%; object-fit: cover; display: block; will-change: transform; }
 
-        /* Pág. 8: a luz da lanterna encolhe */
-        .vg-luz { --luz: 1; background: radial-gradient(circle at 46% 47%, transparent calc(var(--luz) * 46%), rgba(5,8,18,0.94) calc(var(--luz) * 100%)); }
+        /* Pág. 4: seis pedaços numerados que viram dois bichos */
+        .vg-conta { transition: opacity 0.3s ease; }
+        .vg-conta circle { fill: #B45309; stroke: #FFFBEB; stroke-width: 5; transition: fill 0.5s ease; }
+        .vg-contas .vg-dois, .vg-contas.vg-juntos .vg-seis { display: none; }
+        .vg-contas.vg-juntos .vg-dois { display: inline; }
+        .vg-contas.vg-juntos [data-de="1"] circle { fill: #1D4ED8; }
+        .vg-contas.vg-juntos [data-de="2"] circle { fill: #15803D; }
 
-        /* Pág. 10: a luz lá embaixo cresce: a mesma arte dentro dela mesma */
-        .vg-boca { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity 0.45s ease; contain: strict; background: #10141d; }
-        .drop-zone-target[data-vg="1"] .vg-boca { opacity: 1; }
-        .vg-boca img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; will-change: transform;
-            -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%); }
+        /* Pág. 5: pingos que sobem no jato */
+        .vg-jato circle { fill: #fff; opacity: 0; animation: vgJato 2.2s ease-out infinite; }
+        @keyframes vgJato { 0% { opacity: 0; transform: translateY(60px); } 25% { opacity: 0.85; } 100% { opacity: 0; transform: translateY(-300px); } }
+
+        /* Pág. 8: o vulto no fundo da mata */
+        .drop-zone-target[data-vg="3"] .vg-vulto { opacity: 1; }
+        .vg-vulto g { fill: #8d8673; filter: blur(9px); }
+
+        /* Pág. 9: a contagem, o clarão e o mar que gira */
+        .vg-clarao { --claro: 0; background: radial-gradient(circle at 50% 42%, #fff 0%, #FFF7D6 45%, #FDBA74 100%); opacity: var(--claro); }
+        .vg-giro circle { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; opacity: 0.5; animation: vgGira 3s linear infinite; }
+        @keyframes vgGira { to { transform: rotate(360deg); } }
+
+        /* Pág. 10: o frio do túnel, que vai embora */
+        .vg-frio { --frio: 0; background: #0b2a4a; opacity: calc(var(--frio) * 0.78); }
+
+        /* Pág. 12: os olhos de Axel, que se abrem para o que está lá fora */
+        .vg-olhos { --abre: 0; background: radial-gradient(ellipse calc(62% + var(--abre) * 60%) calc(var(--abre) * 78%) at 50% 52%, transparent 58%, #2a1712 100%); opacity: 0; }
+
         .vg-caminho { stroke: none; }
 
-        /* Pág. 11: os olhos de Axel, que se abrem para o que está lá fora */
-        .vg-olhos { --abre: 0; background: radial-gradient(ellipse calc(62% + var(--abre) * 60%) calc(var(--abre) * 78%) at 50% 52%, transparent 58%, #2a1712 100%); }
+        /* Pág. 15: o caminho no mapa */
+        .vg-mapa path { fill: none; stroke: #7F1D1D; stroke-width: 11; stroke-linecap: round; }
+        .vg-mapa .vg-segue { stroke: #DC2626; }
+        .vg-mapa circle { fill: #7F1D1D; stroke: #FFFBEB; stroke-width: 5; }
 
         @media (prefers-reduced-motion: reduce) {
-            .vg-letras, .vg-boca { transition: none; }
-            .vg-brilhos path, .vg-vapor ellipse { animation: none; }
+            .vg-letras, .vg-conta, .vg-conta circle { transition: none; }
+            .vg-jato circle, .vg-giro circle { animation: none; }
         }
 
 `;
-const cab = um.slice(0, um.indexOf('    <style>')).replace(/<!-- enderecos:inicio[\s\S]*?enderecos:fim -->/, (m) => m.replaceAll('Parte 1: O papel que caiu do livro', 'Parte 2: Por dentro da pedra').replaceAll('parte-1.html', 'parte-2.html'));
+const cab = um.slice(0, um.indexOf('    <style>')).replace(/<!-- enderecos:inicio[\s\S]*?enderecos:fim -->/, (m) => m.replaceAll('Parte 1: O papel que caiu do livro', 'Parte 3: O que havia lá embaixo').replaceAll('parte-1.html', 'parte-3.html'));
 const corpo = `<body class="p-1 sm:p-2.5 select-none">\n<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><!-- sem-script:fim -->\n    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>\n`;
 const rodape = um.slice(um.indexOf('</script>', um.indexOf('window.LIVRO = {')));
 const fim = secao('Mensagem do fim').paras.join(' ');
-writeFileSync('viagem-ao-centro-da-terra/parte-2.html', `${cab}    <style>
+writeFileSync('viagem-ao-centro-da-terra/parte-3.html', `${cab}    <style>
 ${CSS}${cssLab}        /* Palavras para tocar na cena: só as do momento que está à vista */
         ${regras.join('\n        ')}
     </style>
@@ -141,43 +176,48 @@ ${CSS}${cssLab}        /* Palavras para tocar na cena: só as do momento que est
 ${corpo}
     <script>
     /* =========================================================================
-       VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 2: POR DENTRO DA PEDRA
-       Adaptação de Júlio Verne, capítulos XVIII a XXX. Rascunho.
-       Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-2.md.
-       Laboratórios 4, 5 e 6 (🔬): jogos em ./laboratorios/ (fichas em tools/laboratorios/<nome>/FICHA.md).
+       VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 3: O QUE HAVIA LÁ EMBAIXO
+       Adaptação de Júlio Verne, capítulos XXX a XLV. Rascunho.
+       Escaleta, decisões e arte: docs/cadernos/viagem-classico-parte-3.md.
+       Laboratórios 7, 8 e 9 (🔬): jogos em ./laboratorios/ (fichas em tools/laboratorios/<nome>/FICHA.md).
        ========================================================================= */
-${readFileSync('tools/arte/viagem-parte-2-molde.js', 'utf8')}${labJs}    window.LIVRO = {
+${readFileSync('tools/arte/viagem-parte-3-molde.js', 'utf8')}${labJs}    window.LIVRO = {
         obra: 'Viagem ao Centro da Terra',
         autor: 'Júlio Verne',
-        parte: 2,
+        parte: 3,
         totalPartes: 3,
         rascunho: true,
-        imagens: './imagens/parte-2/',
+        imagens: './imagens/parte-3/',
         fim: {
             mensagem: ${js(fim)}
         },
         acoes: {
             // Vai para um momento da página, pela palavra do texto ou pela narração
             momento: (api, ctx) => VG.ir(api, ctx.ponto.momento),
-            acender: (api, ctx) => { VG.ir(api, 1); VG.acender(3.2, ctx.instantaneo); },
-            esfriar: (api, ctx) => {
-                VG.ir(api, 3);
-                const falta = ctx.tempoAte && ctx.tempoAte({ paragrafo: 7, palavra: 'Por fim' });
-                VG.esfriar(falta > 2 ? Math.min(falta, 30) : 9, ctx.instantaneo);
+            olharAlto: (api, ctx) => { VG.ir(api, 1); VG.subir(8, ctx.instantaneo); },
+            agulha: (api, ctx) => { VG.ir(api, 1); VG.agulha(api.pagina, 4.5, ctx.instantaneo); },
+            contar: (api, ctx) => {
+                VG.ir(api, 0);
+                const falta = ctx.tempoAte && ctx.tempoAte({ paragrafo: 2, palavra: 'Seis!' });
+                VG.contar(falta > 4 ? Math.min(falta, 60) : 7, ctx.instantaneo);
             },
-            subir: (api, ctx) => { VG.ir(api, 1); VG.subir(8, ctx.instantaneo); },
-            encolherLuz: (api, ctx) => { VG.ir(api, 1); VG.luzAgora = 1; VG.encolherLuz(0.5, 7, ctx.instantaneo); },
-            voz: (api, ctx) => { VG.ir(api, 0); VG.voz(1, 7, ctx.instantaneo); },
-            crescer: (api, ctx) => {
-                VG.ir(api, 1);
-                if (ctx.ponto.escala === 0.27) VG.luzinha = 0.27;
-                VG.crescer(ctx.ponto.escala, ctx.ponto.escala === 0.27 ? 0.1 : 2.4, ctx.instantaneo);
+            dois: (api) => { VG.ir(api, 0); VG.dois(); },
+            bola: (api, ctx) => { VG.ir(api, 1); VG.bola(13, ctx.instantaneo); },
+            vulto: (api, ctx) => { VG.ir(api, 3); VG.vulto(7, ctx.instantaneo); },
+            contagem: (api, ctx) => {
+                VG.ir(api, 2);
+                const falta = ctx.tempoAte && ctx.tempoAte({ paragrafo: 6, palavra: 'BUM' });
+                VG.contagem(falta > 3 ? Math.min(falta, 30) : 6, ctx.instantaneo);
             },
-            olhos: (api, ctx) => { VG.ir(api, 3); VG.olhos(5, ctx.instantaneo); }
+            esquentar: (api, ctx) => { VG.ir(api, 2); VG.esquentar(8, ctx.instantaneo); },
+            olhos: (api, ctx) => { VG.ir(api, 1); VG.olhos(5, ctx.instantaneo); },
+            agulhas: (api, ctx) => { VG.ir(api, 2); VG.agulha(api.pagina, 4.5, ctx.instantaneo); },
+            caminho: (api, ctx) => { VG.ir(api, 1); VG.caminho(5, ctx.instantaneo); },
+            desdobrar: (api, ctx) => { VG.ir(api, 1); VG.desdobrar(6, ctx.instantaneo); }
         },
         paginas: [
 ${paginas}
         ]
     };
     ${rodape}`);
-console.log('parte-2.html montado:', P.length, 'páginas');
+console.log('parte-3.html montado:', P.length, 'páginas');

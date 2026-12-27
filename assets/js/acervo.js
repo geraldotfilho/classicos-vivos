@@ -40,5 +40,17 @@ window.ACERVO_PRODUCAO = [
         emoji: '🔦',
         cor: 'from-orange-500 to-red-700',
         href: './viagem-ao-centro-da-terra/parte-2.html'
+    },
+    {
+        id: 'viagem-ao-centro-da-terra-3',
+        obra: 'Viagem ao Centro da Terra',
+        parte: 3,
+        titulo: 'Viagem ao Centro da Terra: O que havia lá embaixo',
+        nota: 'Em produção: texto e ilustrações em rascunho. Obra de Júlio Verne.',
+        situacao: 'rascunho',
+        estante: null,
+        emoji: '🌊',
+        cor: 'from-sky-600 to-teal-800',
+        href: './viagem-ao-centro-da-terra/parte-3.html'
     }
 ];
