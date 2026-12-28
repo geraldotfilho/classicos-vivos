@@ -249,7 +249,7 @@ O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cor
 - Vozes e sons por ouvido humano. O sino do laboratório 9 é improvisado.
 - A leitura em voz alta comandando as cenas.
 - Nenhuma criança leu nem jogou.
-- Toleradas nas gravuras: Axel com uma bota só na areia (o texto explica), a cauda do ictiossauro ainda lembrando a de uma baleia, e o tio de casaco na contagem do vulcão.
+- Tolerada nas gravuras: Axel com uma bota só na areia (o texto explica). As outras foram refeitas em 2026-12-28 (§10).
 - No laboratório 7, em 1280 × 672, a legenda encosta na boca amarela no degrau "Duas mordidas".
 
 ## 9. O que observar com a criança
@@ -257,3 +257,27 @@ O que foi decidido sem o humano, com o motivo. A escaleta inteira (§1) e os cor
 - **8, O fôlego do vulcão**: percebe que a bolha grande foge do dedo e empurra mais? Avisa antes do tranco? Explica com as palavras dela por que o vulcão para?
 - **9, Qual delas mente?**: vê sozinha que a ponta trocou no caderno? Fala alguma coisa quando o caminho se desdobra? Sabe contar por que não havia pegada?
 - **No livro**: alguém desconfia da bússola antes de Axel?
+
+## 10. Gravuras refeitas depois da leitura do humano (2026-12-28)
+Ele viu bichos que não encaixam na página 5 e Hans sumindo da jangada, pediu uma revisão das 53 e autorizou refazer 14, até US$ 0,70. Pedidos: `tools/arte/viagem-classico-parte-3-revisoes.mjs`.
+
+| Página do livro | Gravura | O que não batia com o texto |
+| :--- | :--- | :--- |
+| 2 | `p1-medida` | O tio abraçava um cabo sem chapéu |
+| 5 | `p4-seis` | Duas cabeças de ictiossauro; as partes não formavam dois bichos |
+| 5 | `p4-dois` | A jangada estava vazia |
+| 5 | `p4-ondas` | A briga não aparecia |
+| 5 | `p4-coluna` | A pedra da ilha estragava a surpresa |
+| 6 | `p5-medida` | O gêiser estava no meio do mar, e não na ilha |
+| 6 | `p5-sabado` | O pagamento é na ilha, e não na jangada |
+| 6 | `p5-cabelo` | Faltava Hans |
+| 7 | `p6-bota` | Faltava a bússola em cima da caixa de ferro |
+| 7 | `p6-areia` | Faltava Hans, e a jangada era outra |
+| 10 | `p9-real` | A faca enferrujada era um torrão |
+| 10 | `p9-longe` | A jangada estava sem mastro e sem vela |
+| 11 | `p10-relogio` | O tio de casaco no calor, e Hans com suéter de manga curta |
+| 13 | `p12-crianca` | Faltava Hans |
+
+**Lição**: o crítico de imagem conferiu cada gravura com o pedido, e vários pedidos já erravam o texto ("na jangada", "duas pessoas"). Confira a gravura com o **parágrafo**, conte as pessoas em cena e compare com a gravura anterior e a seguinte.
+
+**O que ajudou**: para partes de um bicho saindo da água, descrever não bastou, e o modelo separou o focinho da cabeça. Funcionou montar antes uma colagem com o bicho inteiro da gravura vizinha e pedir só o acabamento.

@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra, Parte 3: 14 gravuras refeitas
+- O humano leu e achou bichos que não encaixavam na página 5 e Hans sumindo da jangada. Revisei as 53 gravuras ao lado do texto, mandei a lista, e ele autorizou refazer 14, até US$ 0,70. O motivo de cada uma e a lição: [caderno](cadernos/viagem-classico-parte-3.md) §10.
+- **Página 5**: agora são só dois bichos, o azul com cabeça e cauda e o verde com pescoço, casco e nadadeira; os números da contagem e o ponto da CAUDA mudaram de lugar com eles. Os três aparecem na jangada ao fundo, a briga aparece na cena das ondas, e a ilha não se entrega antes da hora.
+- **Hans** voltou a quatro cenas em que faltava (páginas 5, 6, 7 e 13). O gêiser e o pagamento estão na ilha, a bússola está em cima da caixa de ferro, e a faca é uma faca.
+- As descrições para leitor de tela acompanharam. Dois retoques sem API: a água atrás do pescoço verde e Axel ao lado do tio no pagamento.
+- Conferido no navegador, em pé e deitado: as 14 gravuras e a contagem dos monstros; `npm run conferir`. **Não conferido**: tablet de verdade. Gasto na API: **US$ 0,47** (17 imagens, 3 delas segundas tentativas).
+
 ## 2026-12-28 — Viagem ao Centro da Terra: arte nova e narração do posfácio (Parte 4, ainda rascunho)
 - Autorizado pelo humano ("Autorizo o uso da api"; depois, "Pode usar api no que for necessário para me entregar a melhor qualidade que você pensou"). A publicação na estante **não** foi aprovada: segue rascunho.
 - **Arte**: oito cenas de massinha, entre elas Júlio Verne escrevendo, os três com o polegar no nariz e a touca de banho ([caderno](cadernos/viagem-classico-parte-4.md) §4). Duas refeitas por um detalhe.

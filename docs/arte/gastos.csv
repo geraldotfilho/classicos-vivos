@@ -167,3 +167,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids tio-curioso",1,1,2420,1120,1771,0.0253
 2026-12-28T05:49,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-4.mjs",8,8,26915,8960,17304,0.2195
 2026-12-28T05:53,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-4.mjs --ids p4-julio-v2,p9-touca-v2",2,2,3905,2240,2112,0.0444
+2026-12-28T12:10,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3-revisoes.mjs",14,14,37341,16240,28263,0.3776
+2026-12-28T12:14,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-3-revisoes.mjs --ids p4-seis-v2,p5-sabado-v2,p6-areia-v2",3,3,5506,3920,7585,0.0914

@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-031a1cf7b861';
+const CACHE = 'classicos-vivos-561da2149bbc';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "7b67b572"
+        "04763acd"
     ],
     [
         "./assets/js/texto.js",
@@ -2781,7 +2781,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p1-medida.webp",
-        "856e51cd"
+        "ab7b4285"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p1-osso.webp",
@@ -2805,7 +2805,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p10-relogio.webp",
-        "d9708e9f"
+        "e9bc6ae4"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p11-real.webp",
@@ -2813,7 +2813,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p12-crianca.webp",
-        "2959a3e8"
+        "73eb5204"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p12-hans.webp",
@@ -2889,27 +2889,27 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p4-coluna.webp",
-        "5eddbec8"
+        "0a267f13"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p4-dois.webp",
-        "d29cf65b"
+        "27bfabcf"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p4-ondas.webp",
-        "1f8479ee"
+        "8a6abf10"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p4-seis.webp",
-        "bdbbd81e"
+        "a9ee4435"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p5-cabelo.webp",
-        "4474ff10"
+        "e84c134b"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p5-medida.webp",
-        "fc06334f"
+        "e4d929aa"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p5-real.webp",
@@ -2917,15 +2917,15 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p5-sabado.webp",
-        "63e9ff7a"
+        "fcf5499d"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p6-areia.webp",
-        "ec1f1028"
+        "1c39ac19"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p6-bota.webp",
-        "4ab21199"
+        "e0f9599a"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p6-real.webp",
@@ -2969,7 +2969,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-longe.webp",
-        "88f0eedc"
+        "e1371619"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-pressa.webp",
@@ -2981,7 +2981,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-real.webp",
-        "405f71cc"
+        "04857707"
     ],
     [
         "./viagem-ao-centro-da-terra/imagens/parte-4/anning.webp",
@@ -3165,7 +3165,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "c2c586ab"
+        "58e7bcd4"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-4.html",
