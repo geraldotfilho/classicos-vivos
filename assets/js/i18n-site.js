@@ -139,7 +139,12 @@
             vgEmProducaoAria3: 'Viagem ao Centro da Terra, parte 3: em breve',
             boxsetViagemAria: 'Coleção Viagem ao Centro da Terra (6 a 10 anos): coleção completa com 3 partes. Toque para abrir.',
             compartilharViagemAria: 'Compartilhar Viagem ao Centro da Terra',
-            emBreveNovaObra: 'Em breve · Nova Adaptação',
+            proximaAdaptacao: 'Próxima adaptação',
+            novaViagem: 'Uma Nova Viagem ao Centro da Terra',
+            novaViagemSub: 'Rumo à Antártida',
+            boxsetNovaViagemAria: 'Uma Nova Viagem ao Centro da Terra, rumo à Antártida: a próxima adaptação. Em breve.',
+            proximaObraTitulo: 'Este livro vem aí!',
+            proximaObraTexto: 'Ele vai ser a próxima aventura dos Clássicos Vivos. A história ainda vai ser escrita, desenhada e gravada.',
             colecaoPrimeiroVolume: 'Primeiro Volume (1605)',
             toqueParaAbrir: 'Toque para abrir a coleção',
             fecharColecao: 'Recolher',
@@ -419,7 +424,12 @@
             vgEmProducaoAria3: 'Journey to the Center of the Earth, part 3: coming soon',
             boxsetViagemAria: 'Journey to the Center of the Earth Collection (ages 6 to 10): Complete collection with 3 parts. Tap to open.',
             compartilharViagemAria: 'Share Journey to the Center of the Earth',
-            emBreveNovaObra: 'Coming soon · New Adaptation',
+            proximaAdaptacao: 'Next adaptation',
+            novaViagem: 'A New Journey to the Center of the Earth',
+            novaViagemSub: 'Bound for Antarctica',
+            boxsetNovaViagemAria: 'A New Journey to the Center of the Earth, bound for Antarctica: the next adaptation. Coming soon.',
+            proximaObraTitulo: 'This book is on its way!',
+            proximaObraTexto: 'It will be the next Living Classics adventure. The story still has to be written, drawn and recorded.',
             colecaoPrimeiroVolume: 'First Volume (1605)',
             toqueParaAbrir: 'Tap to open the collection',
             fecharColecao: 'Collapse',
@@ -699,7 +709,12 @@
             vgEmProducaoAria3: 'Voyage au centre de la Terre, partie 3 : bientôt',
             boxsetViagemAria: 'Collection Voyage au centre de la Terre (6 à 10 ans) : Collection complète en 3 parties. Toucher pour ouvrir.',
             compartilharViagemAria: 'Partager Voyage au centre de la Terre',
-            emBreveNovaObra: 'Bientôt · Nouvelle Adaptation',
+            proximaAdaptacao: 'Prochaine adaptation',
+            novaViagem: 'Un nouveau voyage au centre de la Terre',
+            novaViagemSub: 'Cap sur l’Antarctique',
+            boxsetNovaViagemAria: 'Un nouveau voyage au centre de la Terre, cap sur l’Antarctique : la prochaine adaptation. Bientôt.',
+            proximaObraTitulo: 'Ce livre arrive !',
+            proximaObraTexto: 'Ce sera la prochaine aventure des Classiques Vivants. L’histoire reste à écrire, à dessiner et à enregistrer.',
             colecaoPrimeiroVolume: 'Premier Volume (1605)',
             toqueParaAbrir: 'Toucher pour ouvrir la collection',
             fecharColecao: 'Replier',
@@ -979,7 +994,12 @@
             vgEmProducaoAria3: 'Viaje al centro de la Tierra, parte 3: pronto',
             boxsetViagemAria: 'Colección Viaje al centro de la Tierra (6 a 10 años): Colección completa con 3 partes. Toca para abrir.',
             compartilharViagemAria: 'Compartir Viaje al centro de la Tierra',
-            emBreveNovaObra: 'Pronto · Nueva Adaptación',
+            proximaAdaptacao: 'Próxima adaptación',
+            novaViagem: 'Un nuevo viaje al centro de la Tierra',
+            novaViagemSub: 'Rumbo a la Antártida',
+            boxsetNovaViagemAria: 'Un nuevo viaje al centro de la Tierra, rumbo a la Antártida: la próxima adaptación. Pronto.',
+            proximaObraTitulo: '¡Este libro está por llegar!',
+            proximaObraTexto: 'Será la próxima aventura de los Clásicos Vivos. La historia todavía se va a escribir, dibujar y grabar.',
             colecaoPrimeiroVolume: 'Primer Volumen (1605)',
             toqueParaAbrir: 'Toca para abrir la colección',
             fecharColecao: 'Recoger',
@@ -1384,8 +1404,9 @@
         });
     }
 
-    /* Toque numa capa-teaser: aviso gentil de que o livro ainda está em produção */
-    function avisarEmProducao() {
+    /* Toque numa capa-teaser: aviso gentil de que o livro ainda está em produção
+       (ou, na estante reservada, `data-proxima-obra`, de que ele ainda vai ser feito) */
+    function avisarEmProducao(capa) {
         const d = DICIONARIO[idiomaAtual] || DICIONARIO[PT];
         let aviso = document.getElementById('aviso-em-producao');
         if (!aviso) {
@@ -1394,17 +1415,25 @@
             aviso.className = 'fixed inset-0 z-50 bg-indigo-950/70 flex items-center justify-center p-4';
             aviso.setAttribute('role', 'dialog');
             aviso.setAttribute('aria-modal', 'true');
+            aviso.setAttribute('aria-labelledby', 'aviso-em-producao-titulo');
+            const fechar = () => {
+                if (aviso.classList.contains('hidden')) return;
+                aviso.classList.add('hidden');
+                if (aviso._capa) aviso._capa.focus({ preventScroll: true });
+            };
             aviso.addEventListener('click', (e) => {
-                if (e.target === aviso || e.target.closest('[data-fechar-aviso]')) aviso.classList.add('hidden');
+                if (e.target === aviso || e.target.closest('[data-fechar-aviso]')) fechar();
             });
-            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') aviso.classList.add('hidden'); });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fechar(); });
             document.body.appendChild(aviso);
         }
+        aviso._capa = capa;
+        const proxima = capa.hasAttribute('data-proxima-obra');
         aviso.innerHTML = `
             <div class="w-full max-w-sm bg-amber-50 border-4 border-amber-400 rounded-3xl p-6 text-center shadow-2xl">
                 <p class="text-6xl" aria-hidden="true">🎨</p>
-                <h2 class="font-display font-bold text-2xl text-amber-950 mt-3">${escapar(d.emProducaoTitulo)}</h2>
-                <p class="font-semibold text-amber-900 mt-2">${escapar(d.emProducaoTexto)}</p>
+                <h2 id="aviso-em-producao-titulo" class="font-display font-bold text-2xl text-amber-950 mt-3">${escapar(proxima ? d.proximaObraTitulo : d.emProducaoTitulo)}</h2>
+                <p class="font-semibold text-amber-900 mt-2">${escapar(proxima ? d.proximaObraTexto : d.emProducaoTexto)}</p>
                 <button type="button" data-fechar-aviso class="btn-round mt-5 bg-amber-400 border-2 border-amber-600 text-amber-950 font-display font-bold text-lg px-6 py-2.5 rounded-2xl">${escapar(d.emProducaoOk)}</button>
             </div>`;
         aviso.classList.remove('hidden');
@@ -1440,7 +1469,8 @@
 
     function ligarInteracoes() {
         document.addEventListener('click', (e) => {
-            if (e.target.closest('[data-em-producao]')) avisarEmProducao();
+            const capa = e.target.closest('[data-em-producao]');
+            if (capa) avisarEmProducao(capa);
         });
         const chave = document.getElementById('chave-rascunhos');
         if (chave) chave.addEventListener('change', () => {

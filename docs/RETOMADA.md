@@ -27,7 +27,7 @@ Atualizado em **2026-12-28**. Só o que vale hoje: o passado está em [`HISTORIC
 | Viagem ao Centro da Terra | [4. Posfácio: Quem inventou a gente?](../viagem-ao-centro-da-terra/parte-4.html) | 10 | 📝 rascunho | pt | pt | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção completa (Partes 1, 2 e 3) publicada na estante principal** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md)). O **posfácio** (Parte 4, *Quem inventou a gente?*) está em rascunho desde 2026-12-28 ([caderno](cadernos/viagem-classico-parte-4.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção completa (Partes 1, 2 e 3) publicada na estante principal** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md)). O **posfácio** (Parte 4, *Quem inventou a gente?*) está em rascunho desde 2026-12-28 ([caderno](cadernos/viagem-classico-parte-4.md)). A **próxima adaptação** é a transposição, ***Uma Nova Viagem ao Centro da Terra*** (decisão do humano, 2026-12-28): a estante dela já está na página inicial, com cadeado e "Em breve", e a escrita só começa quando ele pedir ([plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md)).
 
 ## 2. Próximo passo
 
@@ -37,6 +37,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção 
 
 ## 3. O que espera o humano 🛑
 
+- **Dizer se quer uma capa ilustrada para a estante de *Uma Nova Viagem*** (uma imagem, centavos de dólar na API paga); hoje a capa é um desenho simples de gelo e aurora, feito em código.
 - **Ler e ouvir o posfácio de *Viagem*** (rascunho: `viagem-ao-centro-da-terra/parte-4.html`, já com as cenas novas e a narração gravada) e anotar na página "Viagem ao Centro da Terra: o posfácio para ler", na conta dele. Decisões a confirmar: [caderno](cadernos/viagem-classico-parte-4.md) §4 e §6. Se aprovar, *Dom Quixote* e *Robin Hood* ganham um parecido.
 - **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (após esta atualização, o tablet passa a baixar e aplicar versões novas automaticamente sempre que estiver online), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
 - **Olhar a página 5 da Parte 3 de *Viagem***: o bicho azul foi remontado de lado, na frente da jangada, com as três partes num corpo só.
@@ -52,6 +53,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção 
 
 ## 4. Ainda não conferido
 
+- Estante de *Uma Nova Viagem*: tablet de verdade.
 - *Viagem*, posfácio: tablet de verdade, a entonação das vozes (o agente não escuta) e as fontes fracas do caderno §3.
 - *Robin Hood* em inglês passou pelo navegador em 2026-12-23 (todas as páginas e as 24 atividades). Falta ver as canções inglesas tocando (letra e gravuras no tempo) e um tablet de verdade.
 - *Viagem*, Parte 3: tablet de verdade, vozes e sons dos laboratórios por ouvido humano, e a leitura em voz alta comandando as cenas.

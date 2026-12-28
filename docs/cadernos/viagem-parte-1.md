@@ -1,6 +1,6 @@
 # Caderno — Viagem ao Centro da Terra no Século XXI, Parte 1 (prólogo)
 
-> ⏸️ **Pausado (decisão do humano, 2026-12-24).** Primeiro sai o clássico de Verne: [`../PLANO-VIAGEM-CLASSICO.md`](../PLANO-VIAGEM-CLASSICO.md). Esta transposição vem depois, com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O que está abaixo continua valendo para ela, menos o título antigo.
+> ⏳ **A próxima adaptação da coleção (decisão do humano, 2026-12-28).** O clássico de Verne ([`../PLANO-VIAGEM-CLASSICO.md`](../PLANO-VIAGEM-CLASSICO.md)) já foi publicado, e esta transposição, ***Uma Nova Viagem ao Centro da Terra***, tem o lugar reservado na estante. **A escrita ainda não começou: espera ele pedir.** O que está abaixo continua valendo, menos o título antigo.
 
 Arquivo: `viagem-ao-centro-da-terra/parte-1.html` (ainda não existe) · Trecho de Verne: caps. 1–8 (Hamburgo: o pergaminho, o enigma, a decisão, a partida) · Título provisório: ***O Oráculo Que Disse Não Sei*** ❓
 

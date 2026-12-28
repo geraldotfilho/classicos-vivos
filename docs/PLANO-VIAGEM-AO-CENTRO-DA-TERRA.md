@@ -1,6 +1,6 @@
 # 🧊 Plano — Viagem ao Centro da Terra no Século XXI
 
-> ⏸️ **Pausado (decisão do humano, 2026-12-24).** Primeiro sai o clássico de Verne: [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md). Esta transposição vem depois, com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O que está abaixo continua valendo para ela, menos o título antigo.
+> ⏳ **A próxima adaptação da coleção (decisão do humano, 2026-12-28).** O clássico de Verne ([`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md)) já foi publicado, e esta transposição, ***Uma Nova Viagem ao Centro da Terra***, tem o lugar reservado na estante. **A escrita ainda não começou: espera ele pedir.** O que está abaixo continua valendo, menos o título antigo.
 
 **Fase 0 da receita geral: o Mapa da Obra.** Versão 2 (2026-11-08), reorganizada depois da conversa com o humano. A versão 1 (proposta inicial do agente, com personagens e divisão já superados) está em [`arquivo/viagem-plano-v1-2026-11-08.md`](arquivo/viagem-plano-v1-2026-11-08.md); a concepção original feita com o Gemini, em [`arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md`](arquivo/viagem-ao-centro-da-terra-concepcao-gemini.md).
 
@@ -119,7 +119,7 @@ As ideias de páginas da versão 1 para as partes seguintes (o poço de degelo, 
 
 1. 💬 O humano lê o argumento da Parte 1 e reage; ajustes até ele aprovar.
 2. Conversar as partes seguintes (a Antártida) no mesmo método: argumento maduro primeiro.
-3. 🛑 Aprovação do mapa. Depois: atualizar `assets/js/acervo.js` e os textos da estante (`assets/js/i18n-site.js`) com o título novo; Parte 1, fase 1 (escaleta ✋ e texto em rascunho).
+3. 🛑 Aprovação do mapa. A estante já existe, com o título novo (2026-12-28; `docs/arquitetura/IDIOMAS-E-SITE.md` §3.4). Depois: pôr o rascunho em `assets/js/acervo.js`; Parte 1, fase 1 (escaleta ✋ e texto em rascunho).
 
 ## 9. Andamento
 
