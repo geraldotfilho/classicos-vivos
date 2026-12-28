@@ -7,6 +7,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 ---
 
 ## 2026-12-28 — Viagem ao Centro da Terra, Parte 3: a barbatana do bicho azul
+- **Refeito no mesmo dia**: o humano apontou que as três partes, empilhadas, não cabiam num corpo só. O bicho azul agora passa de lado na frente da jangada, com cauda, barbatana e cabeça na mesma linha, nas distâncias do bicho inteiro da gravura "Os dois", e o corpo aparece de leve debaixo da água. Números, CAUDA e REMO acompanharam. O item seguinte descreve a primeira montagem, já trocada. Sem API.
 - O humano notou que o bicho azul da página 5 só mostrava duas partes, cabeça e cauda, e sugeriu uma no meio. Montei a barbatana das costas com a da gravura seguinte, sem API, e subi a cabeça para abrir espaço. Os números 1 e 6 e a descrição acompanharam.
 - **Pendente**: o texto e a voz contam "um olho" como sexto monstro, e a barbatana ficou sem número. Trocar por "uma barbatana" pede regravar duas frases, com autorização dele.
 - Conferido no navegador, em pé e deitado: a página 5 e a contagem; `npm run conferir`. **Não conferido**: tablet de verdade. Gasto: zero.

@@ -283,3 +283,5 @@ Ele viu bichos que não encaixam na página 5 e Hans sumindo da jangada, pediu u
 **O que ajudou**: para partes de um bicho saindo da água, descrever não bastou, e o modelo separou o focinho da cabeça. Funcionou montar antes uma colagem com o bicho inteiro da gravura vizinha e pedir só o acabamento.
 
 **Página 5, depois da leitura do humano**: o bicho azul ganhou a barbatana das costas, em montagem local. O sexto monstro do texto ainda é o olho; a troca por "uma barbatana" espera a autorização para regravar duas frases.
+
+**Lição da montagem**: antes de mostrar um bicho aos pedaços, desenhar o corpo inteiro por baixo. As partes ficam na mesma linha, na ordem e nas distâncias dele, e a cauda sai da água virada para o lado de onde vem o corpo. A primeira versão da barbatana foi refeita por falhar nisso.
