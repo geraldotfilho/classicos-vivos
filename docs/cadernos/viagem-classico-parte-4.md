@@ -64,7 +64,7 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 | `g-*.webp`, `c-*.webp` | 12 gravuras, folha de rosto, abertura e cinco recortes 16:9 para a cortina | Édouard Riou, edição Hetzel de 1867, exemplar digitalizado no Wikimedia Commons (`Voyage au centre de la Terre 1867 (…).jpg`); domínio público |
 | `nadar.webp` | Júlio Verne, cerca de 1878 | Nadar; domínio público |
 | `jovem.webp` | Júlio Verne aos 25 anos, 1853 | autor desconhecido; domínio público |
-| `cais.webp`, `nantes.webp` | Nantes, século 19 | Victor Girard; domínio público |
+| `cais.webp` | Nantes, século 19 | Victor Girard; domínio público |
 | `navio.webp` | o *Great Eastern*, que levou o cabo | Louis Le Breton; domínio público |
 | `cabo.webp` | o cabo do Atlântico, recorte da parte central | *Harper's Weekly*, 12/8/1865; domínio público |
 | `anning.webp` | Mary Anning com o cachorro Tray, antes de 1842 | pintura atribuída a "Mr. Grey"; domínio público |

@@ -24,6 +24,7 @@ Atualizado em **2026-12-28**. Só o que vale hoje: o passado está em [`HISTORIC
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | ✅ publicada | pt | pt | não |
 | Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | ✅ publicada | pt | pt | não |
 | Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | ✅ publicada | pt | pt | não |
+| Viagem ao Centro da Terra | [4. Posfácio: Quem inventou a gente?](../viagem-ao-centro-da-terra/parte-4.html) | 10 | 📝 rascunho | pt | voz do aparelho | não |
 <!-- situacao:fim -->
 
 Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção completa (Partes 1, 2 e 3) publicada na estante principal** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md)). O **posfácio** (Parte 4, *Quem inventou a gente?*) está em rascunho desde 2026-12-28 ([caderno](cadernos/viagem-classico-parte-4.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
