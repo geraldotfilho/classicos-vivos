@@ -9,7 +9,7 @@ Pedido do humano (2026-12-17), nas palavras dele: tradução com "equipe de espe
 ## 1. Onde a tradução mora e como liga no site
 
 - O motor já é bilíngue (AGENTS.md §2.8). O inglês de uma Parte é **um arquivo**: `<livro>/traducoes/parte-N.en.js`. Com ele presente, o seletor de idioma passa a oferecer English e o motor troca texto, palavras-chave, legendas, dicas da cena, atividades e mensagem de fim. Nenhuma mudança no HTML é necessária.
-- Depois de criar o arquivo: `npm run build` (o *service worker* passa a guardar o arquivo para leitura offline) e ajustar a descrição da Parte em `assets/js/i18n-site.js` (chave `en`), tirando "in Portuguese for now".
+- Depois de criar o arquivo: `npm run build` (o *service worker* passa a guardar o arquivo para leitura offline) e ajustar a descrição da Parte em `assets/js/sobre.js` (chave `en`), tirando "in Portuguese for now".
 - O que **não** muda com a tradução: imagens, animações, efeitos, **desafios** (*Você sabia?*, quiz: só em português), **canções gravadas** (a página em inglês toca a canção em português até existir a inglesa; ver `CANCOES.md`) e a **narração** (em inglês o motor usa a voz do aparelho até gravarmos a narração inglesa com o Gemini, que é paga: §8).
 
 ## 2. Variante: inglês britânico (en-GB)
@@ -119,7 +119,7 @@ Antes de `preparar`, rode `npm run exportar:traducoes` para a fonte `docs/traduc
 3. Para cada página, da capa (`00`) à última: rodar o fluxo do §4 com os prompts do §9, uma página de cada vez.
 4. Escrever `en/geral.json` (o revisor literário escreve a mensagem de fim; o revisor final confere).
 5. Se a Parte tem canções: `@letrista-en` escreve as letras e fichas, que vão num Claude Doc para o humano aprovar. Nada vai ao Lyria. Atualizar `CANCOES.md`.
-6. `montar`, `npm run conferir:traducoes` (0 erro, 0 aviso), `npm run build`, descrição da Parte em `assets/js/i18n-site.js`.
+6. `montar`, `npm run conferir:traducoes` (0 erro, 0 aviso), `npm run build`, descrição da Parte em `assets/js/sobre.js`.
 7. Conferir no navegador local uma página com atividade e uma com sincronia, em English.
 8. Caderno (§8 Traduções) e RETOMADA; commit no ramo da tarefa e merge na `main` (AGENTS.md §0.4/§6).
 

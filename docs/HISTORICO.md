@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Página para adultos (Sobre): as quatro abas refeitas
+- Pedido do humano: analisar, melhorar e atualizar todas as abas, com as lacunas de texto, a aparência e o uso.
+- **Texto**: tudo reescrito mais curto e sem jargão, em português, inglês, francês e espanhol. Corrigido o que venceu: a Parte 2 de *Robin Hood* não aparecia, *Dom Quixote* 5 a 8 e *Robin Hood* 4 a 6 constavam "só em português", e a receita citava modelos, sons e tamanhos de parte antigos. Entraram laboratórios, Mini Enciclopédia, canções, Modo Desafio, download, instalação no iPad e a próxima adaptação.
+- **Aparência e uso**: abas presas no alto; no Acervo, a capa das 17 partes, e cada uma abre o livro (no celular, em prateleiras que se arrastam); a receita virou linha do tempo com as duas paradas; privacidade num quadro que se abre; botão para a aba seguinte; zoom liberado.
+- **Para não vencer de novo**: o português mora só no `sobre.html`, as traduções em `assets/js/sobre.js`, e `npm run conferir:sobre` (dentro do `conferir`) compara o acervo com os livros. Regras em `docs/arquitetura/IDIOMAS-E-SITE.md` §2.8.
+- **Não conferido**: tablet de verdade, e as traduções por falantes nativos. Gasto: zero.
+
 ## 2026-12-28 — Estante reservada para Uma Nova Viagem ao Centro da Terra
 - Pedido do humano: "criar uma estante nova para guardar o lugar onde será lançada a próxima adaptação, que será Uma Nova Viagem ao Centro da Terra". O título deixa de ser provisório; a escrita não começou.
 - Quarta prateleira na página inicial, com cadeado e "Em breve", nos quatro idiomas, em tons de gelo e aurora para não se confundir com o clássico. O toque avisa que o livro ainda vai ser feito. Capa provisória só em CSS. Regras em `docs/arquitetura/IDIOMAS-E-SITE.md` §3.4.

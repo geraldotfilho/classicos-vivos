@@ -84,7 +84,7 @@ classicos-vivos/
 │   ├── js/  livro.js                    # O MOTOR dos livros (editado à mão)
 │   ├── js/  texto.js                    # frases, HTML e texto falado (motor + exportação)
 │   ├── js/  acervo.js                   # obras em produção (fila/rascunho): teasers da estante e lista para adultos
-│   ├── js/  i18n-site.js                # idiomas e interações da estante (index) e de sobre.html
+│   ├── js/  i18n-site.js, sobre.js      # idiomas e interações da estante (index); traduções e abas de sobre.html
 │   ├── css/ livro.css                   # estilo dos livros (editado à mão)
 │   ├── css/  tailwind.css · fonts.css · icons.css
 │   ├── fonts/                           # woff2 locais

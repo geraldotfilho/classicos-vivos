@@ -27,7 +27,7 @@ Cada livro é construído como uma aplicação web leve e autônoma (HTML5, CSS3
 | **Viagem ao Centro da Terra** | [1](./viagem-ao-centro-da-terra/parte-1.html) · [2](./viagem-ao-centro-da-terra/parte-2.html) · [3](./viagem-ao-centro-da-terra/parte-3.html) | português | português |
 <!-- situacao:fim -->
 
-Na fila: *Viagem ao Centro da Terra*, de Júlio Verne.
+Próxima adaptação: *Uma Nova Viagem ao Centro da Terra*, inspirada em Júlio Verne.
 
 ---
 

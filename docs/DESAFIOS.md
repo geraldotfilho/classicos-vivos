@@ -87,4 +87,4 @@ O leitor de referência desta camada é uma criança de **9 anos que lê sozinha
 
 Se o texto de um rascunho mudar na fase 3, releia os desafios daquela página (o validador confere o formato, não o conteúdo).
 
-Pendências: 🛑 o humano experimentar com uma criança maior e mandar notas; tradução dos desafios (en, fr, es); citar o modo Desafio em `sobre.html`; avaliar deixar o texto da página legível com o caderno aberto (hoje a criança fecha o caderno para reler, e ele lembra a etapa).
+Pendências: 🛑 o humano experimentar com uma criança maior e mandar notas; tradução dos desafios (en, fr, es); avaliar deixar o texto da página legível com o caderno aberto (hoje a criança fecha o caderno para reler, e ele lembra a etapa).

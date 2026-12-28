@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#78350F">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -35,23 +35,21 @@
     <link rel="manifest" href="./manifest.webmanifest">
     <link rel="apple-touch-icon" href="./assets/icones/icone-180.png">
     <style>
+        /* CSS próprio, sem classe nova do Tailwind: a página fica certa mesmo com um tailwind.css antigo guardado no aparelho */
         body {
             font-family: 'Nunito', sans-serif;
-            background: radial-gradient(circle at top, #312e81 0%, #1e1b4b 45%, #0f172a 100%);
+            background: radial-gradient(circle at top, #312e81 0%, #1e1b4b 45%, #0f172a 100%) fixed;
             min-height: 100vh;
             min-height: 100dvh;
             margin: 0;
             color: #1e293b;
         }
-        h1, h2, h3, .font-display {
-            font-family: 'Fredoka', sans-serif;
-        }
+        h1, h2, h3, h4, .font-display { font-family: 'Fredoka', sans-serif; }
         .paper {
             background: #FFFDF8;
             border: 6px solid #D97706;
             box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.7), 0 0 0 4px #78350F;
         }
-
         .btn-round {
             transition: transform 0.15s ease, box-shadow 0.15s ease;
             box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
@@ -60,49 +58,302 @@
             transform: translateY(3px);
             box-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
         }
+        a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #4F46E5; outline-offset: 2px; }
 
-        /* Abas estilizadas e acolhedoras com touch targets >= 48px */
+        /* Abas: quatro colunas iguais, presas no alto durante a rolagem */
         .tabs-nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 6px;
+            margin: 16px -6px 0;
+            padding: 8px 6px 10px;
+            background: #FFFDF8;
             border-bottom: 2px solid #FDE68A;
-            padding-bottom: 12px;
         }
         .tab-btn {
-            min-height: 48px;
-            padding: 10px 16px;
+            min-height: 60px;
+            padding: 6px 4px;
             border-radius: 16px;
             border: 2px solid #FCD34D;
             background: #FEF3C7;
             color: #78350F;
             font-family: 'Fredoka', sans-serif;
             font-weight: 600;
-            font-size: 0.95rem;
-            display: inline-flex;
+            font-size: 0.8rem;
+            line-height: 1.1;
+            display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 8px;
+            justify-content: center;
+            gap: 3px;
+            text-align: center;
             cursor: pointer;
-            transition: all 0.15s ease;
-            outline: none;
+            transition: background-color 0.15s ease, transform 0.15s ease;
         }
-        .tab-btn:hover {
-            background: #FDE68A;
-            border-color: #F59E0B;
-        }
-        .tab-btn:focus-visible {
-            outline: 3px solid #D97706;
-            outline-offset: 2px;
-        }
-        .tab-btn:active {
-            transform: scale(0.97);
-        }
+        .tab-btn span { max-width: 100%; }
+        .tab-emoji { font-size: 1.25rem; line-height: 1; }
+        .tab-btn:hover { background: #FDE68A; border-color: #F59E0B; }
+        .tab-btn:active { transform: scale(0.97); }
         .tab-btn.tab-ativo {
             background: #F59E0B;
             border-color: #B45309;
             color: #451A03;
             font-weight: 700;
-            box-shadow: 0 4px 10px -2px rgba(180, 83, 9, 0.35);
+        }
+        @media (min-width: 640px) {
+            .tabs-nav { gap: 8px; }
+            .tab-btn { flex-direction: row; gap: 8px; min-height: 52px; padding: 8px; font-size: 1rem; }
+        }
+
+        /* Blocos das abas */
+        .painel { padding-top: 20px; }
+        .painel.hidden { display: none; }
+        .painel > * + * { margin-top: 32px; }
+        .ancora { scroll-margin-top: 92px; }
+        .painel p, .painel li { font-weight: 600; line-height: 1.55; color: #334155; }
+        .painel strong { font-weight: 800; color: #1e293b; }
+        .painel p a { color: #4338CA; text-decoration: underline; }
+        .titulo { font-weight: 700; font-size: 1.4rem; line-height: 1.2; color: #78350F; margin-bottom: 12px; }
+        .titulo-g { font-size: 1.7rem; color: #451A03; }
+        .painel .abertura { font-size: 1.1rem; color: #1e293b; }
+        .painel .sub { font-family: 'Fredoka', sans-serif; color: #B45309; margin: 16px 0 8px; }
+        .painel .texto { margin-bottom: 12px; }
+        .painel .nota { margin-top: 14px; font-size: 0.92rem; color: #475569; }
+
+        .fatos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 18px 0; }
+        .fatos li {
+            background: #FEF3C7;
+            border-radius: 16px;
+            padding: 10px 8px;
+            text-align: center;
+            font-size: 0.85rem;
+            line-height: 1.25;
+        }
+        .fatos strong { display: block; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: 1.15rem; color: #78350F; }
+
+        .botao {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 48px;
+            padding: 10px 20px;
+            border-radius: 16px;
+            border: 2px solid;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            text-align: center;
+            cursor: pointer;
+        }
+        .botao-ambar { background: #FBBF24; border-color: #B45309; color: #451A03; }
+        .botao-claro { background: #FEF3C7; border-color: #F59E0B; color: #78350F; }
+        .botao-indigo { background: #4F46E5; border-color: #3730A3; color: #FFFFFF; }
+        .proxima { display: flex; width: 100%; }
+
+        .quadro { background: #FFFBEB; border: 2px solid #FCD34D; border-radius: 20px; padding: 16px; }
+        .quadro-forte { border-color: #F59E0B; }
+        .quadro-indigo { background: #EEF2FF; border-color: #A5B4FC; }
+        .quadro-indigo .titulo { color: #312E81; }
+        .quadro p + p { margin-top: 10px; }
+        .quadro .botao { margin-top: 14px; }
+
+        .linhas > li { display: flex; align-items: flex-start; gap: 12px; }
+        .linhas > li + li { margin-top: 14px; }
+        .linhas p { flex: 1; min-width: 0; }
+        .selo-emoji { flex: 0 0 36px; font-size: 1.6rem; line-height: 1.2; text-align: center; }
+        .tecla {
+            flex: 0 0 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            border: 2px solid #F59E0B;
+            background: #FFFFFF;
+            color: #78350F;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+            font-size: 1.15rem;
+        }
+        .tecla img { width: 28px; border-radius: 4px; }
+        .tecla-verde { border-color: #059669; color: #047857; }
+        .tecla-roxa { border-color: #7C3AED; color: #6D28D9; }
+
+        .abre { margin-top: 16px; background: #FFFFFF; border: 2px solid #FCD34D; border-radius: 14px; }
+        .abre summary {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-height: 48px;
+            padding: 10px 14px;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 600;
+            color: #78350F;
+            cursor: pointer;
+            list-style: none;
+        }
+        .abre summary::-webkit-details-marker { display: none; }
+        .abre summary::after { content: '＋'; margin-left: auto; font-weight: 700; }
+        .abre[open] summary::after { content: '－'; }
+        .abre-corpo { padding: 0 14px 14px; font-size: 0.95rem; }
+        .abre-corpo > * + * { margin-top: 10px; }
+        .abre-discreto { background: #F8FAFC; border-color: #E2E8F0; font-size: 0.9rem; }
+
+        .cartoes { display: grid; gap: 10px; }
+        .cartao { background: #FFFBEB; border: 2px solid #FCD34D; border-radius: 18px; padding: 14px; }
+        .cartao h3, .cartao h4 { font-weight: 700; font-size: 1.05rem; line-height: 1.25; color: #78350F; margin-bottom: 4px; }
+        .cartao p { font-size: 0.95rem; }
+        .cartao-verde { background: #ECFDF5; border-color: #6EE7B7; }
+        .cartao-verde h3 { color: #064E3B; }
+        .cartao-laranja { background: #FFF7ED; border-color: #FDBA74; }
+        .cartao-laranja h3 { color: #7C2D12; }
+
+        /* Como nasce cada parte: linha do tempo */
+        .trilha { counter-reset: passo; border-left: 4px solid #FCD34D; margin-left: 16px; }
+        .passo { position: relative; padding: 0 0 22px 28px; }
+        .passo:last-child { padding-bottom: 0; }
+        .passo::before {
+            counter-increment: passo;
+            content: counter(passo);
+            position: absolute;
+            left: -20px;
+            top: -4px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 999px;
+            background: #F59E0B;
+            border: 3px solid #FFFDF8;
+            color: #451A03;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 700;
+        }
+        .passo h4 { font-weight: 700; font-size: 1.12rem; line-height: 1.25; color: #451A03; margin-bottom: 4px; }
+        .passo .papel { font-size: 0.92rem; color: #475569; margin-top: 6px; }
+        .passo-parada { margin-bottom: 22px; padding: 14px; margin-left: 24px; background: #FFF1F2; border: 2px solid #FDA4AF; border-radius: 18px; }
+        .passo-parada::before { counter-increment: none; content: ''; left: -36px; top: 18px; width: 18px; height: 18px; background: #E11D48; }
+        .passo-parada h4 { color: #881337; }
+
+        /* Acervo */
+        .painel .atalhos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+        .painel .atalhos a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: #FEF3C7;
+            color: #78350F;
+            font-family: 'Fredoka', sans-serif;
+            text-decoration: none;
+        }
+        .obra { border: 2px solid #FCD34D; background: #FFFBEB; border-radius: 22px; padding: 16px 12px; }
+        .obra-verde { border-color: #6EE7B7; background: #ECFDF5; }
+        .obra-laranja { border-color: #FDBA74; background: #FFF7ED; }
+        .obra-nome { font-weight: 700; font-size: 1.5rem; line-height: 1.15; color: #451A03; }
+        .obra-verde .obra-nome { color: #064E3B; }
+        .obra-laranja .obra-nome { color: #7C2D12; }
+        .painel .obra-autor { font-size: 0.95rem; color: #64748B; margin-bottom: 8px; }
+        .fichas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .painel .fichas li { background: #FFFFFF; border-radius: 999px; padding: 4px 12px; font-size: 0.85rem; }
+        .volume { font-weight: 600; font-size: 1.05rem; color: #B45309; margin: 18px 0 8px; }
+        /* Celular: cada volume é uma prateleira que se arrasta para o lado, com a capa seguinte à vista */
+        .partes {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: 80%;
+            gap: 12px;
+            margin: 0 -12px;
+            padding: 2px 12px 8px;
+            overflow-x: auto;
+            overscroll-behavior-x: contain;
+            scroll-snap-type: x proximity;
+            scroll-padding-left: 12px;
+        }
+        .partes > li { scroll-snap-align: start; }
+        .parte {
+            display: block;
+            height: 100%;
+            overflow: hidden;
+            background: #FFFFFF;
+            border-radius: 16px;
+            box-shadow: 0 2px 0 rgba(120, 53, 15, 0.25), 0 0 0 1px rgba(120, 53, 15, 0.14);
+            transition: transform 0.15s ease;
+        }
+        .parte:active { transform: scale(0.98); }
+        .parte img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #FDE68A; }
+        .parte-txt { display: block; padding: 10px 14px 14px; font-size: 0.88rem; font-weight: 600; line-height: 1.4; color: #475569; }
+        .parte-rot { display: block; font-size: 0.8rem; font-weight: 700; color: #B45309; }
+        .obra-verde .parte-rot { color: #047857; }
+        .obra-laranja .parte-rot { color: #C2410C; }
+        .parte-txt strong { display: block; font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 1.05rem; line-height: 1.2; color: #1e293b; margin: 2px 0 4px; }
+        .proxima-obra {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px;
+            border-radius: 20px;
+            border: 2px dashed #818CF8;
+            background: #EEF2FF;
+        }
+        .proxima-emoji { font-size: 2.6rem; line-height: 1; }
+        .painel .etiqueta { font-size: 0.82rem; font-weight: 700; color: #4338CA; }
+        .proxima-obra h4 { font-weight: 700; font-size: 1.2rem; line-height: 1.2; color: #312E81; margin-bottom: 4px; }
+        .chave {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 48px;
+            padding: 10px 16px;
+            background: #FFFBEB;
+            border: 2px solid #FCD34D;
+            border-radius: 16px;
+            cursor: pointer;
+        }
+        .chave:focus-within { outline: 3px solid #4F46E5; outline-offset: 2px; }
+        #lista-rascunhos { margin-top: 12px; }
+
+        /* Quem faz */
+        .painel .citacao {
+            background: #FEF3C7;
+            border-left: 5px solid #D97706;
+            border-radius: 0 18px 18px 0;
+            padding: 16px;
+            margin-bottom: 14px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            font-style: italic;
+            line-height: 1.55;
+            color: #451A03;
+        }
+        .contatos { display: grid; gap: 10px; }
+        .contatos .botao { margin-top: 12px; }
+        .painel .endereco { font-size: 0.88rem; margin-top: 8px; user-select: all; }
+
+        @media (min-width: 480px) {
+            .partes { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; overflow: visible; }
+        }
+        @media (min-width: 640px) {
+            .fatos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+            .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .cartoes-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .quadro { padding: 22px; }
+            .titulo { font-size: 1.55rem; }
+            .titulo-g { font-size: 2rem; }
+            .linhas-uso { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
+            .linhas-uso > li + li { margin-top: 0; }
+            .obra { padding: 20px; }
+            /* Número ímpar de partes: a última ocupa a linha inteira, com a capa ao lado do texto */
+            .partes > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+            .partes > li:last-child:nth-child(odd) .parte { display: flex; align-items: center; }
+            .partes > li:last-child:nth-child(odd) img { flex: 0 0 48%; width: 48%; }
+            .ancora { scroll-margin-top: 84px; }
         }
 
         /* Bandeirinhas dos idiomas */
@@ -129,19 +380,26 @@
             pointer-events: none;
         }
         .btn-idioma:active { transform: scale(0.92); }
-        .btn-idioma.idioma-ativo {
-            background: #FEF3C7;
-            border-color: #F59E0B;
-        }
+        .btn-idioma.idioma-ativo { background: #FEF3C7; border-color: #F59E0B; }
         .btn-idioma.idioma-ativo img { opacity: 1; filter: none; }
         @media (min-width: 640px) {
             .btn-idioma { width: 40px; height: 36px; }
         }
+        /* Dedo: bandeirinhas com 44 px de altura no toque */
+        @media (pointer: coarse) {
+            .btn-idioma { height: 44px; padding: 10px 3px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            * { transition: none !important; scroll-behavior: auto !important; }
+        }
     </style>
 </head>
-<body data-pagina="sobre" class="flex flex-col items-center px-4 py-5 sm:py-8">
+<body data-pagina="sobre" class="flex flex-col items-center px-3 py-4 sm:px-4 sm:py-8">
 
-    <main class="paper w-full max-w-3xl rounded-[28px] p-5 sm:p-8 space-y-6">
+    <!-- O português mora aqui, uma vez só. As traduções (en, fr, es) ficam em assets/js/sobre.js, pela chave de `data-t`.
+         Mudou um texto daqui? Mude a mesma chave nos três idiomas. `npm run conferir:sobre` acusa chave que falta,
+         parte publicada fora do acervo e número de páginas errado. -->
+    <main class="paper w-full max-w-3xl rounded-[28px] p-4 sm:p-8">
 
         <!-- Cabeçalho -->
         <header class="flex flex-wrap items-center justify-between gap-3">
@@ -150,563 +408,359 @@
                 <h1 class="font-display font-bold text-3xl sm:text-4xl text-amber-950 leading-tight" data-i18n="sobreTituloPrincipal">Sobre o Clássicos Vivos</h1>
             </div>
             <div class="flex items-center gap-2">
-                <!-- Seletor de Idiomas -->
                 <div id="seletor-idiomas" data-icon-path="./assets/icones/"></div>
-                <a href="./index.html" class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-amber-400 border-2 border-amber-600 text-amber-950 text-xl sm:text-2xl flex items-center justify-center shadow min-h-[48px] min-w-[48px]" aria-label="Voltar para a biblioteca" title="Voltar para a biblioteca" data-i18n-aria="voltarBiblioteca" data-i18n-title="voltarBiblioteca">
+                <a href="./index.html" class="btn-round shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-amber-400 border-2 border-amber-600 text-amber-950 text-xl sm:text-2xl flex items-center justify-center min-h-[48px] min-w-[48px]" aria-label="Voltar para a biblioteca" title="Voltar para a biblioteca" data-i18n-aria="voltarBiblioteca" data-i18n-title="voltarBiblioteca">
                     <i class="ph-bold ph-books"></i>
                 </a>
             </div>
         </header>
 
-        <!-- Barra de Navegação por Abas -->
-        <nav class="tabs-nav" role="tablist" aria-label="Seções informativas sobre o Clássicos Vivos">
+        <!-- Abas: ficam presas no alto durante a rolagem -->
+        <nav class="tabs-nav" id="abas" role="tablist" aria-label="Seções desta página" data-t-aria="abasAria">
             <button type="button" role="tab" id="tab-btn-proposta" data-aba-alvo="proposta" aria-controls="tab-painel-proposta" aria-selected="true" class="tab-btn tab-ativo">
-                <i class="ph-bold ph-books"></i>
-                <span data-i18n="abaProposta">Proposta & Como Funciona</span>
+                <span class="tab-emoji" aria-hidden="true">📖</span><span data-t="aba1">Como funciona</span>
             </button>
             <button type="button" role="tab" id="tab-btn-receita" data-aba-alvo="receita" aria-controls="tab-painel-receita" aria-selected="false" class="tab-btn">
-                <i class="ph-bold ph-music-notes"></i>
-                <span data-i18n="abaReceita">A Nossa Receita</span>
+                <span class="tab-emoji" aria-hidden="true">🥣</span><span data-t="aba2">Nossa receita</span>
             </button>
             <button type="button" role="tab" id="tab-btn-acervo" data-aba-alvo="acervo" aria-controls="tab-painel-acervo" aria-selected="false" class="tab-btn">
-                <i class="ph-bold ph-eye"></i>
-                <span data-i18n="abaAcervo">Acervo & Produção</span>
+                <span class="tab-emoji" aria-hidden="true">📚</span><span data-t="aba3">Acervo</span>
             </button>
             <button type="button" role="tab" id="tab-btn-quemfaz" data-aba-alvo="quemfaz" aria-controls="tab-painel-quemfaz" aria-selected="false" class="tab-btn">
-                <i class="ph-bold ph-info"></i>
-                <span data-i18n="abaQuemFaz">Quem Faz & Contato</span>
+                <span class="tab-emoji" aria-hidden="true">👋</span><span data-t="aba4">Quem faz</span>
             </button>
         </nav>
 
-        <!-- ABA 1: PROPOSTA & COMO FUNCIONA -->
-        <div id="tab-painel-proposta" role="tabpanel" aria-labelledby="tab-btn-proposta" class="space-y-6">
-            <section class="space-y-2">
-                <p class="text-base sm:text-lg font-semibold leading-relaxed text-slate-800" data-i18n-html="introSobre">
-                    Uma biblioteca aberta de livros digitais interativos que aproxima crianças em fase de
-                    alfabetização e letramento (<strong>5 a 8 anos</strong>) das grandes obras da literatura
-                    universal, com ilustrações em aquarela, narração em português e interações pensadas
-                    para o toque no tablet.
-                </p>
+        <!-- ================= ABA 1: COMO FUNCIONA ================= -->
+        <div id="tab-painel-proposta" role="tabpanel" aria-labelledby="tab-btn-proposta" class="painel">
+            <section>
+                <p class="abertura" data-t="intro">Uma biblioteca aberta de livros digitais que aproxima as crianças dos grandes clássicos da literatura. As histórias são ilustradas, narradas e feitas para tocar com o dedo, no tablet, ao lado de um adulto.</p>
+                <ul class="fatos">
+                    <li><strong data-t="fato1a">3 obras</strong><span data-t="fato1b">17 partes para ler</span></li>
+                    <li><strong data-t="fato2a">5 a 8 anos</strong><span data-t="fato2b">Viagem: de 6 a 10</span></li>
+                    <li><strong data-t="fato3a">De graça</strong><span data-t="fato3b">sem anúncio nem cadastro</span></li>
+                    <li><strong data-t="fato4a">Sem internet</strong><span data-t="fato4b">depois de baixar</span></li>
+                </ul>
+                <a href="./index.html" class="btn-round botao botao-ambar"><i class="ph-bold ph-books" aria-hidden="true"></i><span data-t="irEstante">Ir para a estante</span></a>
             </section>
 
-            <!-- Aviso aos pais e responsáveis (o mesmo espírito do aviso que abre cada livro, livro.js: abrirPortao) -->
-            <section class="bg-amber-50/90 border-2 border-amber-400 rounded-2xl p-4 sm:p-6 space-y-3 shadow-sm">
-                <div class="flex items-center gap-2.5">
-                    <span class="text-2xl sm:text-3xl" aria-hidden="true">👨‍👩‍👧</span>
-                    <h2 class="font-display font-bold text-xl sm:text-2xl text-amber-950" data-i18n="avisoPaisTitulo">Aviso aos pais e responsáveis</h2>
-                </div>
-                <div class="text-sm sm:text-base font-semibold text-slate-700 space-y-2.5" data-i18n-html="avisoPaisTexto">
-                    <p class="leading-relaxed">Os livros foram feitos para a criança ler <strong>junto com um adulto</strong>. Recomendamos que você leia cada história antes (ou junto com a criança) e decida se ela combina com os valores da sua família. Na primeira vez que um livro é aberto no aparelho, um aviso pede a um adulto que o libere resolvendo uma conta, e escolha se libera só o português ou todos os idiomas.</p>
-                    <p class="leading-relaxed">Usamos inteligência artificial no texto, nas ilustrações e nas vozes, com revisão humana em português. <strong>As traduções foram feitas com IA e ainda não foram revisadas por falantes nativos</strong>: podem ter erros ou frases estranhas.</p>
-                    <p class="leading-relaxed">O Clássicos Vivos é um projeto pessoal e gratuito, oferecido como está, sem garantias.</p>
-                    <p class="leading-relaxed"><strong>O que contamos:</strong> para saber até onde o projeto chega, somamos as visitas, as instalações e quantas leituras de cada parte começam, chegam à metade e terminam. São totais anônimos (GoatCounter), sem cookies e sem saber quem leu; as visitas trazem só dados gerais, como o país, o tipo de navegador, o tamanho da tela e o site de origem. O que é lido sem internet fica anotado no aparelho, por até 60 dias, e entra na conta quando a conexão volta. A página em que a criança parou não sai do aparelho.</p>
-                    <p class="leading-relaxed"><strong>O que você envia:</strong> se um adulto der estrelas, comentar ou mandar uma sugestão, recebemos o que ele escreveu (nome e e-mail são opcionais). Com as estrelas vai um código aleatório do aparelho, para a mesma nota não contar duas vezes.</p>
-                    <p class="leading-relaxed">Como o projeto é aberto, outras pessoas podem copiar e modificar os livros; a versão oficial é a publicada em <strong>geraldotfilho.github.io/classicos-vivos</strong>.</p>
-                </div>
+            <!-- Aviso aos pais (o mesmo espírito do aviso que abre cada livro, livro.js: abrirPortao) -->
+            <section class="quadro quadro-forte">
+                <h2 class="titulo" data-t="avisoTitulo">Antes de começar</h2>
+                <ul class="linhas">
+                    <li><span class="selo-emoji" aria-hidden="true">👨‍👩‍👧</span><p data-t="aviso1"><strong>Leia junto.</strong> Os livros foram feitos para a criança ler com um adulto. Leia cada história antes, ou com ela, e veja se combina com os valores da sua família.</p></li>
+                    <li><span class="selo-emoji" aria-hidden="true">🔐</span><p data-t="aviso2"><strong>Na primeira vez.</strong> Quando uma obra é aberta pela primeira vez no aparelho, um aviso pede que um adulto resolva uma conta e escolha: só o português ou todos os idiomas.</p></li>
+                    <li><span class="selo-emoji" aria-hidden="true">🤖</span><p data-t="aviso3"><strong>Feito com inteligência artificial.</strong> Ela participa do texto, das ilustrações e das vozes, com revisão humana em português. <strong>As traduções ainda não foram revisadas por falantes nativos</strong> e podem ter erros ou frases estranhas.</p></li>
+                </ul>
+                <details class="abre">
+                    <summary><span aria-hidden="true">🔒</span><span data-t="privTitulo">Privacidade: o que contamos e o que você envia</span></summary>
+                    <div class="abre-corpo">
+                        <p data-t="priv1"><strong>O que contamos:</strong> para saber até onde o projeto chega, somamos as visitas, as instalações e quantas leituras de cada parte começam, chegam à metade e terminam. São totais anônimos (GoatCounter), sem cookies e sem saber quem leu. As visitas trazem só dados gerais, como o país, o tipo de navegador, o tamanho da tela e o site de origem.</p>
+                        <p data-t="priv2"><strong>Sem internet:</strong> o que é lido fica anotado no aparelho, por até 60 dias, e entra na conta quando a conexão volta. A página em que a criança parou não sai do aparelho.</p>
+                        <p data-t="priv3"><strong>O que você envia:</strong> se um adulto der estrelas, comentar ou mandar uma sugestão, recebemos o que ele escreveu (nome e e-mail são opcionais). Com as estrelas vai um código aleatório do aparelho, para a mesma nota não contar duas vezes.</p>
+                    </div>
+                </details>
             </section>
 
-            <section class="space-y-3">
-                <h2 class="font-display font-bold text-2xl text-amber-900" data-i18n="comoAjudam">Como os livros ajudam a ler</h2>
-                <ul id="lista-beneficios" class="grid sm:grid-cols-2 gap-3">
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3">
-                        <h3 class="font-display font-bold text-amber-900">🗣️ Palavras em destaque</h3>
-                        <p class="text-sm font-semibold">Tocar numa PALAVRA MAIÚSCULA abre um cartão com a palavra separada em sílabas e a pronúncia em voz alta.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3">
-                        <h3 class="font-display font-bold text-amber-900">🔊 Leitura guiada</h3>
-                        <p class="text-sm font-semibold">"Ouvir Página" narra o texto frase por frase, destacando a frase lida para a criança acompanhar.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3">
-                        <h3 class="font-display font-bold text-amber-900">👓 Duas lentes</h3>
-                        <p class="text-sm font-semibold">Cada cena pode ser vista como ela é (Realidade) ou como Dom Quixote a imagina (Imaginação). O texto não muda: muda o olhar.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3">
-                        <h3 class="font-display font-bold text-amber-900">👆 Interações com sentido</h3>
-                        <p class="text-sm font-semibold">Vestir o cavaleiro, alimentar o Rocinante, soprar o vento: cada toque transforma a ilustração, sem competir com a leitura.</p>
-                    </li>
+            <section>
+                <h2 class="titulo" data-t="ajudaTitulo">Como os livros ajudam a ler</h2>
+                <p class="sub" data-t="ajudaTodos">Em todos os livros</p>
+                <ul class="cartoes">
+                    <li class="cartao"><h3 data-t="aj1t">🔊 Leitura guiada</h3><p data-t="aj1">O botão Ouvir Página conta a história e destaca cada frase lida, para a criança acompanhar com os olhos.</p></li>
+                    <li class="cartao"><h3 data-t="aj2t">💬 Palavras que se abrem</h3><p data-t="aj2">Tocar numa palavra em destaque mostra as sílabas e a pronúncia. Em Viagem ao Centro da Terra, abre uma Mini Enciclopédia com fotos.</p></li>
+                    <li class="cartao"><h3 data-t="aj3t">👆 Brincadeiras da história</h3><p data-t="aj3">Vestir o cavaleiro, ordenar palavras, contar cabras: a atividade ajuda um personagem e muda a cena. Sem pontos e sem relógio.</p></li>
+                    <li class="cartao"><h3 data-t="aj4t">🔠 Letras de forma</h3><p data-t="aj4">Com um toque, o texto inteiro vira LETRAS MAIÚSCULAS, mais fáceis para quem está começando a ler.</p></li>
+                </ul>
+                <p class="sub" data-t="ajudaObra">E cada obra tem o seu jeito</p>
+                <ul class="cartoes cartoes-3">
+                    <li class="cartao"><h3 data-t="ob1t">👓 Dom Quixote</h3><p data-t="ob1">Duas lentes: a cena como ela é ou como Dom Quixote a imagina. E, para quem já lê sozinho, o Modo Desafio (por enquanto, em português).</p></li>
+                    <li class="cartao cartao-verde"><h3 data-t="ob2t">🎵 Robin Hood</h3><p data-t="ob2">Canções originais, escritas para a história, com a letra na tela para cantar junto.</p></li>
+                    <li class="cartao cartao-laranja"><h3 data-t="ob3t">🔬 Viagem ao Centro da Terra</h3><p data-t="ob3">Nove laboratórios de ciências e matemática para experimentar entre um capítulo e outro.</p></li>
                 </ul>
             </section>
 
-            <section class="space-y-3">
-                <h2 class="font-display font-bold text-2xl text-amber-900" data-i18n="comoUsarTitulo">Como usar no tablet</h2>
-                <ul id="lista-como-usar" class="list-disc pl-6 space-y-1.5 text-sm sm:text-base font-semibold text-slate-700">
-                    <li>Funciona <strong>sem internet</strong>: depois da primeira visita, o navegador guarda os livros. No Chrome Android, use <em>"Adicionar à tela inicial"</em> para abrir como aplicativo, em tela cheia.</li>
-                    <li>Toque em <strong>🗣️ Voz</strong>, no topo do livro, para escolher quem lê: a <strong>narração gravada</strong> (quando disponível) ou uma das vozes do aparelho, e a velocidade (normal ou devagar). A escolha fica guardada no tablet.</li>
-                    <li><strong>Toque numa frase</strong> do texto para a narração começar por ela. O botão <strong>Aa</strong> mostra o texto todo em <strong>LETRAS MAIÚSCULAS</strong> (as letras de forma ajudam quem está começando a ler sozinho).</li>
-                    <li>As <strong>bandeirinhas</strong> no topo trocam o idioma do texto: português (original), inglês, francês e espanhol. O idioma escolhido fica gravado e vale para toda a biblioteca.</li>
-                    <li>Botão <strong>🔄 Recomeçar</strong>: cada página tem um botão para reiniciar as interações e brincadeiras daquela página específica.</li>
-                    <li>Melhor experiência em tablets (retrato ou paisagem). Também funciona no celular e no computador.</li>
+            <section>
+                <h2 class="titulo" data-t="usoTitulo">Como usar no tablet</h2>
+                <ul class="linhas linhas-uso">
+                    <li><span class="tecla" aria-hidden="true"><i class="ph-bold ph-download-simple"></i></span><p data-t="uso1"><strong>Leia sem internet.</strong> Na estante, abra a coleção e toque em Baixar na parte que quiser. Ela passa a abrir em qualquer lugar. Sem conexão, tocam as gravações que já foram ouvidas; no resto, lê a voz do aparelho.</p></li>
+                    <li><span class="tecla" aria-hidden="true">＋</span><p data-t="uso2"><strong>Instale como aplicativo.</strong> No Chrome do Android, abra o menu e toque em “Adicionar à tela inicial”. No iPad, toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p></li>
+                    <li><span class="tecla tecla-verde" aria-hidden="true"><i class="ph-bold ph-user-sound"></i></span><p data-t="uso3"><strong>Escolha a voz.</strong> No topo do livro, troque entre a narração gravada e as vozes do aparelho, na velocidade normal ou devagar.</p></li>
+                    <li><span class="tecla" aria-hidden="true">👆</span><p data-t="uso4"><strong>Comece de onde quiser.</strong> Toque numa frase, e a leitura parte dela.</p></li>
+                    <li><span class="tecla" aria-hidden="true">Aa</span><p data-t="uso5"><strong>Mude para letras de forma.</strong> O botão Aa passa o texto todo para maiúsculas, e volta ao normal com outro toque.</p></li>
+                    <li><span class="tecla" aria-hidden="true"><img src="./assets/icones/bandeiras/gb.svg" alt=""></span><p data-t="uso6"><strong>Troque o idioma.</strong> As bandeirinhas mudam o texto e a voz, e a escolha vale para toda a biblioteca. Onde ainda não há tradução, o livro continua em português.</p></li>
+                    <li><span class="tecla tecla-roxa" aria-hidden="true"><i class="ph-bold ph-puzzle-piece"></i></span><p data-t="uso7"><strong>Ligue o Modo Desafio.</strong> Em Dom Quixote, a peça de quebra-cabeça mostra enigmas para leitores de 8 a 10 anos.</p></li>
+                    <li><span class="tecla" aria-hidden="true"><i class="ph-bold ph-arrow-counter-clockwise"></i></span><p data-t="uso8"><strong>Brinque de novo.</strong> O botão Recomeçar devolve as brincadeiras da página ao começo.</p></li>
                 </ul>
+                <p class="nota" data-t="usoNota">Os livros foram desenhados para tablet, em pé ou deitado. Também funcionam no celular e no computador.</p>
             </section>
+
+            <button type="button" class="btn-round botao botao-claro proxima" data-ir-aba="receita"><span data-t="prox2">Ver a nossa receita</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></button>
         </div>
 
-        <!-- ABA 2: A NOSSA RECEITA DE ADAPTAÇÃO -->
-        <div id="tab-painel-receita" role="tabpanel" aria-labelledby="tab-btn-receita" class="hidden space-y-8">
-            <section class="space-y-2">
-                <h2 class="font-display font-bold text-2xl sm:text-3xl text-amber-950" data-i18n="receitaTitulo">A Nossa Receita de Adaptação</h2>
-                <p class="text-base sm:text-lg font-semibold leading-relaxed text-slate-800" data-i18n="receitaIntro">
-                    Como transformar as maiores obras-primas da literatura universal em livros digitais interativos, acolhedores e formativos para crianças de 5 a 8 anos (com leitor de referência de 6 anos). Nossa receita combina objetivos pedagógicos inegociáveis com um fluxo de trabalho transparente entre sensibilidade humana e inteligência artificial:
-                </p>
+        <!-- ================= ABA 2: NOSSA RECEITA ================= -->
+        <div id="tab-painel-receita" role="tabpanel" aria-labelledby="tab-btn-receita" class="painel hidden">
+            <section>
+                <h2 class="titulo titulo-g" data-t="recTitulo">Nossa receita de adaptação</h2>
+                <p class="abertura" data-t="recIntro">Como uma obra de centenas de páginas vira um livro que uma criança de 6 anos entende e quer ler de novo. Aqui estão os nossos compromissos, o caminho de cada parte e o papel da inteligência artificial.</p>
             </section>
 
-            <!-- SEÇÃO 1: METAS & CRITÉRIOS DE QUALIDADE (O QUE BUSCAMOS) -->
-            <section class="space-y-3">
-                <div class="flex items-center gap-2.5 border-b-2 border-amber-200 pb-2">
-                    <span class="text-2xl" aria-hidden="true">🎯</span>
-                    <div>
-                        <h3 class="font-display font-bold text-xl sm:text-2xl text-amber-950" data-i18n="metasTitulo">Metas & Princípios Inegociáveis (O Que Buscamos)</h3>
-                        <p class="text-sm font-semibold text-amber-900" data-i18n="metasIntro">Estes cinco pilares funcionam como os objetivos fundamentais e critérios de qualidade que toda adaptação precisa alcançar antes de ser considerada concluída:</p>
-                    </div>
-                </div>
-                <ul id="lista-pilares" class="space-y-3">
-                    <!-- Preenchido dinamicamente por i18n-site.js (d.pilares) -->
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-1">
-                        <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg">🏛️ Fidelidade ao espírito e essência do clássico</h4>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">Não descaracterizamos a força poética, os arcos narrativos fundamentais ou os dilemas morais do autor original. Resumimos e selecionamos episódios com cuidado para que o fio da história nunca se perca.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-1">
-                        <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg">🛡️ Proteção da infância</h4>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">Removemos violência explícita, crueldade física ou moral, humilhação usada como piada, preconceitos e medo gratuito. Preservamos o conflito ético e o perigo simbólico necessários ao amadurecimento, mas de forma segura e saudável.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-1">
-                        <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg">📏 Adequação de ritmo e linguagem (leitor de 6 anos)</h4>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">Frases em ordem direta, ritmo leve e parágrafos curtos. Vocabulário acolhedor com palavras-chave destacadas para apoiar a alfabetização fonética e o letramento.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-1">
-                        <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg">🎯 Gamificação literária com propósito</h4>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">Toda interação nasce do enredo e transforma a cena. Sem placares, cronômetros, vidas perdidas ou advertências em vermelho: a brincadeira ensina, engaja e alfabetiza sem dispersar.</p>
-                    </li>
-                    <li class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 space-y-1">
-                        <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg">🛑 Paradas de aprovação e escuta real</h4>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">O rascunho funcional é revisado no tablet pelo autor a solas, e a obra ilustrada é experimentada e aprovada com seu filho antes de qualquer publicação definitiva.</p>
-                    </li>
+            <section>
+                <h3 class="titulo" data-t="pilTitulo">Seis compromissos</h3>
+                <ul class="cartoes">
+                    <li class="cartao"><h4 data-t="pil1t">🏛️ Fiel ao espírito da obra</h4><p data-t="pil1">Resumimos, juntamos e às vezes acrescentamos cenas, sem perder o fio da história, o humor e as grandes perguntas do autor.</p></li>
+                    <li class="cartao"><h4 data-t="pil2t">🛡️ Proteção da infância</h4><p data-t="pil2">Saem a violência explícita, a crueldade, a humilhação como piada, o preconceito e o medo gratuito. O perigo e o conflito ficam, na medida da criança.</p></li>
+                    <li class="cartao"><h4 data-t="pil3t">📏 Texto para 6 anos</h4><p data-t="pil3">Frases curtas, em ordem direta, com palavras do dia a dia. As palavras difíceis que importam ficam, explicadas pela própria história.</p></li>
+                    <li class="cartao"><h4 data-t="pil4t">🎯 Brincar com motivo</h4><p data-t="pil4">Toda atividade nasce do enredo e treina alguma coisa. Sem placar, sem vidas perdidas e sem “errou” em vermelho.</p></li>
+                    <li class="cartao"><h4 data-t="pil5t">🔎 Fatos conferidos</h4><p data-t="pil5">O que contamos sobre ciência, história e sobre os autores é pesquisado, e a fonte fica anotada no projeto.</p></li>
+                    <li class="cartao"><h4 data-t="pil6t">👦 Lido por uma criança</h4><p data-t="pil6">Antes da versão final, o livro passa pela leitura do pai e do filho, no tablet. É a criança que dá a última palavra.</p></li>
                 </ul>
             </section>
 
-            <!-- SEÇÃO 2: FLUXO DE TRABALHO PASSO A PASSO (TRANSPARÊNCIA TOTAL DE IA E INTERVENÇÃO HUMANA) -->
-            <section class="space-y-4">
-                <div class="flex items-center gap-2.5 border-b-2 border-amber-200 pb-2">
-                    <span class="text-2xl" aria-hidden="true">⚙️</span>
-                    <div>
-                        <h3 class="font-display font-bold text-xl sm:text-2xl text-amber-950" data-i18n="fluxoTitulo">O Nosso Fluxo de Criação Passo a Passo</h3>
-                        <p class="text-sm font-semibold text-amber-900" data-i18n="fluxoIntro">Criar cada livro é um encontro constante entre a curadoria artesanal humana e o que há de mais avançado em inteligência artificial. Eis exatamente como uma parte nasce, etapa por etapa, com os modelos utilizados e onde o olhar humano intervém:</p>
-                    </div>
-                </div>
-                <div id="lista-fluxo" class="space-y-4">
-                    <!-- Preenchido dinamicamente por i18n-site.js (d.fluxoEtapas) -->
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 1: Mapeamento da Obra &amp; Arquitetura
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fase 0 · Estrutura
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Estudo minucioso da obra em domínio público, seleção criteriosa de episódios (condensação sem perder o fio da história), divisão em partes (7 a 9 páginas por parte, arcos com início, meio e fim) e planejamento dos fios narrativos (o que plantar e colher ao longo do livro).
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">LLMs de alta capacidade de raciocínio (Claude Opus 5.5 ou superior) auxiliam no cotejo estrutural com o texto original e no levantamento de temas.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">O autor humano define o recorte, elimina arcaísmos nocivos e aprova o plano geral antes de qualquer texto narrativo ser escrito.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 2: Redação Literária e Alfabetização Fonética
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fase 1 · Texto em Português
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Criação do texto original em língua portuguesa com frases curtas e ordem direta para o leitor de 6 anos. São selecionadas de 25 a 30 palavras-chave silabadas por livro (com pronúncia pausada e emojis) para apoiar o letramento.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Modelos de linguagem sugerem simplificações de períodos complexos mantendo o humor, a cadência e o lirismo clássico.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Lapidação artesanal por Geraldo Travassos. Cada frase é lida em voz alta para conferir ritmo, afeto e acolhimento.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 3: Interações, Cartões e Rascunho Funcional
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fases 1b e 2 · Código e Mecânicas
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Planejamento das brincadeiras interativas que nascem do enredo (vestir armaduras, ordenar palavras, contagens, piquenique com rimas e lentes de realidade/imaginação). O livro é montado no motor web como rascunho funcional antes de gerar qualquer imagem final.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">LLMs auxiliam na programação do frontend leve (HTML5 semântico, Tailwind CSS, síntese sonora de efeitos via Web Audio API).</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Validação da ergonomia de toque (alvos ≥ 48px), clareza pedagógica e testes técnicos no navegador.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-100/90 border-2 border-amber-500 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                🛑 Parada Humana 1: Leitura do Rascunho pelo Autor no Tablet
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-rose-600 text-white shadow tracking-wide uppercase">
-                                Fase 3 · Parada Crítica
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Antes de investir recursos na geração de arte final ou narração, o autor instala o rascunho funcional no tablet e lê a história completa sozinho (sem a criança), conferindo a cadência do texto e a mecânica das telas.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Nenhum modelo de IA atua aqui: avaliação crítica solitária do autor.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">O pai avalia o ritmo, a clareza sintática, a adequação ética e a ergonomia dos botões. A estrutura de páginas e capítulos só é congelada após esse crivo autoral.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 4: Pintura em Aquarela Digital e Camadas Táteis
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fase 4 · Arte Visual
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Geração das ilustrações panorâmicas (1376 × 768 px) em formato WebP leve, no estilo aquarela suave com iluminação lírica, e recorte de camadas transparentes que reagem ao toque.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Google Imagen 3 / Nano Banana 2 e 3 (via API Batch ou geração direta no Antigravity), guiados por prompts artesanais detalhados; scripts de recorte e otimização WebP.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Curadoria artística visual minuciosa: cada pintura é avaliada. Se um olhar parecer frio ou a cena não transmitir ternura, o prompt é retrabalhado até a ilustração ficar perfeita.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-100/90 border-2 border-amber-500 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                🛑 Parada Humana 2: Leitura da Obra Ilustrada com o Filho
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-rose-600 text-white shadow tracking-wide uppercase">
-                                Fase 5 · Congelamento do Texto
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            É aqui que a criança entra no processo! Com o livro totalmente ilustrado em aquarela, o pai senta com seu filho de 6 anos para ler a história no tablet, observando o encantamento e a resposta visual de cada toque.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Nenhum modelo de IA atua aqui: momento 100% humano de escuta atenta e conexão familiar.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Observação real das reações da criança: o riso, a curiosidade e o brilho nos olhos. O texto narrativo em português é 100% congelado para gravação e tradução.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 5: Narração Expressiva com Vozes Neurais
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fase 6 · Áudio e Acessibilidade
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Gravação da leitura guiada frase por frase e de página inteira (com destaque visual sincronizado), além da pronúncia silabada de cada palavra-chave.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">API Gemini Voice / TTS neural (gemini-3.8-flash-tts com vozes expressivas como Aoede para a narradora e Puck, Fenrir e Kore para os personagens); modelo Whisper local (gratuito) para conferência automática das transcrições.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Escuta atenta com fones de ouvido para calibrar pausas, aplicar janelas suaves contra chiados de áudio e garantir um tom acolhedor de conto de fadas.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm transition-all">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <h4 class="font-display font-bold text-amber-950 text-base sm:text-lg flex items-center gap-2">
-                                Etapa 6: Internacionalização e Adaptação Cultural
-                            </h4>
-                            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-200 text-amber-950 tracking-wide uppercase">
-                                Fase 7 · Idiomas Globais
-                            </span>
-                        </div>
-                        <p class="text-sm font-semibold text-slate-700 leading-relaxed">
-                            Adaptação literária para Inglês, Espanhol e Francês, recriando jogos de palavras, trocadilhos sonoros e separação silábica culturalmente adequada para cada língua.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-2.5 pt-1 text-xs sm:text-sm">
-                            <div class="bg-white/80 border border-indigo-200 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-indigo-900 flex items-center gap-1.5">
-                                    <span aria-hidden="true">🤖</span> Modelos de IA
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Agentes LLM especializados em tradução literária infanto-juvenil.</p>
-                            </div>
-                            <div class="bg-white/80 border border-emerald-300 rounded-xl p-2.5 space-y-1">
-                                <span class="font-bold text-emerald-950 flex items-center gap-1.5">
-                                    <span aria-hidden="true">👤</span> Olhar &amp; Decisão Humana
-                                </span>
-                                <p class="text-slate-600 font-semibold leading-snug">Testes automatizados de consistência (traducoes.mjs) e convite aberto a leitores nativos para revisarem o texto antes da leitura com crianças.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <section>
+                <h3 class="titulo" data-t="fluTitulo">Como nasce cada parte</h3>
+                <p class="texto" data-t="fluIntro">São seis etapas e duas paradas para ler com calma. Em cada uma, mostramos o que a inteligência artificial faz (🤖) e o que uma pessoa decide (👤).</p>
+                <ol class="trilha">
+                    <li class="passo"><h4 data-t="e1t">O mapa da obra</h4>
+                        <p data-t="e1">A obra, em domínio público, é estudada do começo ao fim. Escolhemos os episódios e dividimos a história em partes, cada uma com começo, meio e fim.</p>
+                        <p class="papel" data-t="e1i">🤖 Claude e Gemini comparam o plano com o texto original e pesquisam as fontes.</p>
+                        <p class="papel" data-t="e1h">👤 Geraldo decide o que entra e o que sai, e aprova o plano.</p></li>
+                    <li class="passo"><h4 data-t="e2t">O texto em português</h4>
+                        <p data-t="e2">A história é escrita capítulo a capítulo, no ritmo de quem lê em voz alta, com palavras-chave em destaque.</p>
+                        <p class="papel" data-t="e2i">🤖 Claude e Gemini escrevem e revisam, seguindo as regras de estilo de cada obra.</p>
+                        <p class="papel" data-t="e2h">👤 Geraldo lê, comenta trecho por trecho e decide o que muda.</p></li>
+                    <li class="passo"><h4 data-t="e3t">As brincadeiras</h4>
+                        <p data-t="e3">Sílabas, letras, contagem, ordem das palavras: cada atividade ajuda um personagem. Em Viagem ao Centro da Terra, elas viram laboratórios.</p>
+                        <p class="papel" data-t="e3i">🤖 A IA propõe as atividades com o olhar de alfabetizadora e ajuda a programar.</p>
+                        <p class="papel" data-t="e3h">👤 Geraldo testa e tira o que for só enfeite.</p></li>
+                    <li class="passo passo-parada"><h4 data-t="p1t">🛑 Parada: o pai lê sozinho</h4>
+                        <p data-t="p1">O rascunho é lido no tablet, do início ao fim, antes da arte final. Se a história não prende sem os desenhos, volta para a etapa anterior.</p></li>
+                    <li class="passo"><h4 data-t="e4t">As ilustrações</h4>
+                        <p data-t="e4">Cada obra tem o seu estilo: aquarela em Dom Quixote, papel recortado em Robin Hood e massinha em Viagem ao Centro da Terra.</p>
+                        <p class="papel" data-t="e4i">🤖 As imagens são geradas com o Nano Banana, do Google, a partir de descrições detalhadas e das cenas já aprovadas.</p>
+                        <p class="papel" data-t="e4h">👤 Cada cena é comparada com o texto. A que não combina é refeita.</p></li>
+                    <li class="passo passo-parada"><h4 data-t="p2t">🛑 Parada: a vez da criança</h4>
+                        <p data-t="p2">Geraldo lê o livro ilustrado com o filho e observa onde ele ri, onde se perde e o que quer tocar de novo. Depois disso, o texto fica fechado.</p></li>
+                    <li class="passo"><h4 data-t="e5t">As vozes e as canções</h4>
+                        <p data-t="e5">Uma voz conta a história, e os personagens principais têm voz própria. O destaque das frases acompanha a leitura.</p>
+                        <p class="papel" data-t="e5i">🤖 As vozes são do Gemini, as canções, do Lyria, e um programa confere se nenhuma palavra foi cortada.</p>
+                        <p class="papel" data-t="e5h">👤 Geraldo aprova as letras das canções, escuta e pede para regravar o que não soou bem.</p></li>
+                    <li class="passo"><h4 data-t="e6t">Os outros idiomas</h4>
+                        <p data-t="e6">Só depois do português pronto. A tradução recria as sílabas, as rimas e os jogos de palavras de cada língua.</p>
+                        <p class="papel" data-t="e6i">🤖 A IA traduz, revisa e confere se nada ficou para trás.</p>
+                        <p class="papel" data-t="e6h">👤 Falta a leitura de quem fala a língua desde pequeno. Você pode ajudar.</p></li>
+                </ol>
             </section>
 
-            <!-- SEÇÃO 3: FILOSOFIA SOBRE O USO DE IA -->
-            <section class="bg-indigo-50/90 border-2 border-indigo-300 rounded-2xl p-4 sm:p-6 space-y-3 shadow-sm">
-                <div class="flex items-center gap-2.5">
-                    <span class="text-2xl sm:text-3xl" aria-hidden="true">💡</span>
-                    <h3 class="font-display font-bold text-xl sm:text-2xl text-indigo-950" data-i18n="filosofiaIaTitulo">A Nossa Filosofia sobre Inteligência Artificial</h3>
-                </div>
-                <div class="text-sm sm:text-base font-semibold text-slate-700 space-y-2.5" data-i18n-html="filosofiaIaTexto">
-                    <p class="leading-relaxed">Este projeto nasce de um pai apaixonado por livros e educação infantil, mas não temos nenhuma pretensão de ter a mesma qualidade de uma editora profissional — longe disso. Criamos tudo de forma independente, artesanal e com profunda humildade, guiados apenas pelo desejo sincero de aproximar as crianças das grandes histórias.</p>
-                    <p class="leading-relaxed">Nesse caminho, <strong>reconhecemos a inteligência artificial com total honestidade como nossa co-autora</strong>. O cérebro humano criativo por trás de tudo, a sensibilidade pedagógica, a curadoria do afeto e a proteção inegociável da infância guiam cada linha e cada decisão. Mas a IA é sim nossa co-autora: sem ela, seria simplesmente impossível encontrar tempo e fôlego para produzir nada disso em meio à rotina corrida do dia a dia.</p>
-                </div>
+            <section class="quadro quadro-indigo">
+                <h3 class="titulo" data-t="iaTitulo">💡 Nossa filosofia sobre a inteligência artificial</h3>
+                <p data-t="ia1">Este projeto nasce de um pai apaixonado por livros e educação infantil, sem nenhuma pretensão de ter a qualidade de uma editora profissional. Criamos tudo de forma independente, artesanal e com profunda humildade, guiados pelo desejo sincero de aproximar as crianças das grandes histórias.</p>
+                <p data-t="ia2">Nesse caminho, <strong>reconhecemos a inteligência artificial, com total honestidade, como nossa coautora</strong>. A criatividade, a sensibilidade pedagógica, o afeto e a proteção da infância guiam cada decisão, e isso é humano. Mas sem a IA seria impossível encontrar tempo e fôlego para produzir tudo isso no meio da rotina do dia a dia.</p>
             </section>
 
-            <!-- SEÇÃO 4: CARD DE TRANSPARÊNCIA LINGUÍSTICA E CONVITE A LEITORES NATIVOS -->
-            <section class="bg-amber-50/90 border-2 border-amber-400 rounded-2xl p-4 sm:p-6 space-y-3 shadow-sm">
-                <div class="flex items-center gap-2.5">
-                    <span class="text-2xl sm:text-3xl" aria-hidden="true">🌍</span>
-                    <h3 class="font-display font-bold text-xl sm:text-2xl text-amber-950" data-i18n="transparenciaTitulo">Transparência de Idiomas & Convite aos Leitores Nativos</h3>
-                </div>
-                <div class="text-sm sm:text-base font-semibold text-slate-700 space-y-2.5" data-i18n-html="transparenciaTexto">
-                    <p class="leading-relaxed">Todos os textos da biblioteca são <strong>criados e lapidados originalmente em língua portuguesa</strong> pelo criador do projeto, passando por minuciosa revisão artesanal até chegarem à versão final definitiva.</p>
-                    <p class="leading-relaxed">Apenas após essa consolidação em português, os livros são traduzidos com o suporte de agentes avançados de inteligência artificial para os demais idiomas (inglês, espanhol e francês).</p>
-                    <p class="leading-relaxed bg-amber-100/90 border border-amber-300 rounded-xl p-3 text-amber-950 font-semibold">Convidamos carinhosamente pais, mães e educadores nativos desses idiomas a <strong>lerem as histórias antes de apresentá-las às crianças</strong> e colaborarem reportando qualquer detalhe, sutileza cultural ou inconsistência de tradução!</p>
-                </div>
+            <section class="quadro">
+                <h3 class="titulo" data-t="natTitulo">🌍 Você fala inglês, francês ou espanhol desde pequeno?</h3>
+                <p data-t="nat1">Os livros são escritos em português e traduzidos com inteligência artificial. Leia uma história antes de apresentá-la às crianças e conte para nós o que soou estranho: uma palavra, uma rima, um costume que não combina.</p>
+                <button type="button" class="btn-round botao botao-claro" data-ir-aba="quemfaz"><span aria-hidden="true">✉️</span><span data-t="natBtn">Ver como escrever para nós</span></button>
             </section>
+
+            <button type="button" class="btn-round botao botao-claro proxima" data-ir-aba="acervo"><span data-t="prox3">Ver o acervo</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></button>
         </div>
 
-        <!-- ABA 3: ACERVO & OBRAS EM PRODUÇÃO -->
-        <div id="tab-painel-acervo" role="tabpanel" aria-labelledby="tab-btn-acervo" class="hidden space-y-6">
-            <section class="space-y-3">
-                <h2 class="font-display font-bold text-2xl text-amber-900" data-i18n="acervoTitulo">Acervo</h2>
-                <div class="flex flex-col sm:flex-row gap-4 bg-amber-50 border-2 border-amber-300 rounded-2xl p-4">
-                    <img src="./dom-quixote/imagens/p0-real.webp" alt="Dom Quixote e Sancho Pança" class="w-full sm:w-48 aspect-[16/9] sm:aspect-square object-cover rounded-xl border-2 border-amber-400" />
-                    <div class="space-y-1.5">
-                        <h3 class="font-display font-bold text-xl text-amber-950"><span data-i18n="shelfQuixote">Dom Quixote de La Mancha</span> <span class="text-amber-700 text-base" data-i18n="autorQuixote">· Miguel de Cervantes</span></h3>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p1Desc">
-                            <strong>Parte 1: O Cavaleiro da Super Imaginação</strong> (8 páginas): o fidalgo leitor,
-                            a armadura do bisavô, Rocinante e Dulcineia, a pousada-castelo, a sagração sob a lua cheia,
-                            o escudeiro Sancho Pança e o duelo contra os moinhos-gigantes.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p2Desc">
-                            <strong>Parte 2: Exércitos de Lã e o Elmo Encantado</strong>: a carga contra os gigantes e o tombo nos moinhos, a lança de carvalho, os pastores e a Idade de Ouro,
-                            a batalha das ovelhas, o Cavaleiro da Triste Figura, as cabras que atravessam o rio e o elmo de Mambrino.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p3Desc">
-                            <strong>Parte 3: Serra Morena e a Princesa Micomicona</strong>: a mala perdida, as cambalhotas, a carta para Dulcineia,
-                            os amigos disfarçados, a princesa Micomicona, a batalha dos odres e a volta à pousada.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p4Desc">
-                            <strong>Parte 4: O Elmo, a Bacia e a Jaula Encantada</strong>: o bacielmo, a jaula que vira carruagem de magos,
-                            o piquenique de Sancho, o Cavaleiro do Lago, a cabra fujona, a romaria e a volta para casa.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p5Desc">
-                            <strong>Parte 5: O Livro Famoso e o Cavaleiro dos Leões</strong>: o livro que conta as aventuras dos dois heróis, a terceira saída,
-                            a carroça dos atores, o Cavaleiro dos Espelhos e o escudeiro narigudo, o requeijão no bacielmo e o leão que bocejou.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p6Desc">
-                            <strong>Parte 6: O Teatrinho, o Barco e o Cavalo Voador</strong>: a casa sossegada de Dom Diego, a festa das panelas, a Gruta de Montesinos,
-                            o macaco adivinho e o teatrinho de Mestre Pedro, o barco encantado, o encontro com a duquesa, as damas barbudas e o voo em Clavilenho.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p7Desc">
-                            <strong>Parte 7: Sancho, Governador da Ilha</strong>: os conselhos de Dom Quixote, o caso dos cinco chapeuzinhos, o doutor Pedro Rezio,
-                            a bengala das moedas e a ponte, o colar de corais para Teresa, a primeira assinatura, o ataque de mentira, a queda no buraco e a despedida do palácio.
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="p8Desc">
-                            <strong>Parte 8: O Cavaleiro da Branca Lua</strong>: as redes dos pastores, o livro mentiroso, a primeira vista do mar, a cabeça de bronze,
-                            a oficina onde nascem os livros, o duelo com a Branca Lua, os nomes de pastor, o abraço em Sansão e as histórias perto da lareira.
-                        </p>
-                        <p class="text-sm font-semibold text-emerald-800 pt-1" data-i18n="todasIlustradas">Toda a aventura de Dom Quixote em dois volumes (Partes 1 a 4 no primeiro; Partes 5 a 8 no segundo) está ilustrada, interativa e na estante (Partes 5 a 8 por enquanto só em português).</p>
-                    </div>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-4 bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-4">
-                    <img src="./robin-hood/imagens/parte-1/p0-real.webp" alt="Robin Hood, Lady Mariana, Grilo e João Pequeno" class="w-full sm:w-48 aspect-[16/9] sm:aspect-square object-cover rounded-xl border-2 border-emerald-400" />
-                    <div class="space-y-1.5">
-                        <h3 class="font-display font-bold text-xl text-emerald-950"><span data-i18n="robinHood">Robin Hood</span> <span class="text-emerald-700 text-base" data-i18n="autorRobinHood">· Howard Pyle e lendas tradicionais</span></h3>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="rh1Desc">
-                            <strong>Parte 1: O Segredo da Floresta de Xervedo</strong> (12 páginas): o imposto injusto do Xerife de Nortigão, o moinho de Mestre Tomé e Grilo, o encontro com Lady Mariana, o duelo na ponte com João Pequeno, o esconderijo no Grande Carvalho e o resgate silencioso da farinha das famílias (em português; próximas partes e idiomas em breve).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="rh3Desc">
-                            <strong>Parte 3: O Açougueiro e a Cozinha do Castelo</strong> (17 páginas): a mentira do Xerife no palácio, Robin vestido de açougueiro vendendo carne pelo preço justo, o rebanho que ninguém compra, João Pequeno disfarçado de Reinaldo da Folha nos jogos de equilíbrio, o duelo de colher de pau na cozinha do castelo e Mestra Marta entrando para o Bando Verde (em português).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="rh4Desc">
-                            <strong>Parte 4: A Canção de Cauã</strong> (18 páginas, com 3 canções inéditas): o cantor Cauã espalhando a fama do Bando Verde pelas feiras, a pergunta da verdade na estrada com o Barão e Dona Rosa do Prado, a Rainha Leonor desconfiando da mentira do Xerife, o decreto contra a música, a fuga de Lady Mariana com as provas pelo Riacho Fundo e o hino <em>Esperançar</em> ecoando da prisão pelo reino inteiro (em português).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="rh5Desc">
-                            <strong>Parte 5: A Força da Canção</strong> (13 páginas, com <em>O Blues da Gaita</em> e a Parte 2 de <em>Esperançar</em>): Lady Mariana despistando Gisberto e mobilizando as aldeias com Dona Rosa do Prado, os panos verdes se espalhando pelo reino, as testemunhas reunidas, a verdade correndo pelos corredores do palácio até a Rainha Leonor e o povo inteiro marchando com lanternas até o portão (em português).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="rh6Desc">
-                            <strong>Parte 6: O Hóspede Encapuzado e as Novas Leis</strong> (16 páginas, com o hino <em>Quem Divide, Multiplica</em>): o visitante misterioso na cela e subindo a colina no meio do povo, o portão se abrindo por dentro, as provas na mesa, a Rainha Leonor assumindo o comando, o novo combinado de justiça restaurativa, imposto justo, Guardiões das Provas e Casa do Povo, e a grande festa de portas abertas (em português).
-                        </p>
-                    </div>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-4 bg-orange-50 border-2 border-orange-300 rounded-2xl p-4">
-                    <img src="./viagem-ao-centro-da-terra/imagens/parte-1/p0-real.webp" alt="Axel e seu tio diante do papel misterioso de Viagem ao Centro da Terra" class="w-full sm:w-48 aspect-[16/9] sm:aspect-square object-cover rounded-xl border-2 border-orange-400" />
-                    <div class="space-y-1.5">
-                        <h3 class="font-display font-bold text-xl text-orange-950"><span data-i18n="viagemCentroTerra">Viagem ao Centro da Terra</span> <span class="text-orange-700 text-base" data-i18n="autorViagem">· Júlio Verne · 6 a 10 anos</span></h3>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="vg1Desc">
-                            <strong>Parte 1: O papel que caiu do livro</strong> (17 páginas, com 3 laboratórios de ciências): o tio geólogo que não sabe esperar, o bilhete em código de Arne Saknussemm, a dúvida se o centro da Terra é quente ou frio, o termômetro de Grauben, o guia Hans na Islândia, o vulcão Sneffels e a descida pelo poço (em português, com narração gravada).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="vg2Desc">
-                            <strong>Parte 2: Por dentro da pedra</strong> (12 páginas, com 3 laboratórios de ciências): o túnel de lava que brilha, as paredes listradas com fósseis, o último gole de água, o riacho que Hans escuta atrás da pedra, o oceano em cima da cabeça, a voz que viaja no escuro e o que espera na saída da gruta (em português, com narração gravada).
-                        </p>
-                        <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n-html="vg3Desc">
-                            <strong>Parte 3: O que havia lá embaixo</strong> (17 páginas, com 3 laboratórios de ciências): a floresta de cogumelos gigantes, o mar subterrâneo, a jangada, o ictiossauro e o plesiossauro, o gêiser, a tempestade com bola de fogo, a floresta sem sombra com mastodontes, a subida pelo vulcão Stromboli, o mistério da bússola e o que é de verdade (em português, com narração gravada).
-                        </p>
+        <!-- ================= ABA 3: ACERVO ================= -->
+        <div id="tab-painel-acervo" role="tabpanel" aria-labelledby="tab-btn-acervo" class="painel hidden">
+            <section>
+                <h2 class="titulo titulo-g" data-t="aceTitulo">Acervo</h2>
+                <p class="abertura" data-t="aceIntro">Três obras completas, todas narradas. Toque numa capa para abrir o livro.</p>
+                <p class="atalhos"><a href="#obra-quixote" data-t="nomeQuixote">Dom Quixote de La Mancha</a><a href="#obra-robin" data-t="nomeRobin">Robin Hood</a><a href="#obra-viagem" data-t="nomeViagem">Viagem ao Centro da Terra</a><a href="#a-seguir" data-t="seguirTitulo">O que vem por aí</a></p>
+            </section>
+
+            <section id="obra-quixote" class="obra  ancora">
+                <h3 class="obra-nome" data-t="nomeQuixote">Dom Quixote de La Mancha</h3>
+                <p class="obra-autor" data-t="autQuixote">de Miguel de Cervantes</p>
+                <p class="texto" data-t="desQuixote">O fidalgo que leu histórias demais sai pelo mundo com o amigo Sancho, e a imaginação dele transforma tudo o que vê.</p>
+                <ul class="fichas"><li data-t="fiQ1">👧 5 a 8 anos</li><li data-t="fiQ2">🎨 Aquarela</li><li data-t="fiQ3">🌍 Português, inglês, francês e espanhol</li></ul>
+                <h4 class="volume" data-t="vol1">Primeiro volume (1605)</h4>
+                <ul class="partes">
+                    <li><a class="parte" href="./dom-quixote/parte-1.html">
+                        <img src="./dom-quixote/imagens/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="1" data-paginas="8">Parte 1 · 8 páginas</span>
+                            <strong data-t="q1t">O Cavaleiro da Super Imaginação</strong>
+                            <span data-t="q1">A armadura do bisavô, o cavalo Rocinante, o amigo Sancho Pança e o duelo com os moinhos.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-2.html">
+                        <img src="./dom-quixote/imagens/parte-2/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="2" data-paginas="9">Parte 2 · 9 páginas</span>
+                            <strong data-t="q2t">Exércitos de Lã e o Elmo Encantado</strong>
+                            <span data-t="q2">O tombo nos moinhos, o jantar com os pastores, a batalha das ovelhas e o elmo que brilha na chuva.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-3.html">
+                        <img src="./dom-quixote/imagens/parte-3/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="3" data-paginas="8">Parte 3 · 8 páginas</span>
+                            <strong data-t="q3t">Serra Morena e a Princesa Micomicona</strong>
+                            <span data-t="q3">A mala perdida na serra, as cambalhotas de saudade, a carta para Dulcineia e a princesa Micomicona.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-4.html">
+                        <img src="./dom-quixote/imagens/parte-4/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="4" data-paginas="12">Parte 4 · 12 páginas</span>
+                            <strong data-t="q4t">O Elmo, a Bacia e a Jaula Encantada</strong>
+                            <span data-t="q4">A bacia que vira elmo, a jaula encantada, o piquenique de Sancho, a cabra fujona e a volta para casa.</span></span></a></li>
+                </ul>
+                <h4 class="volume" data-t="vol2">Segundo volume (1615)</h4>
+                <ul class="partes">
+                    <li><a class="parte" href="./dom-quixote/parte-5.html">
+                        <img src="./dom-quixote/imagens/parte-5/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="5" data-paginas="10">Parte 5 · 10 páginas</span>
+                            <strong data-t="q5t">O Livro Famoso e o Cavaleiro dos Leões</strong>
+                            <span data-t="q5">O livro que conta as aventuras dos dois amigos, o Cavaleiro dos Espelhos e o leão que bocejou.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-6.html">
+                        <img src="./dom-quixote/imagens/parte-6/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="6" data-paginas="10">Parte 6 · 10 páginas</span>
+                            <strong data-t="q6t">O Teatrinho, o Barco e o Cavalo Voador</strong>
+                            <span data-t="q6">O macaco que adivinha, o teatrinho de bonecos, o barco encantado e o voo no cavalo de madeira.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-7.html">
+                        <img src="./dom-quixote/imagens/parte-7/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="7" data-paginas="11">Parte 7 · 11 páginas</span>
+                            <strong data-t="q7t">Sancho, Governador da Ilha</strong>
+                            <span data-t="q7">Sancho governa uma ilha sem mar, resolve casos de detetive e sente saudade do amigo.</span></span></a></li>
+                    <li><a class="parte" href="./dom-quixote/parte-8.html">
+                        <img src="./dom-quixote/imagens/parte-8/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="8" data-paginas="11">Parte 8 · 11 páginas</span>
+                            <strong data-t="q8t">O Cavaleiro da Branca Lua</strong>
+                            <span data-t="q8">A primeira vista do mar, a cabeça de bronze que fala e o duelo com o Cavaleiro da Branca Lua.</span></span></a></li>
+                </ul>
+            </section>
+
+            <section id="obra-robin" class="obra obra-verde ancora">
+                <h3 class="obra-nome" data-t="nomeRobin">Robin Hood</h3>
+                <p class="obra-autor" data-t="autRobin">a partir de Howard Pyle e das lendas tradicionais</p>
+                <p class="texto" data-t="desRobin">Robin, Mariana e o Bando Verde enfrentam o imposto injusto do Xerife com esperteza, canções e a ajuda do povo.</p>
+                <ul class="fichas"><li data-t="fiR1">👧 5 a 8 anos</li><li data-t="fiR2">🎨 Papel recortado</li><li data-t="fiR3">🌍 Português e inglês</li></ul>
+                <ul class="partes">
+                    <li><a class="parte" href="./robin-hood/parte-1.html">
+                        <img src="./robin-hood/imagens/parte-1/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="1" data-paginas="12">Parte 1 · 12 páginas</span>
+                            <strong data-t="r1t">O Segredo da Floresta de Xervedo</strong>
+                            <span data-t="r1">O imposto injusto do Xerife, o duelo na ponte com João Pequeno e o resgate da farinha.</span></span></a></li>
+                    <li><a class="parte" href="./robin-hood/parte-2.html">
+                        <img src="./robin-hood/imagens/parte-2/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="2" data-paginas="16">Parte 2 · 16 páginas</span>
+                            <strong data-t="r2t">A Flecha de Ouro e o Resgate na Torre</strong>
+                            <span data-t="r2">O campeonato de arco e flecha, a Flecha de Ouro e o resgate de Clara Escarlate na torre.</span></span></a></li>
+                    <li><a class="parte" href="./robin-hood/parte-3.html">
+                        <img src="./robin-hood/imagens/parte-3/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="3" data-paginas="17">Parte 3 · 17 páginas</span>
+                            <strong data-t="r3t">O Açougueiro e a Cozinha do Castelo</strong>
+                            <span data-t="r3">Robin vestido de açougueiro, João Pequeno disfarçado nos jogos e o duelo de colher de pau na cozinha.</span></span></a></li>
+                    <li><a class="parte" href="./robin-hood/parte-4.html">
+                        <img src="./robin-hood/imagens/parte-4/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="4" data-paginas="18">Parte 4 · 18 páginas</span>
+                            <strong data-t="r4t">A Canção de Cauã</strong>
+                            <span data-t="r4">O cantor Cauã espalha a fama do Bando Verde, e ninguém consegue prender uma boa história.</span></span></a></li>
+                    <li><a class="parte" href="./robin-hood/parte-5.html">
+                        <img src="./robin-hood/imagens/parte-5/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="5" data-paginas="13">Parte 5 · 13 páginas</span>
+                            <strong data-t="r5t">A Força da Canção</strong>
+                            <span data-t="r5">Lady Mariana chama as aldeias, e o povo sobe a colina com lanternas até o palácio.</span></span></a></li>
+                    <li><a class="parte" href="./robin-hood/parte-6.html">
+                        <img src="./robin-hood/imagens/parte-6/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="6" data-paginas="16">Parte 6 · 16 páginas</span>
+                            <strong data-t="r6t">O Hóspede Encapuzado e as Novas Leis</strong>
+                            <span data-t="r6">O visitante de capuz, as provas na mesa, leis mais justas e a grande festa do povo.</span></span></a></li>
+                </ul>
+            </section>
+
+            <section id="obra-viagem" class="obra obra-laranja ancora">
+                <h3 class="obra-nome" data-t="nomeViagem">Viagem ao Centro da Terra</h3>
+                <p class="obra-autor" data-t="autViagem">de Júlio Verne</p>
+                <p class="texto" data-t="desViagem">Um bilhete em código leva Axel, o tio e o guia Hans para dentro de um vulcão. No caminho, a criança também faz as experiências.</p>
+                <ul class="fichas"><li data-t="fiV1">🧒 6 a 10 anos</li><li data-t="fiV2">🎨 Massinha</li><li data-t="fiV3">🔬 9 laboratórios</li><li data-t="fiV4">🌍 Português, por enquanto</li></ul>
+                <ul class="partes">
+                    <li><a class="parte" href="./viagem-ao-centro-da-terra/parte-1.html">
+                        <img src="./viagem-ao-centro-da-terra/imagens/parte-1/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="1" data-paginas="17">Parte 1 · 17 páginas</span>
+                            <strong data-t="v1t">O papel que caiu do livro</strong>
+                            <span data-t="v1">Um papel em código, a dúvida se o centro da Terra é quente ou frio e a descida no vulcão.</span></span></a></li>
+                    <li><a class="parte" href="./viagem-ao-centro-da-terra/parte-2.html">
+                        <img src="./viagem-ao-centro-da-terra/imagens/parte-2/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="2" data-paginas="12">Parte 2 · 12 páginas</span>
+                            <strong data-t="v2t">Por dentro da pedra</strong>
+                            <span data-t="v2">Túneis que brilham, fósseis nas paredes, o riacho de Hans e a voz que viaja na pedra.</span></span></a></li>
+                    <li><a class="parte" href="./viagem-ao-centro-da-terra/parte-3.html">
+                        <img src="./viagem-ao-centro-da-terra/imagens/parte-3/p0-real.webp" alt="" width="1376" height="768" loading="lazy" decoding="async">
+                        <span class="parte-txt"><span class="parte-rot" data-parte="3" data-paginas="17">Parte 3 · 17 páginas</span>
+                            <strong data-t="v3t">O que havia lá embaixo</strong>
+                            <span data-t="v3">O mar subterrâneo, os cogumelos gigantes, a tempestade com bola de fogo e o mistério da bússola.</span></span></a></li>
+                </ul>
+            </section>
+
+            <section id="a-seguir" class="ancora">
+                <h3 class="titulo" data-t="seguirTitulo">O que vem por aí</h3>
+                <div class="proxima-obra">
+                    <span class="proxima-emoji" aria-hidden="true">🧊</span>
+                    <div>
+                        <p class="etiqueta" data-t="novaSelo">Próxima adaptação</p>
+                        <h4 data-t="novaNome">Uma Nova Viagem ao Centro da Terra</h4>
+                        <p data-t="novaDesc">Rumo à Antártida: uma história nova, inspirada em Júlio Verne, com outros personagens e a ciência do nosso tempo. O lugar dela na estante já está guardado. A história ainda vai ser escrita.</p>
                     </div>
                 </div>
             </section>
 
-            <!-- Livros em produção: chave cv-rascunhos e lista de acervo.js -->
-            <section id="secao-rascunhos" class="space-y-3">
-                <h2 class="font-display font-bold text-2xl text-amber-900" data-i18n="rascunhosTitulo">Livros em produção</h2>
-                <p class="text-sm font-semibold leading-relaxed text-slate-700" data-i18n="rascunhosIntro">Na estante, os livros em produção aparecem com um cadeado. Para ler os rascunhos (por exemplo, para revisar o texto antes da publicação), ligue a chave abaixo. Rascunhos podem ter texto provisório e ilustrações a caminho.</p>
-                <label class="inline-flex items-center gap-3 cursor-pointer select-none bg-amber-50 border-2 border-amber-300 rounded-2xl px-4 py-2.5 min-h-[48px]">
+            <!-- Livros em produção: chave cv-rascunhos e lista de acervo.js (i18n-site.js: renderRascunhos) -->
+            <section id="secao-rascunhos">
+                <h3 class="titulo" data-t="rasTitulo">Livros em produção</h3>
+                <p class="texto" data-t="rasIntro">Quer ler antes da publicação? Ligue a chave para ver os rascunhos. Eles estão só em português e podem ter texto provisório e ilustrações a caminho.</p>
+                <label class="chave">
                     <input id="chave-rascunhos" type="checkbox" class="peer sr-only">
                     <span class="relative w-12 h-7 rounded-full bg-slate-300 peer-checked:bg-emerald-500 transition-colors after:content-[''] after:absolute after:top-1 after:left-1 after:w-5 after:h-5 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:after:translate-x-5" aria-hidden="true"></span>
-                    <span class="font-display font-semibold text-amber-950" data-i18n="rascunhosToggle">Mostrar os rascunhos</span>
+                    <span class="font-display font-semibold text-amber-950" data-t="rasChave">Mostrar os rascunhos</span>
                 </label>
                 <ul id="lista-rascunhos" class="hidden space-y-2"></ul>
             </section>
+
+            <button type="button" class="btn-round botao botao-claro proxima" data-ir-aba="quemfaz"><span data-t="prox4">Conhecer quem faz</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></button>
         </div>
 
-        <!-- ABA 4: QUEM FAZ & CONTATO -->
-        <div id="tab-painel-quemfaz" role="tabpanel" aria-labelledby="tab-btn-quemfaz" class="hidden space-y-6">
-            <section class="space-y-4">
-                <h2 class="font-display font-bold text-2xl sm:text-3xl text-amber-950" data-i18n="quemFazTitulo">Quem Faz o Clássicos Vivos</h2>
-
-                <!-- Apresentação do Criador -->
-                <blockquote class="bg-amber-100/90 border-l-4 border-amber-600 rounded-r-2xl p-4 sm:p-5 text-amber-950 font-bold text-base sm:text-lg leading-relaxed shadow-sm italic" data-i18n="geraldoCitacao">
-                    “Geraldo Travassos — pernambucano orgulhoso, pai apaixonado, faminto por conhecimento, amante dos livros, fã da ciência, defensor de uma educação respeitosa e entusiasta da tecnologia.”
-                </blockquote>
-
-                <p class="text-sm sm:text-base font-semibold text-slate-700 leading-relaxed" data-i18n="geraldoBio">
-                    O Clássicos Vivos nasceu de forma afetiva e artesanal: do desejo de um pai em aproximar seu filho dos maiores tesouros da literatura mundial de um jeito vivo, acolhedor e contemporâneo. Ao notar que os clássicos costumam ficar distantes dos pequenos pela linguagem arcaica ou pela violência desnecessária, Geraldo uniu o amor pelos livros e pela tecnologia para criar uma biblioteca viva, acolhedora e acessível a qualquer família.
-                </p>
+        <!-- ================= ABA 4: QUEM FAZ ================= -->
+        <div id="tab-painel-quemfaz" role="tabpanel" aria-labelledby="tab-btn-quemfaz" class="painel hidden">
+            <section>
+                <h2 class="titulo titulo-g" data-t="quemTitulo">Quem faz o Clássicos Vivos</h2>
+                <blockquote class="citacao" data-t="citacao">“Geraldo Travassos — pernambucano orgulhoso, pai apaixonado, faminto por conhecimento, amante dos livros, fã da ciência, defensor de uma educação respeitosa e entusiasta da tecnologia.”</blockquote>
+                <p class="texto" data-t="bio">O Clássicos Vivos nasceu do desejo de um pai de aproximar o filho dos maiores tesouros da literatura, de um jeito vivo e acolhedor. Os clássicos costumam ficar longe dos pequenos, pela linguagem antiga ou pela violência desnecessária. Geraldo juntou o amor pelos livros e pela tecnologia para criar uma biblioteca aberta a qualquer família.</p>
             </section>
 
-            <!-- Canais de Contato e Contribuição -->
-            <section class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 space-y-4">
-                <div class="flex items-center gap-2.5">
-                    <span class="text-2xl sm:text-3xl" aria-hidden="true">📬</span>
-                    <h3 class="font-display font-bold text-xl sm:text-2xl text-amber-950" data-i18n="contatoTitulo">Canais de Contato e Contribuição</h3>
-                </div>
-
-                <div class="space-y-3">
-                    <p class="text-sm sm:text-base font-semibold text-slate-700" data-i18n="contatoFamiliasTexto">
-                        Encontrou um erro, uma tradução estranha ou algo que não parece adequado para crianças? Conte para nós por e-mail (se puder, diga o livro, a parte, a página e o idioma):
-                    </p>
-
-                    <div>
-                        <a href="mailto:geraldotfilho@gmail.com?subject=Cl%C3%A1ssicos%20Vivos%3A%20problema%20num%20livro" class="btn-round inline-flex items-center gap-2.5 bg-amber-600 hover:bg-amber-700 text-white font-display font-bold text-sm sm:text-base px-5 py-3 rounded-2xl border-2 border-amber-800 shadow min-h-[48px] cursor-pointer">
-                            <span aria-hidden="true">✉️</span>
-                            <span data-i18n="contatoFamiliasBtn">Avisar sobre um problema</span>
-                        </a>
-                    </div>
-
-                    <p class="text-sm sm:text-base font-semibold text-slate-700 pt-2 border-t border-amber-200" data-i18n="contatoGithubTexto">
-                        Para quem usa o GitHub, também dá para abrir uma Issue ou Discussão no repositório do projeto:
-                    </p>
-
-                    <div>
-                        <a href="https://github.com/geraldotfilho/classicos-vivos/issues" target="_blank" rel="noopener noreferrer" class="btn-round inline-flex items-center gap-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-display font-bold text-sm sm:text-base px-5 py-3 rounded-2xl border-2 border-indigo-800 shadow min-h-[48px] cursor-pointer">
-                            <i class="ph-bold ph-info text-xl"></i>
-                            <span data-i18n="contatoGithubBtn">Abrir uma Issue no GitHub</span>
-                            <i class="ph-bold ph-arrow-right text-base"></i>
-                        </a>
-                    </div>
-
-                    <div class="pt-2 border-t border-amber-200">
-                        <p class="text-sm sm:text-base font-semibold text-slate-700">
-                            <span data-i18n="contatoEmailTexto">Para contato pessoal, parcerias pedagógicas ou conversas sobre literatura e educação:</span>
-                            <a href="mailto:geraldotfilho@gmail.com" class="block sm:inline font-bold text-amber-900 underline hover:text-amber-700 mt-1 sm:mt-0 sm:ml-1">geraldotfilho@gmail.com</a>
-                        </p>
-                    </div>
-                </div>
+            <section>
+                <h3 class="titulo" data-t="conTitulo">Fale com a gente</h3>
+                <p class="texto" data-t="conIntro">Encontrou um erro, uma tradução estranha ou algo que não parece adequado para crianças? Escolha o caminho mais fácil para você.</p>
+                <ul class="contatos">
+                    <li class="cartao">
+                        <h4 data-t="con1t">✏️ Dentro do livro</h4>
+                        <p data-t="con1">Toque duas vezes no lápis, embaixo da página. A sugestão já chega com o livro e a página certos. No fim de cada parte, você também pode dar estrelas e comentar.</p>
+                    </li>
+                    <li class="cartao">
+                        <h4 data-t="con2t">✉️ Por e-mail</h4>
+                        <p data-t="con2">Para avisar de um problema, propor uma parceria ou conversar sobre livros e educação. Se for um erro, diga o livro, a parte, a página e o idioma.</p>
+                        <a href="mailto:geraldotfilho@gmail.com?subject=Cl%C3%A1ssicos%20Vivos" class="btn-round botao botao-ambar"><span data-t="con2b">Escrever um e-mail</span></a>
+                        <p class="endereco">geraldotfilho@gmail.com</p>
+                    </li>
+                    <li class="cartao">
+                        <h4 data-t="con3t">🛠️ No GitHub</h4>
+                        <p data-t="con3">Para quem programa ou já usa o GitHub: abra uma Issue ou mande uma contribuição.</p>
+                        <a href="https://github.com/geraldotfilho/classicos-vivos/issues" target="_blank" rel="noopener noreferrer" class="btn-round botao botao-indigo"><span data-t="con3b">Abrir no GitHub</span><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
             </section>
 
-            <!-- Modo Autor (discreto) -->
-            <details class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs sm:text-sm text-slate-700">
-                <summary class="cursor-pointer font-display font-bold text-slate-700 flex items-center gap-2">
-                    <i class="ph-bold ph-key text-amber-700"></i>
-                    <span>Modo Autor e Moderação</span>
-                </summary>
-                <div id="sobre-autor-painel" class="mt-3 space-y-2.5">
-                    <p class="font-semibold text-slate-600">Ative no seu aparelho para enviar anotações direto como <code>revisao-autor</code> (sem trava infantil e com fila offline).</p>
+            <section class="quadro">
+                <h3 class="titulo" data-t="licTitulo">🕊️ Um projeto aberto</h3>
+                <p data-t="lic1">Use, copie, compartilhe e readapte à vontade: é livre como em liberdade! Basta manter os créditos ao <strong>Clássicos Vivos</strong>. Os textos e as ilustrações têm licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, e o código, <a href="https://github.com/geraldotfilho/classicos-vivos/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">licença MIT</a>.</p>
+                <p data-t="lic2">Como outras pessoas podem copiar e mudar os livros, a versão oficial é a publicada em <strong>geraldotfilho.github.io/classicos-vivos</strong>. É um projeto pessoal e gratuito, oferecido como está, sem garantias.</p>
+            </section>
+
+            <!-- Modo Autor (discreto; só para o autor, por isso só em português) -->
+            <details class="abre abre-discreto" lang="pt-BR">
+                <summary><i class="ph-bold ph-key text-amber-700" aria-hidden="true"></i><span>Modo Autor e Moderação</span></summary>
+                <div id="sobre-autor-painel" class="abre-corpo">
+                    <p>Ative no seu aparelho para enviar anotações direto como <code>revisao-autor</code> (sem trava infantil e com fila offline).</p>
                     <div id="sobre-autor-estado" class="font-bold"></div>
                     <div id="sobre-autor-form" class="flex flex-wrap gap-2">
-                        <input id="sobre-autor-chave" type="password" placeholder="Chave secreta do autor" class="flex-1 min-w-[200px] rounded-xl border-2 border-amber-300 bg-white px-3 py-2 text-sm">
+                        <input id="sobre-autor-chave" type="password" placeholder="Chave secreta do autor" aria-label="Chave secreta do autor" class="flex-1 min-w-[200px] rounded-xl border-2 border-amber-300 bg-white px-3 py-2 text-sm">
                         <button id="sobre-autor-entrar" type="button" class="btn-round bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold px-4 py-2 rounded-xl border-2 border-emerald-800 cursor-pointer">Ativar Modo Autor</button>
                     </div>
                     <div class="flex flex-wrap items-center gap-3 pt-1">
@@ -716,137 +770,12 @@
                     </div>
                 </div>
             </details>
-
-            <!-- Licenças e Filosofia Aberta -->
-            <section class="space-y-2 text-sm font-semibold text-slate-600 border-t-2 border-amber-200 pt-4">
-                <p data-i18n-html="licenca1">Projeto aberto e gratuito. Código sob licença MIT; textos adaptados e ilustrações sob CC BY 4.0, completamente livres para usar, reproduzir, copiar, compartilhar e readaptar para qualquer fim (livre como em liberdade!), bastando manter os créditos ao <strong>Clássicos Vivos</strong>.</p>
-                <p data-i18n-html="licenca2">Sugestões e contribuições: <a class="text-indigo-700 underline" href="https://github.com/geraldotfilho/classicos-vivos/issues">github.com/geraldotfilho/classicos-vivos</a></p>
-            </section>
         </div>
-
     </main>
 
-    <script>
-        /* Gerenciador de navegação por abas com acessibilidade ARIA */
-        function trocarAba(abaId) {
-            const abas = ['proposta', 'receita', 'acervo', 'quemfaz'];
-            if (!abas.includes(abaId)) abaId = 'proposta';
-
-            abas.forEach(id => {
-                const btn = document.getElementById(`tab-btn-${id}`);
-                const painel = document.getElementById(`tab-painel-${id}`);
-                const ativa = (id === abaId);
-
-                if (btn) {
-                    btn.setAttribute('aria-selected', String(ativa));
-                    btn.classList.toggle('tab-ativo', ativa);
-                    btn.tabIndex = ativa ? 0 : -1;
-                }
-                if (painel) {
-                    painel.classList.toggle('hidden', !ativa);
-                }
-            });
-
-            try {
-                history.replaceState(null, '', `#${abaId}`);
-            } catch (e) {}
-        }
-
-        // Delegação de cliques e navegação por teclado nas abas
-        document.querySelectorAll('[data-aba-alvo]').forEach(btn => {
-            btn.addEventListener('click', () => {
-                trocarAba(btn.dataset.abaAlvo);
-            });
-            btn.addEventListener('keydown', (e) => {
-                const abas = ['proposta', 'receita', 'acervo', 'quemfaz'];
-                const atualIdx = abas.indexOf(btn.dataset.abaAlvo);
-                let proxIdx = -1;
-                if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
-                    proxIdx = (atualIdx + 1) % abas.length;
-                } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
-                    proxIdx = (atualIdx - 1 + abas.length) % abas.length;
-                } else if (e.key === 'Home') {
-                    proxIdx = 0;
-                } else if (e.key === 'End') {
-                    proxIdx = abas.length - 1;
-                }
-                if (proxIdx !== -1) {
-                    e.preventDefault();
-                    const proxId = abas[proxIdx];
-                    trocarAba(proxId);
-                    document.getElementById(`tab-btn-${proxId}`)?.focus();
-                }
-            });
-        });
-
-        // Inicialização de aba via hash na URL ou padrão
-        const hash = window.location.hash.replace('#', '');
-        if (['proposta', 'receita', 'acervo', 'quemfaz'].includes(hash)) {
-            trocarAba(hash);
-        } else {
-            trocarAba('proposta');
-        }
-    </script>
     <script src="./assets/js/acervo.js"></script>
     <script src="./assets/js/i18n-site.js"></script>
     <script src="./assets/js/colaboracao.js"></script>
-    <script>
-        (function () {
-            const C = window.CVColaboracao;
-            if (!C) return;
-            const estadoEl = document.getElementById('sobre-autor-estado');
-            const formEl = document.getElementById('sobre-autor-form');
-            const sairEl = document.getElementById('sobre-autor-sair');
-            const syncEl = document.getElementById('sobre-autor-sync');
-            const adminLink = document.getElementById('sobre-link-admin');
-            if (adminLink) adminLink.href = C.obterApiBase().replace(/\/api$/, '') + '/admin';
-
-            function atualizarSobreAutor() {
-                const ativo = C.autorAtivo();
-                const fila = C.contarFila();
-                estadoEl.textContent = ativo ? '🔑 Modo Autor ativo neste aparelho.' : 'Modo Autor desligado neste aparelho.';
-                estadoEl.className = ativo ? 'font-bold text-emerald-700' : 'font-bold text-slate-600';
-                formEl.classList.toggle('hidden', ativo);
-                sairEl.classList.toggle('hidden', !ativo);
-                if (fila > 0) {
-                    syncEl.textContent = `Enviar ${fila} anotação(ões) da fila offline`;
-                    syncEl.classList.remove('hidden');
-                } else {
-                    syncEl.classList.add('hidden');
-                }
-            }
-
-            document.getElementById('sobre-autor-entrar').addEventListener('click', async () => {
-                const inp = document.getElementById('sobre-autor-chave');
-                const btn = document.getElementById('sobre-autor-entrar');
-                const chave = inp.value.trim();
-                if (!chave) return;
-                btn.disabled = true;
-                try {
-                    await C.verificarChaveAutor(chave);
-                    inp.value = '';
-                    atualizarSobreAutor();
-                } catch (err) {
-                    estadoEl.textContent = err.message || 'Chave inválida.';
-                    estadoEl.className = 'font-bold text-rose-700';
-                } finally {
-                    btn.disabled = false;
-                }
-            });
-
-            sairEl.addEventListener('click', () => {
-                C.sairAutor();
-                atualizarSobreAutor();
-            });
-
-            syncEl.addEventListener('click', async () => {
-                const r = await C.sincronizarFila();
-                atualizarSobreAutor();
-                estadoEl.textContent = `Sincronizado: ${r.enviados} enviada(s), ${r.restantes} restante(s).`;
-            });
-
-            atualizarSobreAutor();
-        })();
-    </script>
+    <script src="./assets/js/sobre.js"></script>
 </body>
 </html>
