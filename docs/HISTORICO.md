@@ -10,6 +10,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - Pedido do humano: "criar uma estante nova para guardar o lugar onde será lançada a próxima adaptação, que será Uma Nova Viagem ao Centro da Terra". O título deixa de ser provisório; a escrita não começou.
 - Quarta prateleira na página inicial, com cadeado e "Em breve", nos quatro idiomas, em tons de gelo e aurora para não se confundir com o clássico. O toque avisa que o livro ainda vai ser feito. Capa provisória só em CSS. Regras em `docs/arquitetura/IDIOMAS-E-SITE.md` §3.4.
 - O aviso de "livro em produção" agora tem nome para leitor de tela e devolve o foco à capa ao fechar.
+- Conferido no site publicado, em pé, deitado e na largura de celular, em português, inglês e francês. Lá apareceu o topo largo demais no celular (`BACKLOG.md` B-9).
 - **Não conferido**: tablet de verdade. Gasto: zero.
 
 ## 2026-12-28 — Viagem ao Centro da Terra, Parte 3: a barbatana do bicho azul
