@@ -100,12 +100,16 @@ try {
         if (!n || /rascunho:\s*true/.test(conteudo)) continue;
         const efeitos = [...new Set([...conteudo.matchAll(/audio\/efeitos\/[a-z0-9._-]+\.mp3/gi)].map(m => `viagem-ao-centro-da-terra/${m[0]}`))]
             .filter(f => existsSync(f)).sort();
+        // O posfácio (Parte 4) reaproveita cenas das outras partes: elas entram no pacote dele também
+        const emprestadas = [...new Set([...conteudo.matchAll(/\.\/imagens\/parte-(\d+)\/[a-z0-9._-]+\.webp/gi)].filter(m => m[1] !== n).map(m => `viagem-ao-centro-da-terra/${m[0].slice(2)}`))]
+            .filter(f => existsSync(f)).sort();
         ordenado[`vg-${n}`] = [
             ...comuns,
             ...globSync('viagem-ao-centro-da-terra/enciclopedia.js'),
             ...globSync('viagem-ao-centro-da-terra/imagens/enciclopedia/*.{webp,jpg,png}').sort(),
             ...globSync('viagem-ao-centro-da-terra/audio/enciclopedia/*.mp3').sort(),
             ...globSync(`viagem-ao-centro-da-terra/imagens/parte-${n}/**/*.{webp,svg,png}`).sort(),
+            ...emprestadas,
             ...efeitos,
             html,
             ...globSync(`viagem-ao-centro-da-terra/traducoes/parte-${n}.*.js`).sort()

@@ -50,3 +50,65 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 | Segundo escritor mais traduzido | *Index Translationum* (Unesco), atrás de Agatha Christie |
 | *La Jangada* (1881): uma jangada enorme desce o Amazonas até Belém, e há um bilhete em código | Wikipédia; Gutenberg 14806 |
 | Datas dos degraus: celular de tocar (2007), internet nas casas (anos 1990), Lua (1969), televisão no Brasil (1950), avião (1906), lâmpada (1879), cabo do Atlântico (1866), abolição no Brasil (1888) | conhecimento geral |
+| "Homem voa?" na carta de um amigo, depois da volta na torre | Santos-Dumont, *Os Meus Balões*, cap. 1 |
+| Cabo do Atlântico: o de 1858 parou de funcionar em semanas, o de 1865 arrebentou, o de 1866 funcionou | conhecimento geral |
+| Dezenove crianças no jantar da Islândia | Verne, cap. XIII ("mère de dix-neuf enfants") |
+
+**Fontes fracas**, para o humano saber: a descida de Deville no Stromboli (por isso o texto diz "dizem") e a frase "nunca foi à Islândia" (deduzida da lista de viagens). Verne levantava às cinco e trabalhava na Bolsa: biografias em geral, sem conferência em fonte primária.
+
+## 4. Arte
+**Nenhuma imagem foi gerada**: a sessão não tinha autorização para a API paga. A regra do §4.1 (só Nano Banana 3, nada de colagem no lugar de ilustração) pede uma decisão do humano, porque aqui entrou outra coisa: **documentos de verdade**. O livro que meu tio lê é o de 1867, então as figuras dele são as de 1867. São a prova da história, como as fotos da Mini Enciclopédia, e aparecem impressas no livro ou coladas no caderno de Axel. As cenas de massinha são as já prontas das Partes 1 e 3, usadas de onde estão, sem cópia. 🛑
+
+| Imagem (`imagens/parte-4/`) | O que é | Crédito |
+| :--- | :--- | :--- |
+| `g-*.webp`, `c-*.webp` | 12 gravuras, folha de rosto, abertura e cinco recortes 16:9 para a cortina | Édouard Riou, edição Hetzel de 1867, exemplar digitalizado no Wikimedia Commons (`Voyage au centre de la Terre 1867 (…).jpg`); domínio público |
+| `nadar.webp` | Júlio Verne, cerca de 1878 | Nadar; domínio público |
+| `jovem.webp` | Júlio Verne aos 25 anos, 1853 | autor desconhecido; domínio público |
+| `cais.webp`, `nantes.webp` | Nantes, século 19 | Victor Girard; domínio público |
+| `navio.webp` | o *Great Eastern*, que levou o cabo | Louis Le Breton; domínio público |
+| `cabo.webp` | o cabo do Atlântico, recorte da parte central | *Harper's Weekly*, 12/8/1865; domínio público |
+| `anning.webp` | Mary Anning com o cachorro Tray, antes de 1842 | pintura atribuída a "Mr. Grey"; domínio público |
+| `duria.webp` | *Duria Antiquior*, 1830 | Henry De la Beche; domínio público |
+| `iguanodonte.webp` | estátuas do Crystal Palace, Londres | Chris Sampson, **CC BY 2.0** (o crédito aparece na legenda) |
+| `dumont.webp` | Santos-Dumont e a Torre Eiffel, 13/7/1901 (dirigível nº 5; a volta premiada foi em outubro, com o nº 6) | Smithsonian, *Annual Report*; sem restrições conhecidas |
+| `colecao.webp` | frontispício das *Viagens Extraordinárias*, 1867 | Riou e Pannemaker; domínio público |
+| `inge.webp` | Inge Lehmann | a mesma da Mini Enciclopédia; domínio público |
+| `caderno.webp`, `folha.webp`, `tio.webp`, `p0-real.webp` | recortes e montagem das nossas cenas | massinha já aprovada |
+
+Ficaram de fora as gravuras em que Axel aparece fumando.
+
+**Lista pronta, não gerada**: [`tools/arte/viagem-classico-parte-4.mjs`](../../tools/arte/viagem-classico-parte-4.mjs) tem oito cenas novas de massinha (o tio rindo do livro, a escada de vela na mão, o menino no cais, **Júlio Verne de massinha**, os três com o polegar no nariz, o menino que levanta o dedo, Hans na porta, a touca de banho). O `--seco` calcula **US$ 0,165**. Elas entrariam como momentos novos ou no lugar das cenas repetidas.
+
+## 5. Momentos e interações
+Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
+- **1**: o livro se folheia sozinho, quatro folhas; depois a câmera desce do nome de Júlio até o ano, com uma roda em volta.
+- **2**: a escada. Cada toque desce dez anos, o céu vai ficando do tamanho de uma moeda, e o celular, a internet, a televisão, o avião e a luz somem. O ano sai do relógio do aparelho, para a conta continuar certa.
+- **3**: as colunas VERDADE e LENDA, com a fuga em cima do risco.
+- **4**: chovem papeizinhos até vinte mil; e os riscos da gravura, de pertinho, que viram cogumelos.
+- **5**: o polegar que sai do nariz do iguanodonte e vai para a mão.
+- **6**: as bolhas com ideias que se juntam até o PUF.
+- **7**: a **cortina do tempo**: arrastar o dedo (ou a régua de baixo) entre a gravura de 1867 e a nossa cena, em cinco pares. Arrastar a cortina não vira a página.
+- **9**: a dobra que a criança faz em casa, com o palpite sobre o vulto.
+
+## 6. O que foi decidido sem o humano 🛑
+1. **O lado injusto da época**: um parágrafo curto conta que em 1864 havia gente escravizada no Brasil e criança em fábrica e mina (pág. 2). "Como era o mundo" sem isso seria mentira por omissão. Se ele preferir, sai sem quebrar a página.
+2. **Datas e o nome do tio**: a obra evitava os dois. No posfácio, os anos 1828, 1864, 1867 e 1901 aparecem, e o tio descobre que se chama professor Lidenbrock.
+3. **A noiva**: no original, Grauben é noiva de Axel. Virou piada ("Eca").
+4. **"Você" na conta** de quem inventou a gente: é a tese do posfácio.
+5. **O que não contamos do original** fica anunciado (o sonho, o jantar, o fim da discussão, o vulto), sem revelar.
+6. **O computador**: o texto diz que a massinha "foi feita no computador".
+7. **O nome**: arquivo e barra dizem "Parte 4 de 4", e o título, "Posfácio". As Partes 1 a 3 publicadas continuam dizendo "de 3"; ao publicar, trocar o `totalPartes` delas ou esconder o número aqui.
+
+## 7. O que falta para publicar
+- a leitura do humano, com o filho;
+- a narração (sem ela, o rascunho usa a voz do aparelho) e o áudio dos oito verbetes novos da Mini Enciclopédia: `julio-verne`, `nantes`, `telegrafo`, `gravura`, `mary-anning`, `iguanodonte`, `santos-dumont`, `jangada`. Até lá, o navegador procura o mp3, não acha e lê com a voz do aparelho;
+- prévia do link, capa na estante, `totalPartes`, traduções.
+
+## 8. O que observar com a criança
+Ela ri quando o tio não se reconhece? Entende que os degraus são anos? Põe o polegar no nariz? Quer desenhar o vulto e dobrar a folha? Em que página o interesse cai?
+
+## 9. Lições
+- **Um posfácio pede um mistério**, como qualquer capítulo. A pergunta "quem inventou a gente?" segurou a biografia inteira sem virar aula, porque quem quer saber são os personagens.
+- **Para os próximos** (*Dom Quixote*, *Robin Hood*): achar a edição ilustrada antiga da obra (Doré, 1863; Howard Pyle, 1883), pôr as gravuras lado a lado com as nossas e dar ao narrador da obra a mesma pergunta. Em *Dom Quixote* ela já está no livro: o segundo volume tem personagens que leram o primeiro.
+- O Wikimedia Commons recusa pedidos seguidos (erro 429): uma imagem por vez, com pausa, e respeitando o `retry-after`.
+

@@ -79,6 +79,9 @@ Um mundo onde os olhos se enganam. Agora é Axel quem tem pressa, e a pressa os 
 | 32 | Quem está mentindo? | Em casa, uma pulga atrás da orelha. Duas bússolas iguais, e as pontas vermelhas apontam para lados contrários. | XLV |
 | 33 | A página dobrada | O caderno mostra o dia em que a agulha virou. "A gente nunca voltou! Nós atravessamos o mar!" A página fica fechada. | XLV |
 
+### Parte 4 · Posfácio: Quem inventou a gente?
+📝 Em rascunho desde 2026-12-28 (pedido do humano, 2026-12-28), à espera da leitura dele. Não adapta capítulos de Verne: conta quem ele foi, o mundo e a ciência de 1864, o que a obra representou e o que fizemos com ela, e convida a ler o original. Escaleta, fontes e créditos: [caderno](cadernos/viagem-classico-parte-4.md).
+
 ## 4. Onde a história deixa uma pergunta no ar
 São os **lugares** dos laboratórios. Os da Parte 1 já têm conceito ([caderno](cadernos/viagem-classico-parte-1.md) §7); o jogo de cada um espera o texto (receita da obra §5).
 
@@ -155,3 +158,4 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 3. ✅ Os três laboratórios da Parte 1, em teste (2026-12-25).
 4. ✅ Parte 2 em rascunho, com os laboratórios 4 a 6 (2026-12-26); espera a leitura do humano.
 5. ✅ Parte 3 em rascunho, com os laboratórios 7 a 9 (2026-12-27); espera a leitura do humano. As notas dele às três partes entram juntas, e só depois vêm a narração dos capítulos e a publicação.
+6. ✅ Posfácio (Parte 4) em rascunho (2026-12-28); espera a leitura do humano.

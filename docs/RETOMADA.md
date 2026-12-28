@@ -1,6 +1,6 @@
 # 🔁 Retomada: onde o trabalho está
 
-Atualizado em **2026-12-27**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
+Atualizado em **2026-12-28**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
 
 ## 1. O que está pronto
 
@@ -26,7 +26,7 @@ Atualizado em **2026-12-27**. Só o que vale hoje: o passado está em [`HISTORIC
 | Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | ✅ publicada | pt | pt | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção completa (Partes 1, 2 e 3) publicada na estante principal** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção completa (Partes 1, 2 e 3) publicada na estante principal** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md)). O **posfácio** (Parte 4, *Quem inventou a gente?*) está em rascunho desde 2026-12-28 ([caderno](cadernos/viagem-classico-parte-4.md)). A transposição, ***Uma Nova Viagem ao Centro da Terra***, fica pausada até ele sair (decisão do humano, 2026-12-24).
 
 ## 2. Próximo passo
 
@@ -36,6 +36,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção 
 
 ## 3. O que espera o humano 🛑
 
+- **Ler o posfácio de *Viagem*** (rascunho: `viagem-ao-centro-da-terra/parte-4.html`) e anotar na página "Viagem ao Centro da Terra: o posfácio para ler", na conta dele. Decisões a confirmar: [caderno](cadernos/viagem-classico-parte-4.md) §4 (gravuras e fotos antigas no lugar de arte nova) e §6. Se aprovar, *Dom Quixote* e *Robin Hood* ganham um parecido.
 - **Ouvir a narração PT-BR e testar a Mini Enciclopédia narrada pela Grauben nas Partes 1 e 2 de *Viagem*** (após esta atualização, o tablet passa a baixar e aplicar versões novas automaticamente sempre que estiver online), em especial a nova voz de Hans (`pt-br-podcaster-5`, grave e rouca), os 33 verbetes e os laboratórios no tablet com o filho.
 - **Ler e ouvir a coleção completa de *Viagem ao Centro da Terra*** (Partes 1, 2 e 3 publicadas na estante principal, faixa **6 a 10 anos**, link de compartilhamento com `?v=2` para o WhatsApp) e jogar com o filho os laboratórios 7, 8 e 9 (`parte-3.html?page=3`, `?page=11`, `?page=14`). Anotações da Parte 3 podem ir na página "Viagem ao Centro da Terra: a Parte 3 para ler", na conta dele ([caderno](cadernos/viagem-classico-parte-3.md) §7 e §9).
 - **Ouvir** as páginas regravadas em 2026-12-23 de *Robin Hood*: Parte 1, págs. 2, 5 e 8 (na 5, o "tuuu, tuuu, tuuu") e Parte 3, pág. 17. **Olhar** o Xerife (Parte 1, pág. 4) e as mãos do guarda (Parte 6, pág. 8). Se aprovar, fechar as Issues do A-18.
@@ -47,6 +48,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção 
 
 ## 4. Ainda não conferido
 
+- *Viagem*, posfácio: tablet de verdade, a voz do aparelho comandando as cenas e as fontes fracas do caderno §3.
 - *Robin Hood* em inglês passou pelo navegador em 2026-12-23 (todas as páginas e as 24 atividades). Falta ver as canções inglesas tocando (letra e gravuras no tempo) e um tablet de verdade.
 - *Viagem*, Parte 3: tablet de verdade, vozes e sons dos laboratórios por ouvido humano, e a leitura em voz alta comandando as cenas.
 - *Viagem*, Parte 1: tablet de verdade e a voz de um aparelho de verdade (a leitura foi testada com voz simulada).
@@ -60,6 +62,8 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, tem a **coleção 
 - **Sem `node_modules` na nuvem**: ver `CLAUDE.md`.
 
 ## 6. Frases para abrir uma sessão
+
+> Anotei. Leia as minhas notas do posfácio de Viagem, diga o que entendeu e aplique. [Autorizo a API paga até US$ 1 para as oito ilustrações novas da lista e a narração.]
 
 > Anotei. Leia as minhas notas da Parte 3 de Viagem ao Centro da Terra, o clássico, diga o que entendeu e aplique. [Autorizo a API paga até US$ X para refazer imagens.]
 

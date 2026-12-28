@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#7C2D12">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <!-- enderecos:inicio (gerado por tools/build-enderecos.mjs; textos em tools/enderecos-textos.mjs) -->
+    <title>Viagem ao Centro da Terra, Posfácio: Quem inventou a gente? — Clássicos Vivos</title>
+    <!-- enderecos:fim -->
+    <!-- Estilos locais (offline): Tailwind compilado, fontes, ícones e o estilo comum dos livros. Regerar com `npm run build`. -->
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/fonts.css">
+    <link rel="stylesheet" href="../assets/css/icons.css">
+    <link rel="stylesheet" href="../assets/css/livro.css">
+    <link rel="manifest" href="../manifest.webmanifest">
+    <link rel="apple-touch-icon" href="../assets/icones/icone-180.png">
+    <style>
+        /* ---- O que é igual às outras partes ---- */
+        .vg-letras { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 5; pointer-events: none; }
+        .vg-letras text { font-family: 'Fredoka', sans-serif; font-weight: 700; }
+        .vg-momentos { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 4px; }
+        .vg-momento { display: inline-flex; align-items: center; gap: 7px; min-height: 48px; padding: 6px 14px; border-radius: 9999px;
+            background: #FFFBEB; border: 2px solid #D97706; color: #78350F; font-family: 'Fredoka', sans-serif; font-weight: 700; font-size: clamp(0.82rem, 1.5vw, 0.96rem); cursor: pointer; }
+        .vg-momento[aria-pressed="true"] { background: #B45309; border-color: #B45309; color: #FFFBEB; }
+
+        /* ---- Camadas: o que entra por cima da cena, só no momento dela (data-q) ----
+           As medidas são em cqw (1cqw = 1% da largura da cena): tudo cresce e encolhe junto com a ilustração. */
+        .vg-camada { position: absolute; inset: 0; z-index: 4; overflow: hidden; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity 0.45s ease, visibility 0.45s; container-type: inline-size; }
+        .drop-zone-target[data-vg="0"] .vg-camada[data-q="0"], .drop-zone-target:not([data-vg]) .vg-camada[data-q="0"],
+        .drop-zone-target[data-vg="1"] .vg-camada[data-q="1"],
+        .drop-zone-target[data-vg="2"] .vg-camada[data-q="2"],
+        .drop-zone-target[data-vg="3"] .vg-camada[data-q="3"] { opacity: 1; visibility: visible; }
+
+        /* Fotografia ou pintura de verdade, em cima da mesa */
+        .vg-foto { position: absolute; margin: 0; background: #FFFDF6; padding: 0.7cqw 0.7cqw 0; box-shadow: 0 0.5cqw 1.6cqw rgba(35, 18, 6, 0.55); }
+        .vg-foto img { display: block; width: 100%; height: auto; }
+        .vg-foto figcaption { padding: 0.5cqw 0.2cqw 0.6cqw; font: 600 1.75cqw/1.2 'Fredoka', sans-serif; color: #44403C; text-align: center; }
+        .vg-foto::before { content: ''; position: absolute; top: -1.3cqw; left: 50%; width: 9cqw; height: 2.6cqw; margin-left: -4.5cqw; background: rgba(245, 222, 160, 0.82); box-shadow: 0 0.1cqw 0.3cqw rgba(0, 0, 0, 0.2); transform: rotate(-3deg); }
+        .vg-foto.vg-cartao { background: none; padding: 0; } .vg-foto.vg-cartao::before { display: none; }
+
+        /* Figura impressa na página do livro: a tinta escurece o papel */
+        .vg-estampa { position: absolute; mix-blend-mode: multiply; }
+        .vg-legenda { position: absolute; text-align: center; font: italic 600 1.75cqw/1.2 Georgia, 'Times New Roman', serif; color: #3b2a1a; }
+        /* Letra de Axel no caderno */
+        .vg-mao { fill: #1E3A8A; }
+
+        /* Capa: a tinta de 1867 vai embora e a cor chega */
+        .vg-chegada img { width: 100%; height: 100%; object-fit: cover; animation: vgChegada 6s 1.2s ease-in-out forwards; }
+        @keyframes vgChegada { from { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); } to { clip-path: polygon(0 0, 43% 0, 36% 100%, 0 100%); } }
+
+        /* Pág. 1: o livro que se folheia */
+        .vg-livro { perspective: 160cqw; }
+        .vg-pag { position: absolute; top: 12.6%; height: 74.6%; width: 31.7%; }
+        .vg-pag.vg-esq { left: 18%; } .vg-pag.vg-dir { left: 49.9%; }
+        .vg-pag img { position: absolute; left: 11%; top: 5%; width: 78%; height: 88%; object-fit: contain; mix-blend-mode: multiply; }
+        .vg-folha { transform-origin: 0 50%; transform-style: preserve-3d; }
+        .vg-face { position: absolute; inset: 0; background: url('./imagens/parte-4/folha.webp') center / 100% 100%; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+        .vg-face.vg-verso { transform: rotateY(180deg); }
+
+        /* Páginas inteiras em que a câmera passeia (folha de rosto, floresta) */
+        .vg-passeio { background: #4a2c17; }
+        .vg-passeio .vg-alto { position: absolute; left: 50%; top: 0; width: 64%; transform: translate(-50%, 0); box-shadow: 0 0 3cqw rgba(0, 0, 0, 0.5); }
+        .vg-passeio .vg-alto.vg-cheio { width: 100%; }
+        .vg-passeio .vg-alto img { display: block; width: 100%; }
+        .vg-roda { fill: none; stroke: #DC2626; stroke-width: 7; stroke-linecap: round; }
+        .vg-nevoa { position: absolute; inset: -10%; background: radial-gradient(ellipse 30% 42% at 80% 22%, rgba(240, 236, 224, 0.98) 35%, rgba(240, 236, 224, 0.6) 70%, transparent 100%); animation: vgNevoa 9s ease-in-out infinite alternate; }
+        @keyframes vgNevoa { from { transform: translateX(-3%); } to { transform: translateX(4%); } }
+
+        /* Pág. 2: o porão, dez anos por degrau */
+        .vg-poco .vg-fundo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 49.5% 48.5%; }
+        .vg-poco .vg-escuro { position: absolute; inset: 0; background: #0c0502; }
+        .vg-placa { position: absolute; left: 50%; top: 4%; transform: translateX(-50%); display: flex; gap: 2.2cqw; align-items: center; padding: 0.6cqw 2.4cqw; border-radius: 1.6cqw; background: #FFFBEB; border: 0.35cqw solid #92400E; color: #78350F; font: 700 3.4cqw/1.15 'Fredoka', sans-serif; white-space: nowrap; }
+        .vg-placa small { font-size: 2cqw; font-weight: 600; }
+        .vg-coisas { position: absolute; left: 4%; right: 4%; bottom: 5%; display: flex; justify-content: center; gap: 1.2cqw; }
+        .vg-coisa { width: 11.4cqw; padding: 0.8cqw 0.3cqw; border-radius: 1.4cqw; background: rgba(255, 251, 235, 0.95); text-align: center; color: #57340f; font: 700 1.75cqw/1.15 'Fredoka', sans-serif; transition: opacity 0.6s ease, transform 0.6s ease, filter 0.6s ease; }
+        .vg-coisa b { display: block; font-size: 4.6cqw; line-height: 1.15; }
+        .vg-coisa.vg-sumiu { opacity: 0.13; transform: translateY(1.6cqw) scale(0.88); filter: grayscale(1); }
+        .vg-descer[disabled] { opacity: 0.45; }
+
+        /* Pág. 3: as linhas do caderno chegam uma por uma */
+        .vg-linha { opacity: 0; transition: opacity 0.5s ease; }
+        .vg-linha.vg-veio { opacity: 1; }
+        /* Pág. 4: papeizinhos */
+        .vg-papel { position: absolute; top: -9%; width: 6.4cqw; height: 4cqw; background: #FFFBEB linear-gradient(#cbb58c, #cbb58c) 50% 30% / 74% 0.22cqw no-repeat; border-radius: 0.3cqw; box-shadow: 0 0.2cqw 0.6cqw rgba(0, 0, 0, 0.45); }
+        .vg-papel::after { content: ''; position: absolute; left: 13%; width: 58%; top: 58%; height: 0.22cqw; background: #cbb58c; }
+        .vg-riscos img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 31% 12%; }
+        /* Pág. 5: a seta do polegar */
+        .vg-seta { stroke: #DC2626; stroke-width: 11; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+        /* Pág. 6: bolhas com palavras */
+        .vg-bolha { position: absolute; left: 0; top: 0; display: grid; place-items: center; border-radius: 50%; color: #fff; text-align: center; font: 700 2.1cqw/1.1 'Fredoka', sans-serif; text-shadow: 0 0.2cqw 0.5cqw rgba(60, 10, 0, 0.8);
+            background: radial-gradient(circle at 34% 28%, rgba(255, 255, 255, 0.85) 0 7%, rgba(255, 190, 90, 0.5) 22%, rgba(220, 60, 20, 0.62) 78%, rgba(255, 200, 120, 0.9) 100%); }
+
+        /* Pág. 7: a cortina do tempo */
+        .vg-cortina { --x: 50%; position: absolute; inset: 0; z-index: 6; overflow: hidden; touch-action: none; cursor: ew-resize; container-type: inline-size; }
+        .vg-cortina .vg-ontem { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; clip-path: inset(0 calc(100% - var(--x)) 0 0); opacity: 0; transition: opacity 0.35s ease; }
+        .vg-cortina .vg-ontem.vg-vez { opacity: 1; }
+        .vg-puxador { position: absolute; top: 0; bottom: 0; left: var(--x); width: 0.6cqw; margin-left: -0.3cqw; background: #FFFBEB; box-shadow: 0 0 1cqw rgba(0, 0, 0, 0.6); }
+        .vg-puxador span { position: absolute; top: 50%; left: 50%; width: max(56px, 7cqw); height: max(56px, 7cqw); transform: translate(-50%, -50%); display: grid; place-items: center; border-radius: 50%; background: #B45309; border: 0.4cqw solid #FFFBEB; color: #fff; }
+        .vg-puxador svg { width: 58%; height: 58%; }
+        .vg-epoca { position: absolute; top: 3.5%; padding: 0.3cqw 1.6cqw; border-radius: 1.2cqw; background: rgba(255, 251, 235, 0.94); color: #78350F; font: 700 2.4cqw/1.3 'Fredoka', sans-serif; pointer-events: none; }
+        .vg-regua { width: min(100%, 520px); height: 48px; margin: 2px auto 0; display: block; accent-color: #B45309; touch-action: none; }
+
+        /* Palavras para tocar na cena: só as do momento que está à vista */
+        #drop-zone-6:not([data-vg="1"]) [data-hotspot="0"] { display: none; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .vg-camada, .vg-coisa, .vg-linha { transition: none; }
+            .vg-chegada img { animation-duration: 0.01s; animation-delay: 0s; }
+            .vg-nevoa { animation: none; }
+        }
+    </style>
+</head>
+<body class="p-1 sm:p-2.5 select-none">
+<!-- sem-script:inicio (gerado por tools/build-enderecos.mjs) --><!-- sem-script:fim -->
+    <noscript>Este livro interativo precisa de JavaScript ativado no navegador.</noscript>
+
+    <script>
+    /* =========================================================================
+       VIAGEM AO CENTRO DA TERRA (o clássico) — PARTE 4: POSFÁCIO, QUEM INVENTOU A GENTE?
+       Júlio Verne, o mundo e a ciência dele, e a nossa adaptação. Rascunho.
+       Escaleta, fontes, créditos das imagens e decisões: docs/cadernos/viagem-classico-parte-4.md.
+       As cenas de massinha são das Partes 1 e 3; as gravuras são da edição de 1867, desenhadas por Riou.
+       ========================================================================= */
+    /* Gravuras em momentos: a página guarda em qual momento está (VG.momento[i]); a cena sai daí (realCena),
+       e o motor troca a imagem. O que entra por cima aparece conforme data-vg. O mesmo desenho das Partes 1 a 3. */
+    const VG = {
+        momento: {},
+        quadros: {},
+        pagina(i, quadros) {
+            VG.quadros[i] = quadros;
+            return () => quadros[VG.momento[i] || 0];
+        },
+        zona: (i) => document.getElementById(`drop-zone-${i}`),
+        ir(api, n) {
+            const i = api.pagina, z = VG.zona(i);
+            if (!z) return;
+            const mudou = (VG.momento[i] || 0) !== n;
+            VG.momento[i] = n;
+            z.dataset.vg = n;
+            document.querySelectorAll(`#page-${i} [data-vg-ir]`).forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.vgIr) === n)));
+            if (mudou) api.renderizar();
+        },
+        /* Vai ao momento e, se ele tem animação, começa a animação */
+        momentoVivo(api, n, instantaneo) {
+            VG.pararAnimacao(api.pagina);
+            VG.ir(api, n);
+            const a = VG.aoIr[api.pagina];
+            if (a && a[n]) a[n](instantaneo);
+        },
+        reiniciar(api) {
+            VG.pararAnimacao(api.pagina);
+            if (api.pagina === 2) VG.poco.mostrar(0);
+            VG.momentoVivo(api, 0, true);
+        },
+        quadroDaVez: {},
+        pararAnimacao(i) { cancelAnimationFrame(VG.quadroDaVez[i]); },
+        /* passo(t) de 0 a 1 em `seg` segundos; sem movimento (ou entrada instantânea), vai direto ao fim */
+        animar(i, seg, passo, instantaneo) {
+            VG.pararAnimacao(i);
+            if (instantaneo || matchMedia('(prefers-reduced-motion: reduce)').matches) return passo(1);
+            const inicio = performance.now();
+            const quadro = (agora) => {
+                const t = Math.min(1, Math.max(0, (agora - inicio) / (seg * 1000)));
+                passo(t);
+                if (t < 1) VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+            };
+            passo(0);
+            VG.quadroDaVez[i] = requestAnimationFrame(quadro);
+        },
+        suave: (t) => t * t * (3 - 2 * t),
+        q: (s) => document.querySelector(s),
+        limpar: (t) => Math.min(1, Math.max(0, t)),
+
+        /* ---- Pedaços de página ---- */
+        momentos: (i, lista) => `<div class="vg-momentos" data-vg-pagina="${i}" role="group" aria-label="Os momentos desta página">${lista.map(([emoji, nome], n) => `<button type="button" class="vg-momento" data-vg-ir="${n}" aria-pressed="${n === 0}"><span aria-hidden="true">${emoji}</span>${nome}</button>`).join('')}</div>`,
+        camada: (q, dentro, classe = '') => `<div class="vg-camada ${classe}" data-q="${q}" aria-hidden="true">${dentro}</div>`,
+        foto: (src, legenda, estilo, classe = '') => `<figure class="vg-foto ${classe}" style="${estilo}"><img src="./imagens/parte-4/${src}" alt="" draggable="false" loading="lazy">${legenda ? `<figcaption>${legenda}</figcaption>` : ''}</figure>`,
+        pag: (lado, src) => `<div class="vg-pag vg-${lado}">${src ? `<img src="./imagens/parte-4/${src}" alt="" draggable="false" loading="lazy">` : ''}</div>`,
+
+        /* Pág. 1: as folhas viram, uma atrás da outra */
+        folhear(instantaneo) {
+            const f = [...document.querySelectorAll('#page-1 .vg-folha')], n = f.length;
+            VG.animar(1, 8.5, (t) => f.forEach((x, k) => {
+                const v = VG.suave(VG.limpar(t * (n + 0.9) - k - 0.6));
+                x.style.transform = `rotateY(${(-180 * v).toFixed(1)}deg)`;
+                x.style.zIndex = v < 0.5 ? n - k : k + 1;
+            }), instantaneo);
+        },
+        /* Pág. 1: do nome de Júlio, a câmera desce até o endereço e faz uma roda no ano */
+        rosto(instantaneo) {
+            const p = VG.q('#page-1 .vg-alto'), r = VG.q('#page-1 .vg-roda');
+            VG.animar(1, 7, (t) => {
+                p.style.transform = `translate(-50%, ${(-39.4 * VG.suave(VG.limpar((t - 0.25) / 0.42))).toFixed(2)}%)`;
+                r.style.strokeDashoffset = (1 - VG.suave(VG.limpar((t - 0.74) / 0.2))).toFixed(3);
+            }, instantaneo);
+        },
+        /* Pág. 2: cada degrau vale dez anos; a conta parte do ano em que a página é lida */
+        poco: {
+            degrau: 0, chao: 16, anoDoChao: 1864,
+            ano: (d) => d >= 16 ? 1864 : new Date().getFullYear() - 10 * d,
+            pintar(d) {
+                const z = VG.zona(2);
+                if (!z) return;
+                const inteiro = Math.round(d), v = d / 16;
+                z.querySelector('.vg-fundo').style.transform = `scale(${(4.2 - 3.2 * Math.pow(v, 0.7)).toFixed(3)})`;
+                z.querySelector('.vg-escuro').style.opacity = (0.42 * v).toFixed(3);
+                z.querySelector('.vg-placa').innerHTML = `<span>${inteiro === 0 ? 'Hoje' : inteiro === 16 ? 'Chão' : `Degrau ${inteiro}`}</span><small>ano de</small><span>${VG.poco.ano(inteiro)}</span>`;
+                z.querySelectorAll('.vg-coisa').forEach(c => c.classList.toggle('vg-sumiu', inteiro >= Number(c.dataset.some)));
+            },
+            mostrar(alvo, instantaneo) {
+                const de = VG.poco.degrau;
+                VG.poco.degrau = alvo;
+                const b = VG.q('#page-2 .vg-descer');
+                if (b) { b.disabled = alvo >= 16; b.lastChild.textContent = alvo >= 16 ? 'Chegamos!' : 'Descer um degrau'; }
+                VG.animar(2, Math.min(3.2, 0.5 + 0.35 * Math.abs(alvo - de)), (t) => VG.poco.pintar(de + (alvo - de) * VG.suave(t)), instantaneo);
+            }
+        },
+        /* Linhas que chegam ao caderno, uma por uma */
+        linhas(i, q, seg, instantaneo) {
+            const l = [...document.querySelectorAll(`#page-${i} .vg-camada[data-q="${q}"] .vg-linha`)];
+            VG.animar(i, seg, (t) => l.forEach((x, k) => x.classList.toggle('vg-veio', t >= 1 || t * l.length >= k + 0.35)), instantaneo);
+        },
+        /* Pág. 4: chovem papeizinhos, e a conta sobe até vinte mil */
+        papeis(instantaneo) {
+            const p = [...document.querySelectorAll('#page-4 .vg-papel')], c = VG.q('#page-4 .vg-conta-papeis');
+            VG.animar(4, 9, (t) => {
+                c.textContent = (Math.round(20000 * VG.suave(t) / 10) * 10).toLocaleString('pt-BR');
+                p.forEach((x, k) => {
+                    const v = VG.limpar((t * 1.35 - (k * 0.61 % 1) * 0.9) / 0.4), giro = (k * 47) % 60 - 30, chao = 78 + (k * 29) % 15;
+                    x.style.top = `${(-9 + (chao + 9) * v).toFixed(2)}%`;
+                    x.style.transform = `translateX(${(3 * Math.sin(v * 9 + k)).toFixed(2)}cqw) rotate(${(giro + 130 * (1 - v)).toFixed(1)}deg)`;
+                });
+            }, instantaneo);
+        },
+        /* Pág. 4: de pertinho são só riscos; andando para trás, os riscos viram cogumelos */
+        riscos(instantaneo) {
+            const m = VG.q('#page-4 .vg-riscos img');
+            VG.animar(4, 8, (t) => { m.style.transform = `scale(${(1 + 8 * Math.pow(1 - VG.suave(VG.limpar((t - 0.18) / 0.82)), 2)).toFixed(3)})`; }, instantaneo);
+        },
+        /* Pág. 5: a seta sai do nariz e vai até a mão */
+        polegar(instantaneo) {
+            const s = VG.q('#page-5 .vg-seta-linha'), r = document.querySelectorAll('#page-5 .vg-depois');
+            VG.animar(5, 5, (t) => {
+                s.style.strokeDashoffset = (1 - VG.suave(VG.limpar((t - 0.3) / 0.45))).toFixed(3);
+                r.forEach(x => { x.style.opacity = VG.limpar((t - 0.75) / 0.12); });
+            }, instantaneo);
+        },
+        /* Pág. 6: as bolhas sobem, se encontram, crescem e estouram */
+        bolhas(instantaneo) {
+            const b = [...document.querySelectorAll('#page-6 .vg-bolha')], puf = VG.q('#page-6 .vg-puf');
+            const lugar = [[26, 80], [70, 86], [44, 92], [58, 78], [36, 72]];
+            VG.animar(6, 9, (t) => {
+                const junta = VG.suave(VG.limpar((t - 0.25) / 0.45)), estoura = VG.limpar((t - 0.82) / 0.05);
+                b.forEach((x, k) => {
+                    const g = k === 0, tam = g ? 9 + 15 * junta : 9 - 2 * junta;
+                    const px = lugar[k][0] + (50 - lugar[k][0]) * junta, sobe = lugar[k][1] - 26 * VG.limpar(t / 0.3) * (0.6 + 0.12 * k), py = sobe + (34 - sobe) * junta;
+                    x.style.width = x.style.height = `${tam.toFixed(2)}cqw`;
+                    x.style.transform = `translate(${(px - tam / 2).toFixed(2)}cqw, ${(py * 0.5625 - tam / 2).toFixed(2)}cqw) scale(${(1 + 0.5 * estoura).toFixed(2)})`;
+                    x.style.opacity = g ? 1 - estoura : 1 - VG.limpar((junta - 0.75) / 0.25);
+                    if (g) x.firstChild.style.opacity = 1 - VG.limpar((junta - 0.5) / 0.3);
+                });
+                puf.style.opacity = estoura;
+                puf.style.transform = `scale(${(0.4 + 0.6 * estoura).toFixed(2)})`;
+            }, instantaneo);
+        },
+        /* Pág. 9: a floresta sem sombra, de baixo para cima; a névoa fica bem na frente do que o outro Axel viu */
+        floresta(instantaneo) {
+            const p = VG.q('#page-9 .vg-alto');
+            VG.animar(9, 10, (t) => { p.style.transform = `translate(-50%, ${(-61.2 + 25 * VG.suave(t)).toFixed(2)}%)`; }, instantaneo);
+        },
+
+        /* Pág. 7: a cortina. O dedo na cena e a régua embaixo mexem na mesma medida */
+        cortina: {
+            por(v) {
+                const x = Math.max(3, Math.min(97, v)), c = VG.q('#page-7 .vg-cortina'), r = VG.q('#page-7 .vg-regua');
+                if (c) c.style.setProperty('--x', `${x.toFixed(1)}%`);
+                if (r && document.activeElement !== r) r.value = x;
+            },
+            pegar(ev) {
+                ev.stopPropagation();
+                const c = ev.currentTarget, m = (e) => { const q = c.getBoundingClientRect(); VG.cortina.por(100 * (e.clientX - q.left) / q.width); };
+                VG.pararAnimacao(7);
+                try { c.setPointerCapture(ev.pointerId); } catch (e) {}
+                m(ev);
+                c.onpointermove = m;
+                c.onpointerup = c.onpointercancel = () => { c.onpointermove = null; };
+            },
+            abrir(instantaneo) {
+                document.querySelectorAll('#page-7 .vg-ontem').forEach((x, k) => x.classList.toggle('vg-vez', k === (VG.momento[7] || 0)));
+                VG.animar(7, 4.5, (t) => VG.cortina.por(t < 0.6 ? 97 - 82 * VG.suave(t / 0.6) : 15 + 35 * VG.suave((t - 0.6) / 0.4)), instantaneo);
+            }
+        },
+
+        aoIr: {
+            1: { 2: (x) => VG.folhear(x), 3: (x) => VG.rosto(x) },
+            2: { 0: (x) => VG.poco.pintar(VG.poco.degrau) },
+            3: { 2: (x) => VG.linhas(3, 2, 6, x), 3: (x) => VG.linhas(3, 3, 3.5, x) },
+            4: { 1: (x) => VG.papeis(x), 2: (x) => VG.riscos(x) },
+            5: { 0: (x) => VG.linhas(5, 0, 5, x), 2: (x) => VG.polegar(x) },
+            6: { 2: (x) => VG.bolhas(x) },
+            7: { 0: (x) => VG.cortina.abrir(x), 1: (x) => VG.cortina.abrir(x), 2: (x) => VG.cortina.abrir(x), 3: (x) => VG.cortina.abrir(x), 4: (x) => VG.cortina.abrir(x) },
+            8: { 3: (x) => VG.linhas(8, 3, 8, x) },
+            9: { 1: (x) => VG.floresta(x) }
+        }
+    };
+    if (typeof document !== 'undefined') document.addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-vg-ir], [data-vg-descer]');
+        if (!b) return;
+        const api = apiDaPagina(Number(b.closest('[data-vg-pagina]').dataset.vgPagina));
+        if (api.ocupada()) return;
+        api.som('wordPop');
+        if ('vgDescer' in b.dataset) { VG.ir(api, 0); VG.poco.mostrar(Math.min(16, VG.poco.degrau + 1)); return; }
+        VG.momentoVivo(api, Number(b.dataset.vgIr));
+    });
+    window.LIVRO = {
+        obra: 'Viagem ao Centro da Terra',
+        autor: 'Júlio Verne',
+        parte: 4,
+        totalPartes: 4,
+        rascunho: true,
+        imagens: './imagens/parte-4/',
+        fim: {
+            mensagem: '🌙 Fim do posfácio, e desta vez é fim mesmo. Obrigado por segurar a lanterna. Se alguém perguntar quem inventou a gente, você já sabe responder: um pedacinho foi você.'
+        },
+        acoes: {
+            // Vai para um momento da página, pela palavra do texto ou pela narração
+            momento: (api, ctx) => VG.momentoVivo(api, ctx.ponto.momento, ctx.instantaneo),
+            degrau: (api, ctx) => { VG.ir(api, 0); VG.poco.mostrar(ctx.ponto.degrau, ctx.instantaneo); }
+        },
+        paginas: [
+            {
+                capa: true,
+                titulo: 'Posfácio: Quem inventou a gente?',
+                texto: `Você voltou! Que bom. Pode entrar, a porta está só encostada.
+
+                    Isto aqui é um posfácio. A palavra é feia, mas a coisa é boa. Sabe quando a visita já se despediu, já pôs o chapéu, e todo mundo continua conversando na porta? É isso, só que num livro. Se você ainda não leu a história toda, volte para a Parte 1. Eu espero. Aprendi a esperar no escuro.
+
+                    Da última vez, contei que meu tio, Hans, Grauben e eu somos inventados. Contei depressa, para não doer, e fui dormir. Foi quando a pulga voltou para trás da minha orelha. Se uma coisa é inventada, alguém inventou. Então quem foi que inventou a gente?
+
+                    Pegue a lanterna. Desta vez não vai ter abismo, nem tempestade, nem {{VULCÃO|VUL • CÃO|🌋}}. Quer dizer, vulcão vai ter um pouquinho.`,
+                cena: {
+                    real: 'p0-real.webp', emoji: '🍄',
+                    alt: 'A mesma floresta de cogumelos gigantes, metade desenhada a tinta num livro de 1867, metade de massinha colorida, com Axel, o tio dele e Hans pequenininhos lá embaixo',
+                    legendaReal: 'Quem inventou a gente?',
+                    hotspots: [],
+                    extra: `<div class="vg-camada vg-chegada" data-q="0" aria-hidden="true"><img src="./imagens/parte-4/c-cogumelos.webp" alt="" draggable="false"></div>`
+                }
+            },
+            {
+                capitulo: '📖 Domingo, de noite • O livro novo', corCapitulo: 'text-indigo-700',
+                titulo: 'Que sujeito simpático!',
+                texto: `Eu estava na cama, de casaco e de calça, por via das dúvidas. Do outro lado da parede, as folhas do livro novo viravam cada vez mais depressa. De repente, pararam. Meu tio parado é muito mais perigoso do que meu tio correndo. — Axel! — gritou ele. — Venha! — Calcei as botas. Quem dorme de calça chega primeiro.
+
+                    Ele estava sentado no meio dos livros, com lágrimas nos olhos, de tanto rir. — Escute só! Aqui há um professor que não sabe esperar. Planta umas mudinhas no vaso e, toda manhã, puxa as folhas, para elas crescerem mais depressa! — E bateu a mão na mesa. — Que sujeito simpático! Eu queria ser amigo dele. — Olhei para os nossos vasos, na janela. Estavam todos com as folhas compridas. — Tio, esse sujeito é o senhor.
+
+                    Meu tio parou de rir. Chegou o nariz na página. Havia uma figura: um homem fino e comprido feito um cabo de vassoura, de óculos, examinando uma pedra. Embaixo estava escrito o nome dele: professor Lidenbrock. — Esse é o meu nome! — disse meu tio, muito ofendido. — Mas eu não sou comprido assim! E cadê o meu bigode? — Virei a folha. Lá estava Hans, parado, sem dizer nada. Esse eu reconheci na hora.
+
+                    Fomos virando juntos, bem devagar, coisa que meu tio nunca tinha feito na vida. O bilhete estava lá. A pedra com o nome estava lá. E o mar, e os {{COGUMELOS|CO • GU • ME • LOS|🍄}}, e a boca que morde ferro. A nossa viagem inteira, e a gente nem tinha contado para ninguém! — Pois eu vou dizer agora uma coisa que não está escrita aí! — gritou meu tio, e pensou bastante. — Repolho! — Procurei. — Repolho não tem, tio. — Ele ficou todo orgulhoso.
+
+                    Havia também um Axel. Fui direto ver se era eu. Tinha medo de altura, e era eu. Reclamava do caminho, e era eu. Só que aquele tinha dezenove anos! E Grauben, no livro, era a noiva dele. Noiva! Fechei o livro com as duas mãos. Minhas orelhas ficaram tão quentes que dava para ler sem lampião. — O que foi? — perguntou meu tio. — Nada. Mancha de tinta.
+
+                    Foi por isso que vi a primeira folha, aquela que todo mundo pula. No alto havia um nome: {{JÚLIO VERNE|JÚ • LIO VER • NE|✒️}}. Então era ele! — Tem até endereço! — gritei. — Paris, rua Jacob, número dezoito! — Meu tio já estava na porta, de chapéu, com a corda no ombro. — Se a gente correr, pega o trem da meia-noite! — Só que, embaixo do endereço, havia mais um número. Passei o dedo nele, para ter certeza. 1867. — Tio, pode tirar o chapéu — falei. — Ele não mora longe. Ele mora antes.`,
+                cena: {
+                    real: './imagens/parte-3/p15-real.webp', emoji: '📖',
+                    alt: 'De noite, Axel deitado de casaco e de calça, com as botas ao lado da cama; depois, um livro aberto, com o professor Lidenbrock, magro e comprido, de um lado, e Hans do outro; as folhas viram e mostram a viagem inteira em desenhos antigos; por fim, a primeira folha, com o nome de Júlio Verne, o endereço em Paris e o ano de 1867',
+                    legendaReal: 'De casaco e de calça',
+                    hotspots: [],
+                    realCena: VG.pagina(1, [{ src: './imagens/parte-3/p15-real.webp', legenda: 'De casaco e de calça' }, { src: 'caderno.webp', legenda: 'Cadê o bigode? (desenhos de Riou, 1867)' }, { src: 'caderno.webp', legenda: 'A nossa viagem inteira (desenhos de Riou, 1867)' }, { src: 'caderno.webp', legenda: 'A folha que todo mundo pula' }]),
+                    precarregar: ['caderno.webp'],
+                    extra: VG.camada(1, VG.pag('esq', 'g-lidenbrock.webp') + VG.pag('dir', 'g-hans.webp') + `<span class="vg-legenda" style="left:18%;width:31.7%;top:81.5%">Professor Lidenbrock</span><span class="vg-legenda" style="left:49.9%;width:31.7%;top:81.5%">Hans</span>`)
+                        + VG.camada(2, VG.pag('esq', 'g-grauben.webp') + VG.pag('dir', 'g-stromboli.webp')
+                            + [['g-pedra', 'g-cristais'], ['g-mar', 'g-cogumelos'], ['g-monstros', 'g-geiser']].map(([a, b], k) => `<div class="vg-pag vg-dir vg-folha" style="z-index:${3 - k}"><div class="vg-face"><img src="./imagens/parte-4/${a}.webp" alt="" loading="lazy"></div><div class="vg-face vg-verso"><img src="./imagens/parte-4/${b}.webp" alt="" loading="lazy"></div></div>`).join(''), 'vg-livro')
+                        + VG.camada(3, `<div class="vg-alto"><img src="./imagens/parte-4/g-rosto.webp" alt="" loading="lazy"><svg class="vg-letras" viewBox="0 0 900 1313"><path class="vg-roda" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M476 1212C440 1196 376 1206 372 1236C368 1268 424 1276 462 1268C500 1260 512 1232 482 1212C470 1204 448 1204 436 1208"/></svg></div>`, 'vg-passeio'),
+                    extraAbaixo: VG.momentos(1, [['🛏️', 'Na cama'], ['🧐', 'As figuras'], ['📖', 'Folhear'], ['✒️', 'A primeira folha']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'Havia uma figura' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'Fomos virando juntos' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'a primeira folha' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🪜 Segunda-feira • Dezesseis degraus', corCapitulo: 'text-amber-800',
+                titulo: 'Já chegamos?',
+                texto: `De manhã, contei tudo a Grauben. Quer dizer, quase tudo. Falei que numa página havia uma mancha. Ela limpou os óculos e pensou. — Antes é um lugar? — perguntou. — Porque, nas pedras, é. O que é mais velho fica embaixo. — Meu tio deu um pulo. — Então é só descer!
+
+                    E descemos. Nossa escada do porão tem dezesseis degraus. Grauben combinou que cada um valia dez anos. Mas precisávamos de uma casa para ver mudar, e a nossa não servia, porque aqui nunca muda nada. Usamos a sua. É, a sua, essa em que você está agora. Desculpe a bagunça. Venha com a gente e segure no corrimão.
+
+                    No segundo degrau, sumiu da sua casa o celular de passar o dedo. No quarto, sumiu a internet. — E o que é que fica no lugar? — perguntou meu tio. — A rua — disse Grauben. No sexto, olhamos para a Lua, e ninguém nunca tinha pisado nela. No oitavo, a sala ficou quieta: era a televisão que não existia. — Já chegamos? — perguntou meu tio. Todos olhamos para o lado, à espera de um “não”. Faltava Hans. Então eu disse o “não” por ele, mas o meu saiu com palavras demais.
+
+                    No degrau treze, o céu ficou sem nenhum avião. No quinze, meu tio procurou o botão da luz, e não havia botão, nem luz. Olhei para cima. O dia de hoje estava lá no alto, do tamanho de uma moeda. Mais um degrau, um pulinho, e chão. Ano de 1864. — No livro está escrito 1867! — reclamou meu tio. — Aquele é o que ganhou figuras — disse Grauben. — O primeiro saiu três anos antes, sem nenhuma. — Ela riscou um fósforo e acendeu uma vela, e nós três ficamos olhando em volta.
+
+                    Era um mundo de fumaça e de cavalo. O trem já existia, e os navios tinham chaminé e vela ao mesmo tempo, para o caso de uma das duas falhar. Uma carta para o outro lado do mar demorava semanas. — Semanas?! — gemeu meu tio, e precisou se sentar. Para as pressas havia o {{TELÉGRAFO|TE • LÉ • GRA • FO|📨}}, que mandava recado por um fio, em pontinhos e risquinhos. Estavam até querendo esticar um fio pelo fundo do oceano inteiro! Na primeira vez, ele parou de falar. Na segunda, arrebentou. Na terceira, funcionou.
+
+                    Grauben virou mais uma folha e parou de sorrir. — Aqui não era bom para todo mundo — disse. — No Brasil, ainda havia gente escravizada, que trabalhava a vida toda sem poder ir embora. E havia criança do nosso tamanho em fábrica e em mina. — Ninguém falou nada. A vela fazia um barulhinho. Tem coisa que a gente não pode pular só porque é triste. Contei, então, e agora você também sabe.
+
+                    Por último, abrimos no chão um mapa daquele ano. Meu tio pôs o dedo no alto, no {{POLO NORTE|PO • LO NOR • TE|🧊}}. Estava em branco. No Polo Sul, em branco. O fundo do mar, em branco também. Ninguém tinha chegado lá. Meu tio foi ficando com os olhos brilhando. — Quanto lugar para ir! — disse baixinho. Grauben passou a vela por cima da França e parou num rio comprido, já perto do mar. No meio do rio havia uma ilha. — Achei — disse ela. — Ele nasceu aqui.`,
+                cena: {
+                    real: './imagens/parte-1/p16-boca.webp', emoji: '🪜',
+                    alt: 'Um poço visto de baixo: a cada degrau que se desce, a luz lá em cima fica menor, e somem o celular, a internet, a viagem à Lua, a televisão, o avião e a luz elétrica; depois, desenhos de um navio enorme e do fio do telégrafo no fundo do mar; por fim, a cidade de Nantes, com o rio e os navios',
+                    legendaReal: 'Dez anos por degrau',
+                    hotspots: [],
+                    realCena: VG.pagina(2, [{ src: './imagens/parte-1/p16-boca.webp', legenda: 'Dez anos por degrau' }, { src: 'caderno.webp', legenda: 'Um fio no fundo do oceano' }, { src: 'caderno.webp', legenda: 'Ele nasceu aqui' }]),
+                    precarregar: ['caderno.webp'],
+                    extra: VG.camada(0, `<img class="vg-fundo" src="./imagens/parte-1/p16-boca.webp" alt="" draggable="false" style="transform:scale(4.2)"><div class="vg-escuro" style="opacity:0"></div><div class="vg-placa"><span>Hoje</span></div><div class="vg-coisas">${[[2, '📱', 'celular de dedo'], [4, '💻', 'internet'], [6, '👨‍🚀', 'gente na Lua'], [8, '📺', 'televisão'], [13, '✈️', 'avião'], [15, '💡', 'luz elétrica'], [99, '🚂', 'trem'], [99, '🕯️', 'vela']].map(([d, e, n]) => `<div class="vg-coisa" data-some="${d}"><b>${e}</b>${n}</div>`).join('')}</div>`, 'vg-poco')
+                        + VG.camada(1, VG.foto('navio.webp', 'O navio que levou o fio', 'left:6%;top:7%;width:50%;transform:rotate(-2.5deg)') + VG.foto('cabo.webp', 'O fio, em 1865', 'left:49%;top:26%;width:45%;transform:rotate(2deg)'))
+                        + VG.camada(2, VG.foto('nantes.webp', '', 'left:11%;top:4%;width:78%;transform:rotate(1deg)', 'vg-cartao')),
+                    extraAbaixo: `<div class="vg-momentos" data-vg-pagina="2"><button type="button" class="vg-momento vg-descer" data-vg-descer><span aria-hidden="true">🪜</span>Descer um degrau</button></div>` + VG.momentos(2, [['🕳️', 'A escada'], ['📨', 'O telégrafo'], ['🏝️', 'A cidade']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'No segundo degrau' }, acao: 'degrau', degrau: 2, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'No quarto' }, acao: 'degrau', degrau: 4, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'No sexto' }, acao: 'degrau', degrau: 6, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'No oitavo' }, acao: 'degrau', degrau: 8, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'No degrau treze' }, acao: 'degrau', degrau: 13, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'No quinze' }, acao: 'degrau', degrau: 15, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'e chão' }, acao: 'degrau', degrau: 16, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'esticar um fio' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 7, palavra: 'havia uma ilha' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '⛵ Terça-feira • O menino da ilha', corCapitulo: 'text-sky-700',
+                titulo: 'Quem foi que viu?',
+                texto: `A cidade se chama {{NANTES|NAN • TES|⛵}}. Júlio nasceu lá em 1828, três degraus mais fundo ainda, e a nossa escada já tinha acabado. Sentamos no chão mesmo. Do cais, ele via os navios que chegavam de longe, tão perto da rua que os mastros espiavam pelas janelas. Cheiravam a sal e a coisa que a gente não sabe o nome. Júlio ficava olhando. Depois os navios iam embora, e ele tinha de ir para a escola.
+
+                    Aí vem uma história ótima, e meu tio pediu para ler em voz alta. Aos onze anos, Júlio acordou antes de todo mundo e fugiu. Entrou escondido num navio que ia para a Índia! Queria trazer um colar de coral para a prima. O pai saiu correndo atrás dele e o pegou no porto seguinte. Júlio levou uma bronca do tamanho do navio e prometeu: “De hoje em diante, só viajo na imaginação.” — Arretado! — gritou meu tio, que já estava de pé, de tanta torcida.
+
+                    Grauben levantou um dedo. — Quem foi que viu? — Meu tio procurou na página. Quem contou foi uma parente dele, num livro, muito tempo depois. — Muito quanto? — Júlio já tinha morrido. — E está escrito em mais algum lugar? — Não estava. Outras pessoas foram conferir o navio e a data, e as contas não deram certo. Grauben pegou o caderno e fez duas colunas: VERDADE e LENDA. Lenda é uma história que todo mundo conta e ninguém consegue provar.
+
+                    Ela não escreveu a fuga em nenhuma das duas. Pôs bem em cima do risco, com um ponto de interrogação. Meu tio esperou ela olhar para o outro lado e desenhou um ponto de exclamação do lado. — Mas por que alguém ia inventar uma coisa dessas? — perguntei. Grauben pensou. — Deve ser porque combina com ele.
+
+                    O resto coube na coluna da VERDADE. O pai de Júlio era advogado e queria mais um advogado. Mandou o filho estudar em Paris. Júlio foi, estudou direitinho e ficou, mas para escrever peça de teatro. Peça de teatro quase não pagava o pão. Então ele se levantava às cinco da manhã, escrevia no frio e depois ia trabalhar com dinheiro dos outros, num lugar chamado Bolsa. — Às cinco da manhã! — disse meu tio. — Esse não puxa planta, mas é dos meus.
+
+                    Quando sobrava uma hora, Júlio corria para a biblioteca. Lia sobre estrela, bicho, máquina, pedra. E lá no meio dos livros começou a crescer uma ideia. Nas histórias antigas, quem queria ir à Lua ia de tapete voador, ou de cavalo com asa. E se, no lugar da mágica, ele pusesse a ciência? Uma viagem impossível, mas com as contas feitas! Meu tio me agarrou pelo cachecol. — É a melhor ideia que eu já ouvi! — Era mesmo. Só tinha um problema. Para fazer as contas, Júlio precisava saber de tudo.`,
+                cena: {
+                    real: 'caderno.webp', emoji: '⛵',
+                    alt: 'Uma fotografia muito antiga do cais de Nantes, cheio de navios; depois, um porto de massinha com um navio que vai partir; o caderno com duas colunas, VERDADE e LENDA, e a fuga bem em cima do risco, com um ponto de interrogação; por fim, o retrato de Júlio jovem, com a palavra mágica riscada e a palavra ciência no lugar',
+                    legendaReal: 'O cais de Nantes',
+                    hotspots: [],
+                    realCena: VG.pagina(3, [{ src: 'caderno.webp', legenda: 'O cais de Nantes' }, { src: './imagens/parte-1/p10-vista.webp', legenda: 'Fugiu ou não fugiu?' }, { src: 'caderno.webp', legenda: 'Verdade ou lenda?' }, { src: 'caderno.webp', legenda: 'A melhor ideia que eu já ouvi' }]),
+                    precarregar: ['caderno.webp'],
+                    extra: VG.camada(0, VG.foto('cais.webp', '', 'left:11%;top:4%;width:78%;transform:rotate(-1.2deg)', 'vg-cartao'))
+                        + VG.camada(2, `<svg class="vg-letras" viewBox="0 0 1344 756"><path d="M250 178H1090M669 110V640" stroke="#1E3A8A" stroke-width="5" stroke-linecap="round"/><g class="vg-mao" text-anchor="middle"><text x="455" y="156" font-size="46">VERDADE</text><text x="885" y="156" font-size="46">LENDA</text><g font-size="33"><text class="vg-linha" x="455" y="248">Nasceu numa ilha</text><text class="vg-linha" x="455" y="318">Estudou em Paris</text><text class="vg-linha" x="455" y="388">Acordava às cinco</text></g></g><g class="vg-linha"><rect x="497" y="446" width="344" height="82" rx="14" fill="#FEF3C7" stroke="#1E3A8A" stroke-width="4"/><text class="vg-mao" x="669" y="500" font-size="40" text-anchor="middle">A fuga no navio</text></g><text class="vg-linha" x="656" y="622" font-size="92" fill="#15803D" text-anchor="end">?</text><text class="vg-linha" x="690" y="622" font-size="92" fill="#DC2626">!</text></svg>`)
+                        + VG.camada(3, VG.foto('jovem.webp', 'Júlio, aos 25 anos', 'left:20%;top:13%;width:27.5%;transform:rotate(-2deg)') + `<svg class="vg-letras" viewBox="0 0 1344 756"><g class="vg-mao" text-anchor="middle"><text class="vg-linha" x="885" y="270" font-size="58" opacity=".8">MÁGICA</text><path class="vg-linha" d="M760 262L1010 240" stroke="#DC2626" stroke-width="11" stroke-linecap="round"/><text class="vg-linha" x="885" y="400" font-size="74">CIÊNCIA</text></g><text class="vg-linha" x="885" y="520" font-size="34" fill="#78350F" text-anchor="middle">com as contas feitas!</text></svg>`),
+                    extraAbaixo: VG.momentos(3, [['⛵', 'O cais'], ['🏃', 'A fuga'], ['📝', 'As colunas'], ['💡', 'A ideia']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'Entrou escondido' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 3, palavra: 'fez duas colunas' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'crescer uma ideia' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🗂️ Quarta-feira • Vinte mil papeizinhos', corCapitulo: 'text-emerald-700',
+                titulo: 'Muito prazer',
+                texto: `Grauben achou um retrato dele. Barba, cabelo despenteado e uma cara de quem está quase rindo. Meu tio arrumou o casaco, penteou o bigode com os dedos e fez uma reverência. — Muito prazer — disse ao retrato. — O senhor me desculpe a pergunta: quando foi à {{ISLÂNDIA|IS • LÂN • DIA|🇮🇸}}, achou muito frio? — Grauben foi conferir na lista das viagens dele. Leu de cima para baixo e de baixo para cima. — Ele nunca foi à Islândia.
+
+                    Meu tio se sentou no chão. — Nunca? — Foi à Escócia, foi à Noruega, foi à América. À Islândia, não. — E o caminho até o Sneffels? E as pedras pretas? E o vento? — Ele leu — disse Grauben. Eu achei aquilo uma maravilha. Dá para ir até a Islândia sem passar frio! Ninguém nunca me avisou.
+
+                    Foi assim: todo dia, Júlio lia uma pilha de jornais e revistas. Quando achava uma coisa boa, copiava num papelzinho e guardava. A altura de um vulcão, um peixe esquisito, a velocidade de um trem. Juntou mais de vinte mil papeizinhos. Fiz a conta na parede: um papelzinho por dia, sem faltar nem no domingo, dá mais de cinquenta anos! Olhei para o meu caderno, com as minhas medidas e as minhas flechinhas. — Ele anota tudo — falei. — Igual a mim. — Ele quer ir a todo lugar — disse meu tio. — Igual a mim!
+
+                    Aí entendi uma coisa, e fiquei até sem jeito. Um homem só, quando inventa quatro pessoas, tira de onde? Tira dele mesmo. Ele se repartiu, como a gente fez com o último pão. A pressa ficou com o meu tio. As anotações e um pouco do medo ficaram comigo. — E Hans? — perguntou Grauben. — Para escrever tudo isso, uma hora ele precisava ficar bem quieto.
+
+                    O que não achava nos papéis, Júlio perguntava. Ele conhecia um {{GEÓLOGO|GE • Ó • LO • GO|🪨}} chamado Charles, que estudava vulcões de perto. Tão de perto que, dizem, desceu numa cratera, para ver melhor. — Que vulcão era? — perguntou meu tio. Grauben leu e abriu um sorriso. — O {{STROMBOLI|STROM • BO • LI|🌋}}. — Meu tio pôs a mão no peito. — Eu sabia! Esse homem é meu parente!
+
+                    No fim de 1864, o livro ficou pronto. Depois um desenhista, chamado Riou, ganhou um trabalho dificílimo: desenhar um lugar onde ninguém nunca esteve. O desenho era cavado num bloco de madeira, risquinho por risquinho, virava um carimbo e ia para o papel. Isso se chama {{GRAVURA|GRA • VU • RA|🖋️}}. Chegue bem perto daquela dos cogumelos. São só riscos. Agora vá andando para trás.
+
+                    Meu tio andou para trás até bater na estante. — E o placar? — perguntou, esfregando o cotovelo. — Quando ele escreveu, já sabiam se lá no meio era quente ou frio? — Grauben fechou o livro de Júlio e foi buscar outro, bem mais grosso.`,
+                cena: {
+                    real: 'caderno.webp', emoji: '🗂️',
+                    alt: 'O retrato de Júlio Verne, de barba e cabelo despenteado, quase rindo; depois, papeizinhos caindo sobre a mesa de noite, e um número que sobe até vinte mil; por fim, riscos de tinta vistos bem de perto, que vão se afastando e viram uma floresta de cogumelos',
+                    legendaReal: 'Muito prazer',
+                    hotspots: [],
+                    realCena: VG.pagina(4, [{ src: 'caderno.webp', legenda: 'Muito prazer' }, { src: './imagens/parte-1/p5-real.webp', legenda: 'Um papelzinho por dia' }, { src: 'c-cogumelos.webp', legenda: 'São só riscos (gravura de Riou, 1867)' }]),
+                    precarregar: ['caderno.webp', 'c-cogumelos.webp'],
+                    extra: VG.camada(0, VG.foto('nadar.webp', 'Júlio Verne', 'left:32%;top:2.5%;width:35%;transform:rotate(1.4deg)'))
+                        + VG.camada(1, [...Array(34)].map((_, k) => `<i class="vg-papel" style="left:${(k * 37.7) % 92}%"></i>`).join('') + `<div class="vg-placa"><span class="vg-conta-papeis">0</span><small>papeizinhos</small></div>`)
+                        + VG.camada(2, `<img src="./imagens/parte-4/c-cogumelos.webp" alt="" draggable="false" loading="lazy">`, 'vg-riscos'),
+                    extraAbaixo: VG.momentos(4, [['🧔', 'O retrato'], ['🗂️', 'Os papeizinhos'], ['🖋️', 'Os riscos']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'copiava num papelzinho' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'Chegue bem perto' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🦴 Quinta-feira • O polegar no nariz', corCapitulo: 'text-rose-700',
+                titulo: 'Vale a pena errar',
+                texto: `Não sabiam! No tempo de Júlio, os cientistas estavam brigando por causa disso. Quase todos diziam QUENTE. Outros, gente muito séria, diziam que não podia ser. Cada um tinha as suas contas, e ninguém tinha um termômetro comprido o bastante. — Então a nossa briga era de verdade! — falei. Quem ajudou a resolver foi {{INGE LEHMANN|IN • GE LEH • MANN|👩‍🔬}}, a que escutava os terremotos. Só que ela descobriu a bola dura setenta e dois anos depois do livro. Júlio não tinha como perguntar. Ela nem tinha nascido.
+
+                    — E os bichos do mar? Esses ele tirou de onde? — perguntei. — De uma menina — disse Grauben, e puxou a cadeira para perto. Eu conheço essa cara dela. É a cara de quando a história é boa. Num lugar da Inglaterra, à beira do mar, morava {{MARY ANNING|MA • RY AN • NING|🐚}}. A família era pobre, e ela catava conchas de pedra na praia, para vender. Um dia, o irmão achou uma cabeça enorme, cheia de dentes, presa no barranco. Mary tinha uns doze anos. Procurou, cavou, esperou a chuva lavar a terra e achou o resto do bicho.
+
+                    Era um {{ICTIOSSAURO|IC • TI • OS • SAU • RO|🐬}}! Anos depois, achou também um plesiossauro inteiro, de pescoço comprido. Os dois brigões do nosso mar! Os cientistas vinham de longe para comprar os achados dela e escreviam livros sobre eles. Muitas vezes, esqueciam de escrever o nome de quem achou. E ela nem podia entrar na sociedade dos geólogos, porque lá não entrava mulher. Grauben não disse mais nada. Foi até a estante, pegou a nossa pedra mais bonita e encostou nela um papelzinho: MARY.
+
+                    Virei a folha e tive um ataque de riso. Era a estátua de um {{IGUANODONTE|I • GUA • NO • DON • TE|🦕}}, num parque de Londres. É um dinossauro. Quando acharam os ossos, estavam todos misturados, e havia um pontudo, que não combinava com nada. Um chifre, claro! Puseram o chifre no nariz e fizeram a estátua, enorme, de cimento. Anos depois, acharam uma porção de iguanodontes inteiros, e cada um tinha dois ossos daqueles. O tal chifre era o polegar!
+
+                    — Do nariz? — perguntou meu tio. — Da mão, tio. — Ele encostou o polegar na ponta do nariz, para ver como ficava. Encostei também. Experimente aí. Grauben não queria, mas acabou encostando. A estátua ainda está no parque, com o polegar no nariz, e ninguém pensa em tirar. É a estátua de um erro. Gostei dela mais do que das outras.
+
+                    — Pobres cientistas — falei. — Que vergonha. — Vergonha por quê? — Meu tio folheou o livro até achar uma página, já toda amassada, e leu devagar, com a voz de dia importante: — “A ciência é feita de erros, mas são erros que é bom cometer, porque levam pouco a pouco à verdade.” — Ficou um tempo com o dedo na linha. — Que homem inteligente esse! Quem é que diz isso? — Olhei. — É o senhor, tio. — Eu sei — disse ele, e assoou o nariz.`,
+                cena: {
+                    real: 'caderno.webp', emoji: '🦴',
+                    alt: 'O caderno com o placar dos cientistas, QUENTE de um lado e FRIO do outro, e o retrato de Inge Lehmann; depois, a pintura de Mary Anning com o cachorro dela, à beira do mar; por fim, a estátua de um iguanodonte com um osso pontudo no nariz, e uma seta que leva o osso até a mão',
+                    legendaReal: 'Quem tinha razão?',
+                    hotspots: [],
+                    realCena: VG.pagina(5, [{ src: 'caderno.webp', legenda: 'Quem tinha razão?' }, { src: 'caderno.webp', legenda: 'A menina que achou os monstros' }, { src: 'iguanodonte.webp', legenda: 'Do nariz? Da mão! (foto de Chris Sampson, CC BY 2.0)' }]),
+                    precarregar: ['caderno.webp', 'iguanodonte.webp'],
+                    extra: VG.camada(0, `<svg class="vg-letras" viewBox="0 0 1344 756"><g text-anchor="middle"><text x="455" y="166" font-size="48" fill="#B91C1C">QUENTE</text><text x="455" y="420" font-size="48" fill="#1D4ED8">FRIO</text></g><g stroke="#44403C" stroke-width="8" stroke-linecap="round" fill="none"><path class="vg-linha vg-veio" d="M318 200v100M354 200v100M390 200v100M426 200v100M300 280L446 222"/><path class="vg-linha vg-veio" d="M490 200v100M526 200v100M562 200v100"/><path class="vg-linha vg-veio" d="M420 456v100M456 456v100"/></g></svg><div class="vg-linha vg-veio">${VG.foto('inge.webp', 'Inge Lehmann<br>72 anos depois do livro', 'left:53.5%;top:14%;width:25%;transform:rotate(2deg)')}</div>`)
+                        + VG.camada(1, VG.foto('duria.webp', 'O mar de antigamente, pintado com os achados dela', 'left:42%;top:17%;width:53%;transform:rotate(2deg)') + VG.foto('anning.webp', 'Mary Anning', 'left:7%;top:6%;width:35%;transform:rotate(-1.5deg)'))
+                        + VG.camada(2, `<svg class="vg-letras" viewBox="0 0 1344 756"><path class="vg-seta vg-seta-linha" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M1138 178C1290 150 1332 320 1212 404"/><path class="vg-seta vg-depois" d="M1262 402L1208 408L1222 354"/><g font-size="44" text-anchor="middle" fill="#fff" stroke="#7F1D1D" stroke-width="10" stroke-linejoin="round" paint-order="stroke"><text x="1050" y="128">chifre?</text><text class="vg-depois" x="1196" y="492">polegar!</text></g></svg>`),
+                    extraAbaixo: VG.momentos(5, [['🌡️', 'O placar'], ['🐚', 'Mary Anning'], ['👍', 'O polegar']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 2, palavra: 'à beira do mar' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'Era a estátua' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🎈 Sexta-feira • O livro que empurra', corCapitulo: 'text-orange-700',
+                titulo: 'Homem voa?',
+                texto: `Quem escreve um livro desses faz o quê, depois? Faz outro. Quase todo ano saía um novo, às vezes dois, e a coleção ganhou o nome de Viagens Extraordinárias. Foi à Lua, foi ao fundo do mar, deu a volta no mundo em oitenta dias. São mais de cinquenta livros! Meu tio quis pôr todos numa pilha, para medir. A pilha ficou mais alta do que ele. Depois ficou mais espalhada do que ele.
+
+                    Num dos que caíram, havia um rio enorme na capa. — O Amazonas! — disse Grauben. — Este é no Brasil! — Uma família inteira desce o rio em cima de uma {{JANGADA|JAN • GA • DA|🪵}} do tamanho de uma aldeia, com casa, horta e até capela. E há um bilhete em código! — De novo? — reclamei. Meu tio abraçou o livro. — E quando foi que ele esteve no Amazonas? — perguntou. Grauben olhou a lista, só por educação. — Nunca. — Esse homem precisa sair de casa! — gritou meu tio.
+
+                    Ele não saía, mas os livros saíam. Foram para tantas línguas que quase nenhum escritor do mundo foi mais traduzido do que ele. Um dia, um desses livros chegou a uma fazenda de café, no interior de São Paulo. Lá morava um menino magrinho, que gostava de máquina e fazia balõezinhos de papel. Ele leu Júlio e não quis mais saber de outra coisa.
+
+                    As crianças da fazenda brincavam de um jogo. Alguém gritava: “Pombo voa?”, e todo mundo levantava o dedo. “Galinha voa?” Dedo. “Pedra voa?” Quem levantasse perdia. Aí gritavam: “Homem voa?”, e o menino levantava o dedo, bem alto. Todos riam, porque homem não voa. Queriam que ele pagasse a prenda. Ele não pagava. E, na vez seguinte, levantava de novo.
+
+                    O menino cresceu, foi para Paris e fez um balão comprido, com motor. Em 1901, deu a volta na Torre Eiffel, pelo ar, com a cidade inteira de nariz para cima. Um amigo dos tempos da fazenda lhe escreveu uma carta: “Lembra? Homem voa?” Nesse dia, Júlio ainda estava vivo! Cinco anos depois, fez um avião, o 14-Bis, e voou nele também. O nome do menino era Alberto {{SANTOS-DUMONT|SAN • TOS DU • MONT|✈️}}. Ele mesmo contou quem era o seu autor preferido: Júlio Verne.
+
+                    Fiquei pensando no vulcão. Lá embaixo, uma bolha pequenininha sobe, encontra outra, as duas viram uma maior, que encontra outra, e quando chega em cima, PUF! Com livro é parecido. Alguém lê aqui, alguém lê ali, e parece que não aconteceu nada. — Por isso ninguém vê o livro empurrando — falei. — Demora. — E quem é o próximo? — perguntou meu tio. Grauben não respondeu. Foi virando a cabeça, devagarinho, e parou de frente para você. Eu olhei também. Meu tio também. Não precisa responder agora. É só levantar o dedo.`,
+                cena: {
+                    real: 'caderno.webp', emoji: '🎈',
+                    alt: 'O desenho que abria os livros da coleção, em 1867; depois, a fotografia do balão comprido de Santos-Dumont passando ao lado da Torre Eiffel; por fim, bolhas no vulcão, cada uma com uma palavra, que se juntam, crescem e estouram',
+                    legendaReal: 'Mais de cinquenta livros',
+                    hotspots: [],
+                    realCena: VG.pagina(6, [{ src: 'caderno.webp', legenda: 'Mais de cinquenta livros' }, { src: 'caderno.webp', legenda: 'Homem voa! Paris, 1901' }, { src: './imagens/parte-3/p11-real.webp', legenda: 'Uma encontra a outra' }]),
+                    precarregar: ['caderno.webp'],
+                    extra: VG.camada(0, VG.foto('colecao.webp', 'A coleção, em 1867', 'left:33%;top:2.5%;width:32%;transform:rotate(-1.5deg)'))
+                        + VG.camada(1, VG.foto('dumont.webp', 'Santos-Dumont, 1901', 'left:14%;top:2%;width:35%;transform:rotate(-1.5deg)') + `<svg class="vg-letras" viewBox="0 0 1344 756"><g class="vg-mao" text-anchor="middle"><text x="895" y="290" font-size="58">Homem voa?</text><text x="895" y="470" font-size="150">☝️</text></g></svg>`)
+                        + VG.camada(2, ['e se...?', 'Lua', 'fundo do mar', 'balão', 'homem voa!'].map((p) => `<div class="vg-bolha"><span>${p}</span></div>`).join('') + `<svg class="vg-letras vg-puf" viewBox="0 0 1344 756" style="opacity:0;transform-origin:50% 34%"><path fill="#FFF7D6" stroke="#EA580C" stroke-width="8" stroke-linejoin="round" d="M672 70L726 158L838 104L822 214L946 226L858 300L932 392L812 380L800 480L704 412L628 494L592 392L470 422L528 322L416 270L536 232L500 122L616 168Z"/><text x="676" y="312" font-size="104" fill="#C2410C" text-anchor="middle">PUF!</text></svg>`),
+                    extraAbaixo: VG.momentos(6, [['📚', 'A coleção'], ['🎈', 'Homem voa?'], ['🫧', 'As bolhas']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 5, palavra: 'deu a volta na Torre Eiffel' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'uma bolha pequenininha' }, acao: 'momento', momento: 2, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🎞️ A cortina do tempo', corCapitulo: 'text-teal-700',
+                titulo: 'Duas mãos, a mesma história',
+                texto: `De um lado, o desenho de 1867. Do outro, a nossa viagem. Puxe a cortina devagar, para lá e para cá. O que ficou igual? O que mudou de lugar? Procure os cogumelos primeiro, que eles são meus amigos.
+
+                    Em casa, escolha com um adulto um pedaço da história. Pode ser a jangada, o gêiser, a cara do meu tio. Cada um desenha o seu, sem espiar o do outro. Depois ponham os dois lado a lado. Qual está certo?`,
+                cena: {
+                    real: './imagens/parte-3/p1-cogumelos.webp', emoji: '🎞️',
+                    alt: 'A mesma cena da viagem, desenhada a tinta em 1867 e feita de massinha hoje; uma cortina, que se puxa com o dedo, mostra mais de uma ou mais da outra',
+                    legendaReal: 'Os cogumelos',
+                    hotspots: [],
+                    realCena: VG.pagina(7, [{ src: './imagens/parte-3/p1-cogumelos.webp', legenda: 'Os cogumelos' }, { src: './imagens/parte-3/p4-dois.webp', legenda: 'Os dois brigões' }, { src: './imagens/parte-3/p5-real.webp', legenda: 'A ilha que soprava' }, { src: './imagens/parte-3/p6-vento.webp', legenda: 'A tempestade' }, { src: './imagens/parte-1/p13-real.webp', legenda: 'A pedra na cratera' }]),
+                    precarregar: ['./imagens/parte-3/p4-dois.webp', './imagens/parte-3/p5-real.webp', './imagens/parte-3/p6-vento.webp', './imagens/parte-1/p13-real.webp'],
+                    extra: `<div class="vg-cortina" aria-hidden="true" onpointerdown="VG.cortina.pegar(event)" ontouchstart="event.stopPropagation()">${['cogumelos', 'briga', 'geiser', 'tempestade', 'pedra'].map((n, k) => `<img class="vg-ontem${k ? '' : ' vg-vez'}" src="./imagens/parte-4/c-${n}.webp" alt="" draggable="false" loading="lazy">`).join('')}<span class="vg-epoca" style="left:2%">1867</span><span class="vg-epoca" style="right:2%">hoje</span><div class="vg-puxador"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span></div></div>`,
+                    extraAbaixo: `<input type="range" class="vg-regua" min="3" max="97" value="50" aria-label="Puxar a cortina: de um lado, 1867; do outro, hoje" oninput="VG.pararAnimacao(7); VG.cortina.por(Number(this.value))" onpointerdown="event.stopPropagation()" ontouchstart="event.stopPropagation()">` + VG.momentos(7, [['🍄', 'Cogumelos'], ['🦕', 'Brigões'], ['⛲', 'Gêiser'], ['⚡', 'Tempestade'], ['🪨', 'Pedra']]),
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🚪 Sábado • Toc, toc, toc', corCapitulo: 'text-blue-700',
+                titulo: 'Nenhum está mentindo',
+                texto: `Era sábado. Eu estava com o livro novo de um lado e o meu caderno do outro, sem coragem de abrir na página da mancha. Aí bateram na porta. Toc. Toc. Toc. Três batidas, todas do mesmo tamanho. Eu conhecia aquelas batidas. Saí correndo, escorreguei no tapete e cheguei à porta sentado.
+
+                    Era Hans. — Sábado — disse ele. Lembra? Na despedida, meu tio perguntou quando é que a gente ia se ver de novo, e ele respondeu isso. Só não disse qual sábado! Meu tio, que chorava e ria, já procurava a moeda no bolso do colete, porque sábado é dia de pagar Hans. Ele olhou para a moeda e fechou a mão do meu tio, com moeda e tudo. — Não — disse. Depois pensou um pouco. — Visita.
+
+                    Hans se sentou, comeu dois pedaços de bolo e quis ver o livro. Foi direto para o fim. No livro de Júlio, ele diz adeus e vai embora para casa, e nunca mais ninguém o vê. Leu aquilo com muita calma. Olhou para o prato, olhou para nós três. — Não — disse Hans. E pegou o terceiro pedaço.
+
+                    Então criei coragem e abri na página da mancha. Grauben leu. Leu outra vez. — Noiva? — As orelhas dela ficaram da cor das minhas. — Eca — disse Grauben. — Eca — falei, aliviado. — Mas, se esse Axel é moço, tem dezenove anos e vai se casar, então ele não sou eu. E, se eu não sou ele, quem inventou este aqui? — E mostrei este aqui, com as duas mãos.
+
+                    Grauben pôs os dois livros na mesa, lado a lado, como naquele dia das {{BÚSSOLAS|BÚS • SO • LAS|🧭}}. — Desta vez, nenhum está mentindo — disse ela. — Este nasceu daquele. — E explicou. Alguém leu o livro de Júlio, gostou muito e quis contar para gente mais nova. O nome disso é adaptação. Mudaram a minha idade. Fizeram de Grauben a minha melhor amiga e deram a ela duas bússolas e uma página dobrada, que no livro grande não existem. O medo ficou menor. A ciência ganhou o que se descobriu depois. E a gente ficou assim, com cara de massinha, só que a massinha foi feita no computador. — E eu? — perguntou meu tio. — O senhor ficou mais engraçado. — Mais bonito! — corrigiu ele.
+
+                    E muita coisa ficou como Júlio fez: o bilhete de trás para a frente, o último gole de água, a voz que anda pela pedra. A bússola virada também. E Hans, que recebe no sábado. Peguei o lápis e fiz a conta no caderno, para resolver de uma vez. Quem inventou a gente? Júlio Verne, que escreveu. Riou, que desenhou. Quem contou de novo. Ia fechar o caderno, mas Hans pôs o dedo embaixo da conta. — Falta — disse ele. Era verdade! Quem foi que imaginou o frio do túnel? E o cheiro do bolo? E a minha voz, que ninguém nunca ouviu? Então escrevi mais um nome, em letra pequenininha, porque era segredo: “você”.`,
+                cena: {
+                    real: './imagens/parte-3/p12-hans.webp', emoji: '🚪',
+                    alt: 'Hans chega de barco, sorrindo, e acena; depois, Grauben lê um livro na mesa, com Axel, o tio e um bolo; o professor Lidenbrock do desenho de 1867 ao lado do tio de massinha; por fim, a conta de Axel no caderno: Júlio Verne, Riou, quem contou de novo e, bem pequenininho, você',
+                    legendaReal: 'Sábado',
+                    hotspots: [],
+                    realCena: VG.pagina(8, [{ src: './imagens/parte-3/p12-hans.webp', legenda: 'Sábado' }, { src: './imagens/parte-3/p13-real.webp', legenda: 'A página da mancha' }, { src: 'caderno.webp', legenda: 'Este nasceu daquele' }, { src: 'caderno.webp', legenda: 'Quem inventou a gente?' }]),
+                    precarregar: ['./imagens/parte-3/p13-real.webp', 'caderno.webp'],
+                    extra: VG.camada(2, VG.pag('esq', 'g-lidenbrock.webp') + `<span class="vg-legenda" style="left:18%;width:31.7%;top:81.5%">1867</span>` + VG.foto('tio.webp', 'Mais bonito!', 'left:53%;top:12%;width:26.5%;transform:rotate(2deg)') + `<svg class="vg-letras" viewBox="0 0 1344 756"><path d="M560 610C620 668 700 672 768 636M768 636L734 632M768 636L752 668" fill="none" stroke="#DC2626" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>`)
+                        + VG.camada(3, `<svg class="vg-letras" viewBox="0 0 1344 756"><g class="vg-mao"><text x="455" y="210" font-size="40" text-anchor="middle">Quem inventou</text><text x="455" y="262" font-size="40" text-anchor="middle">a gente?</text><g font-size="33"><text class="vg-linha" x="712" y="190">Júlio Verne</text><text class="vg-linha" x="712" y="290">+ Riou</text><text class="vg-linha" x="712" y="390">+ quem contou de novo</text><text class="vg-linha" x="712" y="488" font-size="22">+ você</text></g></g><path class="vg-linha" d="M706 505C740 514 776 512 800 504" fill="none" stroke="#DC2626" stroke-width="5" stroke-linecap="round"/></svg>`),
+                    extraAbaixo: VG.momentos(8, [['👋', 'Hans'], ['🍰', 'A mancha'], ['📚', 'Os dois livros'], ['✏️', 'A conta']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 4, palavra: 'Grauben leu' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'os dois livros' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 6, palavra: 'fiz a conta' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            },
+            {
+                capitulo: '🌙 Sábado, de noite • Abrir quando crescer', corCapitulo: 'text-indigo-700',
+                titulo: 'Você sabe nadar?',
+                texto: `Hans dormiu no tapete, sem travesseiro. Meu tio ficou com o livro grande no colo, passando a mão na capa, como quem faz carinho num gato. — Eles têm de ler este também! — disse. — Hoje! Agora! — Depois, tio, depois! — falei. Este livro não tem botão nem figura que se mexe. Tem palavra comprida, conta de professor e até latim. Eu mesmo pulei uns pedaços. Mas ele sabe esperar. Já esperou mais de cento e sessenta anos.
+
+                    Quando você tiver mais ou menos a minha idade, vá a uma biblioteca e peça: “Viagem ao Centro da Terra, de Júlio Verne, o inteiro.” Fale “o inteiro”, que é para não darem o Axel errado. E leve a lanterna. Livro grande a gente lê como desce escada: um degrau, depois outro. Se cansar, sente. Os degraus não vão embora.
+
+                    Há coisas lá que eu não contei. Há um sonho em que o mundo anda para trás, até o começo de tudo. Há um jantar na {{ISLÂNDIA|IS • LÂN • DIA|🇮🇸}}, numa casa com dezenove crianças, e elas não cabiam na mesa. Há o fim da briga do QUENTE e do FRIO, que não é igual ao nosso. E há a floresta sem sombra. Lembra do vulto, no meio da névoa? Eu saí correndo e não vi direito. O outro Axel chegou mais perto do que eu. Ele viu. E eu não vou contar o quê.
+
+                    Mas podemos combinar uma coisa, como Grauben combinou comigo. Pegue uma folha. Desenhe ou escreva o que você acha que era aquele vulto. Ponha o seu nome e o dia de hoje. Dobre, e escreva do lado de fora: “Abrir quando eu ler o livro grande.” Guarde num lugar que não mude de lugar. Um dia, você desdobra e vê se acertou. Se tiver errado, melhor ainda. É dos erros que é bom cometer.
+
+                    A minha página também continua dobrada. A pulga, eu acho que se mudou. Pendurei o cachecol na cadeira, pus uma bota do lado da outra e me deitei. A luz do corredor ficou acesa. — Que cabeça a minha! — disse meu tio, lá do quarto. Fechei os olhos. Do outro lado da parede, uma folha virou. Depois virou outra. Era mais um livro da pilha, um azul, grosso, com cheiro de sal. As folhas foram ficando depressa, cada vez mais depressa, e pararam.
+
+                    — Axel! — gritou meu tio. — Você sabe nadar? — Abri um olho, só um. Olhei para a cadeira. Do lado do cachecol estava pendurada a minha touca de banho. Eu mesmo pus ali, antes de me deitar. Por via das dúvidas.`,
+                cena: {
+                    real: 'caderno.webp', emoji: '🌙',
+                    alt: 'O livro grande aberto, com o título em francês de um lado e muitas palavras do outro; depois, um desenho antigo de uma floresta com névoa, em que duas pessoas pequenininhas fogem de alguma coisa; uma folha dobrada, em que está escrito “Abrir quando eu ler o livro grande”; por fim, Axel deitado na cama, de casaco e de calça, com a luz do corredor acesa',
+                    legendaReal: 'O inteiro',
+                    hotspots: [],
+                    realCena: VG.pagina(9, [{ src: 'caderno.webp', legenda: 'O inteiro' }, { src: 'caderno.webp', legenda: 'Ele viu (desenho de Riou, 1867)' }, { src: './imagens/parte-1/p9-dobra.webp', legenda: 'A sua página dobrada' }, { src: './imagens/parte-3/p15-real.webp', legenda: 'Você sabe nadar?' }]),
+                    precarregar: ['caderno.webp', './imagens/parte-1/p9-dobra.webp', './imagens/parte-3/p15-real.webp'],
+                    extra: VG.camada(0, VG.pag('esq', 'g-rosto.webp') + VG.pag('dir', 'g-texto.webp'))
+                        + VG.camada(1, `<div class="vg-alto vg-cheio"><img src="./imagens/parte-4/g-mata.webp" alt="" loading="lazy"></div><div class="vg-nevoa"></div>`, 'vg-passeio')
+                        + VG.camada(2, `<svg class="vg-letras" viewBox="0 0 1344 756"><g class="vg-mao" font-size="25" text-anchor="middle"><text x="758" y="352">Abrir</text><text x="758" y="386">quando eu ler</text><text x="758" y="420">o livro grande</text></g></svg>`),
+                    extraAbaixo: VG.momentos(9, [['📕', 'O livro grande'], ['🌫️', 'O vulto'], ['📄', 'A sua dobra'], ['🌙', 'Boa noite']]),
+                    narracaoAcoes: [
+                        { em: { paragrafo: 3, palavra: 'Lembra do vulto' }, acao: 'momento', momento: 1, tocavel: true },
+                        { em: { paragrafo: 4, palavra: 'Pegue uma folha' }, acao: 'momento', momento: 2, tocavel: true },
+                        { em: { paragrafo: 5, palavra: 'Pendurei o cachecol' }, acao: 'momento', momento: 3, tocavel: true }
+                    ],
+                    aoReiniciar: (api) => VG.reiniciar(api)
+                }
+            }
+        ]
+    };
+    </script>
+    <script src="../assets/js/texto.js"></script>
+    <script src="./enciclopedia.js"></script>
+    <script src="../assets/js/livro.js"></script>
+</body>
+</html>

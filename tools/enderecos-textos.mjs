@@ -100,5 +100,9 @@ export const PARTES = {
     'viagem-ao-centro-da-terra/parte-3': {
         pt: 'Viagem ao Centro da Terra para crianças de 6 a 10 anos: o mar subterrâneo, cogumelos gigantes, ictiossauro e plesiossauro, o gêiser, a bola de fogo, o vulcão Stromboli, o mistério da bússola e três laboratórios de ciência.',
         en: 'Journey to the Center of the Earth for children aged 6 to 10: the underground sea, giant mushrooms, ichthyosaur and plesiosaur, the geyser, the fireball, Mount Stromboli, the compass mystery and three science labs.'
+    },
+    'viagem-ao-centro-da-terra/parte-4': {
+        pt: 'Posfácio de Viagem ao Centro da Terra, para crianças de 6 a 10 anos: quem foi Júlio Verne, como eram o mundo e a ciência em 1864, Mary Anning, Santos-Dumont e as gravuras de 1867 ao lado das nossas.',
+        en: 'Afterword to Journey to the Center of the Earth, for children aged 6 to 10: who Jules Verne was, the world and science of 1864, Mary Anning, Santos-Dumont, and the 1867 engravings next to ours.'
     }
 };

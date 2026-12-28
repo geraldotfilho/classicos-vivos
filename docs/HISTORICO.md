@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra: o posfácio, "Quem inventou a gente?", em rascunho (Parte 4)
+- Pedido do humano: um posfácio lúdico, no estilo da obra, sobre Júlio Verne, o mundo e a ciência da época, o que o livro representou e a nossa adaptação, com o convite para ler o original mais tarde. Sessão autônoma de noite.
+- **O livro**: `viagem-ao-centro-da-terra/parte-4.html`, dez páginas. Uma semana, um dia por capítulo: meu tio lê o livro de 1867 e não se reconhece; a escada em que cada degrau vale dez anos; a fuga do menino Júlio, verdade ou lenda; vinte mil papeizinhos; Mary Anning e o polegar no nariz; Santos-Dumont; a **cortina do tempo**, que passa da gravura de 1867 para a nossa cena; Hans, que cumpre o "Sábado"; e a página dobrada de quem lê.
+- **Arte**: 20 gravuras e recortes da edição de 1867 (Riou) e fotos e pinturas da época, com crédito, por cima de cenas de massinha já prontas. Nenhuma imagem nova. Lista de oito cenas novas pronta em `tools/arte/viagem-classico-parte-4.mjs` (US$ 0,165 no `--seco`, não gerada).
+- **Em volta**: oito verbetes novos na Mini Enciclopédia (com foto, sem voz gravada), entrada em `assets/js/acervo.js` (lista de rascunhos em `sobre.html`), descrição em `tools/enderecos-textos.mjs`, e `tools/build-sw.mjs` passa a pôr no pacote offline as cenas que uma parte empresta de outra. O motor não mudou.
+- Conferido no Chromium em 1280 × 800 e 800 × 1280: as dez páginas e todos os momentos, as palavras tocáveis, a escada até o chão, a cortina com mouse, dedo e régua (sem virar a página), o Recomeçar, nenhum erro de JavaScript; `npm run conferir`. **Não conferido**: tablet de verdade, a voz do aparelho comandando as cenas, a leitura com criança, e as duas fontes fracas do caderno §3. Gasto na API: US$ 0,00.
+
 ## 2026-12-27 — Viagem ao Centro da Terra: faixa etária atualizada para 6 a 10 anos (estante, sobre, receita e cards de compartilhamento)
 - Decisão do humano: ampliar a faixa etária alvo de *Viagem ao Centro da Terra* para **6 a 10 anos** (mantendo 5 a 8 anos em *Dom Quixote* e *Robin Hood*, que têm foco em alfabetização).
 - **Onde entrou**: selo e `aria-label` da coleção em `index.html` (`3 Partes · 6 a 10 anos`), link de compartilhamento com `?v=2` em `index.html` (para furar o cache do WhatsApp), subtítulo no acervo de `sobre.html`, traduções nos 4 idiomas em `assets/js/i18n-site.js`, card de compartilhamento em `viagem-ao-centro-da-terra/index.html`, metadados/cards das Partes 1, 2 e 3 em `tools/enderecos-textos.mjs` e `docs/receitas/VIAGEM-CLASSICO.md`.

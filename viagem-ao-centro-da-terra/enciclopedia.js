@@ -314,5 +314,79 @@ window.ENCICLOPEDIA = {
         foco: 'center 20%',
         texto: 'Foi uma cientista e matemática dinamarquesa brilhante. Em 1936, estudando os registros de ondas de terremotos, ela descobriu que bem no meio da Terra existe um núcleo interno sólido!',
         exemplo: 'Sem nunca precisar descer num vulcão, Inge Lehmann descobriu o coração da Terra apenas escutando e medindo tremores.'
+    },
+    'julio-verne': {
+        titulo: 'Júlio Verne',
+        emoji: '✒️',
+        foto: './imagens/enciclopedia/julio-verne.webp',
+        alt: 'Fotografia antiga de Júlio Verne, de barba e cabelo despenteado',
+        credito: 'Foto: Nadar, cerca de 1878, Wikimedia Commons (Domínio Público)',
+        foco: 'center 25%',
+        texto: 'Foi um escritor francês que nasceu em 1828. Escreveu mais de cinquenta livros de aventura, e neles as viagens impossíveis vêm com contas e ciência de verdade.',
+        exemplo: 'Foi ele quem inventou o tio de Axel, e também um submarino, uma viagem à Lua e uma volta ao mundo em oitenta dias!'
+    },
+    'nantes': {
+        titulo: 'Nantes',
+        emoji: '⛵',
+        foto: './imagens/enciclopedia/nantes.webp',
+        alt: 'Fotografia muito antiga do cais de Nantes, com navios no rio',
+        credito: 'Foto: Victor Girard, século 19, Wikimedia Commons (Domínio Público)',
+        texto: 'É uma cidade da França, na beira de um rio chamado Loire, perto do mar. Júlio Verne nasceu lá, numa ilha no meio do rio.',
+        exemplo: 'A ilha não é mais ilha: os braços do rio que passavam em volta dela foram cobertos de terra, e hoje dá para chegar a pé.'
+    },
+    'telegrafo': {
+        titulo: 'Telégrafo',
+        emoji: '📨',
+        foto: './imagens/enciclopedia/telegrafo.webp',
+        alt: 'Desenho de 1865 sobre o fio do telégrafo que ia atravessar o fundo do oceano',
+        credito: 'Imagem: Harper’s Weekly, 1865, Wikimedia Commons (Domínio Público)',
+        texto: 'É uma máquina que manda recados por um fio, usando eletricidade. Cada letra vira uma combinação de sinais curtos e compridos, e do outro lado alguém transforma os sinais em letras de novo.',
+        exemplo: 'O pedido de socorro SOS é assim: três curtos, três compridos, três curtos. Dá até para assobiar!'
+    },
+    'gravura': {
+        titulo: 'Gravura',
+        emoji: '🖋️',
+        foto: './imagens/enciclopedia/gravura.webp',
+        alt: 'Detalhe de uma gravura de 1867, com cogumelos gigantes feitos só de riscos',
+        credito: 'Desenho: Riou, 1867, Wikimedia Commons (Domínio Público)',
+        texto: 'É um desenho feito para virar carimbo. Alguém cava o desenho num bloco de madeira, passa tinta e aperta no papel. Assim, o mesmo desenho pode sair em milhares de livros.',
+        exemplo: 'Você pode fazer uma: risque uma bandeja de isopor limpa com um lápis, passe tinta e aperte num papel.'
+    },
+    'mary-anning': {
+        titulo: 'Mary Anning',
+        emoji: '🐚',
+        foto: './imagens/enciclopedia/mary-anning.webp',
+        alt: 'Pintura de Mary Anning, com um cesto, um martelo e o cachorro dela',
+        credito: 'Pintura: antes de 1842, Wikimedia Commons (Domínio Público)',
+        foco: 'center 25%',
+        texto: 'Foi uma inglesa que procurava fósseis na praia desde criança. Ela e o irmão acharam um ictiossauro, e depois ela achou o primeiro plesiossauro inteiro. Muitos cientistas aprenderam com ela.',
+        exemplo: 'O cachorro dela se chamava Tray e ficava de guarda ao lado dos fósseis, para ela não perder o lugar.'
+    },
+    'iguanodonte': {
+        titulo: 'Iguanodonte',
+        emoji: '🦕',
+        foto: './imagens/enciclopedia/iguanodonte.webp',
+        alt: 'Estátua de um iguanodonte num parque de Londres, com um osso pontudo no nariz',
+        credito: 'Foto: Chris Sampson, Wikimedia Commons (CC BY 2.0)',
+        texto: 'Foi um dinossauro grande que comia plantas. Tinha um polegar pontudo em cada mão. Os primeiros cientistas acharam só um desses ossos e pensaram que era um chifre.',
+        exemplo: 'O nome quer dizer “dente de iguana”, porque os dentes dele pareciam os de um iguana, só que muito maiores.'
+    },
+    'santos-dumont': {
+        titulo: 'Santos-Dumont',
+        emoji: '✈️',
+        foto: './imagens/enciclopedia/santos-dumont.webp',
+        alt: 'Fotografia do balão comprido de Santos-Dumont ao lado da Torre Eiffel, em 1901',
+        credito: 'Foto: 13 de julho de 1901, Wikimedia Commons (sem restrições conhecidas)',
+        texto: 'Foi um inventor brasileiro que cresceu numa fazenda de café e morou em Paris. Fez balões compridos com motor, que iam para onde ele queria, e em 1906 voou com o 14-Bis diante de uma multidão.',
+        exemplo: 'Quando menino, ele leu os livros de Júlio Verne e quis fazer de verdade o que estava lá.'
+    },
+    'jangada': {
+        titulo: 'Jangada',
+        emoji: '🪵',
+        foto: './imagens/enciclopedia/jangada.webp',
+        alt: 'A jangada de Axel, feita de troncos amarrados, com vela de cobertor',
+        credito: 'Cena da Parte 3 deste livro',
+        texto: 'É um barco simples, feito de troncos amarrados uns nos outros. A madeira boia, e por isso a jangada não afunda. No Nordeste do Brasil, há pescadores que vão para o mar de jangada com vela.',
+        exemplo: 'Axel, o tio dele e Hans atravessaram um mar inteiro numa jangada!'
     }
 };

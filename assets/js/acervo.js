@@ -16,4 +16,17 @@
    Regra do humano (2026-10-25): só entra aqui o que já é rascunho ou está
    na fila para virar rascunho em breve. Nada de "próximos clássicos" vagos.
    ===================================================================== */
-window.ACERVO_PRODUCAO = [];
+window.ACERVO_PRODUCAO = [
+    {
+        id: 'viagem-ao-centro-da-terra-4',
+        obra: 'Viagem ao Centro da Terra',
+        parte: 4,
+        titulo: 'Viagem ao Centro da Terra, posfácio: Quem inventou a gente?',
+        nota: 'Em produção: texto e ilustrações em rascunho. Júlio Verne, o mundo dele e a nossa adaptação.',
+        situacao: 'rascunho',
+        estante: null,
+        emoji: '✒️',
+        cor: 'from-amber-600 to-orange-900',
+        href: './viagem-ao-centro-da-terra/parte-4.html'
+    }
+];

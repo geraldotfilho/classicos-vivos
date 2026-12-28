@@ -24,13 +24,14 @@ const nomes = [];
 const caps = L.paginas.map((p, n) => {
     const [antes, nome] = p.capa ? ['', 'Capa'] : p.capitulo.includes(' • ') ? p.capitulo.split(' • ') : ['', p.capitulo.replace(/^\P{L}+/u, '')];   // página sem número: "O que é de verdade?"
     const num = (antes.match(/\d+/) || [''])[0], lab = /Laborat/.test(antes);
-    const curto = p.capa ? 'Capa' : lab ? `L${num}` : num || 'Fim', chamado = p.capa ? 'a capa' : !num ? `a página ${nome}` : lab ? `o laboratório ${num}` : `o capítulo ${num}`;
-    nomes.push(curto);
+    const dia = antes.replace(/^\P{L}+/u, '').slice(0, 3);   // capítulo com dia no lugar do número (posfácio): Dom, Seg, Ter
+    const curto = p.capa ? 'Capa' : lab ? `L${num}` : num || dia || (n === L.paginas.length - 1 ? 'Fim' : '•'), chamado = p.capa ? 'a capa' : !num ? `a página ${nome}` : lab ? `o laboratório ${num}` : `o capítulo ${num}`;
+    nomes.push([curto, chamado]);
     const pars = p.texto.trim().split(/\n\s*\n/).map(t => esc(t.replace(/\s+/g, ' ').trim()).replace(/\{\{([^|}]+)\|[^}]*\}\}/g, '<b>$1</b>'));
     const figs = (D.gravuras[n] || []).map((g, k) => item('figure', `c${n}-g${k + 1}`, `a gravura ${k + 1}, ${chamado}`, `<img src="${esc(g.arquivo)}" alt="${esc(k ? g.legenda : p.cena.alt)}" loading="${n > 1 ? 'lazy' : 'eager'}" width="1266" height="712"><figcaption>${esc(g.legenda)}</figcaption>`));
     return `<section class="cap${lab ? ' labo' : ''}" id="cap-${n}"><header><span aria-hidden="true">${/\d/.test(curto) ? curto : ''}</span><div><h2>${esc(nome)}</h2><p>${esc(p.titulo)}</p></div></header><div class="col"><div class="figs">${figs.join('')}</div><div class="txt">${pars.map((t, k) => item('div', `c${n}-${k + 1}`, `o parágrafo ${k + 1}, ${chamado}`, `<p>${t}</p>`)).join('')}</div></div><div class="fim">${campo(`c${n}`, `Sobre ${chamado}, texto e ilustração`, true, 'Ritmo, graça, o que ele perguntou, onde ele riu…')}<button type="button" class="op ok" data-r="c${n}" data-v="sim" aria-pressed="false">Aprovo ${chamado}</button></div></section>`;
 }).join('');
-const nav = nomes.map((c, n) => `<a href="#cap-${n}" data-cap="${n}" aria-label="${c === 'Capa' ? 'Capa' : c === 'Fim' ? 'Fim' : c.startsWith('L') ? `Laboratório ${c.slice(1)}` : `Capítulo ${c}`}">${c === 'Capa' ? '★' : c}<i></i></a>`).join('');
+const nav = nomes.map(([c, chamado], n) => `<a href="#cap-${n}" data-cap="${n}" aria-label="${c === 'Capa' ? 'Capa' : c === 'Fim' ? 'Fim' : /^L\d/.test(c) ? `Laboratório ${c.slice(1)}` : /\d/.test(c) ? `Capítulo ${c}` : esc(chamado)}">${c === 'Capa' ? '★' : c}<i></i></a>`).join('');
 const decs = D.decisoes.map((d, k) => `<article class="dec"><h3>${esc(d.titulo)}</h3><p>${esc(d.texto)}</p><div class="esc" role="group" aria-label="Sua resposta">${[['sim', 'Sim'], ['nao', 'Não'], ['duvida', 'Quero pensar']].map(([v, t]) => `<button type="button" class="op" data-r="d${k + 1}" data-v="${v}" aria-pressed="false">${t}</button>`).join('')}</div>${campo(`d${k + 1}`, `Comentário: ${d.titulo}`, true, 'Se quiser, diga por quê')}</article>`).join('');
 
 const modelo = readFileSync(new URL('./modelo-escaleta.html', import.meta.url), 'utf8');
