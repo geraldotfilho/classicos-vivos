@@ -1,5 +1,6 @@
 // Grava a narração dos verbetes da Mini Enciclopédia (<livro>/enciclopedia.js) pela API de voz do Gemini (Flex).
-// Uso: node --no-warnings tools/gravar-enciclopedia.mjs --livro viagem-ao-centro-da-terra --autorizado [--seco] [--paralelo 6]
+// Uso: node --no-warnings tools/gravar-enciclopedia.mjs --livro viagem-ao-centro-da-terra --autorizado [--seco] [--paralelo 6] [--lote]
+// --lote: tudo num lote só (Batch: mesmo preço do Flex, fora do limite de 100 pedidos por dia, volta em minutos)
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -17,7 +18,7 @@ for (let i = 2; i < process.argv.length; i++) {
     const a = process.argv[i];
     if (a.startsWith('--')) {
         const k = a.slice(2);
-        if (['seco', 'autorizado', 'forcar'].includes(k)) args[k] = true;
+        if (['seco', 'autorizado', 'forcar', 'lote'].includes(k)) args[k] = true;
         else args[k] = process.argv[++i];
     }
 }
@@ -127,13 +128,60 @@ subprocess.run([ff, '-y', '-i', sys.argv[1], '-af', 'apad=pad_dur=0.12', '-c:a',
     }
 }
 
+/* Modo lote: um pedido generateContent por verbete (formato em tools/gravar-narracao.mjs). Se o processo cair com o lote
+   no ar, `--retomar batches/...` lê o que já foi pago, sem pedir de novo. */
+async function sintetizarLote() {
+    let nome = args.retomar;
+    if (!nome) {
+        const requests = itens.map(it => ({
+            request: {
+                contents: [{ role: 'user', parts: [{ text: it.fala, speechMetadata: { style: ESTILO } }] }],
+                generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOZ } } } }
+            },
+            metadata: { key: it.slug }
+        }));
+        const r = await fetch(`${API}/models/${MODELO_TTS}:batchGenerateContent`, {
+            method: 'POST', headers: cabecalhos(),
+            body: JSON.stringify({ batch: { display_name: `classicos-vivos enciclopedia ${LIVRO}`, input_config: { requests: { requests } } } })
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(`HTTP ${r.status}: ${j.error?.message || ''}`);
+        nome = j.name;
+    }
+    console.log(`📦 lote ${nome} (se cair: --lote --retomar ${nome})`);
+    for (;;) {
+        const r = await fetch(`${API}/${nome}`, { headers: cabecalhos() });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok && r.status < 500 && r.status !== 429) throw new Error(`HTTP ${r.status}: ${j.error?.message || ''}`);
+        const st = j.metadata?.state || j.state || '';
+        if (j.done || /SUCCEEDED|FAILED|CANCELLED|EXPIRED/.test(st)) {
+            const achar = (x) => { if (!x || typeof x !== 'object') return null; if (Array.isArray(x.inlinedResponses)) return x.inlinedResponses; for (const v of Object.values(x)) { const a = achar(v); if (a) return a; } return null; };
+            const audios = new Map();
+            for (const x of achar(j) || []) {
+                const dados = (x.response?.candidates?.[0]?.content?.parts || []).map(q => q.inlineData).find(Boolean);
+                if (!dados) continue;
+                const buf = Buffer.from(dados.data, 'base64');
+                const wav = buf.toString('ascii', 0, 4) === 'RIFF' ? buf : comCabecalhoWav(buf);
+                gasto.pedidos++;
+                gasto.tokens += x.response.usageMetadata?.candidatesTokenCount || Math.ceil((wav.length - 44) / 1920);
+                audios.set(x.metadata?.key, { wav, seg: (wav.length - 44) / 48000 });
+            }
+            return audios;
+        }
+        await espera(20000);
+    }
+}
+const doLote = args.lote ? await sintetizarLote() : null;
+
 let prox = 0;
 let falhas = 0;
 const worker = async () => {
     while (prox < itens.length) {
         const it = itens[prox++];
         try {
-            const { wav, seg } = await sintetizar(it.fala);
+            const audio = doLote ? doLote.get(it.slug) : await sintetizar(it.fala);
+            if (!audio) throw new Error('o lote voltou sem este áudio');
+            const { wav, seg } = audio;
             wavParaMp3Limpo(wav, it.mp3);
             indice.verbetes[it.slug] = it.hash;
             writeFileSync(arqIndice, JSON.stringify(indice, null, 2) + '\n', 'utf8');
@@ -152,5 +200,5 @@ if (gasto.pedidos) {
     const linha = `${new Date().toISOString().slice(0, 16)},"enciclopedia ${LIVRO} (${VOZ})",${gasto.pedidos},${gasto.tokens},0,${usd.toFixed(4)}\n`;
     appendFileSync(join(RAIZ, 'docs', 'narracao', 'gastos.csv'), linha, 'utf8');
 }
-console.log(`\n💰 ${gasto.pedidos} pedido(s), ${gasto.tokens} tokens de áudio: ~US$ ${usd.toFixed(4)} (Flex)`);
+console.log(`\n💰 ${gasto.pedidos} pedido(s), ${gasto.tokens} tokens de áudio: ~US$ ${usd.toFixed(4)} (${args.lote ? 'Batch' : 'Flex'})`);
 if (falhas) process.exit(1);

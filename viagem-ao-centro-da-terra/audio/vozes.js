@@ -6,7 +6,7 @@ window.VOZES_GRAVADAS = [
         id: 'narracao',
         nome: 'Axel e companhia',
         descricao: 'Narração gravada, com Axel, o tio, Hans e Grauben',
-        partes: [1, 2, 3],
-        minutagem: [1, 2, 3]
+        partes: [1, 2, 3, 4],
+        minutagem: [1, 2, 3, 4]
     }
 ];

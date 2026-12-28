@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-1f11c82ba8b9';
+const CACHE = 'classicos-vivos-031a1cf7b861';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "e67cffd7"
+        "7b67b572"
     ],
     [
         "./assets/js/texto.js",
@@ -3120,6 +3120,38 @@ const FILES = [
         "c3d02814"
     ],
     [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p1-riso.webp",
+        "0f5232ba"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p2-escada.webp",
+        "71590647"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p3-ilha.webp",
+        "316d1e93"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p4-julio.webp",
+        "70b5622f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p5-polegar.webp",
+        "15944cfd"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p6-dedo.webp",
+        "62700d24"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p8-visita.webp",
+        "0f324b84"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/imagens/parte-4/p9-touca.webp",
+        "4b386c10"
+    ],
+    [
         "./viagem-ao-centro-da-terra/imagens/parte-4/tio.webp",
         "5ae0fde2"
     ],
@@ -3137,7 +3169,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-4.html",
-        "115d19c2"
+        "ad77dd4e"
     ]
 ];
 

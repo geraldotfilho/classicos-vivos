@@ -1195,9 +1195,9 @@
       "id": "p2-s65",
       "pagina": 2,
       "paragrafo": 6,
-      "texto": "— Achei — disse ela.",
-      "fala": "Achei, disse ela.",
-      "hash": "f18ed0118b"
+      "texto": "— Achei! — disse ela, e segurou a vela bem perto.",
+      "fala": "Achei! disse ela, e segurou a vela bem perto.",
+      "hash": "a4bb04c2c0"
     },
     {
       "id": "p2-s66",
@@ -1653,9 +1653,9 @@
       "id": "p4-s4",
       "pagina": 4,
       "paragrafo": 0,
-      "texto": "— Muito prazer — disse ao retrato.",
-      "fala": "Muito prazer, disse ao retrato.",
-      "hash": "cb40da0ff6"
+      "texto": "— Muito prazer! — disse ele, para o retrato.",
+      "fala": "Muito prazer! disse ele, para o retrato.",
+      "hash": "3f7c33be6d"
     },
     {
       "id": "p4-s5",
@@ -2510,9 +2510,9 @@
       "id": "p5-s53",
       "pagina": 5,
       "paragrafo": 5,
-      "texto": "— Olhei.",
-      "fala": "Olhei.",
-      "hash": "e85c344804"
+      "texto": "— Fui ver quem estava falando.",
+      "fala": "Fui ver quem estava falando.",
+      "hash": "bc0ea40982"
     },
     {
       "id": "p5-s54",
@@ -3601,9 +3601,9 @@
       "id": "p8-s64",
       "pagina": 8,
       "paragrafo": 5,
-      "texto": "E a minha voz, que ninguém nunca ouviu?",
-      "fala": "E a minha voz, que ninguém nunca ouviu?",
-      "hash": "22b2f320eb"
+      "texto": "E o tamanho do susto que eu levei com aqueles dentes?",
+      "fala": "E o tamanho do susto que eu levei com aqueles dentes?",
+      "hash": "6feb13c76b"
     },
     {
       "id": "p8-s65",
@@ -4065,9 +4065,9 @@
     {
       "slug": "julio-verne",
       "palavra": "JÚLIO VERNE",
-      "silabas": "JÚ • LIO VER • NE",
-      "fala": "jú... lio ver... ne... júlio verne!",
-      "hash": "98535d1522"
+      "silabas": "JÚ • LIO • VER • NE",
+      "fala": "jú... lio... ver... ne... júlio verne!",
+      "hash": "9749ef2922"
     },
     {
       "slug": "telegrafo",
@@ -4079,9 +4079,9 @@
     {
       "slug": "polo-norte",
       "palavra": "POLO NORTE",
-      "silabas": "PO • LO NOR • TE",
-      "fala": "po... lo nor... te... polo norte!",
-      "hash": "fa527a1cad"
+      "silabas": "PO • LO • NOR • TE",
+      "fala": "po... lo... nor... te... polo norte!",
+      "hash": "f5151571c8"
     },
     {
       "slug": "nantes",
@@ -4121,16 +4121,16 @@
     {
       "slug": "inge-lehmann",
       "palavra": "INGE LEHMANN",
-      "silabas": "IN • GE LEH • MANN",
-      "fala": "in... ge leh... mann... inge lehmann!",
-      "hash": "83cb1f464b"
+      "silabas": "IN • GE • LEH • MANN",
+      "fala": "in... ge... leh... mann... inge lehmann!",
+      "hash": "7ae71e96ae"
     },
     {
       "slug": "mary-anning",
       "palavra": "MARY ANNING",
-      "silabas": "MA • RY AN • NING",
-      "fala": "ma... ry an... ning... mary anning!",
-      "hash": "a6c6160ff2"
+      "silabas": "MA • RY • AN • NING",
+      "fala": "ma... ry... an... ning... mary anning!",
+      "hash": "959d23620a"
     },
     {
       "slug": "ictiossauro",
@@ -4156,9 +4156,9 @@
     {
       "slug": "santos-dumont",
       "palavra": "SANTOS-DUMONT",
-      "silabas": "SAN • TOS DU • MONT",
-      "fala": "san... tos du... mont... santos-dumont!",
-      "hash": "132793f757"
+      "silabas": "SAN • TOS • DU • MONT",
+      "fala": "san... tos... du... mont... santos-dumont!",
+      "hash": "0b7edf19f8"
     },
     {
       "slug": "bussolas",

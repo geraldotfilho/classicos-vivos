@@ -1,5 +1,5 @@
 // Ilustrações novas para o posfácio de Viagem ao Centro da Terra (Parte 4; escaleta e arte: docs/cadernos/viagem-classico-parte-4.md §4).
-// SÓ PLANEJADA: nenhuma foi gerada. A sessão de 2026-12-28 não tinha autorização para a API paga, e o rascunho usa gravuras de 1867, fotos da época e cenas já prontas.
+// Geradas em 2026-12-28, em Batch, com autorização do humano. As "-v2" são reparos de detalhe, a partir da própria imagem.
 // Mesmo estilo e mesmas fichas das Partes 1 a 3. Letras, números e papéis escritos NUNCA são pintados: entram em SVG.
 import parte1, { FICHA } from './viagem-classico-parte-1.mjs';
 const UM = 'viagem-ao-centro-da-terra/imagens/parte-1/', TRES = 'viagem-ao-centro-da-terra/imagens/parte-3/', CENA = 'viagem-ao-centro-da-terra/imagens/parte-4/';
@@ -23,6 +23,11 @@ const pedidos = [
     cena('p8-visita', [SALA, HANS, FELIZ, AXEL, GRAUBEN],
         'SCENE (tender): the open front door of the house of the FIRST reference image, morning light. [HANS] stands on the doorstep with a small travel bag, calm, NOT smiling. [TIO] hugs him with both arms; [AXEL] sits on the wrinkled rug in front of the door, where he slid, looking up, delighted; [GRAUBEN] holds a plate with a big cake. Exactly FOUR characters.'),
     cena('p9-touca', [TRES + 'p15-real.webp', AXEL],
-        'SCENE (funny, at night): the SAME bedroom, bed and warm corridor light of the FIRST reference image. [AXEL] lies in bed fully dressed, one eye open. On the chair beside the bed hang his mustard scarf AND a funny old-fashioned striped SWIMMING CAP; under the chair, his boots, side by side. Exactly ONE character.')
+        'SCENE (funny, at night): the SAME bedroom, bed and warm corridor light of the FIRST reference image. [AXEL] lies in bed fully dressed, one eye open. On the chair beside the bed hang his mustard scarf AND a funny old-fashioned striped SWIMMING CAP; under the chair, his boots, side by side. Exactly ONE character.'),
+    // reparos (a própria imagem é a 1ª referência)
+    cena('p4-julio-v2', [CENA + 'p4-julio.webp', NADAR],
+        'Repaint the FIRST reference image EXACTLY: same room, same framing, same light, same desk, same hands, same clothes, same hair and beard. ONLY ONE CHANGE: his FACE is now happy and amused, a warm smile under the moustache, raised cheeks, bright eyes and relaxed eyebrows, like someone who has just had a wonderful idea. No sadness. Exactly ONE character.'),
+    cena('p9-touca-v2', [CENA + 'p9-touca.webp'],
+        'Repaint the FIRST reference image EXACTLY: same bedroom, same framing, same light, same boy, same clothes, same face with one eye open, same chair with the scarf and the striped cap, same boots on the floor. ONLY ONE CHANGE: the boy wears NO SHOES; on his feet there are thick, soft, cream-colored knitted WOOL SOCKS, with the knitting clearly visible. Exactly ONE character.')
 ];
 export default { ...parte1, pedidos };

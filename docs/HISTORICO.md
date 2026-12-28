@@ -6,6 +6,14 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra: arte nova e narração do posfácio (Parte 4, ainda rascunho)
+- Autorizado pelo humano ("Autorizo o uso da api"; depois, "Pode usar api no que for necessário para me entregar a melhor qualidade que você pensou"). A publicação na estante **não** foi aprovada: segue rascunho.
+- **Arte**: oito cenas de massinha, entre elas Júlio Verne escrevendo, os três com o polegar no nariz e a touca de banho ([caderno](cadernos/viagem-classico-parte-4.md) §4). Duas refeitas por um detalhe.
+- **Vozes**: as dez páginas (~29 min), com Axel, o tio, Grauben e Hans, cada fala gravada sozinha (`--vozes-separadas`), minutagem palavra a palavra, 15 cartões de sílabas e os oito verbetes da Mini Enciclopédia. O rascunho já abre com elas (`narracaoNoRascunho`).
+- **Texto**: ajuste em quatro falas curtas (págs. 2, 4, 5 e 8), para a voz não tropeçar, e sílabas de nomes compostos separadas uma a uma nos cartões.
+- **Ferramentas**: `gravar-narracao.mjs` manda todas as falas separadas num lote só, e o reparo no lote volta com áudio novo; `gravar-enciclopedia.mjs` ganhou `--lote`.
+- Conferido: transcrição local de tudo (97% a 100% das palavras por página), sem rajadas, fim de página inteiro; no Chromium, nos dois formatos, os momentos novos; em 1280 × 800, "Ouvir Página" troca as cenas na ordem certa nas páginas 1 a 6, 8 e 9; `npm run conferir`. **Não conferido**: a entonação (o agente não escuta) e o tablet de verdade. Gasto na API: US$ 0,50 (imagens 0,264, vozes 0,235).
+
 ## 2026-12-28 — Viagem ao Centro da Terra: o posfácio, "Quem inventou a gente?", em rascunho (Parte 4)
 - Pedido do humano: um posfácio lúdico, no estilo da obra, sobre Júlio Verne, o mundo e a ciência da época, o que o livro representou e a nossa adaptação, com o convite para ler o original mais tarde. Sessão autônoma de noite.
 - **O livro**: `viagem-ao-centro-da-terra/parte-4.html`, dez páginas. Uma semana, um dia por capítulo: meu tio lê o livro de 1867 e não se reconhece; a escada em que cada degrau vale dez anos; a fuga do menino Júlio, verdade ou lenda; vinte mil papeizinhos; Mary Anning e o polegar no nariz; Santos-Dumont; a **cortina do tempo**, que passa da gravura de 1867 para a nossa cena; Hans, que cumpre o "Sábado"; e a página dobrada de quem lê.

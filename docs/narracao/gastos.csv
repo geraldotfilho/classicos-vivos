@@ -325,3 +325,14 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-27T22:21,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 16 --remontar --refazer p16-s29 --autorizado",1,182,0,0.0008
 2026-12-27T22:25,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 16 --remontar --refazer p16-s29 --autorizado",1,203,0,0.0009
 2026-12-27T23:14,"--livro viagem-ao-centro-da-terra --voz narracao --parte 3 --pagina-inteira --paginas 1 --vozes-separadas --forcar --autorizado",20,6795,0,0.0311
+2026-12-28T05:47,"enciclopedia viagem-ao-centro-da-terra (pt-br-concierge-6)",4,1965,0,0.0088
+2026-12-28T05:50,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --lote --autorizado",153,41541,0,0.1900
+2026-12-28T06:00,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --lote --autorizado",5,741,0,0.0034
+2026-12-28T06:06,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --paginas 2,3,4,5,6,8 --remontar --refazer p2-s65,p3-s14,p4-s4,p5-s53,p6-s10,p6-s11,p8-s0,p8-s4,p8-s17,p8-s32,p8-s38 --lote --autorizado",19,1348,0,0.0062
+2026-12-28T06:09,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --paginas 2,3,4,5,6,8 --remontar --refazer p2-s65,p3-s14,p4-s4,p5-s53,p6-s10,p6-s11,p8-s0,p8-s4,p8-s17,p8-s32,p8-s38 --lote --autorizado",3,189,0,0.0009
+2026-12-28T06:09,"--livro viagem-ao-centro-da-terra --voz palavras --parte 4 --lote --autorizado",1,2376,0,0.0108
+2026-12-28T06:13,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --paginas 2,3,4,5,6,8 --remontar --refazer p2-s65,p3-s14,p4-s4,p5-s53,p6-s10,p6-s11,p8-s0,p8-s4,p8-s17,p8-s32,p8-s38 --lote --autorizado",1,112,0,0.0005
+2026-12-28T06:13,"--livro viagem-ao-centro-da-terra --voz palavras --parte 4 --agrupar 1 --lote --autorizado",3,660,0,0.0030
+2026-12-28T06:16,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --lote --autorizado",5,351,0,0.0016
+2026-12-28T06:23,"enciclopedia viagem-ao-centro-da-terra (pt-br-concierge-6)",4,2091,0,0.0094
+2026-12-28T06:23,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --paginas 8 --remontar --refazer p8-s4,p8-s5,p8-s6 --lote --autorizado",1,72,0,0.0003

@@ -165,3 +165,5 @@ data,modelo,nivel,comando,pedidos,imagens_ok,tokens_entrada,tokens_imagem,tokens
 2026-12-27T18:51,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids tabua,jangada,agua,axel,tio,hans,axel-deitado,golfinho,comidas",9,9,18266,10080,11747,0.2090
 2026-12-27T18:54,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids axel-espanto,tio-alegre",2,2,4786,2240,2969,0.0483
 2026-12-27T18:57,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-laboratorio-7.mjs --ids tio-curioso",1,1,2420,1120,1771,0.0253
+2026-12-28T05:49,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-4.mjs",8,8,26915,8960,17304,0.2195
+2026-12-28T05:53,gemini-nano-banana-3,batch,"--lista tools/arte/viagem-classico-parte-4.mjs --ids p4-julio-v2,p9-touca-v2",2,2,3905,2240,2112,0.0444

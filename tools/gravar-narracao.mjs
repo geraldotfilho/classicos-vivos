@@ -55,6 +55,7 @@
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { execFileSync, spawn } from 'node:child_process';
 import { tmpdir } from 'node:os';
+import { AsyncLocalStorage } from 'node:async_hooks';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -305,6 +306,9 @@ async function pedirAudio(corpo) {
    O pedido da API `interactions` vira um pedido `generateContent`: cada trecho com `speechMetadata` { speaker, style }
    e as vozes em `speechConfig` (formato conferido em 2026-11-23). Cada rodada: o que já voltou de um lote é lido de
    .cache-narracao/lote/<chave>.wav; o que falta é juntado e, no fim, vai num lote só. */
+// Dentro de um reparo, o pedido ganha chave própria: com --vozes-separadas, a fala do reparo é igual à do bloco, e o lote
+// devolvia o mesmo áudio com defeito (2026-12-28)
+const emReparo = new AsyncLocalStorage();
 const LOTE_DIR = join(RAIZ, '.cache-narracao', 'lote');
 const loteColetados = new Map();
 const MAX_POR_LOTE = 200;
@@ -330,7 +334,7 @@ async function pedirAudioLote(corpo) {
     const req = paraGenerateContent(corpo);
     // --relote "trecho": os pedidos que contêm esse texto ganham chave nova (= áudio novo), quando o lote devolveu um
     // áudio com defeito e o reparo repete o mesmo pedido (ex.: a voz parou depois da primeira frase)
-    const sal = o.relote && req.contents[0].parts.some(p => p.text.includes(o.relote)) ? ['relote', o.relote] : [];
+    const sal = o.relote && req.contents[0].parts.some(p => p.text.includes(o.relote)) ? ['relote', o.relote] : emReparo.getStore() ? ['reparo'] : [];
     const chave = createHash('sha1').update(JSON.stringify([corpo.model, req, ...sal])).digest('hex').slice(0, 20);
     const wav = join(LOTE_DIR, `${chave}.wav`);
     if (existsSync(wav)) return readFileSync(wav);
@@ -753,9 +757,17 @@ async function sintetizarBloco(frases, roteiro, personagem, estilo = ELENCO.NARR
     }));
     if (!o['vozes-separadas'] && !ELENCO[personagem].voz.startsWith('voice_')) return sintetizarDialogo(falas);
     // Voz criada por descrição (ou --vozes-separadas, para preservar o `style` de cada personagem): cada fala é gravada sozinha e emendada
-    const partes = [];
+    // No lote, sintetizar() recusa ("adiado para o lote") cada pedido que ainda não voltou: passa por todas as falas antes de
+    // desistir, para irem todas no mesmo lote (senão seria uma fala por rodada)
+    const partes = [], audios = [];
+    let adiado = null;
     for (const f of falas) {
-        const a = amostrasDe(await sintetizar(f.texto, ELENCO[f.falante].estilo, ELENCO[f.falante].voz));
+        try { audios.push(await sintetizar(f.texto, ELENCO[f.falante].estilo, ELENCO[f.falante].voz)); }
+        catch (e) { if (!/adiado para o lote/.test(e.message)) throw e; adiado = e; }
+    }
+    if (adiado) throw adiado;
+    for (const audio of audios) {
+        const a = amostrasDe(audio);
         let ini = 0, fim = a.length - 1;
         while (ini < fim && Math.abs(a[ini]) < 500) ini++;
         while (fim > ini && Math.abs(a[fim]) < 500) fim--;
@@ -883,7 +895,7 @@ async function repararBloco(bloco, roteiro, melhor, rotulo) {
         // como instrução); só o áudio das frases ruins é aproveitado
         const ctx = t.ini > 0 && quemFala([bloco.frases[t.ini - 1], ...frases]).length <= 1 ? [bloco.frases[t.ini - 1]] : [];
         console.log(`  🔧 ${rotulo}: pedindo só ${frases.map(f => f.id).join(', ')} (defeito) para emendar`);
-        const r = await tentarBloco({ frases: [...ctx, ...frases], personagem: quemFala([...ctx, ...frases])[0] || null, estilo: bloco.estilo }, roteiro);
+        const r = await emReparo.run(true, () => tentarBloco({ frases: [...ctx, ...frases], personagem: quemFala([...ctx, ...frases])[0] || null, estilo: bloco.estilo }, roteiro));
         if (r.erros >= 999) { console.log(`  ✗ reparo de ${frases[0].id} falhou (${r.motivo.slice(0, 80)}); fica o original (revise de ouvido)`); continue; }
         const avisosNovos = (r.avisos || []).filter(a => ids.has(a.split(':')[0]));
         const pior = Math.max(0, ...avisosNovos.map(a => Number(a.match(/: (\d+) palavra/)?.[1]) || 0));
@@ -1018,7 +1030,7 @@ async function gravarPaginas(fonte, pasta, paginas, ids) {
     // Nas rodadas seguintes do lote, só sobram algumas páginas: dividir de novo só elas mudava os blocos e pedia (e pagava)
     // áudio que já estava no cache. Se algum bloco da divisão da parte inteira está no cache, vale a divisão inteira.
     if (!ids) {
-        const daParte = blocosDe(fonte.frases, roteiro, { cap: MAX_LETRAS })
+        const daParte = blocosDe(fonte.frases, roteiro, { cap: MAX_LETRAS, porPagina: !!o['vozes-separadas'] })
             .filter(b => b.frases.some(f => unidades.some(u => u.n === f.pagina)));
         if (daParte.some(b => existsSync(join(CACHE, `${chaveBloco(b, roteiro)}.json`)))) blocos = daParte;
     }

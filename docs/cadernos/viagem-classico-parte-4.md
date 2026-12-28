@@ -57,7 +57,7 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 **Fontes fracas**, para o humano saber: a descida de Deville no Stromboli (por isso o texto diz "dizem") e a frase "nunca foi à Islândia" (deduzida da lista de viagens). Verne levantava às cinco e trabalhava na Bolsa: biografias em geral, sem conferência em fonte primária.
 
 ## 4. Arte
-**Nenhuma imagem foi gerada**: a sessão não tinha autorização para a API paga. A regra do §4.1 (só Nano Banana 3, nada de colagem no lugar de ilustração) pede uma decisão do humano, porque aqui entrou outra coisa: **documentos de verdade**. O livro que meu tio lê é o de 1867, então as figuras dele são as de 1867. São a prova da história, como as fotos da Mini Enciclopédia, e aparecem impressas no livro ou coladas no caderno de Axel. As cenas de massinha são as já prontas das Partes 1 e 3, usadas de onde estão, sem cópia. 🛑
+Duas fontes, cada uma no seu papel. **Documentos de verdade**: o livro que meu tio lê é o de 1867, então as figuras dele são as de 1867; aparecem impressas no livro ou coladas no caderno de Axel, como prova da história. **Oito cenas novas de massinha** (Nano Banana 3, em Batch, 2026-12-28, com autorização do humano). As demais cenas são das Partes 1 e 3, usadas de onde estão, sem cópia.
 
 | Imagem (`imagens/parte-4/`) | O que é | Crédito |
 | :--- | :--- | :--- |
@@ -77,16 +77,27 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 
 Ficaram de fora as gravuras em que Axel aparece fumando.
 
-**Lista pronta, não gerada**: [`tools/arte/viagem-classico-parte-4.mjs`](../../tools/arte/viagem-classico-parte-4.mjs) tem oito cenas novas de massinha (o tio rindo do livro, a escada de vela na mão, o menino no cais, **Júlio Verne de massinha**, os três com o polegar no nariz, o menino que levanta o dedo, Hans na porta, a touca de banho). O `--seco` calcula **US$ 0,165**. Elas entrariam como momentos novos ou no lugar das cenas repetidas.
+**Cenas novas** ([`tools/arte/viagem-classico-parte-4.mjs`](../../tools/arte/viagem-classico-parte-4.mjs), dez imagens, US$ 0,264):
+
+| Cena | Onde entra |
+| :--- | :--- |
+| `p1-riso` | pág. 1, momento novo "O riso": o tio não se reconhece, e os vasos têm as folhas compridas |
+| `p2-escada` | pág. 2, momento novo "Lá de baixo", quando a vela acende em 1864 |
+| `p3-ilha` | pág. 3, "A fuga", no lugar do porto da Parte 1 |
+| `p4-julio` | pág. 4, "Os papeizinhos": Júlio Verne de massinha, a partir do retrato de Nadar. Refeito uma vez: saiu tristonho, e o texto diz "quase rindo" |
+| `p5-polegar` | pág. 5, momento novo "No nariz" |
+| `p6-dedo` | pág. 6, momento novo "O jogo" |
+| `p8-visita` | pág. 8, "Hans", no lugar do barco da Parte 3 |
+| `p9-touca` | pág. 9, "Boa noite". Refeito uma vez: Axel estava calçado, com as botas ao lado da cama |
 
 ## 5. Momentos e interações
 Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
-- **1**: o livro se folheia sozinho, quatro folhas; depois a câmera desce do nome de Júlio até o ano, com uma roda em volta.
-- **2**: a escada. Cada toque desce dez anos, o céu vai ficando do tamanho de uma moeda, e o celular, a internet, a televisão, o avião e a luz somem. O ano sai do relógio do aparelho, para a conta continuar certa.
+- **1**: o riso do tio; o livro se folheia sozinho, quatro folhas; depois a câmera desce do nome de Júlio até o ano, com uma roda em volta.
+- **2**: a escada. Cada toque desce dez anos, o céu vai ficando do tamanho de uma moeda, e o celular, a internet, a televisão, o avião e a luz somem. O ano sai do relógio do aparelho, para a conta continuar certa. Quando a vela acende, a cena mostra os três na escada, com a luz do dia lá no alto.
 - **3**: as colunas VERDADE e LENDA, com a fuga em cima do risco.
 - **4**: chovem papeizinhos até vinte mil; e os riscos da gravura, de pertinho, que viram cogumelos.
-- **5**: o polegar que sai do nariz do iguanodonte e vai para a mão.
-- **6**: as bolhas com ideias que se juntam até o PUF.
+- **5**: o polegar que sai do nariz do iguanodonte e vai para a mão; e os três com o polegar no nariz, para a criança imitar.
+- **6**: o jogo do "Homem voa?"; as bolhas com ideias que se juntam até o PUF.
 - **7**: a **cortina do tempo**: arrastar o dedo (ou a régua de baixo) entre a gravura de 1867 e a nossa cena, em cinco pares. Arrastar a cortina não vira a página.
 - **9**: a dobra que a criança faz em casa, com o palpite sobre o vulto.
 
@@ -101,7 +112,7 @@ Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
 
 ## 7. O que falta para publicar
 - a leitura do humano, com o filho;
-- a narração (sem ela, o rascunho usa a voz do aparelho) e o áudio dos oito verbetes novos da Mini Enciclopédia: `julio-verne`, `nantes`, `telegrafo`, `gravura`, `mary-anning`, `iguanodonte`, `santos-dumont`, `jangada`. Até lá, o navegador procura o mp3, não acha e lê com a voz do aparelho;
+- a escuta do humano: a narração e a voz dos verbetes estão gravadas (2026-12-28), conferidas só pelo transcritor. Ouvir com atenção as três batidas da pág. 8 e as falas curtas ("Achei!", "Eca");
 - prévia do link, capa na estante, `totalPartes`, traduções.
 
 ## 8. O que observar com a criança
@@ -110,5 +121,6 @@ Ela ri quando o tio não se reconhece? Entende que os degraus são anos? Põe o 
 ## 9. Lições
 - **Um posfácio pede um mistério**, como qualquer capítulo. A pergunta "quem inventou a gente?" segurou a biografia inteira sem virar aula, porque quem quer saber são os personagens.
 - **Para os próximos** (*Dom Quixote*, *Robin Hood*): achar a edição ilustrada antiga da obra (Doré, 1863; Howard Pyle, 1883), pôr as gravuras lado a lado com as nossas e dar ao narrador da obra a mesma pergunta. Em *Dom Quixote* ela já está no livro: o segundo volume tem personagens que leram o primeiro.
+- **Fala curta gravada sozinha**: com `--vozes-separadas`, um pedido de uma ou duas palavras que termina em vírgula ("Achei,") faz a voz inventar o resto ("Achei adorável"). No `roteiro.json` a pontuação pode mudar sem mudar as palavras: feche com ponto ou exclamação. E fragmento de narrador muito curto ("disse ela.", "Olhei.") fica melhor com mais duas ou três palavras no texto.
 - O Wikimedia Commons recusa pedidos seguidos (erro 429): uma imagem por vez, com pausa, e respeitando o `retry-after`.
 
