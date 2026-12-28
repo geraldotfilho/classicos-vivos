@@ -8,7 +8,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ## 2026-12-27 — Viagem ao Centro da Terra: faixa etária atualizada para 6 a 10 anos (estante, sobre, receita e cards de compartilhamento)
 - Decisão do humano: ampliar a faixa etária alvo de *Viagem ao Centro da Terra* para **6 a 10 anos** (mantendo 5 a 8 anos em *Dom Quixote* e *Robin Hood*, que têm foco em alfabetização).
-- **Onde entrou**: selo e `aria-label` da coleção em `index.html` (`3 Partes · 6 a 10 anos`), subtítulo no acervo de `sobre.html`, traduções nos 4 idiomas em `assets/js/i18n-site.js`, card de compartilhamento em `viagem-ao-centro-da-terra/index.html`, metadados/cards das Partes 1, 2 e 3 em `tools/enderecos-textos.mjs` e `docs/receitas/VIAGEM-CLASSICO.md`.
+- **Onde entrou**: selo e `aria-label` da coleção em `index.html` (`3 Partes · 6 a 10 anos`), link de compartilhamento com `?v=2` em `index.html` (para furar o cache do WhatsApp), subtítulo no acervo de `sobre.html`, traduções nos 4 idiomas em `assets/js/i18n-site.js`, card de compartilhamento em `viagem-ao-centro-da-terra/index.html`, metadados/cards das Partes 1, 2 e 3 em `tools/enderecos-textos.mjs` e `docs/receitas/VIAGEM-CLASSICO.md`.
 - Conferido: `npm run build` e `npm run conferir` (0 erros). Gasto na API: US$ 0,00.
 
 ## 2026-12-27 — Viagem ao Centro da Terra: Parte 3 publicada na estante principal (coleção completa!)
