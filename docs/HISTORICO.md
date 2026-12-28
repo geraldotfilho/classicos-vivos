@@ -6,6 +6,11 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra, Parte 3: a barbatana do bicho azul
+- O humano notou que o bicho azul da página 5 só mostrava duas partes, cabeça e cauda, e sugeriu uma no meio. Montei a barbatana das costas com a da gravura seguinte, sem API, e subi a cabeça para abrir espaço. Os números 1 e 6 e a descrição acompanharam.
+- **Pendente**: o texto e a voz contam "um olho" como sexto monstro, e a barbatana ficou sem número. Trocar por "uma barbatana" pede regravar duas frases, com autorização dele.
+- Conferido no navegador, em pé e deitado: a página 5 e a contagem; `npm run conferir`. **Não conferido**: tablet de verdade. Gasto: zero.
+
 ## 2026-12-28 — Viagem ao Centro da Terra, Parte 3: 14 gravuras refeitas
 - O humano leu e achou bichos que não encaixavam na página 5 e Hans sumindo da jangada. Revisei as 53 gravuras ao lado do texto, mandei a lista, e ele autorizou refazer 14, até US$ 0,70. O motivo de cada uma e a lição: [caderno](cadernos/viagem-classico-parte-3.md) §10.
 - **Página 5**: agora são só dois bichos, o azul com cabeça e cauda e o verde com pescoço, casco e nadadeira; os números da contagem e o ponto da CAUDA mudaram de lugar com eles. Os três aparecem na jangada ao fundo, a briga aparece na cena das ondas, e a ilha não se entrega antes da hora.

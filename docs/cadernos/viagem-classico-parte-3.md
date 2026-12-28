@@ -281,3 +281,5 @@ Ele viu bichos que não encaixam na página 5 e Hans sumindo da jangada, pediu u
 **Lição**: o crítico de imagem conferiu cada gravura com o pedido, e vários pedidos já erravam o texto ("na jangada", "duas pessoas"). Confira a gravura com o **parágrafo**, conte as pessoas em cena e compare com a gravura anterior e a seguinte.
 
 **O que ajudou**: para partes de um bicho saindo da água, descrever não bastou, e o modelo separou o focinho da cabeça. Funcionou montar antes uma colagem com o bicho inteiro da gravura vizinha e pedir só o acabamento.
+
+**Página 5, depois da leitura do humano**: o bicho azul ganhou a barbatana das costas, em montagem local. O sexto monstro do texto ainda é o olho; a troca por "uma barbatana" espera a autorização para regravar duas frases.
