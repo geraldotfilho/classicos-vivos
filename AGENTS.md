@@ -23,6 +23,7 @@ Livros interativos infantis para tablet, publicados no GitHub Pages a partir da 
 | *Dom Quixote*, volume 2 | `docs/DIRETRIZES_VOL2.md` |
 | Atividade para a criança | `docs/ALFABETIZACAO-RECOMENDACOES.md` e §3.3; Modo Desafio: `docs/DESAFIOS.md` |
 | Ilustração | `docs/ARTE-PELA-API.md` e §4 |
+| Videoclipe ou trailer de uma obra | `docs/RECEITA-VIDEOCLIPE.md` |
 | Narração | `docs/TODO-NARRACAO.md` e §2.6; canções: `docs/estudos/LYRIA-CANCOES.md` |
 | *Viagem ao Centro da Terra* (o clássico) | `docs/receitas/VIAGEM-CLASSICO.md` e `docs/PLANO-VIAGEM-CLASSICO.md`; uma parte inteira de uma vez, com equipe: `docs/receitas/VIAGEM-NOITE-AUTONOMA.md` |
 | Tradução | §2.8; *Robin Hood* em inglês: `docs/EQUIPE-TRADUCAO-INGLES.md` |

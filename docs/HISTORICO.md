@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-29 — Receita de videoclipe com IA a partir dos clássicos (versão 1)
+- Pedido do humano: três especialistas (a obra, a técnica com Google Flow e Three.js, o cinema) e, do aprendizado dos três, "um documento único para registrar no repositório, como uma primeira sugestão de receita".
+- Existe [`RECEITA-VIDEOCLIPE.md`](RECEITA-VIDEOCLIPE.md): passo a passo, regras de cinema, pedidos prontos, testes com custo em créditos e a decupagem de um trailer de 60 s de *Esperançar*, plano a plano. Entrou no mapa e na tabela do `AGENTS.md` §0.2.
+- O estudo da obra mostrou que *Robin Hood* não tem fichas de personagem em fundo liso e que as imagens da cela na Parte 4 não servem de referência de gente (receita §8).
+- **Não conferido**: nada foi gerado no Flow; a emenda do áudio não foi ouvida; se o Flow segue o rascunho em blocos é o teste 2. Gasto: zero.
+
 ## 2026-12-28 — Viagem ao Centro da Terra: a voz da Parte 3, página 11, e o abrigo da Parte 1, página 14 (Issues #138 e #137)
 - Pedido do humano: "Resolver as duas".
 - **Parte 3, página 11** (#138): narração inteira regravada, uma fala por pedido. No começo da página, a voz antiga de Axel descia a uns 80 Hz e saía rouca; agora fica na altura do resto do livro. Texto igual.
