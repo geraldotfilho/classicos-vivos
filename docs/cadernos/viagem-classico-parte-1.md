@@ -632,3 +632,11 @@ O humano abre outra sessão para planejar os laboratórios, enquanto esta segue 
 - **`parte-1.html` se edita direto**, só no trecho da sua página. O montador da noite era provisório e não se usa mais.
 - **Antes de cada entrega**: `git fetch origin main` e merge. `sw.js`, `offline-manager.js`, `docs/narracao/` e `docs/traducao/` são gerados: em conflito, rode `npm run build`. Em `HISTORICO.md` e `RETOMADA.md`, ficam as linhas das duas.
 - **Voz gravada dos jogos** (desde 2026-12-25): `node tools/laboratorios/gravar-falas.mjs <jogo> --seco` diz o que falta; com `--autorizado` (só com o sim do humano), grava em `<jogo>/voz/`. Elenco: Axel `pt-br-training-6`, tio `pt-br-concierge-3`. No jogo, `import GRAVADAS from './voz/indice.json'`, `Voz.gravadas = GRAVADAS` e `Voz.preparar()` depois da abertura; o 🔁 chama `Voz.repetir`. **Mudou uma fala? Avise**, para regravar só ela. Use `--lote`: sem ele, o limite é de 10 pedidos por minuto e 100 por dia. Laboratórios 1 e 2 gravados por inteiro, com as falas dos degraus.
+
+## 11. O abrigo do capítulo 11 (2026-12-28, Issue #137)
+O humano viu que o abrigo da gravura não era "pedras empilhadas com um pano por cima" e pediu que a história original ajudasse a decidir.
+
+- **Verne** (cap. XVI): no segundo dia de céu fechado, na chuva com neve, Hans constrói uma cabana com pedaços de lava ("a hut of pieces of lava", na [tradução inglesa em domínio público](https://etc.usf.edu/lit2go/222/the-journey-to-the-center-of-the-earth/5664/chapter-xvi-boldly-down-the-crater/)). É o que a gravura mostra: ela ficou, e o texto mudou.
+- **O que o texto diz agora**: um abrigo que parece uma casinha, três paredes de pedra, telhado de paus e pano grosso, e outro pano, de retalhos, no fundo. É nele que sobe a sombra do nariz. As gravuras das páginas 14, 15 e 16 combinam com isso.
+- **A noite**: o texto dizia que lá fora continuava claro, e a gravura mostra o céu escuro. Agora são as nuvens que deixam a noite menos clara.
+- **Voz**: só esse parágrafo foi regravado, num pedido só, e emendado (de 162 a 198 s de `p13.mp3`). **Escutar**: a passagem da voz antiga para a nova, em "De noite, Hans fez um abrigo", e de volta, em "Grande como uma montanha!".

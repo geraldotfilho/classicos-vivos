@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra: a voz da Parte 3, página 11, e o abrigo da Parte 1, página 14 (Issues #138 e #137)
+- Pedido do humano: "Resolver as duas".
+- **Parte 3, página 11** (#138): narração inteira regravada, uma fala por pedido. No começo da página, a voz antiga de Axel descia a uns 80 Hz e saía rouca; agora fica na altura do resto do livro. Texto igual.
+- **Parte 1, página 14** (#137): a história original decidiu pela gravura. Em Verne (cap. XVI), Hans constrói uma cabana com pedaços de lava. O texto agora conta as três paredes de pedra, o telhado de paus e pano e o pano de retalhos no fundo, e explica por que está escuro. Só o parágrafo do abrigo foi regravado. A gravura entra quando a voz diz "Cabíamos os três". Nenhuma arte mudou.
+- Detalhes e pontos de escuta: [caderno P1](cadernos/viagem-classico-parte-1.md) §11 e [caderno P3](cadernos/viagem-classico-parte-3.md) §11.
+- **Não conferido**: a voz por ouvido humano, tablet de verdade e a leitura com a internet desligada. Gasto: US$ 0,061 (voz).
+
 ## 2026-12-28 — Viagem ao Centro da Terra, posfácio: as três Issues do autor (#139, #140 e #141)
 - Pedido do humano: "Eu abri algumas issues no posfacio. Resolva elas, pode usar api para novas gravuras, se for necessário, e narração. E entregue na biblioteca."
 - **Página 7** (#140): o convite a quem lê foi reescrito em três parágrafos, com o porquê, e termina no jogo: "Criança inventa?". **Página 9** (#139): três cachorros imaginados a partir da mesma frase mostram que quem lê também cria a história. **Página 10** (#141): saiu o jantar na Islândia, que já está na Parte 1 (capítulo 9), e entraram as casas com capim no telhado, de Verne.

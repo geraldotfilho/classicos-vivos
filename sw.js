@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-7e7bc0424e7f';
+const CACHE = 'classicos-vivos-83b1146ebefe';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "0b5bdafe"
+        "998b0a10"
     ],
     [
         "./assets/js/sobre.js",
@@ -3161,7 +3161,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "883501cc"
+        "1015c8e4"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",

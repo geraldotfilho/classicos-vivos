@@ -4622,12 +4622,36 @@
       "id": "p13-s53",
       "pagina": 13,
       "paragrafo": 7,
-      "texto": "De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um abrigo.",
-      "fala": "De noite, Hans empilhou umas pedras, esticou um pano grosso por cima e fez um abrigo.",
-      "hash": "675e6ad902"
+      "texto": "De noite, Hans fez um abrigo que parecia uma casinha.",
+      "fala": "De noite, Hans fez um abrigo que parecia uma casinha.",
+      "hash": "d787ec60e5"
     },
     {
       "id": "p13-s54",
+      "pagina": 13,
+      "paragrafo": 7,
+      "texto": "Empilhou pedras e mais pedras, até levantar três paredes.",
+      "fala": "Empilhou pedras e mais pedras, até levantar três paredes.",
+      "hash": "5150bd0c29"
+    },
+    {
+      "id": "p13-s55",
+      "pagina": 13,
+      "paragrafo": 7,
+      "texto": "Com uns paus e um pano grosso, fez o telhado.",
+      "fala": "Com uns paus e um pano grosso, fez o telhado.",
+      "hash": "05c01f730f"
+    },
+    {
+      "id": "p13-s56",
+      "pagina": 13,
+      "paragrafo": 7,
+      "texto": "No fundo, pendurou outro pano, todo de retalhos, para segurar o vento.",
+      "fala": "No fundo, pendurou outro pano, todo de retalhos, para segurar o vento.",
+      "hash": "e790da5f3d"
+    },
+    {
+      "id": "p13-s57",
       "pagina": 13,
       "paragrafo": 7,
       "texto": "Cabíamos os três lá dentro, desde que ninguém se coçasse.",
@@ -4635,15 +4659,15 @@
       "hash": "7b219c15a6"
     },
     {
-      "id": "p13-s55",
+      "id": "p13-s58",
       "pagina": 13,
       "paragrafo": 7,
-      "texto": "Lá fora, a noite continuava clara, mas debaixo do pano ficou bem escurinho.",
-      "fala": "Lá fora, a noite continuava clara, mas debaixo do pano ficou bem escurinho.",
-      "hash": "76a08364fb"
+      "texto": "Com tanta nuvem, a noite nem estava tão clara, e lá dentro ficou bem escurinho.",
+      "fala": "Com tanta nuvem, a noite nem estava tão clara, e lá dentro ficou bem escurinho.",
+      "hash": "e1c30a8e2c"
     },
     {
-      "id": "p13-s56",
+      "id": "p13-s59",
       "pagina": 13,
       "paragrafo": 7,
       "texto": "Meu tio acendeu a lanterna para pensar melhor, e a sombra do nariz dele subiu pelo pano, grande como uma montanha.",
@@ -4651,7 +4675,7 @@
       "hash": "db035cedc6"
     },
     {
-      "id": "p13-s57",
+      "id": "p13-s60",
       "pagina": 13,
       "paragrafo": 8,
       "texto": "Grande como uma montanha!",
@@ -4659,7 +4683,7 @@
       "hash": "d9f1677a57"
     },
     {
-      "id": "p13-s58",
+      "id": "p13-s61",
       "pagina": 13,
       "paragrafo": 8,
       "texto": "Foi aí que eu tive uma ideia.",
@@ -4667,7 +4691,7 @@
       "hash": "b6f56f4ee6"
     },
     {
-      "id": "p13-s59",
+      "id": "p13-s62",
       "pagina": 13,
       "paragrafo": 8,
       "texto": "Procurei no chão uma pedrinha de bico fino e a pus bem na frente da luz.",

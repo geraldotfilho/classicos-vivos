@@ -285,3 +285,13 @@ Ele viu bichos que não encaixam na página 5 e Hans sumindo da jangada, pediu u
 **Página 5, depois da leitura do humano**: o bicho azul ganhou a barbatana das costas, em montagem local. O sexto monstro do texto ainda é o olho; a troca por "uma barbatana" espera a autorização para regravar duas frases.
 
 **Lição da montagem**: antes de mostrar um bicho aos pedaços, desenhar o corpo inteiro por baixo. As partes ficam na mesma linha, na ordem e nas distâncias dele, e a cauda sai da água virada para o lado de onde vem o corpo. A primeira versão da barbatana foi refeita por falhar nisso.
+
+## 11. A voz da página 11 (2026-12-28, Issue #138)
+O humano achou a voz assustadora e pediu para regravar a página (`p10.mp3`).
+
+- **Causa**: nas cinco primeiras frases, a voz de Axel saiu rouca e grave, com 75 a 88 Hz de altura; no resto do livro ela fica perto de 100 a 130 Hz. As palavras estavam certas, e por isso a conferência pelo Whisper não acusou.
+- **Regravação**: a página inteira, uma fala por pedido, com o estilo do elenco. Um estilo mais alegre ("bright, light") deixou Axel agudo demais, e foi descartado. O grito "O senhor!" é o da gravação antiga, que estava limpo.
+- **Risadas a mais**: em sete falas, quase todas curtas, a voz pôs uma risada ou um "hum" que não está no texto; foram cortados. Fala curta pede conferência do espectrograma, além das palavras.
+- **Conferência sem o Whisper**: cada trecho novo foi alinhado com a gravação antiga, que tem o mesmo texto. Daí saíram também os tempos das palavras.
+- **Escutar**: os gritos no escorregador ("Foi culpa minha!" até "Então me desculpe também!"), "Axel", "Um pouquinho" e "Eu não disse?".
+- **Lição**: página que assusta sem motivo pode ser só a altura da voz. Meça a altura de cada frase e compare com a das vizinhas.

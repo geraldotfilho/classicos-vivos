@@ -337,3 +337,4 @@ data,comando,pedidos_voz,tokens_audio,tokens_qa,usd_estimado
 2026-12-28T06:23,"enciclopedia viagem-ao-centro-da-terra (pt-br-concierge-6)",4,2091,0,0.0094
 2026-12-28T06:23,"--livro viagem-ao-centro-da-terra --voz narracao --parte 4 --pagina-inteira --vozes-separadas --paginas 8 --remontar --refazer p8-s4,p8-s5,p8-s6 --lote --autorizado",1,72,0,0.0003
 2026-12-29T00:49,"posfácio de Viagem: finais das páginas 6, 8 e 9 (Issues #139, #140 e #141), uma fala por pedido, Flex",30,6145,0,0.0280
+2026-12-29T01:05,"Viagem, Issues #137 e #138: Parte 3 página 10 inteira (duas tomadas de Axel) e o abrigo da Parte 1 página 13, uma fala por pedido, Flex",66,13421,0,0.0609
