@@ -55,7 +55,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 - Página para adultos (`sobre.html`), refeita em 2026-12-28: falta um tablet de verdade.
 - Estante de *Uma Nova Viagem*: vista no site publicado, em pé, deitado e na largura de celular; falta um tablet de verdade. No celular, o topo da estante já passava da largura antes dela (`BACKLOG.md` B-9).
-- *Viagem*, posfácio: tablet de verdade e as duas fontes fracas do [caderno](cadernos/viagem-classico-parte-4.md) §3.
+- *Viagem*, posfácio: tablet de verdade, a leitura com a internet desligada e as duas fontes fracas do [caderno](cadernos/viagem-classico-parte-4.md) §3.
 - *Robin Hood* em inglês passou pelo navegador em 2026-12-23 (todas as páginas e as 24 atividades). Falta ver as canções inglesas tocando (letra e gravuras no tempo) e um tablet de verdade.
 - *Viagem*, Parte 3: tablet de verdade, vozes e sons dos laboratórios por ouvido humano, e a leitura em voz alta comandando as cenas.
 - *Viagem*, Parte 1: tablet de verdade e a voz de um aparelho de verdade (a leitura foi testada com voz simulada).

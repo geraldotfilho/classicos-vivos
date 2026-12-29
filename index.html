@@ -1185,6 +1185,9 @@
             }, 3500);
         }
 
+        /* O número que os avisos dizem ('rh-3' → '3'); o posfácio de Viagem não é uma parte numerada */
+        const nomeDaParte = (parte) => parte === 'vg-4' ? 'posfacio' : String(parte).replace(/^(?:rh|vg)-/, '');
+
         /* Renderização dinâmica dos controles offline em cada volume */
         function renderControlesOffline(parte) {
             const el = document.getElementById(`offline-ctrl-${parte}`);
@@ -1198,7 +1201,7 @@
             const txtBaixado = d?.volumeBaixado || 'Offline';
             const txtAtualizar = d?.atualizarVolume || 'Atualizar';
             const txtBaixando = d?.baixandoVolume || 'Baixando...';
-            const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
+            const numParte = nomeDaParte(parte);
             const ariaBaixar = d?.baixarVolumeAria ? d.baixarVolumeAria(numParte) : `Baixar Parte ${numParte}`;
             const ariaLimpar = d?.limparVolumeAria ? d.limparVolumeAria(numParte) : `Limpar Parte ${numParte}`;
             const ariaAtualizar = d?.atualizarVolumeAria ? d.atualizarVolumeAria(numParte) : `Atualizar Parte ${numParte}`;
@@ -1263,7 +1266,7 @@
                     await window.CV_OFFLINE.baixarVolume(parte);
                     renderControlesOffline(parte);
                     playPortalSound('download-success');
-                    const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
+                    const numParte = nomeDaParte(parte);
                     const msg = d?.toastBaixado ? d.toastBaixado(numParte) : `Parte ${numParte} pronta para leitura offline! ✨`;
                     showToast(msg);
                 } catch (err) {
@@ -1275,7 +1278,7 @@
                     await window.CV_OFFLINE.excluirVolume(parte);
                     renderControlesOffline(parte);
                     playPortalSound('trash');
-                    const numParte = String(parte).replace(/^(?:rh|vg)-/, '');
+                    const numParte = nomeDaParte(parte);
                     const msg = d?.toastLimpo ? d.toastLimpo(numParte) : `Arquivos locais da Parte ${numParte} removidos do tablet.`;
                     showToast(msg);
                 }
