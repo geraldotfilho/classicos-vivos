@@ -38,9 +38,10 @@ export function partes() {
             lista.push({
                 pasta, arquivo, n, versao,
                 obra: livro.obra,
-                titulo: String(livro.paginas[0].titulo || '').replace(/<[^>]+>/g, '').replace(/^Parte \d+: /, '').trim(),
+                titulo: String(livro.paginas[0].titulo || '').replace(/<[^>]+>/g, '').replace(/^(?:Parte \d+|Posfácio): /, '').trim(),
                 paginas: livro.paginas.length,
                 rascunho: !!livro.rascunho,
+                posfacio: !!livro.posfacio,
                 textos: IDIOMAS.filter(i => i === 'pt' || (!versao && existsSync(`${pasta}/traducoes/parte-${n}.${i}.js`))),
                 vozes: IDIOMAS.filter(i => !versao && gravadas.some(v => (v.idioma || 'pt') === i && (v.partes || []).includes(n))),
                 desafios: !versao && existsSync(`${pasta}/desafios/parte-${n}.js`)
@@ -54,7 +55,7 @@ function tabelaRetomada(ps) {
     return [
         '| Obra | Parte | Páginas | Situação | Texto | Narração | Desafios 🧩 |',
         '| :--- | :--- | :--- | :--- | :--- | :--- | :--- |',
-        ...ps.map(p => `| ${p.obra} | [${p.n}. ${p.titulo}](../${p.arquivo}) | ${p.paginas} | ${p.rascunho ? '📝 rascunho' : '✅ publicada'} | ${p.textos.join(', ')} | ${p.vozes.join(', ') || 'voz do aparelho'} | ${p.desafios ? 'sim' : 'não'} |`)
+        ...ps.map(p => `| ${p.obra} | [${p.posfacio ? 'Posfácio' : p.n}. ${p.titulo}](../${p.arquivo}) | ${p.paginas} | ${p.rascunho ? '📝 rascunho' : '✅ publicada'} | ${p.textos.join(', ')} | ${p.vozes.join(', ') || 'voz do aparelho'} | ${p.desafios ? 'sim' : 'não'} |`)
     ].join('\n');
 }
 
@@ -67,7 +68,7 @@ function tabelaReadme(ps) {
         ...[...obras.values()].map(grupo => {
             const por = (campo) => IDIOMAS.map(i => [i, grupo.filter(p => p[campo].includes(i)).map(p => p.n)]).filter(([, ns]) => ns.length)
                 .map(([i, ns]) => nomes[i] + (ns.length === grupo.length ? '' : ` (${faixas(ns)})`)).join(', ');
-            return `| **${grupo[0].obra}** | ${grupo.map(p => `[${p.n}](./${p.arquivo})`).join(' · ')} | ${por('textos')} | ${por('vozes')} |`;
+            return `| **${grupo[0].obra}** | ${grupo.map(p => `[${p.posfacio ? 'posfácio' : p.n}](./${p.arquivo})`).join(' · ')} | ${por('textos')} | ${por('vozes')} |`;
         })
     ].join('\n');
 }

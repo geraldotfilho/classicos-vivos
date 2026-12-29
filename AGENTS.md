@@ -57,7 +57,7 @@ O trabalho pesado das obras roda no **Swarm do Antigravity** (`docs/EQUIPE-SWARM
 - **Entrega sem registro não está pronta** (§6).
 
 ## 1. O projeto em um minuto
-- *Dom Quixote* (8 partes, dois volumes) e *Robin Hood* (6 partes) estão publicados; *Viagem ao Centro da Terra* (o clássico, 3 partes, `docs/PLANO-VIAGEM-CLASSICO.md`) também. A próxima adaptação é a transposição *Uma Nova Viagem ao Centro da Terra* (decisão do humano, 2026-12-28): tem a estante reservada, e a escrita só começa quando ele pedir. Estado de cada parte: tabela gerada em `docs/RETOMADA.md`.
+- *Dom Quixote* (8 partes, dois volumes) e *Robin Hood* (6 partes) estão publicados; *Viagem ao Centro da Terra* (o clássico, 3 partes e um posfácio, `docs/PLANO-VIAGEM-CLASSICO.md`) também. A próxima adaptação é a transposição *Uma Nova Viagem ao Centro da Terra* (decisão do humano, 2026-12-28): tem a estante reservada, e a escrita só começa quando ele pedir. Estado de cada parte: tabela gerada em `docs/RETOMADA.md`.
 - **Público**: 5 a 8 anos. Uma obra pode ter faixa própria, decidida pelo humano e registrada na receita dela (*Uma Nova Viagem*: ~6 a ~10 anos).
 - **Tipos de adaptação**: condensação de obras longas e ampliação de obras curtas (receita geral §2).
 - **Tablet primeiro**: retrato 800 × 1280 e paisagem 1280 × 800; toque ≥ 48 × 48 px.

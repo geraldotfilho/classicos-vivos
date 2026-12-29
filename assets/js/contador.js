@@ -223,7 +223,7 @@
         if (!c || c.rascunho || c.pagina < 1 || bloqueado || desligado()) return;
         const ultima = c.paginaTotal - 1;
         const marca = c.pagina >= ultima ? 3 : (c.pagina >= ultima / 2 ? 2 : 1);
-        const parte = `${c.obra}, Parte ${c.parte}${NOME_IDIOMA[c.idioma] || ''}`;
+        const parte = `${c.obra}, ${c.posfacio ? 'Posfácio' : `Parte ${c.parte}`}${NOME_IDIOMA[c.idioma] || ''}`;
         const feita = mudar(d => {
             let f = d.leituras[parte] || 0;
             if (f === 3 && saiuDaCapa) f = 0;

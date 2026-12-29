@@ -98,6 +98,7 @@ Todas as partes usam **o mesmo motor** (`assets/js/livro.js` + `assets/css/livro
 window.LIVRO = {
   obra, autor, parte, totalPartes,
   rascunho?: true,                        // obra em produção (ver abaixo); some ao publicar
+  posfacio?: true,                        // fecha a coleção fora da conta das partes (ver abaixo)
   imagens: './imagens/parte-2/',          // nomes simples de imagem são relativos a esta pasta
   fim: { mensagem, proxima: './parte-3.html', proximaRotulo },   // bloco final da última página
   paginas: [{
@@ -137,6 +138,7 @@ window.LIVRO = {
 - **Página sem Imaginação**: sem `imag` na cena, a chave não aparece (ex.: uma história contada por um personagem, já desenhada dentro do balão; uma página da vida real).
 - **Arte ausente não quebra nada**: cena sem arquivo mostra "🎨 Ilustração a caminho"; camada sem arquivo mostra o `emoji` dela. Assim o texto e as interações podem ser escritos e testados **antes** da arte do Nano-Banana.
 - **Rascunho** (`rascunho: true`): o livro mostra o selo "📝 Rascunho", lê só com a voz do aparelho em português (a narração gravada e as traduções seriam de outro texto; `?narracao=1` libera a gravação para a escuta da fase 6), não carrega traduções e guarda o progresso numa chave à parte (`cv-progresso-…-rascunho`), sem mexer no "Continuar lendo" da estante. A obra em produção também tem uma entrada em `assets/js/acervo.js` (§3.4). Uma versão nova de uma parte já publicada nasce num arquivo à parte (ex.: `parte-4-rascunho.html`), com `pastaAudio: 'parte-4-rascunho'` para a narração dela ficar em `<voz>/parte-4-rascunho/` (o `exportar:frases` gera `frases-<livro>-parte-4-rascunho.json` e a gravação usa `--parte 4-rascunho`), sem tocar na da parte que está no ar.
+- **Posfácio** (`posfacio: true`): o arquivo continua `parte-N.html`, com o próximo número, mas o topo do livro, a estante, o "Continuar lendo", o contador e a aba Acervo dizem "Posfácio", e o `totalPartes` das outras partes não muda (*Viagem*: 3 partes e um posfácio). O título da capa começa com "Posfácio: ".
 - **Eventos delegados** (sem `onclick` no HTML): palavras-chave (`data-palavra`), lente (`data-lente`), hotspots (`data-hotspot`) e navegação (`data-nav`).
 
 ## 2.9 Modo Desafio (segunda camada)

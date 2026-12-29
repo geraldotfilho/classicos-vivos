@@ -92,7 +92,7 @@ const IDIOMAS = {
         ui: {
             lerNesteIdioma: 'Ler em português',
             rascunho: '📝 Rascunho', biblioteca: 'Voltar à biblioteca', bibliotecaTitulo: 'Voltar à Biblioteca Clássicos Vivos',
-            parte: (n, total) => `Parte ${n} de ${total}`,
+            parte: (n, total) => `Parte ${n} de ${total}`, posfacio: 'Posfácio',
             ouvirPagina: 'Ouvir Página', pararVoz: 'Parar Voz', ouvirTitulo: 'Ouvir a página inteira', ouvirParagrafo: 'Ouvir este parágrafo', pausarParagrafo: 'Pausar a leitura',
             ouvirDoTitulo: 'Ouvir a página desde o título', retomarLeitura: 'Continuar a leitura de onde parou',
             maiusculas: 'Mostrar o texto todo em LETRAS MAIÚSCULAS', minusculas: 'Mostrar o texto com letras normais',
@@ -147,7 +147,7 @@ const IDIOMAS = {
         ui: {
             lerNesteIdioma: 'Read in English',
             rascunho: '📝 Draft', biblioteca: 'Back to the library', bibliotecaTitulo: 'Back to the Clássicos Vivos Library',
-            parte: (n, total) => `Part ${n} of ${total}`,
+            parte: (n, total) => `Part ${n} of ${total}`, posfacio: 'Afterword',
             ouvirPagina: 'Listen', pararVoz: 'Stop', ouvirTitulo: 'Listen to the whole page', ouvirParagrafo: 'Listen to this paragraph', pausarParagrafo: 'Pause reading',
             ouvirDoTitulo: 'Listen to the page from the title', retomarLeitura: 'Resume reading where it stopped',
             maiusculas: 'Show all the text in CAPITAL LETTERS', minusculas: 'Show the text in normal letters',
@@ -201,7 +201,7 @@ const IDIOMAS = {
         ui: {
             lerNesteIdioma: 'Lire en français',
             rascunho: '📝 Brouillon', biblioteca: 'Retour à la bibliothèque', bibliotecaTitulo: 'Retour à la bibliothèque Clássicos Vivos',
-            parte: (n, total) => `Partie ${n} sur ${total}`,
+            parte: (n, total) => `Partie ${n} sur ${total}`, posfacio: 'Postface',
             ouvirPagina: 'Écouter', pararVoz: 'Arrêter', ouvirTitulo: 'Écouter toute la page', ouvirParagrafo: 'Écouter ce paragraphe', pausarParagrafo: 'Mettre la lecture en pause',
             ouvirDoTitulo: 'Écouter la page depuis le titre', retomarLeitura: 'Reprendre la lecture là où elle s’est arrêtée',
             maiusculas: 'Afficher tout le texte en LETTRES MAJUSCULES', minusculas: 'Afficher le texte en lettres normales',
@@ -255,7 +255,7 @@ const IDIOMAS = {
         ui: {
             lerNesteIdioma: 'Leer en español',
             rascunho: '📝 Borrador', biblioteca: 'Volver a la biblioteca', bibliotecaTitulo: 'Volver a la Biblioteca Clássicos Vivos',
-            parte: (n, total) => `Parte ${n} de ${total}`,
+            parte: (n, total) => `Parte ${n} de ${total}`, posfacio: 'Epílogo',
             ouvirPagina: 'Escuchar', pararVoz: 'Parar', ouvirTitulo: 'Escuchar toda la página', ouvirParagrafo: 'Escuchar este párrafo', pausarParagrafo: 'Pausar la lectura',
             ouvirDoTitulo: 'Escuchar la página desde el título', retomarLeitura: 'Seguir leyendo desde donde se detuvo',
             maiusculas: 'Mostrar todo el texto en LETRAS MAYÚSCULAS', minusculas: 'Mostrar el texto con letras normales',
@@ -681,7 +681,9 @@ function montarFalas(i) {
     FALAS[i] = Texto.falasDaPagina(pagina.texto, i, Texto.tituloDaPagina(pagina, i, obraNoIdioma()));
 }
 
+/* O posfácio fecha a coleção sem entrar na conta das partes (`posfacio: true` no LIVRO) */
 function rotuloDaParte() {
+    if (LIVRO.posfacio) return ui('posfacio');
     return LIVRO.parte ? ui('parte', LIVRO.parte, LIVRO.totalPartes || LIVRO.parte) : '';
 }
 
@@ -4662,6 +4664,7 @@ function goToPage(index, options = {}) {
                 obra: LIVRO.obra,
                 parte: LIVRO.parte,
                 totalPartes: LIVRO.totalPartes,
+                posfacio: !!LIVRO.posfacio,
                 pagina: index,
                 totalPaginas: totalPages,
                 url: enderecoNoIdioma(window.location.pathname, PT),   // o idioma fica na preferência, não no "Continuar"
@@ -5421,6 +5424,7 @@ function iniciarLivro() {
         return {
             obra: LIVRO.obra || 'Clássicos Vivos',
             parte: LIVRO.parte || 1,
+            posfacio: !!LIVRO.posfacio,
             pagina: currentPage,
             paginaTotal: totalPages,
             capitulo: pag.capitulo || '',

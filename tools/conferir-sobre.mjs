@@ -25,7 +25,7 @@ function tituloTraduzido(arquivo, idioma) {
     vm.runInNewContext(readFileSync(js, 'utf8'), c);
     return c.window.TRADUCOES[idioma].paginas[0].titulo;
 }
-const semNumero = (t) => String(t).replace(/^(?:Parte|Part|Partie)\s+\d+\s*:\s*/, '').trim();
+const semNumero = (t) => String(t).replace(/^(?:(?:Parte|Part|Partie)\s+\d+|Posfácio|Afterword|Postface|Epílogo)\s*:\s*/, '').trim();
 const limpo = (t) => String(t).replace(/&amp;/g, '&').replace(/[’']/g, "'").trim();
 
 /* 1. Toda chave do HTML existe nos três idiomas, e nenhuma sobra */
@@ -57,12 +57,13 @@ for (const arquivo of cartoes.keys()) if (!publicadas.some(([f]) => f === arquiv
 
 /* 3. Os números do alto da página */
 const obras = new Set(publicadas.map(([f]) => f.split('/')[0])).size;
+const contadas = publicadas.filter(([, l]) => !l.posfacio).length;   // o posfácio fecha a obra, fora da conta das partes
 const numero = (idioma, chave) => parseInt(idioma ? TEXTOS[idioma][chave] : (html.match(new RegExp(`data-t="${chave}">([^<]*)<`)) || [])[1], 10);
 for (const idioma of [null, ...Object.keys(TEXTOS)]) {
     if (numero(idioma, 'fato1a') !== obras) erros.push(`página sobre (${idioma || 'pt'}): são ${obras} obras publicadas ("fato1a")`);
-    if (numero(idioma, 'fato1b') !== publicadas.length) erros.push(`página sobre (${idioma || 'pt'}): são ${publicadas.length} partes publicadas ("fato1b")`);
+    if (numero(idioma, 'fato1b') !== contadas) erros.push(`página sobre (${idioma || 'pt'}): são ${contadas} partes publicadas ("fato1b")`);
 }
 
 erros.forEach(e => console.log(`❌ ${e}`));
-console.log(erros.length ? `\n${erros.length} erro(s) na página sobre.` : `✅ Página sobre: ${chaves.size} textos em 4 idiomas; ${publicadas.length} partes conferidas com os livros.`);
+console.log(erros.length ? `\n${erros.length} erro(s) na página sobre.` : `✅ Página sobre: ${chaves.size} textos em 4 idiomas; ${contadas} partes e ${publicadas.length - contadas} posfácio(s) conferidos com os livros.`);
 process.exit(erros.length ? 1 : 0);

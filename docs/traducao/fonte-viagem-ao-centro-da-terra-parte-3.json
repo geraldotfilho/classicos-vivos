@@ -766,6 +766,12 @@
       "onde": [
         "mensagem do fim da parte"
       ]
+    },
+    {
+      "texto": "✒️ Ler o posfácio",
+      "onde": [
+        "botão para a próxima parte"
+      ]
     }
   ]
 }

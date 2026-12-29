@@ -1,13 +1,14 @@
 # Caderno — Viagem ao Centro da Terra (o clássico), Parte 4: o posfácio
 
-Arquivo: `viagem-ao-centro-da-terra/parte-4.html` (rascunho) · Título: **Posfácio: Quem inventou a gente?** · Não adapta capítulos de Verne: conta quem ele foi, o mundo e a ciência dele, o que o livro representou e o que fizemos com ele.
+Arquivo: `viagem-ao-centro-da-terra/parte-4.html` (publicado em 2026-12-28) · Título: **Posfácio: Quem inventou a gente?** · Não adapta capítulos de Verne: conta quem ele foi, o mundo e a ciência dele, o que o livro representou e o que fizemos com ele.
 
 | Fase | Situação | Data | Gasto |
 | :--- | :--- | :--- | :--- |
 | 1 Escaleta e texto | ✅ escritos na noite autônoma | 2026-12-28 | US$ 0,00 |
 | 2 e 4 Visual e ilustração | ✅ gravuras de 1867, fotos da época e cenas de massinha já prontas (§4) | 2026-12-28 | US$ 0,00 |
-| **5 Leitura do humano 🛑** | espera por ele | — | — |
-| 6 Narração | depois do texto aprovado; a voz é a do aparelho | — | — |
+| 5 Leitura do humano | ✅ "Está aprovado." | 2026-12-28 | — |
+| 6 Narração | ✅ gravada (§7) | 2026-12-28 | US$ 0,235 |
+| 7 Publicação | ✅ na estante principal, fechando a adaptação | 2026-12-28 | US$ 0,00 |
 
 **Pedido do humano (2026-12-28)**: uma Parte 4, um posfácio, no mesmo estilo literário, que fale de forma lúdica de Júlio Verne, da obra, da ciência e do mundo da época, do que ela representou, da nossa adaptação, e convide a ler o original mais tarde; ilustrado, em rascunho. "Me surpreenda." Se ficar bom, *Dom Quixote* e *Robin Hood* ganham um parecido.
 
@@ -108,12 +109,12 @@ Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
 4. **"Você" na conta** de quem inventou a gente: é a tese do posfácio.
 5. **O que não contamos do original** fica anunciado (o sonho, o jantar, o fim da discussão, o vulto), sem revelar.
 6. **O computador**: o texto diz que a massinha "foi feita no computador".
-7. **O nome**: arquivo e barra dizem "Parte 4 de 4", e o título, "Posfácio". As Partes 1 a 3 publicadas continuam dizendo "de 3"; ao publicar, trocar o `totalPartes` delas ou esconder o número aqui.
+7. **O nome**: o humano pediu para publicar "fechando a adaptação", sem dizer como contar. Ficou **3 partes e um posfácio**: o topo do livro diz "Posfácio" (`posfacio: true`), e as Partes 1 a 3 continuam "de 3". O arquivo é `parte-4.html`.
 
-## 7. O que falta para publicar
-- a leitura do humano, com o filho;
-- a escuta do humano: a narração e a voz dos verbetes estão gravadas (2026-12-28), conferidas só pelo transcritor. Ouvir com atenção as três batidas da pág. 8 e as falas curtas ("Achei!", "Eca");
-- prévia do link, capa na estante, `totalPartes`, traduções.
+## 7. Publicação (2026-12-28)
+Aprovado pelo humano: "Agora coloque o posfacio de viagem na prateleira principal, fechando a adaptação. Está aprovado." Capa na estante, botão no fim da Parte 3, Acervo, prévia do link (recorte da capa) e endereço no Google. Os 17 cartões de sílabas e os oito verbetes já têm voz. Fica para depois, sem pedido dele: a tradução.
+
+Pontos de escuta, se um dia algo soar estranho: as três batidas da pág. 8 e as falas curtas ("Achei!", "Eca"), conferidas só pelo transcritor.
 
 ## 8. O que observar com a criança
 Ela ri quando o tio não se reconhece? Entende que os degraus são anos? Põe o polegar no nariz? Quer desenhar o vulto e dobrar a folha? Em que página o interesse cai?

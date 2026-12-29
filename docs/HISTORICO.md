@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra: o posfácio na estante principal, e a adaptação fechada
+- Pedido do humano: "Agora coloque o posfacio de viagem na prateleira principal, fechando a adaptação. Está aprovado." Texto, arte e vozes do posfácio entraram como estavam.
+- **Contagem**: a obra tem **3 partes e um posfácio**. O topo do livro diz "Posfácio" (campo novo `posfacio: true`, `docs/arquitetura/MOTOR.md` §2.5), e as Partes 1 a 3 continuam "de 3".
+- **Onde entrou**: quarta capa na coleção, com o botão de baixar; botão "Ler o posfácio" no fim da Parte 3; aba Acervo, selo da estante e "Continuar lendo" nos quatro idiomas; prévia do link feita da capa; `sitemap.xml`. O arquivo segue `parte-4.html`.
+- **Consertado junto**: o "Continuar lendo" da estante chamava *Viagem* de *Dom Quixote*.
+- **Não conferido**: tablet de verdade. Gasto: zero.
+
 ## 2026-12-28 — Página para adultos (Sobre): as quatro abas refeitas
 - Pedido do humano: analisar, melhorar e atualizar todas as abas, com as lacunas de texto, a aparência e o uso.
 - **Texto**: tudo reescrito mais curto e sem jargão, em português, inglês, francês e espanhol. Corrigido o que venceu: a Parte 2 de *Robin Hood* não aparecia, *Dom Quixote* 5 a 8 e *Robin Hood* 4 a 6 constavam "só em português", e a receita citava modelos, sons e tamanhos de parte antigos. Entraram laboratórios, Mini Enciclopédia, canções, Modo Desafio, download, instalação no iPad e a próxima adaptação.

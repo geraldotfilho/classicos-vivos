@@ -503,7 +503,7 @@
         const lenteTxt = ctx.lente === 'imag' ? `✨ ${txt('lenteImag')}` : `👓 ${txt('lenteReal')}`;
         const pagTxt = txt('paginaLabel', ctx.pagina + 1, ctx.paginaTotal);
         document.getElementById('colab-contexto').textContent =
-            `${ctx.obra} · Parte ${ctx.parte} · ${pagTxt}${ctx.tituloPagina ? ' · ' + ctx.tituloPagina : ''} · ${lenteTxt}`;
+            `${ctx.obra} · ${ctx.posfacio ? 'Posfácio' : `Parte ${ctx.parte}`} · ${pagTxt}${ctx.tituloPagina ? ' · ' + ctx.tituloPagina : ''} · ${lenteTxt}`;
         document.getElementById('colab-texto').placeholder = txt('placeholderTexto');
         document.getElementById('colab-dica-ditado').textContent = txt('dicaDitado');
         document.getElementById('colab-enviar-label').textContent = ehAutor ? txt('enviarRevisao') : txt('enviarSugestao');

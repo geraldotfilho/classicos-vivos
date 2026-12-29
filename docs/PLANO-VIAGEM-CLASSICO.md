@@ -2,7 +2,7 @@
 
 **Fase 0 da receita geral: o Mapa da Obra.** O enredo abaixo foi escrito em 2026-12-24 por uma equipe de três agentes (especialista em Verne; diversidade, compliance e proteção da infância; beleza literária), em três rodadas de proposta, crítica cruzada e assinatura, e lido no fim por um quarto agente que não viu a discussão. Substitui o mapa anterior.
 
-> **Situação: 🟢 enredo e escaleta da Parte 1 aprovados pelo humano (2026-12-25); Parte 1 em rascunho completo, à espera da leitura dele** ([caderno](cadernos/viagem-classico-parte-1.md) §6). Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
+> **Situação: ✅ obra publicada, com 3 partes e um posfácio (2026-12-28); vale como mapa para revisões.** Como a ciência, a época e os laboratórios funcionam: [receita da obra](receitas/VIAGEM-CLASSICO.md). O romance capítulo a capítulo: [`pesquisa/VIAGEM-CLASSICO-ORIGINAL.md`](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md). Fatos e fontes: [`pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md`](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11.
 
 ## 1. O que o humano decidiu (2026-12-24)
 - **Primeiro o clássico**, adaptado como *Dom Quixote*. Só depois a transposição (a Antártida), com o título provisório ***Uma Nova Viagem ao Centro da Terra***. O material dela fica guardado e pausado: [plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md), [receita](receitas/VIAGEM-AO-CENTRO-DA-TERRA.md), [caderno](cadernos/viagem-parte-1.md).
@@ -157,5 +157,5 @@ O livro velho que o avô guarda na transposição passa a ser **este**, que a cr
 2. ✅ Texto e ilustrações da Parte 1 em rascunho (2026-12-25); espera a leitura do humano.
 3. ✅ Os três laboratórios da Parte 1, em teste (2026-12-25).
 4. ✅ Parte 2 em rascunho, com os laboratórios 4 a 6 (2026-12-26); espera a leitura do humano.
-5. ✅ Parte 3 em rascunho, com os laboratórios 7 a 9 (2026-12-27); espera a leitura do humano. As notas dele às três partes entram juntas, e só depois vêm a narração dos capítulos e a publicação.
-6. ✅ Posfácio (Parte 4) em rascunho (2026-12-28); espera a leitura do humano.
+5. ✅ Parte 3, com os laboratórios 7 a 9; as três partes publicadas com narração (2026-12-27).
+6. ✅ Posfácio aprovado e publicado (2026-12-28): a adaptação está fechada.

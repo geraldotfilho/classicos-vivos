@@ -17,22 +17,4 @@
    Regra do humano (2026-10-25): só entra aqui o que já é rascunho ou está
    na fila para virar rascunho em breve. Nada de "próximos clássicos" vagos.
    ===================================================================== */
-window.ACERVO_PRODUCAO = [
-    {
-        id: 'viagem-ao-centro-da-terra-4',
-        obra: 'Viagem ao Centro da Terra',
-        parte: 4,
-        titulo: 'Viagem ao Centro da Terra, posfácio: Quem inventou a gente?',
-        nota: 'Em produção: texto e ilustrações em rascunho. Júlio Verne, o mundo dele e a nossa adaptação.',
-        situacao: 'rascunho',
-        estante: null,
-        emoji: '✒️',
-        cor: 'from-amber-600 to-orange-900',
-        href: './viagem-ao-centro-da-terra/parte-4.html',
-        traducoes: {
-            en: { obra: 'Journey to the Center of the Earth', titulo: 'Journey to the Center of the Earth, afterword: Who made us up?', nota: 'In progress, in Portuguese. Jules Verne, his world and our adaptation.' },
-            fr: { obra: 'Voyage au centre de la Terre', titulo: 'Voyage au centre de la Terre, postface : Qui nous a inventés ?', nota: 'En préparation, en portugais. Jules Verne, son monde et notre adaptation.' },
-            es: { obra: 'Viaje al centro de la Tierra', titulo: 'Viaje al centro de la Tierra, epílogo: ¿Quién nos inventó?', nota: 'En preparación, en portugués. Julio Verne, su mundo y nuestra adaptación.' }
-        }
-    }
-];
+window.ACERVO_PRODUCAO = [];

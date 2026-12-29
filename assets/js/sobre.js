@@ -12,12 +12,12 @@
 
     const TEXTOS = {
         en: {
-            parte: (n, p) => `Part ${n} · ${p} pages`,
+            parte: (n, p) => `${n === 'posfacio' ? 'Afterword' : `Part ${n}`} · ${p} pages`,
             abasAria: 'Sections of this page',
             aba1: 'How it works', aba2: 'Our recipe', aba3: 'Collection', aba4: 'Who makes it',
 
             intro: 'An open library of digital books that brings children closer to the great classics of literature. The stories are illustrated, narrated and made to be touched, on a tablet, side by side with an adult.',
-            fato1a: '3 classics', fato1b: '17 parts to read',
+            fato1a: '3 classics', fato1b: '17 parts and an afterword',
             fato2a: 'Ages 5 to 8', fato2b: 'Journey: 6 to 10',
             fato3a: 'Free', fato3b: 'no adverts, no sign-up',
             fato4a: 'Offline', fato4b: 'once downloaded',
@@ -117,6 +117,7 @@
             v1t: 'The Paper That Fell from the Book', v1: 'A coded note, the mystery of whether the Earth’s core is hot or cold and the descent into the volcano.',
             v2t: 'Inside the Stone', v2: 'Glowing tunnels, fossils in the walls, Hans’s stream and a voice that travels through stone.',
             v3t: 'What Lay Down Below', v3: 'The underground sea, the giant mushrooms, the fireball storm and the mystery of the compass.',
+            v4t: 'Who Made Us Up?', v4: 'Who Jules Verne was, what the world was like in 1864, and the 1867 engravings next to ours.',
             seguirTitulo: 'What comes next',
             novaSelo: 'Next adaptation', novaNome: 'A New Journey to the Center of the Earth',
             novaDesc: 'Bound for Antarctica: a new story, inspired by Jules Verne, with other characters and the science of our time. Its place on the shelf is already saved. The story is still to be written.',
@@ -141,12 +142,12 @@
         },
 
         fr: {
-            parte: (n, p) => `Partie ${n} · ${p} pages`,
+            parte: (n, p) => `${n === 'posfacio' ? 'Postface' : `Partie ${n}`} · ${p} pages`,
             abasAria: 'Sections de cette page',
             aba1: 'Le principe', aba2: 'Notre recette', aba3: 'Catalogue', aba4: 'Qui le fait',
 
             intro: 'Une bibliothèque ouverte de livres numériques qui rapproche les enfants des grands classiques de la littérature. Les histoires sont illustrées, racontées et faites pour être touchées du doigt, sur tablette, à côté d’un adulte.',
-            fato1a: '3 œuvres', fato1b: '17 parties à lire',
+            fato1a: '3 œuvres', fato1b: '17 parties et une postface',
             fato2a: '5 à 8 ans', fato2b: 'Voyage : de 6 à 10',
             fato3a: 'Gratuit', fato3b: 'sans publicité ni inscription',
             fato4a: 'Hors ligne', fato4b: 'après téléchargement',
@@ -246,6 +247,7 @@
             v1t: 'Le papier tombé du livre', v1: 'Un billet codé, le mystère du centre de la Terre, chaud ou froid, et la descente dans le volcan.',
             v2t: 'À l’intérieur de la pierre', v2: 'Des tunnels qui brillent, des fossiles dans les parois, le ruisseau de Hans et la voix qui voyage dans la pierre.',
             v3t: 'Ce qu’il y avait là-dessous', v3: 'La mer souterraine, les champignons géants, la tempête à boule de feu et le mystère de la boussole.',
+            v4t: 'Qui nous a inventés ?', v4: 'Qui était Jules Verne, comment était le monde en 1864, et les gravures de 1867 à côté des nôtres.',
             seguirTitulo: 'À venir',
             novaSelo: 'Prochaine adaptation', novaNome: 'Un nouveau voyage au centre de la Terre',
             novaDesc: 'Cap sur l’Antarctique : une histoire nouvelle, inspirée de Jules Verne, avec d’autres personnages et la science de notre temps. Sa place sur l’étagère est déjà réservée. L’histoire reste à écrire.',
@@ -270,12 +272,12 @@
         },
 
         es: {
-            parte: (n, p) => `Parte ${n} · ${p} páginas`,
+            parte: (n, p) => `${n === 'posfacio' ? 'Epílogo' : `Parte ${n}`} · ${p} páginas`,
             abasAria: 'Secciones de esta página',
             aba1: 'Cómo funciona', aba2: 'Nuestra receta', aba3: 'Colección', aba4: 'Quién lo hace',
 
             intro: 'Una biblioteca abierta de libros digitales que acerca a los niños a los grandes clásicos de la literatura. Las historias están ilustradas, narradas y hechas para tocar con el dedo, en la tableta, al lado de un adulto.',
-            fato1a: '3 obras', fato1b: '17 partes para leer',
+            fato1a: '3 obras', fato1b: '17 partes y un epílogo',
             fato2a: '5 a 8 años', fato2b: 'Viaje: de 6 a 10',
             fato3a: 'Gratis', fato3b: 'sin anuncios ni registro',
             fato4a: 'Sin internet', fato4b: 'después de descargar',
@@ -375,6 +377,7 @@
             v1t: 'El papel que cayó del libro', v1: 'Una nota en código, la duda de si el centro de la Tierra es caliente o frío y el descenso al volcán.',
             v2t: 'Por dentro de la piedra', v2: 'Túneles que brillan, fósiles en las paredes, el arroyo de Hans y la voz que viaja por la piedra.',
             v3t: 'Lo que había allá abajo', v3: 'El mar subterráneo, los hongos gigantes, la tormenta con bola de fuego y el misterio de la brújula.',
+            v4t: '¿Quién nos inventó?', v4: 'Quién fue Julio Verne, cómo era el mundo en 1864 y los grabados de 1867 junto a los nuestros.',
             seguirTitulo: 'Lo que viene',
             novaSelo: 'Próxima adaptación', novaNome: 'Un nuevo viaje al centro de la Tierra',
             novaDesc: 'Rumbo a la Antártida: una historia nueva, inspirada en Julio Verne, con otros personajes y la ciencia de nuestro tiempo. Su lugar en la estantería ya está guardado. La historia todavía se va a escribir.',
