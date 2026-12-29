@@ -9,6 +9,7 @@ Arquivo: `viagem-ao-centro-da-terra/parte-4.html` (publicado em 2026-12-28) · T
 | 5 Leitura do humano | ✅ "Está aprovado." | 2026-12-28 | — |
 | 6 Narração | ✅ gravada (§7) | 2026-12-28 | US$ 0,235 |
 | 7 Publicação | ✅ na estante principal, fechando a adaptação | 2026-12-28 | US$ 0,00 |
+| Revisões do autor | ✅ Issues #139, #140 e #141 (§10) | 2026-12-28 | US$ 0,028 |
 
 **Pedido do humano (2026-12-28)**: uma Parte 4, um posfácio, no mesmo estilo literário, que fale de forma lúdica de Júlio Verne, da obra, da ciência e do mundo da época, do que ela representou, da nossa adaptação, e convide a ler o original mais tarde; ilustrado, em rascunho. "Me surpreenda." Se ficar bom, *Dom Quixote* e *Robin Hood* ganham um parecido.
 
@@ -26,9 +27,9 @@ Domingo de noite. Meu tio lê "um livro novo", as folhas viram cada vez mais dep
 | 3 | Terça | A fuga do menino Júlio: verdade ou lenda? Grauben pergunta quem viu | infância, Paris, a ideia de trocar a mágica pela ciência | "ele precisava saber de tudo" |
 | 4 | Quarta | Ele nunca foi à Islândia! Vinte mil papeizinhos e um amigo que desceu no Stromboli | como se pesquisa; o que é gravura | quente ou frio, alguém sabia? |
 | 5 | Quinta | Os cientistas também discutiam. Mary Anning. O polegar no nariz do iguanodonte | a ciência da época e o valor do erro | "É o senhor." "Eu sei." |
-| 6 | Sexta | Um menino numa fazenda de café lê Verne e levanta o dedo: homem voa | o que a obra representou | os três olham para quem lê |
+| 6 | Sexta | Um menino numa fazenda de café lê Verne e levanta o dedo: homem voa | o que a obra representou | "Criança inventa?" Três dedos levantados, e o de quem lê |
 | 7 | 🎞️ | A cortina do tempo: a gravura de 1867 e a nossa cena, no mesmo quadro | comparar; duas versões, nenhuma errada | — |
-| 8 | Sábado | Três batidas na porta: "Visita." O que mudou na adaptação. Quem inventou a gente | o que é adaptar | "você", em letra pequenininha |
+| 8 | Sábado | Três batidas na porta: "Visita." O que mudou na adaptação. Quem inventou a gente | o que é adaptar | "você", em letra pequenininha, depois de três cachorros diferentes |
 | 9 | Sábado, de noite | O livro grande espera, com perguntas que só ele responde. A criança faz a sua página dobrada | convite ao original | "Axel, você sabe nadar?" |
 
 ## 2. Fios colhidos
@@ -53,7 +54,7 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 | Datas dos degraus: celular de tocar (2007), internet nas casas (anos 1990), Lua (1969), televisão no Brasil (1950), avião (1906), lâmpada (1879), cabo do Atlântico (1866), abolição no Brasil (1888) | conhecimento geral |
 | "Homem voa?" na carta de um amigo, depois da volta na torre | Santos-Dumont, *Os Meus Balões*, cap. 1 |
 | Cabo do Atlântico: o de 1858 parou de funcionar em semanas, o de 1865 arrebentou, o de 1866 funcionou | conhecimento geral |
-| Dezenove crianças no jantar da Islândia | Verne, cap. XIII ("mère de dix-neuf enfants") |
+| Casas da Islândia com capim no telhado, cortado para os bichos não subirem para pastar | Verne, cap. IX ("on la fauche soigneusement […] sans quoi les animaux domestiques viendraient paître sur ces demeures verdoyantes"), [Wikisource](https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_9) |
 
 **Fontes fracas**, para o humano saber: a descida de Deville no Stromboli (por isso o texto diz "dizem") e a frase "nunca foi à Islândia" (deduzida da lista de viagens). Verne levantava às cinco e trabalhava na Bolsa: biografias em geral, sem conferência em fonte primária.
 
@@ -98,8 +99,9 @@ Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
 - **3**: as colunas VERDADE e LENDA, com a fuga em cima do risco.
 - **4**: chovem papeizinhos até vinte mil; e os riscos da gravura, de pertinho, que viram cogumelos.
 - **5**: o polegar que sai do nariz do iguanodonte e vai para a mão; e os três com o polegar no nariz, para a criança imitar.
-- **6**: o jogo do "Homem voa?"; as bolhas com ideias que se juntam até o PUF.
+- **6**: o jogo do "Homem voa?"; as bolhas com ideias que se juntam até o PUF; no caderno, "Criança inventa?", três dedos levantados e um lugar vazio, o de quem lê.
 - **7**: a **cortina do tempo**: arrastar o dedo (ou a régua de baixo) entre a gravura de 1867 e a nossa cena, em cinco pares. Arrastar a cortina não vira a página.
+- **8**: a conta de Axel com um lugar em branco; os três cachorros (o de Axel, o do tio e o de Hans) chegam quando a voz fala de cada um, e sobra um quadro para o da criança; depois, a conta com "você".
 - **9**: a dobra que a criança faz em casa, com o palpite sobre o vulto.
 
 ## 6. O que foi decidido sem o humano 🛑
@@ -107,7 +109,7 @@ Tudo nasce da história e volta com o 🔄. Nada de pontos nem de acerto.
 2. **Datas e o nome do tio**: a obra evitava os dois. No posfácio, os anos 1828, 1864, 1867 e 1901 aparecem, e o tio descobre que se chama professor Lidenbrock.
 3. **A noiva**: no original, Grauben é noiva de Axel. Virou piada ("Eca").
 4. **"Você" na conta** de quem inventou a gente: é a tese do posfácio.
-5. **O que não contamos do original** fica anunciado (o sonho, o jantar, o fim da discussão, o vulto), sem revelar.
+5. **O que não contamos do original** fica anunciado (o sonho, o telhado de capim, o fim da discussão, o vulto), sem revelar.
 6. **O computador**: o texto diz que a massinha "foi feita no computador".
 7. **O nome**: o humano pediu para publicar "fechando a adaptação", sem dizer como contar. Ficou **3 partes e um posfácio**: o topo do livro diz "Posfácio" (`posfacio: true`), e as Partes 1 a 3 continuam "de 3". O arquivo é `parte-4.html`.
 
@@ -125,3 +127,16 @@ Ela ri quando o tio não se reconhece? Entende que os degraus são anos? Põe o 
 - **Fala curta gravada sozinha**: com `--vozes-separadas`, um pedido de uma ou duas palavras que termina em vírgula ("Achei,") faz a voz inventar o resto ("Achei adorável"). No `roteiro.json` a pontuação pode mudar sem mudar as palavras: feche com ponto ou exclamação. E fragmento de narrador muito curto ("disse ela.", "Olhei.") fica melhor com mais duas ou três palavras no texto.
 - O Wikimedia Commons recusa pedidos seguidos (erro 429): uma imagem por vez, com pausa, e respeitando o `retry-after`.
 
+## 10. Revisões do autor (2026-12-28)
+O humano leu o posfácio publicado e abriu três Issues. As duas primeiras elogiam a ideia e pedem o mesmo: explicar melhor o fim da página.
+
+| Issue | Página | O que ele disse, em resumo | O que mudou |
+| :--- | :--- | :--- | :--- |
+| #140 | 7 (`?page=6`) | o último parágrafo aponta para o leitor depressa demais, e o sentido da provocação se perde | o último parágrafo virou três: as bolhas de Júlio e de Alberto se juntam; "Livro não aperta parafuso", quem fez foi o menino, e o livro deixou uma pergunta; por que Axel olha para você; e o jogo volta com "Criança inventa?" |
+| #139 | 9 (`?page=8`) | a criança precisa entender que quem lê também cria, porque cada um imagina de um jeito | a brincadeira do cachorro: Grauben diz uma frase só, e saem três cachorros. Depois, o cachorro, o bolo e o susto de quem está lendo; só então Axel escreve "você" na conta |
+| #141 | 10 (`?page=9`) | o jantar na Islândia está na nossa adaptação | verdade: Parte 1, capítulo 9. No lugar, as casas com capim no telhado (§3), que não estão em nenhuma das três partes |
+
+- **Desenhos**: três momentos novos, a caneta, no caderno de Axel, como o mapa de Nantes e a conta. Nenhuma gravura de massinha nova: a chave de imagens não chegou à sessão, e os desenhos resolveram.
+- **Voz**: só as 65 frases novas ou mudadas, uma fala por pedido, emendadas nas páginas 6, 8 e 9. Sem o Whisper, a conferência foi por alinhamento de fonemas (`pocketsphinx`, com pronúncia aproximada do português): mediana de 0,04 s de diferença nas páginas antigas, e todas as palavras de peso ouvidas nas novas. Uma etiqueta curta ("disse Grauben.") veio com um som a mais e ganhou companhia no texto; duas falas em que o "não" quase sumia foram regravadas.
+- **Pontos de escuta**: a passagem da voz antiga para a nova no meio da página 7 e da página 9, "Dormindo" (Hans) e "Criança inventa?" (o tio).
+- **Lição**: provocação ao leitor precisa de preparação, como a piada (receita §6). E, antes de dizer "isto não está na nossa história", procure nas partes publicadas.

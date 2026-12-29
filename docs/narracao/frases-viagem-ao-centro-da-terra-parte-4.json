@@ -2911,81 +2911,265 @@
       "id": "p6-s47",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "Alguém lê aqui, alguém lê ali, e parece que não aconteceu nada.",
-      "fala": "Alguém lê aqui, alguém lê ali, e parece que não aconteceu nada.",
-      "hash": "96089f44d6"
+      "texto": "A primeira bolha foi de Júlio: ele imaginou viagens que ninguém tinha feito e pôs no papel.",
+      "fala": "A primeira bolha foi de Júlio: ele imaginou viagens que ninguém tinha feito e pôs no papel.",
+      "hash": "d8acd6ad81"
     },
     {
       "id": "p6-s48",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "— Por isso ninguém vê o livro empurrando — falei.",
-      "fala": "Por isso ninguém vê o livro empurrando, falei.",
-      "hash": "bb5b3e4634"
+      "texto": "O livro foi parar na fazenda, e lá encontrou outra bolha, a do Alberto, que era a vontade de voar.",
+      "fala": "O livro foi parar na fazenda, e lá encontrou outra bolha, a do Alberto, que era a vontade de voar.",
+      "hash": "376d7996bd"
     },
     {
       "id": "p6-s49",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "— Demora.",
-      "fala": "Demora.",
-      "hash": "374e11fa62"
+      "texto": "As duas se juntaram.",
+      "fala": "As duas se juntaram.",
+      "hash": "da429274f6"
     },
     {
       "id": "p6-s50",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "— E quem é o próximo? — perguntou meu tio.",
-      "fala": "E quem é o próximo? perguntou meu tio.",
-      "hash": "20723d25ef"
+      "texto": "Ninguém viu nada, ninguém ouviu nada.",
+      "fala": "Ninguém viu nada, ninguém ouviu nada.",
+      "hash": "1a95b587c1"
     },
     {
       "id": "p6-s51",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "Grauben não respondeu.",
-      "fala": "Grauben não respondeu.",
-      "hash": "d22923b1bd"
+      "texto": "Passaram muitos anos, e um dia, PUF!",
+      "fala": "Passaram muitos anos, e um dia, PUF!",
+      "hash": "558c10b259"
     },
     {
       "id": "p6-s52",
       "pagina": 6,
       "paragrafo": 5,
-      "texto": "Foi virando a cabeça, devagarinho, e parou de frente para você.",
-      "fala": "Foi virando a cabeça, devagarinho, e parou de frente para você.",
-      "hash": "b9e432da59"
+      "texto": "Homem voa!",
+      "fala": "Homem voa!",
+      "hash": "35696679d7"
     },
     {
       "id": "p6-s53",
       "pagina": 6,
-      "paragrafo": 5,
+      "paragrafo": 6,
+      "texto": "— Então foi o livro que fez o balão? — perguntou meu tio.",
+      "fala": "Então foi o livro que fez o balão? perguntou meu tio.",
+      "hash": "5d207997be"
+    },
+    {
+      "id": "p6-s54",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Não, tio.",
+      "fala": "Não, tio.",
+      "hash": "f557a95003"
+    },
+    {
+      "id": "p6-s55",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "Livro não aperta parafuso — falei.",
+      "fala": "Livro não aperta parafuso, falei.",
+      "hash": "29226f23e2"
+    },
+    {
+      "id": "p6-s56",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Quem fez foi o Alberto.",
+      "fala": "Quem fez foi o Alberto.",
+      "hash": "c6801070a4"
+    },
+    {
+      "id": "p6-s57",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "O livro só empurrou.",
+      "fala": "O livro só empurrou.",
+      "hash": "7d1f41c220"
+    },
+    {
+      "id": "p6-s58",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Grauben explicou melhor.",
+      "fala": "Grauben explicou melhor.",
+      "hash": "89b6d9fd4a"
+    },
+    {
+      "id": "p6-s59",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Enquanto lia, ele via na cabeça uma coisa que ainda não existia.",
+      "fala": "Enquanto lia, ele via na cabeça uma coisa que ainda não existia.",
+      "hash": "f34632083c"
+    },
+    {
+      "id": "p6-s60",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "Aí pensou: “E se existisse?”",
+      "fala": "Aí pensou: E se existisse?",
+      "hash": "87b38a7b7f"
+    },
+    {
+      "id": "p6-s61",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "O livro acabou, e a pergunta continuou com ele.",
+      "fala": "O livro acabou, e a pergunta continuou com ele.",
+      "hash": "9fded8134b"
+    },
+    {
+      "id": "p6-s62",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Meu tio coçou o bigode.",
+      "fala": "Meu tio coçou o bigode.",
+      "hash": "af4429be84"
+    },
+    {
+      "id": "p6-s63",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— E quem lê hoje também pode ter uma pergunta dessas?",
+      "fala": "E quem lê hoje também pode ter uma pergunta dessas?",
+      "hash": "86606d64c7"
+    },
+    {
+      "id": "p6-s64",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Pode — disse Grauben, sem pensar duas vezes.",
+      "fala": "Pode, disse Grauben, sem pensar duas vezes.",
+      "hash": "aadd1fe25f"
+    },
+    {
+      "id": "p6-s65",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— E quem é que está lendo agora?",
+      "fala": "E quem é que está lendo agora?",
+      "hash": "20af98976f"
+    },
+    {
+      "id": "p6-s66",
+      "pagina": 6,
+      "paragrafo": 6,
+      "texto": "— Ela foi virando a cabeça, devagarinho, e parou de frente para você.",
+      "fala": "Ela foi virando a cabeça, devagarinho, e parou de frente para você.",
+      "hash": "46fc2dcbdf"
+    },
+    {
+      "id": "p6-s67",
+      "pagina": 6,
+      "paragrafo": 6,
       "texto": "Eu olhei também.",
       "fala": "Eu olhei também.",
       "hash": "f9c00e4195"
     },
     {
-      "id": "p6-s54",
+      "id": "p6-s68",
       "pagina": 6,
-      "paragrafo": 5,
+      "paragrafo": 6,
       "texto": "Meu tio também.",
       "fala": "Meu tio também.",
       "hash": "bf66b6f851"
     },
     {
-      "id": "p6-s55",
+      "id": "p6-s69",
       "pagina": 6,
-      "paragrafo": 5,
-      "texto": "Não precisa responder agora.",
-      "fala": "Não precisa responder agora.",
-      "hash": "cf603ad897"
+      "paragrafo": 7,
+      "texto": "É com você, sim.",
+      "fala": "É com você, sim.",
+      "hash": "08c5f049c4"
     },
     {
-      "id": "p6-s56",
+      "id": "p6-s70",
       "pagina": 6,
-      "paragrafo": 5,
-      "texto": "É só levantar o dedo.",
-      "fala": "É só levantar o dedo.",
-      "hash": "22eef4503f"
+      "paragrafo": 7,
+      "texto": "Não se assuste, que eu explico.",
+      "fala": "Não se assuste, que eu explico.",
+      "hash": "bd50728095"
+    },
+    {
+      "id": "p6-s71",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Quando o Alberto leu aqueles livros, era só um menino numa fazenda, e ninguém sabia o que ia sair dali.",
+      "fala": "Quando o Alberto leu aqueles livros, era só um menino numa fazenda, e ninguém sabia o que ia sair dali.",
+      "hash": "84af3d3647"
+    },
+    {
+      "id": "p6-s72",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Nem ele.",
+      "fala": "Nem ele.",
+      "hash": "3b471fd78e"
+    },
+    {
+      "id": "p6-s73",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Agora quem está com a história na mão é você.",
+      "fala": "Agora quem está com a história na mão é você.",
+      "hash": "7f7b79880d"
+    },
+    {
+      "id": "p6-s74",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Pode ser que uma bolha já esteja subindo aí dentro: uma máquina, uma música, um remédio, um bolo que ninguém inventou ainda.",
+      "fala": "Pode ser que uma bolha já esteja subindo aí dentro: uma máquina, uma música, um remédio, um bolo que ninguém inventou ainda.",
+      "hash": "f1ccecb597"
+    },
+    {
+      "id": "p6-s75",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Se alguém rir, não faz mal.",
+      "fala": "Se alguém rir, não faz mal.",
+      "hash": "a79681c356"
+    },
+    {
+      "id": "p6-s76",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Riram do Alberto também.",
+      "fala": "Riram do Alberto também.",
+      "hash": "691d9eaf4c"
+    },
+    {
+      "id": "p6-s77",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "Meu tio encheu o peito e gritou, igual às crianças do jogo: — Criança inventa?",
+      "fala": "Meu tio encheu o peito e gritou, igual às crianças do jogo: Criança inventa?",
+      "hash": "583269f4f5"
+    },
+    {
+      "id": "p6-s78",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "— Nós três levantamos o dedo.",
+      "fala": "Nós três levantamos o dedo.",
+      "hash": "cc2adce5a9"
+    },
+    {
+      "id": "p6-s79",
+      "pagina": 6,
+      "paragrafo": 7,
+      "texto": "E você?",
+      "fala": "E você?",
+      "hash": "d4ad4cd2cd"
     },
     {
       "id": "p7-s0",
@@ -3576,42 +3760,250 @@
     {
       "id": "p8-s61",
       "pagina": 8,
-      "paragrafo": 5,
-      "texto": "Era verdade!",
-      "fala": "Era verdade!",
-      "hash": "26da826a89"
+      "paragrafo": 6,
+      "texto": "— Falta quem? — perguntei.",
+      "fala": "Falta quem? perguntei.",
+      "hash": "d1043a1bbe"
     },
     {
       "id": "p8-s62",
       "pagina": 8,
-      "paragrafo": 5,
-      "texto": "Quem foi que imaginou o frio do túnel?",
-      "fala": "Quem foi que imaginou o frio do túnel?",
-      "hash": "162b120055"
+      "paragrafo": 6,
+      "texto": "Hans não disse.",
+      "fala": "Hans não disse.",
+      "hash": "3139c093e8"
     },
     {
       "id": "p8-s63",
       "pagina": 8,
-      "paragrafo": 5,
-      "texto": "E o cheiro do bolo?",
-      "fala": "E o cheiro do bolo?",
-      "hash": "8bfb935fd5"
+      "paragrafo": 6,
+      "texto": "Grauben olhou para ele, olhou para a conta e bateu a mão na testa.",
+      "fala": "Grauben olhou para ele, olhou para a conta e bateu a mão na testa.",
+      "hash": "6ce7b9a74b"
     },
     {
       "id": "p8-s64",
       "pagina": 8,
-      "paragrafo": 5,
-      "texto": "E o tamanho do susto que eu levei com aqueles dentes?",
-      "fala": "E o tamanho do susto que eu levei com aqueles dentes?",
-      "hash": "6feb13c76b"
+      "paragrafo": 6,
+      "texto": "— Já sei!",
+      "fala": "Já sei!",
+      "hash": "68156c8aec"
     },
     {
       "id": "p8-s65",
       "pagina": 8,
-      "paragrafo": 5,
-      "texto": "Então escrevi mais um nome, em letra pequenininha, porque era segredo: “você”.",
-      "fala": "Então escrevi mais um nome, em letra pequenininha, porque era segredo: você.",
-      "hash": "b995e786d2"
+      "paragrafo": 6,
+      "texto": "Fechem os olhos, que eu vou contar uma história bem curtinha.",
+      "fala": "Fechem os olhos, que eu vou contar uma história bem curtinha.",
+      "hash": "1615f155de"
+    },
+    {
+      "id": "p8-s66",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "“Na porta da casa havia um cachorro.”",
+      "fala": "Na porta da casa havia um cachorro.",
+      "hash": "acd90f01f8"
+    },
+    {
+      "id": "p8-s67",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "Pronto, acabou.",
+      "fala": "Pronto, acabou.",
+      "hash": "5e09602d2a"
+    },
+    {
+      "id": "p8-s68",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "Como era o cachorro?",
+      "fala": "Como era o cachorro?",
+      "hash": "ce266832d7"
+    },
+    {
+      "id": "p8-s69",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— Marrom, com uma orelha caída — falei.",
+      "fala": "Marrom, com uma orelha caída, falei.",
+      "hash": "1b748a54a8"
+    },
+    {
+      "id": "p8-s70",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— Marrom? — espantou-se meu tio.",
+      "fala": "Marrom? espantou-se meu tio.",
+      "hash": "e45dba7193"
+    },
+    {
+      "id": "p8-s71",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— O meu é do tamanho de um cavalo!",
+      "fala": "O meu é do tamanho de um cavalo!",
+      "hash": "cf60c04182"
+    },
+    {
+      "id": "p8-s72",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— Dormindo — disse Hans.",
+      "fala": "Dormindo, disse Hans.",
+      "hash": "92a94dfef4"
+    },
+    {
+      "id": "p8-s73",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— Viram só? — perguntou Grauben, muito contente.",
+      "fala": "Viram só? perguntou Grauben, muito contente.",
+      "hash": "ac56f88b9d"
+    },
+    {
+      "id": "p8-s74",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "— Eu não falei da cor, nem do tamanho, nem se ele dormia.",
+      "fala": "Eu não falei da cor, nem do tamanho, nem se ele dormia.",
+      "hash": "5efda26989"
+    },
+    {
+      "id": "p8-s75",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "Eu só disse “cachorro”.",
+      "fala": "Eu só disse cachorro.",
+      "hash": "59196866c0"
+    },
+    {
+      "id": "p8-s76",
+      "pagina": 8,
+      "paragrafo": 6,
+      "texto": "O resto foi cada um de vocês que inventou.",
+      "fala": "O resto foi cada um de vocês que inventou.",
+      "hash": "de57a65f69"
+    },
+    {
+      "id": "p8-s77",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "E o seu cachorro, de que cor é?",
+      "fala": "E o seu cachorro, de que cor é?",
+      "hash": "d2940aceb6"
+    },
+    {
+      "id": "p8-s78",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Aposto que não é igual a nenhum dos nossos.",
+      "fala": "Aposto que não é igual a nenhum dos nossos.",
+      "hash": "d82d475653"
+    },
+    {
+      "id": "p8-s79",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Com um livro inteiro acontece a mesma coisa, da primeira folha até a última.",
+      "fala": "Com um livro inteiro acontece a mesma coisa, da primeira folha até a última.",
+      "hash": "2eb85fbf22"
+    },
+    {
+      "id": "p8-s80",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Quem escreve põe as palavras, mas não cabe tudo dentro delas.",
+      "fala": "Quem escreve põe as palavras, mas não cabe tudo dentro delas.",
+      "hash": "886da26b55"
+    },
+    {
+      "id": "p8-s81",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Eu contei que Hans comeu bolo e esqueci de dizer o sabor.",
+      "fala": "Eu contei que Hans comeu bolo e esqueci de dizer o sabor.",
+      "hash": "29ba862482"
+    },
+    {
+      "id": "p8-s82",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "O seu era de quê?",
+      "fala": "O seu era de quê?",
+      "hash": "942b9c6d5e"
+    },
+    {
+      "id": "p8-s83",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Contei que levei um susto com aqueles dentes, e quem fez o tamanho do susto foi você.",
+      "fala": "Contei que levei um susto com aqueles dentes, e quem fez o tamanho do susto foi você.",
+      "hash": "8941b8db69"
+    },
+    {
+      "id": "p8-s84",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Cada pessoa que lê imagina de um jeito, e nenhum jeito está errado.",
+      "fala": "Cada pessoa que lê imagina de um jeito, e nenhum jeito está errado.",
+      "hash": "def7471d56"
+    },
+    {
+      "id": "p8-s85",
+      "pagina": 8,
+      "paragrafo": 7,
+      "texto": "Duas crianças leem a mesma página, e saem duas viagens diferentes!",
+      "fala": "Duas crianças leem a mesma página, e saem duas viagens diferentes!",
+      "hash": "0dc7b3dc9f"
+    },
+    {
+      "id": "p8-s86",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Então faltava mesmo gente na conta.",
+      "fala": "Então faltava mesmo gente na conta.",
+      "hash": "fc3d20815b"
+    },
+    {
+      "id": "p8-s87",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Com o livro fechado, a gente fica parado lá dentro, no escuro, esperando.",
+      "fala": "Com o livro fechado, a gente fica parado lá dentro, no escuro, esperando.",
+      "hash": "a47def7e7c"
+    },
+    {
+      "id": "p8-s88",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Quando alguém abre e começa a ler, eu ando, meu tio grita, e o bolo ganha sabor.",
+      "fala": "Quando alguém abre e começa a ler, eu ando, meu tio grita, e o bolo ganha sabor.",
+      "hash": "f88ac6fb51"
+    },
+    {
+      "id": "p8-s89",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Quem lê também cria a história!",
+      "fala": "Quem lê também cria a história!",
+      "hash": "9bea58f879"
+    },
+    {
+      "id": "p8-s90",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Hans já sabia.",
+      "fala": "Hans já sabia.",
+      "hash": "0dbd041c13"
+    },
+    {
+      "id": "p8-s91",
+      "pagina": 8,
+      "paragrafo": 8,
+      "texto": "Peguei o lápis outra vez e escrevi mais um nome, em letra pequenininha, porque era segredo: “você”.",
+      "fala": "Peguei o lápis outra vez e escrevi mais um nome, em letra pequenininha, porque era segredo: você.",
+      "hash": "ff45653e63"
     },
     {
       "id": "p9-s0",
@@ -3778,9 +4170,9 @@
       "id": "p9-s20",
       "pagina": 9,
       "paragrafo": 2,
-      "texto": "Há um jantar na ISLÂNDIA, numa casa com dezenove crianças, e elas não cabiam na mesa.",
-      "fala": "Há um jantar na islândia, numa casa com dezenove crianças, e elas não cabiam na mesa.",
-      "hash": "82de761d03"
+      "texto": "Na ISLÂNDIA, há casas com capim no telhado, e é preciso cortar sempre, senão os bichos sobem para almoçar lá em cima.",
+      "fala": "Na islândia, há casas com capim no telhado, e é preciso cortar sempre, senão os bichos sobem para almoçar lá em cima.",
+      "hash": "fb7fdb3207"
     },
     {
       "id": "p9-s21",

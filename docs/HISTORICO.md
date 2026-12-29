@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-28 — Viagem ao Centro da Terra, posfácio: as três Issues do autor (#139, #140 e #141)
+- Pedido do humano: "Eu abri algumas issues no posfacio. Resolva elas, pode usar api para novas gravuras, se for necessário, e narração. E entregue na biblioteca."
+- **Página 7** (#140): o convite a quem lê foi reescrito em três parágrafos, com o porquê, e termina no jogo: "Criança inventa?". **Página 9** (#139): três cachorros imaginados a partir da mesma frase mostram que quem lê também cria a história. **Página 10** (#141): saiu o jantar na Islândia, que já está na Parte 1 (capítulo 9), e entraram as casas com capim no telhado, de Verne.
+- Três desenhos novos no caderno de Axel, em SVG. Só as frases mudadas foram regravadas e emendadas. Detalhes e pontos de escuta: [caderno](cadernos/viagem-classico-parte-4.md) §10.
+- **Não conferido**: tablet de verdade, a voz por ouvido humano e a leitura com a internet desligada. Gasto: US$ 0,028 (voz).
+
 ## 2026-12-28 — Viagem ao Centro da Terra: o posfácio na estante principal, e a adaptação fechada
 - Pedido do humano: "Agora coloque o posfacio de viagem na prateleira principal, fechando a adaptação. Está aprovado." Texto, arte e vozes do posfácio entraram como estavam.
 - **Contagem**: a obra tem **3 partes e um posfácio**. O topo do livro diz "Posfácio" (campo novo `posfacio: true`, `docs/arquitetura/MOTOR.md` §2.5), e as Partes 1 a 3 continuam "de 3".
