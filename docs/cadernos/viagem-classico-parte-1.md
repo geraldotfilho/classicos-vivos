@@ -661,3 +661,23 @@ Traduzida pela equipe de [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md), com o [g
 | 4 | 8 | diz que foi o tio quem perguntou a Hans quando se veriam; na Parte 3 é Axel. O romance tem duas bússolas | "eu perguntei"; ajustar |
 | 4 | 9 | "Eu saí correndo" do vulto; na Parte 3 eles saem devagar, de mãos dadas | "Eu fui embora sem ver direito" |
 | Enciclopédia | | baleia (a maior é a azul), islândia (céu claro a noite toda), Inge Lehmann (sólido, confirmado depois), gravura (cava-se o que fica branco), cogumelo (Prototaxites é discutido) | ver o cabeçalho de `traducoes/enciclopedia.fr.js` |
+
+## 13. Inglês (2026-12-30) e o que ele achou de novo no português
+Traduzida, com o texto só; voz do aparelho. [Glossário](../traducao/GLOSSARIO-VIAGEM-EN.md); páginas, notas e decisões em `docs/traducao/viagem-ao-centro-da-terra-en/parte-N/`. O bilhete diz FOLLOW THE SHADOW TO THE CENTRE OF THE EARTH. I DARED. NOW YOU.; ARRETADO virou WONDER, e o que Axel lê contra a luz é SHADOW. Os deslizes do §12 foram resolvidos do mesmo jeito que no francês.
+
+**Também para o humano decidir no português** (nada foi mudado; o inglês já resolve, menos onde está dito):
+
+| Parte | Pág. | O que é | Proposta |
+| :--- | :--- | :--- | :--- |
+| 1 | 14 | além do §12: com a lanterna muito baixa, a sombra do lápis sai da mesa | começar a mais ou menos uma régua de altura |
+| 2 | 0 e 5 | descrições para leitor de tela: o tio aponta para o lado, não "para a frente"; Axel está a poucos passos, não "sentado longe" | ajustar a descrição (não pede voz) |
+| 2 | 4 | farinha por cima do feijão escorre e borra as camadas | farinha primeiro, embaixo |
+| 3 | 5 | o texto guarda o dedo do tio no bolso; a gravura e a descrição o põem na boca | escolher um dos dois (o inglês segue o português) |
+| 3 | 6 | a bússola vai amarrada numa caixa de ferro, que já a desviaria | amarrar no caixote de madeira (o inglês segue o português) |
+| 3 | 12 e 13 | "embaixo da Islândia": na Parte 2 eles já tinham saído de baixo dela | "para os lados da Islândia" |
+| 3 | 13 | o sol bate na mesa por uma janela que dá para o norte | "a luz da janela" |
+| 4 | 3 | de 1864 a 1828 são três degraus e meio, não três | "três degraus e meio" |
+| 4 | 5 | não diz de que livro o tio lê a frase da ciência | "folheou o livro de Júlio" |
+| 4 | 8 | a voz "anda pela pedra"; na Parte 2 ela vem pelo túnel | "a voz na parede" |
+| 4 | 9 | o vulto "no meio da névoa"; na Parte 3 não há névoa | "no meio dos troncos" |
+| Enciclopédia | | carvão (a folha antiga aparece na rocha da mina), vulcão (a neve no topo não é por dormir muito), mastodonte (há mais de dez mil anos) | ver o cabeçalho de `traducoes/enciclopedia.en.js` |

@@ -6,6 +6,15 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Viagem ao Centro da Terra em inglês: 3 partes, posfácio e Mini Enciclopédia
+- Pedido do humano (2026-12-29), o último dos três da fila: "trabalhe na tradução apenas dos textos. (...) viagem ao centro da terra em inglês."
+- **Textos**: 56 páginas, legendas, botões, palavras dos desenhos e os 41 verbetes, em inglês britânico, com [glossário](traducao/GLOSSARIO-VIAGEM-EN.md) próprio. Equipe do [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md): tradutor, professor e conferidor de ciência, ouvido nativo, revisor literário e revisor final (frase a frase com o português); depois, as quatro partes em sequência por um leitor só do inglês e por outro atrás de contradição.
+- **O bilhete em código** é inglês de verdade, também no desenho: FOLLOW THE SHADOW TO THE CENTRE OF THE EARTH. I DARED. NOW YOU. O tio acha WONDER por engano, e Axel lê SHADOW contra a luz. `tools/bilhete-viagem.mjs --conferir en` prova que as letras do papel dão a frase (serve para qualquer idioma).
+- **Site**: o título passa a *Journey to the Centre of the Earth*, com a grafia britânica do resto do site; descrições para o Google, estante e aba Acervo atualizadas; os endereços `parte-N.en.html` agora abrem o livro em inglês.
+- **Em português**: os 9 laboratórios (jogo e voz); o botão avisa. **Voz**: a do aparelho, em inglês.
+- O português não mudou; o que a leitura achou nele está no [caderno P1](cadernos/viagem-classico-parte-1.md) §12 e §13 (`BACKLOG.md` M-23).
+- **Não conferido**: leitura por um falante nativo, tablet de verdade e voz do aparelho. Gasto: zero.
+
 ## 2026-12-30 — Robin Hood em espanhol: os seis livros, só texto
 - Pedido do humano (2026-12-29): "trabalhe na tradução apenas dos textos. (...) robin hood em espanhol (...) se esforce para que as traduções fiquem bem feitas."
 - **Textos**: 92 páginas, atividades refeitas para o espanhol, legendas, botões, mapa e mensagens de fim, com [glossário](traducao/GLOSSARIO-ROBIN-HOOD-ES.md) próprio. Equipe do [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md): tradutor, professor, leitor nativo, revisor literário e final; depois, um leitor só do espanhol, outro que comparou com o português, e um que leu os seis em sequência.

@@ -208,3 +208,6 @@ O humano achou que a parte "ficou muito boa" (2026-12-27). O método virou [rece
 
 ## 10. Francês (2026-12-30)
 Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-2/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.
+
+## 11. Inglês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-en/parte-2/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §13.

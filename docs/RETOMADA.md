@@ -21,17 +21,17 @@ Atualizado em **2026-12-30**. Só o que vale hoje: o passado está em [`HISTORIC
 | Robin Hood | [4. A Canção de Cauã](../robin-hood/parte-4.html) | 18 | ✅ publicada | pt, en, es | pt, en | não |
 | Robin Hood | [5. A Força da Canção](../robin-hood/parte-5.html) | 13 | ✅ publicada | pt, en, es | pt, en | não |
 | Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en, es | pt, en | não |
-| Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | ✅ publicada | pt, fr | pt | não |
-| Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | ✅ publicada | pt, fr | pt | não |
-| Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | ✅ publicada | pt, fr | pt | não |
-| Viagem ao Centro da Terra | [Posfácio. Quem inventou a gente?](../viagem-ao-centro-da-terra/parte-4.html) | 10 | ✅ publicada | pt, fr | pt | não |
+| Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | ✅ publicada | pt, en, fr | pt | não |
+| Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | ✅ publicada | pt, en, fr | pt | não |
+| Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | ✅ publicada | pt, en, fr | pt | não |
+| Viagem ao Centro da Terra | [Posfácio. Quem inventou a gente?](../viagem-ao-centro-da-terra/parte-4.html) | 10 | ✅ publicada | pt, en, fr | pt | não |
 <!-- situacao:fim -->
 
-Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo na estante principal: 3 partes e o posfácio** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios; desde 2026-12-30, também com texto em **francês** ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md), [caderno do posfácio](cadernos/viagem-classico-parte-4.md)). A **próxima adaptação** é a transposição, ***Uma Nova Viagem ao Centro da Terra*** (decisão do humano, 2026-12-28): a estante dela já está na página inicial, com cadeado e "Em breve", e a escrita só começa quando ele pedir ([plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md)).
+Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo na estante principal: 3 partes e o posfácio** com narração PT-BR completa, Mini Enciclopédia narrada e 9 laboratórios; desde 2026-12-30, também com texto em **francês** e em **inglês** ([caderno P1](cadernos/viagem-classico-parte-1.md), [caderno P2](cadernos/viagem-classico-parte-2.md), [caderno P3](cadernos/viagem-classico-parte-3.md), [caderno do posfácio](cadernos/viagem-classico-parte-4.md)). A **próxima adaptação** é a transposição, ***Uma Nova Viagem ao Centro da Terra*** (decisão do humano, 2026-12-28): a estante dela já está na página inicial, com cadeado e "Em breve", e a escrita só começa quando ele pedir ([plano](PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md)).
 
 ## 2. Próximo passo
 
-1. **Traduções pedidas em 2026-12-29**, só texto, um livro e um idioma por vez: *Viagem* em francês ✅; *Robin Hood* em espanhol ✅; falta *Viagem* em inglês. Método: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md). *Viagem* em inglês precisa do seu próprio bilhete em código (`tools/bilhete-viagem.mjs`).
+1. **Traduções pedidas em 2026-12-29**, só texto: *Viagem* em francês, *Robin Hood* em espanhol e *Viagem* em inglês, as três **no ar**. Tradução nova só quando ele pedir. Método: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md).
 2. ***Viagem ao Centro da Terra***, o clássico (A-20): **adaptação fechada**, com as 3 partes e o posfácio na estante principal (2026-12-28). Pendências de acabamento em `BACKLOG.md` (`M-20` e `B-8`).
 3. **Escolher o acorde** de *Robin Hood*, Parte 4, pág. 17 (`BACKLOG.md` M-17).
 4. **Narração cortada de *Dom Quixote*** (A-12): a tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
@@ -39,6 +39,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 ## 3. O que espera o humano 🛑
 
 - **Mostrar *Robin Hood* em espanhol a quem fala espanhol desde pequeno** e dizer se quer ajustar no português o que a tradução achou (`BACKLOG.md` M-25; a dica do COFRE, na Parte 5, é a mais urgente).
+- **Mostrar *Viagem* em inglês a quem fala inglês desde pequeno**: a piada SHAKES/CAKES (Parte 3, págs. 6 e 7) e o jogo "Man flies?" (posfácio, pág. 6) são o que mais vale ouvir de um nativo.
 - **Mostrar *Viagem* em francês a quem fala francês desde pequeno** e dizer se quer ajustar no português o que a tradução achou (`BACKLOG.md` M-23) e ter os laboratórios em outros idiomas (M-24).
 - **Ler a [receita de videoclipe](RECEITA-VIDEOCLIPE.md)**, versão 2: o exemplo agora é a primeira parte inteira de *Esperançar*, 88 s da gravação original (§8). Os testes no Flow (§7) são na conta dele; nenhum vídeo foi feito.
 - **Dizer se quer uma capa ilustrada para a estante de *Uma Nova Viagem*** (uma imagem, centavos de dólar na API paga); hoje a capa é um desenho simples de gelo e aurora, feito em código.
@@ -60,6 +61,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 ## 4. Ainda não conferido
 
 - *Robin Hood* em espanhol: visto por amostra no site publicado; faltam um tablet de verdade, a voz espanhola do aparelho e um leitor nativo.
+- *Viagem* em inglês: faltam um tablet de verdade, a voz inglesa do aparelho e um leitor nativo.
 - *Viagem* em francês: visto no site publicado; faltam um tablet de verdade, a voz francesa do aparelho e um leitor nativo.
 - Página para adultos (`sobre.html`), refeita em 2026-12-28: falta um tablet de verdade.
 - Estante de *Uma Nova Viagem*: vista no site publicado, em pé, deitado e na largura de celular; falta um tablet de verdade. No celular, o topo da estante já passava da largura antes dela (`BACKLOG.md` B-9).

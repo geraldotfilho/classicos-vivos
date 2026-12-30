@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-2e7cd3f907bf';
+const CACHE = 'classicos-vivos-3b26e01d2fae';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -105,7 +105,7 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "619f1405"
+        "be04343d"
     ],
     [
         "./assets/js/livro.js",
@@ -117,7 +117,7 @@ const FILES = [
     ],
     [
         "./assets/js/sobre.js",
-        "6f57f200"
+        "992b57b3"
     ],
     [
         "./assets/js/texto.js",
@@ -2345,7 +2345,7 @@ const FILES = [
     ],
     [
         "./sobre.html",
-        "b1057a48"
+        "5cc0a0de"
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",
@@ -3185,35 +3185,55 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "af956119"
+        "8d025d03"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
-        "2b72fb79"
+        "4c4fb02e"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "66cb518c"
+        "865e2a3e"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-4.html",
-        "73844c90"
+        "5016355f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.en.js",
+        "25ba7a54"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
         "348df8c5"
     ],
     [
+        "./viagem-ao-centro-da-terra/traducoes/parte-1.en.js",
+        "3dc322ff"
+    ],
+    [
         "./viagem-ao-centro-da-terra/traducoes/parte-1.fr.js",
         "fc94172a"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-2.en.js",
+        "bc14caa4"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-2.fr.js",
         "2841648a"
     ],
     [
+        "./viagem-ao-centro-da-terra/traducoes/parte-3.en.js",
+        "7d6acc94"
+    ],
+    [
         "./viagem-ao-centro-da-terra/traducoes/parte-3.fr.js",
         "b54717e5"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-4.en.js",
+        "78818014"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-4.fr.js",
