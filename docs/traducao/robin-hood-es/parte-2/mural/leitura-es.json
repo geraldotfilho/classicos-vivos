@@ -1,0 +1,170 @@
+[
+  {
+    "pagina": "01",
+    "de": "Necesitaba un {{DISFRAZ",
+    "para": "Robin necesitaba un {{DISFRAZ",
+    "motivo": "Pegado a su diálogo, «Necesitaba» parece dicho por Robin; al oírlo no se sabe quién habla",
+    "grave": true
+  },
+  {
+    "pagina": "01",
+    "de": "sin nada del verde del bosque, para",
+    "para": "sin una pizca de verde, para",
+    "motivo": "«sin nada del verde del bosque» es torpe y largo de leer",
+    "grave": false
+  },
+  {
+    "pagina": "01",
+    "de": "¡Y cose como nadie! Y así quedó decidido:",
+    "para": "¡Y cose como nadie! Así quedó decidido:",
+    "motivo": "Dos «Y» seguidas; la segunda hace que el narrador parezca Marian",
+    "grave": false
+  },
+  {
+    "pagina": "02",
+    "de": "también cobraban impuestos injustos a las costureras",
+    "para": "también les cobraban impuestos injustos a las costureras",
+    "motivo": "Falta el «les» natural en español",
+    "grave": false
+  },
+  {
+    "pagina": "03",
+    "de": "—¡Ni pareces el arquero de Sherwood!",
+    "para": "—¡Ya no pareces el arquero de Sherwood!",
+    "motivo": "«Ni pareces» suelto suena a calco",
+    "grave": false
+  },
+  {
+    "pagina": "03",
+    "de": "Y, a lo lejos, ¡el campeonato ya los esperaba en la plaza de Nottingham!",
+    "para": "Y, a unas calles de allí, ¡el campeonato ya los esperaba en la plaza de Nottingham!",
+    "motivo": "El taller ya está en Nottingham: la plaza no queda «a lo lejos»",
+    "grave": true
+  },
+  {
+    "pagina": "05",
+    "de": "Una arquera de la aldea soltó",
+    "para": "Una arquera de una aldea vecina soltó",
+    "motivo": "«La aldea» es siempre la del Molino; aquí es una desconocida llegada de fuera",
+    "grave": false
+  },
+  {
+    "pagina": "06",
+    "de": "El campeonato era una trampa para cazar a Robin Hood,",
+    "para": "Había montado el campeonato para cazar a Robin Hood,",
+    "motivo": "En el mismo párrafo «trampa» es primero cepo y luego «hacer trampa» (palabra clave, con definición): confunde al niño",
+    "grave": false
+  },
+  {
+    "pagina": "08",
+    "de": "Fue como echar leña al fuego.",
+    "para": "Fue como encender una mecha.",
+    "motivo": "«Echar leña al fuego» es avivar una pelea; aquí estalla la alegría",
+    "grave": false
+  },
+  {
+    "pagina": "08",
+    "de": "Saltaba, silbaba, lanzaba los sombreros al aire y corría a abrazar al campeón.",
+    "para": "Saltaba, silbaba y corría a abrazar al campeón.",
+    "motivo": "Los sombreros ya volaron con las mismas palabras en la página anterior, y «al aire» vuelve dos líneas después",
+    "grave": false
+  },
+  {
+    "pagina": "08",
+    "de": "En un momento, los dos guardias acabaron",
+    "para": "En un momento, dos guardias acabaron",
+    "motivo": "«Los dos» supone que ya los conocemos, y es la primera vez que salen",
+    "grave": true
+  },
+  {
+    "pagina": "08",
+    "de": "El sheriff bajó de la tarima dando gritos:",
+    "para": "El sheriff intentaba abrirse paso dando gritos:",
+    "motivo": "Ya había bajado de la tarima en la página 07, para entregar la flecha",
+    "grave": true
+  },
+  {
+    "pagina": "09",
+    "de": "levantó la cinta a la luz y",
+    "para": "levantó la cinta hacia la luz y",
+    "motivo": "Preposición: «levantar a la luz» no se dice",
+    "grave": false
+  },
+  {
+    "pagina": "09",
+    "de": "¡Ella ayudó a Robin Hood a escapar!",
+    "para": "¡Ella ha ayudado a Robin Hood a escapar!",
+    "motivo": "Acaba de pasar: en el español de España del libro toca el perfecto, como en «ha robado la harina»",
+    "grave": false
+  },
+  {
+    "pagina": "10",
+    "de": "En esta calle, nadie sabe explicar la {{DESAPARICIÓN|DE • SA • PA • RI • CIÓN|❓}} de nuestra Clara.",
+    "para": "En esta calle, nadie se explica la {{DESAPARICIÓN|DE • SA • PA • RI • CIÓN|❓}} de nuestra Clara.",
+    "motivo": "Una vecina diría «nadie se explica»",
+    "grave": false
+  },
+  {
+    "pagina": "12",
+    "de": "llegaron muy cerca de la Torre Vieja.",
+    "para": "se acercaron a la Torre Vieja.",
+    "motivo": "«Llegar muy cerca de» es calco",
+    "grave": false
+  },
+  {
+    "pagina": "12",
+    "de": "Desde allí arriba lo había observado todo: cuando salía la luna, el {{GUARDIA|GUAR • DIA|🛡️}} de la puertecita siempre se dormía sentado. Y roncaba tan fuerte que temblaban las hojas: ¡rrronc, pfff, rrronc! El casco se le iba resbalando, resbalando, hasta taparle la nariz.",
+    "para": "Desde allí arriba lo había observado todo. La noche anterior, en cuanto salió la luna, el {{GUARDIA|GUAR • DIA|🛡️}} de la puertecita se quedó dormido en su banco. Y roncaba tan fuerte que temblaban las hojas: ¡rrronc, pfff, rrronc! El casco se le fue resbalando, resbalando, hasta taparle la nariz.",
+    "motivo": "Clara solo lleva una noche en la torre: no puede saber qué hace el guardia «siempre»",
+    "grave": true
+  },
+  {
+    "pagina": "13",
+    "de": "¡Clara, libre y en el suelo, con capa verde y pañuelo escarlata!",
+    "para": "¡Clara ya está abajo, libre, con capa verde y pañuelo escarlata!",
+    "motivo": "«En el suelo» se entiende como que se ha caído",
+    "grave": false
+  },
+  {
+    "pagina": "14",
+    "de": "se despertó con olor a pan y ruido de risas.",
+    "para": "se despertó entre risas y olor a pan.",
+    "motivo": "«Ruido de risas» es calco y suena feo",
+    "grave": false
+  },
+  {
+    "pagina": "15",
+    "de": "ha puesto la comida por las nubes! ¡Las familias casi no pueden comprar ni un queso!",
+    "para": "ha puesto los precios por las nubes! ¡Las familias ya no pueden comprar ni un queso!",
+    "motivo": "Lo que se pone por las nubes son los precios (así está en el cierre); «casi no… ni un» se tropieza",
+    "grave": false
+  },
+  {
+    "pagina": "15",
+    "de": "solo para marear al sheriff? ¡Pequeño Juan soltó una carcajada tan grande que hasta los pajaritos salieron volando del Gran Roble!",
+    "para": "solo para tomarle el pelo al sheriff? Pequeño Juan soltó una carcajada tan grande que hasta los pajaritos salieron volando del Gran Roble.",
+    "motivo": "Con el «¡» parece que sigue hablando Robin; y «marear» en América es solo dar mareo, «tomar el pelo» se entiende en todas partes",
+    "grave": true
+  },
+  {
+    "pagina": "geral",
+    "de": "El sheriff chasquea los dedos y pide la barrera…",
+    "para": "El sheriff levanta la mano y pide la barrera…",
+    "motivo": "En la página 06 levanta la mano, no chasquea los dedos (comprobar con la animación)",
+    "grave": false
+  },
+  {
+    "pagina": "geral",
+    "de": "¡Lo encontraste! ¡Robin se esconde",
+    "para": "¡Lo has encontrado! ¡Robin se esconde",
+    "motivo": "Acaba de pasar: perfecto, como «¡Robin ha ganado!» en el mismo archivo",
+    "grave": false
+  },
+  {
+    "pagina": "geral",
+    "de": "¡Lo encontraste! ¡Robin baila",
+    "para": "¡Lo has encontrado! ¡Robin baila",
+    "motivo": "Ídem",
+    "grave": false
+  }
+]

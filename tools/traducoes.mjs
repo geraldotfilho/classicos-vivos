@@ -85,6 +85,18 @@ function textosDoLivro(livro, fonte) {
         for (const q of m[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) if (comEmoji(q[2])) add(q[2], 'botão da barra de ação');
     }
     for (const m of fonte.matchAll(/class="rh6-btn-acao"[^>]*>([^<]+)<\/button>/g)) if (comEmoji(m[1].trim())) add(m[1].trim(), 'botão da barra de ação');
+    // Legendas, botões e placas que o controlador escreve sozinho e passa por `trCena` (Robin Hood Partes 2, 3 e 5, 2026-12-30)
+    if (/const trCena =/.test(fonte)) {
+        const escritas = [
+            ...[...fonte.matchAll(/(?<!function )\blegenda\(([^;]*?)\);/g)].flatMap(m => [...m[1].matchAll(/'([^']+)'/g)]),
+            ...fonte.matchAll(/trCena\('([^']+)'\)/g),
+            ...fonte.matchAll(/const LEGENDA_\w+ = '([^']+)'/g),
+            ...[...fonte.matchAll(/rotularFixo\(([^;]*?)\);/g)].flatMap(m => [...m[1].matchAll(/'([^']+)'/g)]),
+            ...fonte.matchAll(/data-tr(?:-aria)?="([^"$]+)"/g),
+            ...fonte.matchAll(/\bnome: '(\d+\. [^']+)'/g)   // placas do mapa (Parte 5, pág. 4)
+        ];
+        for (const m of escritas) add(m[1], 'selo, botão ou placa que o controlador da cena escreve');
+    }
     // Palavras dentro da cena (`cenaTraduzivel: true`): botões, letras dos desenhos e legendas de cena.extra e cena.extraAbaixo,
     // e o que o controlador escreve sozinho com VG.tr('...'). Letras soltas e números ficam de fora (o motor também os ignora).
     if (livro.cenaTraduzivel) {

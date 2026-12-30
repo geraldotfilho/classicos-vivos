@@ -1,6 +1,6 @@
 /* Robin Hood — Parte 2 — en
    Gerado por tools/traducao-capitulos.mjs a partir de docs/traducao/robin-hood-en/parte-2/en/ (não edite aqui: edite as páginas e monte de novo).
-   Equipe e fluxo: docs/EQUIPE-TRADUCAO-INGLES.md. Confira com: npm run conferir:traducoes */
+   Equipe e fluxo: docs/EQUIPE-TRADUCAO.md. Confira com: npm run conferir:traducoes */
 (window.TRADUCOES = window.TRADUCOES || {})["en"] = {
     obra: "Robin Hood",
     fim: {
@@ -261,6 +261,35 @@
         "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 Clara Escarlate agora faz parte do Bando Verde, e o ouro da flecha virou comida e cobertor para a vila! Mas o Xerife resolveu encarecer a feira de Nortigão — descubra na Parte 3 o plano maluco de Robin vestido de açougueiro!": "🏹 Clara Scarlet is now part of the Green Band, and the gold from the Golden Arrow has become food and blankets for the village! But the Sheriff has made everything at the Nottingham market cost far too much. Find out in Part 3 about Robin’s daft plan to dress up as a butcher!",
         "Ler Parte 3: O Açougueiro": "Read Part 3: The Butcher",
+        "Fiuuu... No Amarelo, Pertinho do Meio!": "Whoosh... In the Yellow, So Close to the Middle!",
+        "Fiuuu! A Flecha do Capitão Atravessa a Praça...": "Whoosh! The Captain’s Arrow Flies Across the Square...",
+        "BUM! A Barreira Tapa a Linha de Tiro!": "BOOM! The Barrier Blocks the Shot!",
+        "O Xerife Estala os Dedos: Tragam a Barreira!": "The Sheriff Snaps His Fingers: Bring the Barrier!",
+        "BUM! A Barreira Ficou de Pé no Meio da Praça!": "BOOM! The Barrier Stands in the Middle of the Square!",
+        "Robin mira para o céu de novo...": "Robin aims at the sky again...",
+        "Puxa... a Corda Estica Até a Orelha!": "Pull... the String Stretches Right Back to His Ear!",
+        "Para Espanto de Todos, Robin Mira Para o Céu!": "To Everyone’s Surprise, Robin Aims at the Sky!",
+        "ZUP! A Flecha Sobe, Sobe, Sobe...": "ZUP! Up, Up, Up Goes the Arrow...",
+        "A Flecha Entrou na Nuvem... Cadê a Flecha?": "The Arrow Went into the Cloud... Where Is It?",
+        "Lá Vem Ela, Brilhando Feito o Sol!": "Here It Comes, Shining Like the Sun!",
+        "Desce, Desce, Por Cima da Barreira...": "Down, Down, Over the Barrier...",
+        "Cadê a Flecha? Sumiu Dentro da Nuvem!": "Where’s the Arrow? Lost Inside the Cloud!",
+        "TUC! Bem no Centro do Alvo! Robin Venceu!": "THUNK! Right in the Middle of the Target! Robin Wins!",
+        "Uma Gritaria de Alegria: Robin Venceu!": "A Great Shout of Joy: Robin Wins!",
+        "🎉 A Praça Foi à Loucura: Viva o Arqueiro de Xervedo!": "🎉 The Square Goes Wild: Hooray for the Archer of Sherwood!",
+        "🎀 Fitas Vermelhas para o Alto: o Povo Acha que É Festa!": "🎀 Red Ribbons in the Air: Everyone Thinks It’s a Party!",
+        "💨 Grilo Assopra a Farinha com Toda a Força...": "💨 Cricket Blows the Flour as Hard as He Can...",
+        "💨 PUF! Uma Nuvem de Farinha no Xerife!": "💨 PUFF! A Cloud of Flour All Over the Sheriff!",
+        "⛄ O Xerife Virou Boneco de Neve!": "⛄ The Sheriff Has Turned into a Snowman!",
+        "⛄ Uma Nuvem Branquinha Cobriu o Xerife!": "⛄ A Soft White Cloud Covers the Sheriff!",
+        "⛄ Cof, Cof! O Xerife Virou Boneco de Neve!": "⛄ Cough, Cough! The Sheriff Has Turned into a Snowman!",
+        "👀 Cadê Robin? Procure no Meio da Festa!": "👀 Where Was Robin? Look for Him in the Party!",
+        "🎉 Achou! Robin Sumiu na Festa de Chapéu de Palha!": "🎉 Found Him! Robin Slipped into the Party in a Straw Hat!",
+        "🎉 Achou! Robin de Chapéu de Palha, no Meio da Dança!": "🎉 Found Him! Robin in a Straw Hat, Dancing with Everyone!",
+        "💨 Uma Fuga de Festa até as Árvores de Xervedo!": "💨 A Dancing Escape All the Way to the Trees of Sherwood!",
+        "ZUP! A flecha voa pela praça...": "ZUP! The arrow flies across the square...",
+        "CRAC! A Flecha Partida Bem no Coração do Alvo!": "CRACK! The Arrow Is Split Right in the Heart of the Target!",
+        "Robin mira de novo...": "Robin takes aim again...",
         "Sob um arco de folhas de Xervedo e uma Flecha de Ouro brilhante, Robin Hood, Lady Mariana, João Pequeno, Grilo e Clara Escarlate sorriem diante da silhueta da Torre Velha": "Beneath an arch of Sherwood leaves and a shining Golden Arrow, Robin Hood, Maid Marian, Little John, Cricket and Clara Scarlet smile in front of the dark outline of the Old Tower",
         "🏹 A Flecha de Ouro e o Resgate na Torre": "🏹 The Golden Arrow and the Rescue in the Tower",
         "FLECHA": "ARROW",

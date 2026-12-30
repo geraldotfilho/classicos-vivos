@@ -1,0 +1,239 @@
+{
+  "indice": 3,
+  "hash": "65c6c910ba",
+  "capitulo": "🍞 Capítulo 62 • Quem Acorda Antes do Rei",
+  "titulo": "Uma Canção Entre as Panelas",
+  "texto": "O palácio acordava antes do sol. Seu Dito, o padeiro, sabia a hora do {{PÃO|PÃO|🍞}} pelo cheiro do forno. Na {{COZINHA|CO • ZI • NHA|🍳}}, Dona Celeste e sua turma mexiam os caldeirões. Tonho dobrava capas em sete pregas, Lu conhecia cada {{CAVALO|CA • VA • LO|🐴}} pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno. Todos vindos das aldeias.\n\nSem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia! Para espantar o sono da madrugada, a cozinha fervia: tinha café fresquinho, bananas maduras e bolo quentinho saindo do forno.\n\nSeu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\" Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum. Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção.\n\nA Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir. Lá em cima, o rei roncava nas almofadas: rrronc! No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada.",
+  "frases": [
+    [
+      "s1: O palácio acordava antes do sol.",
+      "s2: Seu Dito, o padeiro, sabia a hora do PÃO pelo cheiro do forno.",
+      "s3: Na COZINHA, Dona Celeste e sua turma mexiam os caldeirões.",
+      "s4: Tonho dobrava capas em sete pregas, Lu conhecia cada CAVALO pelo passo, Dona Filó regava as flores, e os guardas trocavam de turno.",
+      "s5: Todos vindos das aldeias."
+    ],
+    [
+      "s6: Sem essa gente, o rei ia acordar sem café, de camisola amarrotada, e o portão ficaria com uma galinha de vigia!",
+      "s7: Para espantar o sono da madrugada, a cozinha fervia: tinha café fresquinho, bananas maduras e bolo quentinho saindo do forno."
+    ],
+    [
+      "s8: Seu Dito amassava a massa e cantarolava: \"Esperançar, esperançar...\"",
+      "s9: Dona Celeste marcou o ritmo com a colher de pau, feito maestra: tum, tum.",
+      "s10: Tonho dobrou um lençol no compasso, Lu escovou uma crina no mesmo tempo, e, um a um, todos entraram na canção."
+    ],
+    [
+      "s11: A Rainha Leonor, que madrugava para ver o jardim, parou na porta para ouvir.",
+      "s12: Lá em cima, o rei roncava nas almofadas: rrronc!",
+      "s13: No fim do corredor, passou o Xerife de gorro de dormir, sem perceber nada."
+    ]
+  ],
+  "comandoAtividade": "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "cafe",
+        "frase": "O CAFÉ vai na ___!",
+        "opcoes": [
+          {
+            "texto": "XÍCARA",
+            "dica": "Na xícara? Café vai na xícara, sim, mas xícara começa com xi! A brincadeira é o começo igual: ca... fé. Procure o cá!"
+          },
+          {
+            "texto": "CANECA",
+            "certa": true
+          },
+          {
+            "texto": "GAVETA",
+            "dica": "Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!"
+          }
+        ],
+        "inicio": "CA",
+        "pista": "Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?",
+        "fala": "O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!",
+        "emoji": "☕"
+      },
+      {
+        "id": "banana",
+        "frase": "A BANANA vai na ___!",
+        "opcoes": [
+          {
+            "texto": "CESTA",
+            "dica": "Na cesta? Banana fica na cesta, sim, mas cesta começa com cê! Escute o começo: ba... na... na. Procure o bá!"
+          },
+          {
+            "texto": "PATA",
+            "dica": "Na pata? Pata é o pé do pato! E pata começa com pá, de pato. Banana começa com bá, de bola!"
+          },
+          {
+            "texto": "BACIA",
+            "certa": true
+          }
+        ],
+        "inicio": "BA",
+        "pista": "Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?",
+        "fala": "A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!",
+        "emoji": "🍌"
+      },
+      {
+        "id": "bolo",
+        "frase": "O BOLO vai na ___!",
+        "opcoes": [
+          {
+            "texto": "BOCA",
+            "certa": true
+          },
+          {
+            "texto": "MESA",
+            "dica": "Na mesa? O bolo fica na mesa, sim, mas mesa começa com mê! Escute: bo... lo. Procure o bô!"
+          },
+          {
+            "texto": "TOCA",
+            "dica": "Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!"
+          }
+        ],
+        "inicio": "BO",
+        "pista": "E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?",
+        "fala": "O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!",
+        "emoji": "🍰"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "☕ Brincadeira do começo igual:",
+    "itens": [
+      {
+        "id": "cafe",
+        "emoji": "☕",
+        "inicio": "CA",
+        "frase": "O CAFÉ vai na ___!",
+        "pista": "Na cozinha, a brincadeira é guardar cada coisa num lugar que começa com o mesmo som! O café vai na... Qual palavra começa com cá, igualzinho a café?",
+        "fala": "O café vai na caneca! Ca... fé, ca... ne... ca: começam igualzinho!",
+        "opcoes": [
+          {
+            "texto": "XÍCARA",
+            "dica": "Na xícara? Café vai na xícara, sim, mas xícara começa com xi! A brincadeira é o começo igual: ca... fé. Procure o cá!"
+          },
+          {
+            "texto": "CANECA",
+            "certa": true
+          },
+          {
+            "texto": "GAVETA",
+            "dica": "Na gaveta? O café ia molhar as colheres! E gaveta começa com gá, não com cá. Escute de novo: ca... fé!"
+          }
+        ]
+      },
+      {
+        "id": "banana",
+        "emoji": "🍌",
+        "inicio": "BA",
+        "frase": "A BANANA vai na ___!",
+        "pista": "Agora a banana! A banana vai na... Qual palavra começa com bá, igualzinho a banana?",
+        "fala": "A banana vai na bacia! Ba... na... na, ba... ci... a: começam igualzinho!",
+        "opcoes": [
+          {
+            "texto": "CESTA",
+            "dica": "Na cesta? Banana fica na cesta, sim, mas cesta começa com cê! Escute o começo: ba... na... na. Procure o bá!"
+          },
+          {
+            "texto": "PATA",
+            "dica": "Na pata? Pata é o pé do pato! E pata começa com pá, de pato. Banana começa com bá, de bola!"
+          },
+          {
+            "texto": "BACIA",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "bolo",
+        "emoji": "🍰",
+        "inicio": "BO",
+        "frase": "O BOLO vai na ___!",
+        "pista": "E o bolo quentinho? O bolo vai na... Qual palavra começa com bô, igualzinho a bolo?",
+        "fala": "O bolo vai na boca! Bo... lo, bo... ca: começam igualzinho! Quem acorda antes do rei também merece um pedacinho de bolo!",
+        "opcoes": [
+          {
+            "texto": "BOCA",
+            "certa": true
+          },
+          {
+            "texto": "MESA",
+            "dica": "Na mesa? O bolo fica na mesa, sim, mas mesa começa com mê! Escute: bo... lo. Procure o bô!"
+          },
+          {
+            "texto": "TOCA",
+            "dica": "Na toca? Toca é a casinha do coelho! Toca termina igual a outra palavra, mas agora a brincadeira é o começo: to... ca começa com tô, e bolo começa com bô!"
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.",
+      "onde": [
+        "página 3: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍞 Quem Acorda Antes do Rei",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "☕ Brincadeira do começo igual:",
+      "onde": [
+        "página 3: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "PÃO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COZINHA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAVALO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "☕ Café Quentinho na Caneca!",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🍌 Bananas na Bacia, em Cima da Mesa!",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🍰 Um Pedacinho de Bolo para Quem Acorda Cedo!",
+      "onde": [
+        "página 3 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

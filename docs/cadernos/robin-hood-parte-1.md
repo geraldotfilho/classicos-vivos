@@ -107,6 +107,16 @@ Notas iniciais por página: de **4,0 a 8,0** (mais baixas na Pág. 7 e Pág. 9).
 
 ## 8. Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-1.es.js`](../../robin-hood/traducoes/parte-1.es.js), montado de [`docs/traducao/robin-hood-es/parte-1/es/`](../traducao/robin-hood-es/parte-1/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 1 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-1/mural/`.
+- P4 e P6 (ordem) e P9 (pedido) com palavras e pegadinhas próprias do espanhol.
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 2: a roda serve para "amassar" o trigo (é moer);
+  - cap. 4: "sopre três vezes" não diz o quê (a corneta);
+  - cap. 7: Grilo diz "meu pai" e logo "Mestre Tomé", como se fossem dois;
+  - cap. 10: João leva 6 sacos e deixam 2 por porta: dá para 3 casas, e era a farinha de "todas as famílias".
+
 ### Inglês (en-GB) — 2026-12-17, publicado
 
 - **Arquivo:** [`robin-hood/traducoes/parte-1.en.js`](../../robin-hood/traducoes/parte-1.en.js), montado de [`docs/traducao/robin-hood-en/parte-1/en/`](../traducao/robin-hood-en/parte-1/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 1 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

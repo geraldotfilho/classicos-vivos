@@ -1,0 +1,60 @@
+{
+  "hash": "907a7b9476",
+  "capitulo": "🎭 Capítulo 14 • Un viajero sin nada de verde",
+  "titulo": "¡Ni el espejo lo va a reconocer!",
+  "texto": "En el taller de Clara, Robin se quitó la capucha verde de la pluma roja y la dejó encima de la mesa. Para entrar en la plaza sin que los guardias se fijaran en él, ¡no podía quedar a la vista ni un hilito verde!\n\nClara abrió un baúl de madera, ñiiiec, y sacó las tres cosas que no le pueden faltar a un viajero. Primero, un {{SOMBRERO|SOM • BRE • RO|🤠}} de ala ancha, para hacer sombra en la cara. Después, un {{MANTO|MAN • TO|🧥}} marrón muy largo, que tapaba la camisa entera. Y, por último, ¡una {{BARBA|BAR • BA|🧔}} de lana, suave como una nube!\n\nCuando Robin se lo puso todo, Grillo se echó a reír: —¡Ya no pareces el arquero de Sherwood! Marian revisó el arco de Robin y le dijo que ella, Grillo y Pequeño Juan también irían al mercado de la plaza, mezclados con la gente. Clara escondió en una cesta unos rollos de cinta roja y un saquito de harina. —Por si tenemos que desaparecer deprisa —susurró.\n\nRobin se miró en un espejo de mano y abrió mucho los ojos. ¿Quién era aquel viajero de barba esponjosa? Se colocó bien el sombrero y les guiñó un ojo a sus amigos. Y, a unas calles de allí, ¡el campeonato ya los esperaba en la plaza de Nottingham!",
+  "cartoes": {
+    "pedidos": [
+      "chapeu",
+      "manto",
+      "barba"
+    ],
+    "itens": [
+      {
+        "id": "papel",
+        "palavra": "SOMBRILLA",
+        "emoji": "⛱️",
+        "pegadinha": "¿Sombrilla? ¡La sombrilla da sombra en la playa, pero Robin no la puede llevar en la cabeza! ¡Vamos a elegir otra vez!"
+      },
+      {
+        "id": "chapeu",
+        "palavra": "SOMBRERO",
+        "emoji": "🤠"
+      },
+      {
+        "id": "mato",
+        "palavra": "MANGO",
+        "emoji": "🥭",
+        "pegadinha": "¿Mango? ¡El mango está muy rico, pero no tapa ni un botón de la camisa verde! ¡Vamos a probar otra vez!"
+      },
+      {
+        "id": "manto",
+        "palavra": "MANTO",
+        "emoji": "🧥"
+      },
+      {
+        "id": "barco",
+        "palavra": "BARCA",
+        "emoji": "⛵",
+        "pegadinha": "¿Barca? ¡Una barca navega por el río, pero no cabe en la barbilla de Robin! ¡Vamos a buscar la palabra correcta!"
+      },
+      {
+        "id": "barba",
+        "palavra": "BARBA",
+        "emoji": "🧔"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Clara a montar o disfarce de Robin! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!": "¡Ayuda a Clara a preparar el disfraz de Robin! Mira el dibujo que brilla arriba y toca la palabra correcta. ¡Cuidado! Hay palabras parecidas que te quieren engañar.",
+    "Na oficina de Clara Escarlate, Robin Hood experimenta o disfarce de viajante com chapéu largo, manto marrom e barba de lã enquanto Clara, Mariana e Grilo ajudam": "En el taller de Clara Escarlata, Robin Hood se prueba el disfraz de viajero, con sombrero de ala ancha, manto marrón y barba de lana, mientras Clara, Marian y Grillo lo ayudan",
+    "🎭 Hora de Montar o Disfarce de Viajante!": "🎭 ¡Hora de preparar el disfraz de viajero!",
+    "🎭 Para o disfarce de viajante:": "🎭 Para el disfraz de viajero:",
+    "CHAPÉU": "SOMBRERO",
+    "MANTO": "MANTO",
+    "BARBA": "BARBA",
+    "🤠 Chapéu Largo no Lugar! Agora falta o manto...": "🤠 ¡Sombrero puesto! Ahora falta el manto…",
+    "🧥 Manto Marrom Vestido! Só falta a barba de lã!": "🧥 ¡Manto marrón puesto! ¡Solo falta la barba de lana!",
+    "🧔 Disfarce Completo! Nem o Xerife Vai Reconhecer!": "🧔 ¡Disfraz completo! ¡No lo va a reconocer ni el sheriff!"
+  }
+}

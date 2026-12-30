@@ -1,0 +1,42 @@
+{
+  "hash": "c34e49c4ad",
+  "capitulo": "🍃 Capítulo 4 • Marian, la guía del bosque",
+  "titulo": "Cómo desaparecer entre las hojas",
+  "texto": "Justo donde empezaba el bosque, Robin y Grillo se escondieron detrás de un tronco. ¡Uf, habían dejado atrás a los guardias! Pero la camisa clara de Robin y el delantal de Grillo brillaban entre las matas como dos faroles.\n\nDe pronto, una rama se movió sin hacer ruido. Y de ella bajó lady Marian, con sus trenzas largas, sus ojos muy vivos y el arco a la espalda. Era amiga de Robin y conocía cada sendero de Sherwood. —Con esa ropa tan clara, los guardias os van a encontrar enseguida —susurró, mientras abría un paquete.\n\nDentro había ropa teñida de {{VERDE|VER • DE|🍃}}, una {{CAPUCHA|CA • PU • CHA|🧢}} con una pluma roja y una {{CORNETA|COR • NE • TA|📯}} dorada. —¡Quien se viste del color del bosque se vuelve parte de él! —les explicó Marian—. Sherwood es muy grande, y es fácil perderse. Si alguna vez estáis en peligro, tocad la corneta tres veces: ¡tuuu, tuuu, tuuu! Quiere decir: ¡venid a ayudarme!\n\nEn un abrir y cerrar de ojos, los dos se vistieron de verde, y Grillo escondió el delantal en la mochila. Los guardias volvieron por el sendero, despacio, pinchando los arbustos con las lanzas. Robin y Grillo se quedaron quietos como estatuas. Los guardias miraron y remiraron, ¡y solo vieron hojas! Marian señaló el camino del Gran Roble, al otro lado del Arroyo Hondo. Allí estarían a salvo y podrían pensar cómo ayudar a maese Tomé.",
+  "cartoes": {
+    "ordem": [
+      "verde",
+      "capuz",
+      "corneta"
+    ],
+    "itens": [
+      {
+        "id": "corneta",
+        "palavra": "CORNETA",
+        "emoji": "🍃"
+      },
+      {
+        "id": "verde",
+        "palavra": "VERDE",
+        "emoji": "🍃"
+      },
+      {
+        "id": "capuz",
+        "palavra": "CAPUCHA",
+        "emoji": "🍃"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Robin e Grilo a sumir no meio das folhas! Toque nos cartões na ordem certa: VERDE, CAPUZ e CORNETA, antes que os guardas cheguem.": "¡Ayuda a Robin y a Grillo a desaparecer entre las hojas antes de que lleguen los guardias! Toca las tarjetas en este orden: VERDE, CAPUCHA y CORNETA.",
+    "Na borda da Floresta de Xervedo, Lady Mariana entrega roupas verde-folha, um capuz com pena vermelha e uma corneta dourada a Robin e Grilo": "A la entrada del bosque de Sherwood, lady Marian les entrega a Robin y a Grillo ropa de color verde hoja, una capucha con una pluma roja y una corneta dorada",
+    "🍃 As Roupas Verdes e a Corneta de Três Sopros": "🍃 La ropa verde y la corneta de los tres toques",
+    "O que Mariana entregou para o grupo?": "¿Qué les dio Marian a sus amigos?",
+    "VERDE": "VERDE",
+    "CAPUZ": "CAPUCHA",
+    "CORNETA": "CORNETA",
+    "🍃 Roupas Verdes! Agora falta o capuz...": "🍃 ¡Ropa verde! Ahora falta la capucha…",
+    "🧢 Capuz com Pena Vermelha! Só falta a corneta!": "🧢 ¡Capucha con pluma roja! ¡Solo falta la corneta!",
+    "📯 Camuflados na Mata! Os guardas nem enxergaram!": "📯 ¡Camuflados en el bosque! ¡Los guardias ni los vieron!"
+  }
+}

@@ -1974,6 +1974,42 @@
                     confete: 147.3
                 }
             };
+            // Espanhol (2026-12-30): a gravação portuguesa, com a letra traduzida na tela, verso por verso
+            const LEGENDAS_ES = [
+                '¡Quien comparte, multiplica!',
+                '¡Quien escucha hace la paz!',
+                'Zapatea, que la mesa es grande',
+                '¡y nadie se queda atrás!',
+                'Allá arriba, el rey comía',
+                'sin dar nada a los demás;',
+                'el sheriff salió a cobrar',
+                'y a Tomé mandó encerrar.',
+                'Robin corre, corre al bosque,',
+                'de la mano, Grillo va.',
+                'A la sombra del Gran Roble',
+                'cada rama es un abrigo;',
+                'quien llegaba sin riqueza',
+                'gana fuerza ¡y un amigo!',
+                'Devolver no es robar,',
+                'y Tomé vuelve a su trigo.',
+                '¡Quien comparte, multiplica!',
+                '¡Quien escucha hace la paz!',
+                'Zapatea, que la mesa es grande',
+                '¡y nadie se queda atrás!',
+                '♪ (¡Baile de la fiesta!) ♪',
+                'Un cantor llegó al mercado',
+                'y puso al reino a cantar;',
+                'prohibieron la canción,',
+                '¿y al aire quién lo va a atar?',
+                'Mil faroles cuesta arriba:',
+                'toda la aldea a caminar.',
+                '¡Quien comparte, multiplica!',
+                '¡Quien escucha hace la paz!',
+                'Zapatea, que la mesa es grande',
+                '¡y nadie se queda atrás!',
+                '¡Quien comparte, multiplica! ¡Quien escucha hace la paz!'
+            ];
+            GRAVACOES.es = { ...GRAVACOES.pt, versos: VERSOS.map(([ini, fim, pt], i) => [ini, fim, LEGENDAS_ES[i] || pt]) };
             let grav = GRAVACOES.pt;
             /* Acerta a gravação com o idioma da página; se mudou, a próxima execução usa outro arquivo e outros slides */
             function escolherGravacao() {

@@ -1,0 +1,58 @@
+{
+  "indice": 0,
+  "hash": "092f90d886",
+  "capa": true,
+  "titulo": "Parte 5: A Força da Canção",
+  "texto": "Nesta parte, Lady Mariana está sozinha no meio da noite, com muita {{CORAGEM|CO • RA • GEM|💪}} no peito e a bolsinha de couro na cintura. Na bolsinha vão as três provas. E, atrás dela, vem Gisberto, o rastreador de botas macias, que enxerga até um galhinho quebrado no escuro.\n\nLogo uma {{ALDEIA|AL • DEI • A|🏘️}} chama a outra, e panos verdes brotam nas portas, nas janelas e nos chapéus. Até dentro do palácio, quem acorda antes do rei começa a cantarolar baixinho. E aparece um decreto novo que ninguém, ninguém mesmo, consegue cumprir!\n\nNuma noite escura, a estrada da colina se enche de luzinhas, uma atrás da outra. Cada pessoa leva uma {{LANTERNA|LAN • TER • NA|🏮}} acesa e uma canção na boca. Será que uma canção chega mais longe do que um muro alto?",
+  "frases": [
+    [
+      "s1: Nesta parte, Lady Mariana está sozinha no meio da noite, com muita CORAGEM no peito e a bolsinha de couro na cintura.",
+      "s2: Na bolsinha vão as três provas.",
+      "s3: E, atrás dela, vem Gisberto, o rastreador de botas macias, que enxerga até um galhinho quebrado no escuro."
+    ],
+    [
+      "s4: Logo uma ALDEIA chama a outra, e panos verdes brotam nas portas, nas janelas e nos chapéus.",
+      "s5: Até dentro do palácio, quem acorda antes do rei começa a cantarolar baixinho.",
+      "s6: E aparece um decreto novo que ninguém, ninguém mesmo, consegue cumprir!"
+    ],
+    [
+      "s7: Numa noite escura, a estrada da colina se enche de luzinhas, uma atrás da outra.",
+      "s8: Cada pessoa leva uma LANTERNA acesa e uma canção na boca.",
+      "s9: Será que uma canção chega mais longe do que um muro alto?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌟 A Força da Canção",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CORAGEM",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ALDEIA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LANTERNA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

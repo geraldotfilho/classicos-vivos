@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-2bf85deb6c13';
+const CACHE = 'classicos-vivos-7873c7ad341e';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,11 +113,11 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "ab781b4d"
+        "d38119c7"
     ],
     [
         "./assets/js/sobre.js",
-        "206f5230"
+        "6f57f200"
     ],
     [
         "./assets/js/texto.js",
@@ -2277,51 +2277,75 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-2.html",
-        "77cfe10a"
+        "6dc94961"
     ],
     [
         "./robin-hood/parte-3.html",
-        "0f4b6eb5"
+        "a987b734"
     ],
     [
         "./robin-hood/parte-4.html",
-        "3ed95662"
+        "bdb0cf69"
     ],
     [
         "./robin-hood/parte-5.html",
-        "df57bebc"
+        "0c525adc"
     ],
     [
         "./robin-hood/parte-6.html",
-        "932e89fb"
+        "25c65776"
     ],
     [
         "./robin-hood/traducoes/parte-1.en.js",
-        "028f475e"
+        "f7faa045"
+    ],
+    [
+        "./robin-hood/traducoes/parte-1.es.js",
+        "5d9c8ecb"
     ],
     [
         "./robin-hood/traducoes/parte-2.en.js",
-        "69c0de46"
+        "e7cf6b25"
+    ],
+    [
+        "./robin-hood/traducoes/parte-2.es.js",
+        "cb91502f"
     ],
     [
         "./robin-hood/traducoes/parte-3.en.js",
-        "c8fee0a9"
+        "ad41aa31"
+    ],
+    [
+        "./robin-hood/traducoes/parte-3.es.js",
+        "c1271cb0"
     ],
     [
         "./robin-hood/traducoes/parte-4.en.js",
-        "cd9dfc69"
+        "4be52ea5"
+    ],
+    [
+        "./robin-hood/traducoes/parte-4.es.js",
+        "ffc310ba"
     ],
     [
         "./robin-hood/traducoes/parte-5.en.js",
-        "9fb67b4a"
+        "2b88816c"
+    ],
+    [
+        "./robin-hood/traducoes/parte-5.es.js",
+        "a2f093d6"
     ],
     [
         "./robin-hood/traducoes/parte-6.en.js",
-        "7893cda8"
+        "d48ece88"
+    ],
+    [
+        "./robin-hood/traducoes/parte-6.es.js",
+        "fa68ed05"
     ],
     [
         "./sobre.html",
-        "453e887c"
+        "b1057a48"
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",

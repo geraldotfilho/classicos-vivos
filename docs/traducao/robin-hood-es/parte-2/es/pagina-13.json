@@ -1,0 +1,61 @@
+{
+  "hash": "0b3d2e7e34",
+  "capitulo": "🪢 Capítulo 24 • Cuerda, viento y libertad",
+  "titulo": "Un rescate de puntillas",
+  "texto": "Cuando la luna redonda subió al cielo, el guardia de la puertecita empezó a roncar: ¡rrronc, pfff! Una hoja seca bajó dando vueltas y se le posó justo en la punta de la nariz. La nariz tembló, tembló… —¡Achís! —hizo el guardia, sin despertarse. La hoja salió volando, ¡y él roncó todavía más fuerte! Sin hacer ruido, la banda corrió hasta la parte de atrás de la Torre Vieja.\n\nPequeño Juan hizo girar el brazo una, dos y tres veces y, con toda su fuerza, lanzó hacia lo alto una {{CUERDA|CUER • DA|🪢}} muy larga. Clara atrapó la punta y la ató con un buen nudo a la piedra de la ventana. Después bajó despacito, bien agarrada y con los pies apoyados en el muro, hasta pisar la hierba blandita.\n\nEn ese mismo momento, lady Marian le echó a su amiga una {{CAPA|CA • PA|🧥}} verde sobre los hombros. Clara se colocó la capa y dejó por fuera lo que le quedaba del pañuelo rojo. ¡Aquel color era su marca!\n\nLos cinco amigos se dieron la mano y se marcharon de puntillas: un pasito, otro pasito. En un santiamén desaparecieron juntos en la oscuridad del {{BOSQUE|BOS • QUE|🌳}} de Sherwood. ¿Y el guardia? Allí seguía, en su banco, roncando como un oso en invierno.",
+  "cartoes": {
+    "pedidos": [
+      "corda",
+      "capa",
+      "floresta"
+    ],
+    "itens": [
+      {
+        "id": "porta",
+        "palavra": "CUERVO",
+        "emoji": "🐦",
+        "pegadinha": "¿Cuervo? ¡Un cuervo baja de la torre volando, pero Clara no tiene alas! ¡Vamos a probar otra vez!"
+      },
+      {
+        "id": "corda",
+        "palavra": "CUERDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "copa",
+        "palavra": "COPA",
+        "emoji": "🏆",
+        "pegadinha": "¿Copa? ¡Una copa brilla mucho en la estantería, pero no le tapa los hombros a Clara! ¡Vamos a elegir otra vez!"
+      },
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥"
+      },
+      {
+        "id": "festa",
+        "palavra": "BUQUE",
+        "emoji": "🚢",
+        "pegadinha": "¿Buque? ¡Un buque es un barco enorme, y aquí no hay mar, solo árboles! ¡Vamos a buscar la palabra correcta!"
+      },
+      {
+        "id": "floresta",
+        "palavra": "BOSQUE",
+        "emoji": "🌳"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude no resgate silencioso na Torre Velha! Olhe a figura lá em cima e toque na palavra certa. Cuidado com as pegadinhas!": "¡Ayuda en el rescate silencioso de la Torre Vieja! Mira el dibujo que brilla arriba y toca la palabra correcta. ¡Cuidado con las palabras tramposas!",
+    "À noite nos fundos da Torre Velha, o bando lança uma corda para Clara descer em segurança, entrega-lhe uma capa verde e foge silenciosamente para a Floresta de Xervedo": "De noche, detrás de la Torre Vieja, la banda lanza una cuerda para que Clara baje sin peligro, le da una capa verde y huye en silencio hacia el bosque de Sherwood",
+    "🪢 Resgate Silencioso Sob a Lua Cheia!": "🪢 ¡Rescate silencioso bajo la luna llena!",
+    "🪢 Para o resgate na Torre Velha:": "🪢 Para el rescate en la Torre Vieja:",
+    "CORDA": "CUERDA",
+    "CAPA": "CAPA",
+    "FLORESTA": "BOSQUE",
+    "SAÍRAM": "SE MARCHARON",
+    "🪢 Corda Firme na Janela! Clara Já Pode Descer!": "🪢 ¡Cuerda bien atada a la ventana! ¡Clara ya puede bajar!",
+    "🧥 Clara Livre no Chão, de Capa Verde e Lenço Escarlate!": "🧥 ¡Clara ya está abajo, libre, con capa verde y pañuelo escarlata!",
+    "🌳 Os Cinco Amigos Somem na Floresta Enquanto o Guarda Ronca!": "🌳 ¡Los cinco amigos desaparecen en el bosque mientras el guardia ronca!"
+  }
+}

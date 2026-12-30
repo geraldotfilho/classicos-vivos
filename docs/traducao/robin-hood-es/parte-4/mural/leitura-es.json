@@ -1,0 +1,149 @@
+[
+ {
+  "pagina": "01",
+  "de": "el sheriff volvió del camino con las tripas rugiendo",
+  "para": "el sheriff volvió de su viaje con las tripas rugiendo",
+  "motivo": "«Volver del camino» é decalque; na Parte 3 ele «se fue de viaje».",
+  "grave": true
+ },
+ {
+  "pagina": "01",
+  "de": "¡Pero si ellos mismos abrieron el portón y hasta le dijeron adiós a la carreta!",
+  "para": "¡Pero si ellos mismos habían abierto el portón y hasta le habían dicho adiós al carro!",
+  "motivo": "É anterior ao momento: pede mais-que-perfeito. E na Parte 3 é sempre «el carro», não «la carreta».",
+  "grave": true
+ },
+ {
+  "pagina": "01",
+  "de": "de la mesa y abrió de un tirón el",
+  "para": "de la mesa: ¡nada! Abrió de un tirón el",
+  "motivo": "Na Parte 3 Juan achou os papéis na mesa, debaixo desses livros, não na gaveta. Assim os fatos batem sem mexer na gaveta.",
+  "grave": false
+ },
+ {
+  "pagina": "01",
+  "de": "¡Alguien tenía unas pruebas con la letra del mismísimo sheriff!",
+  "para": "¡Alguien tenía unas pruebas escritas de su puño y letra!",
+  "motivo": "«Al sheriff… del mismísimo sheriff» parece falar de outro; e retoma a frase de Juan na Parte 3.",
+  "grave": false
+ },
+ {
+  "pagina": "02",
+  "de": "Entrar ahora a la fuerza no servía de nada.",
+  "para": "Entrar ahora a la fuerza no serviría de nada.",
+  "motivo": "É hipótese e vem seguida de «guardarían… esperarían»: pede condicional.",
+  "grave": false
+ },
+ {
+  "pagina": "03",
+  "de": "Traía novedades de la Aldea del Molino",
+  "para": "El cantor traía novedades de la Aldea del Molino",
+  "motivo": "Sem sujeito, parece que quem traz as novidades é a roda («el corro»).",
+  "grave": true
+ },
+ {
+  "pagina": "04",
+  "de": "con lo que un día le oyó a un viejo sabio",
+  "para": "con lo que un día le había oído a un viejo sabio",
+  "motivo": "É anterior ao que se conta: mais-que-perfeito.",
+  "grave": false
+ },
+ {
+  "pagina": "04",
+  "de": "«esperanzar no es sentarse a esperar, es levantarse y dar la mano…» Guardó",
+  "para": "«Esperanzar no es sentarse a esperar: es levantarse y dar la mano…». Guardó",
+  "motivo": "Citação depois de dois-pontos: maiúscula. Depois das aspas vai ponto, mesmo com reticências (RAE).",
+  "grave": false
+ },
+ {
+  "pagina": "05",
+  "de": "Y los saquitos para pagar esos plazos, ¿de dónde van a salir?",
+  "para": "Y el dinero para pagar esos plazos, ¿de dónde va a salir?",
+  "motivo": "Ninguém falou de «saquitos»: a criança não sabe do que são. E é a pergunta-chave da página.",
+  "grave": true
+ },
+ {
+  "pagina": "07",
+  "de": "de hombros caídos pasaba",
+  "para": "con los hombros caídos pasaba",
+  "motivo": "«De hombros caídos» descreve o corpo dela; aqui ela vai assim por tristeza.",
+  "grave": false
+ },
+ {
+  "pagina": "07",
+  "de": "¡y al olorcito del pan",
+  "para": "¡y el olorcito del pan",
+  "motivo": "«Seguir» coisa não leva «a»: «el olorcito».",
+  "grave": false
+ },
+ {
+  "pagina": "08",
+  "de": "todas las familias juntas le pidieron dinero prestado al barón. Le prometieron que",
+  "para": "todas las familias juntas le habían pedido dinero prestado al barón. Le habían prometido que",
+  "motivo": "Rosa conta algo anterior («se había desbordado»); com «pidieron» parece acontecer agora, depois da sopa.",
+  "grave": true
+ },
+ {
+  "pagina": "10",
+  "de": "Es el mensajero que lee en voz alta los avisos del reino.",
+  "para": "Así se llama al mensajero que lee en voz alta los avisos del reino.",
+  "motivo": "O «Es» no presente, logo depois de «caja», parece definir a caixa.",
+  "grave": false
+ },
+ {
+  "pagina": "11",
+  "de": "se ganó en el torneo…»",
+  "para": "se ganó en el torneo…».",
+  "motivo": "Falta o ponto final depois das aspas (RAE).",
+  "grave": false
+ },
+ {
+  "pagina": "11",
+  "de": "Sin darse ni cuenta",
+  "para": "Sin darse cuenta",
+  "motivo": "A ordem «sin darse ni cuenta» tropeça em voz alta; a fórmula normal é «sin darse cuenta».",
+  "grave": false
+ },
+ {
+  "pagina": "11",
+  "de": "¡no se perdió nada de lo que llegaba de fuera del palacio!",
+  "para": "¡no se perdió ni una sola noticia de fuera del palacio!",
+  "motivo": "«De lo que… de fuera del…» é duro de ler e não se sabe o que chega.",
+  "grave": false
+ },
+ {
+  "pagina": "14",
+  "de": "Mira la segunda letra: bos… que lleva una o.",
+  "para": "Mira la segunda letra: la palabra bosque lleva una o.",
+  "motivo": "Em voz alta, «bos… que lleva una o» se ouve como «bos, o que leva um o».",
+  "grave": true
+ },
+ {
+  "pagina": "14",
+  "de": "Mira el principio: bos… que no lleva ele.",
+  "para": "Mira el principio: la palabra bosque no lleva ele.",
+  "motivo": "O mesmo tropeço: o «que» se ouve como relativo.",
+  "grave": true
+ },
+ {
+  "pagina": "16",
+  "de": "¡Ve por el agua, Marian!",
+  "para": "¡Huye por el arroyo, Marian!",
+  "motivo": "«Ve por el agua» se entende como «vá buscar a água», sobretudo na América. «Huye por el arroyo» é a frase que a criança forma na atividade.",
+  "grave": true
+ },
+ {
+  "pagina": "17",
+  "de": "los molinos y las plazas de la aldea.",
+  "para": "los molinos y las plazas de las aldeas.",
+  "motivo": "Uma aldeia não tem várias praças; e logo se canta «por el reino entero».",
+  "grave": false
+ },
+ {
+  "pagina": "17",
+  "de": "Sin darse ni cuenta",
+  "para": "Sin darse cuenta",
+  "motivo": "Igual à página 11.",
+  "grave": false
+ }
+]

@@ -1,0 +1,61 @@
+{
+  "indice": 10,
+  "hash": "2e33900379",
+  "capitulo": "🏹 Capítulo 10 • Ladrões ou Justiceiros?",
+  "titulo": "Devolver Não É Roubar!",
+  "texto": "Mestre Tomé saiu livre pelo portão dos fundos. Na mesma hora, João Pequeno jogou três sacos de {{FARINHA|FA • RI • NHA|🍞}} em cada ombro. O grupo saiu correndo pela estrada, de casinha em casinha. Em cada porta, deixavam os dois sacos que os guardas tinham levado de manhã.\n\nBem nessa hora, o {{XERIFE|XE • RI • FE|😠}} dobrou a esquina com seus guardas. Viu a cela aberta, o depósito vazio e um grupo de verde perto das árvores. Ficou roxo como o próprio manto! Ele não queria contar que tinha prendido um homem sem prova. Então apontou o dedo e berrou: — Peguem esses ladrões! O bando de Robin Hood roubou a farinha do rei!\n\nRobin parou na beira da mata e falou bem alto, para a vila inteira ouvir a {{VERDADE|VER • DA • DE|✨}}: — Nós não somos ladrões! Devolver não é roubar! Essa farinha é das famílias, e o senhor tomou à força. E Mestre Tomé é um homem honesto, preso sem prova nenhuma!\n\nNas janelas, os moradores sorriam, abraçados à sua farinha. O Xerife batia o chapéu no chão, de tanta raiva. Mas, quando os guardas chegaram às árvores, não acharam ninguém. Os cinco amigos já tinham sumido nas folhas de Xervedo.",
+  "frases": [
+    [
+      "s1: Mestre Tomé saiu livre pelo portão dos fundos.",
+      "s2: Na mesma hora, João Pequeno jogou três sacos de FARINHA em cada ombro.",
+      "s3: O grupo saiu correndo pela estrada, de casinha em casinha.",
+      "s4: Em cada porta, deixavam os dois sacos que os guardas tinham levado de manhã."
+    ],
+    [
+      "s5: Bem nessa hora, o XERIFE dobrou a esquina com seus guardas.",
+      "s6: Viu a cela aberta, o depósito vazio e um grupo de verde perto das árvores.",
+      "s7: Ficou roxo como o próprio manto!",
+      "s8: Ele não queria contar que tinha prendido um homem sem prova.",
+      "s9: Então apontou o dedo e berrou: — Peguem esses ladrões!",
+      "s10: O bando de Robin Hood roubou a farinha do rei!"
+    ],
+    [
+      "s11: Robin parou na beira da mata e falou bem alto, para a vila inteira ouvir a VERDADE: — Nós não somos ladrões!",
+      "s12: Devolver não é roubar!",
+      "s13: Essa farinha é das famílias, e o senhor tomou à força.",
+      "s14: E Mestre Tomé é um homem honesto, preso sem prova nenhuma!"
+    ],
+    [
+      "s15: Nas janelas, os moradores sorriam, abraçados à sua farinha.",
+      "s16: O Xerife batia o chapéu no chão, de tanta raiva.",
+      "s17: Mas, quando os guardas chegaram às árvores, não acharam ninguém.",
+      "s18: Os cinco amigos já tinham sumido nas folhas de Xervedo."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na beira da Floresta de Xervedo, Robin Hood rebate o Xerife furioso enquanto João Pequeno, Lady Mariana, Grilo e Mestre Tomé devolvem os sacos de farinha às famílias",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏹 Devolver o Pão Tomado Não É Roubar!",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "XERIFE",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDADE",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

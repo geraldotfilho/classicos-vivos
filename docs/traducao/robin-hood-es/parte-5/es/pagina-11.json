@@ -1,0 +1,60 @@
+{
+  "hash": "c69b9d35aa",
+  "capitulo": "🏮 Capítulo 70 • Faroles en el camino",
+  "titulo": "Un río de luces hacia la colina",
+  "texto": "Al caer la noche, la gente de las aldeas se reunió en el camino, cada uno con su {{FAROL|FA • ROL|🏮}} y una tela verde en el brazo. Delante iban Marian y doña Rosa, con maestra Helena, el juez y los guardias de la cinta. Detrás venían familias enteras: abuelos, madres, padres y niños a hombros.\n\nLa fila de lucecitas serpenteaba como un río de luciérnagas, rumbo a la colina. Nadie iba a pelear ni a hacer daño: solo llevaban faroles, pan calentito y muchísimas ganas de que los escucharan y los respetaran, como se merecían. ¡Los {{NIÑOS|NI • ÑOS|🧒}} llevaban dos pancartas con el estribillo, pintadas a toda prisa y con todas las letras pegadas!\n\nEl camino pasaba al pie de la cárcel. Por la ventanita de la celda, la banda vio las lucecitas allá abajo. —¡Mirad, es el pueblo entero! —susurró Grillo, subido a los hombros de Pequeño Juan. Robin se agarró a la reja, con los ojos brillantes. A Cauá no le cabía la sonrisa en la cara: ¡su canción había echado a andar!\n\nFuera de la cárcel, Bastián, el guardia, reconoció entre la gente a su {{FAMILIA|FA • MI • LIA|👨‍👩‍👧‍👦}}: su mujer y sus dos hijos, con los faroles en alto. Los saludó agitando el brazo entero, y la llave de latón le bailó en la cintura: ¡clin, clin!",
+  "cartoes": {
+    "tipo": "separar",
+    "ordem": [
+      "mao",
+      "mar"
+    ],
+    "itens": [
+      {
+        "id": "mao",
+        "emoji": "🤝",
+        "frase": "ES DAR LA MANO",
+        "pista": "¡Las letras de la pancarta están todas pegadas! Escucha: es… dar… la… mano. Toca la última letra de cada palabra.",
+        "fala": "¡Es dar la mano! Son cuatro palabras: es, dar, la, mano. ¡Hasta las más chiquititas, es y la, son palabras enteras!",
+        "dicas": {
+          "1": "¡Casi! Esa palabrita tiene dos letras. Escucha cómo termina: esss. ¡Toca la ese!",
+          "3": "¡Demasiado pronto! Escucha: es… dar… la… mano. ¡Dar tiene tres letras!",
+          "4": "Da es una palabra, sí, pero aquí dice dar. ¡Termina con el sonido de la erre!",
+          "6": "La letra ele, sola, no es una palabra. Escucha: es… dar… la… mano. ¡La palabrita es la!",
+          "8": "La letra eme, sola, no es una palabra. Mano es una palabra entera: ¡no se separa!",
+          "9": "¡Mano es una sola palabra, con dos trocitos! Los trocitos se quedan juntos: mano.",
+          "10": "¡Mano es una palabra entera: no se separa! Escucha: mano."
+        }
+      },
+      {
+        "id": "mar",
+        "emoji": "🌊",
+        "frase": "JUNTOS TENEMOS FUERZA DE MAR",
+        "pista": "¡Ahora, la pancarta grande! Escucha: juntos… tenemos… fuerza… de… mar. Toca la última letra de cada palabra.",
+        "fala": "¡Juntos tenemos fuerza de mar! Yo solo soy una gotita, ¡pero juntos somos un mar de gente!",
+        "dicas": {
+          "3": "¡Juntos es una sola palabra, con dos trocitos! Los trocitos se quedan pegados: juntos.",
+          "5": "Junto es una palabra, sí, pero aquí somos muchos: juntos. ¡Termina con el sonido de la ese!",
+          "8": "Te es una palabra, sí, pero escucha: juntos… tenemos. ¡Tenemos es más larga!",
+          "10": "¡Tenemos es una sola palabra, con tres trocitos! Los trocitos se quedan pegados: tenemos.",
+          "12": "¡Casi, casi! Falta el sonido del final: tenemosss. ¡Toca la ese!",
+          "16": "Fue es una palabra, sí, pero escucha: tenemos… fuerza. ¡Fuerza es más larga!",
+          "17": "¡Fuerza es una sola palabra, con dos trocitos! Los trocitos se quedan pegados: fuerza.",
+          "20": "¡Casi! Escucha la palabrita: de. Tiene dos letras. ¡Toca la e!",
+          "22": "La letra eme, sola, no es una palabra. Mar es una palabra entera, muy cortita: ¡mar!",
+          "23": "¡Mar es una palabra entera, muy cortita! No se separa: mar."
+        }
+      }
+    ]
+  },
+  "textos": {
+    "As crianças pintaram as faixas com tanta pressa que as palavras ficaram grudadas! Leia devagarinho e toque na última letra de cada palavra para abrir um espacinho.": "¡Los niños pintaron las pancartas con tanta prisa que las palabras se quedaron pegadas! Lee despacito y toca la última letra de cada palabra para abrir un huequito.",
+    "À noite, uma longa fila de lanternas sobe a estrada rumo ao palácio; crianças levam faixas verdes, e da janelinha da cela o bando vê as luzes passando": "De noche, una larga fila de faroles sube por el camino hacia el palacio; los niños llevan pancartas verdes y, desde la ventanita de la celda, la banda ve pasar las luces",
+    "🏮 As Aldeias se Juntam na Estrada": "🏮 Las aldeas se juntan en el camino",
+    "🏮 As faixas das crianças:": "🏮 Las pancartas de los niños:",
+    "CRIANÇAS": "NIÑOS",
+    "FAMÍLIA": "FAMILIA",
+    "🤝 \"É Dar a Mão\": a Primeira Faixa Sobe!": "🤝 «Es dar la mano»: ¡arriba la primera pancarta!",
+    "🏮 \"Juntos Temos Força de Mar\": a Estrada Inteira se Acende!": "🏮 «Juntos tenemos fuerza de mar»: ¡se enciende el camino entero!"
+  }
+}

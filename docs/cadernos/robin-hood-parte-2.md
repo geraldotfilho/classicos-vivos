@@ -282,6 +282,17 @@ Págs. 3, 11 e 13 (gravuras sequenciais): o controle sem som são os cartões; s
 
 ## 8. Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-2.es.js`](../../robin-hood/traducoes/parte-2.es.js), montado de [`docs/traducao/robin-hood-es/parte-2/es/`](../traducao/robin-hood-es/parte-2/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 2 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-2/mural/`.
+- As legendas do voo da flecha, que o código escrevia só em português, passam pelo dicionário (`trCena`); o inglês ganhou o mesmo conserto.
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 14: o bando vai "à feira", e até ali só se falou do campeonato;
+  - caps. 18 e 19: o Xerife desce do palanque duas vezes; "os dois guardas" aparecem sem ter sido apresentados;
+  - cap. 20: o Xerife "não quis ouvir Clara", que não está na praça;
+  - cap. 23: o guarda "sempre cochilava", mas Clara só passou uma noite na torre;
+  - cap. 17 × P3 cap. 39: a trapaça é decidida na hora, mas a carta já mandava montar a barreira.
+
 ### Inglês (en-GB) — 2026-12-17, publicado
 
 - **Arquivo:** [`robin-hood/traducoes/parte-2.en.js`](../../robin-hood/traducoes/parte-2.en.js) (16 páginas, 119 textos), montado de [`docs/traducao/robin-hood-en/parte-2/en/`](../traducao/robin-hood-en/parte-2/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 2 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

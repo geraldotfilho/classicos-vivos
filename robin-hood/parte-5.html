@@ -502,6 +502,26 @@
        + Mapa de papel recortado ficando verde (Cap. 63) + Sincronia do Cap. 67.
        (todo acesso a document/window protegido para tools/exportar-frases.mjs)
        ========================================================================= */
+    /* Texto que o controlador escreve direto na cena (legendas, botões, placas): passa pelo dicionário do idioma
+       (robin-hood/traducoes/parte-5.<idioma>.js, `textos`); sem tradução, fica o português (2026-12-30). */
+    const trCena = (txt) => {
+        const d = window.TRADUCOES && window.TRADUCOES[String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase()];
+        return (d && d.textos && d.textos[txt]) || txt;
+    };
+    /* Botões e desenhos com texto fixo no HTML: `data-tr` guarda o português (data-tr-aria, o rótulo de leitor de tela) */
+    const traduzirFixos = () => {
+        document.querySelectorAll('[data-tr]').forEach(el => { el.textContent = trCena(el.dataset.tr); });
+        document.querySelectorAll('[data-tr-aria]').forEach(el => el.setAttribute('aria-label', trCena(el.dataset.trAria)));
+    };
+    const rotularFixo = (btn, txt, pt) => {
+        if (txt) { txt.dataset.tr = pt; txt.textContent = trCena(pt); }
+        btn.dataset.trAria = pt;
+        btn.setAttribute('aria-label', trCena(pt));
+    };
+    if (typeof document !== 'undefined' && typeof MutationObserver !== 'undefined') {
+        new MutationObserver(traduzirFixos).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+        window.addEventListener('load', traduzirFixos);
+    }
     const RH5 = (() => {
         const CANCOES = {
             7: {
@@ -628,6 +648,64 @@
                         { ini: 67.65, fim: 71.85, texto: 'Hope, hope — come and hope with me!' }
                     ]
                 }
+            },
+            /* Espanhol (2026-12-30): só o texto. Toca a gravação portuguesa, e `legendas` traduz cada verso, na mesma
+               ordem e nos mesmos tempos (docs/traducao/robin-hood-es/CANCOES.md) */
+            es: {
+                ui: { pausar: 'Parar la canción' },
+                7: {
+                    rotulo: 'Escuchar el Blues de la Armónica (en portugués)',
+                    legendas: [
+                        'Entró el sol por la ventana,',
+                        '¡nuestra celda está más clara!',
+                        'Don Juca, maestro cestero,',
+                        '¡toca, toca, compañero!',
+                        'Suena, armónica, con fuerza,',
+                        '¡para que el miedo no crezca!',
+                        'Dad palmas sin descansar,',
+                        '¡la justicia va a ganar!',
+                        'Tela verde en plena plaza,',
+                        '¡y hasta en la cola de la vaca!',
+                        'Nuestra banda sonrió:',
+                        '¡Marian ya lo consiguió!',
+                        'Suena, armónica, con fuerza,',
+                        '¡para que el miedo no crezca!',
+                        'Dad palmas sin descansar,',
+                        '¡la justicia va a ganar!'
+                    ]
+                },
+                12: {
+                    rotulo: 'Escuchar el himno Esperanzar (en portugués)',
+                    legendas: [
+                        'Sale el pueblo ya sin miedo,',
+                        'van llegando las aldeas,',
+                        'la verdad va por delante',
+                        '¡y el camino se nos llena!',
+                        'En los muros del palacio',
+                        'el portón tiene que abrir:',
+                        'cuando el pueblo canta junto,',
+                        '¡hasta el rey nos va a oír!',
+                        'Esperanzar, esperanzar',
+                        'no es sentarse a esperar:',
+                        'es levantarse y dar la mano,',
+                        '¡es sembrar y caminar!',
+                        'Solo soy una gotita,',
+                        '¡juntos tenemos fuerza de mar!',
+                        '¡Esperanzar, esperanzar!',
+                        'Con la justicia en el pecho',
+                        'marchamos con alegría:',
+                        'el sol brilla para todos,',
+                        '¡va a nacer un nuevo día!',
+                        'Esperanzar, esperanzar',
+                        'no es sentarse a esperar:',
+                        'es levantarse y dar la mano,',
+                        '¡es sembrar y caminar!',
+                        'Solo soy una gotita,',
+                        '¡juntos tenemos fuerza de mar!',
+                        '¡Esperanzar, esperanzar!',
+                        '¡Esperanzar, esperanzar!'
+                    ]
+                }
             }
         };
 
@@ -647,7 +725,9 @@
             return {
                 ...base,
                 rotulo: doIdioma.rotulo || base.rotulo,
-                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, mapaPalco: doIdioma.mapaPalco } : {})
+                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, mapaPalco: doIdioma.mapaPalco } : {}),
+                // Sem gravação própria (espanhol): toca a portuguesa, e `legendas` traduz os versos nos tempos dela
+                ...(!gravada && doIdioma.legendas ? { versos: base.versos.map((v, i) => ({ ...v, texto: doIdioma.legendas[i] || v.texto })) } : {})
             };
         }
 
@@ -1428,7 +1508,7 @@
 
         function legenda(txt) {
             const b = typeof document !== 'undefined' && document.getElementById('lens-badge-4');
-            if (b && txt) b.textContent = txt;
+            if (b && txt) b.textContent = trCena(txt);
         }
 
         function atualizarBotoes(visivel) {
@@ -1441,8 +1521,7 @@
                 const ico = btn.querySelector('.rh5-nota-ico');
                 const txt = btn.querySelector('.rh5-btn-txt');
                 if (ico) ico.textContent = visivel ? '🌾' : '🗺️';
-                if (txt) txt.textContent = visivel ? 'Voltar para a estrada' : 'Ver o mapa ficar verde';
-                btn.setAttribute('aria-label', visivel ? 'Voltar para a estrada' : 'Ver o mapa ficar verde');
+                rotularFixo(btn, txt, visivel ? 'Voltar para a estrada' : 'Ver o mapa ficar verde');
             }
             if (btnRever) {
                 btnRever.style.display = visivel ? 'inline-flex' : 'none';
@@ -1701,7 +1780,7 @@
                 const a = reduzido() ? 1 : suave((t - (v.tChega + 0.15)) / 0.45);
                 if (a > 0) {
                     const ly = v.id === 1 ? v.y + 84 : v.id === 4 ? v.y + 92 : v.y + 74;
-                    pill(ctx, v.x, ly, v.nome, a * 0.96);
+                    pill(ctx, v.x, ly, trCena(v.nome), a * 0.96);
                 }
             });
 
@@ -1714,7 +1793,7 @@
                     st.marcos.add(v.id);
                     tocarNota(v.id);
                     soltarFolhas(v.x, v.y, 14);
-                    legenda(`💚 ${v.nome} Ganhou Panos Verdes!`);
+                    legenda(`💚 ${trCena(v.nome)} ${trCena('Ganhou Panos Verdes!')}`);
                     if (v.id === 4) {
                         tocarAguaRoda();
                     }
@@ -1789,19 +1868,19 @@
 
         function htmlMapa() {
             return `<div id="rh5-mapa-p4" class="rh5-mapa-palco" aria-hidden="true">
-                <canvas id="rh5-mapa-canvas" class="rh5-mapa-canvas" role="img" aria-label="Mapa-maquete 3D em papel recortado do reino ficando verde aldeia por aldeia"></canvas>
+                <canvas id="rh5-mapa-canvas" class="rh5-mapa-canvas" role="img" data-tr-aria="Mapa-maquete 3D em papel recortado do reino ficando verde aldeia por aldeia" aria-label="Mapa-maquete 3D em papel recortado do reino ficando verde aldeia por aldeia"></canvas>
             </div>`;
         }
 
         function htmlBotao() {
             return `<div class="rh5-musica-barra">
-                <button type="button" id="rh5-btn-mapa-4" class="rh5-btn-cancao" data-rh5-mapa="4" aria-pressed="false" aria-label="Ver o mapa ficar verde">
+                <button type="button" id="rh5-btn-mapa-4" class="rh5-btn-cancao" data-rh5-mapa="4" aria-pressed="false" data-tr-aria="Ver o mapa ficar verde" aria-label="Ver o mapa ficar verde">
                     <span class="rh5-nota-ico" aria-hidden="true">🗺️</span>
-                    <span class="rh5-btn-txt">Ver o mapa ficar verde</span>
+                    <span class="rh5-btn-txt" data-tr="Ver o mapa ficar verde">Ver o mapa ficar verde</span>
                 </button>
-                <button type="button" id="rh5-btn-mapa-rever" class="rh5-btn-cancao" data-rh5-mapa-rever="4" style="display:none" aria-label="Rever o mapa ficando verde">
+                <button type="button" id="rh5-btn-mapa-rever" class="rh5-btn-cancao" data-rh5-mapa-rever="4" style="display:none" data-tr-aria="Rever o mapa ficando verde" aria-label="Rever o mapa ficando verde">
                     <span class="rh5-nota-ico" aria-hidden="true">🔄</span>
-                    <span class="rh5-btn-txt">Ver de novo</span>
+                    <span class="rh5-btn-txt" data-tr="Ver de novo">Ver de novo</span>
                 </button>
             </div>`;
         }
@@ -1951,7 +2030,7 @@
 
         function legenda(txt) {
             const b = document.getElementById('lens-badge-1');
-            if (b && txt) b.textContent = txt;
+            if (b && txt) b.textContent = trCena(txt);
         }
 
         function atualizarHotspots(s, tx, ty, bw, bh) {
@@ -1994,8 +2073,7 @@
                 const ico = btnPan.querySelector('.rh5-nota-ico');
                 const txt = btnPan.querySelector('.rh5-btn-txt');
                 if (ico) ico.textContent = noBrejo ? '🌊' : '👣';
-                if (txt) txt.textContent = noBrejo ? 'Voltar para Mariana no riacho' : 'Seguir as pegadas até o brejo';
-                btnPan.setAttribute('aria-label', noBrejo ? 'Voltar para Mariana no riacho' : 'Seguir as pegadas até o brejo');
+                rotularFixo(btnPan, txt, noBrejo ? 'Voltar para Mariana no riacho' : 'Seguir as pegadas até o brejo');
             }
         }
 
@@ -2321,7 +2399,7 @@
                                 <rect x="-74" y="-26" width="148" height="48" rx="24" fill="#FFFBEB" stroke="#15803D" stroke-width="4" />
                                 <polygon points="10,20 26,34 30,18" fill="#FFFBEB" stroke="#15803D" stroke-width="4" stroke-linejoin="round" />
                                 <polygon points="8,16 32,16 26,26" fill="#FFFBEB" />
-                                <text x="0" y="6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#166534">croac!</text>
+                                <text x="0" y="6" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="28" fill="#166534" data-tr="croac!">croac!</text>
                             </g>
                         </g>
                     </svg>
@@ -2331,13 +2409,13 @@
 
         function htmlControles() {
             return `<div class="rh5-musica-barra">
-                <button type="button" id="rh5-p1-btn-seguir" class="rh5-btn-cancao" data-rh5-p1="seguir" aria-pressed="false" aria-label="Seguir as pegadas até o brejo">
+                <button type="button" id="rh5-p1-btn-seguir" class="rh5-btn-cancao" data-rh5-p1="seguir" aria-pressed="false" data-tr-aria="Seguir as pegadas até o brejo" aria-label="Seguir as pegadas até o brejo">
                     <span class="rh5-nota-ico" aria-hidden="true">👣</span>
-                    <span class="rh5-btn-txt">Seguir as pegadas até o brejo</span>
+                    <span class="rh5-btn-txt" data-tr="Seguir as pegadas até o brejo">Seguir as pegadas até o brejo</span>
                 </button>
-                <button type="button" id="rh5-p1-btn-coachar" class="rh5-btn-cancao" data-rh5-p1="coachar" aria-label="Ouvir o sapo coachar">
+                <button type="button" id="rh5-p1-btn-coachar" class="rh5-btn-cancao" data-rh5-p1="coachar" data-tr-aria="Ouvir o sapo coachar" aria-label="Ouvir o sapo coachar">
                     <span class="rh5-nota-ico" aria-hidden="true">🐸</span>
-                    <span class="rh5-btn-txt">Croac!</span>
+                    <span class="rh5-btn-txt" data-tr="Croac!">Croac!</span>
                 </button>
             </div>`;
         }

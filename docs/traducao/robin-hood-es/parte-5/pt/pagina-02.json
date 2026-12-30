@@ -1,0 +1,65 @@
+{
+  "indice": 2,
+  "hash": "c0ab3d1adb",
+  "capitulo": "🌾 Capítulo 61 • As Terras do Rio",
+  "titulo": "O Primeiro Pano Verde",
+  "texto": "Ainda era noite quando Mariana chegou à Vila do Rio, onde a roça é de todas as famílias juntas. Toc, toc! Dona Rosa abriu a porta com uma lamparina: — Mariana! Entre, entre! Nossa casa é de vocês, lembra?\n\nNo terreiro, as famílias fizeram uma roda. Mariana mostrou as três {{PROVAS|PRO • VAS|🔎}}: o rascunho do cartaz com carimbo roxo, a carta da barreira e o recibo da Flecha de Ouro. Dona Rosa ergueu o seu recibo, o da dívida paga ao Barão: — Papel assinado salvou nossas terras! E Mariana contou o plano: — O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro!\n\nDona Rosa perguntou à roda quem ia junto. Subiu uma {{MÃO|MÃO|✋}}, depois outra, depois mais outra, até não sobrar nenhuma no colo. Uma lavradora rasgou a ponta de um pano verde, verde feito o bando, e amarrou no braço. Era o primeiro sinal.\n\nLogo cada família tinha um pano verde no braço. Dona Rosa riscou o chão com um graveto: aqui, o rio; ali, o moinho; lá, a feira. O {{GALO|GA • LO|🐓}} nem tinha cantado, e as terras do rio já eram as primeiras a ficar verdes.",
+  "frases": [
+    [
+      "s1: Ainda era noite quando Mariana chegou à Vila do Rio, onde a roça é de todas as famílias juntas.",
+      "s2: Toc, toc!",
+      "s3: Dona Rosa abriu a porta com uma lamparina: — Mariana!",
+      "s4: Entre, entre!",
+      "s5: Nossa casa é de vocês, lembra?"
+    ],
+    [
+      "s6: No terreiro, as famílias fizeram uma roda.",
+      "s7: Mariana mostrou as três PROVAS: o rascunho do cartaz com carimbo roxo, a carta da barreira e o recibo da Flecha de Ouro.",
+      "s8: Dona Rosa ergueu o seu recibo, o da dívida paga ao Barão: — Papel assinado salvou nossas terras!",
+      "s9: E Mariana contou o plano: — O rei não recebe uma pessoa da vila, mas não vai conseguir deixar de ouvir o povo inteiro!"
+    ],
+    [
+      "s10: Dona Rosa perguntou à roda quem ia junto.",
+      "s11: Subiu uma MÃO, depois outra, depois mais outra, até não sobrar nenhuma no colo.",
+      "s12: Uma lavradora rasgou a ponta de um pano verde, verde feito o bando, e amarrou no braço.",
+      "s13: Era o primeiro sinal."
+    ],
+    [
+      "s14: Logo cada família tinha um pano verde no braço.",
+      "s15: Dona Rosa riscou o chão com um graveto: aqui, o rio; ali, o moinho; lá, a feira.",
+      "s16: O GALO nem tinha cantado, e as terras do rio já eram as primeiras a ficar verdes."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na Vila do Rio, de madrugada, Dona Rosa e as famílias lavradoras fazem uma roda perto do fogão enquanto Mariana mostra as três provas e uma lavradora amarra um pano verde no braço",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 O Primeiro Pano Verde",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PROVAS",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MÃO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GALO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

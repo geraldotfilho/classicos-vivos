@@ -145,9 +145,16 @@ function conferirPagina(i, livro, tr, avisar, errar) {
             else if (a.paragrafo) onde = trPar[a.paragrafo - 1] || [];
             const achou = onde.some(f => Texto.textoDaFrase(f.frase).toLocaleUpperCase(idioma).includes(palavra.toLocaleUpperCase(idioma)));
             // Trecho que a criança toca: o motor o procura inteiro, dentro de uma frase só e fora das palavras-chave
-            const inteiro = (x) => new RegExp(`(?<![\\p{L}\\d])${palavra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d])`, 'iu').test(x);
-            const tocavel = (cena.narracaoAcoes || []).some(x => x.em === a && x.tocavel);
-            if (achou && tocavel && !onde.some(f => f.frase.partes.some(x => x.tipo !== 'palavra' && inteiro(x.texto)))) errar(`página ${i}: o trecho tocável "${palavra}" precisa estar inteiro numa frase só, sem palavra-chave no meio`);
+            const inteiro = (x, trecho = palavra) => new RegExp(`(?<![\\p{L}\\d])${trecho.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d])`, 'iu').test(x);
+            // `tocavel: true` toca a própria âncora; `tocavel: 'trecho'` toca outro trecho, que também passa pelo dicionário
+            const acaoTocavel = (cena.narracaoAcoes || []).find(x => x.em === a && x.tocavel);
+            if (achou && acaoTocavel) {
+                const pt = typeof acaoTocavel.tocavel === 'string' ? acaoTocavel.tocavel : null;
+                const trecho = pt ? String(dic[pt] || pt) : palavra;
+                // Se no próprio português o trecho só existe como palavra-chave, não há o que cobrar
+                const noPt = ptPar.flat().some(f => f.frase.partes.some(x => x.tipo !== 'palavra' && inteiro(x.texto, pt || a.palavra)));
+                if (noPt && !onde.some(f => f.frase.partes.some(x => x.tipo !== 'palavra' && inteiro(x.texto, trecho)))) errar(`página ${i}: o trecho tocável "${trecho}"${pt ? ` (de "${pt}")` : ''} precisa estar inteiro numa frase só do mesmo lugar da âncora, sem palavra-chave no meio`);
+            }
             if (!achou) errar(`página ${i}: a âncora "${a.palavra}" vira "${palavra}" no dicionário, mas não aparece ${a.frase ? 'na frase ' + a.frase : a.paragrafo ? 'no parágrafo ' + a.paragrafo : 'no texto'} traduzido`);
         }
     }

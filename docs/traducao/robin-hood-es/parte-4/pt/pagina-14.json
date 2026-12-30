@@ -1,0 +1,230 @@
+{
+  "indice": 14,
+  "hash": "1adf756d56",
+  "capitulo": "🏃 Capítulo 56 • O Cantor Procurado",
+  "titulo": "Então Vocês Existem Mesmo!",
+  "texto": "Na feira de Nortigão, um guarda reconheceu Cauã pelo desenho do cartaz e apontou o dedo! Três guardas vieram fechando o cerco. De repente, uma mão ágil puxou Cauã pela manga para dentro de um {{BECO|BE • CO|🏘️}} estreito entre duas casas: era Grilo, piscando e fazendo sinal para correr!\n\nOs dois dispararam pelas ruelas, deixando os guardas perdidos lá atrás, e mergulharam na {{MATA|MA • TA|🌳}} verde de Xervedo. Depois de cruzar o Riacho Fundo, chegaram ofegantes à clareira do Grande Carvalho, onde Robin Hood, Lady Mariana, João Pequeno, Mestre Tomé, Clara e Mestra Marta esperavam.\n\nCauã parou de boca aberta, abraçado ao alaúde: — Então vocês existem mesmo! Robin deu uma risada alegre e apertou a mão dele: — E você canta melhor do que a gente luta! Todos bateram palmas, recebendo o novo amigo.\n\nSó que, na pressa da corrida pela trilha úmida, os dois deixaram dois pares de pegadas fundas na {{LAMA|LA • MA|👣}}. Bem atrás, entre as samambaias, Gisberto se agachou sem fazer ruído, olhou aquelas marcas frescas e abriu um sorriso frio: agora tinha o caminho até o esconderijo!",
+  "frases": [
+    [
+      "s1: Na feira de Nortigão, um guarda reconheceu Cauã pelo desenho do cartaz e apontou o dedo!",
+      "s2: Três guardas vieram fechando o cerco.",
+      "s3: De repente, uma mão ágil puxou Cauã pela manga para dentro de um BECO estreito entre duas casas: era Grilo, piscando e fazendo sinal para correr!"
+    ],
+    [
+      "s4: Os dois dispararam pelas ruelas, deixando os guardas perdidos lá atrás, e mergulharam na MATA verde de Xervedo.",
+      "s5: Depois de cruzar o Riacho Fundo, chegaram ofegantes à clareira do Grande Carvalho, onde Robin Hood, Lady Mariana, João Pequeno, Mestre Tomé, Clara e Mestra Marta esperavam."
+    ],
+    [
+      "s6: Cauã parou de boca aberta, abraçado ao alaúde: — Então vocês existem mesmo!",
+      "s7: Robin deu uma risada alegre e apertou a mão dele: — E você canta melhor do que a gente luta!",
+      "s8: Todos bateram palmas, recebendo o novo amigo."
+    ],
+    [
+      "s9: Só que, na pressa da corrida pela trilha úmida, os dois deixaram dois pares de pegadas fundas na LAMA.",
+      "s10: Bem atrás, entre as samambaias, Gisberto se agachou sem fazer ruído, olhou aquelas marcas frescas e abriu um sorriso frio: agora tinha o caminho até o esconderijo!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "beco",
+        "frase": "Por onde Grilo puxa Cauã para escapar da feira?",
+        "opcoes": [
+          {
+            "texto": "BICO",
+            "dica": "Bico? Bico é de passarinho! Olhe a segunda letra: be... co tem ê, não í!"
+          },
+          {
+            "texto": "BECO",
+            "certa": true
+          },
+          {
+            "texto": "BOCA",
+            "dica": "Boca? Ninguém se esconde dentro de uma boca! Leia devagarinho: be... co!"
+          }
+        ],
+        "pista": "Por onde Grilo puxa Cauã para escapar da feira? Leia bem as três palavras!",
+        "fala": "Pelo beco! Grilo puxa Cauã depressa pelo beco estreito!",
+        "emoji": "🏘️"
+      },
+      {
+        "id": "mata",
+        "frase": "Depois do beco, para onde os dois correm para se esconder?",
+        "opcoes": [
+          {
+            "texto": "MALA",
+            "dica": "Mala? Cauã e Grilo não cabem numa mala! Olhe o final: ma... ta termina com tá, de tatu!"
+          },
+          {
+            "texto": "MAPA",
+            "dica": "Mapa? Mapa é de papel, não dá para correr dentro dele! Procure ma... ta, com tê!"
+          },
+          {
+            "texto": "MATA",
+            "certa": true
+          }
+        ],
+        "pista": "Depois do beco, para onde os dois correm para se esconder?",
+        "fala": "Para a mata! Entre as árvores verdes, os guardas não alcançam!",
+        "emoji": "🌳"
+      },
+      {
+        "id": "lama",
+        "frase": "Onde ficam marcadas as pegadas deles na trilha?",
+        "opcoes": [
+          {
+            "texto": "LAMA",
+            "certa": true
+          },
+          {
+            "texto": "LATA",
+            "dica": "Lata? Pegada não afunda numa lata! Olhe a segunda parte: la... ma tem eme!"
+          },
+          {
+            "texto": "CAMA",
+            "dica": "Cama? Não tem cama no meio da trilha! Começa com ele: la... ma!"
+          }
+        ],
+        "pista": "Onde ficam marcadas as pegadas deles na trilha?",
+        "fala": "Na lama! Os dois chegaram ao Grande Carvalho, mas deixaram pegadas na lama!",
+        "emoji": "👣"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "🏃 Rota até Xervedo:",
+    "itens": [
+      {
+        "id": "beco",
+        "emoji": "🏘️",
+        "frase": "Por onde Grilo puxa Cauã para escapar da feira?",
+        "pista": "Por onde Grilo puxa Cauã para escapar da feira? Leia bem as três palavras!",
+        "fala": "Pelo beco! Grilo puxa Cauã depressa pelo beco estreito!",
+        "opcoes": [
+          {
+            "texto": "BICO",
+            "dica": "Bico? Bico é de passarinho! Olhe a segunda letra: be... co tem ê, não í!"
+          },
+          {
+            "texto": "BECO",
+            "certa": true
+          },
+          {
+            "texto": "BOCA",
+            "dica": "Boca? Ninguém se esconde dentro de uma boca! Leia devagarinho: be... co!"
+          }
+        ]
+      },
+      {
+        "id": "mata",
+        "emoji": "🌳",
+        "frase": "Depois do beco, para onde os dois correm para se esconder?",
+        "pista": "Depois do beco, para onde os dois correm para se esconder?",
+        "fala": "Para a mata! Entre as árvores verdes, os guardas não alcançam!",
+        "opcoes": [
+          {
+            "texto": "MALA",
+            "dica": "Mala? Cauã e Grilo não cabem numa mala! Olhe o final: ma... ta termina com tá, de tatu!"
+          },
+          {
+            "texto": "MAPA",
+            "dica": "Mapa? Mapa é de papel, não dá para correr dentro dele! Procure ma... ta, com tê!"
+          },
+          {
+            "texto": "MATA",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "lama",
+        "emoji": "👣",
+        "frase": "Onde ficam marcadas as pegadas deles na trilha?",
+        "pista": "Onde ficam marcadas as pegadas deles na trilha?",
+        "fala": "Na lama! Os dois chegaram ao Grande Carvalho, mas deixaram pegadas na lama!",
+        "opcoes": [
+          {
+            "texto": "LAMA",
+            "certa": true
+          },
+          {
+            "texto": "LATA",
+            "dica": "Lata? Pegada não afunda numa lata! Olhe a segunda parte: la... ma tem eme!"
+          },
+          {
+            "texto": "CAMA",
+            "dica": "Cama? Não tem cama no meio da trilha! Começa com ele: la... ma!"
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.",
+      "onde": [
+        "página 14: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na feira de Nortigão, três guardas avançam sobre Cauã enquanto Grilo espia na boca de um beco estreito entre duas casas, piscando e chamando o cantor",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏃 Grilo Chama Cauã para Dentro do Beco!",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🏃 Rota até Xervedo:",
+      "onde": [
+        "página 14: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "BECO",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MATA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LAMA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🏘️ Pelo Beco Estreito, Deixando os Guardas para Trás!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌳 Mergulho na Mata Verde de Xervedo!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "👣 Recepção no Grande Carvalho — e Pegadas na Lama!",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

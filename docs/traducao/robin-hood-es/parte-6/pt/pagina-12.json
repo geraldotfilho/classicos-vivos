@@ -1,0 +1,99 @@
+{
+  "indice": 12,
+  "hash": "4c842fda9e",
+  "capitulo": "🏥 Capítulo 83 • O Reino que Cuida",
+  "titulo": "Para Onde Vai o Imposto Justo",
+  "texto": "Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas. A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de {{CUIDADO|CUI • DA • DO|❤️}} para todo mundo.\n\nEm cada vila nasceu uma {{ESCOLA|ES • CO • LA|🏫}} de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas. Bem perto dali, nasceu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse.\n\nAs aldeias cavaram poços de água fresquinha perto das casas e ergueram um grande {{CELEIRO|CE • LEI • RO|🌾}} comum no alto de um morro seco, bem longe do rio. Dona Rosa sorriu satisfeita: — Se outra cheia vier, o trigo fica sequinho lá em cima, e ninguém mais precisa pedir ouro emprestado ao Barão!\n\nEm mutirão alegre, João Pequeno, que um dia perdeu as ferramentas para o imposto, martelava com os vizinhos as tábuas das novas pontes entre a Vila do Moinho, a Vila do Rio e todas as feiras. Grandão como era, deu três pulos no meio da ponte nova. Nem um rangido! — Essa aguenta até gigante! — riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra.",
+  "frases": [
+    [
+      "s1: Com o imposto justo e as terras livres dando comida, as moedas do tesouro não iam mais para almofadas fofas nem festas fechadas.",
+      "s2: A Rainha Leonor mostrou no mapa que cada moedinha voltava para as aldeias em forma de CUIDADO para todo mundo."
+    ],
+    [
+      "s3: Em cada vila nasceu uma ESCOLA de portas largas e bandeirinhas coloridas, onde as crianças corriam animadas para aprender a ler, contar e fazer perguntas.",
+      "s4: Bem perto dali, nasceu também uma casa de cura, com chá cheiroso de ervas e remédios para quem precisasse."
+    ],
+    [
+      "s5: As aldeias cavaram poços de água fresquinha perto das casas e ergueram um grande CELEIRO comum no alto de um morro seco, bem longe do rio.",
+      "s6: Dona Rosa sorriu satisfeita: — Se outra cheia vier, o trigo fica sequinho lá em cima, e ninguém mais precisa pedir ouro emprestado ao Barão!"
+    ],
+    [
+      "s7: Em mutirão alegre, João Pequeno, que um dia perdeu as ferramentas para o imposto, martelava com os vizinhos as tábuas das novas pontes entre a Vila do Moinho, a Vila do Rio e todas as feiras.",
+      "s8: Grandão como era, deu três pulos no meio da ponte nova.",
+      "s9: Nem um rangido!",
+      "s10: — Essa aguenta até gigante! — riu Mestre Tomé, enquanto as crianças corriam livres de uma aldeia para outra."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Vista luminosa das aldeias de Nortigão em mutirão alegre com escola de portas abertas, casa de cura, poço de água limpa, grande celeiro comum no alto do morro e pontes novas ligando as vilas",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 As Aldeias Antes do Mutirão",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CUIDADO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ESCOLA",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CELEIRO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "moedinha"
+        },
+        "acao": "rh6P12",
+        "passo": "moedinha",
+        "tocavel": "cada moedinha"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "bandeirinhas"
+        },
+        "acao": "rh6P12",
+        "passo": "bandeirinhas",
+        "tocavel": "bandeirinhas coloridas"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "sequinho"
+        },
+        "acao": "rh6P12",
+        "passo": "sequinho",
+        "tocavel": "trigo fica sequinho"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "pulos"
+        },
+        "acao": "rh6P12",
+        "passo": "pulos",
+        "tocavel": "três pulos"
+      }
+    ]
+  }
+}

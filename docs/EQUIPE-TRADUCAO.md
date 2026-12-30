@@ -12,6 +12,7 @@ Antes da primeira página, o coordenador escreve `docs/traducao/GLOSSARIO-<OBRA>
 | Obra | Idioma | Glossário | Situação |
 | :--- | :--- | :--- | :--- |
 | *Robin Hood* | inglês | [`GLOSSARIO-ROBIN-HOOD-EN.md`](traducao/GLOSSARIO-ROBIN-HOOD-EN.md) | publicado |
+| *Robin Hood* | espanhol | [`GLOSSARIO-ROBIN-HOOD-ES.md`](traducao/GLOSSARIO-ROBIN-HOOD-ES.md) | publicado, só texto; canções em português com a letra em espanhol na tela |
 | *Viagem ao Centro da Terra* | francês | [`GLOSSARIO-VIAGEM-FR.md`](traducao/GLOSSARIO-VIAGEM-FR.md) | publicado |
 
 ## 2. Os papéis

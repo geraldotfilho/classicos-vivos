@@ -273,6 +273,12 @@
        chamado da corneta; depois o bando. "QUEIXO" → queixoCai (a câmera vai ao Xerife, a gravura vira a do susto e o
        queixo estica como borracha, com apito descendo e BOING), "tuuu" → corneta (três sopros, anéis dourados saindo
        de Robin), "surgiram" → bandoSurge (a gravura com o Bando Verde). Sem cartões. */
+    /* Texto que o controlador escreve direto na cena (legendas, botões, placas): passa pelo dicionário do idioma
+       (robin-hood/traducoes/parte-3.<idioma>.js, `textos`); sem tradução, fica o português (2026-12-30). */
+    const trCena = (txt) => {
+        const d = window.TRADUCOES && window.TRADUCOES[String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase()];
+        return (d && d.textos && d.textos[txt]) || txt;
+    };
     const RH3P6 = (() => {
         const st = { fase: 'antes', timers: [] };
         const el = (id) => document.getElementById(id);
@@ -319,7 +325,7 @@
         if (typeof prepararEfeitos === 'function') window.addEventListener('load', () => prepararEfeitos(['parte3-queixo-boing', 'parte3-corneta-tres']));
 
         function fase(f) { st.fase = f; const p = el('rh3-p6-palco'); if (p) p.dataset.fase = f; }
-        function legenda(t) { const b = el('lens-badge-6'); if (b && t) b.textContent = t; }
+        function legenda(t) { const b = el('lens-badge-6'); if (b && t) b.textContent = trCena(t); }
         function reiniciarAnim(e, cls) { if (!e) return; e.classList.remove(cls); void e.getBoundingClientRect(); e.classList.add(cls); }
 
         function html() {

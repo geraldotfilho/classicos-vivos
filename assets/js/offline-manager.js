@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '2bf85deb6c13';
+    const VERSAO_ATUAL = '7873c7ad341e';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -530,7 +530,8 @@
         "./robin-hood/imagens/parte-1/p9-stage-2.webp",
         "./robin-hood/imagens/parte-1/p9-stage-3.webp",
         "./robin-hood/parte-1.html",
-        "./robin-hood/traducoes/parte-1.en.js"
+        "./robin-hood/traducoes/parte-1.en.js",
+        "./robin-hood/traducoes/parte-1.es.js"
     ],
     "rh-2": [
         "./assets/icones/icone-192.png",
@@ -591,7 +592,8 @@
         "./robin-hood/imagens/parte-2/p8-fuga.webp",
         "./robin-hood/imagens/parte-2/p9-real.webp",
         "./robin-hood/parte-2.html",
-        "./robin-hood/traducoes/parte-2.en.js"
+        "./robin-hood/traducoes/parte-2.en.js",
+        "./robin-hood/traducoes/parte-2.es.js"
     ],
     "rh-3": [
         "./assets/icones/icone-192.png",
@@ -652,7 +654,8 @@
         "./robin-hood/imagens/parte-3/p9-stage-2.webp",
         "./robin-hood/imagens/parte-3/p9-stage-3.webp",
         "./robin-hood/parte-3.html",
-        "./robin-hood/traducoes/parte-3.en.js"
+        "./robin-hood/traducoes/parte-3.en.js",
+        "./robin-hood/traducoes/parte-3.es.js"
     ],
     "rh-4": [
         "./assets/icones/icone-192.png",
@@ -726,7 +729,8 @@
         "./robin-hood/audio/cancoes/esperancar-p4.en.mp3",
         "./robin-hood/audio/cancoes/esperancar-p4.mp3",
         "./robin-hood/parte-4.html",
-        "./robin-hood/traducoes/parte-4.en.js"
+        "./robin-hood/traducoes/parte-4.en.js",
+        "./robin-hood/traducoes/parte-4.es.js"
     ],
     "rh-5": [
         "./assets/icones/icone-192.png",
@@ -795,7 +799,8 @@
         "./robin-hood/audio/cancoes/esperancar-p5.mp3",
         "./robin-hood/audio/efeitos/p1-sapo-croac.mp3",
         "./robin-hood/parte-5.html",
-        "./robin-hood/traducoes/parte-5.en.js"
+        "./robin-hood/traducoes/parte-5.en.js",
+        "./robin-hood/traducoes/parte-5.es.js"
     ],
     "rh-6": [
         "./assets/icones/icone-192.png",
@@ -913,7 +918,8 @@
         "./robin-hood/audio/cancoes/quem-divide-p15.en.mp3",
         "./robin-hood/audio/cancoes/quem-divide-p15.mp3",
         "./robin-hood/parte-6.html",
-        "./robin-hood/traducoes/parte-6.en.js"
+        "./robin-hood/traducoes/parte-6.en.js",
+        "./robin-hood/traducoes/parte-6.es.js"
     ],
     "vg-1": [
         "./assets/icones/icone-192.png",

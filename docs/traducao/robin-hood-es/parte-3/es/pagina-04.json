@@ -1,0 +1,88 @@
+{
+  "hash": "1eeff66058",
+  "capitulo": "🧺 Capítulo 30 • El puesto más alegre del mercado",
+  "titulo": "¡Tres veces más barato!",
+  "texto": "En la plaza de Nottingham, los puestos estaban callados y tristes por culpa del nuevo impuesto del sheriff. Las familias miraban aquellos precios tan altos, negaban con la cabeza y se marchaban sin comprar nada. Entonces llegó Robin, detuvo el carro de maese Benito, se colocó bien el delantal blanco y colgó la balanza de dos platos.\n\nDio unas palmadas y gritó, muy alegre: —¡Carne buena a precio justo, tres veces más barata! En un abrir y cerrar de ojos se formó una fila animada de madres, padres, abuelos y niños. ¡Todos querían jamón, {{COSTILLA|COS • TI • LLA|🥩}} tierna, {{ASADO|A • SA • DO|🍗}} bien dorado y esa {{SALCHICHA|SAL • CHI • CHA|🌭}} que olía tan bien!\n\nLa balanza subía y bajaba: ¡tilín, tilín! Robin añadía un trocito más a cada paquete, sin perder la sonrisa. Los vendedores cuchicheaban con la boca abierta, y dos guardias de armadura gris se rascaban el casco: ¿quién era aquel carnicero que hacía unas cuentas tan locas?\n\nAl fondo de la plaza, el sheriff del manto morado lo espiaba todo con los ojos muy abiertos. ¡Ni se imaginaba que debajo de aquel delantal blanco estaba Robin Hood! Al contrario, se frotó las manos con una sonrisa avariciosa: ¡creía que había encontrado al bobo perfecto para uno de sus engaños!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "costela",
+        "frase": "¡Mira la COSTILLA, qué ___!",
+        "opcoes": [
+          {
+            "texto": "BUENA",
+            "dica": "¡Qué buena, seguro que sí! ¡Pero no rima! Costilla termina con el sonido illa. ¡Busca la palabra que también termina en illa!"
+          },
+          {
+            "texto": "MARAVILLA",
+            "certa": true
+          },
+          {
+            "texto": "JUGOSA",
+            "dica": "¡Qué jugosa, para chuparse los dedos! ¡Pero no rima! Costilla termina con el sonido illa. ¡Busca la palabra que también termina en illa!"
+          }
+        ],
+        "rima": "ILLA",
+        "fala": "¡Mira la costilla, qué maravilla! Costilla, maravilla: ¡riman!",
+        "emoji": "🥩"
+      },
+      {
+        "id": "assado",
+        "frase": "¡Aquí está el ASADO, calentito y ___!",
+        "opcoes": [
+          {
+            "texto": "SABROSO",
+            "dica": "¿Calentito y sabroso? ¡Mmm, qué hambre! ¡Pero no rima! Asado termina con el sonido ado. ¡Busca la palabra que también termina en ado!"
+          },
+          {
+            "texto": "TIERNO",
+            "dica": "¿Calentito y tierno? ¡Qué bueno! ¡Pero no rima! Asado termina con el sonido ado. ¡Busca la palabra que también termina en ado!"
+          },
+          {
+            "texto": "DORADO",
+            "certa": true
+          }
+        ],
+        "rima": "ADO",
+        "fala": "¡Aquí está el asado, calentito y dorado! Asado, dorado: ¡riman!",
+        "emoji": "🍗"
+      },
+      {
+        "id": "linguica",
+        "frase": "¡Una buena SALCHICHA da mucha ___!",
+        "opcoes": [
+          {
+            "texto": "DICHA",
+            "certa": true
+          },
+          {
+            "texto": "FELICIDAD",
+            "dica": "¿Mucha felicidad? ¡Casi, casi! Quiere decir lo mismo que la palabra que buscamos, ¡pero no rima! Salchicha termina con el sonido icha. ¡Busca la palabra que también termina en icha!"
+          },
+          {
+            "texto": "SED",
+            "dica": "¿Mucha sed? ¡Eso también es verdad! ¡Corre a beber agua! ¡Pero no rima! Salchicha termina con el sonido icha. ¡Busca la palabra que también termina en icha!"
+          }
+        ],
+        "rima": "ICHA",
+        "fala": "¡Una buena salchicha da mucha dicha! Salchicha, dicha: ¡riman! La dicha es una alegría muy grande.",
+        "emoji": "🌭"
+      }
+    ]
+  },
+  "textos": {
+    "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.": "En el mercado, los vendedores llaman a la gente con versitos que riman. ¡Ayuda a Robin! Escucha el versito y toca la palabra que rima.",
+    "Na feira de Nortigão, Robin de avental branco atende uma fila animada de famílias diversas com presuntos, costelas, assados e linguiças na carroça de açougueiro enquanto o Xerife espia ao fundo": "En el mercado de Nottingham, Robin, con delantal blanco, atiende a una fila animada de familias muy distintas, con jamones, costillas, asados y salchichas en el carro del carnicero, mientras el sheriff espía al fondo",
+    "🧺 Carne Boa pelo Preço Justo na Feira!": "🧺 ¡Carne buena a precio justo en el mercado!",
+    "📣 Versinho do açougueiro:": "📣 El versito del carnicero:",
+    "COSTELA": "COSTILLA",
+    "ASSADO": "ASADO",
+    "LINGUIÇA": "SALCHICHA",
+    "🥩 Costela Macia Embrulhada para a Família!": "🥩 ¡Costilla tierna, bien envuelta para la familia!",
+    "🍗 Frango Assado Dourado no Balcão!": "🍗 ¡Pollo asado y dorado en el mostrador!",
+    "🌭 Linguiça Cheirosa e Fila Inteira Sorrindo!": "🌭 ¡Ricas salchichas y toda la fila sonriendo!",
+    "balança": "balanza",
+    "embrulho": "paquete"
+  }
+}

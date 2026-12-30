@@ -1,0 +1,37 @@
+[
+  {
+    "pagina": "01",
+    "de": "Un impuesto es la parte que cada familia entrega a quien gobierna.",
+    "para": "Un impuesto es lo que cada familia tiene que entregarle a quien gobierna.",
+    "motivo": "«la parte» queda coja: ¿parte de qué? Un niño lo pregunta",
+    "grave": false
+  },
+  {
+    "pagina": "03",
+    "de": "el molinero se les plantó delante y gritó:",
+    "para": "el molinero clavó los pies en el suelo para frenarlos y gritó:",
+    "motivo": "Incoherente: si lo tienen sujeto, no puede plantárseles delante",
+    "grave": true
+  },
+  {
+    "pagina": "04",
+    "de": "soplad la corneta tres veces:",
+    "para": "tocad la corneta tres veces:",
+    "motivo": "En español la corneta se toca; además la ficha de la página dice «los tres toques»",
+    "grave": false
+  },
+  {
+    "pagina": "05",
+    "de": "oyeron un ruidito fresco: era",
+    "para": "oyeron un murmullo fresquito: era",
+    "motivo": "«Ruidito fresco» suena a calco; el agua de un arroyo hace un murmullo",
+    "grave": false
+  },
+  {
+    "pagina": "07",
+    "de": "Robin puso la mano en el ancho hombro de Juan.",
+    "para": "Robin le puso a Juan la mano en el hombro.",
+    "motivo": "Posesión calcada y adjetivo antepuesto libresco; en español, «le puso la mano en el hombro»",
+    "grave": false
+  }
+]

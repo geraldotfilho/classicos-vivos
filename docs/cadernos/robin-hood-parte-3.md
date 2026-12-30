@@ -113,6 +113,16 @@ Na trilha das Partes 4 a 6 aprovada com o humano ([plano §2 e §5](../PLANO-ROB
 
 ## 6. Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-3.es.js`](../../robin-hood/traducoes/parte-3.es.js), montado de [`docs/traducao/robin-hood-es/parte-3/es/`](../traducao/robin-hood-es/parte-3/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 3 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-3/mural/`.
+- Cap. 40: COLMILLO no lugar do pãozinho (*bollo* é vulgar em alguns países). Cap. 34: falta o R de SOMBRERO.
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 28: "ninguém sabia" da flecha pega, mas na Parte 2 ele grita "A flecha do rei!" na praça cheia;
+  - cap. 30: dica "Macia e boa? É gostoso" (a costela: "gostosa");
+  - cap. 37: Marta pensa em "peruca" antes de saber que é uma;
+  - cap. 39: o carimbo é do rascunho, e depois se fala em "carta carimbada"; o chapeuzinho de papel que a P4 (cap. 43) encontra no escritório nunca é deixado lá.
+
 ### Inglês (en-GB) — 2026-12-17, publicado
 
 - **Arquivo:** [`robin-hood/traducoes/parte-3.en.js`](../../robin-hood/traducoes/parte-3.en.js) (17 páginas, 116 textos), montado de [`docs/traducao/robin-hood-en/parte-3/en/`](../traducao/robin-hood-en/parte-3/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 3 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

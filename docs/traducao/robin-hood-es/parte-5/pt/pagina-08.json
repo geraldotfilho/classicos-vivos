@@ -1,0 +1,189 @@
+{
+  "indice": 8,
+  "hash": "8b7049c6d1",
+  "capitulo": "🧂 Capítulo 67 • A Verdade Corre Pelos Corredores",
+  "titulo": "Sal no café e cartazes de cabeça para baixo",
+  "texto": "O refrão e a verdade da flecha já corriam de boca em boca pelos corredores do palácio, da cozinha ao estábulo. Ninguém ali levava mais a sério as ordens injustas do Xerife: ele estava perdendo o apoio e a moral dentro da própria casa. Então, um a um, começaram a pregar peças nele do jeito do povo.\n\nLogo de manhã, o {{CAFÉ|CA • FÉ|☕}} dele chegou com sal no lugar do açúcar. Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara! O café do rei e da Rainha chegou normal, docinho. Depois, a {{CAPA|CA • PA|🧥}} roxa voltou da lavanderia com cheirinho de cavalo molhado.\n\nNa rua, cada {{CARTAZ|CAR • TAZ|🪧}} de Procura-se Mariana apareceu pregado de cabeça para baixo. A ronda marchava tão devagar que um caracol passou na frente!\n\nO Xerife ficou roxo feito a capa: — Quem foi que fez isso? Ninguém mentiu. Uns deram de ombros, outros cantarolaram. Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova? O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!",
+  "frases": [
+    [
+      "s1: O refrão e a verdade da flecha já corriam de boca em boca pelos corredores do palácio, da cozinha ao estábulo.",
+      "s2: Ninguém ali levava mais a sério as ordens injustas do Xerife: ele estava perdendo o apoio e a moral dentro da própria casa.",
+      "s3: Então, um a um, começaram a pregar peças nele do jeito do povo."
+    ],
+    [
+      "s4: Logo de manhã, o CAFÉ dele chegou com sal no lugar do açúcar.",
+      "s5: Dona Celeste, que nunca brincava com comida, piscou: só uma pitadinha, e só naquela xícara!",
+      "s6: O café do rei e da Rainha chegou normal, docinho.",
+      "s7: Depois, a CAPA roxa voltou da lavanderia com cheirinho de cavalo molhado."
+    ],
+    [
+      "s8: Na rua, cada CARTAZ de Procura-se Mariana apareceu pregado de cabeça para baixo.",
+      "s9: A ronda marchava tão devagar que um caracol passou na frente!"
+    ],
+    [
+      "s10: O Xerife ficou roxo feito a capa: — Quem foi que fez isso?",
+      "s11: Ninguém mentiu.",
+      "s12: Uns deram de ombros, outros cantarolaram.",
+      "s13: Dona Celeste pôs a colher de pau na cintura: — O senhor não vive dizendo que não precisa de prova?",
+      "s14: O Xerife, sem resposta, tomou um gole de café... e fez careta: salgado!"
+    ]
+  ],
+  "comandoAtividade": "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "cafe",
+      "capa",
+      "cartaz"
+    ],
+    "itens": [
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥",
+        "dica": "Essa é ca... pa, capa! Leia até o fim. A capa vem depois: logo cedinho, o Xerife toma o... ca... fé!"
+      },
+      {
+        "id": "coroa",
+        "palavra": "COROA",
+        "emoji": "👑",
+        "dica": "Coroa? A coroa é do rei, e com o rei e a Rainha ninguém brinca! As trapalhadas são só com o Xerife."
+      },
+      {
+        "id": "cafe",
+        "palavra": "CAFÉ",
+        "emoji": "☕"
+      },
+      {
+        "id": "cartaz",
+        "palavra": "CARTAZ",
+        "emoji": "🙃",
+        "dica": "Car... taz! Os cartazes ficam lá fora, na praça. O Xerife só sai depois de tomar o café e vestir a capa!"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "A manhã do Xerife, na ordem:",
+    "ordem": [
+      "cafe",
+      "capa",
+      "cartaz"
+    ],
+    "itens": [
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥",
+        "dica": "Essa é ca... pa, capa! Leia até o fim. A capa vem depois: logo cedinho, o Xerife toma o... ca... fé!"
+      },
+      {
+        "id": "coroa",
+        "palavra": "COROA",
+        "emoji": "👑",
+        "dica": "Coroa? A coroa é do rei, e com o rei e a Rainha ninguém brinca! As trapalhadas são só com o Xerife."
+      },
+      {
+        "id": "cafe",
+        "palavra": "CAFÉ",
+        "emoji": "☕"
+      },
+      {
+        "id": "cartaz",
+        "palavra": "CARTAZ",
+        "emoji": "🙃",
+        "dica": "Car... taz! Os cartazes ficam lá fora, na praça. O Xerife só sai depois de tomar o café e vestir a capa!",
+        "acao": "celebrarJeitoDoPovo"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!",
+      "onde": [
+        "página 8: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "😤 Uma Manhã Muito Estranha para o Xerife",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "A manhã do Xerife, na ordem:",
+      "onde": [
+        "página 8: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "CAFÉ",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CAPA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARTAZ",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p8-s4",
+        "palavra": "sal"
+      },
+      {
+        "frase": "p8-s7",
+        "palavra": "cavalo"
+      },
+      {
+        "frase": "p8-s8",
+        "palavra": "cabeça"
+      }
+    ],
+    "narracaoAcoes": [
+      {
+        "em": {
+          "frase": "p8-s4",
+          "palavra": "sal"
+        },
+        "acao": "xerifeEtapa",
+        "etapa": 1,
+        "tocavel": "sal"
+      },
+      {
+        "em": {
+          "frase": "p8-s7",
+          "palavra": "cavalo"
+        },
+        "acao": "xerifeEtapa",
+        "etapa": 2,
+        "tocavel": "cavalo molhado"
+      },
+      {
+        "em": {
+          "frase": "p8-s8",
+          "palavra": "cabeça"
+        },
+        "acao": "xerifeEtapa",
+        "etapa": 3,
+        "tocavel": "cabeça para baixo"
+      }
+    ]
+  }
+}

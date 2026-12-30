@@ -1,0 +1,60 @@
+{
+  "indice": 1,
+  "hash": "122c3035d0",
+  "capitulo": "👑 Capítulo 27 • A Mentira no Palácio",
+  "titulo": "Um Carimbo sem Olhar pela Janela",
+  "texto": "No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela. O Xerife de manto roxo entrou suando frio e amassando o chapéu. Morria de medo de o rei descobrir que tinha pego a Flecha de Ouro sem pedir e perdido no torneio!\n\nPara se safar, fez cara de coitado e inventou uma {{MENTIRA|MEN • TI • RA|🤥}} enorme: — Majestade, o bando de Robin Hood invadiu o castelo e roubou sua Flecha de Ouro! — choramingou. Escondeu direitinho o torneio que ele mesmo tinha inventado.\n\nO rei nem saiu das almofadas nem pediu prova nenhuma. Acreditou na hora e bateu o carimbo em dois papéis: plac, plac! Mandou pregar um {{CARTAZ|CAR • TAZ|📜}} de Procura-se em cada esquina. E aprovou um novo {{IMPOSTO|IM • POS • TO|🪙}} nas barracas da feira, para compensar o tesouro real pela flecha perdida.\n\nCom os papéis na mão, o Xerife abriu um sorriso azedo e desceu marchando: tum, tum, tum! Na feira, para conseguir pagar o novo imposto, os feirantes tiveram que subir o preço de tudo, e o cartaz foi parar no muro da praça.",
+  "frases": [
+    [
+      "s1: No palácio de Nortigão, o Rei Ricardo seguia afundado em almofadas macias, atrás das cortinas de veludo, comendo bolinhos de mel sem olhar pela janela.",
+      "s2: O Xerife de manto roxo entrou suando frio e amassando o chapéu.",
+      "s3: Morria de medo de o rei descobrir que tinha pego a Flecha de Ouro sem pedir e perdido no torneio!"
+    ],
+    [
+      "s4: Para se safar, fez cara de coitado e inventou uma MENTIRA enorme: — Majestade, o bando de Robin Hood invadiu o castelo e roubou sua Flecha de Ouro! — choramingou.",
+      "s5: Escondeu direitinho o torneio que ele mesmo tinha inventado."
+    ],
+    [
+      "s6: O rei nem saiu das almofadas nem pediu prova nenhuma.",
+      "s7: Acreditou na hora e bateu o carimbo em dois papéis: plac, plac!",
+      "s8: Mandou pregar um CARTAZ de Procura-se em cada esquina.",
+      "s9: E aprovou um novo IMPOSTO nas barracas da feira, para compensar o tesouro real pela flecha perdida."
+    ],
+    [
+      "s10: Com os papéis na mão, o Xerife abriu um sorriso azedo e desceu marchando: tum, tum, tum!",
+      "s11: Na feira, para conseguir pagar o novo imposto, os feirantes tiveram que subir o preço de tudo, e o cartaz foi parar no muro da praça."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão luxuoso do palácio de Nortigão, o Rei Ricardo afundado em almofadas carimba dois papéis enquanto o Xerife de manto roxo faz cara de coitado",
+      "onde": [
+        "página 1: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👑 Um Carimbo Real e Uma Grande Mentira",
+      "onde": [
+        "página 1: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "MENTIRA",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARTAZ",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "IMPOSTO",
+      "onde": [
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

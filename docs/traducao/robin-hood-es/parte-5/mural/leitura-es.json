@@ -1,0 +1,44 @@
+[
+ {
+  "pagina": "01",
+  "de": "con cada bota justo en su misma marca",
+  "para": "pisando justo sobre sus propias marcas",
+  "motivo": "«En su misma marca» fica ambíguo (marca de quem?); assim a criança vê o truque.",
+  "grave": false
+ },
+ {
+  "pagina": "05",
+  "de": "Esperaba en la placita, al pie de la colina",
+  "para": "Descansaba en la placita, al pie de la colina",
+  "motivo": "«Esperaba» pede dizer a quem ou o quê; é dia de folga.",
+  "grave": false
+ },
+ {
+  "pagina": "06",
+  "de": "gente que lo había visto todo con sus propios ojos y podía contarle la verdad al rey",
+  "para": "gente que lo hubiera visto todo con sus propios ojos y pudiera contarle la verdad al rey",
+  "motivo": "Depois de «hacían falta… gente que», ainda sem achar ninguém, o espanhol pede subjuntivo.",
+  "grave": true
+ },
+ {
+  "pagina": "08",
+  "de": "con el cucharón en la cintura:",
+  "para": "con una mano en la cintura y el cucharón en la otra:",
+  "motivo": "Decalque: a colher «en la cintura» parece presa no cinto; perde-se o gesto de bronca.",
+  "grave": true
+ },
+ {
+  "pagina": "09",
+  "de": "que venía con doña Celeste y lo contó todo",
+  "para": "que charlaba con doña Celeste y lo contó todo",
+  "motivo": "Doña Celeste é a dona da cozinha: não «vem» para lá. E combina com «la charla en la cocina» da Parte 6, pág. 02.",
+  "grave": true
+ },
+ {
+  "pagina": "geral",
+  "de": "Ver el mapa ponerse verde",
+  "para": "Ver cómo el mapa se pone verde",
+  "motivo": "Infinitivo sobre infinitivo soa a tradução.",
+  "grave": false
+ }
+]

@@ -1,0 +1,55 @@
+{
+  "indice": 0,
+  "hash": "2334a7ee34",
+  "capa": true,
+  "titulo": "Parte 2: A Flecha de Ouro e o Resgate na Torre",
+  "texto": "Nesta parte, o Xerife de Nortigão anuncia um campeonato de arco e flecha com um prêmio de brilhar os olhos: uma {{FLECHA|FLE • CHA|🏹}} inteirinha de ouro! O povo todo vai querer ver quem tem a melhor pontaria. Só que a praça vai estar cheia de guardas, procurando qualquer pedacinho de roupa verde.\n\nPara entrar na disputa sem ser descoberto, Robin Hood vai precisar de um plano bem esperto e da ajuda de uma nova amiga, que entende tudo de cores e de tecidos. Mas o perigo aparece quando ninguém espera!\n\nDepois, cada {{PISTA|PIS • TA|🔎}} pelo caminho vai fazer diferença para descobrir um segredo guardado numa torre alta. E vai ser preciso muita {{CORAGEM|CO • RA • GEM|💪}}, um bocado de esperteza e algumas boas risadas!",
+  "frases": [
+    [
+      "s1: Nesta parte, o Xerife de Nortigão anuncia um campeonato de arco e flecha com um prêmio de brilhar os olhos: uma FLECHA inteirinha de ouro!",
+      "s2: O povo todo vai querer ver quem tem a melhor pontaria.",
+      "s3: Só que a praça vai estar cheia de guardas, procurando qualquer pedacinho de roupa verde."
+    ],
+    [
+      "s4: Para entrar na disputa sem ser descoberto, Robin Hood vai precisar de um plano bem esperto e da ajuda de uma nova amiga, que entende tudo de cores e de tecidos.",
+      "s5: Mas o perigo aparece quando ninguém espera!"
+    ],
+    [
+      "s6: Depois, cada PISTA pelo caminho vai fazer diferença para descobrir um segredo guardado numa torre alta.",
+      "s7: E vai ser preciso muita CORAGEM, um bocado de esperteza e algumas boas risadas!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Sob um arco de folhas de Xervedo e uma Flecha de Ouro brilhante, Robin Hood, Lady Mariana, João Pequeno, Grilo e Clara Escarlate sorriem diante da silhueta da Torre Velha",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🏹 A Flecha de Ouro e o Resgate na Torre",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FLECHA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 1: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CORAGEM",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PISTA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

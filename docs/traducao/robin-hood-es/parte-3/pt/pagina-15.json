@@ -1,0 +1,58 @@
+{
+  "indice": 15,
+  "hash": "6ca7b01034",
+  "capitulo": "🍃 Capítulo 41 • Verde com Avental de Cozinheira",
+  "titulo": "Agora o Bando Tem Sete Amigos!",
+  "texto": "Na borda da Floresta de Xervedo, João deu um assobio comprido: fiuuu! De trás das árvores, o bando surgiu comemorando! Juntos, eles levaram cada {{CESTA|CES • TA|🧺}} farta de porta em porta às famílias de Nortigão e da Vila do Moinho, espalhando cheirinho bom e sorrisos nas janelas.\n\nDebaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta. Ela amarrou por cima o seu avental branco querido, assim como Clara guardou o lenço vermelho curtinho. Mestre Tomé chegou com pão quentinho, já trocando segredos de receita com a nova amiga!\n\nOs sete amigos bateram as canecas de madeira: tim, tim! Era uma linda festa de {{AMIZADE|A • MI • ZA • DE|🤝}} debaixo das folhas: agora Mestra Marta fazia parte do {{BANDO|BAN • DO|🏹}} Verde!\n\nQuando a cantoria acalmou, João tirou a peruca laranja rindo, pousou o rascunho e a carta carimbada do Xerife na mesa de tronco e ficou bem sério: — Amigos, descobri o ponto frágil do Xerife no castelo, e ainda trouxe provas escritas pela mão dele!",
+  "frases": [
+    [
+      "s1: Na borda da Floresta de Xervedo, João deu um assobio comprido: fiuuu!",
+      "s2: De trás das árvores, o bando surgiu comemorando!",
+      "s3: Juntos, eles levaram cada CESTA farta de porta em porta às famílias de Nortigão e da Vila do Moinho, espalhando cheirinho bom e sorrisos nas janelas."
+    ],
+    [
+      "s4: Debaixo do Grande Carvalho banhado de sol, Lady Mariana entregou a Mestra Marta uma camisa verde da floresta.",
+      "s5: Ela amarrou por cima o seu avental branco querido, assim como Clara guardou o lenço vermelho curtinho.",
+      "s6: Mestre Tomé chegou com pão quentinho, já trocando segredos de receita com a nova amiga!"
+    ],
+    [
+      "s7: Os sete amigos bateram as canecas de madeira: tim, tim!",
+      "s8: Era uma linda festa de AMIZADE debaixo das folhas: agora Mestra Marta fazia parte do BANDO Verde!"
+    ],
+    [
+      "s9: Quando a cantoria acalmou, João tirou a peruca laranja rindo, pousou o rascunho e a carta carimbada do Xerife na mesa de tronco e ficou bem sério: — Amigos, descobri o ponto frágil do Xerife no castelo, e ainda trouxe provas escritas pela mão dele!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho banhado de sol, Mestra Marta veste a camisa verde com seu avental branco de cozinheira e brinda canecas com Robin, Mariana, João Pequeno segurando a peruca laranja, Mestre Tomé, Grilo e Clara Escarlate",
+      "onde": [
+        "página 15: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍃 Mestra Marta Entra para o Bando Verde!",
+      "onde": [
+        "página 15: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CESTA",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "AMIZADE",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDO",
+      "onde": [
+        "página 15: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

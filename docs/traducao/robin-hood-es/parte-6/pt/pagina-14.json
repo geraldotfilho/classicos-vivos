@@ -1,0 +1,111 @@
+{
+  "indice": 14,
+  "hash": "96675a1f8c",
+  "capitulo": "🎉 Capítulo 85 • Para a Festa Acontecer, Alguém Tem que Trabalhar!",
+  "titulo": "Convidados de Honra e Bandejas na Mão",
+  "texto": "O pátio do palácio se abriu de par em par para a festa do povo! Robin soprou a corneta dourada: tuuu, tuuu, tuuu! Os mesmos três toques que antes pediam socorro na mata agora queriam dizer: venham festejar! Cauã abraçou seu {{ALAÚDE|A • LA • Ú • DE|🪕}}, enfim devolvido pelos guardas, e os músicos puxaram uma música sem palavras, só de sopros, tambores e pandeiros, tão animada que ninguém conseguia ficar parado!\n\nDona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra. Ao lado deles estavam Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família. — Que maravilha comer pão quentinho sem precisar correr na cozinha! — riu Dona Celeste.\n\nQuer dizer… quase todos estavam sentados! Pelo combinado da reparação, os guardas que tinham obedecido às ordens injustas do Xerife varriam o pátio cantarolando. E o Xerife, que já não era Xerife de nada, esfregava os banheiros da festa, de balde, escovão e {{ESPUMA|ES • PU • MA|🫧}} de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no meio da testa: plof!\n\nJá o ex-Rei Ricardo e o Barão corriam de um lado para o outro de {{BANDEJA|BAN • DE • JA|🍽️}} na mão, levando suco e pão sem parar! — Cuidado para não derrubar o suco, Barão! — brincava Ricardo, equilibrando os pães. Todo mundo ria: afinal, para a festa acontecer, alguém tem que trabalhar!",
+  "frases": [
+    [
+      "s1: O pátio do palácio se abriu de par em par para a festa do povo!",
+      "s2: Robin soprou a corneta dourada: tuuu, tuuu, tuuu!",
+      "s3: Os mesmos três toques que antes pediam socorro na mata agora queriam dizer: venham festejar!",
+      "s4: Cauã abraçou seu ALAÚDE, enfim devolvido pelos guardas, e os músicos puxaram uma música sem palavras, só de sopros, tambores e pandeiros, tão animada que ninguém conseguia ficar parado!"
+    ],
+    [
+      "s5: Dona Celeste, Seu Dito, Tonho, Lu e Dona Filó tiraram o avental e sentaram à mesa grande como convidados de honra.",
+      "s6: Ao lado deles estavam Mestre Tomé, Seu Juca, Davi, Dona Nina e Bastião com sua família.",
+      "s7: — Que maravilha comer pão quentinho sem precisar correr na cozinha! — riu Dona Celeste."
+    ],
+    [
+      "s8: Quer dizer… quase todos estavam sentados!",
+      "s9: Pelo combinado da reparação, os guardas que tinham obedecido às ordens injustas do Xerife varriam o pátio cantarolando.",
+      "s10: E o Xerife, que já não era Xerife de nada, esfregava os banheiros da festa, de balde, escovão e ESPUMA de sabão até a ponta do nariz, fazendo careta enquanto uma bolha estourava bem no meio da testa: plof!"
+    ],
+    [
+      "s11: Já o ex-Rei Ricardo e o Barão corriam de um lado para o outro de BANDEJA na mão, levando suco e pão sem parar!",
+      "s12: — Cuidado para não derrubar o suco, Barão! — brincava Ricardo, equilibrando os pães.",
+      "s13: Todo mundo ria: afinal, para a festa acontecer, alguém tem que trabalhar!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No pátio festivo do palácio aberto ao povo, trabalhadores do palácio e aldeões jantam felizes como convidados de honra enquanto o ex-Rei Ricardo e o Barão correm servindo bandejas e o ex-Xerife faz careta com balde, escovão e espuma de sabão",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎉 Para a Festa Acontecer, Alguém Tem que Trabalhar!",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "ALAÚDE",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ESPUMA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDEJA",
+      "onde": [
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "tuuu"
+        },
+        "acao": "rh6P14",
+        "passo": "tuuu",
+        "tocavel": "tuuu, tuuu, tuuu"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "maravilha"
+        },
+        "acao": "rh6P14",
+        "passo": "maravilha",
+        "tocavel": "Que maravilha"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "esfregava"
+        },
+        "acao": "rh6P14",
+        "passo": "esfregava",
+        "tocavel": "esfregava"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "plof"
+        },
+        "acao": "rh6P14",
+        "passo": "plof",
+        "tocavel": "plof"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "corriam"
+        },
+        "acao": "rh6P14",
+        "passo": "corriam",
+        "tocavel": "corriam de um lado para o outro"
+      }
+    ]
+  }
+}

@@ -410,6 +410,12 @@
          papel em camadas com paralaxe + sol), Robin mirando para o céu e a viagem da flecha até o centro do alvo.
        Com prefers-reduced-motion, nada viaja: tudo aparece no estado final e a câmera corta.
        ========================================================================= */
+    /* Texto que o controlador escreve direto na cena (legendas, botões, placas): passa pelo dicionário do idioma
+       (robin-hood/traducoes/parte-2.<idioma>.js, `textos`); sem tradução, fica o português (2026-12-30). */
+    const trCena = (txt) => {
+        const d = window.TRADUCOES && window.TRADUCOES[String(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase()];
+        return (d && d.textos && d.textos[txt]) || txt;
+    };
     const RH2 = {
         reduzido: () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches),
         lerp: (a, b, t) => a + (b - a) * t,
@@ -696,7 +702,7 @@
         }
         function legenda(texto) {
             const b = RH2.el('lens-badge-6');
-            if (b && texto) b.textContent = texto;
+            if (b && texto) b.textContent = trCena(texto);
         }
         // Voo da flecha do capitão com a câmera acompanhando
         function voar({ id, S, E, h, dur, aoCravar }) {
@@ -1329,7 +1335,7 @@
 
         function legenda(texto) {
             const b = RH2.el('lens-badge-7');
-            if (b && texto) b.textContent = texto;
+            if (b && texto) b.textContent = trCena(texto);
         }
 
         // ---- ações ---------------------------------------------------------------------------------------------
@@ -1718,7 +1724,7 @@
 
         function legenda(texto) {
             const b = RH2.el('lens-badge-8');
-            if (b && texto) b.textContent = texto;
+            if (b && texto) b.textContent = trCena(texto);
         }
         function depois(ms, fn) { const id = setTimeout(fn, ms); st.timers.push(id); return id; }
         function limparTimers() { st.timers.forEach(clearTimeout); st.timers = []; }
@@ -2640,7 +2646,7 @@
                     palco.style.setProperty('--rh2-voo', `${voo.toFixed(2)}s`);
                     void palco.offsetWidth;
                     if (api.som) api.som('magic');
-                    if (badge) badge.textContent = 'ZUP! A flecha voa pela praça...';
+                    if (badge) badge.textContent = trCena('ZUP! A flecha voa pela praça...');
                     palco.classList.add('disparou');
 
                     const tempoVoo = reduzido ? 80 : Math.round(voo * 1000 - 20);
@@ -2649,7 +2655,7 @@
                         palco.classList.add('impacto');
                         palco.dataset.voando = '0';
                         if (api.som) api.som('fanfare');
-                        if (badge) badge.textContent = 'CRAC! A Flecha Partida Bem no Coração do Alvo!';
+                        if (badge) badge.textContent = trCena('CRAC! A Flecha Partida Bem no Coração do Alvo!');
                         if (api.faiscas) {
                             const rect = palco.getBoundingClientRect();
                             api.faiscas(rect.left + rect.width * 0.76, rect.top + rect.height * 0.50);
@@ -2665,7 +2671,7 @@
                     palco.dataset.voando = '1';
                     palco.style.setProperty('--rh2-voo', '0.7s');
                     palco.classList.remove('disparou', 'impacto');
-                    if (badge) badge.textContent = 'Robin mira de novo...';
+                    if (badge) badge.textContent = trCena('Robin mira de novo...');
                     clearTimeout(palco._tReset);
                     palco._tReset = setTimeout(disparar, 720);
                 } else {

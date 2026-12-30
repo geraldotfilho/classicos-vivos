@@ -15,12 +15,12 @@ Atualizado em **2026-12-30**. Só o que vale hoje: o passado está em [`HISTORIC
 | Dom Quixote de La Mancha | [6. O Teatrinho, o Barco e o Cavalo Voador](../dom-quixote/parte-6.html) | 10 | ✅ publicada | pt, en, es, fr | pt, en, es, fr | sim |
 | Dom Quixote de La Mancha | [7. Sancho, Governador da Ilha](../dom-quixote/parte-7.html) | 11 | ✅ publicada | pt, en, es, fr | pt, en, es, fr | sim |
 | Dom Quixote de La Mancha | [8. O Cavaleiro da Branca Lua](../dom-quixote/parte-8.html) | 11 | ✅ publicada | pt, en, es, fr | pt, en, es, fr | sim |
-| Robin Hood | [1. O Segredo da Floresta de Xervedo](../robin-hood/parte-1.html) | 12 | ✅ publicada | pt, en | pt, en | não |
-| Robin Hood | [2. A Flecha de Ouro e o Resgate na Torre](../robin-hood/parte-2.html) | 16 | ✅ publicada | pt, en | pt, en | não |
-| Robin Hood | [3. O Açougueiro e a Cozinha do Castelo](../robin-hood/parte-3.html) | 17 | ✅ publicada | pt, en | pt, en | não |
-| Robin Hood | [4. A Canção de Cauã](../robin-hood/parte-4.html) | 18 | ✅ publicada | pt, en | pt, en | não |
-| Robin Hood | [5. A Força da Canção](../robin-hood/parte-5.html) | 13 | ✅ publicada | pt, en | pt, en | não |
-| Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en | pt, en | não |
+| Robin Hood | [1. O Segredo da Floresta de Xervedo](../robin-hood/parte-1.html) | 12 | ✅ publicada | pt, en, es | pt, en | não |
+| Robin Hood | [2. A Flecha de Ouro e o Resgate na Torre](../robin-hood/parte-2.html) | 16 | ✅ publicada | pt, en, es | pt, en | não |
+| Robin Hood | [3. O Açougueiro e a Cozinha do Castelo](../robin-hood/parte-3.html) | 17 | ✅ publicada | pt, en, es | pt, en | não |
+| Robin Hood | [4. A Canção de Cauã](../robin-hood/parte-4.html) | 18 | ✅ publicada | pt, en, es | pt, en | não |
+| Robin Hood | [5. A Força da Canção](../robin-hood/parte-5.html) | 13 | ✅ publicada | pt, en, es | pt, en | não |
+| Robin Hood | [6. O Hóspede Encapuzado e as Novas Leis](../robin-hood/parte-6.html) | 16 | ✅ publicada | pt, en, es | pt, en | não |
 | Viagem ao Centro da Terra | [1. O papel que caiu do livro](../viagem-ao-centro-da-terra/parte-1.html) | 17 | ✅ publicada | pt, fr | pt | não |
 | Viagem ao Centro da Terra | [2. Por dentro da pedra](../viagem-ao-centro-da-terra/parte-2.html) | 12 | ✅ publicada | pt, fr | pt | não |
 | Viagem ao Centro da Terra | [3. O que havia lá embaixo](../viagem-ao-centro-da-terra/parte-3.html) | 17 | ✅ publicada | pt, fr | pt | não |
@@ -31,13 +31,14 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 ## 2. Próximo passo
 
-1. **Traduções pedidas em 2026-12-29**, só texto, um livro e um idioma por vez: *Viagem* em francês ✅; depois *Robin Hood* em espanhol; depois *Viagem* em inglês. Método: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md). *Viagem* em inglês precisa do seu próprio bilhete em código (`tools/bilhete-viagem.mjs`).
+1. **Traduções pedidas em 2026-12-29**, só texto, um livro e um idioma por vez: *Viagem* em francês ✅; *Robin Hood* em espanhol ✅; falta *Viagem* em inglês. Método: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md). *Viagem* em inglês precisa do seu próprio bilhete em código (`tools/bilhete-viagem.mjs`).
 2. ***Viagem ao Centro da Terra***, o clássico (A-20): **adaptação fechada**, com as 3 partes e o posfácio na estante principal (2026-12-28). Pendências de acabamento em `BACKLOG.md` (`M-20` e `B-8`).
 3. **Escolher o acorde** de *Robin Hood*, Parte 4, pág. 17 (`BACKLOG.md` M-17).
 4. **Narração cortada de *Dom Quixote*** (A-12): a tabela de preços de voz (`TODO-NARRACAO.md` §8.4) prevê o **dobro do preço a partir de 2027-01-01**.
 
 ## 3. O que espera o humano 🛑
 
+- **Mostrar *Robin Hood* em espanhol a quem fala espanhol desde pequeno** e dizer se quer ajustar no português o que a tradução achou (`BACKLOG.md` M-25; a dica do COFRE, na Parte 5, é a mais urgente).
 - **Mostrar *Viagem* em francês a quem fala francês desde pequeno** e dizer se quer ajustar no português o que a tradução achou (`BACKLOG.md` M-23) e ter os laboratórios em outros idiomas (M-24).
 - **Ler a [receita de videoclipe](RECEITA-VIDEOCLIPE.md)**, versão 2: o exemplo agora é a primeira parte inteira de *Esperançar*, 88 s da gravação original (§8). Os testes no Flow (§7) são na conta dele; nenhum vídeo foi feito.
 - **Dizer se quer uma capa ilustrada para a estante de *Uma Nova Viagem*** (uma imagem, centavos de dólar na API paga); hoje a capa é um desenho simples de gelo e aurora, feito em código.
@@ -58,6 +59,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 ## 4. Ainda não conferido
 
+- *Robin Hood* em espanhol: faltam um tablet de verdade, a voz espanhola do aparelho e um leitor nativo.
 - *Viagem* em francês: visto no site publicado; faltam um tablet de verdade, a voz francesa do aparelho e um leitor nativo.
 - Página para adultos (`sobre.html`), refeita em 2026-12-28: falta um tablet de verdade.
 - Estante de *Uma Nova Viagem*: vista no site publicado, em pé, deitado e na largura de celular; falta um tablet de verdade. No celular, o topo da estante já passava da largura antes dela (`BACKLOG.md` B-9).

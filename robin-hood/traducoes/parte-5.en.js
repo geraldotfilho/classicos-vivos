@@ -1,6 +1,6 @@
 /* Robin Hood — Parte 5 — en
    Gerado por tools/traducao-capitulos.mjs a partir de docs/traducao/robin-hood-en/parte-5/en/ (não edite aqui: edite as páginas e monte de novo).
-   Equipe e fluxo: docs/EQUIPE-TRADUCAO-INGLES.md. Confira com: npm run conferir:traducoes */
+   Equipe e fluxo: docs/EQUIPE-TRADUCAO.md. Confira com: npm run conferir:traducoes */
 (window.TRADUCOES = window.TRADUCOES || {})["en"] = {
     obra: "Robin Hood",
     fim: {
@@ -317,6 +317,26 @@
         "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🌟 O sol nasceu sobre a colina e a canção do povo já passou por cima dos muros, mas o portão do palácio continua fechado! O que o Rei Ricardo vai fazer quando escutar de verdade? Descubra na Parte 6!": "🌟 The sun has risen over the hill and the people’s song has already climbed over the walls, but the palace gate is still shut! What will King Richard do when he really listens? Find out in Part 6!",
         "Parte 6: O Hóspede Encapuzado e as Novas Leis": "Read Part 6: The Hooded Guest and the New Laws",
+        "Ganhou Panos Verdes!": "Has Its Green Cloth!",
+        "💚 As Aldeias Unidas Sobem Rumo ao Palácio!": "💚 All the Villages Climb Towards the Palace Together!",
+        "💚 Uma Grande Multidão de Verde Diante do Palácio!": "💚 A Great Green Crowd in Front of the Palace!",
+        "🗺️ O Reino Vai Ficando Verde...": "🗺️ The Kingdom Is Turning Green...",
+        "👣 Seguindo as Pegadas no Barro até o Brejo...": "👣 Following the Footprints Through the Mud to the Marsh...",
+        "🐸 Croac! No Brejo, Só Lama e um Sapo Gordo!": "🐸 Croak! In the Marsh, Just Mud and One Fat Frog!",
+        "Voltar para a estrada": "Back to the road",
+        "Ver o mapa ficar verde": "See the map turn green",
+        "Voltar para Mariana no riacho": "Back to Marian in the stream",
+        "Seguir as pegadas até o brejo": "Follow the footprints to the marsh",
+        "Mapa-maquete 3D em papel recortado do reino ficando verde aldeia por aldeia": "3D cut-paper model map of the kingdom turning green, village by village",
+        "Rever o mapa ficando verde": "See the map turn green again",
+        "Ver de novo": "See it again",
+        "croac!": "croak!",
+        "Ouvir o sapo coachar": "Hear the frog croak",
+        "Croac!": "Croak!",
+        "1. Vila do Rio": "1. River Village",
+        "2. Feiras": "2. Markets",
+        "3. Moinho de Vento": "3. Windmill",
+        "4. Vila do Moinho": "4. Mill Village",
         "Lady Mariana de capa comum e bolsinha de couro na cintura caminha à frente de uma longa fila de lanternas e panos verdes que sobe a colina rumo ao palácio de Nortigão": "Maid Marian, in a plain cloak with a little leather pouch at her waist, walks at the head of a long line of lanterns and strips of green cloth winding up the hill towards the palace of Nottingham",
         "🌟 A Força da Canção": "🌟 The Power of the Song",
         "CORAGEM": "COURAGE",

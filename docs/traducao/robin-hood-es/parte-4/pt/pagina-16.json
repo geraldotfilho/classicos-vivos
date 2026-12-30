@@ -1,0 +1,213 @@
+{
+  "indice": 16,
+  "hash": "5e9c5021e4",
+  "capitulo": "💧 Capítulo 58 • O Grande Carvalho Cercado",
+  "titulo": "A Água Apaga as Pegadas",
+  "texto": "Sem perder tempo, Cauã apontou para a margem rasa do {{RIACHO|RI • A • CHO|💧}} Fundo, atrás do tronco: — Vá pela água, Mariana! A água corrente apaga as pegadas! Robin acenou firme para a amiga: com as três provas na bolsa da cintura, ela precisava escapar!\n\nPara abrir caminho, João Pequeno deu um passo grandão e esbarrou, pof, em três guardas de uma vez, que caíram sentados no capim fofo feito pinos de boliche! Aproveitando a confusão, Mariana disparou correndo pela água rasa, levantando respingos: tchibum, tchibum!\n\nNum instante, ela sumiu segura entre as árvores da outra margem. Gisberto correu até a beira d'água, se agachou e franziu a testa: a correnteza tinha levado todo o {{RASTRO|RAS • TRO|👣}} embora! As três provas estavam salvas!\n\nCercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão. Os guardas tomaram o alaúde de Cauã e levaram os sete para a {{PRISÃO|PRI • SÃO|🔒}} de pedra. Mesmo de cabeça baixa no caminho, os amigos trocavam um olhar firme: Mariana estava livre, e as provas estavam a salvo!",
+  "frases": [
+    [
+      "s1: Sem perder tempo, Cauã apontou para a margem rasa do RIACHO Fundo, atrás do tronco: — Vá pela água, Mariana!",
+      "s2: A água corrente apaga as pegadas!",
+      "s3: Robin acenou firme para a amiga: com as três provas na bolsa da cintura, ela precisava escapar!"
+    ],
+    [
+      "s4: Para abrir caminho, João Pequeno deu um passo grandão e esbarrou, pof, em três guardas de uma vez, que caíram sentados no capim fofo feito pinos de boliche!",
+      "s5: Aproveitando a confusão, Mariana disparou correndo pela água rasa, levantando respingos: tchibum, tchibum!"
+    ],
+    [
+      "s6: Num instante, ela sumiu segura entre as árvores da outra margem.",
+      "s7: Gisberto correu até a beira d'água, se agachou e franziu a testa: a correnteza tinha levado todo o RASTRO embora!",
+      "s8: As três provas estavam salvas!"
+    ],
+    [
+      "s9: Cercados de todos os lados, Robin, João Pequeno, Grilo, Mestre Tomé, Clara, Mestra Marta e Cauã ergueram as mãos, sem briga nem arranhão.",
+      "s10: Os guardas tomaram o alaúde de Cauã e levaram os sete para a PRISÃO de pedra.",
+      "s11: Mesmo de cabeça baixa no caminho, os amigos trocavam um olhar firme: Mariana estava livre, e as provas estavam a salvo!"
+    ]
+  ],
+  "comandoAtividade": "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "mariana",
+      "foge",
+      "pelo",
+      "riacho"
+    ],
+    "itens": [
+      {
+        "id": "foge",
+        "palavra": "FOGE",
+        "emoji": "🏃",
+        "dica": "Quem é que foge com as provas? Comece pelo nome dela!"
+      },
+      {
+        "id": "trilha",
+        "palavra": "TRILHA",
+        "emoji": "👣",
+        "dica": "Pela trilha? Ai, não! Na trilha ficam as pegadas e Gisberto encontra Mariana! Qual lugar tem água para apagar o rastro?"
+      },
+      {
+        "id": "mariana",
+        "palavra": "MARIANA",
+        "emoji": "👜"
+      },
+      {
+        "id": "riacho",
+        "palavra": "RIACHO",
+        "emoji": "💧",
+        "dica": "Quase! Antes de riacho, falta a palavrinha que liga: Mariana foge... pelo... riacho!"
+      },
+      {
+        "id": "pelo",
+        "palavra": "PELO",
+        "emoji": "➡️",
+        "dica": "Pelo vem antes do lugar! Leia o que já montamos e veja o que falta."
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "Como Mariana salva as provas?",
+    "ordem": [
+      "mariana",
+      "foge",
+      "pelo",
+      "riacho"
+    ],
+    "itens": [
+      {
+        "id": "foge",
+        "palavra": "FOGE",
+        "emoji": "🏃",
+        "dica": "Quem é que foge com as provas? Comece pelo nome dela!"
+      },
+      {
+        "id": "trilha",
+        "palavra": "TRILHA",
+        "emoji": "👣",
+        "dica": "Pela trilha? Ai, não! Na trilha ficam as pegadas e Gisberto encontra Mariana! Qual lugar tem água para apagar o rastro?"
+      },
+      {
+        "id": "mariana",
+        "palavra": "MARIANA",
+        "emoji": "👜"
+      },
+      {
+        "id": "riacho",
+        "palavra": "RIACHO",
+        "emoji": "💧",
+        "dica": "Quase! Antes de riacho, falta a palavrinha que liga: Mariana foge... pelo... riacho!",
+        "acao": "celebrarFugaRiacho"
+      },
+      {
+        "id": "pelo",
+        "palavra": "PELO",
+        "emoji": "➡️",
+        "dica": "Pelo vem antes do lugar! Leia o que já montamos e veja o que falta."
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.",
+      "onde": [
+        "página 16: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Ao amanhecer na clareira do Grande Carvalho junto ao Riacho Fundo, Cauã aponta a água corrente para Lady Mariana enquanto os guardas e Gisberto fecham o cerco ao fundo",
+      "onde": [
+        "página 16: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "💧 Cauã Mostra a Saída pelo Riacho Fundo!",
+      "onde": [
+        "página 16: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Como Mariana salva as provas?",
+      "onde": [
+        "página 16: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "RIACHO",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RASTRO",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PRISÃO",
+      "onde": [
+        "página 16: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p16-s4",
+        "palavra": "pof"
+      },
+      {
+        "frase": "p16-s5",
+        "palavra": "tchibum"
+      },
+      {
+        "frase": "p16-s7",
+        "palavra": "agachou"
+      },
+      {
+        "frase": "p16-s9",
+        "palavra": "ergueram"
+      }
+    ],
+    "narracaoAcoes": [
+      {
+        "em": {
+          "frase": "p16-s4",
+          "palavra": "pof"
+        },
+        "acao": "fugaEtapa",
+        "etapa": 1,
+        "tocavel": "pof"
+      },
+      {
+        "em": {
+          "frase": "p16-s5",
+          "palavra": "tchibum"
+        },
+        "acao": "fugaEtapa",
+        "etapa": 2,
+        "tocavel": "tchibum, tchibum"
+      },
+      {
+        "em": {
+          "frase": "p16-s7",
+          "palavra": "agachou"
+        },
+        "acao": "fugaEtapa",
+        "etapa": 3,
+        "tocavel": "se agachou e franziu a testa"
+      },
+      {
+        "em": {
+          "frase": "p16-s9",
+          "palavra": "ergueram"
+        },
+        "acao": "fugaEtapa",
+        "etapa": 4,
+        "tocavel": "ergueram as mãos"
+      }
+    ]
+  }
+}

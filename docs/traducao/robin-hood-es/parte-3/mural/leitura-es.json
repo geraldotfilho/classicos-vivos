@@ -1,0 +1,79 @@
+[
+ {
+  "pagina": "00",
+  "de": "¡Y ve que, para mostrarle",
+  "para": "¡Y comprende que, para mostrarle",
+  "motivo": "«Y ve que» soa a decalque e trava na leitura em voz alta.",
+  "grave": false
+ },
+ {
+  "pagina": "04",
+  "de": "al bobo perfecto para engañarlo",
+  "para": "al bobo perfecto para uno de sus engaños",
+  "motivo": "O «lo» fica solto em «bobo perfecto para engañarlo»; frase torta.",
+  "grave": false
+ },
+ {
+  "pagina": "08",
+  "de": "entro de guardia y descubro",
+  "para": "entro como guardia y descubro",
+  "motivo": "Em espanhol «entrar de guardia» é começar o turno, não conseguir o posto: muda o sentido.",
+  "grave": true
+ },
+ {
+  "pagina": "08",
+  "de": "¡y Grillo rodó de risa por la hierba!",
+  "para": "¡y Grillo se revolcó de risa por la hierba!",
+  "motivo": "«Rodar de risa» é decalque; em espanhol a pessoa «se revuelca de risa».",
+  "grave": true
+ },
+ {
+  "pagina": "09",
+  "de": "pero pisó firme en la tabla, dio",
+  "para": "pero pisó firme en las tablas, dio",
+  "motivo": "Ninguém falou de nenhuma «tabla»; «las tablas» são o chão do palco, que o leitor já conhece.",
+  "grave": false
+ },
+ {
+  "pagina": "09",
+  "de": "Juan tuvo que pisar firme en la tabla.",
+  "para": "Juan tuvo que pisar firme en las tablas.",
+  "motivo": "Acompanha a troca no texto da mesma página.",
+  "grave": false
+ },
+ {
+  "pagina": "09",
+  "de": "ligero, al otro lado!",
+  "para": "ligero, al otro lado del escenario!",
+  "motivo": "Ao outro lado de quê? A criança pergunta.",
+  "grave": false
+ },
+ {
+  "pagina": "09",
+  "de": "¡Contratado ahora mismo, Reinaldo Hojaverde!",
+  "para": "¡Estás contratado, Reinaldo Hojaverde!",
+  "motivo": "«Contratado ahora mismo» é decalque; o natural é «estás contratado».",
+  "grave": true
+ },
+ {
+  "pagina": "14",
+  "de": "de los impuestos injustos, ¡y Juan llevaba la",
+  "para": "de los impuestos injustos. ¡Y Juan llevaba la",
+  "motivo": "Frase longuíssima, com lista e exclamação coladas; com o ponto dá para respirar e a carta aparece.",
+  "grave": false
+ },
+ {
+  "pagina": "14",
+  "de": "con cestos cubiertos de telas blancas",
+  "para": "con cestos cubiertos con telas blancas",
+  "motivo": "Aqui os panos tapam os cestos: «cubiertos con».",
+  "grave": false
+ },
+ {
+  "pagina": "16",
+  "de": "Cuando le cambiaron la Flecha de Oro por monedas para las mantas, ella les dio un",
+  "para": "Cuando la banda le entregó la Flecha de Oro a cambio de monedas para las mantas, ella le dio un",
+  "motivo": "Ambíguo: «le cambiaron la flecha» soa a que trocaram a flecha dela às escondidas, e não se sabe quem.",
+  "grave": true
+ }
+]

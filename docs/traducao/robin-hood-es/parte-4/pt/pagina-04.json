@@ -1,0 +1,239 @@
+{
+  "indice": 4,
+  "hash": "79cd838a81",
+  "capitulo": "✍️ Capítulo 46 • Um Cantor que Escuta",
+  "titulo": "Um Verso Pela Metade à Luz da Vela",
+  "texto": "De dia, Cauã caminhava de aldeia em aldeia, escutando tudo. Ouvia os lavradores, gente que planta na roça, a água dos riachos e o canto de cada {{PASSARINHO|PAS • SA • RI • NHO|🐦}} nos galhos. Assim, percebia logo quando a mata estava calma ou agitada.\n\nÀ noite, acendia uma {{VELA|VE • LA|🕯️}} dourada perto da janela e abria folhas de papel. Queria fazer uma poesia com o que um dia ouviu de um velho sábio, vindo de uma terra distante de altos coqueiros: transformar esperança em ação, em esperançar! Esperançar não é ficar esperando tudo cair do céu; é levantar, dar as mãos e fazer o bem acontecer!\n\nSó que achar as palavras certas dá trabalho! Cauã escrevia um verso, riscava tudo e amassava a folha: crac! O cesto já transbordava de bolinhas de papel. Pensou no rio molhando o chão e numa {{SEMENTE|SE • MEN • TE|🌱}} brotando na terra, mas ainda faltava o coração da poesia.\n\nJá bem tarde, uma ideia acendeu na cabeça dele. Cauã sorriu, molhou a pena na tinta e rabiscou no alto da folha: \"esperançar não é sentar pra esperar, é levantar, é dar a mão…\" Guardou o papel com cuidado: um dia, aquela poesia ia virar a maior canção do reino!",
+  "frases": [
+    [
+      "s1: De dia, Cauã caminhava de aldeia em aldeia, escutando tudo.",
+      "s2: Ouvia os lavradores, gente que planta na roça, a água dos riachos e o canto de cada PASSARINHO nos galhos.",
+      "s3: Assim, percebia logo quando a mata estava calma ou agitada."
+    ],
+    [
+      "s4: À noite, acendia uma VELA dourada perto da janela e abria folhas de papel.",
+      "s5: Queria fazer uma poesia com o que um dia ouviu de um velho sábio, vindo de uma terra distante de altos coqueiros: transformar esperança em ação, em esperançar!",
+      "s6: Esperançar não é ficar esperando tudo cair do céu; é levantar, dar as mãos e fazer o bem acontecer!"
+    ],
+    [
+      "s7: Só que achar as palavras certas dá trabalho!",
+      "s8: Cauã escrevia um verso, riscava tudo e amassava a folha: crac!",
+      "s9: O cesto já transbordava de bolinhas de papel.",
+      "s10: Pensou no rio molhando o chão e numa SEMENTE brotando na terra, mas ainda faltava o coração da poesia."
+    ],
+    [
+      "s11: Já bem tarde, uma ideia acendeu na cabeça dele.",
+      "s12: Cauã sorriu, molhou a pena na tinta e rabiscou no alto da folha: \"esperançar não é sentar pra esperar, é levantar, é dar a mão…\"",
+      "s13: Guardou o papel com cuidado: um dia, aquela poesia ia virar a maior canção do reino!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "vela",
+        "frase": "Brilha a VELA, junto da ___!",
+        "opcoes": [
+          {
+            "texto": "MESA",
+            "dica": "Junto da mesa? A vela fica na mesa, mas não rima! Vela termina com o som ela... qual palavra termina com ela?"
+          },
+          {
+            "texto": "JANELA",
+            "certa": true
+          },
+          {
+            "texto": "PORTA",
+            "dica": "Junto da porta? Porta termina com orta, não combina com vela! Procure o finalzinho ela!"
+          }
+        ],
+        "rima": "ELA",
+        "pista": "Escute o versinho de Cauã: Brilha a vela, junto da... Qual palavra rima com vela?",
+        "fala": "Brilha a vela, junto da janela! Vela, janela: rimou!",
+        "emoji": "🕯️"
+      },
+      {
+        "id": "passarinho",
+        "frase": "Canta o PASSARINHO, mostrando o ___!",
+        "opcoes": [
+          {
+            "texto": "MATO",
+            "dica": "Mostrando o mato? Mato termina com ato, não rima com passarinho! Procure o finalzinho inho!"
+          },
+          {
+            "texto": "RIO",
+            "dica": "Mostrando o rio? Tem rio na mata, mas rio não rima com passarinho! Escute o som inho no final!"
+          },
+          {
+            "texto": "CAMINHO",
+            "certa": true
+          }
+        ],
+        "rima": "INHO",
+        "pista": "Mais um verso no papel: Canta o passarinho, mostrando o... Qual palavra rima com passarinho?",
+        "fala": "Canta o passarinho, mostrando o caminho! Passarinho, caminho: rimou!",
+        "emoji": "🐦"
+      },
+      {
+        "id": "chao",
+        "frase": "Brota a semente no CHÃO, nasce uma ___!",
+        "opcoes": [
+          {
+            "texto": "CANÇÃO",
+            "certa": true
+          },
+          {
+            "texto": "FLOR",
+            "dica": "Nasce uma flor? Da semente nasce flor, mas flor não rima com chão! Chão termina com o som ão!"
+          },
+          {
+            "texto": "FOLHA",
+            "dica": "Nasce uma folha? Folha termina com olha, não combina com chão! Procure o finalzinho ão!"
+          }
+        ],
+        "rima": "ÃO",
+        "pista": "Último verso do rascunho: Brota a semente no chão, nasce uma... Qual palavra rima com chão?",
+        "fala": "Brota a semente no chão, nasce uma canção! Chão, canção: rimou! E Cauã começa a escrever: esperançar não é sentar pra esperar!",
+        "emoji": "🎶"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "✍️ Rascunho de Cauã:",
+    "itens": [
+      {
+        "id": "vela",
+        "emoji": "🕯️",
+        "rima": "ELA",
+        "frase": "Brilha a VELA, junto da ___!",
+        "pista": "Escute o versinho de Cauã: Brilha a vela, junto da... Qual palavra rima com vela?",
+        "fala": "Brilha a vela, junto da janela! Vela, janela: rimou!",
+        "opcoes": [
+          {
+            "texto": "MESA",
+            "dica": "Junto da mesa? A vela fica na mesa, mas não rima! Vela termina com o som ela... qual palavra termina com ela?"
+          },
+          {
+            "texto": "JANELA",
+            "certa": true
+          },
+          {
+            "texto": "PORTA",
+            "dica": "Junto da porta? Porta termina com orta, não combina com vela! Procure o finalzinho ela!"
+          }
+        ]
+      },
+      {
+        "id": "passarinho",
+        "emoji": "🐦",
+        "rima": "INHO",
+        "frase": "Canta o PASSARINHO, mostrando o ___!",
+        "pista": "Mais um verso no papel: Canta o passarinho, mostrando o... Qual palavra rima com passarinho?",
+        "fala": "Canta o passarinho, mostrando o caminho! Passarinho, caminho: rimou!",
+        "opcoes": [
+          {
+            "texto": "MATO",
+            "dica": "Mostrando o mato? Mato termina com ato, não rima com passarinho! Procure o finalzinho inho!"
+          },
+          {
+            "texto": "RIO",
+            "dica": "Mostrando o rio? Tem rio na mata, mas rio não rima com passarinho! Escute o som inho no final!"
+          },
+          {
+            "texto": "CAMINHO",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "chao",
+        "emoji": "🎶",
+        "rima": "ÃO",
+        "frase": "Brota a semente no CHÃO, nasce uma ___!",
+        "pista": "Último verso do rascunho: Brota a semente no chão, nasce uma... Qual palavra rima com chão?",
+        "fala": "Brota a semente no chão, nasce uma canção! Chão, canção: rimou! E Cauã começa a escrever: esperançar não é sentar pra esperar!",
+        "opcoes": [
+          {
+            "texto": "CANÇÃO",
+            "certa": true
+          },
+          {
+            "texto": "FLOR",
+            "dica": "Nasce uma flor? Da semente nasce flor, mas flor não rima com chão! Chão termina com o som ão!"
+          },
+          {
+            "texto": "FOLHA",
+            "dica": "Nasce uma folha? Folha termina com olha, não combina com chão! Procure o finalzinho ão!"
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Cauã a terminar os versinhos do rascunho! Escute o som do final das palavras e escolha a que rima.",
+      "onde": [
+        "página 4: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Num quarto simples de pedra à noite, iluminado por uma vela dourada junto à janela aberta, Cauã pensa com a pena sobre o pergaminho enquanto um cesto cheio de bolinhas de papel fica ao lado",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "✍️ Cauã Procura as Palavras Certas à Luz da Vela",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "✍️ Rascunho de Cauã:",
+      "onde": [
+        "página 4: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "PASSARINHO",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VELA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SEMENTE",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🕯️ Brilha a Vela, Junto da Janela!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🐦 Canta o Passarinho, Mostrando o Caminho!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🎶 Nasce a Poesia do Esperançar!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

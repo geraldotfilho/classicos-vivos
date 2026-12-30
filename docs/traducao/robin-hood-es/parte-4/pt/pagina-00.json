@@ -1,0 +1,56 @@
+{
+  "indice": 0,
+  "hash": "e509f70a67",
+  "capa": true,
+  "titulo": "Parte 4: A Canção de Cauã",
+  "texto": "Nesta parte, o portão do palácio está trancado para o povo, e o Xerife manda procurar um gigante de peruca laranja! Mas, longe dali, um novo {{CANTOR|CAN • TOR|🎵}} sobe num banquinho de feira com seu alaúde e espalha as histórias do Bando Verde.\n\nPelas estradas de Xervedo, um Barão esperto e uma lavradora honesta mostram que a {{VERDADE|VER • DA • DE|✨}} vale muito mais que ouro escondido. Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!\n\nQuando tentam calar a música no reino inteiro, o povo descobre um jeito criativo de não esquecer a {{CANÇÃO|CAN • ÇÃO|🎶}}. Entre pistas, risadas e coragem, cada voz vai mostrar que ninguém consegue prender uma boa história!",
+  "frases": [
+    [
+      "s1: Nesta parte, o portão do palácio está trancado para o povo, e o Xerife manda procurar um gigante de peruca laranja!",
+      "s2: Mas, longe dali, um novo CANTOR sobe num banquinho de feira com seu alaúde e espalha as histórias do Bando Verde."
+    ],
+    [
+      "s3: Pelas estradas de Xervedo, um Barão esperto e uma lavradora honesta mostram que a VERDADE vale muito mais que ouro escondido.",
+      "s4: Enquanto isso, até no palácio, uma Rainha curiosa começa a fazer perguntas difíceis para o Xerife!"
+    ],
+    [
+      "s5: Quando tentam calar a música no reino inteiro, o povo descobre um jeito criativo de não esquecer a CANÇÃO.",
+      "s6: Entre pistas, risadas e coragem, cada voz vai mostrar que ninguém consegue prender uma boa história!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Emoldurado por folhas do Grande Carvalho, Cauã toca seu alaúde ao lado de Robin Hood e Lady Mariana, enquanto ao fundo aparecem a feira plural, a Rainha Leonor atenta no palácio e o Xerife furioso",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🪕 Cauã, o Cantor que Espalha a Verdade pelo Reino",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CANTOR",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "VERDADE",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CANÇÃO",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}
