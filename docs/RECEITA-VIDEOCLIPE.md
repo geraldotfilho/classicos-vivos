@@ -1,6 +1,6 @@
 # 🎬 Receita: videoclipe com IA a partir de um clássico vivo
 
-**Versão 2, de 2026-12-29**: a primeira sugestão, pedida pelo humano, já com as respostas dele à versão 1 (§11). Nenhum clipe foi feito com ela ainda. Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
+**Versão 3, de 2026-12-30**: a primeira sugestão, pedida pelo humano, com as respostas dele à versão 1 e a lista de planos corrigida pelo rascunho 3D dos 88 segundos (§11). Nada foi testado no Flow ainda. Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
 
 **Como ler as etiquetas.** Cada afirmação que pode falhar diz de onde veio:
 **[oficial]** página do Google, lida em 2026-12-29 · **[testado]** feito aqui · **[relato]** terceiros, sem confirmação nossa · **[ofício]** prática de cinema · **[hipótese]** precisa de teste (§7).
@@ -237,7 +237,7 @@ Estimativa nossa: soma da duração de cada plano + 1 s, arredondada, com 2 ou 3
 
 | | Planos | Omni 360p e ampliar | Omni 720p | Veo Lite (clipes de 4 s) |
 | :--- | :--- | :--- | :--- | :--- |
-| Primeira parte de *Esperançar*, 88 s (§8) | 30 | **265 a 395** | 790 a 1.190 | 600 a 900 |
+| Primeira parte de *Esperançar*, 88 s (§8) | 31 | **270 a 400** | 800 a 1.200 | 620 a 930 |
 | Canção inteira, 164 s | cerca de 54 | **475 a 715** | 1.430 a 2.140 | 1.080 a 1.620 |
 
 Em 360p, as duas opções cabem num mês do plano Pro. Em 720p, a canção inteira não cabe nos 1.000 mensais.
@@ -280,43 +280,44 @@ A história do trecho é a do Cap. 59: **uma voz sozinha na cela vira a vila int
 
 | # | Tempo | Verso | Plano e lente | O que acontece | Luz | Corte |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | 0 a 3,05 | noite fica longa | detalhe do alto, 100 mm | uma gota cai na poça da cela; círculos se abrem | azul | ondas viram ondas |
-| 2 | a 6,74 | vila calada, corre o rio | grande geral, 28 mm | o rio corre sob a lua, ao lado da vila apagada; na cadeia, à direita, uma fresta de luz | azul | da fresta para o lampião |
-| 3 | a 10,40 | terra bem molhada | rosto de perfil, 50 mm, avanço lento | Cauã, de olhos fechados, canta baixinho | lampião e lua | na respiração |
-| 4 | a 12,88 | nessa terra, sem ter pressa | médio, 75 mm | Seu Juca, com a gaita na mão, sorri e a leva à boca | lampião | no gesto |
-| 5 | a 17,14 | sementinha lá no escuro | detalhe, 100 mm | uma gota molha a semente na fresta da pedra | azul, brilho âmbar | a mesma pedra |
-| 6 | a 21,62 | brota no chão mais duro | detalhe, 100 mm, avanço lento | o broto se abre, devagar | âmbar encosta no verde | depois da nota |
-| 7 | a 23,50 | Esperançar | geral da cela, 35 mm | os amigos, de cabeça baixa, erguem o rosto juntos | lampião mais quente | na batida |
-| 8 | a 25,36 | não é sentar pra esperar | médio, 40 mm | Mestre Tomé se levanta | âmbar | no gesto |
-| 9 | a 29,54 | levantar, dar a mão, caminhar | costas, 50 mm | Clara e Mestra Marta, já de mãos dadas, se põem de pé | contraluz da janela | na frase |
-| 10 | a 32,16 | uma gotinha | **a mesma poça do 1** | uma gota só, um círculo só | azul e âmbar | círculo vira roda |
-| 11 | a 34,66 | força de mar | do alto, 24 mm | os presos formam uma roda na cela | âmbar | na frase |
-| 12 | a 38,76 | Esperançar | 24 mm, avanço | a câmera passa entre duas barras da janela, para a noite | âmbar fica para trás | na barra escura |
-| 13 | a 41,44 | lá na feira | geral da praça vazia, 35 mm | uma janela se acende | azul, um ponto âmbar | luz para luz |
-| 14 | a 43,20 | canta no moinho | geral, 35 mm | a roda d'água gira; a porta do moinho se ilumina | luar e uma porta âmbar | giro para giro |
-| 15 | a 45,94 | quem canta junto do povo | silhueta de costas, 50 mm | o rabequeiro sai pela porta acesa, tocando | contraluz | no passo |
-| 16 | a 48,16 | nunca mais canta sozinho | americano, 40 mm, lateral para a esquerda | três vizinhos caminham lado a lado para a praça | ilhas de âmbar | cheio para vazio |
-| 17 | a 50,56 | trancar a janela | detalhe, 60 mm | as folhas de madeira de uma janela se fecham; a luz escapa pela fresta | azul fecha | no baque |
-| 18 | a 52,90 | fechar o portão | geral de baixo, 28 mm | as duas folhas do portão se encostam | fria | no baque |
-| 19 | a 54,90 | não há grade nem muro | rosto, 75 mm | Bastião, sentado com a chave no cinto, vira os olhos: ele ouviu | lampião de lado | pelo olhar |
-| 20 | a 59,74 | que segure uma canção | grande geral, 28 mm, sobe | a câmera sobe pelo muro e revela a vila que se acende | azul vira âmbar | no tambor |
-| 21 | a 61,48 | Esperançar | detalhe, 85 mm | a baqueta bate; gotas saltam da pele do tambor em círculo | âmbar | rima com o 1 |
-| 22 | a 63,36 | não é sentar pra esperar | médio, 40 mm | Dona Rosa, sentada na soleira, se levanta | porta acesa às costas | no gesto |
-| 23 | a 67,42 | levantar, dar a mão, caminhar | silhuetas de costas, 50 mm | uma fila de mãos dadas entra na praça | contraluz das lanternas | na frase |
-| 24 | a 70,94 | uma gotinha | do alto, 24 mm | na praça escura, uma lanterna de papel acesa, sozinha | um ponto âmbar | mesma câmera |
-| 25 | a 75,76 | força de mar | **a mesma câmera do 24** | todas as lanternas acesas; a roda de gente gira e se abre | âmbar em tudo | quando a voz acaba |
-| 26 | a 78,10 | (instrumentos) | médio, 50 mm | longe, no riacho, Mariana de capuz marrom para, escuta e sorri | azul, luar na água | pelo som |
-| 27 | a 80,50 | (instrumentos) | médio, 40 mm | na cela, os amigos sorriem, de olhos brilhando | lampião | no ritmo |
-| 28 | a 82,60 | (instrumentos) | detalhe, 60 mm | a bota de Bastião bate no chão, sem ele notar | lampião | fora da batida |
-| 29 | a 85,00 | (último acorde) | geral de frente, 35 mm | Davi, de guarda, olha para o portão **fechado**; o brilho da vila passa por baixo | azul, uma linha âmbar | no silêncio |
-| 30 | a 88,00 | (silêncio da gravação) | **a mesma poça do 1** | a última gota cai, agora com reflexo âmbar; do círculo surge o título | âmbar calmo | fim |
+| 1 | 0 a 3,05 | noite fica longa | detalhe do alto, 62 mm | uma gota cai na poça da cela; círculos se abrem | azul | ondas viram ondas |
+| 2 | a 6,74 | vila calada, corre o rio | grande geral, 27 mm | o rio corre sob a lua, ao lado da vila apagada; na cadeia, à direita, uma janela acesa | azul | da janela para o lampião |
+| 3 | a 10,40 | terra bem molhada | **rosto**, quase de perfil, 72 mm, avanço lento | Cauã, de olhos fechados, canta baixinho | lampião e lua | na respiração |
+| 4 | a 12,88 | nessa terra, sem ter pressa | médio, 60 mm | Seu Juca, com a gaita na mão, sorri e a leva à boca | lampião | no gesto |
+| 5 | a 15,08 | sementinha lá no escuro | detalhe, 85 mm | uma gota molha a semente na fresta da pedra | azul, brilho âmbar | a gota para o olhar |
+| 6 | a 17,14 | com a força que desperta | **rosto**, 62 mm | Mestre Tomé, triste, vê a semente e quase sorri | âmbar | do olhar para a semente |
+| 7 | a 21,62 | brota no chão mais duro | detalhe, 58 mm, que recua até 34 mm | o broto se abre; a câmera recua e mostra os amigos, de cabeça baixa, atrás dele | âmbar encosta no verde | depois da nota |
+| 8 | a 23,50 | Esperançar | geral da cela, 28 mm | os amigos erguem o rosto juntos | lampião mais quente | na batida |
+| 9 | a 25,36 | não é sentar pra esperar | médio, 36 mm | Mestre Tomé se levanta | âmbar | no gesto |
+| 10 | a 29,54 | levantar, dar a mão, caminhar | costas, 40 mm | Clara e Mestra Marta, de mãos dadas, se põem de pé | contraluz da janela | na frase |
+| 11 | a 32,16 | uma gotinha | **a mesma poça do 1** | uma gota só, um círculo só | azul e âmbar | círculo vira roda |
+| 12 | a 34,66 | força de mar | do alto, 30 mm | os presos formam uma roda na cela | âmbar | na frase |
+| 13 | a 38,76 | Esperançar | 28 mm, avanço | a câmera passa entre duas barras da janela, para a noite, e vê a vila apagada | âmbar fica para trás | na barra escura |
+| 14 | a 41,44 | lá na feira | geral da praça vazia, 33 mm | uma janela se acende | azul, um ponto âmbar | luz para luz |
+| 15 | a 43,20 | canta no moinho | geral, 29 mm | a roda d'água gira; a porta do moinho se ilumina | luar e uma porta âmbar | giro para giro |
+| 16 | a 45,94 | quem canta junto do povo | americano, 50 mm | o rabequeiro sai pela porta acesa, tocando | porta acesa às costas | no passo |
+| 17 | a 48,16 | nunca mais canta sozinho | americano, 42 mm, lateral para a esquerda | três vizinhos caminham lado a lado para a praça | ilhas de âmbar | cheio para vazio |
+| 18 | a 50,56 | trancar a janela | detalhe, 44 mm | as folhas de madeira de uma janela se fecham; a luz escapa pela fresta | azul fecha | no baque |
+| 19 | a 52,90 | fechar o portão | geral de baixo, 28 mm | as duas folhas do portão se encostam | fria | no baque |
+| 20 | a 54,90 | não há grade nem muro | **rosto**, 52 mm | Bastião, sentado do lado de fora da grade, vira os olhos: ele ouviu | lampião de lado | pelo olhar |
+| 21 | a 59,74 | que segure uma canção | grande geral, 28 mm, sobe | a câmera sobe pelo muro e revela a vila que se acende | azul vira âmbar | no tambor |
+| 22 | a 61,48 | Esperançar | detalhe, 46 mm | a baqueta bate; gotas saltam da pele do tambor em círculo | âmbar | rima com o 1 |
+| 23 | a 63,36 | não é sentar pra esperar | geral, 50 mm | Dona Rosa, sentada na soleira com uma lanterna, se levanta | porta acesa às costas | no gesto |
+| 24 | a 67,42 | levantar, dar a mão, caminhar | silhuetas de costas, 36 mm | uma fila de mãos dadas entra na praça | contraluz das lanternas | na frase |
+| 25 | a 70,94 | uma gotinha | do alto, 34 mm | Dona Rosa sozinha no meio da praça, com a lanterna na mão | um ponto âmbar | mesma câmera |
+| 26 | a 75,76 | força de mar | **a mesma câmera do 25**, que sobe | as rodas de gente se fecham em volta dela; a praça toda acesa | âmbar em tudo | quando a voz acaba |
+| 27 | a 78,10 | (instrumentos) | americano, 46 mm | longe, no riacho, Mariana de capuz marrom para, escuta e sorri | azul, luar na água | pelo som |
+| 28 | a 80,50 | (instrumentos) | **rosto** de frente, 78 mm | Cauã abre os olhos e sorri | lampião | rima com o 3 |
+| 29 | a 82,60 | (instrumentos) | detalhe, 42 mm | a bota de Bastião bate no chão, sem ele notar | lampião | fora da batida |
+| 30 | a 85,00 | (último acorde) | geral, 34 mm | Davi, de guarda, olha para o portão **fechado**; do outro lado, a vila acesa | azul, uma linha âmbar | no silêncio |
+| 31 | a 88,00 | (silêncio da gravação) | **a mesma poça do 1** | a última gota cai, agora com reflexo âmbar; do círculo surge o título | âmbar calmo | fim |
 
-- **Está no livro**: quase tudo vem do Cap. 59, na ordem dele. O plano 26 é o Cap. 60 (o vento traz as vozes, e Mariana sorri no escuro), e o 29 é o Cap. 65 (Davi, no portão fechado, ouve o canto que sobe da vila).
+- **Está no livro**: quase tudo vem do Cap. 59, na ordem dele. O plano 27 é o Cap. 60 (o vento traz as vozes, e Mariana sorri no escuro), e o 30 é o Cap. 65 (Davi, no portão fechado, ouve o canto que sobe da vila).
 - **Mariana aparece uma vez só**, e **a marcha não aparece**: o povo só sobe a colina na segunda parte da canção.
-- **Nenhum plano depende de criança.** No 7, no 11 e no 27, Grilo fica ao lado do pai, entre os adultos. Se o teste 5 passar, bons lugares são o 22 (uma menina se levanta) e o 23.
-- **Faltou plano?** Saem primeiro o 16, o 14 e o 28, e o vizinho se alonga.
-- **Rimas**: 1, 10 e 30 usam a mesma câmera; 24 e 25 também. Renderize juntos.
-- Média de 2,9 s por plano. Os mais longos (6, 9, 12, 20 e 25) são os respiros.
+- **Nenhum plano depende de criança.** No 6, no 7, no 8, no 9 e no 12, Grilo fica ao lado do pai, entre os adultos. Se o teste 5 passar, um bom lugar é o 24 (crianças na fila).
+- **Faltou plano?** Saem primeiro o 17, o 15 e o 29, e o vizinho se alonga.
+- **Rimas**: 1, 11 e 31 usam a mesma câmera; 25 e 26 também; o rosto de Cauã abre (3) e fecha (28). Renderize juntos.
+- Média de 2,8 s por plano. Os mais longos (7, 10, 13, 21 e 26) são os respiros.
 
 **Escolhas do humano** (2026-12-29): o portão termina **fechado**; Mariana de **marrom**; música original, sem emenda, com a primeira parte inteira.
 
@@ -330,14 +331,16 @@ De 89,5 s ao fim, também num trecho só (cerca de 24 planos). É a história da
 | 127,8 a 137,5 | estrofe 7 | o sol nasce, em planos longos; o tom da música parece subir | 5 |
 | 137,5 a 164,3 | refrão 4 | mar de gente; os rostos de volta; o sol no portão | 5 |
 
-### O que mudar no primeiro rascunho 3D
-O rascunho de 2026-12-29 (21,75 s, 4 planos, de 10,4 a 32,15 s da canção) mostrou que o método funciona. O humano achou "interessante".
-- **Manter**: a saída pela janela da cela, o azul contra o âmbar, a lateral baixa pelos músicos.
-- **Mudar**: não há nenhum rosto de perto; a vila já aparece cheia aos 7 s e gasta a surpresa; o plano 4 repete o fim do 2; as quatro câmeras se movem; aos 6 s Cauã sai do quadro. Grilo deve vestir verde, Robin e João ficam sem arco nem bastão, e cada personagem precisa da sua cor.
+### O rascunho 3D dos 88 segundos (2026-12-30)
+Pronto, com a canção original e os 31 planos; falta o humano assistir. O vídeo e os arquivos limpos por plano ficam fora do repositório (§9). O que mudou da versão 2, e por quê:
+- **O começo tinha 9 segundos sem ninguém** (semente e broto). Entrou o rosto de Mestre Tomé (6), e a câmera do broto agora recua até os amigos (7).
+- **Cauã sumia depois do plano 3.** O rosto dele volta no 28, de olhos abertos: é a resposta ao começo.
+- **A lanterna sozinha virou uma pessoa sozinha** (25): Dona Rosa, que se levanta no 23. A roda do 26 se fecha em volta de alguém que já conhecemos.
+- **Lentes mais curtas nos detalhes.** Nas medidas do rascunho, 100 mm cortava a poça e a semente.
 
 ## 9. Notas técnicas [testado na nuvem]
 
-**Renderizar o rascunho.** Pacotes `three`, `@sparticuz/chromium` e `playwright-core`, instalados **fora do repositório** (`playwright install` falha na nuvem). Cerca de 0,2 s por quadro em 1080p, sem placa de vídeo; divida os quadros entre 4 processos.
+**Renderizar o rascunho.** Pacotes `three`, `@sparticuz/chromium` e `playwright-core`, instalados **fora do repositório** (`playwright install` falha na nuvem). Sem placa de vídeo: cerca de 0,2 s por quadro com blocos simples, e de 1,5 a 2 s com sombra, multidão e 17 personagens (os 88 s levaram 17 minutos). Divida os quadros entre 4 processos e veja amostras de **todos** os planos antes do render inteiro.
 ```js
 const b = await chromium.launch({ // chromium vem de playwright-core; sparticuz, de @sparticuz/chromium
   executablePath: await sparticuz.executablePath(),
@@ -398,6 +401,7 @@ ffmpeg -i p01.mp4 -i p02.mp4 -i primeira-parte.mp3 -filter_complex "
 **Depois de cada teste ou clipe, corrija esta receita**: troque a [hipótese] pelo resultado, com a data, e anote a lição na lista abaixo.
 
 ### Lições
+- **2026-12-30**: a lista parecia boa no papel, mas o rascunho mostrou dois buracos: tempo demais sem gente e o cantor esquecido. Antes do Flow, conte em que planos aparece um rosto e quanto tempo o filme passa sem nenhum.
 - **2026-12-29**: a versão 1 emendava quatro trechos da canção para caber em 60 s, e o humano reprovou: "Ficou horrível. Tem que usar a música original." O tempo do vídeo nasce da música, e não o contrário.
 - **2026-12-29**: um rascunho só com planos abertos mostra um lugar, mas não faz sentir ninguém. Todo rascunho precisa de rosto e de detalhe desde a primeira versão.
 - **2026-12-29**: recorte 2D das ilustrações em camadas foi recusado pelo humano ("animação de colagem, completamente estática").

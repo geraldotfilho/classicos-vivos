@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Receita de videoclipe, versão 3: a lista de planos corrigida pelo rascunho 3D
+- Pedido do humano (2026-12-30): "vou confiar em você. leia para mim e me diga se temos um bom plano / se afirmativo, eu quero sim o rascunho 3d".
+- **Rascunho 3D** dos 88 segundos de *Esperançar*, com a gravação original. O vídeo, os arquivos limpos por plano e o código ficam **fora do repositório**, como manda a [receita](RECEITA-VIDEOCLIPE.md) §9.
+- **Lista de planos** (§8): de 30 para 31. Entrou o rosto de Mestre Tomé diante da semente; a câmera recua do broto até os amigos; o rosto de Cauã volta perto do fim; Dona Rosa sozinha com a lanterna abre a roda final. Custo estimado refeito (§7).
+- **Não conferido**: ninguém ouviu o vídeo; a sincronia foi medida pela minutagem da canção e pelas batidas. Nada foi testado no Flow. Gasto: zero.
+
 ## 2026-12-30 — Aviso do adulto: só o ano de nascimento, no lugar da conta de cabeça
 - Pedido do humano (2026-12-30): "essa história de fazer conta de cabeça está cansando as pessoas e afastando leitores, peça apenas para informar a data de nascimento de quem autoriza"; depois, sobre a data completa ou não: "Só o ano".
 - **Aviso** (`livro.js`, `abrirPortao`): um campo de quatro números, nos quatro idiomas. Diferença de 18 ou mais para o ano atual libera; ano de menor de 18, futuro, incompleto ou de mais de 120 anos atrás recebe uma mensagem gentil. Quem já tinha liberado um livro não vê o aviso de novo (`VERSAO_PORTAO` não mudou).
