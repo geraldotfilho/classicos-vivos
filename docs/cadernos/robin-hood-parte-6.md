@@ -320,6 +320,7 @@ Pedido do humano: refinar o texto sem mudar enredo nem arcos, escolhendo sozinho
 
 - **Arquivo:** [`robin-hood/traducoes/parte-6.es.js`](../../robin-hood/traducoes/parte-6.es.js), montado de [`docs/traducao/robin-hood-es/parte-6/es/`](../traducao/robin-hood-es/parte-6/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 6 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-6/mural/`.
 - O hino toca em português, com a letra em espanhol na tela. Mutirão = *entre todos, ¡manos a la obra!*
+- **Consertado para todos os idiomas**: as sete cenas panorâmicas se ligavam em `DOMContentLoaded`, antes de o livro traduzido existir; a tela ficava escura, também em inglês. Agora tentam de novo até o palco aparecer (`ligar`).
 - **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
   - cap. 73: "tinha pego";
   - caps. 73 e 76: o Xerife fica vigiando a porta e reaparece no muro;

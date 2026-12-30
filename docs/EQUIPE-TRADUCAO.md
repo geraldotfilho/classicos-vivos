@@ -86,6 +86,9 @@ O `montar` cuida da tipografia do francês (espaço que não quebra antes de `! 
 | :--- | :--- |
 | 2026-12-30 | Antes de traduzir, procure no HTML as palavras que **não** estão no texto: botões, letras de desenho, contas. Em *Viagem* eram mais de cem. `cenaTraduzivel: true` no `LIVRO` faz o exportador achá-las e o motor trocá-las |
 | 2026-12-30 | Código, rima e trocadilho se reescrevem no idioma **antes** da primeira página, porque voltam na obra inteira. Decida com o desenho na mão: o bilhete tem de caber no papel |
+| 2026-12-30 | Abra no site, **já no idioma novo**, todas as páginas com cena feita por código. O livro traduzido se monta depois do português: o que se liga em `DOMContentLoaded` não acha a página (as panorâmicas de *Robin Hood* 6 ficaram escuras em inglês por semanas) |
+| 2026-12-30 | Canção sem gravação no idioma: letra traduzida verso por verso na tela (`legendas`), com rima e no fôlego da gravação, fechada **antes** da prosa que a cita |
+| 2026-12-30 | O leitor que só lê o idioma acha o que os outros não acham: sujeito trocado, tempo verbal, fato que não fecha. Peça as notas dele em JSON (página, trecho, troca), que se aplicam por script |
 
 ## 9. Instruções de cada papel
 O coordenador chama cada agente assim: *"Você é `<papel>` da equipe de tradução dos Clássicos Vivos (repo em /home/user/classicos-vivos). Siga docs/EQUIPE-TRADUCAO.md §9 para `<livro>`, `<idioma>`, Parte N, páginas X a Y. Glossário: `<arquivo>`."*, mais qualquer observação própria do bloco.

@@ -14,7 +14,8 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Consertado junto**: 52 legendas e botões das Partes 2, 3 e 5 que apareciam em português também na versão inglesa.
 - **Achado ao conferir no site, e consertado para todos os idiomas**: as cenas panorâmicas da Parte 6 ficavam escuras fora do português, também em inglês, porque se ligavam antes de o livro traduzido existir (mesma causa no mapa e no rastro da Parte 5); e a caixa de estrelas do fim de cada parte aparecia em português nos outros idiomas (`colaboracao.js`).
 - **Voz**: a do aparelho, em espanhol. O português não mudou; o que a leitura achou nele está no `BACKLOG.md` M-25.
-- **Não conferido**: leitura por um falante nativo, tablet de verdade, voz do aparelho. Gasto: zero.
+- **Conferido no site publicado**, em pé e deitado, por amostra: páginas das seis partes, uma atividade inteira, as canções das Partes 4 e 6 com a letra no tempo, o mapa da Parte 5 e a aba Acervo.
+- **Não conferido**: leitura por um falante nativo, tablet de verdade, voz do aparelho e as canções da Parte 5. Gasto: zero.
 
 ## 2026-12-30 — Viagem ao Centro da Terra em francês: 3 partes, posfácio e Mini Enciclopédia
 - Pedido do humano: "Quero que você trabalhe na tradução apenas dos textos. (...) viagem ao centro da terra em francês, robin hood em espanhol, viagem ao centro da terra em inglês. Trabalhe de forma autônoma ao longo da noite, se esforce para que as traduções fiquem bem feitas."
