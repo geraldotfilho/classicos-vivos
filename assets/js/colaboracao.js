@@ -200,8 +200,9 @@
     }
 
     function langAtual() {
+        // O motor escreve 'en-GB', 'fr-FR' e 'es-ES'; os textos daqui usam só 'en', 'fr' e 'es'
         const l = document.documentElement.lang || 'pt-BR';
-        return STRINGS[l] ? l : 'pt-BR';
+        return STRINGS[l] ? l : (STRINGS[l.slice(0, 2)] ? l.slice(0, 2) : 'pt-BR');
     }
     function txt(chave, ...args) {
         const dic = STRINGS[langAtual()] || STRINGS['pt-BR'];

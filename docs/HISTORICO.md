@@ -12,6 +12,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Nomes da lenda**: Sherwood, Nottingham, lady Marian; a Casa do Povo é *la Casa de Todos*.
 - **Canções**: a gravação continua em português; a letra na tela está em espanhol ([letras](traducao/robin-hood-es/CANCOES.md)) e o botão avisa.
 - **Consertado junto**: 52 legendas e botões das Partes 2, 3 e 5 que apareciam em português também na versão inglesa.
+- **Achado ao conferir no site, e consertado para todos os idiomas**: as cenas panorâmicas da Parte 6 ficavam escuras fora do português, também em inglês, porque se ligavam antes de o livro traduzido existir (mesma causa no mapa e no rastro da Parte 5); e a caixa de estrelas do fim de cada parte aparecia em português nos outros idiomas (`colaboracao.js`).
 - **Voz**: a do aparelho, em espanhol. O português não mudou; o que a leitura achou nele está no `BACKLOG.md` M-25.
 - **Não conferido**: leitura por um falante nativo, tablet de verdade, voz do aparelho. Gasto: zero.
 
