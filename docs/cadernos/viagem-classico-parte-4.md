@@ -51,7 +51,7 @@ O livro novo e a calça na cama (33) · "Sábado" (31) · as plantas puxadas pel
 | Santos-Dumont: Verne era o autor preferido, a brincadeira "homem voa!" e o dedo levantado; a volta na Torre Eiffel em 19/10/1901 | artigo dele na *McClure's Magazine*, 1902 (Wikisource); *Os Meus Balões* |
 | Segundo escritor mais traduzido | *Index Translationum* (Unesco), atrás de Agatha Christie |
 | *La Jangada* (1881): uma jangada enorme desce o Amazonas até Belém, e há um bilhete em código | Wikipédia; Gutenberg 14806 |
-| Datas dos degraus: celular de tocar (2007), internet nas casas (anos 1990), Lua (1969), televisão no Brasil (1950), avião (1906), lâmpada (1879), cabo do Atlântico (1866), abolição no Brasil (1888) | conhecimento geral |
+| Datas dos degraus: celular de tocar (2007), internet nas casas (anos 1990), Lua (1969), televisão no Brasil (1950; no mundo, já havia em 1946, em pouquíssimas casas), avião (1906), lâmpada (1879), cabo do Atlântico (1866), abolição no Brasil (1888) | conhecimento geral |
 | "Homem voa?" na carta de um amigo, depois da volta na torre | Santos-Dumont, *Os Meus Balões*, cap. 1 |
 | Cabo do Atlântico: o de 1858 parou de funcionar em semanas, o de 1865 arrebentou, o de 1866 funcionou | conhecimento geral |
 | Casas da Islândia com capim no telhado, cortado para os bichos não subirem para pastar | Verne, cap. IX ("on la fauche soigneusement […] sans quoi les animaux domestiques viendraient paître sur ces demeures verdoyantes"), [Wikisource](https://fr.wikisource.org/wiki/Voyage_au_centre_de_la_Terre/Chapitre_9) |
@@ -147,3 +147,11 @@ Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/
 ## 12. Inglês (2026-12-30)
 Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-en/parte-4/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §13.
 - Visto no site publicado (2026-12-30): os desenhos cabem. "WHUMP!" é mais largo que "PUF!" e saía da estrela da pág. 6: a tradução troca o tamanho da letra em `trocas` (`.vg-puf text`).
+
+## 13. Três frases corrigidas (2026-12-30)
+Aprovadas pelo humano, da lista do [caderno P1](viagem-classico-parte-1.md) §12 e §13:
+- `?page=2`: "quase ninguém tinha televisão" (em 1946 ela já existia);
+- `?page=8`: "Na despedida, **eu perguntei** quando é que a gente ia se ver de novo" (na Parte 3, quem pergunta é Axel);
+- `?page=9`: "Lembra do vulto, **no meio dos troncos**? Eu **fui embora sem ver direito**" (na Parte 3 não há névoa nem corrida). A gravura antiga de Riou, com duas pessoas correndo, fica: é o outro Axel, o do livro de Verne.
+
+**Voz**: só essas quatro frases, emendadas. Sem o Whisper, a conferência foi por comparação com a gravação antiga, espectrograma, altura e volume; as outras frases das páginas continuam no mesmo lugar (desvio menor que 1 ms). Na `?page=9`, a voz da página é grave e calma, e a primeira tomada saiu aguda: valeu gravar com a frase anterior de contexto. **Escutar** as três emendas.

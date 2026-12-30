@@ -271,7 +271,7 @@ Ele viu bichos que não encaixam na página 5 e Hans sumindo da jangada, pediu u
 | 6 | `p5-medida` | O gêiser estava no meio do mar, e não na ilha |
 | 6 | `p5-sabado` | O pagamento é na ilha, e não na jangada |
 | 6 | `p5-cabelo` | Faltava Hans |
-| 7 | `p6-bota` | Faltava a bússola em cima da caixa de ferro |
+| 7 | `p6-bota` | Faltava a bússola em cima da caixa de ferro (o ferro da caixa já desviaria a agulha, mas fica assim: decisão de 2026-12-30, [caderno P1](viagem-classico-parte-1.md) §14) |
 | 7 | `p6-areia` | Faltava Hans, e a jangada era outra |
 | 10 | `p9-real` | A faca enferrujada era um torrão |
 | 10 | `p9-longe` | A jangada estava sem mastro e sem vela |

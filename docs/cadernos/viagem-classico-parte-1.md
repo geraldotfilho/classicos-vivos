@@ -644,28 +644,28 @@ O humano viu que o abrigo da gravura não era "pedras empilhadas com um pano por
 ## 12. Francês (2026-12-30) e o que ele achou no português
 Traduzida pela equipe de [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md), com o [glossário](../traducao/GLOSSARIO-VIAGEM-FR.md). Páginas, notas e decisões em `docs/traducao/viagem-ao-centro-da-terra-fr/parte-N/`. O bilhete diz, em francês, SUIS L'OMBRE. DERNIÈRE ÉTAPE : CENTRE DE LA TERRE. J'Y SUIS ALLÉ. ARRETADO virou ÉPATÉ, e o que Axel lê contra a luz é OMBRE.
 
-**Para o humano decidir no português** (nada foi mudado; a página é o número do endereço, `?page=N`; no livro ela aparece com um a mais):
+**Para o humano decidir no português** (a página é o número do endereço, `?page=N`; no livro ela aparece com um a mais; os feitos trazem ✅, §14):
 
 | Parte | Pág. | O que é | Proposta |
 | :--- | :--- | :--- | :--- |
 | 1 | 5 | não diz que o bilhete, pelo avesso, se lê a partir da linha de baixo | uma frase curta dizendo isso |
-| 1 | 8 | a criança sacode a caixa e nada avisa para não pôr coisa que quebra | "uma coisa que não quebra" |
+| 1 | 8 | a criança sacode a caixa e nada avisa para não pôr coisa que quebra | ✅ "uma coisa que não quebra" |
 | 1 | 14 | lanterna "bem baixo" pode não fazer sombra na mesa; o lápis não fica em pé sozinho | lápis pequeno em massinha; começar um pouco acima da ponta |
 | 2 | 2, 4 e 9 | experiências: falta contar devagar e pôr as duas mãos juntas (2), despejar devagar (4), dizer que se contam segundos (9) | acrescentar |
 | 2 | 10 | a descrição da ilustração diz "corte na montanha", mas eles já estão debaixo do oceano | "corte na pedra, debaixo do oceano" |
 | 3 | 5 | "A BALEIA, que é a baleia, sopra um pouco mais alto que uma casa" | "Uma BALEIA de verdade sopra..." |
 | 3 | 16 | falta um ponto nas sílabas de INGE LEHMANN (também no posfácio) | IN • GE • LEH • MANN |
 | 4 | 1 | "Repolho não tem": no capítulo IX de Verne há *choux* | outra palavra (em francês, "Cornichon") |
-| 4 | 2 | a televisão já existia em 1946; faltava em quase todas as casas | "quase ninguém tinha televisão" |
+| 4 | 2 | a televisão já existia em 1946; faltava em quase todas as casas | ✅ "quase ninguém tinha televisão" |
 | 4 | 3 e 6 | a fuga do menino é contada por outras fontes; Júlio viajou, sim (Escócia, Noruega, América); a frase da carta do amigo de Santos-Dumont não está na carta | ver as notas em `parte-4/mural/` |
-| 4 | 8 | diz que foi o tio quem perguntou a Hans quando se veriam; na Parte 3 é Axel. O romance tem duas bússolas | "eu perguntei"; ajustar |
-| 4 | 9 | "Eu saí correndo" do vulto; na Parte 3 eles saem devagar, de mãos dadas | "Eu fui embora sem ver direito" |
+| 4 | 8 | diz que foi o tio quem perguntou a Hans quando se veriam; na Parte 3 é Axel. O romance tem duas bússolas | ✅ "eu perguntei"; falta decidir as bússolas |
+| 4 | 9 | "Eu saí correndo" do vulto; na Parte 3 eles saem devagar, de mãos dadas | ✅ "Eu fui embora sem ver direito" |
 | Enciclopédia | | baleia (a maior é a azul), islândia (céu claro a noite toda), Inge Lehmann (sólido, confirmado depois), gravura (cava-se o que fica branco), cogumelo (Prototaxites é discutido) | ver o cabeçalho de `traducoes/enciclopedia.fr.js` |
 
 ## 13. Inglês (2026-12-30) e o que ele achou de novo no português
 Traduzida, com o texto só; voz do aparelho. [Glossário](../traducao/GLOSSARIO-VIAGEM-EN.md); páginas, notas e decisões em `docs/traducao/viagem-ao-centro-da-terra-en/parte-N/`. O bilhete diz FOLLOW THE SHADOW TO THE CENTRE OF THE EARTH. I DARED. NOW YOU.; ARRETADO virou WONDER, e o que Axel lê contra a luz é SHADOW. Os deslizes do §12 foram resolvidos do mesmo jeito que no francês.
 
-**Também para o humano decidir no português** (nada foi mudado; o inglês já resolve, menos onde está dito):
+**Também para o humano decidir no português** (o inglês já resolve, menos onde está dito; os feitos trazem ✅, §14):
 
 | Parte | Pág. | O que é | Proposta |
 | :--- | :--- | :--- | :--- |
@@ -673,11 +673,18 @@ Traduzida, com o texto só; voz do aparelho. [Glossário](../traducao/GLOSSARIO-
 | 2 | 0 e 5 | descrições para leitor de tela: o tio aponta para o lado, não "para a frente"; Axel está a poucos passos, não "sentado longe" | ajustar a descrição (não pede voz) |
 | 2 | 4 | farinha por cima do feijão escorre e borra as camadas | farinha primeiro, embaixo |
 | 3 | 5 | o texto guarda o dedo do tio no bolso; a gravura e a descrição o põem na boca | escolher um dos dois (o inglês segue o português) |
-| 3 | 6 | a bússola vai amarrada numa caixa de ferro, que já a desviaria | amarrar no caixote de madeira (o inglês segue o português) |
+| 3 | 6 | a bússola vai amarrada numa caixa de ferro, que já a desviaria | **fica como está** (decisão de 2026-12-30, §14): as gravuras mostram a bússola em cima da caixa de ferro |
 | 3 | 12 e 13 | "embaixo da Islândia": na Parte 2 eles já tinham saído de baixo dela | "para os lados da Islândia" |
 | 3 | 13 | o sol bate na mesa por uma janela que dá para o norte | "a luz da janela" |
 | 4 | 3 | de 1864 a 1828 são três degraus e meio, não três | "três degraus e meio" |
 | 4 | 5 | não diz de que livro o tio lê a frase da ciência | "folheou o livro de Júlio" |
 | 4 | 8 | a voz "anda pela pedra"; na Parte 2 ela vem pelo túnel | "a voz na parede" |
-| 4 | 9 | o vulto "no meio da névoa"; na Parte 3 não há névoa | "no meio dos troncos" |
+| 4 | 9 | o vulto "no meio da névoa"; na Parte 3 não há névoa | ✅ "no meio dos troncos" |
 | Enciclopédia | | carvão (a folha antiga aparece na rocha da mina), vulcão (a neve no topo não é por dormir muito), mastodonte (há mais de dez mil anos) | ver o cabeçalho de `traducoes/enciclopedia.en.js` |
+
+## 14. Cinco deslizes corrigidos no português (2026-12-30)
+Da lista dos §12 e §13, o humano aprovou seis mudanças, com uma ressalva: não mexer em imagem.
+- **Feitas**: a coisa que não quebra (Parte 1, `?page=8`); a televisão, "eu perguntei" e o vulto no meio dos troncos (posfácio, `?page=2`, `8` e `9`; [caderno](viagem-classico-parte-4.md) §13); e a sílaba do COFRE, em *Robin Hood* ([caderno](robin-hood-parte-5.md) §5). As gravuras das páginas foram olhadas antes, e nenhuma contradiz o texto novo.
+- **Não feita**: a bússola na caixa de ferro (Parte 3, `?page=6`). `p6-bota.webp` e `p6-real.webp` mostram a bússola em cima dela, e mudar o texto pediria refazer as gravuras.
+- **Voz**: só as frases mudadas, emendadas na página, com a voz e o estilo do elenco. **Escutar** a frase "Peça a um adulto…", na página 9 do livro.
+- **Traduções**: o inglês e o francês já diziam o certo; só o `hash` mudou.

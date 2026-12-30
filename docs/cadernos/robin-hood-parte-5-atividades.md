@@ -190,7 +190,7 @@ A escaleta diz que cada testemunha conta o que sabe e promete ir junto. Cada pal
 
 **Sílaba que falta** (EF01LP06, EF01LP08): ouvir a sílaba e achar a escrita dela, com distratoras que são **trocas típicas** do português (Zorzi):
 - C/G (GOFRE);
-- troca de vogal (CAFRE);
+- C/T, letras parecidas no desenho (TOFRE; até 2026-12-30 era a troca de vogal, com CA, que formava palavra ofensiva);
 - T/D (FIDA);
 - R/L, que aqui forma a palavra real FILA, com dica engraçada;
 - **a nasal esquecida** (TABOR), erro clássico da escrita inicial.
@@ -237,10 +237,10 @@ cena: {
         ordem: ['cofre', 'fita', 'tambor'],
         itens: [
             { id: 'cofre', palavra: 'COFRE', silabas: 'CO • FRE', falta: 'CO', posicao: 0,
-              figura: 'p6-fig-cofre.webp', emoji: '🔒', opcoes: ['CO', 'GO', 'CA'],
+              figura: 'p6-fig-cofre.webp', emoji: '🔒', opcoes: ['CO', 'GO', 'TO'],
               dicas: {
                   GO: 'Com GO, fica gofre! Gofre é palavra de mentirinha! Escute de novo: co... fre... cofre! Começa com o som de casa.',
-                  CA: 'Com CA, fica cafre! Escute bem o comecinho, com a boca redondinha: có... fre... cofre!'
+                  TO: 'Com TO, fica tofre! Tofre não existe! Escute bem o comecinho: có... fre... cofre!'
               } },
             { id: 'fita', palavra: 'FITA', silabas: 'FI • TA', falta: 'TA', posicao: 2,
               figura: 'p6-fig-fita.webp', emoji: '🎀', opcoes: ['TA', 'DA', 'LA'],

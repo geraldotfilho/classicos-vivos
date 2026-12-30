@@ -72,7 +72,7 @@
         },
         // página 8
         {
-            "hash": "9a3910de2e",
+            "hash": "272d1f813f",
             "capitulo": "🔬 Laboratory 2 • The Box That Won’t Open",
             "titulo": "Knock, Knock, Knock",
             "texto": "Put your ear here, next to mine. How can you find out what’s inside a box without opening it?\n\nTry it at home. Ask a grown-up to find something small that won’t break, hide it in a box and shut the lid tight. First, feel how heavy it is in your hands. Then shake it very gently and listen. Does it roll or does it slide? Does it go clink or does it go clunk? Make your guess, and say what gave you the idea. Only then can you open the box."

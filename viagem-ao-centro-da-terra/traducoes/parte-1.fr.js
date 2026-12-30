@@ -72,7 +72,7 @@
         },
         // página 8
         {
-            "hash": "9a3910de2e",
+            "hash": "272d1f813f",
             "capitulo": "🔬 Laboratoire 2 • La boîte qui ne s’ouvre pas",
             "titulo": "Toc, toc, toc",
             "texto": "Colle ton oreille ici, avec moi. Comment savoir ce qu’il y a dans une boîte sans l’ouvrir ?\n\nEssaie à la maison. Demande à un adulte de cacher un petit objet solide dans une boîte et de bien la fermer. D’abord, pèse-la dans tes mains : elle est lourde ou légère ? Ensuite, secoue-la tout doucement et écoute. Ça roule ou ça glisse ? Ça fait cling ou ça fait toc ? Dis ton idée, et explique pourquoi. Et seulement après, ouvre la boîte."

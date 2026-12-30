@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-a007d2f6f7fc';
+const CACHE = 'classicos-vivos-b8f9b1e566d0';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -113,7 +113,7 @@ const FILES = [
     ],
     [
         "./assets/js/offline-manager.js",
-        "aa067bff"
+        "1b8ed627"
     ],
     [
         "./assets/js/sobre.js",
@@ -2289,7 +2289,7 @@ const FILES = [
     ],
     [
         "./robin-hood/parte-5.html",
-        "c0cd8c07"
+        "ad25b79d"
     ],
     [
         "./robin-hood/parte-6.html",
@@ -3185,7 +3185,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "8d025d03"
+        "908677ac"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
@@ -3197,7 +3197,7 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-4.html",
-        "5016355f"
+        "5d21c4e6"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/enciclopedia.en.js",
@@ -3209,11 +3209,11 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-1.en.js",
-        "3dc322ff"
+        "2ce9a111"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-1.fr.js",
-        "fc94172a"
+        "d8807ddd"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-2.en.js",
@@ -3233,11 +3233,11 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-4.en.js",
-        "ad2d58a8"
+        "b5c7c813"
     ],
     [
         "./viagem-ao-centro-da-terra/traducoes/parte-4.fr.js",
-        "8883f7e4"
+        "28092854"
     ]
 ];
 

@@ -155,9 +155,9 @@ Regras gerais: a multidão é plural em etnia (negros, pardos, indígenas, branc
 - **Arquivo:** [`robin-hood/traducoes/parte-5.es.js`](../../robin-hood/traducoes/parte-5.es.js), montado de [`docs/traducao/robin-hood-es/parte-5/es/`](../traducao/robin-hood-es/parte-5/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 5 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-5/mural/`.
 - Cap. 62: CAFÉ/CANELA, PLÁTANO/PLATO, PASTEL/PANZA. Mapa, placas e botões passam pelo dicionário (`trCena`, `data-tr`). Canções como na Parte 4.
 - **Consertado para todos os idiomas**: o mapa (pág. 4) e o rastro (pág. 1) se ligavam em `DOMContentLoaded`, antes de o livro traduzido existir. Agora tentam de novo até o palco aparecer (`ligar`).
-- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+- **O que a tradução achou no português** (`BACKLOG.md` M-25):
   - cap. 61: a descrição da cena diz "perto do fogão", mas a cena é no terreiro;
-  - **cap. 65: a dica do COFRE forma "cafre", que é palavra ofensiva: convém trocar logo a opção**; a outra dica chama "gofre" de palavra inventada, e ela existe;
+  - ✅ cap. 65: a dica do COFRE formava uma palavra ofensiva. Desde 2026-12-30 (aprovado pelo humano), a opção CA deu lugar a **TO** ("tofre", que não existe), com a dica regravada; a voz pôs uma risadinha depois de "tofre!", que foi cortada. **Escutar** a dica: tocar em TO. Falta decidir: a outra dica chama "gofre" de palavra inventada, e ela existe;
   - o manto roxo do Xerife (P1 a P4) vira capa roxa (P5 e P6).
 
 ### Inglês (en-GB) — 2026-12-22, publicado (texto); canções inglesas pendentes

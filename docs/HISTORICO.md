@@ -6,6 +6,14 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Cinco deslizes corrigidos no português de Viagem e de Robin Hood
+- Pedido do humano (2026-12-30): "pode, mas não terá repercussão em imagens tb? e conseguirá regravar apenas frases?", em resposta a uma lista de seis deslizes achados pelas traduções.
+- ***Viagem***, Parte 1, página 9: esconder na caixa "uma coisa que não quebra". **Posfácio**: "quase ninguém tinha televisão" (página 3), "eu perguntei" (página 9), "no meio dos troncos? Eu fui embora sem ver direito" (página 10).
+- ***Robin Hood***, Parte 5, cap. 65: no jogo do COFRE, a sílaba CA, que formava palavra ofensiva, deu lugar a TO.
+- **Fora, por causa das gravuras**: a bússola na caixa de ferro (Parte 3 de *Viagem*, página 7). As duas gravuras a mostram ali.
+- **Voz**: seis frases regravadas e emendadas; o resto de cada página é a gravação que já estava lá. Inglês, francês e espanhol já diziam o certo: só o `hash` mudou.
+- **Não conferido**: ouvido humano (não havia reconhecedor de fala; a conferência foi por comparação com a gravação antiga e espectrograma) e tablet de verdade. Gasto: menos de US$ 0,01.
+
 ## 2026-12-30 — Viagem ao Centro da Terra em inglês: 3 partes, posfácio e Mini Enciclopédia
 - Pedido do humano (2026-12-29), o último dos três da fila: "trabalhe na tradução apenas dos textos. (...) viagem ao centro da terra em inglês."
 - **Textos**: 56 páginas, legendas, botões, palavras dos desenhos e os 41 verbetes, em inglês britânico, com [glossário](traducao/GLOSSARIO-VIAGEM-EN.md) próprio. Equipe do [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md): tradutor, professor e conferidor de ciência, ouvido nativo, revisor literário e revisor final (frase a frase com o português); depois, as quatro partes em sequência por um leitor só do inglês e por outro atrás de contradição.
