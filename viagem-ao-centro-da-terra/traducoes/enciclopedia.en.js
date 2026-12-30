@@ -121,7 +121,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             alt: 'The snow-capped volcano Snæfellsjökull, under a blue Icelandic sky',
             credito: 'Photo: Wikimedia Commons (CC BY 2.0)',
             texto: 'This is a real place! It’s in Iceland, and its Icelandic name is Snæfellsjökull. It’s a sleeping volcano, more than one thousand four hundred metres high, with a white glacier on top.',
-            exemplo: 'This is the real volcano that Jules Verne chose as the way in, for Axel and his uncle’s adventure.'
+            exemplo: 'This is the very volcano that Jules Verne chose as the way in for Axel and his uncle.'
         },
         'mina': {
             titulo: 'Underground mine',
@@ -149,7 +149,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             alt: 'A brass compass with its lid open and an arrow that points north',
             credito: 'Photo: Wikimedia Commons (CC BY-SA 4.0)',
             texto: 'It helps you find your way. Inside it there’s a needle that is really a tiny magnet. The Earth itself works like one giant magnet, so the needle turns all by itself and always points north.',
-            exemplo: 'If you hold a magnet right next to a compass, the needle goes haywire. It points to the magnet instead of the north!'
+            exemplo: 'If you hold a magnet right next to a compass, the needle goes haywire. It points to the magnet instead of pointing north!'
         },
         'abismo': {
             titulo: 'Abyss',
@@ -212,14 +212,14 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             alt: 'A long red bridge across a wide river, to show a long distance',
             credito: 'Photo: Wikimedia Commons (CC BY 2.0)',
             texto: 'It’s what we use to measure long distances. One kilometre is a thousand metres. That’s about ten football pitches laid end to end!',
-            exemplo: 'If you walk without hurrying, it takes you about fifteen minutes to go one kilometre.'
+            exemplo: 'If you don’t hurry, it takes about fifteen minutes to walk a kilometre.'
         },
         'trovao': {
             titulo: 'Thunder',
             alt: 'A storm at night, with lightning brightening the sky above the sea',
             credito: 'Photo: Wikimedia Commons (CC BY 2.0)',
             texto: 'It’s the huge noise that lightning makes when it heats up the air and shoves it out of the way. Lightning and thunder happen at the same moment. But the light gets to you in the blink of an eye, and the sound takes much longer.',
-            exemplo: 'Do you want to know how far away a storm is? Count the seconds between the flash and the thunder. Every three seconds means about one kilometre!'
+            exemplo: 'Do you want to know how far away a storm is? Count the seconds between the flash and the thunder. Every three seconds is about one kilometre!'
         },
         'cogumelo': {
             titulo: 'Mushrooms',
@@ -288,7 +288,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             titulo: 'Inge Lehmann',
             alt: 'An old portrait of the Danish scientist Inge Lehmann',
             credito: 'Photo: Wikimedia Commons (public domain)',
-            texto: 'She was a brilliant scientist and mathematician from Denmark. In 1936, by studying the waves from earthquakes, she discovered that right in the middle of the Earth there’s an inner core. Later on, other scientists made sure of it: that core is solid!',
+            texto: 'She was a brilliant scientist and mathematician from Denmark. In 1936, by studying the waves from earthquakes, she discovered that right in the middle of the Earth there’s an inner core. Later on, other scientists found out something else: that core is solid!',
             exemplo: 'Inge Lehmann never had to climb down a volcano. She discovered the heart of the Earth just by listening to earthquakes and measuring them.'
         },
         'julio-verne': {
@@ -296,7 +296,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             alt: 'An old photograph of Jules Verne, with a beard and untidy hair',
             credito: 'Photo: Nadar, about 1878, Wikimedia Commons (public domain)',
             texto: 'He was a French writer, born in 1828. He wrote more than fifty adventure books. They’re full of impossible journeys, with real sums and real science in them.',
-            exemplo: 'He’s the one who made up Axel’s uncle, and a submarine, and a trip to the Moon, and a journey around the world in eighty days!'
+            exemplo: 'He’s the one who made up Axel’s uncle, and a submarine, and a trip to the Moon, and a journey round the world in eighty days!'
         },
         'nantes': {
             titulo: 'Nantes',
@@ -323,7 +323,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             titulo: 'Mary Anning',
             alt: 'A painting of Mary Anning, wearing a pale bonnet and a green cape',
             credito: 'Painting: before 1842, Wikimedia Commons (public domain)',
-            texto: 'She was an Englishwoman who hunted for fossils on the beach from the time she was a little girl. She and her brother found an ichthyosaur. Later, she found the first whole plesiosaur. A great many scientists learned from her.',
+            texto: 'She was English, and she hunted for fossils on the beach from when she was a little girl. She and her brother found an ichthyosaur. Later, she found the first whole plesiosaur. A great many scientists learnt from her.',
             exemplo: 'Her dog was called Tray. He stood guard beside the fossils, so that she wouldn’t lose the place.'
         },
         'iguanodonte': {
@@ -337,7 +337,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             titulo: 'Santos-Dumont',
             alt: 'A photograph of Santos-Dumont’s long balloon beside the Eiffel Tower, in 1901',
             credito: 'Photo: 13 July 1901, Wikimedia Commons (no known restrictions)',
-            texto: 'He was an inventor from Brazil. He grew up on a coffee farm, and later he lived in Paris. He built long balloons with engines, and they went wherever he wanted. In 1906, in front of a big crowd, he flew an aeroplane called the 14-bis.',
+            texto: 'He was an inventor from Brazil. He grew up on a coffee farm, and later he lived in Paris. He built long balloons with engines, and they went wherever he wanted. In 1906, in front of a big crowd, he flew an aeroplane called the 14-Bis.',
             exemplo: 'When he was a boy, he read Jules Verne’s books, and he wanted to do the things in them for real.'
         },
         'jangada': {

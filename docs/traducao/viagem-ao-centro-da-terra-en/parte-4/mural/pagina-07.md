@@ -1,0 +1,7 @@
+# Página 07
+
+## @revisor-literario
+
+- Ouvido 1 (*no peeking!*): aceita.
+- Ouvido 2 (*The island that blew*): ajustada para a decisão do coordenador, “The spouting island”.
+- Ciência: sem trocas.
