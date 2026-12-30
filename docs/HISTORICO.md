@@ -13,6 +13,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Método para qualquer idioma**: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md), com [glossário](traducao/GLOSSARIO-VIAGEM-FR.md). A ferramenta do inglês continua funcionando igual.
 - Site: aba Acervo e títulos da estante em francês. O histórico de 24 e 25 de dezembro foi para o arquivo.
 - **Em português**: os 9 laboratórios (jogo e voz); o botão avisa. **Voz**: a do aparelho, em francês.
+- **Conferido no site publicado**, em pé e deitado: páginas das 3 partes e do posfácio, bilhete dos dois lados, enciclopédia, palavras dos desenhos, a volta ao português e uma página de *Dom Quixote*. Consertados depois dessa olhada: o nome "Jules Verne" no topo e o apóstrofo antes de palavra-chave.
 - O que a leitura achou no original está no `BACKLOG.md` M-23. **Não conferido**: leitura por um francês de verdade, tablet de verdade, voz do aparelho. Gasto: zero.
 
 ## 2026-12-29 — Receita de videoclipe, versão 2: a música original, sem emenda
