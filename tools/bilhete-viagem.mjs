@@ -92,8 +92,9 @@ function conferir(lingua) {
     const so = (t) => t.normalize('NFD').replace(/[^A-Z]/g, '');
     const letras = (svg) => [...svg.matchAll(/matrix\(([^)]+)\)" y="35">([^<]+)</g)].map(m => ({ x: Number(m[1].split(',')[4]), letra: m[2] }));
     const aoContrario = (l) => l.map(k => k.letra).reverse().join('');
-    const p4 = ler('04').trocas, frase = ler('05').texto.split(/\n\n/)[3].match(/[“«][^”»]*[”»][^“«]*$|[A-ZÀ-Ý][A-ZÀ-Ý’' .:,!]{20,}/g) || [];
-    const mensagem = frase.map(so).sort((a, b) => b.length - a.length)[0] || '';
+    const p4 = ler('04').trocas;
+    // A frase é o trecho mais comprido só de maiúsculas no 4º parágrafo da página 5
+    const mensagem = (ler('05').texto.split(/\n\n/)[3].replace(/\{\{[^}]*\}\}/g, 'x').match(/[A-ZÀ-Ý][A-ZÀ-Ý’' .:,!]+/g) || []).map(so).sort((x, y) => y.length - x.length)[0] || '';
     const desenhos = { 'pág. 2': ler('02').trocas['.vg-letras[data-q="1"] .vg-lado'], 'pág. 4, lado certo': p4['.vg-certo'], 'pág. 4, avesso': p4['.vg-avesso'] };
     let erros = 0;
     for (const [onde, svg] of Object.entries(desenhos)) {
