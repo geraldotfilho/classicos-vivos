@@ -41,7 +41,7 @@ function carregarLivro() {
    Francês: espaço que não quebra antes de ! ? : ; » e depois de «, e apóstrofo curvo. */
 function tipografia(texto) {
     if (typeof texto !== 'string') return texto;
-    if (idioma === 'fr') return texto.replace(/(\p{L})'(?=\p{L}|«)/gu, '$1’').replace(/«[ \u202F]?/g, '«\u00A0').replace(/[ \u202F](?=[!?:;»])/g, '\u00A0');
+    if (idioma === 'fr') return texto.replace(/(\p{L})'(?=\p{L}|«|\{\{)/gu, '$1’').replace(/«[ \u202F]?/g, '«\u00A0').replace(/[ \u202F](?=[!?:;»])/g, '\u00A0');
     return texto;
 }
 

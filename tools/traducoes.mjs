@@ -267,6 +267,7 @@ function conferir() {
                 return [...(Array.isArray(c.narracaoEtapas) ? c.narracaoEtapas : []), ...((c.narracaoAcoes || []).map(a => a.em || {}))].map(a => a && a.palavra)
                     .concat((c.narracaoAcoes || []).map(a => typeof a.tocavel === 'string' ? a.tocavel : null)).filter(Boolean);
             }));
+            if (livro.autor) ancoras.add(livro.autor);   // o nome do autor, no topo, também passa pelo dicionário (Júlio Verne → Jules Verne)
             const sobram = Object.keys(dic).filter(x => !textos.includes(x) && !ancoras.has(x));
             if (sobram.length) aviso(`${sobram.length} textos que o original não usa mais: ${sobram.slice(0, 3).map(x => JSON.stringify(x)).join(', ')}${sobram.length > 3 ? '…' : ''}`);
             if (erros === errosAntes) console.log('  ✅ ok');
