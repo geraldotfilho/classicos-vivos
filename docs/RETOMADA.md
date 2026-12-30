@@ -61,6 +61,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 ## 4. Ainda não conferido
 
+- Aviso do adulto com o ano de nascimento (2026-12-30): falta um tablet de verdade, para ver o teclado numérico e se o aparelho não sugere o ano sozinho.
 - *Robin Hood* em espanhol: visto por amostra no site publicado; faltam um tablet de verdade, a voz espanhola do aparelho e um leitor nativo.
 - *Viagem* em inglês: vista no site publicado em 2026-12-30; faltam um tablet de verdade, a voz inglesa do aparelho e um leitor nativo.
 - *Viagem* em francês: visto no site publicado; faltam um tablet de verdade, a voz francesa do aparelho e um leitor nativo.

@@ -4936,7 +4936,9 @@ function avisarSemTraducao(codigo) {
 /* =====================================================================
    PORTÃO DO ADULTO (pedido do humano, 2026-10-26)
    Na primeira abertura de uma obra neste aparelho, um aviso pede que um adulto leia o livro antes
-   (ou junto) e libere com uma conta que muda a cada vez. O adulto escolhe liberar só o português ou
+   (ou junto) e libere informando o ano em que nasceu (decisão do humano, 2026-12-30; antes era uma
+   conta de cabeça, que cansava e afastava leitores). O ano é conferido aqui mesmo e esquecido: nunca
+   vai para o armazenamento, o contador, o endereço ou o console. O adulto escolhe liberar só o português ou
    todos os idiomas; um idioma ainda não liberado pede o aviso de novo. É ciência informada, não
    segurança: o texto não promete que só adultos passam. Fica guardado por obra (vale para todas as
    partes) em cv-adulto-v<versão>-<obra>, com 'pt' ou 'todos'. Mudou o texto do aviso de um jeito que
@@ -4954,8 +4956,10 @@ const TEXTOS_PORTAO = {
             'Usamos inteligência artificial para ajudar no texto, nas ilustrações e nas vozes, sempre com revisão humana em português. <strong>As traduções para inglês, francês e espanhol foram feitas com IA e ainda não foram revisadas por falantes nativos</strong>: podem ter erros ou frases estranhas.',
             (email) => `Projeto gratuito, oferecido como está, sem garantias. Encontrou algo errado ou inadequado? Escreva para <a href="mailto:${email}?subject=Cl%C3%A1ssicos%20Vivos">${email}</a>. <a href="../sobre.html">Saiba mais sobre o projeto</a>.`
         ],
-        desafio: 'Para liberar, resolva a conta:', conferir: 'Conferir', resposta: 'Resposta da conta',
-        erro: 'Não foi dessa vez. Tente esta outra conta.',
+        ano: 'Para liberar, em que ano você nasceu?', continuar: 'Continuar',
+        sigilo: 'O ano não é guardado nem sai deste aparelho.',
+        anoInvalido: 'Não entendemos esse ano. Escreva os quatro números, por favor.',
+        chameAdulto: 'Este passo é para um adulto. Chame alguém com 18 anos ou mais para liberar o livro com você.',
         escolha: 'Liberar quais idiomas neste aparelho?', soPt: 'Só o português', todos: 'Todos os idiomas',
         voltar: 'Voltar à biblioteca', agoraNao: 'Agora não'
     },
@@ -4967,8 +4971,10 @@ const TEXTOS_PORTAO = {
             'We use artificial intelligence to help with the text, the illustrations and the voices, always with human review in Portuguese, the original language. <strong>The English, French and Spanish translations were made with AI and have not yet been reviewed by native speakers</strong>: they may contain mistakes or odd sentences.',
             (email) => `A free project, offered as it is, without warranties. Found something wrong or inappropriate? Write to <a href="mailto:${email}?subject=Cl%C3%A1ssicos%20Vivos">${email}</a>. <a href="../sobre.html">Learn more about the project</a>.`
         ],
-        desafio: 'To unlock, solve this sum:', conferir: 'Check', resposta: 'Answer',
-        erro: 'Not quite. Try this other one.',
+        ano: 'To unlock, what year were you born?', continuar: 'Continue',
+        sigilo: 'The year is not saved and never leaves this device.',
+        anoInvalido: 'We could not understand that year. Please type all four digits.',
+        chameAdulto: 'This step is for a grown-up. Please ask someone aged 18 or over to unlock the book with you.',
         escolha: 'Which languages should be unlocked on this device?', soPt: 'Portuguese only', todos: 'All languages',
         voltar: 'Back to the library', agoraNao: 'Not now'
     },
@@ -4980,8 +4986,10 @@ const TEXTOS_PORTAO = {
             'Nous utilisons l’intelligence artificielle pour le texte, les illustrations et les voix, toujours avec une relecture humaine en portugais, la langue d’origine. <strong>Les traductions en anglais, en français et en espagnol ont été faites avec l’IA et n’ont pas encore été relues par des locuteurs natifs</strong> : elles peuvent contenir des erreurs ou des phrases étranges.',
             (email) => `Projet gratuit, proposé tel quel, sans garantie. Vous avez trouvé une erreur ou un contenu inadapté ? Écrivez à <a href="mailto:${email}?subject=Cl%C3%A1ssicos%20Vivos">${email}</a>. <a href="../sobre.html">En savoir plus sur le projet</a>.`
         ],
-        desafio: 'Pour débloquer, résolvez ce calcul :', conferir: 'Vérifier', resposta: 'Réponse',
-        erro: 'Raté. Essayez cet autre calcul.',
+        ano: 'Pour débloquer, votre année de naissance :', continuar: 'Continuer',
+        sigilo: 'L’année n’est pas conservée et ne quitte pas cet appareil.',
+        anoInvalido: 'Nous n’avons pas compris cette année. Écrivez les quatre chiffres, s’il vous plaît.',
+        chameAdulto: 'Cette étape est pour un adulte. Demande à une personne de 18 ans ou plus de débloquer le livre avec toi.',
         escolha: 'Quelles langues débloquer sur cet appareil ?', soPt: 'Portugais seulement', todos: 'Toutes les langues',
         voltar: 'Retour à la bibliothèque', agoraNao: 'Pas maintenant'
     },
@@ -4993,8 +5001,10 @@ const TEXTOS_PORTAO = {
             'Usamos inteligencia artificial para ayudar con el texto, las ilustraciones y las voces, siempre con revisión humana en portugués, el idioma original. <strong>Las traducciones al inglés, francés y español se hicieron con IA y todavía no las han revisado hablantes nativos</strong>: pueden tener errores o frases extrañas.',
             (email) => `Proyecto gratuito, ofrecido tal cual, sin garantías. ¿Encontró algo incorrecto o inadecuado? Escriba a <a href="mailto:${email}?subject=Cl%C3%A1ssicos%20Vivos">${email}</a>. <a href="../sobre.html">Más información sobre el proyecto</a>.`
         ],
-        desafio: 'Para desbloquear, resuelva la cuenta:', conferir: 'Comprobar', resposta: 'Respuesta',
-        erro: 'No es correcto. Pruebe con esta otra cuenta.',
+        ano: 'Para desbloquear, ¿en qué año nació usted?', continuar: 'Continuar',
+        sigilo: 'El año no se guarda ni sale de este aparato.',
+        anoInvalido: 'No entendimos ese año. Escriba los cuatro números, por favor.',
+        chameAdulto: 'Este paso es para un adulto. Llama a alguien de 18 años o más para desbloquear el libro contigo.',
         escolha: '¿Qué idiomas desbloquear en este aparato?', soPt: 'Solo portugués', todos: 'Todos los idiomas',
         voltar: 'Volver a la biblioteca', agoraNao: 'Ahora no'
     }
@@ -5011,11 +5021,13 @@ function idiomaLiberado(codigo) {
     return liberado === 'todos' || (liberado === 'pt' && codigo === PT);
 }
 
-/* Conta de duas operações (ex.: 14 × 6 − 29): fácil para um adulto, difícil para quem tem 5 a 8 anos */
-function novaConta() {
-    const sorteio = (min, max) => min + Math.floor(Math.random() * (max - min + 1));
-    const a = sorteio(12, 19), b = sorteio(3, 8), c = sorteio(11, 39);
-    return { texto: `${a} × ${b} − ${c}`, resposta: a * b - c };
+/* O ano informado no aviso: 'adulto' (completa 18 anos ou mais neste ano), 'menor' ou 'invalido'
+   (incompleto, futuro ou de mais de 120 anos atrás) */
+function conferirAnoDeNascimento(texto) {
+    if (!/^\d{4}$/.test(texto)) return 'invalido';
+    const idade = new Date().getFullYear() - Number(texto);
+    if (idade < 0 || idade > 120) return 'invalido';
+    return idade >= 18 ? 'adulto' : 'menor';
 }
 
 /* Mostra o aviso no idioma pedido. Resolve true se o idioma ficou liberado; false se o adulto
@@ -5026,7 +5038,6 @@ function abrirPortao(codigo, naAbertura) {
         document.getElementById('portao-adulto')?.remove();
         const tx = TEXTOS_PORTAO[codigo] || TEXTOS_PORTAO[PT];
         const def = IDIOMAS[codigo] || IDIOMAS[PT];
-        let conta = novaConta();
         const portao = document.createElement('div');
         portao.id = 'portao-adulto';
         portao.className = 'portao-fundo';
@@ -5039,11 +5050,12 @@ function abrirPortao(codigo, naAbertura) {
                 <h2 id="portao-titulo" class="portao-titulo">${escapeHtml(tx.titulo)}</h2>
                 ${tx.paragrafos.map(p => `<p>${typeof p === 'function' ? p(CONTATO).replace('../sobre.html', enderecoNoIdioma('../sobre.html', codigo)) : p}</p>`).join('')}
                 <form class="portao-desafio" novalidate>
-                    <label for="portao-resposta">${escapeHtml(tx.desafio)} <strong class="portao-conta"></strong> =</label>
-                    <input id="portao-resposta" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="${escapeHtml(tx.resposta)}">
-                    <button type="submit" class="portao-botao">${escapeHtml(tx.conferir)}</button>
+                    <label for="portao-ano">${escapeHtml(tx.ano)}</label>
+                    <input id="portao-ano" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-describedby="portao-sigilo portao-erro">
+                    <button type="submit" class="portao-botao">${escapeHtml(tx.continuar)}</button>
+                    <small id="portao-sigilo" class="portao-sigilo">🔒 ${escapeHtml(tx.sigilo)}</small>
                 </form>
-                <p class="portao-erro" aria-live="polite"></p>
+                <p id="portao-erro" class="portao-erro" aria-live="polite"></p>
                 <div class="portao-escolha" hidden>
                     <p><strong>${escapeHtml(tx.escolha)}</strong></p>
                     <div class="portao-opcoes">
@@ -5056,24 +5068,32 @@ function abrirPortao(codigo, naAbertura) {
                     : `<button type="button" class="portao-sair" data-portao-fechar>${escapeHtml(tx.agoraNao)}</button>`}
             </div>
         `;
-        const campo = portao.querySelector('#portao-resposta');
-        const mostrarConta = () => { portao.querySelector('.portao-conta').textContent = conta.texto; };
-        const fechar = (ok) => { portao.remove(); resolve(ok); };
-        mostrarConta();
+        const campo = portao.querySelector('#portao-ano');
+        const erro = portao.querySelector('#portao-erro');
+        const limparAno = () => { campo.value = ''; };
+        const fechar = (ok) => {
+            limparAno();
+            window.removeEventListener('pagehide', limparAno);
+            portao.remove();
+            resolve(ok);
+        };
+        // Saiu pelo link: o botão Voltar do navegador não pode trazer o ano de volta
+        window.addEventListener('pagehide', limparAno);
 
+        campo.addEventListener('input', () => { campo.value = campo.value.replace(/\D/g, ''); });
         portao.querySelector('form').addEventListener('submit', (e) => {
             e.preventDefault();
-            if (parseInt(campo.value.replace(/\D/g, ''), 10) === conta.resposta) {
+            const resultado = conferirAnoDeNascimento(campo.value);
+            limparAno();
+            if (resultado === 'adulto') {
                 portao.querySelector('form').hidden = true;
-                portao.querySelector('.portao-erro').textContent = '';
+                erro.textContent = '';
                 portao.querySelector('.portao-escolha').hidden = false;
                 portao.querySelector('[data-portao-liberar="todos"]').focus();
             } else {
-                conta = novaConta();
-                mostrarConta();
-                campo.value = '';
-                portao.querySelector('.portao-erro').textContent = tx.erro;
+                erro.textContent = resultado === 'menor' ? tx.chameAdulto : tx.anoInvalido;
                 nudge(campo);
+                campo.focus();
             }
         });
         portao.querySelectorAll('[data-portao-liberar]').forEach(btn => btn.addEventListener('click', () => {

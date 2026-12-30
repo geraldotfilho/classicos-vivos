@@ -6,6 +6,13 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Aviso do adulto: só o ano de nascimento, no lugar da conta de cabeça
+- Pedido do humano (2026-12-30): "essa história de fazer conta de cabeça está cansando as pessoas e afastando leitores, peça apenas para informar a data de nascimento de quem autoriza"; depois, sobre a data completa ou não: "Só o ano".
+- **Aviso** (`livro.js`, `abrirPortao`): um campo de quatro números, nos quatro idiomas. Diferença de 18 ou mais para o ano atual libera; ano de menor de 18, futuro, incompleto ou de mais de 120 anos atrás recebe uma mensagem gentil. Quem já tinha liberado um livro não vê o aviso de novo (`VERSAO_PORTAO` não mudou).
+- **Privacidade**: o ano é conferido no aparelho e esquecido na hora. Continua salvo só que a obra foi liberada, e se em português ou em todos os idiomas. A página para adultos explica isso (`aviso2` e `priv4` novo).
+- **Conferido** em navegador automático, em 800 × 1280, 1280 × 800 e 360 × 740, nos quatro idiomas: anos que dão 17 e 18, futuro, impossível, incompleto e vazio; reabertura e outra parte sem novo aviso; só o português e depois outro idioma; "Agora não"; botão Voltar do navegador; sem internet. O ano não apareceu no armazenamento, na rede, no endereço nem no console.
+- **Não conferido**: tablet de verdade (teclado numérico e preenchimento automático do aparelho) e leitura das frases novas por falantes nativos. Gasto: zero.
+
 ## 2026-12-30 — Cinco deslizes corrigidos no português de Viagem e de Robin Hood
 - Pedido do humano (2026-12-30): "pode, mas não terá repercussão em imagens tb? e conseguirá regravar apenas frases?", em resposta a uma lista de seis deslizes achados pelas traduções.
 - ***Viagem***, Parte 1, página 9: esconder na caixa "uma coisa que não quebra". **Posfácio**: "quase ninguém tinha televisão" (página 3), "eu perguntei" (página 9), "no meio dos troncos? Eu fui embora sem ver direito" (página 10).

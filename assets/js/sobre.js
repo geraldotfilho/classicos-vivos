@@ -25,12 +25,13 @@
 
             avisoTitulo: 'Before you start',
             aviso1: '<strong>Read together.</strong> These books are made for a child to read with an adult. Read each story first, or with the child, and see whether it fits your family’s values.',
-            aviso2: '<strong>The first time.</strong> When a classic is opened for the first time on a device, a notice asks an adult to solve a sum and choose between Portuguese only or all languages.',
+            aviso2: '<strong>The first time.</strong> When a classic is opened for the first time on a device, a notice asks an adult for their year of birth and lets them choose between Portuguese only or all languages.',
             aviso3: '<strong>Made with artificial intelligence.</strong> It takes part in the text, the illustrations and the voices, with human review in Portuguese. <strong>The translations have not yet been reviewed by native speakers</strong> and may contain mistakes or odd sentences.',
             privTitulo: 'Privacy: what we count and what you send',
             priv1: '<strong>What we count:</strong> to see how far the project reaches, we add up visits, installs, and how many readings of each part are started, reach the middle and are finished. These are anonymous totals (GoatCounter), with no cookies and no way of knowing who was reading. Visits carry only general details, such as the country, the type of browser, the screen size and the site the visit came from.',
             priv2: '<strong>Without internet:</strong> anything read offline is noted on the device, for up to 60 days, and is counted when the connection returns. The page where the child stopped never leaves the device.',
             priv3: '<strong>What you send:</strong> if an adult gives stars, leaves a comment or sends a suggestion, we receive what they wrote (name and email are optional). Stars are sent with a random code for the device, so that the same rating is not counted twice.',
+            priv4: '<strong>The year of birth:</strong> the first-time notice asks what year the adult was born. The year is checked on the device itself: it is neither saved nor sent. All that is saved is that the classic was unlocked, and whether in Portuguese only or in all languages.',
 
             ajudaTitulo: 'How the books help children read',
             ajudaTodos: 'In every book',
@@ -155,12 +156,13 @@
 
             avisoTitulo: 'Avant de commencer',
             aviso1: '<strong>Lisez ensemble.</strong> Ces livres sont faits pour que l’enfant lise avec un adulte. Lisez chaque histoire avant, ou avec lui, et voyez si elle correspond aux valeurs de votre famille.',
-            aviso2: '<strong>La première fois.</strong> Quand une œuvre est ouverte pour la première fois sur l’appareil, un message demande à un adulte de résoudre un calcul et de choisir : le portugais seulement ou toutes les langues.',
+            aviso2: '<strong>La première fois.</strong> Quand une œuvre est ouverte pour la première fois sur l’appareil, un message demande à un adulte d’indiquer son année de naissance et de choisir : le portugais seulement ou toutes les langues.',
             aviso3: '<strong>Fait avec l’intelligence artificielle.</strong> Elle participe au texte, aux illustrations et aux voix, avec une relecture humaine en portugais. <strong>Les traductions n’ont pas encore été relues par des locuteurs natifs</strong> et peuvent contenir des erreurs ou des phrases étranges.',
             privTitulo: 'Vie privée : ce que nous comptons et ce que vous envoyez',
             priv1: '<strong>Ce que nous comptons :</strong> pour savoir jusqu’où va le projet, nous additionnons les visites, les installations et le nombre de lectures de chaque partie qui commencent, arrivent à la moitié et se terminent. Ce sont des totaux anonymes (GoatCounter), sans cookies et sans savoir qui a lu. Les visites ne comportent que des informations générales, comme le pays, le type de navigateur, la taille de l’écran et le site d’origine.',
             priv2: '<strong>Sans internet :</strong> ce qui est lu est noté sur l’appareil, pendant 60 jours au maximum, et compté au retour de la connexion. La page où l’enfant s’est arrêté ne quitte pas l’appareil.',
             priv3: '<strong>Ce que vous envoyez :</strong> si un adulte donne des étoiles, laisse un commentaire ou envoie une suggestion, nous recevons ce qu’il a écrit (le nom et l’e-mail sont facultatifs). Les étoiles sont envoyées avec un code aléatoire de l’appareil, pour que la même note ne soit pas comptée deux fois.',
+            priv4: '<strong>L’année de naissance :</strong> le message de la première fois demande à l’adulte son année de naissance. Elle est vérifiée sur l’appareil même : elle n’est ni conservée ni envoyée. Seul est enregistré le fait que l’œuvre a été débloquée, en portugais seulement ou dans toutes les langues.',
 
             ajudaTitulo: 'Comment les livres aident à lire',
             ajudaTodos: 'Dans tous les livres',
@@ -285,12 +287,13 @@
 
             avisoTitulo: 'Antes de empezar',
             aviso1: '<strong>Lean juntos.</strong> Los libros están hechos para que el niño lea con un adulto. Lea cada historia antes, o con él, y vea si encaja con los valores de su familia.',
-            aviso2: '<strong>La primera vez.</strong> Cuando una obra se abre por primera vez en el aparato, un aviso pide que un adulto resuelva una cuenta y elija: solo el portugués o todos los idiomas.',
+            aviso2: '<strong>La primera vez.</strong> Cuando una obra se abre por primera vez en el aparato, un aviso pide que un adulto indique el año en que nació y elija: solo el portugués o todos los idiomas.',
             aviso3: '<strong>Hecho con inteligencia artificial.</strong> Participa en el texto, las ilustraciones y las voces, con revisión humana en portugués. <strong>Las traducciones todavía no las han revisado hablantes nativos</strong> y pueden tener errores o frases extrañas.',
             privTitulo: 'Privacidad: qué contamos y qué envía usted',
             priv1: '<strong>Qué contamos:</strong> para saber hasta dónde llega el proyecto, sumamos las visitas, las instalaciones y cuántas lecturas de cada parte empiezan, llegan a la mitad y terminan. Son totales anónimos (GoatCounter), sin cookies y sin saber quién leyó. Las visitas traen solo datos generales, como el país, el tipo de navegador, el tamaño de la pantalla y el sitio de origen.',
             priv2: '<strong>Sin internet:</strong> lo que se lee queda anotado en el aparato, hasta 60 días, y se cuenta cuando vuelve la conexión. La página en la que se detuvo el niño no sale del aparato.',
             priv3: '<strong>Qué envía usted:</strong> si un adulto pone estrellas, comenta o manda una sugerencia, recibimos lo que escribió (el nombre y el correo son opcionales). Con las estrellas va un código aleatorio del aparato, para que la misma nota no cuente dos veces.',
+            priv4: '<strong>El año de nacimiento:</strong> el aviso de la primera vez pregunta en qué año nació el adulto. El año se comprueba en el propio aparato: no se guarda ni se envía. Solo queda guardado que la obra se desbloqueó, y si fue en portugués o en todos los idiomas.',
 
             ajudaTitulo: 'Cómo ayudan los libros a leer',
             ajudaTodos: 'En todos los libros',

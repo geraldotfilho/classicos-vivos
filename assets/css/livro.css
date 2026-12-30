@@ -1927,7 +1927,7 @@ body.barras-auto #barra-base.barra-visivel ~ .nav-flutuante { display: none; }
 }
 
 /* =====================================================================
-   PORTÃO DO ADULTO (livro.js, abrirPortao): aviso da primeira abertura da obra, com a conta
+   PORTÃO DO ADULTO (livro.js, abrirPortao): aviso da primeira abertura da obra, com o ano de nascimento
    ===================================================================== */
 .portao-fundo {
     position: fixed;
@@ -1977,7 +1977,7 @@ body.barras-auto #barra-base.barra-visivel ~ .nav-flutuante { display: none; }
     border-radius: 1rem;
     color: #451a03;
 }
-.portao-conta { font-family: 'Fredoka', sans-serif; font-size: 1.25rem; white-space: nowrap; }
+.portao-sigilo { flex-basis: 100%; font-size: 0.85rem; }
 .portao-desafio input {
     width: 6rem;
     min-height: 48px;
@@ -1998,8 +1998,8 @@ body.barras-auto #barra-base.barra-visivel ~ .nav-flutuante { display: none; }
     cursor: pointer;
 }
 .portao-botao:hover { background: #4338ca; }
-.portao-erro { min-height: 1.5em; margin: 8px 0 0; color: #b91c1c; }
-.portao-erro:empty { min-height: 0; }
+.portao-cartao .portao-erro { min-height: 1.5em; margin: 8px 0 0; color: #b91c1c; }
+.portao-cartao .portao-erro:empty { min-height: 0; }
 .portao-escolha { margin-top: 12px; }
 .portao-opcoes { display: flex; flex-wrap: wrap; gap: 10px; }
 .portao-sair {
