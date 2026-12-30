@@ -1,0 +1,16 @@
+[
+  {
+    "pagina": "02",
+    "de": "forman un corro cerca del fogón mientras",
+    "para": "forman un corro en el patio mientras",
+    "motivo": "La escena pasa fuera: el texto dice «En el patio» y la ilustración muestra el patio, el pozo y el mapa en el suelo; no hay fogón. El error viene del portugués («perto do fogão»).",
+    "grave": false
+  },
+  {
+    "pagina": "07",
+    "de": "—Soy cestero en el mercado, hijo.",
+    "para": "—Soy cestero en el mercado, pequeño.",
+    "motivo": "Quién es quién: el portugués dice «menino», y el padre de Grillo, maese Tomé, está en la celda y habla justo después; «hijo» puede hacer creer que don Juca es su padre.",
+    "grave": false
+  }
+]

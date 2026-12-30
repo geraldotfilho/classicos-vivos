@@ -1,0 +1,93 @@
+[
+ {
+  "pagina": "01",
+  "de": "casi tropezó con su propia capa morada",
+  "para": "casi tropieza con su propia capa morada",
+  "motivo": "Para o que quase aconteceu, o espanhol falado usa «casi» + presente, também no relato.",
+  "grave": true
+ },
+ {
+  "pagina": "02",
+  "de": "la reina abrió solo una rendija de la puerta del salón",
+  "para": "la reina abrió la puerta del salón solo una rendija",
+  "motivo": "Abre-se a porta, não a fresta da porta.",
+  "grave": false
+ },
+ {
+  "pagina": "03",
+  "de": "¿Y cómo fue esa historia de la Flecha de Oro?",
+  "para": "¿Y cómo fue eso de la Flecha de Oro?",
+  "motivo": "«Cómo fue esa historia» é decalque; é assim que se pergunta em espanhol.",
+  "grave": true
+ },
+ {
+  "pagina": "03",
+  "de": "el campeonato, la barrera en la plaza",
+  "para": "el torneo, la barrera en la plaza",
+  "motivo": "Nas duas partes é sempre «torneo» («el juez del torneo», «el cartel del torneo»); só aqui muda de nome.",
+  "grave": false
+ },
+ {
+  "pagina": "05",
+  "de": "el sheriff casi se cayó del muro",
+  "para": "el sheriff casi se cae del muro",
+  "motivo": "Igual à pág. 01: «casi se cae» é o que um nativo diz.",
+  "grave": true
+ },
+ {
+  "pagina": "06",
+  "de": "la que trajo maestra Helena con la Flecha de Oro",
+  "para": "la que firmó maestra Helena, la orfebre",
+  "motivo": "Erro de fato: no texto, quem traz e mostra o recibo é Marian (terceiro papel da bolsinha); Helena assinou e trouxe a flecha.",
+  "grave": true
+ },
+ {
+  "pagina": "08",
+  "de": "El salón entero contuvo la respiración y miró a Ricardo.",
+  "para": "Todos contuvieron la respiración y miraron a Ricardo.",
+  "motivo": "«El salón entero» volta na mesma página («estalló en aplausos») e nas págs. 07, 10, 11 e 13.",
+  "grave": false
+ },
+ {
+  "pagina": "08",
+  "de": "¡La mandíbula del sheriff cayó hasta el suelo!",
+  "para": "¡Al sheriff la mandíbula se le cayó hasta el suelo!",
+  "motivo": "Possessivo de tradução: o espanhol diz «se le cayó». A ordem conserva «cayó hasta el suelo», que está em textos.",
+  "grave": true
+ },
+ {
+  "pagina": "13",
+  "de": "El salón entero aplaudió, emocionado.",
+  "para": "Todos aplaudieron, emocionados.",
+  "motivo": "Mesma frase da pág. 11 («El salón entero aplaudió»); alivia a repetição.",
+  "grave": false
+ },
+ {
+  "pagina": "13",
+  "de": "¡sujetar la corona!",
+  "para": "¡sostener la corona!",
+  "motivo": "«Sujetar» é prender para não escapar; a almofada sostiene.",
+  "grave": false
+ },
+ {
+  "pagina": "14",
+  "de": "empezaron a tocar con flautas, tambores y panderetas",
+  "para": "empezaron a tocar flautas, tambores y panderetas",
+  "motivo": "Regência: tocam-se flautas, não «con flautas».",
+  "grave": true
+ },
+ {
+  "pagina": "14",
+  "de": "la gente de las aldeas cenan felices",
+  "para": "la gente de las aldeas comen felices",
+  "motivo": "Descrição da imagem: a festa é de dia («bañado por el sol», pág. 15).",
+  "grave": false
+ },
+ {
+  "pagina": "15",
+  "de": "En medio de la fiesta estaba la aventura entera.",
+  "para": "En aquella fiesta cabía la aventura entera.",
+  "motivo": "«Estaba la aventura» não se entende de ouvido; «cabía» anuncia a lista de personagens que vem depois.",
+  "grave": false
+ }
+]

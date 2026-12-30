@@ -6,6 +6,15 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Robin Hood em espanhol: os seis livros, só texto
+- Pedido do humano (2026-12-29): "trabalhe na tradução apenas dos textos. (...) robin hood em espanhol (...) se esforce para que as traduções fiquem bem feitas."
+- **Textos**: 92 páginas, atividades refeitas para o espanhol, legendas, botões, mapa e mensagens de fim, com [glossário](traducao/GLOSSARIO-ROBIN-HOOD-ES.md) próprio. Equipe do [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md): tradutor, professor, leitor nativo, revisor literário e final; depois, um leitor só do espanhol, outro que comparou com o português, e um que leu os seis em sequência.
+- **Nomes da lenda**: Sherwood, Nottingham, lady Marian; a Casa do Povo é *la Casa de Todos*.
+- **Canções**: a gravação continua em português; a letra na tela está em espanhol ([letras](traducao/robin-hood-es/CANCOES.md)) e o botão avisa.
+- **Consertado junto**: 52 legendas e botões das Partes 2, 3 e 5 que apareciam em português também na versão inglesa.
+- **Voz**: a do aparelho, em espanhol. O português não mudou; o que a leitura achou nele está no `BACKLOG.md` M-25.
+- **Não conferido**: leitura por um falante nativo, tablet de verdade, voz do aparelho. Gasto: zero.
+
 ## 2026-12-30 — Viagem ao Centro da Terra em francês: 3 partes, posfácio e Mini Enciclopédia
 - Pedido do humano: "Quero que você trabalhe na tradução apenas dos textos. (...) viagem ao centro da terra em francês, robin hood em espanhol, viagem ao centro da terra em inglês. Trabalhe de forma autônoma ao longo da noite, se esforce para que as traduções fiquem bem feitas."
 - **Textos**: 56 páginas, atividades, legendas, palavras dos desenhos e os 41 verbetes da enciclopédia, por equipe com tradutor, professor e conferidor de ciência, leitor nativo, revisor literário, revisor final e um último leitor que só leu o francês. Nomes e frases de Verne conferidos na edição de 1867 ([pesquisa](pesquisa/VIAGEM-CLASSICO-FRANCES.md)). O bilhete em código foi refeito em francês, inclusive o desenho.

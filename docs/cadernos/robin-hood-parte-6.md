@@ -316,6 +316,18 @@ Pedido do humano: refinar o texto sem mudar enredo nem arcos, escolhendo sozinho
 
 ## Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-6.es.js`](../../robin-hood/traducoes/parte-6.es.js), montado de [`docs/traducao/robin-hood-es/parte-6/es/`](../traducao/robin-hood-es/parte-6/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 6 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-6/mural/`.
+- O hino toca em português, com a letra em espanhol na tela. Mutirão = *entre todos, ¡manos a la obra!*
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 73: "tinha pego";
+  - caps. 73 e 76: o Xerife fica vigiando a porta e reaparece no muro;
+  - cap. 77: "no pé da folha" para dois papéis; a dica diz que Mestra Helena trouxe o recibo, mas quem o tira da bolsa é Mariana;
+  - cap. 82: "nem a barões" (só há um);
+  - cap. 84: "abaixo do Livro das Leis" repetido;
+  - cap. 86: Seu Juca conversa e toca gaita ao mesmo tempo.
+
 ### Inglês (en-GB) — 2026-12-22, publicado (texto); hino inglês pendente
 
 - **Arquivo:** [`robin-hood/traducoes/parte-6.en.js`](../../robin-hood/traducoes/parte-6.en.js) (16 páginas, 198 textos), montado de [`docs/traducao/robin-hood-en/parte-6/en/`](../traducao/robin-hood-en/parte-6/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 6 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

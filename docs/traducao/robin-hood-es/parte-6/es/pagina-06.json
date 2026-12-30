@@ -1,8 +1,8 @@
 {
   "hash": "a7d3bf235a",
   "capitulo": "⚖️ Capítulo 77 • Las pruebas, sobre la mesa",
-  "titulo": "Cuando los papeles hablan más alto",
-  "texto": "El gran salón abrió sus puertas para que entrara el pueblo. El rey volvió a ponerse la corona, pero se dejó la tela verde en el brazo. Y le pidió a la reina Leonor que dirigiera el {{JUICIO|JUI • CIO|⚖️}}. La reina dio un golpecito con la mano en la {{MESA|ME • SA|🪵}} y avisó: —Una canción bonita no es una prueba. ¿Qué habéis traído para enseñarnos?\n\nLady Marian dio un paso al frente y abrió la bolsita de cuero. Primero sacó el borrador del cartel del torneo y la carta que mandaba levantar la barrera. Al pie de la hoja estaban el sello morado, bien cargado de tinta, y la firma del sheriff: ¡aquellos papeles eran auténticos!\n\nDespués, Marian mostró el tercer papel: ¡el recibo que había firmado maestra Helena, la orfebre! Ella misma abrió el cofre y dejó sobre la madera la Flecha de Oro, reluciente. Detrás llegaron los {{TESTIGOS|TES • TI • GOS|🗣️}}: el juez del torneo, los dos guardias de la cinta y el mayordomo del sheriff, que lo confirmaron todo.\n\nDelante del salón lleno, la mentira del sheriff se deshizo como pan mojado. La reina Leonor se volvió para llamar al acusado y escuchar lo que tenía que decir. Pero todos abrieron mucho los ojos al mismo tiempo: ¡la silla del sheriff estaba vacía!",
+  "titulo": "Cuando hablan los papeles",
+  "texto": "El gran salón abrió las puertas, y entró el pueblo. El rey volvió a ponerse la corona, pero se dejó la tela verde en el brazo. Y le pidió a la reina Leonor que dirigiera el {{JUICIO|JUI • CIO|⚖️}}. La reina dio un golpecito con la mano en la {{MESA|ME • SA|🪵}} y avisó: —Una canción bonita no es una prueba. ¿Qué habéis traído para mostrarnos?\n\nLady Marian dio un paso al frente y abrió la bolsita de cuero. Primero sacó el borrador del cartel del torneo y la carta que mandaba levantar la barrera. Abajo del todo se veían el sello morado, bien cargado de tinta, y la firma del sheriff: ¡aquellos papeles eran de verdad!\n\nDespués, Marian mostró el tercer papel: ¡el recibo que había firmado maestra Helena, la orfebre! La propia maestra Helena abrió el cofre y dejó sobre la mesa la Flecha de Oro, reluciente. Detrás llegaron los {{TESTIGOS|TES • TI • GOS|🗣️}}: el juez del torneo, los dos guardias de la cinta y el mayordomo del sheriff, que lo confirmaron todo.\n\nDelante del salón lleno, la mentira del sheriff se deshizo como pan mojado. La reina Leonor se volvió para llamar al acusado y escuchar lo que tenía que decir. Pero todos abrieron mucho los ojos a la vez: ¡la silla del sheriff estaba vacía!",
   "cartoes": {
     "itens": [
       {
@@ -18,8 +18,8 @@
           "BE",
           "SE"
         ],
-        "pista": "La primera prueba es la carta de la barrera, ¡con su sello morado de tinta! Forma la palabra: se… llo… ¡sello!",
-        "fala": "Se… llo… ¡sello! ¡El sello morado y la firma demuestran que la carta de la barrera es auténtica!",
+        "pista": "La primera prueba es la carta de la barrera, ¡con su sello de tinta morada! Forma la palabra: se… llo… ¡sello!",
+        "fala": "Se… llo… ¡sello! ¡El sello morado y la firma demuestran que la carta de la barrera es de verdad!",
         "distratoras": [
           {
             "texto": "BE",
@@ -68,7 +68,7 @@
           "RE",
           "BO"
         ],
-        "pista": "Y la última prueba, la que trajo maestra Helena con la Flecha de Oro: ¡el recibo firmado! Forma la palabra: re… ci… bo… ¡recibo!",
+        "pista": "Y la última prueba, la que firmó maestra Helena por la Flecha de Oro: ¡el recibo! Forma la palabra: re… ci… bo… ¡recibo!",
         "fala": "Re… ci… bo… ¡recibo! ¡Firmado por maestra Helena, junto a la Flecha de Oro! Pero… ¿dónde está el sheriff?",
         "distratoras": [
           {

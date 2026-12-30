@@ -23,7 +23,7 @@ Cada livro é construído como uma aplicação web leve e autônoma (HTML5, CSS3
 | Obra | Partes publicadas | Idiomas do texto | Narração gravada |
 | :--- | :--- | :--- | :--- |
 | **Dom Quixote de La Mancha** | [1](./dom-quixote/parte-1.html) · [2](./dom-quixote/parte-2.html) · [3](./dom-quixote/parte-3.html) · [4](./dom-quixote/parte-4.html) · [5](./dom-quixote/parte-5.html) · [6](./dom-quixote/parte-6.html) · [7](./dom-quixote/parte-7.html) · [8](./dom-quixote/parte-8.html) | português, inglês, espanhol, francês | português, inglês, espanhol, francês |
-| **Robin Hood** | [1](./robin-hood/parte-1.html) · [2](./robin-hood/parte-2.html) · [3](./robin-hood/parte-3.html) · [4](./robin-hood/parte-4.html) · [5](./robin-hood/parte-5.html) · [6](./robin-hood/parte-6.html) | português, inglês | português, inglês |
+| **Robin Hood** | [1](./robin-hood/parte-1.html) · [2](./robin-hood/parte-2.html) · [3](./robin-hood/parte-3.html) · [4](./robin-hood/parte-4.html) · [5](./robin-hood/parte-5.html) · [6](./robin-hood/parte-6.html) | português, inglês, espanhol | português, inglês |
 | **Viagem ao Centro da Terra** | [1](./viagem-ao-centro-da-terra/parte-1.html) · [2](./viagem-ao-centro-da-terra/parte-2.html) · [3](./viagem-ao-centro-da-terra/parte-3.html) · [posfácio](./viagem-ao-centro-da-terra/parte-4.html) | português, francês | português |
 <!-- situacao:fim -->
 

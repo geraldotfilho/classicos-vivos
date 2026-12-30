@@ -2,7 +2,7 @@
   "hash": "65c6c910ba",
   "capitulo": "🍞 Capítulo 62 • Los que madrugan más que el rey",
   "titulo": "Una canción entre las ollas",
-  "texto": "El palacio se despertaba antes que el sol. Don Dito, el panadero, sabía cuándo estaba listo el {{PAN|PAN|🍞}} por el olor del horno. En la {{COCINA|CO • CI • NA|🍳}}, doña Celeste y sus ayudantes removían los calderos. Toño doblaba las capas en siete pliegues, Lu conocía a cada {{CABALLO|CA • BA • LLO|🐴}} por sus pasos, doña Filo regaba las flores y los guardias cambiaban de turno. Todos venían de las aldeas.\n\nSin toda esa gente, el rey se despertaría sin café y con el camisón arrugado, ¡y en el portón habría una gallina de guardia! Para espantar el sueño, la cocina no paraba: había café recién hecho, plátanos maduros y un pastel calentito que salía del horno.\n\nDon Dito amasaba el pan y canturreaba: «Esperanzar, esperanzar…» Doña Celeste marcó el compás con el cucharón de madera, como una directora de orquesta: tum, tum. Toño dobló una sábana al mismo ritmo, Lu cepilló una crin a la vez y, uno a uno, todos se sumaron a la canción.\n\nLa reina Leonor, que madrugaba para ver el jardín, se paró en la puerta a escuchar. Allá arriba, el rey roncaba entre cojines: ¡rrronc! Al fondo del pasillo pasó el sheriff con su gorro de dormir, sin enterarse de nada.",
+  "texto": "El palacio se despertaba antes que el sol. Don Dito, el panadero, sabía por el olor cuándo estaba listo el {{PAN|PAN|🍞}}. En la {{COCINA|CO • CI • NA|🍳}}, doña Celeste y sus ayudantes removían los calderos. Toño doblaba las capas en siete pliegues, Lu conocía a cada {{CABALLO|CA • BA • LLO|🐴}} por sus pasos, doña Filo regaba las flores y los guardias cambiaban de turno. Todos venían de las aldeas.\n\nSin toda esa gente, el rey se despertaría sin café y con el camisón arrugado, ¡y en el portón montaría guardia una gallina! Para espantar el sueño, la cocina no paraba ni un momento: café recién hecho, plátanos maduros y un pastel calentito que salía del horno.\n\nDon Dito amasaba el pan y canturreaba: «Esperanzar, esperanzar…» Doña Celeste marcó el ritmo con el cucharón de madera, como una directora de orquesta: tum, tum. Con aquel tum, tum, Toño dobló una sábana, Lu cepilló la crin de un caballo y, uno a uno, todos se sumaron a la canción.\n\nLa reina Leonor, que madrugaba para ver el jardín, se detuvo en la puerta a escuchar. Allá arriba, el rey roncaba entre cojines: ¡rrronc! Al fondo del pasillo pasó el sheriff con su gorro de dormir, sin enterarse de nada.",
   "cartoes": {
     "tipo": "escolha",
     "itens": [
@@ -16,7 +16,7 @@
         "opcoes": [
           {
             "texto": "AZÚCAR",
-            "dica": "¿Azúcar? Muchos se la ponen al café, es verdad, pero azúcar empieza por a. Escucha el principio: ca… fé. ¡Busca otra que empiece por ca!"
+            "dica": "¿Azúcar? A mucha gente le gusta en el café, es verdad, pero azúcar empieza por a. Escucha el principio: ca… fé. ¡Busca otra que empiece por ca!"
           },
           {
             "texto": "CANELA",
@@ -56,7 +56,7 @@
         "inicio": "PA",
         "frase": "¡El PASTEL va a la ___!",
         "pista": "¿Y el pastel calentito? El pastel va a la… ¿Qué palabra empieza por pa, igual que pastel?",
-        "fala": "¡El pastel va a la panza! Pastel, panza: ¡las dos empiezan por pa! Quien se levanta antes que el rey también merece un pedacito de pastel.",
+        "fala": "¡El pastel va a la panza! Pastel, panza: ¡las dos empiezan por pa! ¡Quien madruga más que el rey también se merece un pedacito!",
         "opcoes": [
           {
             "texto": "PANZA",
@@ -68,22 +68,22 @@
           },
           {
             "texto": "LANZA",
-            "dica": "¿A la lanza? ¡Las lanzas no comen pastel! Lanza termina igual que otra de las palabras, pero este juego va del principio: lanza empieza por la, y pastel empieza por pa."
+            "dica": "¿A la lanza? ¡Las lanzas no comen pastel! Lanza rima con otra de las palabras, pero aquí solo cuenta el principio: lanza empieza por la, y pastel empieza por pa."
           }
         ]
       }
     ]
   },
   "textos": {
-    "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.": "¡Ayuda a la cocina del palacio a preparar el desayuno antes de que se despierte el rey! Escucha cómo empieza cada palabra y elige la que empieza con el mismo sonido.",
-    "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir": "En la cocina del palacio, de madrugada, el panadero saca pan del horno, la cocinera marca el compás con el cucharón de madera y la reina Leonor se para en la puerta a escuchar",
+    "Ajude a cozinha do palácio a arrumar o café da manhã antes de o rei acordar! Escute o começo de cada palavra e escolha a que começa com o mesmo som.": "¡Ayuda a la cocina del palacio a preparar el desayuno antes de que se despierte el rey! Escucha cómo empieza cada palabra y elige la que empieza igual.",
+    "Na cozinha do palácio, de madrugada, o padeiro tira pão do forno, a cozinheira marca o ritmo com a colher de pau e a Rainha Leonor para à porta para ouvir": "En la cocina del palacio, de madrugada, el panadero saca pan del horno, la cocinera marca el ritmo con el cucharón de madera y la reina Leonor se detiene en la puerta a escuchar",
     "🍞 Quem Acorda Antes do Rei": "🍞 Los que madrugan más que el rey",
-    "☕ Brincadeira do começo igual:": "☕ El juego de empezar igual:",
+    "☕ Brincadeira do começo igual:": "☕ Palabras que empiezan igual:",
     "PÃO": "PAN",
     "COZINHA": "COCINA",
     "CAVALO": "CABALLO",
     "☕ Café Quentinho na Caneca!": "☕ ¡Café calentito con canela!",
-    "🍌 Bananas na Bacia, em Cima da Mesa!": "🍌 ¡Plátanos en un plato hondo, en la mesa!",
+    "🍌 Bananas na Bacia, em Cima da Mesa!": "🍌 ¡Un buen plato de plátanos en la mesa!",
     "🍰 Um Pedacinho de Bolo para Quem Acorda Cedo!": "🍰 ¡Un pedacito de pastel para quien madruga!"
   }
 }

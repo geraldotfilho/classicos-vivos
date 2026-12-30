@@ -1,8 +1,8 @@
 {
   "hash": "31046c4d52",
   "capitulo": "🔎 Capítulo 65 • Los testigos",
-  "titulo": "Un nombre detrás de otro en la lista",
-  "texto": "Los papeles necesitaban testigos: personas que lo habían visto todo con sus propios ojos y podían contarle la verdad al rey. Con papel y pluma, Marian y doña Rosa salieron a buscarlos. Primero, maestra Helena, la orfebre, giró la llave del {{COFRE|CO • FRE|🔐}}: ¡cric! Dentro brillaba la Flecha de Oro. —¡Aquel recibo lo firmé yo! Marian apuntó el primer nombre.\n\nDespués, avisados por doña Rosa, llegaron los dos guardias de la {{CINTA|CIN • TA|🎀}}, con una tela verde en el bolsillo. Se rieron, un poco avergonzados: —¡Acabamos envueltos como un regalo! Luego bajaron la voz, con las orejas coloradas: —La barrera la llevamos nosotros, por orden del sheriff. ¡Queremos arreglarlo! Marian apuntó dos nombres más.\n\nPor último, encontraron al juez del torneo, con el {{TAMBOR|TAM • BOR|🥁}} debajo del brazo. El hombre sacó pecho: —Con barrera y todo, la flecha del viajero cayó en el centro del centro. ¡Yo lo vi! Marian escribió su nombre con letra redondita.\n\nCada uno hizo la misma promesa: —Cuando el pueblo vaya al palacio, ¡yo también voy! El juez tocó el tambor: tum, tum, tum. A la luz de la vela, Marian repasó la lista: tres pruebas en la bolsita y cuatro testigos en el papel.",
+  "titulo": "Nombre a nombre, crece la lista",
+  "texto": "Con los papeles no bastaba: hacían falta testigos, gente que lo hubiera visto todo con sus propios ojos y pudiera contarle la verdad al rey. Marian y doña Rosa salieron a buscarlos, con papel y pluma. Primero, maestra Helena, la orfebre, giró la llave del {{COFRE|CO • FRE|🔐}}: ¡cric! Dentro brillaba la Flecha de Oro. —¡Aquel recibo lo firmé yo! Marian anotó el primer nombre.\n\nDespués, avisados por doña Rosa, llegaron los dos guardias de la {{CINTA|CIN • TA|🎀}}, con una tela verde en el bolsillo. Se rieron, un poco avergonzados: —¡Nos dejaron envueltos para regalo! Luego bajaron la voz, con las orejas coloradas: —La barrera la llevamos nosotros, por orden del sheriff. ¡Queremos arreglarlo! Marian anotó dos nombres más.\n\nPor último, encontraron al juez del torneo, con el {{TAMBOR|TAM • BOR|🥁}} debajo del brazo. El hombre sacó pecho: —Con barrera y todo, la flecha del viajero cayó en el centro del centro. ¡Yo lo vi! Marian escribió su nombre con letra redondita.\n\nY todos prometieron lo mismo: —Cuando el pueblo vaya al palacio, ¡yo también voy! El juez tocó el tambor: tum, tum, tum. A la luz de la vela, Marian repasó la lista: tres pruebas en la bolsita y cuatro testigos en el papel.",
   "cartoes": {
     "tipo": "completar",
     "ordem": [
@@ -24,8 +24,8 @@
           "CU"
         ],
         "dicas": {
-          "GO": "Con go dice gofre. ¡Un gofre es un dulce de cuadritos: se come, no guarda flechas de oro! Escucha otra vez: co... fre... ¡cofre! Empieza como comida.",
-          "CU": "Con cu dice cufre. ¡Cufre no existe ni en el País de las Tonterías! Escucha bien el principio: co... fre... ¡cofre!"
+          "GO": "Con go sale gofre. ¡Un gofre es un dulce de cuadritos: se come, no guarda flechas de oro! Escucha otra vez: co… fre… ¡cofre! Empieza como comida.",
+          "CU": "Con cu sale cufre. ¡Cufre no existe ni en el País de las Tonterías! Escucha bien el principio: co… fre… ¡cofre!"
         }
       },
       {
@@ -41,8 +41,8 @@
           "TO"
         ],
         "dicas": {
-          "DA": "Con da dice cinda. ¡Cinda es una palabra de mentirijillas! Escucha otra vez: cin... ta... ¡cinta! Termina como pelota.",
-          "TO": "Con to dice cinto. ¡El cinto sujeta los pantalones, no envuelve a dos guardias como un regalo! Escucha el final: cin... ta... ¡cinta!"
+          "DA": "Con da sale cinda. ¡Cinda es una palabra inventada! Escucha otra vez: cin… ta… ¡cinta! Termina como pelota.",
+          "TO": "Con to sale cinto. ¡El cinto sujeta los pantalones, no envuelve a dos guardias como un regalo! Escucha el final: cin… ta… ¡cinta!"
         }
       },
       {
@@ -58,15 +58,15 @@
           "TA"
         ],
         "dicas": {
-          "DAM": "Con dam dice dambor. ¡Dambor suena a tambor resfriado! Escucha otra vez: tam... bor... ¡tambor! Empieza como tapa.",
-          "TA": "Con ta dice tabor. ¡Falta cerrar la boca y hacer mmm, como cuando algo está rico! Escucha: tammm... bor... ¡tambor!"
+          "DAM": "Con dam sale dambor. ¡Dambor suena a tambor resfriado! Escucha otra vez: tam… bor… ¡tambor! Empieza como tapa.",
+          "TA": "Con ta sale tabor. ¡Falta cerrar la boca y hacer mmm, como cuando algo está rico! Escucha: tammm… bor… ¡tambor!"
         }
       }
     ]
   },
   "textos": {
     "Ajude Mariana a escrever a lista das testemunhas! Fale a palavra bem devagarinho e toque no pedacinho que falta.": "¡Ayuda a Marian a escribir la lista de los testigos! Di la palabra muy despacito y toca el trocito que falta.",
-    "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor": "Marian apunta la lista de los testigos: maestra Helena, con su lupa, delante del cofre; los dos guardias de la cinta, y el juez del torneo con su tambor",
+    "Mariana anota a lista das testemunhas: Mestra Helena com a lupa diante do cofre, os dois guardas da fita e o juiz do torneio com seu tambor": "Marian anota la lista de los testigos: maestra Helena, con su lupa, delante del cofre; los dos guardias de la cinta, y el juez del torneo con su tambor",
     "📝 Quem Viu de Perto Vai Contar": "📝 Quien lo vio de cerca lo va a contar",
     "📝 A lista das testemunhas:": "📝 La lista de los testigos:",
     "COFRE": "COFRE",
@@ -74,6 +74,6 @@
     "TAMBOR": "TAMBOR",
     "🔐 Mestra Helena e a Flecha no Cofre": "🔐 Maestra Helena y la Flecha en el cofre",
     "🎀 Os Guardas da Fita Contam Tudo": "🎀 Los guardias de la cinta lo cuentan todo",
-    "🥁 O Juiz Rufa o Tambor e Vai Junto": "🥁 El juez toca el tambor y se apunta"
+    "🥁 O Juiz Rufa o Tambor e Vai Junto": "🥁 El juez toca el tambor… ¡y también va!"
   }
 }

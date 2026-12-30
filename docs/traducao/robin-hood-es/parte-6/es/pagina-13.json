@@ -2,7 +2,7 @@
   "hash": "a792802408",
   "capitulo": "🏛️ Capítulo 84 • La Casa de Todos",
   "titulo": "Hasta la reina cumple la ley",
-  "texto": "Faltaba la última regla del nuevo pacto: ¿quién iba a escribir las {{LEYES|LE • YES|📜}} del reino? En cada aldea, la gente se reunió en la plaza y eligió a sus representantes levantando la {{MANO|MA • NO|✋}}. En la Aldea del Río se levantaron a la vez decenas de brazos: —¡Que vaya doña Rosa, que siempre ha defendido nuestra aldea!\n\nLos representantes de todas las aldeas empezaron a reunirse en un gran salón del palacio, ahora con las puertas abiertas, que se llamó la Casa de Todos. Allí hablaban de igual a igual y escribían reglas nuevas para proteger a todos los vecinos, y no solo a unos pocos poderosos, como antes.\n\nEntonces la reina Leonor hizo la pregunta más sabia del día: —No basta con que el reino tenga suerte y le toque una reina que escucha. ¿Y después de mí? Muy serena, se quitó la corona y la dejó en un cojín, debajo del gran {{LIBRO|LI • BRO|📖}} de las Leyes.\n\nEl salón entero aplaudió, emocionado. ¡Desde aquel día, hasta la reina tenía que cumplir lo que estaba escrito en la Casa de Todos! Con la cabeza descubierta, Leonor daba palmas al lado de doña Rosa. Y hasta el viejo cojín tuvo por fin un trabajo importante: ¡sujetar la corona, justo debajo del Libro de las Leyes!",
+  "texto": "Faltaba la última regla del nuevo pacto: ¿quién iba a escribir las {{LEYES|LE • YES|📜}} del reino? En cada aldea, la gente se reunió en la plaza y eligió a sus representantes levantando la {{MANO|MA • NO|✋}}. En la Aldea del Río se levantaron a la vez decenas de brazos: —¡Que vaya doña Rosa, que siempre ha defendido nuestra aldea!\n\nLos representantes de todas las aldeas empezaron a reunirse en un gran salón del palacio, que ahora tenía las puertas abiertas y se llamaba la Casa de Todos. Allí hablaban de igual a igual y escribían reglas nuevas para proteger a todos los vecinos, y no solo a unos pocos poderosos, como antes.\n\nEntonces la reina Leonor hizo la pregunta más sabia del día: —Tener una reina que escucha es una suerte, pero la suerte no basta. ¿Y después de mí? Sin que le temblara la mano, se quitó la corona y la dejó en un cojín, debajo del gran {{LIBRO|LI • BRO|📖}} de las Leyes.\n\nTodos aplaudieron, emocionados. Desde aquel día, ¡hasta la reina tenía que cumplir lo que estaba escrito en la Casa de Todos! Ya sin corona, Leonor daba palmas al lado de doña Rosa. Y hasta el viejo cojín tuvo por fin un trabajo importante: ¡sostener la corona!",
   "cartoes": {
     "tipo": "ordem",
     "ordem": [
@@ -17,13 +17,13 @@
         "id": "lei",
         "palavra": "LEY",
         "emoji": "📜",
-        "dica": "¡Ley va justo después de la primera palabrita! Empieza por la más corta de todas: ¡LA!"
+        "dica": "¡La palabra «ley» va justo después de la primera palabrita! Empieza por la más corta de todas: ¡LA!"
       },
       {
         "id": "todos",
         "palavra": "TODOS",
         "emoji": "🤝",
-        "dica": "¡Todos cierra la frase, al final! Lee desde el principio: La ley vale para… ¡todos!",
+        "dica": "¡La palabra «todos» cierra la frase, al final! Lee desde el principio: La ley vale para… ¡todos!",
         "acao": "celebrarCasaDoPovo"
       },
       {
@@ -41,13 +41,13 @@
         "id": "para",
         "palavra": "PARA",
         "emoji": "➡️",
-        "dica": "¡Para va casi al final! Lee lo que ya has formado y busca la palabra que une vale con todos."
+        "dica": "¡La palabra «para» va casi al final! Lee lo que ya has formado y busca la que une «vale» con «todos»."
       },
       {
         "id": "vale",
         "palavra": "VALE",
         "emoji": "⚖️",
-        "dica": "¡Vale va después de La ley! Escucha despacito: La… ley… vale… para… ¡todos!"
+        "dica": "¡La palabra «vale» va después de «la ley»! Escucha despacito: La… ley… vale… para… ¡todos!"
       }
     ]
   },

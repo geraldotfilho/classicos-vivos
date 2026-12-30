@@ -2,7 +2,7 @@
   "hash": "e900a70971",
   "capitulo": "🌱 Capítulo 81 • Un impuesto justo y tierra para sembrar",
   "titulo": "Buen viaje, ¡pero la tierra se queda!",
-  "texto": "Así empezó el nuevo pacto. La reina Leonor anunció la primera regla, la del {{IMPUESTO|IM • PUES • TO|🪙}} justo: —¡Quien tiene mucho aporta más; quien tiene poco aporta poquito! Y allí mismo se acabaron los cómodos plazos del barón.\n\nEntonces doña Rosa del Prado dio un paso hacia el centro y exigió {{TIERRA|TIE • RRA|🌱}} para quien no tiene dónde sembrar: —¡El exrey y el barón guardan campos enormes sin sembrar! Con buena lluvia, allí habría maíz muy alto, gallinas picoteando en el corral ¡y comida de sobra para todo el reino!\n\nLa reina Leonor dijo que sí al momento. Para reparar el daño, el exrey y el barón iban a regalar aquellas tierras a las familias, que sembrarían y cosecharían para todos. Sin corona y sin protestar, Ricardo inclinó la cabeza y aceptó el {{ACUERDO|A • CUER • DO|🤝}}: —Es justo, Majestad. ¡La tierra es del pueblo que la trabaja!\n\nEl barón resopló de rabia, agarró su maleta y repitió su vieja amenaza: —Si es así, ¡me llevo mis riquezas, mis carros y mi oro a otro reino! Esta vez, la reina respondió con calma: —Buen viaje, barón. ¡Pero la tierra se queda! El salón entero soltó una carcajada. El barón dejó caer la maleta, ¡pum!, y se quedó allí mismo, ¡con el pico cerrado!",
+  "texto": "Así empezó el nuevo pacto. La reina Leonor anunció la primera regla, la del {{IMPUESTO|IM • PUES • TO|🪙}} justo: —¡Quien tiene mucho aporta más; quien tiene poco aporta poquito! ¡Y allí se acabaron los cómodos plazos del barón!\n\nEntonces doña Rosa del Prado dio un paso hacia el centro y exigió {{TIERRA|TIE • RRA|🌱}} para quien no tenía dónde sembrar: —¡El exrey y el barón tienen campos enormes que no usa nadie! Con buena lluvia, allí habría maíz muy alto, gallinas picoteando en el corral ¡y comida de sobra para todo el reino!\n\nLa reina Leonor dijo que sí al momento. Para reparar el daño, el exrey y el barón entregarían aquellas tierras a las familias, y ellas sembrarían y cosecharían para todos. Sin corona y sin protestar, Ricardo inclinó la cabeza y aceptó el {{ACUERDO|A • CUER • DO|🤝}}: —Es justo, Majestad. La tierra es de quien la trabaja.\n\nEl barón resopló de rabia, agarró la maleta y repitió la amenaza de siempre: —Si es así, ¡me llevo mis riquezas, mis carros y mi oro a otro reino! Esta vez, la reina respondió con calma: —Buen viaje, barón. ¡Pero la tierra se queda! El salón entero soltó una carcajada. El barón dejó caer la maleta, ¡pum!, y allí se quedó, ¡con el pico cerrado!",
   "cartoes": {
     "tipo": "completar",
     "ordem": [
@@ -24,8 +24,8 @@
           "GR"
         ],
         "dicas": {
-          "BR": "Con BR dice bruvia. ¡Parece el nombre de una bruja muy despistada! Escucha otra vez: llu... via... ¡lluvia! Empieza como llave.",
-          "GR": "Con GR dice gruvia. ¡Suena a grúa que se ha mojado! Escucha otra vez: llu... via... ¡lluvia! Empieza como llave."
+          "BR": "Con BR dice bruvia. ¡Parece el nombre de una bruja muy despistada! Escucha otra vez: llu… via… ¡lluvia! Empieza como llave.",
+          "GR": "Con GR dice gruvia. ¡Suena a grúa que se ha mojado! Escucha otra vez: llu… via… ¡lluvia! Empieza como llave."
         }
       },
       {
@@ -41,8 +41,8 @@
           "NA"
         ],
         "dicas": {
-          "RA": "Con RA dice raíz. ¡La raíz se queda escondida bajo la tierra! Escucha otra vez: ma... íz... ¡maíz! Empieza como mano.",
-          "NA": "Con NA dice naíz. ¡Parece una nariz con catarro! Escucha otra vez: ma... íz... ¡maíz! Empieza como mano."
+          "RA": "Con RA dice raíz. ¡La raíz se queda escondida bajo la tierra! Escucha otra vez: ma… íz… ¡maíz! Empieza como mano.",
+          "NA": "Con NA dice naíz. ¡Parece una nariz con catarro! Escucha otra vez: ma… íz… ¡maíz! Empieza como mano."
         }
       },
       {
@@ -58,8 +58,8 @@
           "LL"
         ],
         "dicas": {
-          "RR": "Con RR dice garrina. ¡Esa seguro que tiene unas garras enormes! Escucha otra vez: ga... lli... na... ¡gallina! Suena como en pollito.",
-          "TR": "Con TR dice gatrina. ¡Mitad gato, mitad gallina! Escucha otra vez: ga... lli... na... ¡gallina! Suena como en pollito."
+          "RR": "Con RR dice garrina. ¡Esa seguro que tiene unas garras enormes! Escucha otra vez: ga… lli… na… ¡gallina! Suena como en pollito.",
+          "TR": "Con TR dice gatrina. ¡Mitad gato, mitad gallina! Escucha otra vez: ga… lli… na… ¡gallina! Suena como en pollito."
         }
       }
     ]

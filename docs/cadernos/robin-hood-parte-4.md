@@ -293,6 +293,17 @@ Caps. 45, 52, 53–54 e 59 ficam livres para escuta das canções. Progressão c
 
 ## 4. Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-4.es.js`](../../robin-hood/traducoes/parte-4.es.js), montado de [`docs/traducao/robin-hood-es/parte-4/es/`](../traducao/robin-hood-es/parte-4/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 4 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-4/mural/`.
+- Cap. 46: rima nova VENTANA/MAÑANA. As canções tocam a gravação em português, com a letra em espanhol na tela ([`CANCOES.md`](../traducao/robin-hood-es/CANCOES.md)) e o aviso "(en portugués)" no botão.
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 43: "abriram o portão e ainda deram tchau" pede "tinham aberto… tinham dado";
+  - cap. 47: "aos pouquinhos, só com um pouquinho a mais" repete a palavra;
+  - cap. 49: Dona Rosa "puxando uma mula mansa e uma carroça" (quem puxa a carroça é a mula);
+  - cap. 51: "O mesmo ouro voltava ao Barão, ficando sem as terras" (parece que o ouro ficou sem as terras);
+  - cap. 58 × P5 cap. 60: Mariana some entre as árvores ao amanhecer, e na Parte 5 passa o dia dentro do riacho.
+
 ### Inglês (en-GB) — 2026-12-22, publicado (texto); canções inglesas pendentes
 
 - **Arquivo:** [`robin-hood/traducoes/parte-4.en.js`](../../robin-hood/traducoes/parte-4.en.js) (18 páginas, 118 textos), montado de [`docs/traducao/robin-hood-en/parte-4/en/`](../traducao/robin-hood-en/parte-4/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 4 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

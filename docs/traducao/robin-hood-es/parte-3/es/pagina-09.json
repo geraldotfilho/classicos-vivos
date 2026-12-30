@@ -2,7 +2,7 @@
   "hash": "eed2a44b38",
   "capitulo": "🏆 Capítulo 35 • El gigante en la Feria de Juegos",
   "titulo": "Equilibrio con bastones en la plaza",
-  "texto": "En la plaza de Nottingham, vestida de fiesta, redobló el tambor: ¡tum, tum, tum! Hombres y mujeres subían a un escenario de madera para el juego de {{EQUILIBRIO|E • QUI • LI • BRIO|⚖️}} con {{BASTÓN|BAS • TÓN|🦯}}. La primera en brillar fue una herrera fuerte y muy hábil: ¡vencía a un rival tras otro, entre muchos aplausos!\n\nPara la final subió el gigante de la túnica roja, la peluca de rizos naranjas y el sombrerito minúsculo. Sacó pecho: —¡Podéis llamarme Reinaldo Hojaverde! El sheriff, en la tarima, era tan despistado que ni se fijó en el nombre: ¡solo tenía ojos para aquella fuerza!\n\n¡Toc, tac, toc! Los bastones se cruzaban en un juego limpio. Juan estuvo a punto de resbalar, pero pisó firme en la tabla, dio un rápido {{GIRO|GI • RO|🌀}} de artista, atrapó el sombrerito en el aire con una sola mano ¡y saltó, ligero, al otro lado! La herrera bajó a la hierba, riendo: —¡Qué giro tan bonito! ¡Has ganado con todas las de la ley!\n\n¡La plaza se echó a reír y estalló en aplausos! El sheriff bajó, encantado de la vida: —¡Contratado ahora mismo, Reinaldo Hojaverde! ¡Contigo aquí, Robin Hood no se acercará nunca al castillo! Juan escondió una sonrisita detrás del bigote postizo y cruzó el portón.",
+  "texto": "En la plaza de Nottingham, vestida de fiesta, redobló el tambor: ¡tum, tum, tum! Hombres y mujeres subían a un escenario de madera para el juego de {{EQUILIBRIO|E • QUI • LI • BRIO|⚖️}} con {{BASTÓN|BAS • TÓN|🦯}}. La primera en brillar fue una herrera fuerte y muy hábil: ¡vencía a un rival tras otro, entre muchos aplausos!\n\nPara la final subió el gigante de la túnica roja, la peluca de rizos naranjas y el sombrerito minúsculo. Sacó pecho: —¡Podéis llamarme Reinaldo Hojaverde! El sheriff, en la tarima, era tan despistado que ni se fijó en el nombre: ¡solo tenía ojos para aquella fuerza!\n\n¡Toc, tac, toc! Los bastones se cruzaban en un juego limpio. Juan estuvo a punto de resbalar, pero pisó firme en las tablas, dio un rápido {{GIRO|GI • RO|🌀}} de artista, atrapó el sombrerito en el aire con una sola mano ¡y saltó, ligero, al otro lado del escenario! La herrera bajó a la hierba, riendo: —¡Qué giro tan bonito! ¡Has ganado con todas las de la ley!\n\n¡La plaza se echó a reír y estalló en aplausos! El sheriff bajó, encantado de la vida: —¡Estás contratado, Reinaldo Hojaverde! ¡Contigo aquí, Robin Hood no se acercará nunca al castillo! Juan escondió una sonrisita detrás del bigote postizo y cruzó el portón.",
   "cartoes": {
     "tipo": "ordem",
     "ordem": [
@@ -32,7 +32,7 @@
         "id": "gira",
         "palavra": "GIRA",
         "emoji": "🪵",
-        "dica": "¡Calma! Antes del giro, Juan tuvo que pisar firme en la tabla."
+        "dica": "¡Calma! Antes del giro, Juan tuvo que pisar firme en las tablas."
       }
     ]
   },
@@ -44,7 +44,7 @@
     "EQUILÍBRIO": "EQUILIBRIO",
     "BASTÃO": "BASTÓN",
     "GIRO": "GIRO",
-    "🪵 Pés Bem Firmes na Tábua de Madeira!": "🪵 ¡Los pies bien firmes en la tabla de madera!",
+    "🪵 Pés Bem Firmes na Tábua de Madeira!": "🪵 ¡Los pies bien firmes en las tablas de madera!",
     "🌀 Giro de Artista Pegando o Chapeuzinho no Ar!": "🌀 ¡Un giro de artista, y el sombrerito atrapado al vuelo!",
     "🏆 Salto Leve, Palmas na Praça e Vitória!": "🏆 ¡Un salto ligero, aplausos en la plaza y victoria!",
     "bastões": "bastones",

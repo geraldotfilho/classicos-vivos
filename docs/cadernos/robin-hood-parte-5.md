@@ -150,6 +150,15 @@ Regras gerais: a multidão é plural em etnia (negros, pardos, indígenas, branc
 
 ## 5. Traduções
 
+### Espanhol (es-ES) — 2026-12-30, publicado, só texto
+
+- **Arquivo:** [`robin-hood/traducoes/parte-5.es.js`](../../robin-hood/traducoes/parte-5.es.js), montado de [`docs/traducao/robin-hood-es/parte-5/es/`](../traducao/robin-hood-es/parte-5/es/) por `node tools/traducao-capitulos.mjs montar robin-hood 5 es`. Equipe: [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md); nomes e termos: [glossário](../traducao/GLOSSARIO-ROBIN-HOOD-ES.md); decisões: `parte-5/mural/`.
+- Cap. 62: CAFÉ/CANELA, PLÁTANO/PLATO, PASTEL/PANZA. Mapa, placas e botões passam pelo dicionário (`trCena`, `data-tr`). Canções como na Parte 4.
+- **O que a tradução achou no português** (`BACKLOG.md` M-25; nada foi mudado no original):
+  - cap. 61: a descrição da cena diz "perto do fogão", mas a cena é no terreiro;
+  - **cap. 65: a dica do COFRE forma "cafre", que é palavra ofensiva: convém trocar logo a opção**; a outra dica chama "gofre" de palavra inventada, e ela existe;
+  - o manto roxo do Xerife (P1 a P4) vira capa roxa (P5 e P6).
+
 ### Inglês (en-GB) — 2026-12-22, publicado (texto); canções inglesas pendentes
 
 - **Arquivo:** [`robin-hood/traducoes/parte-5.en.js`](../../robin-hood/traducoes/parte-5.en.js) (13 páginas, 97 textos), montado de [`docs/traducao/robin-hood-en/parte-5/en/`](../traducao/robin-hood-en/parte-5/en/) por `node tools/traducao-capitulos.mjs montar robin-hood 5 en`. Não edite o `.js`: edite as páginas e monte de novo. `npm run conferir:traducoes`: 0 erro, 0 aviso.

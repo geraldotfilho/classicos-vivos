@@ -34,11 +34,11 @@
         "opcoes": [
           {
             "texto": "BUQUE",
-            "dica": "¿Buque? ¡Un buque es un barco enorme, y aquí no hay mar! Mira la segunda letra: bos… que lleva una o."
+            "dica": "¿Buque? ¡Un buque es un barco enorme, y aquí no hay mar! Mira la segunda letra: la palabra bosque lleva una o."
           },
           {
             "texto": "BLOQUE",
-            "dica": "¿Bloque? ¡Contra un bloque de piedra solo te das un coscorrón! Mira el principio: bos… que no lleva ele."
+            "dica": "¿Bloque? ¡Contra un bloque de piedra solo te das un coscorrón! Mira el principio: la palabra bosque no lleva ele."
           },
           {
             "texto": "BOSQUE",
