@@ -1,0 +1,60 @@
+{
+  "indice": 13,
+  "hash": "47ff0812eb",
+  "capitulo": "👣 Capítulo 55 • Gisberto, o Rastreador",
+  "titulo": "O Olhar de Pistas Usado Para o Lado Errado",
+  "texto": "O Xerife andava de um lado para o outro, bufando. Seus guardas de armadura pesada faziam tanto barulho marchando, clanc, clanc, que nunca achavam o Bando Verde nem o cantor! Para achar gente esperta na mata, ele precisava de alguém muito mais silencioso.\n\nEntão contratou Gisberto, o {{RASTREADOR|RAS • TRE • A • DOR|🔎}} mais famoso da região, alguém que sabe seguir pistas deixadas pelo caminho. Gisberto entrou no salão sem fazer um som sequer, de capa escura, olhos afiados e botas macias que não estalavam nas pedras.\n\nGisberto lia a floresta como se fosse um livro aberto! Enxergava uma {{PEGADA|PE • GA • DA|👣}} na lama, um {{GALHO|GA • LHO|🌿}} quebrado no arbusto e até cinzas ainda mornas de uma fogueira. Era o mesmo olhar atento que Mariana e Grilo usavam para investigar pistas, só que agora a serviço do lado errado!\n\nO Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: — Ache o cantor primeiro! Quando os guardas cercarem o rapaz, o Bando Verde com certeza vai aparecer para tentar ajudar, e assim você descobre o esconderijo! Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão.",
+  "frases": [
+    [
+      "s1: O Xerife andava de um lado para o outro, bufando.",
+      "s2: Seus guardas de armadura pesada faziam tanto barulho marchando, clanc, clanc, que nunca achavam o Bando Verde nem o cantor!",
+      "s3: Para achar gente esperta na mata, ele precisava de alguém muito mais silencioso."
+    ],
+    [
+      "s4: Então contratou Gisberto, o RASTREADOR mais famoso da região, alguém que sabe seguir pistas deixadas pelo caminho.",
+      "s5: Gisberto entrou no salão sem fazer um som sequer, de capa escura, olhos afiados e botas macias que não estalavam nas pedras."
+    ],
+    [
+      "s6: Gisberto lia a floresta como se fosse um livro aberto!",
+      "s7: Enxergava uma PEGADA na lama, um GALHO quebrado no arbusto e até cinzas ainda mornas de uma fogueira.",
+      "s8: Era o mesmo olhar atento que Mariana e Grilo usavam para investigar pistas, só que agora a serviço do lado errado!"
+    ],
+    [
+      "s9: O Xerife entregou a Gisberto o cartaz de Cauã e um punhado de moedas: — Ache o cantor primeiro!",
+      "s10: Quando os guardas cercarem o rapaz, o Bando Verde com certeza vai aparecer para tentar ajudar, e assim você descobre o esconderijo!",
+      "s11: Gisberto dobrou o papel com um sorriso frio e sumiu pela porta, sem fazer ruído, rumo às feiras de Nortigão."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No salão de pedra do castelo, o Xerife entrega o cartaz enrolado e moedas para Gisberto, um rastreador silencioso de capa cinza-escura com capuz e botas macias",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👣 Gisberto Recebe o Cartaz de Cauã",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "RASTREADOR",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PEGADA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GALHO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

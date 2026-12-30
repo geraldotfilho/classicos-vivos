@@ -1,0 +1,103 @@
+{
+  "indice": 12,
+  "hash": "2fd7e43cac",
+  "capitulo": "🌅 Capítulo 71 • Esperançar: o Portão",
+  "titulo": "Quando o sol chega à colina",
+  "texto": "No fim da madrugada, Mariana e Dona Rosa pararam diante do mesmo {{PORTÃO|POR • TÃO|🚪}} de ferro, grande e frio. Os mesmos dois guardas cruzaram as lanças: clanc! Um deles era Davi, aquele que tinha dito: \"O rei não recebe gente da vila!\" Mas desta vez ninguém estava sozinho.\n\nAtrás delas, a {{MULTIDÃO|MUL • TI • DÃO|👥}} enchia a colina: feirantes, lavradores, testemunhas, avós e crianças sonolentas, de lanternas na mão. Nos muros, os guardas reconheciam mães, irmãos e vizinhos. Davi viu Dona Nina, de pano verde no braço, e ela piscou para ele. As lanças foram ficando de pé, uma a uma.\n\nEntão alguém começou a cantarolar o refrão, de boca fechada. Depois outro, e mais outro, até o som subir pelos muros feito trepadeira. Da janela alta, a Rainha escutava, de olhos brilhando. Lá dentro, o rei acordou com o canto, e o bolinho de mel caiu da mão dele: pof!\n\nLá no fundo, o céu começou a clarear. Ninguém empurrou nem gritou: o povo ficou firme, de mãos dadas, esperando o {{SOL|SOL|☀️}}. O portão continuava fechado... por enquanto. Então o juiz ergueu o tambor: tum, tum, tum, tum! E a colina inteira começou a cantar.",
+  "frases": [
+    [
+      "s1: No fim da madrugada, Mariana e Dona Rosa pararam diante do mesmo PORTÃO de ferro, grande e frio.",
+      "s2: Os mesmos dois guardas cruzaram as lanças: clanc!",
+      "s3: Um deles era Davi, aquele que tinha dito: \"O rei não recebe gente da vila!\"",
+      "s4: Mas desta vez ninguém estava sozinho."
+    ],
+    [
+      "s5: Atrás delas, a MULTIDÃO enchia a colina: feirantes, lavradores, testemunhas, avós e crianças sonolentas, de lanternas na mão.",
+      "s6: Nos muros, os guardas reconheciam mães, irmãos e vizinhos.",
+      "s7: Davi viu Dona Nina, de pano verde no braço, e ela piscou para ele.",
+      "s8: As lanças foram ficando de pé, uma a uma."
+    ],
+    [
+      "s9: Então alguém começou a cantarolar o refrão, de boca fechada.",
+      "s10: Depois outro, e mais outro, até o som subir pelos muros feito trepadeira.",
+      "s11: Da janela alta, a Rainha escutava, de olhos brilhando.",
+      "s12: Lá dentro, o rei acordou com o canto, e o bolinho de mel caiu da mão dele: pof!"
+    ],
+    [
+      "s13: Lá no fundo, o céu começou a clarear.",
+      "s14: Ninguém empurrou nem gritou: o povo ficou firme, de mãos dadas, esperando o SOL.",
+      "s15: O portão continuava fechado... por enquanto.",
+      "s16: Então o juiz ergueu o tambor: tum, tum, tum, tum!",
+      "s17: E a colina inteira começou a cantar."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Ao amanhecer, Mariana diante do portão do palácio com a multidão plural enchendo a colina atrás dela, lanternas e panos verdes, enquanto a Rainha olha da janela",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌅 O Povo Diante do Portão",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PORTÃO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MULTIDÃO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SOL",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "Café com sal, capa com cheiro de cavalo e cartaz de cabeça para baixo! E o povo, bem sério, só cantarolava o refrão!",
+      "onde": [
+        "página 12 (achada no código): fala de comemoração ao completar a atividade"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoAcoes": [
+      {
+        "em": {
+          "frase": "p12-s2",
+          "palavra": "clanc"
+        },
+        "acao": "p12Marco",
+        "marco": "clanc",
+        "tocavel": "clanc"
+      },
+      {
+        "em": {
+          "frase": "p12-s12",
+          "palavra": "pof"
+        },
+        "acao": "p12Marco",
+        "marco": "pof",
+        "tocavel": "pof"
+      },
+      {
+        "em": {
+          "frase": "p12-s16",
+          "palavra": "tum"
+        },
+        "acao": "p12Marco",
+        "marco": "tambor",
+        "tocavel": "tum, tum, tum, tum"
+      }
+    ]
+  }
+}

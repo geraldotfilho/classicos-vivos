@@ -1,0 +1,69 @@
+{
+  "indice": 5,
+  "hash": "f5b33ebc75",
+  "capitulo": "🪵 Capítulo 5 • A Ponte do Riacho Fundo",
+  "titulo": "Pressa de um Lado, Teimosia do Outro",
+  "texto": "Vestidos de verde, Robin e Grilo seguiram sozinhos pela trilha. Mariana ficou mais atrás, vigiando o caminho. Logo ouviram um barulhinho fresco: era o {{RIACHO|RI • A • CHO|💧}} Fundo, pulando entre as pedras. Do outro lado ficava a mata fechada do Grande Carvalho.\n\nSobre a água havia uma só {{PONTE|PON • TE|🪵}}: um tronco caído, estreito e escorregadio. Robin catou no chão um galho reto para se apoiar. Mas, quando pisou numa ponta, um homem imenso pisou na outra! Era tão alto que quase batia a cabeça nos galhos. Vestia couro marrom e segurava um longo {{BASTÃO|BAS • TÃO|🦯}} de madeira.\n\nGrilo arregalou os olhos e se escondeu atrás de uma samambaia. Passo a passo, os dois chegaram ao meio do tronco. O nariz de Robin ficou na altura do peito do grandalhão! — Abra caminho, rapazinho de verde! — trovejou o gigante, com olhos risonhos. — Eu pisei aqui primeiro!\n\nRobin olhou para a água fria lá embaixo. Depois olhou para o grandalhão, que não saía da frente e ainda sorria. Robin achou graça. — Eu tenho pressa, e você tem teimosia! — disse, rindo. — Vamos fazer um jogo rápido de equilíbrio, com o galho e o bastão. Quem cair na água dá passagem ao outro!",
+  "frases": [
+    [
+      "s1: Vestidos de verde, Robin e Grilo seguiram sozinhos pela trilha.",
+      "s2: Mariana ficou mais atrás, vigiando o caminho.",
+      "s3: Logo ouviram um barulhinho fresco: era o RIACHO Fundo, pulando entre as pedras.",
+      "s4: Do outro lado ficava a mata fechada do Grande Carvalho."
+    ],
+    [
+      "s5: Sobre a água havia uma só PONTE: um tronco caído, estreito e escorregadio.",
+      "s6: Robin catou no chão um galho reto para se apoiar.",
+      "s7: Mas, quando pisou numa ponta, um homem imenso pisou na outra!",
+      "s8: Era tão alto que quase batia a cabeça nos galhos.",
+      "s9: Vestia couro marrom e segurava um longo BASTÃO de madeira."
+    ],
+    [
+      "s10: Grilo arregalou os olhos e se escondeu atrás de uma samambaia.",
+      "s11: Passo a passo, os dois chegaram ao meio do tronco.",
+      "s12: O nariz de Robin ficou na altura do peito do grandalhão!",
+      "s13: — Abra caminho, rapazinho de verde! — trovejou o gigante, com olhos risonhos.",
+      "s14: — Eu pisei aqui primeiro!"
+    ],
+    [
+      "s15: Robin olhou para a água fria lá embaixo.",
+      "s16: Depois olhou para o grandalhão, que não saía da frente e ainda sorria.",
+      "s17: Robin achou graça.",
+      "s18: — Eu tenho pressa, e você tem teimosia! — disse, rindo.",
+      "s19: — Vamos fazer um jogo rápido de equilíbrio, com o galho e o bastão.",
+      "s20: Quem cair na água dá passagem ao outro!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Sobre uma ponte estreita de tronco em cima do Riacho Fundo, Robin Hood (de roupa verde) e um gigante de couro marrom e bastão comprido ficam frente a frente, enquanto Grilo (de verde) espia atrás da samambaia",
+      "onde": [
+        "página 5: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🪵 Frente a Frente na Ponte do Riacho Fundo",
+      "onde": [
+        "página 5: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "RIACHO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PONTE",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BASTÃO",
+      "onde": [
+        "página 5: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

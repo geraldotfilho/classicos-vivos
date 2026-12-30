@@ -1,0 +1,57 @@
+{
+  "indice": 0,
+  "hash": "3afac3adf7",
+  "capa": true,
+  "titulo": "Parte 3: O Açougueiro e a Cozinha do Castelo",
+  "texto": "Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro. Para se safar, inventa uma mentira no palácio e cria um novo imposto na {{FEIRA|FEI • RA|🧺}}! Os preços sobem lá nas alturas, e as famílias voltam para casa de cesta quase vazia.\n\nÉ hora de duas ideias bem malucas! Primeiro, Robin Hood veste um avental branco para deixar o Xerife zonzo no meio da praça. Depois, João Pequeno entra disfarçado num jogo de equilíbrio e vai parar pertinho da {{COZINHA|CO • ZI • NHA|🍳}} do castelo!\n\nEntre muitas risadas, farinha voando pelo ar e uma nova companheira cheia de coragem, o Bando Verde descobre um segredo gigante. E percebe que cada {{PROVA|PRO • VA|🔎}} vai fazer diferença para mostrar a verdade ao rei!",
+  "frases": [
+    [
+      "s1: Nesta parte, o Xerife de Nortigão fica morrendo de medo depois do campeonato da Flecha de Ouro.",
+      "s2: Para se safar, inventa uma mentira no palácio e cria um novo imposto na FEIRA!",
+      "s3: Os preços sobem lá nas alturas, e as famílias voltam para casa de cesta quase vazia."
+    ],
+    [
+      "s4: É hora de duas ideias bem malucas!",
+      "s5: Primeiro, Robin Hood veste um avental branco para deixar o Xerife zonzo no meio da praça.",
+      "s6: Depois, João Pequeno entra disfarçado num jogo de equilíbrio e vai parar pertinho da COZINHA do castelo!"
+    ],
+    [
+      "s7: Entre muitas risadas, farinha voando pelo ar e uma nova companheira cheia de coragem, o Bando Verde descobre um segredo gigante.",
+      "s8: E percebe que cada PROVA vai fazer diferença para mostrar a verdade ao rei!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na feira colorida de Nortigão diante do castelo, Robin Hood de avental branco, João Pequeno de peruca laranja e chapeuzinho minúsculo e Mestra Marta de colher de pau sorriem com cestas e provas",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧺 O Açougueiro e a Cozinha do Castelo",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FEIRA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "COZINHA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PROVA",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

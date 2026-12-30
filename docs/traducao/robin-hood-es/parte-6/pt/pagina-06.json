@@ -1,0 +1,204 @@
+{
+  "indice": 6,
+  "hash": "a7d3bf235a",
+  "capitulo": "⚖️ Capítulo 77 • As Provas na Mesa",
+  "titulo": "Quando os Papéis Falam Mais Alto",
+  "texto": "O grande salão abriu as portas para o povo entrar. O rei pôs de volta a coroa, mas deixou o pano verde no braço. E pediu à Rainha Leonor que conduzisse o {{JULGAMENTO|JUL • GA • MEN • TO|⚖️}}. A Rainha bateu de leve com a mão na {{MESA|ME • SA|🪵}} e avisou: — Canção bonita não é prova. O que vocês têm para mostrar aqui?\n\nLady Mariana deu um passo à frente e abriu a bolsinha de couro. Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira. Bem no pé da folha, o selo roxo cheio de tinta e a assinatura do Xerife provavam que os documentos eram reais!\n\nDepois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou! A própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira. Logo atrás vieram as {{TESTEMUNHAS|TES • TE • MU • NHAS|🗣️}}: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo.\n\nDiante do salão lotado, a mentira do Xerife se desmanchou feito pão molhado. A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer. Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!",
+  "frases": [
+    [
+      "s1: O grande salão abriu as portas para o povo entrar.",
+      "s2: O rei pôs de volta a coroa, mas deixou o pano verde no braço.",
+      "s3: E pediu à Rainha Leonor que conduzisse o JULGAMENTO.",
+      "s4: A Rainha bateu de leve com a mão na MESA e avisou: — Canção bonita não é prova.",
+      "s5: O que vocês têm para mostrar aqui?"
+    ],
+    [
+      "s6: Lady Mariana deu um passo à frente e abriu a bolsinha de couro.",
+      "s7: Tirou primeiro o rascunho do cartaz do torneio e a carta mandando erguer a barreira.",
+      "s8: Bem no pé da folha, o selo roxo cheio de tinta e a assinatura do Xerife provavam que os documentos eram reais!"
+    ],
+    [
+      "s9: Depois, Mariana estendeu o terceiro papel: o recibo que Mestra Helena assinou!",
+      "s10: A própria ourives abriu o cofre e pousou a Flecha de Ouro reluzindo sobre a madeira.",
+      "s11: Logo atrás vieram as TESTEMUNHAS: o juiz do torneio, os dois guardas da fita e o mordomo do Xerife, confirmando tudo."
+    ],
+    [
+      "s12: Diante do salão lotado, a mentira do Xerife se desmanchou feito pão molhado.",
+      "s13: A Rainha Leonor se virou para chamar o acusado e ouvir o que ele tinha a dizer.",
+      "s14: Mas todos arregalaram os olhos ao mesmo tempo: a cadeira do Xerife estava vazia!"
+    ]
+  ],
+  "comandoAtividade": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+  "atividadeCompleta": {
+    "tipo": "silabas",
+    "rotulo": "📜 Provas na mesa do julgamento:",
+    "itens": [
+      {
+        "id": "carimbo",
+        "emoji": "🔏",
+        "palavra": "CARIMBO",
+        "silabas": [
+          "CA",
+          "RIM",
+          "BO"
+        ],
+        "opcoes": [
+          "RIM",
+          "PO",
+          "CA",
+          "BO"
+        ],
+        "pista": "A primeira prova é a carta da barreira com o carimbo roxo de tinta! Monte a palavra: ca... rim... bo... carimbo!",
+        "fala": "Ca... rim... bo... carimbo! O selo roxo e a assinatura provando que a carta da barreira era real!",
+        "distratoras": [
+          {
+            "texto": "PO",
+            "dica": "Com PO fica carimpo! Carimpo não existe! Escute o finalzinho de carimbo: ca... rim... bo! Termina com o som de bola."
+          }
+        ],
+        "dicaOrdem": "Esse pedacinho vem depois! Escute o começo de carimbo: cá!"
+      },
+      {
+        "id": "rascunho",
+        "emoji": "📜",
+        "palavra": "RASCUNHO",
+        "silabas": [
+          "RAS",
+          "CU",
+          "NHO"
+        ],
+        "opcoes": [
+          "NHO",
+          "RAS",
+          "GU",
+          "CU"
+        ],
+        "pista": "Agora a segunda prova da bolsinha de Mariana: o rascunho do cartaz! Monte a palavra: ras... cu... nho... rascunho!",
+        "fala": "Ras... cu... nho... rascunho! O rascunho do cartaz do torneio, com a letra do Xerife!",
+        "distratoras": [
+          {
+            "texto": "GU",
+            "dica": "Com GU fica rasgunho! Rasgunho é palavra de mentirinha! Escute o meio de rascunho: ras... cu... nho! Tem o som de casa."
+          }
+        ],
+        "dicaOrdem": "Esse pedacinho vem depois! Comece pelo primeiro som de rascunho: ras!"
+      },
+      {
+        "id": "recibo",
+        "emoji": "🧾",
+        "palavra": "RECIBO",
+        "silabas": [
+          "RE",
+          "CI",
+          "BO"
+        ],
+        "opcoes": [
+          "CI",
+          "LE",
+          "RE",
+          "BO"
+        ],
+        "pista": "E a última prova, que Mestra Helena trouxe junto com a Flecha de Ouro: o recibo assinado! Monte a palavra: re... ci... bo... recibo!",
+        "fala": "Re... ci... bo... recibo! Assinado por Mestra Helena, junto com a Flecha de Ouro! E cadê o Xerife?!",
+        "distratoras": [
+          {
+            "texto": "LE",
+            "dica": "Com LE fica lecibo! Lecibo não existe! Escute: re... ci... bo, começa com o som forte de rato!"
+          }
+        ],
+        "dicaOrdem": "Esse pedacinho vem depois! Escute o começo de recibo: re!"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.",
+      "onde": [
+        "página 6: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "No grande salão aberto do palácio, a Rainha Leonor preside o julgamento à mesa diante da multidão plural enquanto Lady Mariana abre a bolsinha de couro e o Xerife tenta parecer calmo em sua cadeira",
+      "onde": [
+        "página 6: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "⚖️ A Rainha Leonor Conduz o Julgamento",
+      "onde": [
+        "página 6: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📜 Provas na mesa do julgamento:",
+      "onde": [
+        "página 6: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "JULGAMENTO",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "MESA",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TESTEMUNHAS",
+      "onde": [
+        "página 6: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "paragrafo": 2,
+        "palavra": "selo roxo"
+      },
+      {
+        "paragrafo": 3,
+        "palavra": "testemunhas"
+      },
+      {
+        "paragrafo": 4,
+        "palavra": "estava vazia"
+      }
+    ],
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "selo roxo"
+        },
+        "acao": "rh6P6",
+        "etapa": 1,
+        "som": "p6-carimbo-papel",
+        "tocavel": "selo roxo"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "testemunhas"
+        },
+        "acao": "rh6P6",
+        "etapa": 2,
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "estava vazia"
+        },
+        "acao": "rh6P6",
+        "etapa": 3,
+        "som": "p6-cadeira-fuga",
+        "tocavel": "estava vazia"
+      }
+    ]
+  }
+}

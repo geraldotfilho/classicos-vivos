@@ -1,0 +1,259 @@
+{
+  "indice": 8,
+  "hash": "060efc4505",
+  "capitulo": "🪵 Capítulo 34 • O Cartaz dos Jogos de Força",
+  "titulo": "Um Gigante com Nome Novo",
+  "texto": "Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife! Vermelho de raiva, ele trancou os portões do {{CASTELO|CAS • TE • LO|🏰}} de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!\n\nNo dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz. Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei. João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!\n\nMas como esconder um gigante tão alto? Clara Escarlate sorriu e abriu sua bolsa de tintureira: vestiu João com uma túnica vermelha, sem nada de verde, uma {{PERUCA|PE • RU • CA|🧡}} gigante de cachinhos laranja-cenoura, um bigode postiço enorme de pontas enroladas e um chapeuzinho minúsculo equilibrado bem no alto!\n\nQuando João deu uma voltinha, Grilo rolou na grama de tanto rir! Só faltava um {{APELIDO|A • PE • LI • DO|😄}} novo. — Que tal Reinaldo da Folha? — sugeriu Grilo. João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!",
+  "frases": [
+    [
+      "s1: Depois da peça do açougueiro, a cidade inteira ria baixinho do Xerife!",
+      "s2: Vermelho de raiva, ele trancou os portões do CASTELO de Nortigão e espalhou cartazes de uma Feira de Jogos de Força e Equilíbrio: quem vencesse ganhava emprego de guarda lá dentro!"
+    ],
+    [
+      "s3: No dia seguinte, debaixo do Grande Carvalho, os amigos liam o cartaz.",
+      "s4: Lady Mariana comentou que o Xerife andava nervoso demais com a Flecha do Rei.",
+      "s5: João Pequeno deu um pulo, animado: — Eu entro disfarçado nos jogos, venço e trabalho lá dentro para descobrir o que ele esconde!"
+    ],
+    [
+      "s6: Mas como esconder um gigante tão alto?",
+      "s7: Clara Escarlate sorriu e abriu sua bolsa de tintureira: vestiu João com uma túnica vermelha, sem nada de verde, uma PERUCA gigante de cachinhos laranja-cenoura, um bigode postiço enorme de pontas enroladas e um chapeuzinho minúsculo equilibrado bem no alto!"
+    ],
+    [
+      "s8: Quando João deu uma voltinha, Grilo rolou na grama de tanto rir!",
+      "s9: Só faltava um APELIDO novo.",
+      "s10: — Que tal Reinaldo da Folha? — sugeriu Grilo.",
+      "s11: João caiu na gargalhada: o Xerife era tão distraído que nem ia reparar no nome!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "tunica",
+      "peruca",
+      "bigode",
+      "chapeu"
+    ],
+    "itens": [
+      {
+        "id": "tunica",
+        "palavra": "TÚNICA",
+        "silabas": "TÚ • NI • CA",
+        "falta": "N",
+        "posicao": 2,
+        "emoji": "👕",
+        "opcoes": [
+          "N",
+          "M",
+          "L"
+        ],
+        "dicas": {
+          "M": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+          "L": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!"
+        }
+      },
+      {
+        "id": "peruca",
+        "palavra": "PERUCA",
+        "silabas": "PE • RU • CA",
+        "falta": "R",
+        "posicao": 2,
+        "emoji": "👨‍🦰",
+        "opcoes": [
+          "R",
+          "L",
+          "D"
+        ],
+        "dicas": {
+          "L": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+          "D": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!"
+        }
+      },
+      {
+        "id": "bigode",
+        "palavra": "BIGODE",
+        "silabas": "BI • GO • DE",
+        "falta": "G",
+        "posicao": 2,
+        "emoji": "🥸",
+        "opcoes": [
+          "G",
+          "C",
+          "D"
+        ],
+        "dicas": {
+          "C": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+          "D": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!"
+        }
+      },
+      {
+        "id": "chapeu",
+        "palavra": "CHAPÉU",
+        "silabas": "CHA • PÉU",
+        "falta": "P",
+        "posicao": 3,
+        "emoji": "🎩",
+        "opcoes": [
+          "P",
+          "B",
+          "T"
+        ],
+        "dicas": {
+          "B": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+          "T": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!"
+        }
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "completar",
+    "rotulo": "🎭 Complete a palavra e vista o disfarce:",
+    "ordem": [
+      "tunica",
+      "peruca",
+      "bigode",
+      "chapeu"
+    ],
+    "itens": [
+      {
+        "id": "tunica",
+        "palavra": "TÚNICA",
+        "silabas": "TÚ • NI • CA",
+        "falta": "N",
+        "posicao": 2,
+        "emoji": "👕",
+        "opcoes": [
+          "N",
+          "M",
+          "L"
+        ],
+        "dicas": {
+          "M": "Com M, fica túmica! Parece até um espirro: atchim, túmica! Escute de novo: tú... ni... ca... túnica!",
+          "L": "Com L, fica túlica! Túlica é palavra de mentirinha! Escute de novo: tú... ni... ca... túnica!"
+        }
+      },
+      {
+        "id": "peruca",
+        "palavra": "PERUCA",
+        "silabas": "PE • RU • CA",
+        "falta": "R",
+        "posicao": 2,
+        "emoji": "👨‍🦰",
+        "opcoes": [
+          "R",
+          "L",
+          "D"
+        ],
+        "dicas": {
+          "L": "Com L, fica peluca! Parece nome de bicho de pelúcia! Escute de novo: pe... ru... ca... peruca!",
+          "D": "Com D, fica peduca! Peduca não existe nem no país das bobeiras! Escute de novo: pe... ru... ca... peruca!"
+        }
+      },
+      {
+        "id": "bigode",
+        "palavra": "BIGODE",
+        "silabas": "BI • GO • DE",
+        "falta": "G",
+        "posicao": 2,
+        "emoji": "🥸",
+        "opcoes": [
+          "G",
+          "C",
+          "D"
+        ],
+        "dicas": {
+          "C": "Com C, fica bicode! Bico é de passarinho, e o João não tem bico! Escute de novo: bi... go... de... bigode!",
+          "D": "Com D, fica bidode! Bidode, bidode... Virou trava-língua! Escute de novo: bi... go... de... bigode!"
+        }
+      },
+      {
+        "id": "chapeu",
+        "palavra": "CHAPÉU",
+        "silabas": "CHA • PÉU",
+        "falta": "P",
+        "posicao": 3,
+        "emoji": "🎩",
+        "opcoes": [
+          "P",
+          "B",
+          "T"
+        ],
+        "dicas": {
+          "B": "Com B, fica chabéu! Parece latido de cachorrinho: chabéu, chabéu! Escute de novo: cha... péu... chapéu!",
+          "T": "Com T, fica chatéu! Que palavra mais chatinha! Escute de novo: cha... péu... chapéu!"
+        }
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.",
+      "onde": [
+        "página 8: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Debaixo do Grande Carvalho, Clara Escarlate chega com uma túnica vermelha nas mãos para João Pequeno, um gigante bem mais alto que todos, ainda todo vestido de verde, enquanto os amigos olham o cartaz dos jogos",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🪵 Clara Chega com a Túnica Vermelha para o Gigante",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎭 Complete a palavra e vista o disfarce:",
+      "onde": [
+        "página 8: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "CASTELO",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PERUCA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "APELIDO",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "👕 A Túnica Vermelha Vestida!",
+      "onde": [
+        "página 8 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🧡 Uma Peruca de Cachinhos Laranja!",
+      "onde": [
+        "página 8 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🥸 Um Bigodão de Pontas Enroladas!",
+      "onde": [
+        "página 8 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🎩 E o Chapeuzinho Minúsculo lá no Alto!",
+      "onde": [
+        "página 8 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false
+  }
+}

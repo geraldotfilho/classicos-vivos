@@ -1,0 +1,62 @@
+{
+  "indice": 3,
+  "hash": "c410b23be8",
+  "capitulo": "🐴 Capítulo 29 • O Açougueiro da Estrada",
+  "titulo": "Um Fã de Carroça Cheia",
+  "texto": "Na manhã seguinte, de camisa simples e chapéu comum, sem nada de verde, Robin caminhava pela estrada de Nortigão. Logo ouviu os cascos na terra: poc, poc, poc! Vinha uma {{CARROÇA|CAR • RO • ÇA|🛒}} puxada por uma égua mansa. Quem guiava era Mestre Bento, um açougueiro risonho de avental branco bem limpinho.\n\nSobre panos branquinhos, cestas e embrulhos cheirosos guardavam {{PRESUNTO|PRE • SUN • TO|🍖}}, linguiças temperadas, costelinhas e assados dourados, junto de uma {{BALANÇA|BA • LAN • ÇA|⚖️}} de dois pratos para pesar as compras. Robin explicou que queria ajudar as famílias contra o imposto do Xerife. Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado.\n\nMestre Bento olhou bem para Robin e abriu um sorriso largo. Era fã do Bando Verde desde a Vila do Moinho e a flecha nas nuvens! Recusou o dobro na hora: — Quero ajudar também! Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!\n\nRobin pagou cada moeda certinha, apertou a mão do novo amigo e amarrou o avental branco. Mestre Bento voltou para casa assobiando feliz, enquanto Robin pegou as rédeas da égua mansa e seguiu animado rumo à feira de Nortigão!",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, de camisa simples e chapéu comum, sem nada de verde, Robin caminhava pela estrada de Nortigão.",
+      "s2: Logo ouviu os cascos na terra: poc, poc, poc!",
+      "s3: Vinha uma CARROÇA puxada por uma égua mansa.",
+      "s4: Quem guiava era Mestre Bento, um açougueiro risonho de avental branco bem limpinho."
+    ],
+    [
+      "s5: Sobre panos branquinhos, cestas e embrulhos cheirosos guardavam PRESUNTO, linguiças temperadas, costelinhas e assados dourados, junto de uma BALANÇA de dois pratos para pesar as compras.",
+      "s6: Robin explicou que queria ajudar as famílias contra o imposto do Xerife.",
+      "s7: Ofereceu o dobro do preço justo por tudo e pediu o avental emprestado."
+    ],
+    [
+      "s8: Mestre Bento olhou bem para Robin e abriu um sorriso largo.",
+      "s9: Era fã do Bando Verde desde a Vila do Moinho e a flecha nas nuvens!",
+      "s10: Recusou o dobro na hora: — Quero ajudar também!",
+      "s11: Pague só o preço justo, e o avental, a balança e a carroça vão emprestados de coração aberto!"
+    ],
+    [
+      "s12: Robin pagou cada moeda certinha, apertou a mão do novo amigo e amarrou o avental branco.",
+      "s13: Mestre Bento voltou para casa assobiando feliz, enquanto Robin pegou as rédeas da égua mansa e seguiu animado rumo à feira de Nortigão!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na estrada ensolarada de Nortigão, Robin de camisa simples aperta a mão do açougueiro Mestre Bento ao lado de uma carroça cheia de presuntos, linguiças, costelinhas, assados e balança de pratos",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🐴 Um Aperto de Mão e Uma Carroça Cheia",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "CARROÇA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "PRESUNTO",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BALANÇA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

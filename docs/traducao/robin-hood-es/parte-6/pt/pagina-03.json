@@ -1,0 +1,275 @@
+{
+  "indice": 3,
+  "hash": "66891b38ea",
+  "capitulo": "🍞 Capítulo 74 • O Hóspede da Cela",
+  "titulo": "Pão Dividido e Versos na Gaita",
+  "texto": "Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto. Antes de subir ao portão, ele quis ver os prisioneiros de perto. Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião e levou o dedo aos lábios: psiu! O carcereiro arregalou os olhos e girou a chave de latão, tlim, tlim. Para os presos, anunciou apenas que um {{VISITANTE|VI • SI • TAN • TE|🧥}} queria conversar.\n\nMesmo presos na cela de pedra, os sete amigos e Seu Juca receberam o desconhecido como {{HÓSPEDE|HÓS • PE • DE|🍞}} de honra! Partiram o pão fresco e serviram água fria na caneca. Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida.\n\nSeu Juca puxou a {{GAITA|GAI • TA|🎶}} prateada, e Cauã, só na voz, improvisou versinhos de boas-vindas enquanto o bando batia palmas no ritmo. Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?\n\nRobin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens. — E vocês têm como provar tudo isso? — perguntou o visitante. Robin sorriu: — Quem tem as provas é Mariana. Ela está lá fora, esperando o rei ouvir. Debaixo do capuz, alguém engoliu em seco.",
+  "frases": [
+    [
+      "s1: Dona Celeste abriu a portinha da cozinha para o encapuzado sair sem ser visto.",
+      "s2: Antes de subir ao portão, ele quis ver os prisioneiros de perto.",
+      "s3: Diante da grade, o estranho levantou só uma pontinha do capuz para Bastião e levou o dedo aos lábios: psiu!",
+      "s4: O carcereiro arregalou os olhos e girou a chave de latão, tlim, tlim.",
+      "s5: Para os presos, anunciou apenas que um VISITANTE queria conversar."
+    ],
+    [
+      "s6: Mesmo presos na cela de pedra, os sete amigos e Seu Juca receberam o desconhecido como HÓSPEDE de honra!",
+      "s7: Partiram o pão fresco e serviram água fria na caneca.",
+      "s8: Debaixo do capuz, o rei se espantou com a gentileza de gente que o Xerife chamava de bandida."
+    ],
+    [
+      "s9: Seu Juca puxou a GAITA prateada, e Cauã, só na voz, improvisou versinhos de boas-vindas enquanto o bando batia palmas no ritmo.",
+      "s10: Entre um gole e outro, o visitante perguntou baixinho: — E aquela história da Flecha de Ouro, como foi?"
+    ],
+    [
+      "s11: Robin olhou fundo nos olhos sob o capuz e contou tudo: o campeonato, a barreira na praça e a flecha nas nuvens.",
+      "s12: — E vocês têm como provar tudo isso? — perguntou o visitante.",
+      "s13: Robin sorriu: — Quem tem as provas é Mariana.",
+      "s14: Ela está lá fora, esperando o rei ouvir.",
+      "s15: Debaixo do capuz, alguém engoliu em seco."
+    ]
+  ],
+  "comandoAtividade": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "cantinho",
+        "frase": "Quem chega ao nosso CANTINHO / nunca mais fica ___!",
+        "opcoes": [
+          {
+            "texto": "TRISTE",
+            "dica": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!"
+          },
+          {
+            "texto": "SOZINHO",
+            "certa": true
+          },
+          {
+            "texto": "CALADO",
+            "dica": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!"
+          }
+        ],
+        "rima": "INHO",
+        "pista": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+        "fala": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+        "emoji": "🪑"
+      },
+      {
+        "id": "verdade",
+        "frase": "Aqui só se diz VERDADE / e se ganha uma ___!",
+        "opcoes": [
+          {
+            "texto": "COMIDA",
+            "dica": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!"
+          },
+          {
+            "texto": "ALEGRIA",
+            "dica": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!"
+          },
+          {
+            "texto": "AMIZADE",
+            "certa": true
+          }
+        ],
+        "rima": "ADE",
+        "pista": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+        "fala": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+        "emoji": "🎶"
+      },
+      {
+        "id": "visitante",
+        "frase": "Escute bem, VISITANTE: / nossa história é ___!",
+        "opcoes": [
+          {
+            "texto": "IMPORTANTE",
+            "certa": true
+          },
+          {
+            "texto": "BONITA",
+            "dica": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!"
+          },
+          {
+            "texto": "VERDADEIRA",
+            "dica": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!"
+          }
+        ],
+        "rima": "ANTE",
+        "pista": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+        "fala": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+        "emoji": "🏹"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "🎵 Versinhos de boas-vindas na cela:",
+    "itens": [
+      {
+        "id": "cantinho",
+        "emoji": "🪑",
+        "rima": "INHO",
+        "frase": "Quem chega ao nosso CANTINHO / nunca mais fica ___!",
+        "pista": "Cauã inventou um versinho para o visitante, e Seu Juca acompanhou na gaita! Quem chega ao nosso cantinho... nunca mais fica... Qual palavra rima com cantinho?",
+        "fala": "Quem chega ao nosso cantinho nunca mais fica sozinho! Can... ti... nho, so... zi... nho: rimou!",
+        "opcoes": [
+          {
+            "texto": "TRISTE",
+            "dica": "Nunca mais fica triste? Faz sentido, mas triste termina com te! Escute o finalzinho de cantinho: can... ti... nho. Procure o som nho!"
+          },
+          {
+            "texto": "SOZINHO",
+            "certa": true
+          },
+          {
+            "texto": "CALADO",
+            "dica": "Nunca mais fica calado? Calado termina com do, não rima com cantinho! Escute o fim: can... ti... nho!"
+          }
+        ]
+      },
+      {
+        "id": "verdade",
+        "emoji": "🎶",
+        "rima": "ADE",
+        "frase": "Aqui só se diz VERDADE / e se ganha uma ___!",
+        "pista": "Agora o segundo versinho de Cauã na cela! Aqui só se diz verdade... e se ganha uma... Qual palavra rima com verdade?",
+        "fala": "Aqui só se diz verdade e se ganha uma amizade! Ver... da... de, a... mi... za... de: rimou!",
+        "opcoes": [
+          {
+            "texto": "COMIDA",
+            "dica": "Se ganha uma comida? Eles dividem o pão, sim, mas comida termina com da! Escute o fim de verdade: ver... da... de!"
+          },
+          {
+            "texto": "ALEGRIA",
+            "dica": "Se ganha uma alegria? Que bonito, mas alegria termina com ria! Procure a palavra que termina igualzinho a ver... da... de!"
+          },
+          {
+            "texto": "AMIZADE",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "visitante",
+        "emoji": "🏹",
+        "rima": "ANTE",
+        "frase": "Escute bem, VISITANTE: / nossa história é ___!",
+        "pista": "O último versinho de Cauã, bem na hora de Robin falar! Escute bem, visitante... nossa história é... Qual palavra rima com visitante?",
+        "fala": "Escute bem, visitante: nossa história é importante! Vi... si... tan... te, im... por... tan... te: rimou!",
+        "opcoes": [
+          {
+            "texto": "IMPORTANTE",
+            "certa": true
+          },
+          {
+            "texto": "BONITA",
+            "dica": "Nossa história é bonita? É bonita, sim, mas bonita termina com ta! Escute o finalzinho de visitante: vi... si... tan... te!"
+          },
+          {
+            "texto": "VERDADEIRA",
+            "dica": "Nossa história é verdadeira? É mesmo, mas verdadeira termina com eira! Procure o som ante, igual a visitante!"
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.",
+      "onde": [
+        "página 3: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🍞 Um Visitante Misterioso Chega à Cela",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "🎵 Versinhos de boas-vindas na cela:",
+      "onde": [
+        "página 3: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "VISITANTE",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "HÓSPEDE",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GAITA",
+      "onde": [
+        "página 3: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "paragrafo": 2,
+        "palavra": "receberam"
+      },
+      {
+        "paragrafo": 3,
+        "palavra": "gaita"
+      },
+      {
+        "paragrafo": 4,
+        "palavra": "contou tudo"
+      }
+    ],
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "tlim"
+        },
+        "acao": "rh6P3",
+        "som": "p3-chave-grade",
+        "tocavel": "tlim, tlim"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "receberam"
+        },
+        "acao": "rh6P3",
+        "etapa": 1,
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "gaita"
+        },
+        "acao": "rh6P3",
+        "etapa": 2,
+        "som": "p3-gaita-acorde",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "contou tudo"
+        },
+        "acao": "rh6P3",
+        "etapa": 3,
+        "tocavel": "contou tudo"
+      }
+    ]
+  }
+}

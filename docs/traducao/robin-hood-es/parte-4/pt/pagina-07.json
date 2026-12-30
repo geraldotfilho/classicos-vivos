@@ -1,0 +1,60 @@
+{
+  "indice": 7,
+  "hash": "d6eec1743f",
+  "capitulo": "🌾 Capítulo 49 • A Lavradora de Bolso Vazio",
+  "titulo": "Uma Moedinha Só e um Coração Honesto",
+  "texto": "Na manhã seguinte, pela mesma estrada à margem de Xervedo, passava devagarinho uma {{LAVRADORA|LA • VRA • DO • RA|🌾}} de ombros caídos, puxando uma mula mansa e uma {{CARROÇA|CAR • RO • ÇA|🪵}} vazia toda remendada: toc, toc, toc. Era Dona Rosa do Prado, com seu lenço simples na cabeça e as mãos calejadas de cuidar da terra.\n\nRobin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram a viajante com respeito. Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro a senhora carrega nessa viagem?\n\nDona Rosa deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: — Só tenho uma moedinha. É tudo o que me sobrou. João Pequeno pediu licença com jeitinho, espiou a carroça vazia e abriu um sorriso admirado: era a pura verdade!\n\nRobin fechou com carinho a mão da lavradora sobre a moedinha. Quem dizia a verdade era amigo da floresta! — Venha dividir nosso {{ALMOÇO|AL • MO • ÇO|🍲}} na clareira! — convidou Robin. Surpresa e de peito mais leve, Dona Rosa seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, pela mesma estrada à margem de Xervedo, passava devagarinho uma LAVRADORA de ombros caídos, puxando uma mula mansa e uma CARROÇA vazia toda remendada: toc, toc, toc.",
+      "s2: Era Dona Rosa do Prado, com seu lenço simples na cabeça e as mãos calejadas de cuidar da terra."
+    ],
+    [
+      "s3: Robin Hood, Lady Mariana e João Pequeno saíram das árvores e cumprimentaram a viajante com respeito.",
+      "s4: Robin fez exatamente a mesma pergunta da verdade que tinha feito ao Barão: quanto dinheiro a senhora carrega nessa viagem?"
+    ],
+    [
+      "s5: Dona Rosa deu um suspiro fundo, abriu a bolsinha de pano e respondeu sem esconder nada: — Só tenho uma moedinha.",
+      "s6: É tudo o que me sobrou.",
+      "s7: João Pequeno pediu licença com jeitinho, espiou a carroça vazia e abriu um sorriso admirado: era a pura verdade!"
+    ],
+    [
+      "s8: Robin fechou com carinho a mão da lavradora sobre a moedinha.",
+      "s9: Quem dizia a verdade era amigo da floresta!",
+      "s10: — Venha dividir nosso ALMOÇO na clareira! — convidou Robin.",
+      "s11: Surpresa e de peito mais leve, Dona Rosa seguiu os amigos até o cheirinho do pão de Mestre Tomé e da sopa de Mestra Marta!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na estrada ensolarada à margem da Floresta de Xervedo, Dona Rosa do Prado ao lado de sua mula mansa e carroça vazia mostra uma única moedinha a Robin, que fecha com carinho a mão dela enquanto Mariana e João sorriem",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌾 Quem Diz a Verdade É Amigo da Floresta!",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "LAVRADORA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARROÇA",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ALMOÇO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

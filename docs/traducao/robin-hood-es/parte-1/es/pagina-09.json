@@ -1,0 +1,60 @@
+{
+  "hash": "19cdc0c911",
+  "capitulo": "🗝️ Capítulo 9 • La ventana alta y la llave",
+  "titulo": "Silencio en la cárcel",
+  "texto": "Al final de la tarde, el cielo se puso naranja. En silencio, la banda verde se acercó a la {{CÁRCEL|CÁR • CEL|🔒}} de piedra. Delante del portón, lady Marian dejó caer, a propósito, una cesta de manzanas. Los guardias echaron a correr detrás de las manzanas, cuesta abajo. ¡El muro de atrás quedó libre!\n\nPequeño Juan se arrimó al muro y levantó a Grillo sobre los hombros, como si no pesara nada. El niño alcanzó la ventanita alta y se deslizó hacia dentro. ¡No hizo ni cri, cri! Detrás de las rejas estaba su padre. —¡Chis, papá! ¡He venido a sacarte de aquí!\n\nDe un clavo de la pared colgaba la {{LLAVE|LLA • VE|🗝️}} de hierro. Grillo se puso de puntillas, agarró la llave y abrió la celda: ¡clac! Padre e hijo se abrazaron, muy calladitos. Mientras tanto, Robin saltó por la ventana del almacén. Allí dentro, ató bien fuerte una {{CUERDA|CUER • DA|🪢}} al primer saco de harina.\n\nLos sacos bajaban por la cuerda, uno a uno. Abajo, Pequeño Juan los recibía en los brazos, como si fueran almohadas. ¡Solo faltaba bajar el último saco y abrir el portón de atrás! Y el sheriff podía llegar en cualquier momento, en su ronda de la tarde.",
+  "cartoes": {
+    "pedidos": [
+      "chave",
+      "corda",
+      "farinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "LLUVIA",
+        "emoji": "🌧️",
+        "pegadinha": "¿Lluvia? ¡La lluvia moja el suelo, pero no abre ningún candado! ¡Vamos a elegir otra vez!"
+      },
+      {
+        "id": "chave",
+        "palavra": "LLAVE",
+        "emoji": "🗝️"
+      },
+      {
+        "id": "corda",
+        "palavra": "CUERDA",
+        "emoji": "🪢"
+      },
+      {
+        "id": "coroa",
+        "palavra": "CUERVO",
+        "emoji": "🐦",
+        "pegadinha": "¿Cuervo? ¡Un cuervo no sirve para atar sacos: dice «cra, cra» y se va volando! ¡Vamos a probar otra vez!"
+      },
+      {
+        "id": "varinha",
+        "palavra": "ARENA",
+        "emoji": "🏖️",
+        "pegadinha": "¿Arena? ¡Con arena se hacen castillos, pero no se hace pan! ¡Vamos a buscar la palabra correcta!"
+      },
+      {
+        "id": "farinha",
+        "palavra": "HARINA",
+        "emoji": "🌾"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude no resgate silencioso! Olhe a figura lá em cima e toque na palavra certa. Cuidado: tem palavras parecidas querendo enganar você!": "¡Ayuda en el rescate silencioso! Mira el dibujo de arriba y toca la palabra correcta. ¡Cuidado! Hay palabras parecidas que te quieren engañar.",
+    "Nos fundos da cadeia de pedra ao entardecer, João Pequeno ergue Grilo até a janela alta para pegar a chave enquanto Robin desce os sacos de farinha por uma corda": "Detrás de la cárcel de piedra, al atardecer, Pequeño Juan levanta a Grillo hasta la ventana alta para que alcance la llave, mientras Robin baja los sacos de harina con una cuerda",
+    "🗝️ Um Resgate Sem Fazer Barulho!": "🗝️ ¡Un rescate sin hacer ruido!",
+    "🗝️ Para o resgate silencioso:": "🗝️ Para el rescate silencioso:",
+    "CADEIA": "CÁRCEL",
+    "CHAVE": "LLAVE",
+    "CORDA": "CUERDA",
+    "🗝️ Clac! A Cela Abriu e Mestre Tomé Está Livre!": "🗝️ ¡Clac! ¡La celda se abrió y maese Tomé está libre!",
+    "🪢 Corda Firme Amarrada no Saco de Farinha!": "🪢 ¡La cuerda, bien atada al saco de harina!",
+    "🌾 Farinha Resgatada Sem Fazer Nenhum Barulho!": "🌾 ¡Harina rescatada sin hacer ni un ruido!"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "indice": 4,
+  "hash": "acc4085981",
+  "capitulo": "🚩 Capítulo 15 • A Praça das Bandeiras",
+  "titulo": "Olhos de Águia na Fila do Campeonato",
+  "texto": "Naquela tarde, a {{PRAÇA|PRA • ÇA|🏛️}} de Nortigão estava toda enfeitada para o campeonato! No alto de cada mastro, uma {{BANDEIRA|BAN • DEI • RA|🚩}} vermelha e dourada dançava com o vento: flap, flap, flap! Barraquinhas de frutas, pães e flores enchiam o ar de cheiro bom, e gente de toda a região ria e conversava.\n\nNum palanque de madeira, o Xerife, de manto roxo, erguia a Flecha de Ouro, brilhando ao sol. Lá embaixo, os guardas de armadura cinza iam e vinham, clanc, clanc, com olhos de águia, caçando roupa verde. Diante do {{ALVO|AL • VO|🎯}} de palha, esperava uma fila de arqueiros e arqueiras de várias vilas, de arco firme na mão.\n\nBem no meio da fila estava Robin, de chapéu largo, manto marrom e barba de lã, segurando um arco simples. Um guarda chegou pertinho e olhou Robin de cima a baixo. Robin ficou parado feito estátua. Nem um fiozinho verde! O guarda deu de ombros e seguiu adiante.\n\nPerto da barraquinha de frutas, Mariana, Grilo, João Pequeno e Clara, com a cesta no braço, trocaram um olhar rápido com Robin. Então o tambor rufou: tum, tum, tum! Era hora de atirar. A disputa pela Flecha de Ouro ia começar!",
+  "frases": [
+    [
+      "s1: Naquela tarde, a PRAÇA de Nortigão estava toda enfeitada para o campeonato!",
+      "s2: No alto de cada mastro, uma BANDEIRA vermelha e dourada dançava com o vento: flap, flap, flap!",
+      "s3: Barraquinhas de frutas, pães e flores enchiam o ar de cheiro bom, e gente de toda a região ria e conversava."
+    ],
+    [
+      "s4: Num palanque de madeira, o Xerife, de manto roxo, erguia a Flecha de Ouro, brilhando ao sol.",
+      "s5: Lá embaixo, os guardas de armadura cinza iam e vinham, clanc, clanc, com olhos de águia, caçando roupa verde.",
+      "s6: Diante do ALVO de palha, esperava uma fila de arqueiros e arqueiras de várias vilas, de arco firme na mão."
+    ],
+    [
+      "s7: Bem no meio da fila estava Robin, de chapéu largo, manto marrom e barba de lã, segurando um arco simples.",
+      "s8: Um guarda chegou pertinho e olhou Robin de cima a baixo.",
+      "s9: Robin ficou parado feito estátua.",
+      "s10: Nem um fiozinho verde!",
+      "s11: O guarda deu de ombros e seguiu adiante."
+    ],
+    [
+      "s12: Perto da barraquinha de frutas, Mariana, Grilo, João Pequeno e Clara, com a cesta no braço, trocaram um olhar rápido com Robin.",
+      "s13: Então o tambor rufou: tum, tum, tum!",
+      "s14: Era hora de atirar.",
+      "s15: A disputa pela Flecha de Ouro ia começar!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na praça festiva de Nortigão, o Xerife ergue a Flecha de Ouro no palanque enquanto uma fila diversa de arqueiros e arqueiras, incluindo Robin disfarçado de marrom, aguarda diante do alvo sob duas flâmulas vermelhas e douradas",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🚩 A Praça das Bandeiras em Nortigão",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PRAÇA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "BANDEIRA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ALVO",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "hash": "1adf756d56",
+  "capitulo": "🏃 Capítulo 56 • El cantor más buscado",
+  "titulo": "¡Entonces existís de verdad!",
+  "texto": "En el mercado de Nottingham, un guardia reconoció a Cauá por el dibujo del cartel ¡y lo señaló con el dedo! Tres guardias empezaron a rodearlo. De pronto, una mano muy ágil tiró de la manga de Cauá y lo metió en un {{CALLEJÓN|CA • LLE • JÓN|🏘️}} estrecho, entre dos casas: ¡era Grillo, que le guiñaba un ojo y le hacía señas para que corriera!\n\nLos dos salieron disparados por las callejuelas, dejaron a los guardias perdidos allá atrás y se zambulleron en el {{BOSQUE|BOS • QUE|🌳}} verde de Sherwood. Después de cruzar el Arroyo Hondo, llegaron sin aliento al claro del Gran Roble, donde los esperaban Robin Hood, lady Marian, Pequeño Juan, maese Tomé, Clara y maestra Marta.\n\nCauá se quedó con la boca abierta, abrazado a su laúd: —¡Entonces existís de verdad! Robin se rio con ganas y le estrechó la mano: —¡Y tú cantas mejor de lo que nosotros peleamos! Todos aplaudieron para darle la bienvenida al nuevo amigo.\n\nPero, con las prisas, los dos habían dejado en el sendero húmedo dos pares de huellas, bien hondas, en el {{BARRO|BA • RRO|👣}}. Mucho más atrás, entre los helechos, Gisberto se agachó sin hacer ruido, miró aquellas marcas frescas y sonrió con frialdad: ¡ya tenía el camino hasta el escondite!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "beco",
+        "emoji": "🏘️",
+        "frase": "¿Por dónde se lleva Grillo a Cauá para escapar del mercado?",
+        "opcoes": [
+          {
+            "texto": "CAJÓN",
+            "dica": "¿Cajón? ¡Grillo y Cauá no caben en un cajón! A esa palabra le falta el trocito del medio: ca… lle… jón."
+          },
+          {
+            "texto": "CALLEJÓN",
+            "certa": true
+          },
+          {
+            "texto": "CALCETÍN",
+            "dica": "¿Calcetín? ¡En un calcetín solo cabe un pie! Lee despacito hasta el final: ca… lle… jón."
+          }
+        ],
+        "pista": "¿Por dónde se lleva Grillo a Cauá para escapar del mercado? ¡Lee bien las tres palabras!",
+        "fala": "¡Por el callejón! ¡Grillo se lleva a Cauá a toda prisa por el callejón estrecho!"
+      },
+      {
+        "id": "mata",
+        "emoji": "🌳",
+        "frase": "Después del callejón, ¿adónde corren los dos para esconderse?",
+        "opcoes": [
+          {
+            "texto": "BUQUE",
+            "dica": "¿Buque? ¡Un buque es un barco enorme, y aquí no hay mar! Mira la segunda letra: bos… que lleva una o."
+          },
+          {
+            "texto": "BLOQUE",
+            "dica": "¿Bloque? ¡Contra un bloque de piedra solo te das un coscorrón! Mira el principio: bos… que no lleva ele."
+          },
+          {
+            "texto": "BOSQUE",
+            "certa": true
+          }
+        ],
+        "pista": "Después del callejón, ¿adónde corren los dos para esconderse?",
+        "fala": "¡Al bosque! ¡Entre los árboles verdes, los guardias no los alcanzan!"
+      },
+      {
+        "id": "lama",
+        "emoji": "👣",
+        "frase": "¿Dónde se quedan marcadas sus huellas?",
+        "opcoes": [
+          {
+            "texto": "BARRO",
+            "certa": true
+          },
+          {
+            "texto": "BARCO",
+            "dica": "¿Barco? ¡En el sendero no navega ningún barco! Mira el medio de la palabra: ba… rro lleva dos erres juntas."
+          },
+          {
+            "texto": "BURRO",
+            "dica": "¿Burro? ¡Al burro no le gustaría nada que lo pisaran! Mira la segunda letra: ba… rro lleva una a."
+          }
+        ],
+        "pista": "¿Dónde se quedan marcadas sus huellas?",
+        "fala": "¡En el barro! ¡Los dos llegaron al Gran Roble, pero dejaron huellas en el barro!"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Grilo a guiar Cauã até o esconderijo! Leia cada letrinha com atenção, porque as palavras são bem parecidas.": "¡Ayuda a Grillo a llevar a Cauá hasta el escondite! Lee cada letra con atención, porque las palabras se parecen mucho.",
+    "Na feira de Nortigão, três guardas avançam sobre Cauã enquanto Grilo espia na boca de um beco estreito entre duas casas, piscando e chamando o cantor": "En el mercado de Nottingham, tres guardias avanzan hacia Cauá mientras Grillo se asoma por un callejón estrecho, entre dos casas, guiña un ojo y llama al cantor",
+    "🏃 Grilo Chama Cauã para Dentro do Beco!": "🏃 ¡Grillo llama a Cauá desde el callejón!",
+    "🏃 Rota até Xervedo:": "🏃 Camino de Sherwood:",
+    "BECO": "CALLEJÓN",
+    "MATA": "BOSQUE",
+    "LAMA": "BARRO",
+    "🏘️ Pelo Beco Estreito, Deixando os Guardas para Trás!": "🏘️ ¡Por el callejón estrecho, los guardias se quedan atrás!",
+    "🌳 Mergulho na Mata Verde de Xervedo!": "🌳 ¡De cabeza al bosque verde de Sherwood!",
+    "👣 Recepção no Grande Carvalho — e Pegadas na Lama!": "👣 Bienvenida en el Gran Roble… ¡y huellas en el barro!"
+  }
+}

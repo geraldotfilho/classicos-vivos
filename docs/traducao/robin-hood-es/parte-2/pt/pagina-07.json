@@ -1,0 +1,240 @@
+{
+  "indice": 7,
+  "hash": "8fa536de85",
+  "capitulo": "☁️ Capítulo 18 • A Flecha que Foi às Nuvens",
+  "titulo": "Mais Alto que a Barreira",
+  "texto": "Robin sorriu debaixo da barba de lã. Puxou a corda até a orelha, bem devagar. Mas, em vez de mirar no alvo, mirou no {{CÉU|CÉU|🌤️}}! O Xerife deu uma risadinha lá do palanque: — Esse viajante ficou maluco! Vai acertar uma nuvem? Robin nem ligou. Esperou o vento acalmar, prendeu o ar e soltou a corda.\n\nZUP! A flecha subiu, subiu, subiu… Passou das bandeiras, passou dos telhados e entrou numa {{NUVEM|NU • VEM|☁️}} branquinha, pertinho do sol. Cadê a flecha? De repente, lá vinha ela, brilhando! Desceu, desceu, desceu, passou por cima da barreira e… TUC! Cravou bem no {{CENTRO|CEN • TRO|🎯}} do alvo, no meio do meio!\n\nPrimeiro, foi um silêncio de boca aberta. Depois, uma gritaria de alegria! O povo pulava e jogava chapéus para o alto. O juiz espiou atrás da barreira e rufou o tambor: — Bem no meio! O viajante é o campeão! Já o Xerife suava frio. A flecha do rei! Mas, com a praça inteira olhando, não tinha jeito.\n\nCom cara de quem chupou limão, o Xerife desceu do palanque e estendeu a Flecha de Ouro ao viajante. E segurou firme na ponta, sem querer largar! Robin deu um puxãozinho, e plim: a flecha era dele. Então ele fez uma reverência exagerada, quase varrendo o chão com a barba. Só que, ao se abaixar, a aba do chapéu subiu um tiquinho. E um guarda, ali perto, arregalou os olhos!",
+  "frases": [
+    [
+      "s1: Robin sorriu debaixo da barba de lã.",
+      "s2: Puxou a corda até a orelha, bem devagar.",
+      "s3: Mas, em vez de mirar no alvo, mirou no CÉU!",
+      "s4: O Xerife deu uma risadinha lá do palanque: — Esse viajante ficou maluco!",
+      "s5: Vai acertar uma nuvem?",
+      "s6: Robin nem ligou.",
+      "s7: Esperou o vento acalmar, prendeu o ar e soltou a corda."
+    ],
+    [
+      "s8: ZUP!",
+      "s9: A flecha subiu, subiu, subiu…",
+      "s10: Passou das bandeiras, passou dos telhados e entrou numa NUVEM branquinha, pertinho do sol.",
+      "s11: Cadê a flecha?",
+      "s12: De repente, lá vinha ela, brilhando!",
+      "s13: Desceu, desceu, desceu, passou por cima da barreira e…",
+      "s14: TUC!",
+      "s15: Cravou bem no CENTRO do alvo, no meio do meio!"
+    ],
+    [
+      "s16: Primeiro, foi um silêncio de boca aberta.",
+      "s17: Depois, uma gritaria de alegria!",
+      "s18: O povo pulava e jogava chapéus para o alto.",
+      "s19: O juiz espiou atrás da barreira e rufou o tambor: — Bem no meio!",
+      "s20: O viajante é o campeão!",
+      "s21: Já o Xerife suava frio.",
+      "s22: A flecha do rei!",
+      "s23: Mas, com a praça inteira olhando, não tinha jeito."
+    ],
+    [
+      "s24: Com cara de quem chupou limão, o Xerife desceu do palanque e estendeu a Flecha de Ouro ao viajante.",
+      "s25: E segurou firme na ponta, sem querer largar!",
+      "s26: Robin deu um puxãozinho, e plim: a flecha era dele.",
+      "s27: Então ele fez uma reverência exagerada, quase varrendo o chão com a barba.",
+      "s28: Só que, ao se abaixar, a aba do chapéu subiu um tiquinho.",
+      "s29: E um guarda, ali perto, arregalou os olhos!"
+    ]
+  ],
+  "comandoAtividade": "Ajude Robin a fazer o tiro por cima da barreira! Toque nas palavras na mesma ordem em que Robin fez. Cuidado: tem um cartão querendo enganar você!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "puxa",
+      "mira-ceu",
+      "solta"
+    ],
+    "itens": [
+      {
+        "id": "mira-alvo",
+        "palavra": "MIRA NO ALVO",
+        "emoji": "🏹"
+      },
+      {
+        "id": "solta",
+        "palavra": "SOLTA",
+        "emoji": "🏹"
+      },
+      {
+        "id": "mira-ceu",
+        "palavra": "MIRA NO CÉU",
+        "emoji": "🏹"
+      },
+      {
+        "id": "puxa",
+        "palavra": "PUXA",
+        "emoji": "🏹"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "ordem",
+    "faixaVazia": "O que Robin faz primeiro?",
+    "ordem": [
+      "puxa",
+      "mira-ceu",
+      "solta"
+    ],
+    "itens": [
+      {
+        "id": "mira-alvo",
+        "palavra": "MIRA NO ALVO",
+        "emoji": "🏹"
+      },
+      {
+        "id": "solta",
+        "palavra": "SOLTA",
+        "emoji": "🏹",
+        "acao": "soltarCeu"
+      },
+      {
+        "id": "mira-ceu",
+        "palavra": "MIRA NO CÉU",
+        "emoji": "🏹",
+        "acao": "mirarCeu"
+      },
+      {
+        "id": "puxa",
+        "palavra": "PUXA",
+        "emoji": "🏹",
+        "acao": "puxar"
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Ajude Robin a fazer o tiro por cima da barreira! Toque nas palavras na mesma ordem em que Robin fez. Cuidado: tem um cartão querendo enganar você!",
+      "onde": [
+        "página 7: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na praça de Nortigão, uma barreira alta de tábuas esconde o alvo de palha; Robin, disfarçado de viajante de chapéu largo e barba de lã, segura o arco na fila dos arqueiros, e o Xerife de manto roxo ri no palanque, debaixo de um céu azul com nuvens de papel e o sol",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "☁️ Para Onde Robin Vai Mirar?",
+      "onde": [
+        "página 7: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "O que Robin faz primeiro?",
+      "onde": [
+        "página 7: faixa onde as palavras são escritas"
+      ]
+    },
+    {
+      "texto": "CÉU",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "NUVEM",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CENTRO",
+      "onde": [
+        "página 7: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false,
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "PUXOU"
+        },
+        "acao": "puxar",
+        "item": "puxa",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "MIROU"
+        },
+        "acao": "mirarCeu",
+        "item": "mira-ceu",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "ZUP"
+        },
+        "acao": "soltarCeu",
+        "item": "solta",
+        "tocavel": true
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "ENTROU"
+        },
+        "acao": "marcaCeu",
+        "marca": "nuvem"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "CADÊ"
+        },
+        "acao": "marcaCeu",
+        "marca": "cade"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "REPENTE"
+        },
+        "acao": "marcaCeu",
+        "marca": "sai"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "DESCEU"
+        },
+        "acao": "marcaCeu",
+        "marca": "desce"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "TUC"
+        },
+        "acao": "tucCeu"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "GRITARIA"
+        },
+        "acao": "festaCeu"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "CHAPÉUS"
+        },
+        "acao": "chapeusCeu"
+      }
+    ]
+  }
+}

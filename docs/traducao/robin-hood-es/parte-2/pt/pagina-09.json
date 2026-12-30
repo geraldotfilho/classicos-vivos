@@ -1,0 +1,69 @@
+{
+  "indice": 9,
+  "hash": "3cf53d2615",
+  "capitulo": "🔴 Capítulo 20 • A Cor que Entregou a Oficina",
+  "titulo": "Uma Raiva que Não Quer Ouvir Ninguém",
+  "texto": "Quando a poeira branca baixou, o Xerife bateu no manto: pof, pof, pof! Saiu farinha que dava para fazer um bolo. Depois, desamarrou os dois guardas emburrados, ainda enrolados feito presente. Ao dar um passo, tropeçou num rolo comprido de fita vermelha, viva feito brasa, e quase caiu de nariz no chão.\n\nO Xerife ergueu a fita contra a luz e abriu um sorriso malvado. Em toda Nortigão, só uma tintureira sabia fazer aquela {{COR|COR|🔴}} tão forte: Clara Escarlate! — Aha! Esta fita é a prova! Foi ela que ajudou Robin Hood a fugir! Mas o Xerife não quis ouvir Clara. Ela podia ter uma explicação. Todo mundo tem o direito de se defender! Só que o Xerife não queria explicação nenhuma: queria era prender alguém.\n\nMas o Xerife pensou bem: se prendesse Clara na cadeia de sempre, o bando ia soltar a moça num instante, como tinha feito com Mestre Tomé. Então chamou dois guardas de confiança e cochichou em {{SEGREDO|SE • GRE • DO|🤫}}: — Levem a tintureira hoje mesmo para a {{TORRE|TOR • RE|🗼}} Velha, lá no alto do morro. Ninguém pode saber onde ela está!\n\nA tarde já ia embora quando os dois guardas marcharam pelas ruelas, toc, toc, toc, rumo à oficina das cores. Lá dentro, Clara dobrava seus panos, cantarolando. Nem desconfiava de que seu vermelho mais bonito tinha virado pista para o Xerife.",
+  "frases": [
+    [
+      "s1: Quando a poeira branca baixou, o Xerife bateu no manto: pof, pof, pof!",
+      "s2: Saiu farinha que dava para fazer um bolo.",
+      "s3: Depois, desamarrou os dois guardas emburrados, ainda enrolados feito presente.",
+      "s4: Ao dar um passo, tropeçou num rolo comprido de fita vermelha, viva feito brasa, e quase caiu de nariz no chão."
+    ],
+    [
+      "s5: O Xerife ergueu a fita contra a luz e abriu um sorriso malvado.",
+      "s6: Em toda Nortigão, só uma tintureira sabia fazer aquela COR tão forte: Clara Escarlate!",
+      "s7: — Aha!",
+      "s8: Esta fita é a prova!",
+      "s9: Foi ela que ajudou Robin Hood a fugir!",
+      "s10: Mas o Xerife não quis ouvir Clara.",
+      "s11: Ela podia ter uma explicação.",
+      "s12: Todo mundo tem o direito de se defender!",
+      "s13: Só que o Xerife não queria explicação nenhuma: queria era prender alguém."
+    ],
+    [
+      "s14: Mas o Xerife pensou bem: se prendesse Clara na cadeia de sempre, o bando ia soltar a moça num instante, como tinha feito com Mestre Tomé.",
+      "s15: Então chamou dois guardas de confiança e cochichou em SEGREDO: — Levem a tintureira hoje mesmo para a TORRE Velha, lá no alto do morro.",
+      "s16: Ninguém pode saber onde ela está!"
+    ],
+    [
+      "s17: A tarde já ia embora quando os dois guardas marcharam pelas ruelas, toc, toc, toc, rumo à oficina das cores.",
+      "s18: Lá dentro, Clara dobrava seus panos, cantarolando.",
+      "s19: Nem desconfiava de que seu vermelho mais bonito tinha virado pista para o Xerife."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No fim de tarde na praça vazia, o Xerife ainda sujo de farinha ergue furioso a fita vermelho-escarlate e sussurra ordens secretas para dois guardas",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🔴 A Fita Escarlate e uma Ordem em Segredo",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "COR",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SEGREDO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "TORRE",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena",
+        "página 11: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 /* Robin Hood — Parte 4 — en
    Gerado por tools/traducao-capitulos.mjs a partir de docs/traducao/robin-hood-en/parte-4/en/ (não edite aqui: edite as páginas e monte de novo).
-   Equipe e fluxo: docs/EQUIPE-TRADUCAO-INGLES.md. Confira com: npm run conferir:traducoes */
+   Equipe e fluxo: docs/EQUIPE-TRADUCAO.md. Confira com: npm run conferir:traducoes */
 (window.TRADUCOES = window.TRADUCOES || {})["en"] = {
     obra: "Robin Hood",
     fim: {

@@ -1,0 +1,112 @@
+{
+  "indice": 8,
+  "hash": "16ac4bc9af",
+  "capitulo": "🎀 Capítulo 19 • Chuva de Fitas Escarlates",
+  "titulo": "Sumiu no Meio da Festa!",
+  "texto": "O guarda apontou para o rosto debaixo do chapéu e berrou: — É Robin Hood! Peguem esse homem! Foi como jogar lenha na fogueira! O nome correu a praça de boca em boca: o arqueiro de Xervedo! Só ele mandaria uma flecha até as nuvens! O povo foi à loucura. Pulava, assobiava, jogava chapéus para o alto e corria para abraçar o campeão. — Viva Robin Hood! Viva! Os guardas tentavam passar, mas era como nadar contra a correnteza.\n\nEra a hora do plano! Clara abriu a cesta, e o bando jogou para o alto os rolos de {{FITA|FI • TA|🎀}} vermelha. As fitas compridas se desenrolaram por cima das cabeças, e o povo achou que era parte da festa: agarrou as pontas e saiu rodando e dançando. Num instante, os dois guardas estavam enrolados um no outro, feito pacote de presente. Só faltou o laço!\n\nO Xerife desceu do palanque aos berros: — A flecha do rei! Devolvam a flecha do rei! Grilo abriu o saquinho de {{FARINHA|FA • RI • NHA|🌾}} e assoprou com toda a força: PUF! Uma nuvem branquinha cobriu o Xerife. — Cof, cof, cof! Ele ficou branco dos pés à cabeça, feito boneco de neve de chapéu roxo!\n\nQuando esfregou os olhos, cadê Robin? A praça tinha virado uma roda enorme de gente dançando, com fitas girando e tambor batucando. Robin tinha guardado a Flecha de Ouro debaixo do manto e trocado de chapéu com um feirante, que piscou para ele. Saiu dançando no meio do povo, junto com Mariana, João Pequeno e Grilo, e foi uma {{FUGA|FU • GA|💨}} de festa até as árvores de Xervedo! Clara voltou de mansinho pelas ruelas até a oficina, certinha de que ninguém tinha visto nada.",
+  "frases": [
+    [
+      "s1: O guarda apontou para o rosto debaixo do chapéu e berrou: — É Robin Hood!",
+      "s2: Peguem esse homem!",
+      "s3: Foi como jogar lenha na fogueira!",
+      "s4: O nome correu a praça de boca em boca: o arqueiro de Xervedo!",
+      "s5: Só ele mandaria uma flecha até as nuvens!",
+      "s6: O povo foi à loucura.",
+      "s7: Pulava, assobiava, jogava chapéus para o alto e corria para abraçar o campeão.",
+      "s8: — Viva Robin Hood!",
+      "s9: Viva!",
+      "s10: Os guardas tentavam passar, mas era como nadar contra a correnteza."
+    ],
+    [
+      "s11: Era a hora do plano!",
+      "s12: Clara abriu a cesta, e o bando jogou para o alto os rolos de FITA vermelha.",
+      "s13: As fitas compridas se desenrolaram por cima das cabeças, e o povo achou que era parte da festa: agarrou as pontas e saiu rodando e dançando.",
+      "s14: Num instante, os dois guardas estavam enrolados um no outro, feito pacote de presente.",
+      "s15: Só faltou o laço!"
+    ],
+    [
+      "s16: O Xerife desceu do palanque aos berros: — A flecha do rei!",
+      "s17: Devolvam a flecha do rei!",
+      "s18: Grilo abriu o saquinho de FARINHA e assoprou com toda a força: PUF!",
+      "s19: Uma nuvem branquinha cobriu o Xerife.",
+      "s20: — Cof, cof, cof!",
+      "s21: Ele ficou branco dos pés à cabeça, feito boneco de neve de chapéu roxo!"
+    ],
+    [
+      "s22: Quando esfregou os olhos, cadê Robin?",
+      "s23: A praça tinha virado uma roda enorme de gente dançando, com fitas girando e tambor batucando.",
+      "s24: Robin tinha guardado a Flecha de Ouro debaixo do manto e trocado de chapéu com um feirante, que piscou para ele.",
+      "s25: Saiu dançando no meio do povo, junto com Mariana, João Pequeno e Grilo, e foi uma FUGA de festa até as árvores de Xervedo!",
+      "s26: Clara voltou de mansinho pelas ruelas até a oficina, certinha de que ninguém tinha visto nada."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Na praça de Nortigão, o povo em festa abraça Robin disfarçado de viajante, que ergue a Flecha de Ouro, enquanto chapéus voam, fitas vermelhas rodopiam no ar, os guardas apontam sem ninguém ligar e o Xerife de roxo grita no palanque; depois, a praça vira uma roda de dança, o Xerife fica branco de farinha, dois guardas acabam embrulhados nas fitas e Robin, de chapéu de palha, some dançando no meio do povo com o bando",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🎉 A Praça Inteira em Festa!",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "FITA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FARINHA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "FUGA",
+      "onde": [
+        "página 8: dica ao passar o dedo na cena"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": false,
+    "narracaoAcoes": [
+      {
+        "em": {
+          "paragrafo": 1,
+          "palavra": "LOUCURA"
+        },
+        "acao": "festaPovo",
+        "tocavel": "FOI À LOUCURA"
+      },
+      {
+        "em": {
+          "paragrafo": 2,
+          "palavra": "FITA"
+        },
+        "acao": "chuvaFitas",
+        "tocavel": "JOGOU PARA O ALTO"
+      },
+      {
+        "em": {
+          "paragrafo": 3,
+          "palavra": "ASSOPROU"
+        },
+        "acao": "farinhaPuf",
+        "tocavel": "PUF"
+      },
+      {
+        "em": {
+          "paragrafo": 4,
+          "palavra": "CADÊ"
+        },
+        "acao": "cadeRobin",
+        "tocavel": "CADÊ ROBIN"
+      }
+    ]
+  }
+}

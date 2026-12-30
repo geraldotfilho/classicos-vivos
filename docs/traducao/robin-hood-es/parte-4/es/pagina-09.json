@@ -1,0 +1,95 @@
+{
+  "hash": "4a8f2fd822",
+  "capitulo": "📜 Capítulo 51 • El papel de la deuda pagada",
+  "titulo": "Cuentas claras y una cara conocida",
+  "texto": "El día en que había que pagar, doña Rosa llegó a la casona del barón con sus vecinos, los campesinos de la Aldea del Río. Detrás de ellos, muy callado, venía Pequeño Juan como ayudante, con un sombrero sencillo calado hasta los ojos. A la mesa, llena de comida, el barón tenía de invitado al sheriff, y, mientras su amigo comía, él refunfuñaba que le habían robado en el bosque.\n\nDoña Rosa pidió un poco más de tiempo, por última vez, pero el barón dio un golpe en la mesa: —¡Ni un día más! ¡Mañana las tierras del río son mías! Entonces ella volcó las cien monedas de oro: ¡clin, clan! El hombre de los números repasó la {{CUENTA|CUEN • TA|🧮}}: ¡ni una moneda de más, ni una de menos! El mismo oro volvía a las manos del barón, ¡y él se quedaba sin las tierras que quería quitarles!\n\nDoña Rosa, que era muy lista, exigió allí mismo un {{RECIBO|RE • CI • BO|🧾}} firmado, el papel que demostraba que la deuda estaba pagada, con todos los vecinos como {{TESTIGOS|TES • TI • GOS|🗣️}}. El barón firmó, resoplando, y ella se guardó el papel en el bolsillo, bien seguro.\n\nAl salir de la casona, ya junto al camino de Sherwood, Juan levantó el sombrero hacia la ventana, donde el sheriff comía y espiaba: —¡Buenos días, sheriff! ¡En el castillo me enteré de todo! El sheriff se atragantó y bramó: —¡Es Reinaldo Hojaverde! ¡El gigante de la Banda Verde! ¡Corred, guardias! Demasiado tarde: ¡ya desaparecían entre los árboles! A salvo en el sendero, doña Rosa le apretó la mano a Juan, con cariño: —Dile a Robin y a los amigos que, si algún día necesitáis un lugar seguro, en la Aldea del Río nuestras tierras y nuestras casas también son vuestras.",
+  "cartoes": {
+    "itens": [
+      {
+        "id": "conta",
+        "emoji": "🧮",
+        "palavra": "CUENTA",
+        "silabas": [
+          "CUEN",
+          "TA"
+        ],
+        "opcoes": [
+          "TA",
+          "CUEN",
+          "TO"
+        ],
+        "pista": "La primera palabra del papel es: ¡cuenta! Forma… ¡cuenta!",
+        "fala": "Cuen… ta. ¡Cuenta! ¡El hombre de los números contó las monedas una por una!",
+        "distratoras": [
+          {
+            "texto": "TO",
+            "dica": "Con to, sale cuen… to. ¡Un cuento es para leerlo en la cama! Aquí escribimos cuen… ta. ¡Termina con a!"
+          }
+        ],
+        "dicaOrdem": "¡Ta va al final! ¿Qué trocito empieza la palabra… cuen… ta?"
+      },
+      {
+        "id": "paga",
+        "emoji": "🪙",
+        "palavra": "PAGADA",
+        "silabas": [
+          "PA",
+          "GA",
+          "DA"
+        ],
+        "opcoes": [
+          "GA",
+          "PE",
+          "DA",
+          "PA"
+        ],
+        "pista": "Ahora escribe que la deuda está: ¡pagada! Forma… ¡pagada!",
+        "fala": "Pa… ga… da. ¡Pagada! ¡La deuda está pagada del todo!",
+        "distratoras": [
+          {
+            "texto": "PE",
+            "dica": "Con pe, sale pe… ga… da. ¡Pegada con pegamento! Pero la deuda está pa… ga… da. ¡Empieza por pa, de pato!"
+          }
+        ],
+        "dicaOrdem": "¡Ese trocito viene después! Escucha el principio: pa… ga… da."
+      },
+      {
+        "id": "recibo",
+        "emoji": "🧾",
+        "palavra": "RECIBO",
+        "silabas": [
+          "RE",
+          "CI",
+          "BO"
+        ],
+        "opcoes": [
+          "CI",
+          "LE",
+          "BO",
+          "RE"
+        ],
+        "pista": "Por último, forma la palabra: ¡recibo!",
+        "fala": "Re… ci… bo. ¡Recibo! ¡Con el recibo firmado, las tierras de los campesinos están salvadas!",
+        "distratoras": [
+          {
+            "texto": "LE",
+            "dica": "Con le, sale le… ci… bo. Recibo empieza con el sonido fuerte de la erre, como ratón: ¡re… ci… bo!"
+          }
+        ],
+        "dicaOrdem": "¡Ese trocito viene después! Escucha el principio: re… ci… bo."
+      }
+    ]
+  },
+  "textos": {
+    "Ajude a escrever o papel da quitação! Escute a palavra e toque nas sílabas na ordem certa.": "¡Ayuda a escribir el papel de la deuda pagada! Escucha la palabra y toca las sílabas en el orden correcto.",
+    "No salão de jantar do casarão do Barão, Dona Rosa do Prado e seus vizinhos lavradores estão diante da mesa onde o Barão recebe o Xerife como convidado, com João Pequeno atrás disfarçado de ajudante de chapéu abaixado": "En el comedor de la casona del barón, doña Rosa del Prado y sus vecinos campesinos están ante la mesa donde el barón tiene de invitado al sheriff; detrás de ellos, Pequeño Juan va disfrazado de ayudante, con el sombrero calado hasta los ojos",
+    "📜 Hora de Pagar a Conta e Exigir o Recibo!": "📜 ¡Hora de pagar la cuenta y pedir el recibo!",
+    "📜 Escreva no recibo:": "📜 Escribe en el recibo:",
+    "CONTA": "CUENTA",
+    "RECIBO": "RECIBO",
+    "TESTEMUNHA": "TESTIGOS",
+    "🧮 Cem Moedas Conferidas na Mesa!": "🧮 ¡Cien monedas bien contadas en la mesa!",
+    "🧾 O Barão Assina o Recibo de Quitação!": "🧾 ¡El barón firma el recibo de la deuda pagada!",
+    "🎩 Recibo no Bolso — e Tchauzinho para o Xerife!": "🎩 El recibo, al bolsillo… ¡y adiós, sheriff!"
+  }
+}

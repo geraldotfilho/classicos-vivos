@@ -1,0 +1,57 @@
+{
+  "indice": 13,
+  "hash": "aec31dc7b8",
+  "capitulo": "✉️ Capítulo 39 • A Prova na Mesa do Xerife",
+  "titulo": "A Letra e o Carimbo da Mentira",
+  "texto": "Enquanto Mestra Marta destrancava a despensa e o mordomo roncava na poltrona da sala, rrronc, pfff, João Pequeno entrou na ponta dos pés no escritório do Xerife, que seguia fora na estrada. Queria achar uma prova de verdade para desmascarar a mentira da Flecha do Rei!\n\nSobre a mesa de madeira, escondido debaixo de livros de contas, ele achou um tesouro de papel: um rascunho de cartaz feito à mão, com a própria {{LETRA|LE • TRA|✍️}} e o {{CARIMBO|CA • RIM • BO|🔏}} roxo do Xerife, planejando o campeonato da Flecha de Ouro como armadilha para pegar Robin Hood!\n\nBem embaixo daquele rascunho, João encontrou uma {{CARTA|CAR • TA|✉️}} assinada pelo próprio Xerife. Nela, ele mandava os guardas montarem em segredo a barreira alta de tábuas no meio da praça, só para ninguém vencer o capitão!\n\nCom o coração batendo forte de alegria, João dobrou os dois papéis com cuidado e guardou bem fundo na túnica vermelha. Aquela letra e aquele carimbo derrubavam de vez a mentira de que o bando tinha invadido o castelo!",
+  "frases": [
+    [
+      "s1: Enquanto Mestra Marta destrancava a despensa e o mordomo roncava na poltrona da sala, rrronc, pfff, João Pequeno entrou na ponta dos pés no escritório do Xerife, que seguia fora na estrada.",
+      "s2: Queria achar uma prova de verdade para desmascarar a mentira da Flecha do Rei!"
+    ],
+    [
+      "s3: Sobre a mesa de madeira, escondido debaixo de livros de contas, ele achou um tesouro de papel: um rascunho de cartaz feito à mão, com a própria LETRA e o CARIMBO roxo do Xerife, planejando o campeonato da Flecha de Ouro como armadilha para pegar Robin Hood!"
+    ],
+    [
+      "s4: Bem embaixo daquele rascunho, João encontrou uma CARTA assinada pelo próprio Xerife.",
+      "s5: Nela, ele mandava os guardas montarem em segredo a barreira alta de tábuas no meio da praça, só para ninguém vencer o capitão!"
+    ],
+    [
+      "s6: Com o coração batendo forte de alegria, João dobrou os dois papéis com cuidado e guardou bem fundo na túnica vermelha.",
+      "s7: Aquela letra e aquele carimbo derrubavam de vez a mentira de que o bando tinha invadido o castelo!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No escritório do Xerife iluminado pela janela, João Pequeno de túnica vermelha segura maravilhado o rascunho carimbado de roxo do torneio e a carta da barreira sobre a escrivaninha de madeira",
+      "onde": [
+        "página 13: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "✉️ Um Tesouro de Papel na Mesa do Xerife!",
+      "onde": [
+        "página 13: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "LETRA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARIMBO",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "CARTA",
+      "onde": [
+        "página 13: dica ao passar o dedo na cena",
+        "página 14: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

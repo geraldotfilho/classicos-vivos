@@ -1,0 +1,73 @@
+{
+  "hash": "9eacacb171",
+  "capitulo": "🐴 Capítulo 40 • La salida por el portón grande",
+  "titulo": "¡A plena luz del día!",
+  "texto": "En el patio del castillo, Pequeño Juan volvió a ponerse la peluca naranja, el bigote postizo y el sombrerito minúsculo. Entre él y maestra Marta llenaron el carro de la cocina de cestos tapados con telas blancas: panes, quesos, frutas, un {{PASTEL|PAS • TEL|🍰}} dorado y tarros de {{MIEL|MIEL|🍯}} que sobraban de los impuestos injustos, ¡y la {{CARTA|CAR • TA|✉️}} del sheriff, bien guardada en el bolsillo!\n\nEn el portón grande del castillo, dos guardias de armadura gris dieron un paso al frente y cruzaron las lanzas: —¡Alto ahí! ¿Qué lleváis en ese carro?\n\nMaestra Marta respondió sin pestañear, muy segura: —¡Órdenes del sheriff! ¡Es la comida para su campamento del camino, y el guardia nuevo viene para protegerme! Juan puso cara seria, se colocó bien el sombrerito minúsculo ¡y se cuadró como un soldado!\n\nLos guardias reconocieron a la cocinera jefa de toda la vida, se aguantaron la risa al ver el sombrerito del gigante y abrieron el pesado portón: ¡ñiiiec! ¡Y hasta les dijeron adiós con la mano! El carro salió por la puerta principal, a plena luz del día, ¡camino del bosque de Sherwood!",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "bolo",
+        "frase": "¿Qué hay en el cesto?",
+        "opcoes": [
+          {
+            "texto": "HAY UN PASTEL EN EL CESTO.",
+            "certa": true
+          },
+          {
+            "texto": "HAY UN PASTOR EN EL CESTO.",
+            "dica": "¿Un pastor en el cesto? ¿Y dónde van a meterse sus ovejas? Mira bien el final: pastel termina en «el», y pastor termina en «or». ¡Lee otra vez!"
+          }
+        ],
+        "fala": "¡Eso es! Hay un pastel en el cesto.",
+        "emoji": "🍰"
+      },
+      {
+        "id": "mel",
+        "frase": "¿Y dentro del tarro?",
+        "opcoes": [
+          {
+            "texto": "HAY MIEDO EN EL TARRO.",
+            "dica": "¿Miedo en el tarro? ¡Uuuh, qué susto! ¡Mejor no lo abras! Las dos palabras empiezan igual, así que mira bien el final. ¡Lee otra vez, muy despacito!"
+          },
+          {
+            "texto": "HAY MIEL EN EL TARRO.",
+            "certa": true
+          }
+        ],
+        "fala": "¡Eso es! Hay miel en el tarro.",
+        "emoji": "🍯"
+      },
+      {
+        "id": "carta",
+        "frase": "¿Y la carta del sheriff?",
+        "opcoes": [
+          {
+            "texto": "LA CARTA ESTÁ EN EL BOLLO.",
+            "dica": "¿En el bollo? ¡Menudo bocadillo de papel! La palabra bolsillo es más larga y tiene un trocito escondido en medio: bol... si... llo. ¡Lee otra vez!"
+          },
+          {
+            "texto": "LA CARTA ESTÁ EN EL BOLSILLO.",
+            "certa": true
+          }
+        ],
+        "fala": "¡Eso es! La carta está en el bolsillo. Todo revisado: ¡ya se puede abrir el portón!",
+        "emoji": "✉️"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Mestra Marta e João a conferir a carroça antes do portão! Leia as duas frases e toque na que conta certinho o que está na história.": "¡Ayuda a maestra Marta y a Juan a revisar el carro antes de llegar al portón! Lee las dos frases y toca la que dice lo mismo que la historia.",
+    "No portão grande de pedra do castelo, Mestra Marta guia a carroça cheia de cestos cobertos enquanto João Pequeno de peruca laranja e chapeuzinho minúsculo bate continência para dois guardas sorridentes": "En el gran portón de piedra del castillo, maestra Marta guía el carro lleno de cestos tapados, mientras Pequeño Juan, con peluca naranja y sombrerito minúsculo, les hace el saludo militar a dos guardias sonrientes",
+    "🐴 Saindo pela Porta da Frente em Plena Luz do Dia!": "🐴 ¡Por la puerta principal y a plena luz del día!",
+    "🧺 Conferindo a carroça:": "🧺 Revisamos el carro:",
+    "BOLO": "PASTEL",
+    "MEL": "MIEL",
+    "🍰 Bolo Dourado Ajeitado Debaixo dos Panos!": "🍰 ¡Un pastel dorado, bien tapadito con telas!",
+    "🍯 Potes de Mel Brilhante Bem Guardados na Carroça!": "🍯 ¡Tarros de miel brillante, bien guardados en el carro!",
+    "✉️ Carta Carimbada no Bolso e Portão Grande Aberto!": "✉️ ¡La carta con su sello en el bolsillo y el portón grande abierto!",
+    "CARTA": "CARTA",
+    "Ordens": "Órdenes",
+    "portão": "portón"
+  }
+}

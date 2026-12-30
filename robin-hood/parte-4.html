@@ -597,6 +597,118 @@
                         { ini: 79.40, fim: 83.20, texto: 'Hope, hope — come and hope with me!' }
                     ]
                 }
+            },
+            /* Espanhol (2026-12-30): só o texto. Toca a gravação portuguesa, e `legendas` traduz cada verso, na mesma
+               ordem e nos mesmos tempos (docs/traducao/robin-hood-es/CANCOES.md) */
+            es: {
+                ui: { pausar: 'Parar la canción' },
+                3: {
+                    rotulo: 'Escuchar la canción de la Banda Verde (en portugués)',
+                    legendas: [
+                        'Cobraron a quien tiene poco,',
+                        'encerraron a Tomé:',
+                        'sin pruebas, todo mentira…',
+                        '¡y la Banda sigue en pie!',
+                        'Vestida de verde en Sherwood,',
+                        'que a nadie le falte el pan,',
+                        'defiende a quien tiene menos:',
+                        '¡Devolver no es robar!',
+                        'Marian les trajo lo verde,',
+                        'la corneta les llevó,',
+                        'y el gigante de aquel puente',
+                        '¡con su bastón se apuntó!',
+                        'Grillo entró por la ventana,',
+                        'sacó a su padre con tino,',
+                        'y la harina volvió a casa:',
+                        '¡pan para cada vecino!',
+                        'Vestida de verde en Sherwood,',
+                        'que a nadie le falte el pan,',
+                        'defiende a quien tiene menos:',
+                        '¡Devolver no es robar!'
+                    ]
+                },
+                10: {
+                    rotulo: 'Escuchar la canción de la Flecha de Oro (en portugués)',
+                    legendas: [
+                        'Sin permiso la tomó,',
+                        'con tablas tapó la diana;',
+                        'mas la flecha fue a las nubes',
+                        '¡y acertó de buena gana!',
+                        'Flecha de Oro del rey,',
+                        '¡se ganó en el torneo!',
+                        '¡Ay, sheriff, adiós, trofeo!',
+                        'Va diciendo: «¡Fue robada!»',
+                        '¡Qué trampa más mal montada!',
+                        '¡Se ganó una carcajada!',
+                        'Llueve harina en su sombrero,',
+                        'como nieve se quedó;',
+                        'dos guardias entre las cintas',
+                        '¡y el campeón se escapó!',
+                        'Flecha de Oro del rey,',
+                        '¡se ganó en el torneo!',
+                        '¡Ay, sheriff, adiós, trofeo!',
+                        'Va diciendo: «¡Fue robada!»',
+                        '¡Qué trampa más mal montada!',
+                        '¡Se ganó una carcajada!'
+                    ]
+                },
+                11: {
+                    rotulo: 'Escuchar cómo canturrea la reina (en portugués)',
+                    legendas: [
+                        'Flecha de Oro del rey,',
+                        '¡se ganó en el torneo!',
+                        '¡Ay, sheriff, adiós, trofeo!',
+                        'Va diciendo: «¡Fue robada!»',
+                        '¡Qué trampa más mal montada!',
+                        '¡Se ganó una carcajada!'
+                    ]
+                },
+                12: {
+                    rotulo: 'Escuchar la melodía en la plaza (en portugués)',
+                    legendas: [
+                        'Flecha de Oro del rey,',
+                        '¡se ganó en el torneo!',
+                        '¡Ay, sheriff, adiós, trofeo!',
+                        'Va diciendo: «¡Fue robada!»',
+                        '¡Qué trampa más mal montada!',
+                        '¡Se ganó una carcajada!'
+                    ]
+                },
+                17: {
+                    rotulo: 'Escuchar el himno Esperanzar (en portugués)',
+                    legendas: [
+                        'Cuando la noche es muy larga',
+                        'y la aldea está callada,',
+                        'corre el río, muy bajito,',
+                        'y deja la tierra mojada.',
+                        'Y en la tierra, sin apuro,',
+                        'la semilla, allá en lo oscuro,',
+                        'con la fuerza que despierta',
+                        '¡brota hasta en el suelo duro!',
+                        'Esperanzar, esperanzar',
+                        'no es sentarse a esperar:',
+                        'es levantarse y dar la mano,',
+                        '¡es sembrar y caminar!',
+                        'A solas soy una gotita,',
+                        '¡juntos tenemos fuerza de mar!',
+                        '¡Esperanzar, esperanzar!',
+                        'Uno canta en el mercado,',
+                        'otro canta en el molino:',
+                        'quien canta junto a su gente',
+                        'ya no va solo el camino.',
+                        'Que nos cierren la ventana,',
+                        'que echen la llave al portón:',
+                        'no hay ni reja ni muralla',
+                        'que encierre una canción.',
+                        'Esperanzar, esperanzar',
+                        'no es sentarse a esperar:',
+                        'es levantarse y dar la mano,',
+                        '¡es sembrar y caminar!',
+                        'A solas soy una gotita,',
+                        '¡juntos tenemos fuerza de mar!',
+                        '¡Esperanzar, esperanzar!'
+                    ]
+                }
             }
         };
 
@@ -616,7 +728,9 @@
             return {
                 ...base,
                 rotulo: doIdioma.rotulo || base.rotulo,
-                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, etapas: doIdioma.etapas || base.etapas } : {})
+                ...(gravada ? { src: doIdioma.src, versos: doIdioma.versos, etapas: doIdioma.etapas || base.etapas } : {}),
+                // Sem gravação própria (espanhol): toca a portuguesa, e `legendas` traduz os versos nos tempos dela
+                ...(!gravada && doIdioma.legendas ? { versos: base.versos.map((v, i) => ({ ...v, texto: doIdioma.legendas[i] || v.texto })) } : {})
             };
         }
 

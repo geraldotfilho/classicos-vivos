@@ -1,0 +1,68 @@
+{
+  "indice": 9,
+  "hash": "dd88462ba5",
+  "capitulo": "👂 Capítulo 68 • A Rainha Escuta",
+  "titulo": "Papel na mão, dúvida que vira certeza",
+  "texto": "A Rainha Leonor tinha um costume que o rei não tinha: ela sabia {{OUVIR|OU • VIR|👂}}. Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic. Na cozinha, ouviu o próprio mordomo do Xerife, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira.\n\nDepois veio Tainá, a guarda séria e justa. Tirou do bolso um papel dobradinho: o {{RECIBO|RE • CI • BO|🧾}} do imposto do pai, que planta na roça. — Majestade, o imposto do meu pai é dobrado. Está escrito aqui! A Rainha leu uma vez, leu outra vez, devagarinho. Não era conversa de feira: era papel assinado e gente que ouviu. A dúvida grande virou certeza: o Xerife andava enganando o rei.\n\nA Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo. — Ricardo, preciso falar do Xerife! O rei nem levantou os olhos: — Depois da festa, querida. Os bolinhos, como sempre, ganharam.\n\nEntão a Rainha subiu até a {{JANELA|JA • NE • LA|🪟}} mais alta do palácio. Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente. Ela não chamou ninguém. Ficou ali, firme, olhando. E pensando.",
+  "frases": [
+    [
+      "s1: A Rainha Leonor tinha um costume que o rei não tinha: ela sabia OUVIR.",
+      "s2: Entre as rosas, ouviu Dona Filó cantarolar, regando as flores: plic, plic.",
+      "s3: Na cozinha, ouviu o próprio mordomo do Xerife, trazido por Dona Celeste, contar o que o Xerife lhe confessou: a flecha do rei, pega escondido e perdida mesmo com a barreira."
+    ],
+    [
+      "s4: Depois veio Tainá, a guarda séria e justa.",
+      "s5: Tirou do bolso um papel dobradinho: o RECIBO do imposto do pai, que planta na roça.",
+      "s6: — Majestade, o imposto do meu pai é dobrado.",
+      "s7: Está escrito aqui!",
+      "s8: A Rainha leu uma vez, leu outra vez, devagarinho.",
+      "s9: Não era conversa de feira: era papel assinado e gente que ouviu.",
+      "s10: A dúvida grande virou certeza: o Xerife andava enganando o rei."
+    ],
+    [
+      "s11: A Rainha foi contar ao rei, que bocejava entre as almofadas, com um prato de bolinhos de mel equilibrado no colo.",
+      "s12: — Ricardo, preciso falar do Xerife!",
+      "s13: O rei nem levantou os olhos: — Depois da festa, querida.",
+      "s14: Os bolinhos, como sempre, ganharam."
+    ],
+    [
+      "s15: Então a Rainha subiu até a JANELA mais alta do palácio.",
+      "s16: Lá longe, nas colinas, apareciam pontinhos verdes, feito brotinhos de semente.",
+      "s17: Ela não chamou ninguém.",
+      "s18: Ficou ali, firme, olhando.",
+      "s19: E pensando."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "A Rainha Leonor escuta o mordomo do Xerife, Dona Celeste e a guarda Tainá, que mostra o recibo do imposto do pai; da janela alta, pontinhos verdes nas colinas",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "👂 A Rainha Escuta",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "OUVIR",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "RECIBO",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "JANELA",
+      "onde": [
+        "página 9: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

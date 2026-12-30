@@ -1,0 +1,64 @@
+{
+  "indice": 10,
+  "hash": "61429cdbba",
+  "capitulo": "🚪 Capítulo 21 • A Oficina Vazia",
+  "titulo": "Onde Foi Parar Clara Escarlate?",
+  "texto": "Na manhã seguinte, Lady Mariana e Grilo voltaram a Nortigão. Queriam contar a Clara, tintim por tintim, que todo mundo tinha escapado bem! Mas, quando dobraram a esquina, pararam de repente. A {{PORTA|POR • TA|🚪}} da oficina estava entreaberta, e os panos dos varais nem se mexiam.\n\nUm {{SILÊNCIO|SI • LÊN • CIO|🤫}} esquisito enchia a casinha. Nada de cantoria nem de tesoura. Lá dentro, o tacho maior estava virado de lado, e a tinta vermelha de flor e raiz tinha escorrido pelo chão, no meio dos panos azuis e amarelos. Rolos de tecido estavam caídos por todo canto.\n\nUma vizinha feirante chegou perto, de cesto no braço, olhou para os lados e cochichou: — Ontem, no fim da tarde, eu vi dois guardas entrarem aqui, bem apressados! Depois disso, mais nada. Ninguém na rua sabe explicar o {{SUMIÇO|SU • MI • ÇO|❓}} da nossa Clara.\n\nGrilo coçou a cabeça e girou para um lado e para o outro, feito pião, sem saber para onde correr. Mariana respirou fundo e olhou bem devagar para o chão. — Correr sem rumo não adianta, Grilo. Primeiro, vamos procurar as pistas com calma!",
+  "frases": [
+    [
+      "s1: Na manhã seguinte, Lady Mariana e Grilo voltaram a Nortigão.",
+      "s2: Queriam contar a Clara, tintim por tintim, que todo mundo tinha escapado bem!",
+      "s3: Mas, quando dobraram a esquina, pararam de repente.",
+      "s4: A PORTA da oficina estava entreaberta, e os panos dos varais nem se mexiam."
+    ],
+    [
+      "s5: Um SILÊNCIO esquisito enchia a casinha.",
+      "s6: Nada de cantoria nem de tesoura.",
+      "s7: Lá dentro, o tacho maior estava virado de lado, e a tinta vermelha de flor e raiz tinha escorrido pelo chão, no meio dos panos azuis e amarelos.",
+      "s8: Rolos de tecido estavam caídos por todo canto."
+    ],
+    [
+      "s9: Uma vizinha feirante chegou perto, de cesto no braço, olhou para os lados e cochichou: — Ontem, no fim da tarde, eu vi dois guardas entrarem aqui, bem apressados!",
+      "s10: Depois disso, mais nada.",
+      "s11: Ninguém na rua sabe explicar o SUMIÇO da nossa Clara."
+    ],
+    [
+      "s12: Grilo coçou a cabeça e girou para um lado e para o outro, feito pião, sem saber para onde correr.",
+      "s13: Mariana respirou fundo e olhou bem devagar para o chão.",
+      "s14: — Correr sem rumo não adianta, Grilo.",
+      "s15: Primeiro, vamos procurar as pistas com calma!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Dentro da oficina vazia e revirada de Clara Escarlate, a tinta vermelha de flor e raiz está derramada junto aos panos azuis e amarelos enquanto Lady Mariana e Grilo entram preocupados pela porta entreaberta",
+      "onde": [
+        "página 10: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🚪 A Oficina Revirada e o Sumiço de Clara",
+      "onde": [
+        "página 10: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PORTA",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SILÊNCIO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "SUMIÇO",
+      "onde": [
+        "página 10: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

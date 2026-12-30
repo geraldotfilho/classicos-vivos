@@ -1,0 +1,98 @@
+{
+  "hash": "060efc4505",
+  "capitulo": "🪵 Capítulo 34 • El cartel de los Juegos de Fuerza",
+  "titulo": "Un gigante con nombre nuevo",
+  "texto": "Después de la broma del carnicero, ¡la ciudad entera se reía bajito del sheriff! Rojo de rabia, cerró con llave los portones del {{CASTILLO|CAS • TI • LLO|🏰}} de Nottingham y llenó las calles de carteles que anunciaban una Feria de Juegos de Fuerza y Equilibrio: ¡quien ganara iba a trabajar de guardia allí dentro!\n\nAl día siguiente, debajo del Gran Roble, los amigos leían el cartel. Lady Marian comentó que el sheriff andaba demasiado nervioso con la flecha del rey. Pequeño Juan dio un salto, entusiasmado: —¡Me disfrazo, gano los juegos y trabajo allí dentro para descubrir qué esconde!\n\nPero ¿cómo se esconde a un gigante tan alto? Clara Escarlata sonrió, abrió su bolsa de tintorera y vistió a Juan con una túnica roja, sin nada de verde, una {{PELUCA|PE • LU • CA|🧡}} enorme de rizos color zanahoria, un bigotazo postizo con las puntas enroscadas ¡y un sombrerito minúsculo, haciendo equilibrio en lo más alto!\n\nCuando Juan dio una vueltecita, ¡Grillo rodó por la hierba de tanto reír! Solo faltaba un {{APODO|A • PO • DO|😄}} nuevo. —¿Qué tal Reinaldo Hojaverde? —propuso Grillo. Juan soltó una carcajada: ¡el sheriff era tan despistado que ni se iba a fijar en el nombre!",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "tunica",
+      "peruca",
+      "bigode",
+      "chapeu"
+    ],
+    "itens": [
+      {
+        "id": "tunica",
+        "palavra": "TÚNICA",
+        "silabas": "TÚ • NI • CA",
+        "falta": "N",
+        "posicao": 2,
+        "emoji": "👕",
+        "opcoes": [
+          "N",
+          "M",
+          "L"
+        ],
+        "dicas": {
+          "M": "Con la letra M dice túmica. ¡Parece un estornudo: a… a… túmica! Escucha otra vez: tú... ni... ca... ¡túnica!",
+          "L": "Con la letra L dice túlica. ¡Túlica es una palabra de mentirijillas! Escucha otra vez: tú... ni... ca... ¡túnica!"
+        }
+      },
+      {
+        "id": "peruca",
+        "palavra": "PELUCA",
+        "silabas": "PE • LU • CA",
+        "falta": "L",
+        "posicao": 2,
+        "emoji": "👨‍🦰",
+        "opcoes": [
+          "L",
+          "M",
+          "T"
+        ],
+        "dicas": {
+          "M": "Con la letra M dice pemuca. ¡Pemuca no existe ni en el País de las Tonterías! Escucha otra vez: pe... lu... ca... ¡peluca!",
+          "T": "Con la letra T dice petuca. ¡Parece el nombre de un hada muy despeinada! Escucha otra vez: pe... lu... ca... ¡peluca!"
+        }
+      },
+      {
+        "id": "bigode",
+        "palavra": "BIGOTE",
+        "silabas": "BI • GO • TE",
+        "falta": "G",
+        "posicao": 2,
+        "emoji": "🥸",
+        "opcoes": [
+          "G",
+          "S",
+          "D"
+        ],
+        "dicas": {
+          "S": "Con la letra S dice bisote. ¡Suena a besote, y Juan no necesita un beso, sino un disfraz! Escucha otra vez: bi... go... te... ¡bigote!",
+          "D": "Con la letra D dice bidote. Bidote, bidote… ¡Parece un trabalenguas! Escucha otra vez: bi... go... te... ¡bigote!"
+        }
+      },
+      {
+        "id": "chapeu",
+        "palavra": "SOMBRERO",
+        "silabas": "SOM • BRE • RO",
+        "falta": "B",
+        "posicao": 3,
+        "emoji": "🎩",
+        "opcoes": [
+          "B",
+          "P",
+          "T"
+        ],
+        "dicas": {
+          "P": "Con la letra P dice somprero. ¡Será el sombrero de ir a la compra! Escucha otra vez: som... bre... ro... ¡sombrero!",
+          "T": "Con la letra T dice somtrero. ¡Suena a trompeta atascada! Escucha otra vez: som... bre... ro... ¡sombrero!"
+        }
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Clara a vestir o disfarce de João! Em cada palavra falta uma letra. Fale a palavra bem devagarinho e toque na letra que falta.": "¡Ayuda a Clara a disfrazar a Juan! A cada palabra le falta una letra. Di la palabra muy despacito y toca la letra que falta.",
+    "Debaixo do Grande Carvalho, Clara Escarlate chega com uma túnica vermelha nas mãos para João Pequeno, um gigante bem mais alto que todos, ainda todo vestido de verde, enquanto os amigos olham o cartaz dos jogos": "Debajo del Gran Roble, Clara Escarlata llega con una túnica roja en las manos para Pequeño Juan, un gigante mucho más alto que los demás, todavía vestido de verde, mientras los amigos miran el cartel de los juegos",
+    "🪵 Clara Chega com a Túnica Vermelha para o Gigante": "🪵 Clara trae la túnica roja para el gigante",
+    "🎭 Complete a palavra e vista o disfarce:": "🎭 Completa la palabra y ponle el disfraz:",
+    "CASTELO": "CASTILLO",
+    "PERUCA": "PELUCA",
+    "APELIDO": "APODO",
+    "👕 A Túnica Vermelha Vestida!": "👕 ¡La túnica roja ya está puesta!",
+    "🧡 Uma Peruca de Cachinhos Laranja!": "🧡 ¡Una peluca de rizos naranjas!",
+    "🥸 Um Bigodão de Pontas Enroladas!": "🥸 ¡Un bigotazo con las puntas enroscadas!",
+    "🎩 E o Chapeuzinho Minúsculo lá no Alto!": "🎩 ¡Y el sombrerito minúsculo, en lo más alto!"
+  }
+}

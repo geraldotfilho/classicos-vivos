@@ -1,0 +1,245 @@
+{
+  "indice": 4,
+  "hash": "1eeff66058",
+  "capitulo": "🧺 Capítulo 30 • A Barraca Mais Animada da Feira",
+  "titulo": "Três Vezes Mais Barato!",
+  "texto": "Na praça de Nortigão, as barracas estavam quietas e tristes por causa do novo imposto do Xerife. As famílias olhavam os preços altos, balançavam a cabeça e iam embora sem comprar nada. Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos.\n\nRobin bateu palmas e gritou bem alegre: — Carne boa pelo preço justo, três vezes mais barato! Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali. Todo mundo queria presunto, {{COSTELA|COS • TE • LA|🥩}} macia, {{ASSADO|AS • SA • DO|🍗}} dourado e {{LINGUIÇA|LIN • GUI • ÇA|🌭}} cheirosa!\n\nA balança subia e descia: tlim, tlim! Robin ainda botava um pedacinho a mais em cada embrulho, sem perder o sorriso. Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?\n\nLá no fundo da praça, de manto roxo, o Xerife espiava tudo de olhos arregalados. Nem desconfiava de que debaixo daquele avental branco estava Robin Hood! Pelo contrário, esfregou as mãos com um sorriso ganancioso: achava que tinha encontrado o bobo perfeito para passar a perna!",
+  "frases": [
+    [
+      "s1: Na praça de Nortigão, as barracas estavam quietas e tristes por causa do novo imposto do Xerife.",
+      "s2: As famílias olhavam os preços altos, balançavam a cabeça e iam embora sem comprar nada.",
+      "s3: Nessa hora, Robin parou a carroça de Mestre Bento, ajeitou o avental branco e pendurou a balança de pratos."
+    ],
+    [
+      "s4: Robin bateu palmas e gritou bem alegre: — Carne boa pelo preço justo, três vezes mais barato!",
+      "s5: Num piscar de olhos, uma fila animada de mães, pais, avós e crianças se formou ali.",
+      "s6: Todo mundo queria presunto, COSTELA macia, ASSADO dourado e LINGUIÇA cheirosa!"
+    ],
+    [
+      "s7: A balança subia e descia: tlim, tlim!",
+      "s8: Robin ainda botava um pedacinho a mais em cada embrulho, sem perder o sorriso.",
+      "s9: Os feirantes cochichavam de boca aberta, e dois guardas de armadura cinza coçavam o capacete: quem era aquele açougueiro tão maluco com as contas?"
+    ],
+    [
+      "s10: Lá no fundo da praça, de manto roxo, o Xerife espiava tudo de olhos arregalados.",
+      "s11: Nem desconfiava de que debaixo daquele avental branco estava Robin Hood!",
+      "s12: Pelo contrário, esfregou as mãos com um sorriso ganancioso: achava que tinha encontrado o bobo perfeito para passar a perna!"
+    ]
+  ],
+  "comandoAtividade": "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "costela",
+        "frase": "Olha a COSTELA, macia e ___!",
+        "opcoes": [
+          {
+            "texto": "BOA",
+            "dica": "Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!"
+          },
+          {
+            "texto": "BELA",
+            "certa": true
+          },
+          {
+            "texto": "MOLE",
+            "dica": "Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!"
+          }
+        ],
+        "rima": "ELA",
+        "fala": "Olha a costela, macia e bela! Costela, bela: rimou!",
+        "emoji": "🥩"
+      },
+      {
+        "id": "assado",
+        "frase": "Olha o ASSADO, quentinho e ___!",
+        "opcoes": [
+          {
+            "texto": "CHEIROSO",
+            "dica": "Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!"
+          },
+          {
+            "texto": "MACIO",
+            "dica": "Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!"
+          },
+          {
+            "texto": "DOURADO",
+            "certa": true
+          }
+        ],
+        "rima": "ADO",
+        "fala": "Olha o assado, quentinho e dourado! Assado, dourado: rimou!",
+        "emoji": "🍗"
+      },
+      {
+        "id": "linguica",
+        "frase": "Olha a LINGUIÇA, que espanta a ___!",
+        "opcoes": [
+          {
+            "texto": "PREGUIÇA",
+            "certa": true
+          },
+          {
+            "texto": "FOME",
+            "dica": "Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!"
+          },
+          {
+            "texto": "SEDE",
+            "dica": "Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!"
+          }
+        ],
+        "rima": "IÇA",
+        "fala": "Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!",
+        "emoji": "🌭"
+      }
+    ]
+  },
+  "atividadeCompleta": {
+    "tipo": "escolha",
+    "rotulo": "📣 Versinho do açougueiro:",
+    "itens": [
+      {
+        "id": "costela",
+        "emoji": "🥩",
+        "frase": "Olha a COSTELA, macia e ___!",
+        "rima": "ELA",
+        "fala": "Olha a costela, macia e bela! Costela, bela: rimou!",
+        "opcoes": [
+          {
+            "texto": "BOA",
+            "dica": "Macia e boa? É gostoso, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!"
+          },
+          {
+            "texto": "BELA",
+            "certa": true
+          },
+          {
+            "texto": "MOLE",
+            "dica": "Macia e mole? Até combina, mas não rima! Costela termina com o som ela. Procure a palavra que termina com ela também!"
+          }
+        ]
+      },
+      {
+        "id": "assado",
+        "emoji": "🍗",
+        "frase": "Olha o ASSADO, quentinho e ___!",
+        "rima": "ADO",
+        "fala": "Olha o assado, quentinho e dourado! Assado, dourado: rimou!",
+        "opcoes": [
+          {
+            "texto": "CHEIROSO",
+            "dica": "Quentinho e cheiroso? Que delícia, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!"
+          },
+          {
+            "texto": "MACIO",
+            "dica": "Quentinho e macio? Hummm, mas não rima! Assado termina com o som ado. Procure a palavra que termina com ado também!"
+          },
+          {
+            "texto": "DOURADO",
+            "certa": true
+          }
+        ]
+      },
+      {
+        "id": "linguica",
+        "emoji": "🌭",
+        "frase": "Olha a LINGUIÇA, que espanta a ___!",
+        "rima": "IÇA",
+        "fala": "Olha a linguiça, que espanta a preguiça! Linguiça, preguiça: rimou!",
+        "opcoes": [
+          {
+            "texto": "PREGUIÇA",
+            "certa": true
+          },
+          {
+            "texto": "FOME",
+            "dica": "Espanta a fome? Espanta mesmo, mas não rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!"
+          },
+          {
+            "texto": "SEDE",
+            "dica": "Espanta a sede? Linguiça dá é mais sede! E nem rima! Linguiça termina com o som iça. Procure a palavra que termina com iça também!"
+          }
+        ]
+      }
+    ]
+  },
+  "textos": [
+    {
+      "texto": "Na feira, quem vende chama a freguesia com versinhos que rimam! Ajude Robin: escute o versinho e toque na palavra que rima.",
+      "onde": [
+        "página 4: instrução da atividade"
+      ]
+    },
+    {
+      "texto": "Na feira de Nortigão, Robin de avental branco atende uma fila animada de famílias diversas com presuntos, costelas, assados e linguiças na carroça de açougueiro enquanto o Xerife espia ao fundo",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧺 Carne Boa pelo Preço Justo na Feira!",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "📣 Versinho do açougueiro:",
+      "onde": [
+        "página 4: rótulo da faixa do pedido"
+      ]
+    },
+    {
+      "texto": "COSTELA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "ASSADO",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LINGUIÇA",
+      "onde": [
+        "página 4: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "🥩 Costela Macia Embrulhada para a Família!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🍗 Frango Assado Dourado no Balcão!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "🌭 Linguiça Cheirosa e Fila Inteira Sorrindo!",
+      "onde": [
+        "página 4 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ],
+  "sincronia": {
+    "narracaoEtapas": [
+      {
+        "frase": "p4-s6",
+        "palavra": "COSTELA"
+      },
+      {
+        "frase": "p4-s7",
+        "palavra": "balança"
+      },
+      {
+        "frase": "p4-s8",
+        "palavra": "embrulho"
+      }
+    ]
+  }
+}

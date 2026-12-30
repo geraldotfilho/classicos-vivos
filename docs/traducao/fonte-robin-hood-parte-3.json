@@ -561,7 +561,8 @@
     {
       "texto": "🦌 Olhe Ali o Seu Rebanho!",
       "onde": [
-        "página 6: selo da Lente da Realidade"
+        "página 6: selo da Lente da Realidade",
+        "selo, botão ou placa que o controlador da cena escreve"
       ]
     },
     {
@@ -983,6 +984,24 @@
       "texto": "✉️ Carta Carimbada no Bolso e Portão Grande Aberto!",
       "onde": [
         "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "😮 O Queixo do Xerife Caiu até o Joelho!",
+      "onde": [
+        "selo, botão ou placa que o controlador da cena escreve"
+      ]
+    },
+    {
+      "texto": "📯 Tuuu, Tuuu, Tuuu! Três Sopros da Corneta!",
+      "onde": [
+        "selo, botão ou placa que o controlador da cena escreve"
+      ]
+    },
+    {
+      "texto": "🌳 O Bando Verde Surge de Trás das Árvores!",
+      "onde": [
+        "selo, botão ou placa que o controlador da cena escreve"
       ]
     },
     {

@@ -1,0 +1,64 @@
+{
+  "indice": 12,
+  "hash": "3abe061d23",
+  "capitulo": "🧣 Capítulo 23 • O Lenço na Janela Alta",
+  "titulo": "Clara Não Fica Esperando Parada",
+  "texto": "Quando o céu ficou dourado de fim de tarde, Robin, Mariana, João Pequeno e Grilo chegaram pertinho da Torre Velha. Os quatro se esconderam atrás das árvores e prenderam a respiração. João Pequeno, grandão como era, precisou de dois troncos só para ele!\n\nDe repente, lá no alto, alguma coisa se mexeu numa {{JANELA|JA • NE • LA|🪟}} estreita de pedra. Era um {{LENÇO|LEN • ÇO|🧣}} vermelho, já bem mais curtinho, balançando ao vento! Clara estava espiando lá de cima, com um sorriso de orelha a orelha. Ela já tinha visto os amigos na mata!\n\nClara não tinha ficado parada, esperando socorro. Lá de cima, ela tinha observado tudo: quando a lua subia, o {{GUARDA|GUAR • DA|🛡️}} da portinha sempre cochilava sentado. E roncava tão alto que as folhas tremiam: rrronc, pfff, rrronc! O capacete ia escorregando, escorregando, até tampar o nariz dele.\n\nAgora, Clara balançava o lenço apontando para os fundos da torre. Era ali que o muro ficava mais baixo, bom para jogar uma corda. Lá embaixo, Robin piscou para ela, bem devagar: recado entendido! — Essa Clara pensa em tudo! — cochichou João Pequeno.",
+  "frases": [
+    [
+      "s1: Quando o céu ficou dourado de fim de tarde, Robin, Mariana, João Pequeno e Grilo chegaram pertinho da Torre Velha.",
+      "s2: Os quatro se esconderam atrás das árvores e prenderam a respiração.",
+      "s3: João Pequeno, grandão como era, precisou de dois troncos só para ele!"
+    ],
+    [
+      "s4: De repente, lá no alto, alguma coisa se mexeu numa JANELA estreita de pedra.",
+      "s5: Era um LENÇO vermelho, já bem mais curtinho, balançando ao vento!",
+      "s6: Clara estava espiando lá de cima, com um sorriso de orelha a orelha.",
+      "s7: Ela já tinha visto os amigos na mata!"
+    ],
+    [
+      "s8: Clara não tinha ficado parada, esperando socorro.",
+      "s9: Lá de cima, ela tinha observado tudo: quando a lua subia, o GUARDA da portinha sempre cochilava sentado.",
+      "s10: E roncava tão alto que as folhas tremiam: rrronc, pfff, rrronc!",
+      "s11: O capacete ia escorregando, escorregando, até tampar o nariz dele."
+    ],
+    [
+      "s12: Agora, Clara balançava o lenço apontando para os fundos da torre.",
+      "s13: Era ali que o muro ficava mais baixo, bom para jogar uma corda.",
+      "s14: Lá embaixo, Robin piscou para ela, bem devagar: recado entendido!",
+      "s15: — Essa Clara pensa em tudo! — cochichou João Pequeno."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Ao entardecer diante da Torre Velha, Clara acena da janela alta com seu lenço vermelho-escarlate para Robin, Mariana, João Pequeno e Grilo escondidos na mata enquanto o guarda cochila na portinha",
+      "onde": [
+        "página 12: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🧣 O Sinal de Clara na Janela da Torre",
+      "onde": [
+        "página 12: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "JANELA",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "LENÇO",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "GUARDA",
+      "onde": [
+        "página 12: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}

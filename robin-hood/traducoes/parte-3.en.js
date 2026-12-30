@@ -1,6 +1,6 @@
 /* Robin Hood — Parte 3 — en
    Gerado por tools/traducao-capitulos.mjs a partir de docs/traducao/robin-hood-en/parte-3/en/ (não edite aqui: edite as páginas e monte de novo).
-   Equipe e fluxo: docs/EQUIPE-TRADUCAO-INGLES.md. Confira com: npm run conferir:traducoes */
+   Equipe e fluxo: docs/EQUIPE-TRADUCAO.md. Confira com: npm run conferir:traducoes */
 (window.TRADUCOES = window.TRADUCOES || {})["en"] = {
     obra: "Robin Hood",
     fim: {
@@ -363,6 +363,9 @@
         "Howard Pyle e lendas tradicionais": "Howard Pyle and traditional legends",
         "🏹 O Bando Verde agora tem sete amigos, a carta carimbada do Xerife e o recibo da Flecha de Ouro nas mãos! Na próxima parte, um cantor de feira vai levar a história do Bando Verde pelo reino inteiro.": "🏹 The Green Band now have seven friends, and they’ve got the letter with the Sheriff’s seal and the receipt for the Golden Arrow safe in their hands! In the next part, a market singer will carry the story of the Green Band all across the kingdom.",
         "Ir para a Parte 4: A Canção de Cauã": "Read Part 4: Cauã’s Song",
+        "😮 O Queixo do Xerife Caiu até o Joelho!": "😮 The Sheriff’s Jaw Dropped All the Way to His Knees!",
+        "📯 Tuuu, Tuuu, Tuuu! Três Sopros da Corneta!": "📯 Tooo, Tooo, Tooo! Three Blasts on the Horn!",
+        "🌳 O Bando Verde Surge de Trás das Árvores!": "🌳 Out Pops the Green Band from Behind the Trees!",
         "Na feira colorida de Nortigão diante do castelo, Robin Hood de avental branco, João Pequeno de peruca laranja e chapeuzinho minúsculo e Mestra Marta de colher de pau sorriem com cestas e provas": "At Nottingham’s colourful market, in front of the castle, Robin Hood in a white apron, Little John in an orange wig and a teeny-tiny hat, and Mistress Marta with a wooden spoon are all smiling, holding baskets and their proof",
         "🧺 O Açougueiro e a Cozinha do Castelo": "🧺 The Butcher and the Castle Kitchen",
         "FEIRA": "MARKET",

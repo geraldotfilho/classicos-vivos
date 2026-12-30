@@ -1,0 +1,62 @@
+{
+  "hash": "5e9c5021e4",
+  "capitulo": "💧 Capítulo 58 • El Gran Roble, rodeado",
+  "titulo": "El agua borra las huellas",
+  "texto": "Sin perder tiempo, Cauá señaló la orilla poco profunda del {{ARROYO|A • RRO • YO|💧}} Hondo, detrás del tronco: —¡Ve por el agua, Marian! ¡El agua que corre borra las huellas! Robin miró a su amiga y asintió con firmeza: con las tres pruebas en la bolsa de la cintura, ¡ella tenía que escapar!\n\nPara abrir camino, Pequeño Juan dio un paso de gigante y, ¡pumba!, chocó con tres guardias a la vez, que cayeron sentados en la hierba blandita como si fueran bolos. Marian aprovechó el lío y salió corriendo por el agua, salpicando a cada paso: ¡chap, chap!\n\nEn un momento, desapareció, sana y salva, entre los árboles de la otra orilla. Gisberto corrió hasta el agua, se agachó y frunció el ceño: ¡la corriente se había llevado todo el {{RASTRO|RAS • TRO|👣}}! ¡Las tres pruebas estaban a salvo!\n\nRodeados por todas partes, Robin, Pequeño Juan, Grillo, maese Tomé, Clara, maestra Marta y Cauá levantaron las manos, sin peleas y sin un rasguño. Los guardias le quitaron el laúd a Cauá y se llevaron a los siete a la {{PRISIÓN|PRI • SIÓN|🔒}} de piedra. Iban con la cabeza baja, pero por el camino se miraban con firmeza: ¡Marian estaba libre, y las pruebas estaban a salvo!",
+  "cartoes": {
+    "ordem": [
+      "mariana",
+      "foge",
+      "pelo",
+      "riacho"
+    ],
+    "itens": [
+      {
+        "id": "foge",
+        "palavra": "HUYE",
+        "emoji": "🏃",
+        "dica": "¿Quién huye con las pruebas? ¡Empieza por su nombre!"
+      },
+      {
+        "id": "trilha",
+        "palavra": "SENDERO",
+        "emoji": "👣",
+        "dica": "¿Por el sendero? ¡Ay, no! ¡En el sendero quedan las huellas, y Gisberto encontraría a Marian! ¿Dónde hay agua para borrar el rastro?"
+      },
+      {
+        "id": "mariana",
+        "palavra": "MARIAN",
+        "emoji": "👜"
+      },
+      {
+        "id": "riacho",
+        "palavra": "ARROYO",
+        "emoji": "💧",
+        "dica": "¡Casi! Antes de arroyo faltan las palabritas que unen la frase: Marian huye… por el… arroyo.",
+        "acao": "celebrarFugaRiacho"
+      },
+      {
+        "id": "pelo",
+        "palavra": "POR EL",
+        "emoji": "➡️",
+        "dica": "¡Por el va justo antes del lugar! Lee lo que ya has formado y mira qué falta."
+      }
+    ]
+  },
+  "textos": {
+    "Monte a frase que mostra como Mariana salva as provas! Atenção: uma palavra não entra, porque deixaria pegadas.": "¡Forma la frase que cuenta cómo salva Marian las pruebas! Atención: una palabra sobra, porque dejaría huellas.",
+    "Ao amanhecer na clareira do Grande Carvalho junto ao Riacho Fundo, Cauã aponta a água corrente para Lady Mariana enquanto os guardas e Gisberto fecham o cerco ao fundo": "Al amanecer, en el claro del Gran Roble, junto al Arroyo Hondo, Cauá le señala el agua que corre a lady Marian mientras, al fondo, los guardias y Gisberto cierran el cerco",
+    "💧 Cauã Mostra a Saída pelo Riacho Fundo!": "💧 ¡Cauá muestra la salida por el Arroyo Hondo!",
+    "Como Mariana salva as provas?": "¿Cómo salva Marian las pruebas?",
+    "RIACHO": "ARROYO",
+    "RASTRO": "RASTRO",
+    "PRISÃO": "PRISIÓN",
+    "pof": "pumba",
+    "tchibum": "chap",
+    "tchibum, tchibum": "chap, chap",
+    "agachou": "agachó",
+    "se agachou e franziu a testa": "se agachó y frunció el ceño",
+    "ergueram": "levantaron",
+    "ergueram as mãos": "levantaron las manos"
+  }
+}

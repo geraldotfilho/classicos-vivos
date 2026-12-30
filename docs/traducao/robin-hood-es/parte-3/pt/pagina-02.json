@@ -1,0 +1,55 @@
+{
+  "indice": 2,
+  "hash": "520a73deae",
+  "capitulo": "🌳 Capítulo 28 • O Cartaz e a Feira Cara",
+  "titulo": "Uma Ideia de Avental Branco",
+  "texto": "Debaixo do Grande Carvalho, os seis amigos cercavam a mesa: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho. Ali estava o cartaz tirado do muro por Mariana e a notícia que Grilo trouxe da {{FEIRA|FEI • RA|🧺}}.\n\nO papel acusava Robin de invadir o castelo e roubar a Flecha do Rei! Ele arregalou os olhos: — Invadir o castelo? Mas eu ganhei essa flecha no campeonato diante da praça inteira! Ninguém sabia que o Xerife tinha pego a flecha escondido. Grilo suspirou: com o novo imposto, o {{PREÇO|PRE • ÇO|🏷️}} subiu tanto que ele viu famílias voltando de cesta quase vazia, sem conseguir pagar.\n\nRobin coçou o queixo, de olho brilhando: — Vou à feira vestido de açougueiro, de {{AVENTAL|A • VEN • TAL|🥼}} branco e tudo! Vendo carne boa pelo valor justo e deixo o Xerife zonzo! João Pequeno riu alto e combinou de esperar prontinho na borda da mata.\n\nClara puxou da bolsa uma camisa simples e um chapéu comum, sem um fiozinho verde. Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!",
+  "frases": [
+    [
+      "s1: Debaixo do Grande Carvalho, os seis amigos cercavam a mesa: Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate, de camisa verde e lenço vermelho curtinho.",
+      "s2: Ali estava o cartaz tirado do muro por Mariana e a notícia que Grilo trouxe da FEIRA."
+    ],
+    [
+      "s3: O papel acusava Robin de invadir o castelo e roubar a Flecha do Rei!",
+      "s4: Ele arregalou os olhos: — Invadir o castelo?",
+      "s5: Mas eu ganhei essa flecha no campeonato diante da praça inteira!",
+      "s6: Ninguém sabia que o Xerife tinha pego a flecha escondido.",
+      "s7: Grilo suspirou: com o novo imposto, o PREÇO subiu tanto que ele viu famílias voltando de cesta quase vazia, sem conseguir pagar."
+    ],
+    [
+      "s8: Robin coçou o queixo, de olho brilhando: — Vou à feira vestido de açougueiro, de AVENTAL branco e tudo!",
+      "s9: Vendo carne boa pelo valor justo e deixo o Xerife zonzo!",
+      "s10: João Pequeno riu alto e combinou de esperar prontinho na borda da mata."
+    ],
+    [
+      "s11: Clara puxou da bolsa uma camisa simples e um chapéu comum, sem um fiozinho verde.",
+      "s12: Robin piscou para os amigos: bem cedinho, ia para a estrada encontrar um açougueiro e pôr o plano de pé!"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Debaixo do Grande Carvalho, Robin, Lady Mariana, João Pequeno, Mestre Tomé, Grilo e Clara Escarlate cercam a mesa com o cartaz de Procura-se enquanto Clara separa uma camisa simples",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "🌳 O Cartaz Novo e o Plano do Avental Branco",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PREÇO",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "AVENTAL",
+      "onde": [
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}
