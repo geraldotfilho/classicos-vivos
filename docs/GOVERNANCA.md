@@ -49,6 +49,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/estudos/SONS-ROBIN-HOOD.md` | Sons das animações de *Robin Hood* Partes 2 a 5: o que o humano escolheu |
 | `docs/RECEITA-VIDEOCLIPE.md` | videoclipe ou trailer com IA a partir de uma obra (Google Flow e Three.js), com *Esperançar* como exemplo; lições no §11 |
 | `docs/EQUIPE-SWARM.md` | equipe no Antigravity: papéis, **modelos em vigor**, fluxo e abertura |
+| `docs/EQUIPE-TRADUCAO.md` | tradução de qualquer livro para qualquer idioma: equipe, arquivos, ferramenta, papéis e lições; glossário por obra e idioma em `docs/traducao/GLOSSARIO-*.md` |
 | `docs/EQUIPE-TRADUCAO-INGLES.md` | equipe e fluxo da tradução inglesa, com `docs/traducao/GLOSSARIO-ROBIN-HOOD-EN.md` |
 | `docs/RECEITA-COORDENADOR-CLAUDE.md` | como o Claude coordena uma equipe de subagentes |
 
@@ -61,6 +62,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/PLANO-VIAGEM-AO-CENTRO-DA-TERRA.md` | a transposição, *Uma Nova Viagem ao Centro da Terra*: a próxima adaptação; a escrita espera o humano pedir |
 | `docs/pesquisa/ROBIN-HOOD.md`, `docs/pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md` | fontes conferidas |
 | `docs/pesquisa/VIAGEM-CLASSICO-ORIGINAL.md` | o romance de Verne, capítulo a capítulo |
+| `docs/pesquisa/VIAGEM-CLASSICO-FRANCES.md` | nomes, termos e frases exatas de Verne em francês, com fonte, para a tradução |
 | `docs/revisao/FIDELIDADE-VOLUME-2.md` | revisão feita; o que espera decisão está no `BACKLOG.md` |
 | `docs/estudos/EDITORA-CLASSICOS-VIVOS.md` | ideia guardada, sem pedido do humano |
 

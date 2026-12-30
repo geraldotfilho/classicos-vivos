@@ -140,3 +140,6 @@ O humano leu o posfácio publicado e abriu três Issues. As duas primeiras elogi
 - **Voz**: só as 65 frases novas ou mudadas, uma fala por pedido, emendadas nas páginas 6, 8 e 9. Sem o Whisper, a conferência foi por alinhamento de fonemas (`pocketsphinx`, com pronúncia aproximada do português): mediana de 0,04 s de diferença nas páginas antigas, e todas as palavras de peso ouvidas nas novas. Uma etiqueta curta ("disse Grauben.") veio com um som a mais e ganhou companhia no texto; duas falas em que o "não" quase sumia foram regravadas.
 - **Pontos de escuta**: a passagem da voz antiga para a nova no meio da página 7 e da página 9, "Dormindo" (Hans) e "Criança inventa?" (o tio).
 - **Lição**: provocação ao leitor precisa de preparação, como a piada (receita §6). E, antes de dizer "isto não está na nossa história", procure nas partes publicadas.
+
+## 11. Francês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-4/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.

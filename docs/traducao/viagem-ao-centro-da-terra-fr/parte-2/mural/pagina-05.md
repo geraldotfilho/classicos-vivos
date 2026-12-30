@@ -12,3 +12,10 @@ Notas em `pagina-05-ciencia.md` e `pagina-05-ouvido.md`.
 6. ouvido 7: **aceita** na segunda forma: « il a fouillé tout au fond et il en a sorti la gourde ».
 7. ouvido 8: **ajustada**. « Et puis j'ai regardé la bouche de mon oncle. »
 8. Minhas: « Je n'en savais rien » responde ao « Il n'en savait rien » do capítulo 15; « un jour, il avait promis ».
+
+## @revisor-final
+
+1. « il a calé ma tête contre lui » (português: « no colo dele »): fica, porque é o que o desenho mostra.
+2. « quand il fait une promesse, il la tient » e o pão na boca, iguais à Parte 1 (cap. 2).
+
+FECHADA

@@ -139,7 +139,7 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             titulo: 'Thermomètre',
             alt: 'Ancien thermomètre en verre, à côté de son étui',
             credito: 'Photo : Wikimedia Commons (CC BY-SA 4.0)',
-            texto: 'C’est l’instrument qui mesure la température : il montre si quelque chose est chaud ou froid. Dans le petit tube de verre, il y a un liquide qui s’allonge quand il chauffe et qui rétrécit quand il refroidit.',
+            texto: 'C’est l’instrument qui mesure la température : il montre si quelque chose est chaud ou froid. Dans le petit tube de verre, il y a un liquide qui monte quand il chauffe et qui descend quand il refroidit.',
             exemplo: 'On s’en sert aussi pour voir si on a de la fièvre, ou pour savoir quelle température il fait aujourd’hui !'
         },
         'bussola': {
@@ -154,13 +154,13 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             alt: 'Canyon profond, avec de hautes parois de roche et un fleuve tout en bas',
             credito: 'Photo : Wikimedia Commons (CC BY 3.0)',
             texto: 'C’est un précipice, un canyon ou un trou si profond qu’on a le vertige rien qu’en regardant en bas. Parfois, on ne voit même pas le fond.',
-            exemplo: 'Il leur faut des millions d’années, mais les fleuves peuvent creuser d’énormes abîmes dans la roche, comme le Grand Canyon.'
+            exemplo: 'En quelques millions d’années, un fleuve peut creuser d’énormes abîmes dans la roche, comme le Grand Canyon.'
         },
         'cratera': {
             titulo: 'Cratère',
             alt: 'Vue aérienne d’un grand cratère volcanique au sommet d’une montagne',
             credito: 'Photo : Wikimedia Commons (domaine public)',
-            texto: 'C’est le grand creux en forme de bol, à la bouche d’un volcan. Ce sont des explosions qui l’ont formé, en ouvrant un passage dans la roche.',
+            texto: 'C’est le grand creux en forme de bol, au sommet d’un volcan. Ce sont des explosions qui l’ont formé, en ouvrant un passage dans la roche.',
             exemplo: 'La Lune aussi est pleine de cratères, mais les siens viennent de pierres de l’espace qui se sont écrasées sur son sol !'
         },
         'lava': {
@@ -174,7 +174,7 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             titulo: 'Coquillage fossile',
             alt: 'Coquillage ancien en spirale (une ammonite), conservé dans une pierre',
             credito: 'Photo : Wikimedia Commons (CC BY-SA 3.0)',
-            texto: 'C’est la petite maison dure qui protège certains animaux de la mer. Quand on trouve des coquillages prisonniers de la pierre, dans une montagne, c’est la preuve qu’il y a des millions d’années, cet endroit était au fond de la mer !',
+            texto: 'C’est la petite maison dure qui protège certains animaux de la mer. Quand on trouve des coquillages prisonniers de la pierre, dans une montagne, c’est la preuve que cet endroit, il y a des millions d’années, était au fond de la mer !',
             exemplo: 'Même en haut de la plus haute montagne du monde, l’Everest, les scientifiques ont trouvé des coquillages de mer changés en pierre.'
         },
         'fossil': {
@@ -220,11 +220,11 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             exemplo: 'Pour savoir à quelle distance est l’orage, compte les secondes entre l’éclair et le tonnerre. Chaque fois que tu comptes 3 secondes, ça fait environ 1 kilomètre !'
         },
         'cogumelo': {
-            titulo: 'Champignons',
+            titulo: 'Champignon',
             alt: 'Groupe de champignons qui poussent ensemble dans la forêt',
             credito: 'Photo : Wikimedia Commons (CC BY 3.0)',
             texto: 'Les champignons ne sont ni des plantes ni des animaux : ils forment un groupe à part ! Ils n’ont pas besoin de la lumière du soleil pour se nourrir. Et ils aident la nature : ils changent les vieilles feuilles et les vieux troncs en bonne terre.',
-            exemplo: 'Il y a environ 400 millions d’années vivait un être géant, haut comme une maison : Prototaxites. Était-ce un énorme champignon ? Certains scientifiques pensent que oui, d’autres que non !'
+            exemplo: 'Il y a environ 400 millions d’années vivait un être vivant haut comme une maison. On l’appelle Prototaxites. Était-ce un énorme champignon ? Certains scientifiques pensent que oui, d’autres que non !'
         },
         'ictiossauro': {
             titulo: 'Ichtyosaure',
@@ -245,7 +245,7 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             alt: 'Le geyser Strokkur, en Islande, qui lance vers le ciel un haut jet d’eau chaude',
             credito: 'Photo : Wikimedia Commons (CC BY-SA 2.0)',
             texto: 'C’est une source naturelle dont l’eau est chauffée sous la terre par des roches très chaudes. En bas, l’eau devient si chaude que la pression la fait jaillir : un très haut jet d’eau et de vapeur sort du sol !',
-            exemplo: 'En Islande, le geyser Strokkur lance un jet qui peut monter jusqu’à vingt mètres. Et quelques minutes plus tard, il recommence !'
+            exemplo: 'En Islande, le geyser Strokkur lance un jet qui peut monter à plus de vingt mètres. Et quelques minutes plus tard, il recommence !'
         },
         'raio': {
             titulo: 'Éclair',
@@ -301,7 +301,7 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             alt: 'Photographie très ancienne des quais de Nantes, avec des bateaux sur le fleuve',
             credito: 'Photo : Victor Girard, XIXe siècle, Wikimedia Commons (domaine public)',
             texto: 'C’est une ville de France, au bord d’un fleuve, la Loire, près de la mer. Jules Verne y est né, sur une île au milieu du fleuve.',
-            exemplo: 'Aujourd’hui, cette île n’est plus une île : on a rempli de terre les bras du fleuve qui en faisaient le tour, et on peut y aller à pied.'
+            exemplo: 'Aujourd’hui, cette île n’est plus une île : on a comblé les bras du fleuve qui en faisaient le tour, et on peut y aller à pied.'
         },
         'telegrafo': {
             titulo: 'Télégraphe',
@@ -335,7 +335,7 @@ window.ENCICLOPEDIA_TRADUCOES.fr = {
             titulo: 'Santos-Dumont',
             alt: 'Photographie du long ballon de Santos-Dumont à côté de la tour Eiffel, en 1901',
             credito: 'Photo : 13 juillet 1901, Wikimedia Commons (aucune restriction connue)',
-            texto: 'C’était un inventeur brésilien. Il a grandi dans une plantation de café, au Brésil, puis il a vécu à Paris. Là, il a construit de longs ballons à moteur, qui allaient où il voulait. En 1906, devant une foule de gens, il a volé avec le 14-Bis.',
+            texto: 'C’était un inventeur brésilien. Il a grandi dans une plantation de café, au Brésil, puis il a vécu à Paris. Là, il a construit de longs ballons à moteur, qui allaient où il voulait. En 1906, devant une foule de gens, il a volé avec le 14-bis.',
             exemplo: 'Quand il était petit, il lisait les livres de Jules Verne, et il a voulu faire pour de vrai ce qu’il y avait dedans.'
         },
         'jangada': {

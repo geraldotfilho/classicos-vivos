@@ -11,3 +11,9 @@ Notas em `pagina-07-ciencia.md` e `pagina-07-ouvido.md`.
 5. ouvido 2: **recusada**. « dans sa poche, et il a boutonné sa poche » volta igual na Parte 3 (cap. 25), e a repetição é a piada.
 6. ouvido 4: **ajustada**. « avant les baleines » e « Bon à savoir. J'ai quand même mangé… »
 7. ouvido 8: **ajustada**. « Et Graüben, est-ce qu'elle me reconnaîtrait, avec ma barbe ? »
+
+## @revisor-final
+
+Fiel. Conta (100 × 20 = 2 000 dias), cinco a quatro e a moeda no bolso abotoado conferidos com a Parte 3.
+
+FECHADA

@@ -12,3 +12,10 @@ Notas em `pagina-01-ciencia.md` e `pagina-01-ouvido.md`.
 6. ouvido 1: **ajustada**. « j'avais gagné, et on rentrait tous les trois à la maison avant le déjeuner ! »
 7. ouvido 2, 5, 9, 10, 11, 12 e 13: **aceitas**.
 8. Minhas: « il a levé sa lanterne » (âncora trocada em `textos`); « Le sol est devenu lisse, et il penchait de plus en plus ».
+
+## @revisor-final
+
+1. « qui commençait à connaître mon oncle » → « qui connaissait déjà mon oncle »: o português diz « que já conhecia meu tio », e a recusa seca depende disso.
+2. Sopa, língua queimada e « Marché conclu » conferidos com a Parte 1.
+
+FECHADA

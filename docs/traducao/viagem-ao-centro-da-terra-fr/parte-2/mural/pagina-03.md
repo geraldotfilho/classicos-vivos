@@ -11,3 +11,10 @@ Notas em `pagina-03-ciencia.md` e `pagina-03-ouvido.md`.
 5. ouvido 6: **ajustada**. « une drôle de bosse, toute ronde, avec plein de petites lignes » (sem « striée »).
 6. ouvido 9: **ajustada**. « fin comme un trait de crayon ».
 7. ouvido 2, 4, 5, 7, 10 e 11: **aceitas**.
+
+## @revisor-final
+
+1. Voltou o « já » dos cantis vazios: « étaient déjà vides ».
+2. Quatro a três, ordem dos achados e « Plus tard, Axel, plus tard ! » conferidos.
+
+FECHADA

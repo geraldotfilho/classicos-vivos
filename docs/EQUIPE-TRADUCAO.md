@@ -12,7 +12,7 @@ Antes da primeira página, o coordenador escreve `docs/traducao/GLOSSARIO-<OBRA>
 | Obra | Idioma | Glossário | Situação |
 | :--- | :--- | :--- | :--- |
 | *Robin Hood* | inglês | [`GLOSSARIO-ROBIN-HOOD-EN.md`](traducao/GLOSSARIO-ROBIN-HOOD-EN.md) | publicado |
-| *Viagem ao Centro da Terra* | francês | [`GLOSSARIO-VIAGEM-FR.md`](traducao/GLOSSARIO-VIAGEM-FR.md) | ver a `RETOMADA.md` |
+| *Viagem ao Centro da Terra* | francês | [`GLOSSARIO-VIAGEM-FR.md`](traducao/GLOSSARIO-VIAGEM-FR.md) | publicado |
 
 ## 2. Os papéis
 Cada papel é um subagente de **contexto limpo**, que cuida de um **bloco** de 2 a 4 páginas seguidas. Ele trabalha uma página de cada vez, na ordem.
@@ -100,3 +100,11 @@ O coordenador chama cada agente assim: *"Você é `<papel>` da equipe de traduç
 **`@revisor-literario`** (o melhor texto da equipe). Decida cada nota do mural (aceita, ajustada ou recusada, com meia linha de motivo) em `## @revisor-literario` e aplique em `P/<idioma>/`. Depois leia o bloco inteiro como quem lê para uma criança na cama e lapide: verbo repetido, incisa demais, ritmo, última frase de cada parágrafo. Se mudar um trecho que é âncora ou palavra-chave, mude também em `textos`. Rode `conferir`.
 
 **`@revisor-final`** (bilíngue, exigente). Compare frase a frase com o português: nada some, nada entra, nenhum fato muda (quem fez, para que lado, quantos). Confira glossário, ecos do §6 dele, palavras-chave na ordem, sílabas, ortografia, concordância, tipografia, todos os `textos`, tamanho dos botões. Corrija direto o que for técnico ou de fidelidade, com a menor mudança possível, sem desfazer o trabalho literário. Termo novo que vai voltar: acrescente no glossário (§8 ou §6). Rode `conferir` até 0 erro. Seção `## @revisor-final` no mural de cada página, terminando com `FECHADA`.
+
+## 10. O que se aprendeu em *Viagem* em francês (2026-12-30)
+- **Tamanho do bloco**: o tradutor rende bem com 5 ou 6 páginas; os dois especialistas, o revisor literário e o final trabalham melhor com a **Parte inteira**, porque é nela que aparecem a muleta, o eco e a contradição. Parte 1 primeiro; com ela traduzida, as outras andam em paralelo.
+- **O leitor que só lê o idioma acha o que ninguém achou**: contradição entre Partes, "ele" sem dono, expressão que quer dizer outra coisa. Peça o trecho copiado letra por letra e a troca pronta; o coordenador aplica por script, conferindo que o trecho aparece uma vez só.
+- **Mural paralelo**: `pagina-NN-ciencia.md` e `pagina-NN-ouvido.md`, um arquivo por especialista, para não disputarem o mesmo arquivo. A decisão fica em `pagina-NN.md`.
+- **A leitura da tradução é uma revisão do original.** O que os especialistas acham no português vai para o `BACKLOG.md`; o original não se mexe numa tarefa de tradução.
+- **Pasta própria em `/tmp`** para cada agente.
+- **Custo**: por Parte, 2 ou 3 tradutores e 6 revisões.

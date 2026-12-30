@@ -12,3 +12,9 @@ Notas em `pagina-11-ciencia.md` e `pagina-11-ouvido.md`.
 6. ouvido 5: **ajustada**. Entrou um « Ouf » no lugar de « Très bien » (o « que bom » do português).
 7. Minhas: « me soulevait les cheveux »; « ce que j'aurai comme cadeau »; « Mon oncle marchait juste derrière moi » (« près… de tout près »).
 8. `geral.json`, ouvido 1: **ajustada**. « Le score est de » fica (glossário); « changer d'avis » repete a Parte 1; abre com « La mer, sous la terre ? ».
+
+## @revisor-final
+
+Fiel. « J'ai ouvert un œil, un seul » e « J'ai poussé le pain vers lui » iguais à Parte 1; última linha, a do coordenador. `geral.json` conferido também.
+
+FECHADA

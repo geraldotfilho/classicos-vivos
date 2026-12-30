@@ -12,3 +12,9 @@ Notas em `pagina-06-ciencia.md` e `pagina-06-ouvido.md`.
 6. ouvido 4: **ajustada**. « Et puis j'y ai repensé, plus lentement. »
 7. ouvido 5: **recusada** na troca de lugar: « Il a changé d'endroit et il a écouté encore » é o gesto que Axel imita no capítulo 19. Aliviei a frase da « tige de fer ».
 8. ouvido 7: **aceita. Título, selo e fala: « C'est froid ? »** Sem o hiato « Ça a », e com graça a mais: o tio, que aposta no FROID e acaba de perder um ponto, pergunta duas vezes se está frio, e Hans responde « Non ».
+
+## @revisor-final
+
+Fiel. Quatro a quatro, os dois « Doucement » e o « Attendez » de Hans conferidos.
+
+FECHADA

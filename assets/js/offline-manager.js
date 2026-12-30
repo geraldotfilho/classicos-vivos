@@ -5,7 +5,7 @@
 (function() {
     'use strict';
 
-    const VERSAO_ATUAL = '83b1146ebefe';
+    const VERSAO_ATUAL = 'fb3ff9d91e4a';
     const PREFIXO_CACHE = 'cv-volume-quixote-';
     const PREFIXO_STORAGE = 'cv-offline-quixote-';
 
@@ -942,6 +942,7 @@
         "./assets/js/desafios.js",
         "./assets/css/desafios.css",
         "./viagem-ao-centro-da-terra/enciclopedia.js",
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
@@ -1060,7 +1061,8 @@
         "./viagem-ao-centro-da-terra/imagens/parte-1/p8-real.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-1/p9-dobra.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-1/p9-real.webp",
-        "./viagem-ao-centro-da-terra/parte-1.html"
+        "./viagem-ao-centro-da-terra/parte-1.html",
+        "./viagem-ao-centro-da-terra/traducoes/parte-1.fr.js"
     ],
     "vg-2": [
         "./assets/icones/icone-192.png",
@@ -1089,6 +1091,7 @@
         "./assets/js/desafios.js",
         "./assets/css/desafios.css",
         "./viagem-ao-centro-da-terra/enciclopedia.js",
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
@@ -1206,7 +1209,8 @@
         "./viagem-ao-centro-da-terra/imagens/parte-2/p8-fim.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-2/p8-real.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-2/p9-real.webp",
-        "./viagem-ao-centro-da-terra/parte-2.html"
+        "./viagem-ao-centro-da-terra/parte-2.html",
+        "./viagem-ao-centro-da-terra/traducoes/parte-2.fr.js"
     ],
     "vg-3": [
         "./assets/icones/icone-192.png",
@@ -1235,6 +1239,7 @@
         "./assets/js/desafios.js",
         "./assets/css/desafios.css",
         "./viagem-ao-centro-da-terra/enciclopedia.js",
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
@@ -1370,7 +1375,8 @@
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-pressa.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-ralo.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-3/p9-real.webp",
-        "./viagem-ao-centro-da-terra/parte-3.html"
+        "./viagem-ao-centro-da-terra/parte-3.html",
+        "./viagem-ao-centro-da-terra/traducoes/parte-3.fr.js"
     ],
     "vg-4": [
         "./assets/icones/icone-192.png",
@@ -1399,6 +1405,7 @@
         "./assets/js/desafios.js",
         "./assets/css/desafios.css",
         "./viagem-ao-centro-da-terra/enciclopedia.js",
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/abismo.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/baleia.webp",
         "./viagem-ao-centro-da-terra/imagens/enciclopedia/bussola.webp",
@@ -1534,7 +1541,8 @@
         "./viagem-ao-centro-da-terra/imagens/parte-3/p4-dois.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-3/p5-real.webp",
         "./viagem-ao-centro-da-terra/imagens/parte-3/p6-vento.webp",
-        "./viagem-ao-centro-da-terra/parte-4.html"
+        "./viagem-ao-centro-da-terra/parte-4.html",
+        "./viagem-ao-centro-da-terra/traducoes/parte-4.fr.js"
     ]
 };
 

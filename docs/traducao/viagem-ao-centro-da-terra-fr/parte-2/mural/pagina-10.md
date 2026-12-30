@@ -11,3 +11,9 @@ Notas em `pagina-10-ciencia.md` e `pagina-10-ouvido.md`.
 5. ouvido 3: **ajustada**. « j'ai dû toucher mes doigts pour les compter ».
 6. ouvido 6: **ajustada**. « Les tunnels se rejoignent tous ici, en bas, comme les branches d'un arbre arrivent toutes au tronc. » O « en bas » é preciso para « Tu n'as qu'à descendre ».
 7. ouvido 9: **ajustada**. « Deux pas plus loin, plus rien. »
+
+## @revisor-final
+
+Fiel. Conta (24, 12, quatro dedos, quatro quilômetros), « tête de linotte », polegar e moeda conferidos com a Parte 1.
+
+FECHADA

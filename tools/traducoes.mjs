@@ -235,6 +235,28 @@ function conferir() {
                     }
                 }
             });
+            // Mini Enciclopédia: cada palavra-chave que abre verbete em português precisa abrir o mesmo no idioma
+            const encId = arqTraducao.replace(/parte-\d+\./, 'enciclopedia.'), encPt = arqTraducao.replace(/traducoes\/.*$/, 'enciclopedia.js');
+            if (existsSync(encPt) && !existsSync(encId)) aviso(`falta ${encId}: as palavras-chave não abrem a enciclopédia`);
+            if (existsSync(encPt) && existsSync(encId)) {
+                const w = {};
+                for (const f of [encPt, encId]) vm.runInNewContext(readFileSync(f, 'utf8'), { window: w });
+                const mapa = w.ENCICLOPEDIA, noIdioma = (w.ENCICLOPEDIA_TRADUCOES || {})[idioma] || {};
+                const chaveDe = (palavra, palavras = {}) => {
+                    let k = Texto.slug(palavra); k = palavras[k] || k;
+                    const v = mapa[k];
+                    return !v ? null : typeof v === 'string' ? v : v.alias || k;
+                };
+                const palavras = (x) => [...String(x || '').matchAll(/\{\{([^|}]+)\|/g)].map(m => m[1]);
+                livro.paginas.forEach((orig, i) => {
+                    const la = palavras((t.paginas[i] || {}).texto);
+                    palavras(orig.texto).forEach((pt, k) => {
+                        const quer = chaveDe(pt), tem = la[k] && chaveDe(la[k], noIdioma.palavras);
+                        if (quer && quer !== tem) erro(`página ${i}: "${la[k]}" não abre o verbete "${quer}" da enciclopédia (palavras em ${encId})`);
+                        if (quer && !(noIdioma.verbetes || {})[quer]) erro(`verbete "${quer}" sem tradução em ${encId}`);
+                    });
+                });
+            }
             const dic = t.textos || {};
             const faltam = textos.filter(x => !(x in dic));
             if (faltam.length) erro(`faltam ${faltam.length} textos soltos: ${faltam.slice(0, 5).map(x => JSON.stringify(x)).join(', ')}${faltam.length > 5 ? '…' : ''}`);

@@ -9,3 +9,9 @@ Notas em `pagina-08-ciencia.md` e `pagina-08-ouvido.md`.
 3. ouvido 8: **ajustada**. « Quelque part, à la maison, mon bouton marquait une page. » E « dix. Ouf ! »
 4. ouvido 10: **ajustada**. « j'ai rouvert les yeux. C'était aussi noir qu'avant. »
 5. ouvido 12: **ajustada**. « tout bas, au creux de mon oreille » (já há « cette voix » logo antes).
+
+## @revisor-final
+
+Fiel. As quatro linhas da página dobrada, os quarenta degraus e « Qui se perd s'arrête » conferidos com a Parte 1.
+
+FECHADA

@@ -68,7 +68,7 @@ LSIUS
 | Abrir quando eu ler o livro grande. | « À ouvrir quand je lirai le grand livre. » (no desenho: À ouvrir / quand je lirai / le grand livre) |
 | a página dobrada · o caderno | la page pliée · le carnet (rouge) |
 | Vou medir | Je vais mesurer. |
-| QUENTE / FRIO · o placar | CHAUD / FROID · le score. « Trois à trois », « six à cinq pour le FROID » |
+| QUENTE / FRIO · o placar | CHAUD / FROID · le score. « Trois partout », « six à cinq pour le FROID » |
 | Ponto para mim! | « Un point pour moi ! » |
 | no meio da Terra é quente ou é frio? | au centre de la Terre, il fait chaud ou il fait froid ? |
 | Jogou os braços para cima | il a levé les bras au ciel |
@@ -95,7 +95,9 @@ LSIUS
 
 **A frase dos erros** (P4) é a de Verne, palavra por palavra: « La science, mon garçon, est faite d'erreurs, mais d'erreurs qu'il est bon de commettre, car elles mènent peu à peu à la vérité. »
 
-**A promessa do menino Júlio** (P4, lenda): « Je ne voyagerai plus qu'en rêve. »
+**A promessa do menino Júlio** (P4, lenda): sempre em **discurso indireto, sem aspas**: Jules a promis de ne plus voyager qu'en rêve. A frase é lenda, e a redação varia de fonte para fonte.
+
+**A carta do amigo de Santos-Dumont** (P4): também em discurso indireto, sem aspas: pour lui dire qu'il avait eu bien raison de lever le doigt.
 
 **As plantas puxadas** (P1, P4): em Verne, « les tirer par les feuilles afin de hâter leur croissance ». Diga simples: il tire les plantes par les feuilles, pour qu'elles poussent plus vite.
 
@@ -120,7 +122,7 @@ Sábado = « Samedi. » · Almoço = « Déjeuner. » · Em frente = « En avant
 | RAIO · TROVÃO | ÉCLAIR · É • CLAIR ; TONNERRE · TON • NERRE. O raio que cai e estraga a bússola é **la foudre** |
 | QUILÔMETRO | KILOMÈTRE · KI • LO • MÈTRE |
 | COGUMELO(S) | CHAMPIGNON(S) · CHAM • PI • GNON(S) |
-| ICTIOSSAURO(S) · PLESIOSSAUROS | ICHTYOSAURE(S) · ICH • TYO • SAURE(S) ; PLÉSIOSAURES · PLÉ • SIO • SAURES |
+| ICTIOSSAURO(S) · PLESIOSSAUROS | ICHTYOSAURE(S) · ICH • TY • O • SAURE(S) ; PLÉSIOSAURES · PLÉ • SI • O • SAURES |
 | MASTODONTES · IGUANODONTE | MASTODONTES · MAS • TO • DONTES ; IGUANODON · I • GUA • NO • DON |
 | GÊISER | GEYSER · GEY • SER |
 | FERRUGEM · TERREMOTO | ROUILLE · ROUILLE ; TREMBLEMENT DE TERRE · TREM • BLE • MENT • DE • TERRE |
@@ -169,3 +171,9 @@ lado do túnel = « la paroi »; fim do túnel, e a parede por onde passa a voz 
 
 ### Termos firmados na primeira versão da Parte 3
 « Là, les vagues » • « La pointe rouge montre ce qu'on laisse derrière nous » • « le pouce par-dessus l'épaule » • « Je réfléchis » • « la barre de fer » • jangada na onda = « grimper / dégringoler » • dono dos ossos e dos dentes = « le propriétaire » • laguinho = « la mare » • milho = « des beignets » • o ralo = « le trou » • filhote = « le bébé » • « le coffre à outils » • torre do sino = « la tour de la cloche » • « On est où, ici ? » • « Qui est-ce qui ment ? » • mapa/bússola com defeito = « en panne » • Eu espero = « J'attendrai. »
+
+### Termos firmados na revisão final da Parte 3
+chaleira = « la bouilloire » • dia de pagamento = « jour de paie » • bola de fogo = « la boule de feu » • os bichos = « les bêtes » (os mastodontes têm « défenses », não « dents ») • cinza = « la cendre » • plantação de uvas = « la vigne »; as uvas = « le raisin » (singular), o cacho = « la grappe », a ilha das uvas = « l'île au raisin » • um pulinho = « un saut de puce » • quem está ganhando = « C'est moi qui gagne » só no cap. 31; antes, « mener ».
+
+### Termos firmados na Parte 4 (posfácio)
+os dois brigões = « les deux bagarreurs » • a página da mancha = « la page de la tache » • a primeira folha = « la première page » • a conta (de Axel) = « l'addition » • quem contou de novo = « ceux d'après » • Quem lê também cria a história = « Lire, c'est inventer aussi » • Este nasceu daquele = « Celui-ci est né de celui-là » • a fuga = « la fugue » • Tem coisa que a gente não pode pular só porque é triste = « Ce n'est pas parce qu'une chose est triste qu'on peut sauter la page. »
