@@ -1907,7 +1907,9 @@
         }
 
         if (typeof document !== 'undefined') {
-            document.addEventListener('DOMContentLoaded', () => setTimeout(conectar, 0));
+            // Nos outros idiomas o livro só se monta depois que a tradução carrega: tenta de novo até o palco existir
+            const ligar = () => { conectar(); if (!st.observado) setTimeout(ligar, 120); };
+            document.addEventListener('DOMContentLoaded', () => setTimeout(ligar, 0));
             document.addEventListener('click', (ev) => {
                 const rev = ev.target.closest && ev.target.closest('[data-rh5-mapa-rever]');
                 if (rev) {
@@ -2442,7 +2444,9 @@
         }
 
         if (typeof document !== 'undefined') {
-            document.addEventListener('DOMContentLoaded', () => setTimeout(conectar, 0));
+            // Nos outros idiomas o livro só se monta depois que a tradução carrega: tenta de novo até o palco existir
+            const ligar = () => { conectar(); if (!st.observado) setTimeout(ligar, 120); };
+            document.addEventListener('DOMContentLoaded', () => setTimeout(ligar, 0));
             document.addEventListener('click', (ev) => {
                 const btn = ev.target.closest && ev.target.closest('[data-rh5-p1]');
                 if (btn) {
