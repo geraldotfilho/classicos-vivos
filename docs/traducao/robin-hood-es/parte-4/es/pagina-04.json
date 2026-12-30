@@ -2,31 +2,31 @@
   "hash": "79cd838a81",
   "capitulo": "✍️ Capítulo 46 • Un cantor que escucha",
   "titulo": "Medio verso a la luz de la vela",
-  "texto": "De día, Cauá caminaba de aldea en aldea y lo escuchaba todo. Escuchaba a los campesinos, que siembran la tierra; escuchaba el agua de los arroyos y el canto de cada {{PAJARITO|PA • JA • RI • TO|🐦}} en las ramas. Por eso, siempre sabía si el bosque estaba en calma o andaba inquieto.\n\nDe noche, encendía una {{VELA|VE • LA|🕯️}} dorada junto a la ventana y sacaba sus hojas de papel. Quería hacer un poema con algo que le había oído una vez a un viejo sabio, venido de una tierra lejana de cocoteros muy altos: que la esperanza también puede echar a andar, ¡y que entonces se llama esperanzar! Esperanzar no es quedarse esperando a que todo caiga del cielo: ¡es levantarse, darse la mano y hacer que las cosas buenas pasen!\n\n¡Pero encontrar las palabras justas da mucho trabajo! Cauá escribía un verso, lo tachaba entero y arrugaba la hoja: ¡crac! El cesto ya rebosaba de bolitas de papel. Pensó en el río, que deja el suelo mojado, y en una {{SEMILLA|SE • MI • LLA|🌱}} que brota de la tierra, pero al poema todavía le faltaba el corazón.\n\nYa era muy tarde cuando también en su cabeza se encendió una luz: ¡una idea! Cauá sonrió, mojó la pluma en la tinta y garabateó en lo alto de la hoja: «esperanzar no es sentarse a esperar, es levantarse y dar la mano…» Guardó el papel con mucho cuidado: un día, ¡aquel poema iba a ser la canción más grande del reino!",
+  "texto": "De día, Cauá iba de aldea en aldea y lo escuchaba todo. Escuchaba a los campesinos, la gente que siembra la tierra; escuchaba el agua de los arroyos y el canto de cada {{PAJARITO|PA • JA • RI • TO|🐦}} en las ramas. Por eso notaba enseguida si el bosque estaba en calma o andaba inquieto.\n\nDe noche, encendía una {{VELA|VE • LA|🕯️}} dorada junto a la ventana y sacaba sus hojas de papel. Quería hacer un poema con lo que un día le oyó a un viejo sabio, venido de una tierra lejana de altos cocoteros: cuando la esperanza echa a andar, ¡se llama esperanzar! Esperanzar no es quedarse esperando a que todo caiga del cielo: ¡es levantarse, darse la mano y hacer que las cosas buenas pasen!\n\nPero encontrar las palabras justas cuesta mucho. Cauá escribía un verso, lo tachaba entero y arrugaba la hoja: ¡crac! El cesto ya rebosaba de bolitas de papel. Pensó en el río, que moja la tierra, y en una {{SEMILLA|SE • MI • LLA|🌱}} que brota, pero al poema todavía le faltaba el corazón.\n\nYa muy tarde, también en su cabeza se encendió una luz: ¡una idea! Cauá sonrió, mojó la pluma en la tinta y garabateó en lo alto de la hoja: «esperanzar no es sentarse a esperar, es levantarse y dar la mano…» Guardó el papel con cuidado: un día, ¡aquel poema sería la canción más grande del reino!",
   "cartoes": {
     "tipo": "escolha",
     "itens": [
       {
         "id": "vela",
         "emoji": "🕯️",
-        "rima": "ELA",
-        "frase": "¡Brilla la VELA, sonríe la ___!",
+        "rima": "ANA",
+        "frase": "¡Una vela en la VENTANA brilla hasta la ___!",
         "opcoes": [
           {
-            "texto": "LUNA",
-            "dica": "¿Sonríe la luna? ¡Qué bonito! Pero luna no rima con vela. Vela termina con el sonido ela… ¿Qué otra palabra termina en ela?"
+            "texto": "NOCHE",
+            "dica": "¿Hasta la noche? ¡Pero si ya es de noche! Además, noche no rima con ventana. Ventana termina con el sonido ana… ¿Qué otra palabra termina en ana?"
           },
           {
-            "texto": "ABUELA",
+            "texto": "MAÑANA",
             "certa": true
           },
           {
-            "texto": "NIÑA",
-            "dica": "¿Sonríe la niña? Seguro que sí, pero niña no suena como vela. ¡Busca una palabra que termine en ela!"
+            "texto": "PUERTA",
+            "dica": "¿Hasta la puerta? Hasta allí llega la luz, es verdad, pero puerta no suena como ventana. ¡Busca una palabra que termine en ana!"
           }
         ],
-        "pista": "Escucha el versito de Cauá: Brilla la vela, sonríe la… ¿Qué palabra rima con vela?",
-        "fala": "¡Brilla la vela, sonríe la abuela! Vela, abuela: ¡riman!"
+        "pista": "Escucha el versito de Cauá: Una vela en la ventana brilla hasta la… ¿Qué palabra rima con ventana?",
+        "fala": "¡Una vela en la ventana brilla hasta la mañana! Ventana, mañana: ¡riman!"
       },
       {
         "id": "passarinho",
@@ -82,8 +82,8 @@
     "PASSARINHO": "PAJARITO",
     "VELA": "VELA",
     "SEMENTE": "SEMILLA",
-    "🕯️ Brilha a Vela, Junto da Janela!": "🕯️ ¡Brilla la vela, sonríe la abuela!",
+    "🕯️ Brilha a Vela, Junto da Janela!": "🕯️ ¡Una vela en la ventana brilla hasta la mañana!",
     "🐦 Canta o Passarinho, Mostrando o Caminho!": "🐦 ¡Canta el pajarito, muestra el caminito!",
-    "🎶 Nasce a Poesia do Esperançar!": "🎶 ¡Nace el poema de esperanzar!"
+    "🎶 Nasce a Poesia do Esperançar!": "🎶 ¡Nace el poema «Esperanzar»!"
   }
 }

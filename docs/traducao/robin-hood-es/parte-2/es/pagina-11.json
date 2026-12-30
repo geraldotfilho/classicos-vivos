@@ -1,8 +1,8 @@
 {
   "hash": "7286f2ad70",
-  "capitulo": "🔎 Capítulo 22 • Las señales del camino",
-  "titulo": "La mirada de quien investiga",
-  "texto": "Marian y Grillo se agacharon junto al tinte derramado, con los ojos bien abiertos. Justo en la puerta, en las piedras de la callejuela, había una {{HUELLA|HUE • LLA|👣}} enorme de bota de guardia, estampada en tinte rojo. Grillo puso el pie al lado, ¡y la huella era el doble de grande! Detrás de ella venía otra, y otra más.\n\nLos dos siguieron las marcas rojas, saltando de piedra en piedra, hasta las puertas de la ciudad. Allí, Grillo abrió mucho los ojos y señaló una valla de madera: —¡Mira, Marian! ¡Un {{HILO|HI • LO|🧶}} rojo! Un poco más adelante, un trocito de tela del mismo color se balanceaba, enganchado en un arbusto.\n\nMarian sonrió, muy orgullosa de su amiga. —¡Ha sido Clara! ¡Ha ido soltando trocitos de su pañuelo por el camino, a propósito, para dejarnos un rastro! Y los guardias, que marchaban con la nariz bien alta, ni se fijaron en aquellos puntitos rojos.\n\nEl rastro subía y subía, hasta una curva en lo alto del camino. Allí, en la cima del cerro, rodeada de nubes doradas, apareció la {{TORRE|TO • RRE|🗼}} Vieja de piedra, alta y gris. Grillo le apretó la mano a Marian: ¡habían descubierto dónde estaba Clara!",
+  "capitulo": "🔎 Capítulo 22 • Pistas en el camino",
+  "titulo": "Una mirada de detective",
+  "texto": "Marian y Grillo se agacharon junto al tinte derramado, sin perder detalle. Justo en la puerta, en las piedras de la callejuela, había una {{HUELLA|HUE • LLA|👣}} enorme de bota de guardia, marcada con tinte rojo. Grillo puso el pie al lado, ¡y la huella era el doble de grande! Detrás de ella venía otra, y otra más.\n\nLos dos siguieron las marcas rojas, saltando de piedra en piedra, hasta las puertas de la ciudad. Allí, Grillo abrió mucho los ojos y señaló una valla de madera: —¡Mira, Marian! ¡Un {{HILO|HI • LO|🧶}} rojo! Un poco más adelante, un trocito de tela del mismo color se balanceaba, enganchado en un arbusto.\n\nMarian sonrió, muy orgullosa de su amiga. —¡Ha sido Clara! Ha ido soltando trocitos de su pañuelo por el camino, a propósito, ¡para dejarnos un rastro! Y los guardias, que marchaban con la nariz bien alta, ni se fijaron en aquellos puntitos rojos.\n\nEl rastro subía y subía, hasta una curva alta del camino. Allá arriba, en la cima del cerro, rodeada de nubes doradas, apareció la {{TORRE|TO • RRE|🗼}} Vieja, toda de piedra, alta y gris. Grillo le apretó la mano a Marian: ¡habían descubierto dónde estaba Clara!",
   "cartoes": {
     "ordem": [
       "pegada",
@@ -28,9 +28,9 @@
     ]
   },
   "textos": {
-    "Ajude Mariana e Grilo a seguir as pistas! Toque nas palavras na mesma ordem em que as pistas aparecem no texto. A cada acerto, o bando chega mais perto de Clara.": "¡Ayuda a Marian y a Grillo a seguir las pistas! Toca las palabras en el mismo orden en que aparecen las pistas en el cuento. Con cada acierto, la banda está más cerca de Clara.",
+    "Ajude Mariana e Grilo a seguir as pistas! Toque nas palavras na mesma ordem em que as pistas aparecem no texto. A cada acerto, o bando chega mais perto de Clara.": "¡Ayuda a Marian y a Grillo a seguir las pistas! Toca las pistas en orden, como aparecen en el cuento. Con cada acierto, la banda está más cerca de Clara.",
     "Lady Mariana e Grilo agachados na ruela de pedra de Nortigão investigando as pistas deixadas por Clara Escarlate até localizar a Torre Velha": "Lady Marian y Grillo, agachados en la callejuela de piedra de Nottingham, investigan las pistas que dejó Clara Escarlata hasta encontrar la Torre Vieja",
-    "🔎 Seguindo as Pistas Até a Torre Velha!": "🔎 ¡Tras las pistas, hasta la Torre Vieja!",
+    "🔎 Seguindo as Pistas Até a Torre Velha!": "🔎 ¡Siguiendo las pistas hasta la Torre Vieja!",
     "Qual pista Mariana e Grilo acharam primeiro?": "¿Qué pista encontraron primero Marian y Grillo?",
     "PEGADA": "HUELLA",
     "FIO": "HILO",

@@ -2,7 +2,7 @@
   "hash": "1adf756d56",
   "capitulo": "🏃 Capítulo 56 • El cantor más buscado",
   "titulo": "¡Entonces existís de verdad!",
-  "texto": "En el mercado de Nottingham, un guardia reconoció a Cauá por el dibujo del cartel ¡y lo señaló con el dedo! Tres guardias empezaron a rodearlo. De pronto, una mano muy ágil tiró de la manga de Cauá y lo metió en un {{CALLEJÓN|CA • LLE • JÓN|🏘️}} estrecho, entre dos casas: ¡era Grillo, que le guiñaba un ojo y le hacía señas para que corriera!\n\nLos dos salieron disparados por las callejuelas, dejaron a los guardias perdidos allá atrás y se zambulleron en el {{BOSQUE|BOS • QUE|🌳}} verde de Sherwood. Después de cruzar el Arroyo Hondo, llegaron sin aliento al claro del Gran Roble, donde los esperaban Robin Hood, lady Marian, Pequeño Juan, maese Tomé, Clara y maestra Marta.\n\nCauá se quedó con la boca abierta, abrazado a su laúd: —¡Entonces existís de verdad! Robin se rio con ganas y le estrechó la mano: —¡Y tú cantas mejor de lo que nosotros peleamos! Todos aplaudieron para darle la bienvenida al nuevo amigo.\n\nPero, con las prisas, los dos habían dejado en el sendero húmedo dos pares de huellas, bien hondas, en el {{BARRO|BA • RRO|👣}}. Mucho más atrás, entre los helechos, Gisberto se agachó sin hacer ruido, miró aquellas marcas frescas y sonrió con frialdad: ¡ya tenía el camino hasta el escondite!",
+  "texto": "En el mercado de Nottingham, un guardia reconoció a Cauá por el dibujo del cartel ¡y lo señaló con el dedo! Tres guardias empezaron a rodearlo. De pronto, una mano muy ágil tiró de la manga de Cauá y lo metió en un {{CALLEJÓN|CA • LLE • JÓN|🏘️}} estrecho, entre dos casas: ¡era Grillo, que le guiñaba un ojo y le decía por señas que corriera!\n\nLos dos salieron disparados por las callejuelas, despistaron a los guardias y se zambulleron en el {{BOSQUE|BOS • QUE|🌳}} verde de Sherwood. Después de cruzar el Arroyo Hondo, llegaron sin aliento al claro del Gran Roble, donde los esperaban Robin Hood, lady Marian, Pequeño Juan, maese Tomé, Clara y maestra Marta.\n\nCauá se quedó con la boca abierta, abrazado a su laúd: —¡Entonces existís de verdad! Robin se rio con ganas y le estrechó la mano: —¡Y tú cantas mucho mejor de lo que peleamos nosotros! Todos recibieron al nuevo amigo con un gran aplauso.\n\nPero, con las prisas, Grillo y Cauá habían dejado dos pares de huellas bien hondas en el {{BARRO|BA • RRO|👣}} del sendero. Bastante más atrás, entre los helechos, Gisberto se agachó sin hacer ruido, miró aquellas marcas frescas y sonrió con frialdad: ¡ya sabía el camino al escondite!",
   "cartoes": {
     "tipo": "escolha",
     "itens": [
@@ -51,7 +51,7 @@
       {
         "id": "lama",
         "emoji": "👣",
-        "frase": "¿Dónde se quedan marcadas sus huellas?",
+        "frase": "¿Dónde se quedan marcadas las huellas de los dos?",
         "opcoes": [
           {
             "texto": "BARRO",
@@ -66,7 +66,7 @@
             "dica": "¿Burro? ¡Al burro no le gustaría nada que lo pisaran! Mira la segunda letra: ba… rro lleva una a."
           }
         ],
-        "pista": "¿Dónde se quedan marcadas sus huellas?",
+        "pista": "¿Dónde se quedan marcadas las huellas de los dos?",
         "fala": "¡En el barro! ¡Los dos llegaron al Gran Roble, pero dejaron huellas en el barro!"
       }
     ]

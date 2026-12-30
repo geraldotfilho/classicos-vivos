@@ -2,7 +2,7 @@
   "hash": "9eacacb171",
   "capitulo": "🐴 Capítulo 40 • La salida por el portón grande",
   "titulo": "¡A plena luz del día!",
-  "texto": "En el patio del castillo, Pequeño Juan volvió a ponerse la peluca naranja, el bigote postizo y el sombrerito minúsculo. Entre él y maestra Marta llenaron el carro de la cocina de cestos tapados con telas blancas: panes, quesos, frutas, un {{PASTEL|PAS • TEL|🍰}} dorado y tarros de {{MIEL|MIEL|🍯}} que sobraban de los impuestos injustos, ¡y la {{CARTA|CAR • TA|✉️}} del sheriff, bien guardada en el bolsillo!\n\nEn el portón grande del castillo, dos guardias de armadura gris dieron un paso al frente y cruzaron las lanzas: —¡Alto ahí! ¿Qué lleváis en ese carro?\n\nMaestra Marta respondió sin pestañear, muy segura: —¡Órdenes del sheriff! ¡Es la comida para su campamento del camino, y el guardia nuevo viene para protegerme! Juan puso cara seria, se colocó bien el sombrerito minúsculo ¡y se cuadró como un soldado!\n\nLos guardias reconocieron a la cocinera jefa de toda la vida, se aguantaron la risa al ver el sombrerito del gigante y abrieron el pesado portón: ¡ñiiiec! ¡Y hasta les dijeron adiós con la mano! El carro salió por la puerta principal, a plena luz del día, ¡camino del bosque de Sherwood!",
+  "texto": "En el patio del castillo, Pequeño Juan volvió a ponerse la peluca naranja, el bigote postizo y el sombrerito minúsculo. Él y maestra Marta cargaron el carro de la cocina con cestos cubiertos de telas blancas: panes, quesos, frutas, un {{PASTEL|PAS • TEL|🍰}} dorado y tarros de {{MIEL|MIEL|🍯}} que sobraban de los impuestos injustos, ¡y Juan llevaba la {{CARTA|CAR • TA|✉️}} del sheriff bien guardada en el bolsillo!\n\nEn el portón grande del castillo, dos guardias de armadura gris dieron un paso al frente y cruzaron las lanzas: —¡Alto ahí! ¿Qué lleváis en ese carro?\n\nMaestra Marta respondió sin pestañear, muy segura: —¡Órdenes del sheriff! ¡Es la comida para su campamento del camino, y el guardia nuevo me acompaña! Juan puso cara seria, se enderezó el sombrerito minúsculo ¡y les hizo el saludo militar!\n\nLos guardias reconocieron a la cocinera jefa de toda la vida, se aguantaron la risa al ver el sombrerito del gigante y abrieron el pesado portón: ¡ñiiiec! ¡Y hasta les dijeron adiós con la mano! El carro salió por la puerta principal, a plena luz del día, ¡camino del bosque de Sherwood!",
   "cartoes": {
     "tipo": "escolha",
     "itens": [
@@ -43,8 +43,8 @@
         "frase": "¿Y la carta del sheriff?",
         "opcoes": [
           {
-            "texto": "LA CARTA ESTÁ EN EL BOLLO.",
-            "dica": "¿En el bollo? ¡Menudo bocadillo de papel! La palabra bolsillo es más larga y tiene un trocito escondido en medio: bol... si... llo. ¡Lee otra vez!"
+            "texto": "LA CARTA ESTÁ EN EL COLMILLO.",
+            "dica": "¿En el colmillo? ¡Un colmillo es un diente muy afilado! ¡Ñam, adiós, carta! Las dos palabras terminan igual, así que mira bien el principio. ¡Lee otra vez!"
           },
           {
             "texto": "LA CARTA ESTÁ EN EL BOLSILLO.",
