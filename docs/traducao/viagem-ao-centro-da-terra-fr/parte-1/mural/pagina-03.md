@@ -8,3 +8,9 @@ Notas em `pagina-03-ciencia.md` e `pagina-03-ouvido.md`.
 2. ouvido 2: **aceita** (« Entrer au labo (en portugais) », igual à Parte 2). O `conferir` ainda avisa do tamanho (29 letras): olhar no site.
 
 Lapidado: « Il ressemble à quel sable ? », como se pergunta a uma criança.
+
+## @revisor-final
+
+Fiel. Botão igual ao glossário §12; continua o aviso de tamanho (29 letras): olhar no site.
+
+FECHADA

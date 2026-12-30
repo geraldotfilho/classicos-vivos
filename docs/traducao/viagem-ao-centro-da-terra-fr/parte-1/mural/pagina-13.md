@@ -9,3 +9,9 @@ Notas em `pagina-13-ciencia.md` e `pagina-13-ouvido.md`.
 3. ouvido 3 a 7: **aceitas**.
 
 Lapidado: « monter jusqu'au sommet »; « Et là, j'ai eu une idée. »
+
+## @revisor-final
+
+Fiel.
+
+FECHADA

@@ -12,3 +12,9 @@ Notas em `pagina-02-ciencia.md` e `pagina-02-ouvido.md`.
 6. ouvido 4: **aceita**.
 
 Lapidado: « il ne le regardait même pas »; « D'où pouvait-il bien venir ? ».
+
+## @revisor-final
+
+Fiel. Bilhete desenhado conferido letra por letra com o glossário §5.
+
+FECHADA

@@ -11,3 +11,9 @@ Notas em `pagina-07-ciencia.md` e `pagina-07-ouvido.md`.
 5. ouvido 5, 6 e 7: **aceitas**.
 
 Lapidado: pergunta ao leitor em duas frases; « À croire qu'elle avait entendu… »; « dans quelque chose ».
+
+## @revisor-final
+
+1. « jusqu'au manche »: a colher entra na água **até o cabo**, não até a ponta do cabo.
+
+FECHADA

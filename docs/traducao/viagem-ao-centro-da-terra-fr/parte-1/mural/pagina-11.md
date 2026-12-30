@@ -9,3 +9,9 @@ Notas em `pagina-11-ciencia.md` e `pagina-11-ouvido.md`.
 3. ouvido 2 a 6: **aceitas**.
 
 Lapidado: « Oui, vraiment »; « écrivait des livres sur tout ce qu'il voyait »; « pour que personne ne découvre son secret ! ».
+
+## @revisor-final
+
+Fiel.
+
+FECHADA

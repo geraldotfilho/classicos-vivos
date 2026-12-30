@@ -13,3 +13,9 @@ Notas em `pagina-04-ciencia.md` e `pagina-04-ouvido.md`.
 Lapidado: « et le mot était là, écrit à l'envers »; « Celui qui avait laissé le message avait tout écrit… » (écrit/écrit); « il voudrait y aller. Il veut toujours y aller. »
 
 Aviso do `conferir`: « Retourner la feuille » tem 20 letras; « Retourner » sozinho parece « voltar ». Olhar no site.
+
+## @revisor-final
+
+Fiel. ÉPATÉ (EP + ATE), RTNEC e ERBMO conferidos com o papel, nos dois lados do desenho. « deux accents » é acréscimo necessário: no papel não há acentos. Aviso do botão « Retourner la feuille » (20 letras): olhar no site.
+
+FECHADA

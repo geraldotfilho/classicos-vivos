@@ -8,3 +8,9 @@ Notas em `pagina-12-ciencia.md` e `pagina-12-ouvido.md`.
 2. ouvido 2 e 3: **aceitas**.
 
 Lapidado: « Personne ici n'est aussi attentif que toi. »
+
+## @revisor-final
+
+1. Só no dicionário: a âncora « descemos à cratera » passa a « on est descendus » (terminava num « le » solto, que ficaria marcado na tela). O texto não muda.
+
+FECHADA

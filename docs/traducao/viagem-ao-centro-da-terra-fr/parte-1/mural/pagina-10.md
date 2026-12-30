@@ -12,3 +12,9 @@ Notas em `pagina-10-ciencia.md` e `pagina-10-ouvido.md`.
 6. ouvido 4: **ajustada**. « mon pouce a caché le bateau tout entier. Le bateau qui allait nous emmener. » « tout entier » fica no lugar certo para o eco da última frase da Parte.
 
 Lapidado: sem incisa depois de « Rebonjour ! ».
+
+## @revisor-final
+
+Fiel. Regra « qui se perd s'arrête » e gesto do polegar iguais ao glossário §6.
+
+FECHADA

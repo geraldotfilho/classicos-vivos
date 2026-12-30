@@ -10,3 +10,9 @@ Notas em `pagina-05-ciencia.md` e `pagina-05-ouvido.md`.
 4. ouvido 1, 3, 4, 5 e 6: **aceitas**.
 5. ouvido 2: **recusada**, menos o « glissé ». A fileira de gestos é a pressa do tio, e o « hop » fica guardado para a colher da página 6.
 6. ouvido 8: **ajustada**. « il a disparu en courant et il est revenu »: já houve uma comparação na saída anterior dele (« boulet de canon »).
+
+## @revisor-final
+
+Fiel. A mensagem lida bate com as letras do papel, de baixo para cima.
+
+FECHADA

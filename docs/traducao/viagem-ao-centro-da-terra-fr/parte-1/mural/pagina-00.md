@@ -8,3 +8,9 @@ Notas em `pagina-00-ciencia.md` e `pagina-00-ouvido.md`.
 2. ouvido 2: **ajustada**. « une question ne me laissait plus dormir », mais simples que as duas versões.
 
 Lapidado: « un savant qui étudie » sem « c'est », como na página 1.
+
+## @revisor-final
+
+Comparada frase a frase: nada some, nada entra. Título, palavra-chave e textos conferem.
+
+FECHADA
