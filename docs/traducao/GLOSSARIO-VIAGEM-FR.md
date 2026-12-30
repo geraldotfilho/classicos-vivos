@@ -148,3 +148,15 @@ Diálogo com **« »**, uma abertura e um fecho por fala, tudo dentro do parágr
 
 ## 12. Termos firmados durante a Parte 1
 a moça do sino = « la dame de la cloche » • corrimão da torre = « la rampe » • Combinado! = « Marché conclu ! » • Bom dia outra vez! = « Rebonjour ! » • miolo (da maçã, da Terra) = « le cœur » • bico da montanha = « le pic » • ponta da sombra = « la pointe (de l'ombre) » • abrigo = « l'abri » • pilhas de pedras = « petits tas de pierres » • relógio de sombra = « l'horloge à ombre » • pano remendado = « la toile rapiécée » • lanterna: na história « la lanterne », na experiência de casa « la lampe de poche » • « Là où elle se pose, c'est là qu'on entre » (a sombra que aponta a entrada). As páginas `fr/` já prontas valem como fonte: procure nelas a frase que volta.
+
+### Decisões do coordenador depois da leitura da Parte 1 (valem mais que as linhas de cima)
+- A moeda que cobre o céu do poço: a primeira vez em cada página é « la (petite) pièce de monnaie » por inteiro; nunca « la pièce de ciel » sozinha.
+- arrumar as pedras em fila = « aligner les pierres ».
+- « Faz de conta que X é Y » (laboratórios, experiências) = « On va dire que X, c'est Y ».
+- Botão do laboratório = « Entrer au labo (en portugais) » enquanto o jogo não for traduzido.
+- miolo da maçã que Axel segura = « le trognon » quando é o que sobrou da maçã comida; « le cœur » para o meio da Terra (a piada pode juntar os dois).
+- O bilhete fala « suivre l'ombre » na boca do tio, para SUIS não parecer o verbo être.
+- « épaté » é a pessoa, nunca a coisa.
+
+### Termos firmados durante a Parte 2
+lado do túnel = « la paroi »; fim do túnel, e a parede por onde passa a voz = « le mur » (« La voix dans le mur », « Très bien, mon garçon ! » a dit le mur) • pasta do tio = « la sacoche » • caneca = « la tasse » • achados = « les trouvailles » • « Comment vous le savez ? » • « la dernière gorgée » / « Je l'ai gardée pour toi » • « Plus tard, Hans, plus tard ! » • « ma voix à l'aller, la sienne au retour » • « Pas mon oncle. » • coisas que não podem = « Trois choses impossibles » / « impossible » • « C'était une mer. »
