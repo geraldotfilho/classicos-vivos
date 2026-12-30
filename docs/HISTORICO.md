@@ -13,6 +13,7 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 - **Site**: o título passa a *Journey to the Centre of the Earth*, com a grafia britânica do resto do site; descrições para o Google, estante e aba Acervo atualizadas; os endereços `parte-N.en.html` agora abrem o livro em inglês.
 - **Em português**: os 9 laboratórios (jogo e voz); o botão avisa. **Voz**: a do aparelho, em inglês.
 - O português não mudou; o que a leitura achou nele está no [caderno P1](cadernos/viagem-classico-parte-1.md) §12 e §13 (`BACKLOG.md` M-23).
+- **Conferido no site publicado**, deitado (e em pé, por amostra): bilhete dos dois lados, lista QUENTE/FRIO, página dobrada, os desenhos do posfácio, botão dos laboratórios, enciclopédia, estante e Acervo. Consertado depois dessa olhada: o "WHUMP!" do posfácio (pág. 6), que saía da estrela, ficou menor por `trocas`.
 - **Não conferido**: leitura por um falante nativo, tablet de verdade e voz do aparelho. Gasto: zero.
 
 ## 2026-12-30 — Robin Hood em espanhol: os seis livros, só texto

@@ -146,3 +146,4 @@ Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/
 
 ## 12. Inglês (2026-12-30)
 Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-en/parte-4/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §13.
+- Visto no site publicado (2026-12-30): os desenhos cabem. "WHUMP!" é mais largo que "PUF!" e saía da estrela da pág. 6: a tradução troca o tamanho da letra em `trocas` (`.vg-puf text`).

@@ -34,5 +34,8 @@
     "deu a volta na Torre Eiffel": "flew it round the Eiffel Tower",
     "uma bolha pequenininha": "a tiny little bubble",
     "igual às crianças": "just like the children"
+  },
+  "trocas": {
+    ".vg-puf text": "<tspan font-size=\"70\" dy=\"-12\">WHUMP!</tspan>"
   }
 }

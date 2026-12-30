@@ -61,7 +61,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 ## 4. Ainda não conferido
 
 - *Robin Hood* em espanhol: visto por amostra no site publicado; faltam um tablet de verdade, a voz espanhola do aparelho e um leitor nativo.
-- *Viagem* em inglês: faltam um tablet de verdade, a voz inglesa do aparelho e um leitor nativo.
+- *Viagem* em inglês: vista no site publicado em 2026-12-30; faltam um tablet de verdade, a voz inglesa do aparelho e um leitor nativo.
 - *Viagem* em francês: visto no site publicado; faltam um tablet de verdade, a voz francesa do aparelho e um leitor nativo.
 - Página para adultos (`sobre.html`), refeita em 2026-12-28: falta um tablet de verdade.
 - Estante de *Uma Nova Viagem*: vista no site publicado, em pé, deitado e na largura de celular; falta um tablet de verdade. No celular, o topo da estante já passava da largura antes dela (`BACKLOG.md` B-9).
