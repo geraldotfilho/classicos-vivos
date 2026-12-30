@@ -57,7 +57,7 @@ Conferido por `node tools/bilhete-viagem.mjs --conferir en`: lido da última let
 - **O que Axel lê contra a luz**: **SHADOW**, e do lado certo, **WODAHS**.
 - Leitura em voz alta das duas (P1 cap. 4): "putting my finger on the last letter"; com o tio, "starting from the bottom line".
 - P1 cap. 4, "Ele foi!": **"He dared!"**, e logo "Arne Saknussemm went all the way to the centre of the Earth!".
-- "Arretado!" no resto da obra (P4, terça-feira) = **"Wonder of wonders!"**
+- "Arretado!" no resto da obra (P4, terça-feira) = **"The boy's a wonder!"** (*wonder of wonders* soa irônico)
 - JUNHO = **JUNE**. A chave: "Uncle, the key!" "The key to the door?" "No, Uncle. The key to the note." O duplo sentido funciona em inglês.
 
 ## 6. Frases que voltam (não invente outra)
@@ -151,7 +151,7 @@ O português não muda; quem traduz já escreve assim:
 | :--- | :--- |
 | P1 pág. 5 | o bilhete contra a luz se lê "starting from the bottom line" |
 | P1 pág. 8 | a coisa escondida na caixa é "something small that won't break" |
-| P1 pág. 14 | lápis curto em pé numa bola de modelling clay; a lanterna (torch) começa só um pouco acima do lápis e sobe, sem chegar mais perto |
+| P1 pág. 14 | lápis curto em pé numa bola de modelling clay; a lanterna (torch) começa mais ou menos uma régua acima da mesa e sobe, sem chegar mais perto (mais baixo, a sombra sai da mesa) |
 | P2 pág. 2 | contar **devagar** até vinte; as **duas mãos ao mesmo tempo** na do meio; morna como a do banho |
 | P2 pág. 4 | despejar as camadas **devagar** |
 | P2 pág. 9 | contar **os segundos** |
@@ -169,7 +169,7 @@ O português não muda; quem traduz já escreve assim:
 ## 11. Para o leitor britânico
 - Medidas métricas, como nas escolas britânicas; "um quilômetro a cada três segundos" fica.
 - O Brasil continua no livro: diga **in Brazil** na primeira vez em que o português só diz "São Paulo" ou "a fazenda" (*a coffee farm*).
-- P4: o livro grande está em francês e a criança vai pedir uma tradução: "**Journey to the Centre of the Earth, by Jules Verne, the full story**". "Fale 'o inteiro', que é para não darem o Axel errado" = "Say 'the full story', so they don't give you the wrong Axel." Continua valendo que tem palavra comprida e até latim.
+- P4: o livro grande está em francês e a criança vai pedir uma tradução: "**Journey to the Centre of the Earth, by Jules Verne, the whole thing**". "Fale 'o inteiro', que é para não darem o Axel errado" = "Say 'the whole thing', so they don't give you the wrong Axel." Continua valendo que tem palavra comprida e até latim.
 - Mary Anning e a estátua do iguanodonte são da casa: *Lyme Regis* e *Crystal Palace* não são nomeados no português; não nomeie no texto.
 - Nada de clichê sobre a Inglaterra, nem piscadela que o português não tem.
 
@@ -177,5 +177,16 @@ O português não muda; quem traduz já escreve assim:
 Diálogo entre aspas curvas duplas “ ”; aspas dentro de fala, simples ‘ ’. O inciso entra na mesma frase: “Saturday,” said Hans. / “Uncle!” I shouted. Uma pessoa nova que fala **não** abre parágrafo: o número de parágrafos é o do português. Apóstrofo: digite `'`, a ferramenta curva. Reticências: `…`. Travessão: evite; use vírgula ou ponto. *Mr, Mrs* sem ponto. Nada de ponto no meio da frase. Números por extenso até cem; anos em algarismos.
 
 ## 13. Termos firmados na primeira versão
-Títulos de capítulo: ver as páginas `en/`; elas valem como fonte para qualquer frase que volta. **the note** é só o bilhete em código (o recado de Grauben na caixa é *a message*) • clue (pista), guess (palpite), edge (beirada), core (miolo) • deep sea (fundo do mar) • abyss lessons • the bell lady (1ª vez: *the lady who rings the bell*) • inkwell • coil of rope • "a good reason to go home" • "Where it touches, that's where you go in." • steps (degraus), stops (paradas) • satchel • my three finds, the little woodlouse • the last sip • "One point to me!" • "Half to get there, half to get back" • "Not my uncle." • iron bar, oar, crates, pan, toolbox • creatures (os bichos do mar), animals (os donos dos ossos) • duck pond (laguinho) • "We've crossed it, Axel!" (P3 cap. 27) e "We did cross it, Axel! I said so!" (cap. 33) • ball of light • "The wind swept them away" • the forest without shadows • a shape, in among the trees • the big book • ink blot, *The blot* (botão) • fiancée • the two brawlers • slips of paper • TRUTH / LEGEND • the sum (a conta) • "This one grew out of that one" • "Readers make up the story too".
+Títulos de capítulo: ver as páginas `en/`; elas valem como fonte para qualquer frase que volta. **the note** é só o bilhete em código (o recado de Grauben na caixa é *a message*) • clue (pista), guess (palpite), edge (beirada), core (miolo) • deep sea (fundo do mar) • abyss lessons • the bell lady (1ª vez: *the lady who rings the bell*) • inkwell • coil of rope • "a good reason to go home" • "Where it touches, that's the way in." (P1 caps. 4 e 12 e legendas) • steps (degraus), stops (paradas) • satchel • my three finds, the little woodlouse • the last sip • "One point to me!" • "Half to get there, half to get back" • "Not my uncle." • iron bar, oar, crates, pan, toolbox • creatures (os bichos do mar), animals (os donos dos ossos) • duck pond (laguinho) • "We've crossed it, Axel!" (P3 cap. 27) e "We did cross it, Axel! I said so!" (cap. 33) • ball of light • "The wind swept them away" • the forest without shadows • a shape, in among the trees • the big book • ink blot, *The blot* (botão) • engaged ("he was engaged to Grauben. Engaged to be married!"; "Engaged?") • the two brawlers • slips of paper • TRUTH / LEGEND • the sum (a conta) • "This one grew out of that one" • "Readers make up the story too".
 O tio tropeça na palavra como ela **soa**: "an ick… an ick-thee… Ick-thee-o-saur!", "a ple-see-o-saur", "Mas-to-dons"; a palavra-chave segue escrita certa.
+
+### Decisões do coordenador depois das notas (valem mais que as linhas de cima)
+- As plantas: o tio **tugs at their leaves** (*tugs at the leaves of his plants, to help them grow faster*). Nunca *pulls them up*, que é arrancar.
+- P3 cap. 25: **The Spouting Island** (*blew* sozinho parece explosão); na P4 pág. 7, "The spouting island". "Esta parte balança" = **This part rocks about a bit.**
+- P3 cap. 28: **The Forest Without Shadows**. A tromba (*trunk*) precisa ficar clara no meio dos troncos (*tree trunks*).
+- "Ele não mora longe. Ele mora antes." = **"He doesn't live far away. He lives long ago."** → "Is 'long ago' a place?"
+- "I pretend to believe him." no meio de uma cena passada: **"I always pretend to believe him."** (P3 cap. 33).
+- P3 pág. 16: **"It's true that…"** e **"… is made up"**; nunca *It's real that*.
+- "Do nariz? Da mão!" = **"A thumb? On its nose?" "On its hand, Uncle."**
+- Muletas a vigiar: *right* (certo, direito, "bem"), *did* enfático, *Only,* no começo de frase, *all of a sudden*.
+- *learnt, burnt*; **14-Bis**.
