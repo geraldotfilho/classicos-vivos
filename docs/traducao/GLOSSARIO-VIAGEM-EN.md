@@ -73,7 +73,7 @@ Conferido por `node tools/bilhete-viagem.mjs --conferir en`: lido da última let
 | Abrir quando eu ler o livro grande. | "Open when I read the big book." (no desenho: Open / when I read / the big book) |
 | a página dobrada · o caderno | the folded page · the notebook |
 | Vou medir | I'm going to measure |
-| QUENTE / FRIO · o placar · empatado | HOT / COLD · the score · a draw. "Three all!", "Four all!", "five to four", "six to five to COLD" |
+| QUENTE / FRIO · o placar · empatado | HOT / COLD · the score · a draw. "Three all!", "Four all!", "five–four" (nunca *five to four*, que é hora do relógio), "six–five to COLD" |
 | Ponto para mim! | "One point to me!" |
 | no meio da Terra é quente ou é frio? | in the middle of the Earth, is it hot or is it cold? |
 | Jogou os braços para cima | he threw his arms in the air |
@@ -177,7 +177,7 @@ O português não muda; quem traduz já escreve assim:
 Diálogo entre aspas curvas duplas “ ”; aspas dentro de fala, simples ‘ ’. O inciso entra na mesma frase: “Saturday,” said Hans. / “Uncle!” I shouted. Uma pessoa nova que fala **não** abre parágrafo: o número de parágrafos é o do português. Apóstrofo: digite `'`, a ferramenta curva. Reticências: `…`. Travessão: evite; use vírgula ou ponto. *Mr, Mrs* sem ponto. Nada de ponto no meio da frase. Números por extenso até cem; anos em algarismos.
 
 ## 13. Termos firmados na primeira versão
-Títulos de capítulo: ver as páginas `en/`; elas valem como fonte para qualquer frase que volta. **the note** é só o bilhete em código (o recado de Grauben na caixa é *a message*) • clue (pista), guess (palpite), edge (beirada), core (miolo) • deep sea (fundo do mar) • abyss lessons • the bell lady (1ª vez: *the lady who rings the bell*) • inkwell • coil of rope • "a good reason to go home" • "Where it touches, that's the way in." (P1 caps. 4 e 12 e legendas) • steps (degraus), stops (paradas) • satchel • my three finds, the little woodlouse • the last sip • "One point to me!" • "Half to get there, half to get back" • "Not my uncle." • iron bar, oar, crates, pan, toolbox • creatures (os bichos do mar), animals (os donos dos ossos) • duck pond (laguinho) • "We've crossed it, Axel!" (P3 cap. 27) e "We did cross it, Axel! I said so!" (cap. 33) • ball of light • "The wind swept them away" • the forest without shadows • a shape, in among the trees • the big book • ink blot, *The blot* (botão) • engaged ("he was engaged to Grauben. Engaged to be married!"; "Engaged?") • the two brawlers • slips of paper • TRUTH / LEGEND • the sum (a conta) • "This one grew out of that one" • "Readers make up the story too".
+Títulos de capítulo: ver as páginas `en/`; elas valem como fonte para qualquer frase que volta. **the note** é só o bilhete em código (o recado de Grauben na caixa é *a message*) • clue (pista), guess (palpite), edge (beirada), core (miolo) • deep sea (fundo do mar) • abyss lessons • the bell lady (1ª vez: *the lady who rings the bell*) • inkwell • coil of rope • "a good reason to go home" • "Where it touches, that's the way in." (P1 caps. 4 e 12 e legendas) • steps (degraus), stops (paradas) • satchel • my three finds, the little woodlouse • the last sip • "One point to me!" • "Half to get there, half to get back" • iron bar, oar, crates, pan, toolbox • creatures (os bichos do mar), animals (os donos dos ossos) • duck pond (laguinho) • "We've crossed it, Axel!" (P3 cap. 27) e "We did cross it, Axel! I said so!" (cap. 33) • ball of light • "The wind swept them away" • the forest without shadows • a shape, in among the trees • the big book • ink blot, *The blot* (botão) • engaged ("he was engaged to Grauben. Engaged to be married!"; "Engaged?") • the two brawlers • slips of paper • TRUTH / LEGEND • the sum (a conta) • "This one grew out of that one" • "Readers make up the story too".
 O tio tropeça na palavra como ela **soa**: "an ick… an ick-thee… Ick-thee-o-saur!", "a ple-see-o-saur", "Mas-to-dons"; a palavra-chave segue escrita certa.
 
 ### Decisões do coordenador depois das notas (valem mais que as linhas de cima)
@@ -190,3 +190,5 @@ O tio tropeça na palavra como ela **soa**: "an ick… an ick-thee… Ick-thee-o
 - "Do nariz? Da mão!" = **"A thumb? On its nose?" "On its hand, Uncle."**
 - Muletas a vigiar: *right* (certo, direito, "bem"), *did* enfático, *Only,* no começo de frase, *all of a sudden*.
 - *learnt, burnt*; **14-Bis**.
+- "Meu tio, não." (P2 cap. 20) = **"My uncle didn't."** Hans bate **knock, knock, knock** também na pedra (P2 cap. 17), porque a P4 reconhece aquelas batidas.
+- Pontos no placar com travessão curto: **five–four**, **six–five to COLD**; "Three all!", "Four all!".
