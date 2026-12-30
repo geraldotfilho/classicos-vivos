@@ -1,6 +1,6 @@
 # 🎬 Receita: videoclipe com IA a partir de um clássico vivo
 
-**Versão 3, de 2026-12-30**: a primeira sugestão, pedida pelo humano, com as respostas dele à versão 1 e a lista de planos corrigida pelo rascunho 3D dos 88 segundos (§11). Nada foi testado no Flow ainda. Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
+**Versão 4, de 2026-12-30**: a primeira sugestão, pedida pelo humano, com as respostas dele à versão 1, a lista de planos corrigida pelo rascunho 3D (aprovado por ele) e o resultado do **primeiro teste no Flow**, com três planos (§7). Os pedidos dos 31 planos, prontos para copiar, estão no [caderno do clipe](cadernos/videoclipe-esperancar.md). Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
 
 **Como ler as etiquetas.** Cada afirmação que pode falhar diz de onde veio:
 **[oficial]** página do Google, lida em 2026-12-29 · **[testado]** feito aqui · **[relato]** terceiros, sem confirmação nossa · **[ofício]** prática de cinema · **[hipótese]** precisa de teste (§7).
@@ -22,7 +22,7 @@ canção → mapa de tempos → ideia e cor → lista de planos → rascunho 3D 
 
 | Quem | Faz |
 | :--- | :--- |
-| **Agente** (Claude ou Gemini) | mapa de tempos, lista de planos, rascunho 3D, pedidos prontos para copiar, montagem no FFmpeg, conferência |
+| **Agente** (Claude ou Gemini) | mapa de tempos, lista de planos, rascunho 3D, pedidos prontos para copiar, montagem no FFmpeg, conferência. Com autorização do humano e teto de créditos, também opera o Flow pelo navegador (§7) |
 | **Humano** | escolhas 🛑, ouvir, e tudo o que acontece **dentro do Flow**, na conta dele |
 | **Google Flow** | fichas, quadros ilustrados e clipes |
 
@@ -54,16 +54,16 @@ Tudo [oficial: [créditos](https://support.google.com/flow/answer/16526234), [mo
 
 | Caminho | Como | Quando |
 | :--- | :--- | :--- |
-| **B. Quadros** (o padrão) | o quadro inicial do rascunho vira ilustração; o Flow anima a partir dela, com a câmera descrita em texto. Quadro final também, se a câmera anda muito | quase todos os planos. É o caminho com menos dúvida |
-| **A. Vídeo-guia** | envia-se o próprio rascunho em MP4, e o Omni troca os blocos pela aparência da ilustração | câmera difícil, **se passar no teste 2** |
-| **C. Só texto e fichas** | descreve-se o plano em números (lente, altura, quem está onde, segundo a segundo), com as fichas | quando B "congela" o plano |
+| **B. Quadros** (o padrão) | o quadro inicial do rascunho vira ilustração; o Flow anima a partir dela, com a câmera descrita em texto. Quadro final também, se a câmera anda muito | quase todos os planos: rostos conhecidos, grupo de número certo [testado] |
+| **A. Vídeo-guia** | envia-se o próprio rascunho em MP4, e o Omni troca os blocos pela aparência da ilustração | não testado: o humano preferiu seguir sem ele (2026-12-30) |
+| **C. Só texto e referências** | descreve-se o plano em números (lente, altura, quem está onde, segundo a segundo), com as imagens de referência | multidão que se move e câmera que viaja, ou quando B "congela" o plano [testado] |
 
-**Por que B é o padrão.** O Flow aceita o vídeo-guia [oficial], mas ninguém provou que o Omni troque bonecos de blocos por personagens sem perder a câmera [hipótese]. O autor do guia que inspirou esta receita não envia o MP4 do rascunho, porque o modelo copiava o boneco de blocos [relato, com outro gerador]. No caminho B, a aparência já está aprovada antes de gastar crédito. **A e B não se misturam no mesmo pedido** [relato].
+**Por que B é o padrão, e quando trocar por C.** No teste, B manteve rostos, roupas e o número de pessoas. Na praça vista de cima, porém, B animou a pose do boneco: a gente ficou dura e quase não girou. O mesmo plano por C saiu natural. C é o método do guia que inspirou esta receita. Em troca, C não acerta contagem exata (deu 2 rodas de gente em vez de 3) e **copia o ângulo da referência**: use uma imagem do lugar vista do mesmo ângulo da câmera pedida. O Flow aceita o vídeo-guia [oficial], mas ninguém provou que o Omni troque bonecos de blocos por personagens sem perder a câmera [hipótese]. O autor do guia que inspirou esta receita não envia o MP4 do rascunho, porque o modelo copiava o boneco de blocos [relato, com outro gerador]. No caminho B, a aparência já está aprovada antes de gastar crédito. **A e B não se misturam no mesmo pedido** [relato].
 
 ### Crianças em cena: o maior risco do Flow
 - **Está escrito** [oficial]: não se edita vídeo enviado de "menores identificáveis", e certos pedidos com menores podem ser recusados. **Não achamos** regra sobre criança desenhada.
 - **Relatos**: bloqueios de crianças e até de personagens inventados, por engano.
-- **Regra de trabalho**: o clipe tem de funcionar **sem nenhuma criança em destaque**. Criança aparece de costas, de longe ou no meio de adultos, em cena calma. Se o teste 5 passar, um ou outro plano ganha uma criança.
+- **Regra de trabalho**: o clipe tem de funcionar **sem nenhuma criança em destaque**. Criança aparece de costas, de longe ou no meio de adultos, em cena calma. No teste, Grilo entre adultos passou, em imagem e em vídeo (plano 8).
 - **Recusou?** Simplifique e tente **uma** vez. Depois troque o plano: mãos, sombra, quem escuta. **Nunca disfarce o pedido**, nem chame criança de adulto.
 - Nunca use foto de criança de verdade como referência.
 
@@ -112,11 +112,12 @@ Blocos simples, sem textura, com a canção por cima. É aqui que se acerta o fi
 - **Duas saídas**: a versão de ver (com letra, número do plano e música) e a **limpa** (sem letreiro nem grade), que é a que vai para o Flow.
 - Da versão limpa, um arquivo por plano com **12 quadros de sobra em cada ponta**, mais PNG do primeiro, do meio e do último quadro **desse arquivo** (com a sobra): é o PNG do primeiro que vira o quadro inicial.
 - Multidão: 8 a 12 bonecos à frente; o resto, massa simples ao fundo.
-- Renderiza na nuvem [testado]: §9.
+- Renderiza na nuvem [testado]: §9. O código do rascunho de *Esperançar* serve de ponto de partida: `tools/videoclipe/esperancar/`.
 
 🛑 **O humano assiste com som e depois sem som.** Pergunta única: "dá para entender a história?". Se puder, mostre a uma criança e peça que conte o que viu. Corte o que sobrar.
 
 ### Passo 5. Fichas e cenários (humano, no Flow; 0 crédito)
+- **Comece pelos recortes do livro.** No teste, bastaram para manter sete pessoas iguais, sem ficha nova [testado]. Faça ficha só para quem mudar de cara.
 - Para cada personagem: corpo inteiro de frente, em três quartos e de lado, mais o rosto, em fundo liso. Parta da **imagem canônica**; se nela há várias pessoas, corte antes só a que interessa. Da segunda ficha em diante, envie a primeira junto.
 - Salve cada adulto em **Personagens** (Characters), para chamar com `@Nome` no pedido.
 - Uma imagem por cenário, sem gente. Uma coleção por cena.
@@ -216,6 +217,21 @@ Leia docs/RECEITA-VIDEOCLIPE.md e a lista de planos do caderno. Faça o rascunho
 
 ## 7. Testes antes do primeiro clipe
 
+### O que já foi testado (2026-12-30)
+Três planos de *Esperançar*, operados por um agente no navegador da nuvem, na conta do humano, com autorização dele e teto de 65 créditos. **Gasto: 40.** Omni 1.2 Flash, 360p, duas tentativas cada.
+
+| Plano | Caminho | Resultado | Créditos |
+| :--- | :--- | :--- | ---: |
+| 3, Cauã canta | B | 2 de 2 bons: rosto firme, boca suave, câmera que aproxima como pedido | 10 |
+| 8, sete amigos na cela | B | 2 de 2 ótimos: sempre sete pessoas; todos erguem a cabeça e olham para Cauã | 6 |
+| 26, a praça de cima | B | câmera perfeita, mas gente dura, com cara de boneco de bloco | 12 |
+| 26, a praça de cima | C | 1 de 2 muito bom: subida exata, gente natural, roda que gira; 2 rodas em vez de 3. O outro entortou a perspectiva, porque a referência da vila era de frente | 12 |
+
+- **Imagens** (Nano Banana 3): custo zero. Uma recusa no plano 3, que passou na outra tentativa, e três no quadro de Dona Rosa vista de cima ("políticas de fornecedores de conteúdo terceirizados"). Não insistimos nem reescrevemos; o plano saiu pelo caminho C.
+- **Quadro final sozinho é recusado**: é preciso dar também o inicial.
+- **Falta saber**: se 360p ampliado basta na tela grande, quanto custa ampliar nesta conta e se o rosto se mantém entre planos vizinhos. O gosto é do humano: ele ainda não disse se aprova o visual.
+
+### A lista de testes
 Cerca de **65 créditos**, que cabem nos créditos diários de dois dias. Faça na ordem e pare para decidir depois do 3.
 
 | # | Teste | Responde | Créditos |
@@ -245,6 +261,8 @@ Em 360p, as duas opções cabem num mês do plano Pro. Em 720p, a canção intei
 ## 8. Exemplo aplicado: *Esperançar*
 
 Fontes: letra no [caderno da Parte 4](cadernos/robin-hood-parte-4.md) §1.3; tempos em `robin-hood/audio/cancoes/esperancar-master.json`; áudio em `robin-hood/audio/cancoes/esperancar-master.mp3` (164 s).
+
+**Pedidos prontos**, plano a plano, com roteiro e custo: [caderno do clipe](cadernos/videoclipe-esperancar.md).
 
 **Ideia**: *a canção é água: entra por qualquer fresta, e gota com gota vira mar.*
 **Pergunta**: uma canção consegue atravessar um muro?
@@ -314,7 +332,7 @@ A história do trecho é a do Cap. 59: **uma voz sozinha na cela vira a vila int
 
 - **Está no livro**: quase tudo vem do Cap. 59, na ordem dele. O plano 27 é o Cap. 60 (o vento traz as vozes, e Mariana sorri no escuro), e o 30 é o Cap. 65 (Davi, no portão fechado, ouve o canto que sobe da vila).
 - **Mariana aparece uma vez só**, e **a marcha não aparece**: o povo só sobe a colina na segunda parte da canção.
-- **Nenhum plano depende de criança.** No 6, no 7, no 8, no 9 e no 12, Grilo fica ao lado do pai, entre os adultos. Se o teste 5 passar, um bom lugar é o 24 (crianças na fila).
+- **Nenhum plano depende de criança.** No 6, no 7, no 8, no 9 e no 12, Grilo fica ao lado do pai, entre os adultos. Outro bom lugar seria o 24 (crianças na fila).
 - **Faltou plano?** Saem primeiro o 17, o 15 e o 29, e o vizinho se alonga.
 - **Rimas**: 1, 11 e 31 usam a mesma câmera; 25 e 26 também; o rosto de Cauã abre (3) e fecha (28). Renderize juntos.
 - Média de 2,8 s por plano. Os mais longos (7, 10, 13, 21 e 26) são os respiros.
@@ -332,7 +350,7 @@ De 89,5 s ao fim, também num trecho só (cerca de 24 planos). É a história da
 | 137,5 a 164,3 | refrão 4 | mar de gente; os rostos de volta; o sol no portão | 5 |
 
 ### O rascunho 3D dos 88 segundos (2026-12-30)
-Pronto, com a canção original e os 31 planos; falta o humano assistir. O vídeo e os arquivos limpos por plano ficam fora do repositório (§9). O que mudou da versão 2, e por quê:
+Pronto, com a canção original e os 31 planos, e **aprovado pelo humano** ("sim, ficou muito bom"). O código está em `tools/videoclipe/esperancar/`; o vídeo e os arquivos limpos por plano ficam fora do repositório (§9). O que mudou da versão 2, e por quê:
 - **O começo tinha 9 segundos sem ninguém** (semente e broto). Entrou o rosto de Mestre Tomé (6), e a câmera do broto agora recua até os amigos (7).
 - **Cauã sumia depois do plano 3.** O rosto dele volta no 28, de olhos abertos: é a resposta ao começo.
 - **A lanterna sozinha virou uma pessoa sozinha** (25): Dona Rosa, que se levanta no 23. A roda do 26 se fecha em volta de alguém que já conhecemos.
@@ -368,7 +386,7 @@ ffmpeg -i p01.mp4 -i p02.mp4 -i primeira-parte.mp3 -filter_complex "
 [a][b]concat=n=2:v=1:a=0,format=yuv420p[v]" -map "[v]" -map 2:a -shortest -c:v libx264 -crf 16 -c:a aac -b:a 256k corte.mp4
 ```
 
-**Nomes**: `esp_p03_guia_v1.mp4`, `esp_p03_ini.png`, `esp_p03_ilustra_v2.png`, `esp_p03_t1_360.mp4`, `esp_p03_ok_1080.mp4`. Vídeo e imagem de trabalho **não entram no repositório**; lista de planos, pedidos e decisões, sim.
+**Nomes**: `esp_p03_guia_v1.mp4`, `esp_p03_ini.png`, `esp_p03_ilustra_v2.png`, `esp_p03_t1_360.mp4`, `esp_p03_ok_1080.mp4`. Vídeo e imagem de trabalho **não entram no repositório**; lista de planos, pedidos, código do rascunho e decisões, sim.
 
 **Versão em pé (9:16)**: não é recorte. Uma faixa vertical pega só um terço da largura, então os planos largos pedem segunda câmera no rascunho e clipe próprio.
 
@@ -394,13 +412,14 @@ ffmpeg -i p01.mp4 -i p02.mp4 -i primeira-parte.mp3 -filter_complex "
 - [ ] Antes de publicar: termos do Flow e do Lyria e regras do YouTube para conteúdo infantil e de IA, **na data**. A política de uso de IA do Google muda em 2027-01-05 ([página](https://policies.google.com/terms/generative-ai/use-policy)).
 
 ## 11. O que ainda não sabemos
-- Se o Omni segue um guia de blocos, se 360p ampliado basta e se há recusa de criança desenhada: testes 2, 4 e 5.
+- Se o Omni segue um guia de blocos (o humano preferiu não testar agora) e se 360p ampliado basta: testes 2 e 4.
 - Os limites que só vimos em sites de terceiros, como o número de referências no vídeo.
 - Os direitos de uso da canção gerada no Lyria e dos clipes do Flow, antes de qualquer uso comercial.
 
 **Depois de cada teste ou clipe, corrija esta receita**: troque a [hipótese] pelo resultado, com a data, e anote a lição na lista abaixo.
 
 ### Lições
+- **2026-12-30** (teste no Flow): imagem para rosto e grupo, texto para multidão e câmera que viaja. Cada arquivo enviado pedia uma permissão ao humano: junte tudo em pranchas e recorte dentro do Flow. O vídeo baixado fica no computador de quem está com o navegador; de um navegador na nuvem ele não chega ao agente.
 - **2026-12-30**: a lista parecia boa no papel, mas o rascunho mostrou dois buracos: tempo demais sem gente e o cantor esquecido. Antes do Flow, conte em que planos aparece um rosto e quanto tempo o filme passa sem nenhum.
 - **2026-12-29**: a versão 1 emendava quatro trechos da canção para caber em 60 s, e o humano reprovou: "Ficou horrível. Tem que usar a música original." O tempo do vídeo nasce da música, e não o contrário.
 - **2026-12-29**: um rascunho só com planos abertos mostra um lugar, mas não faz sentir ninguém. Todo rascunho precisa de rosto e de detalhe desde a primeira versão.

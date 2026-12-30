@@ -6,6 +6,14 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Videoclipe de Esperançar: teste no Flow, pedidos dos 31 planos e código do rascunho
+- Pedidos do humano (2026-12-30): "o que mais há a fazer para termos o material completo para enviar os prompts no flow?"; e "Pode fazer as duas", sobre guardar aqui o código e os pedidos e sobre o agente operar o Flow no navegador.
+- **Rascunho 3D aprovado** por ele: "sim, ficou muito bom". O código entrou em `tools/videoclipe/esperancar/`, sem vídeo nem imagem.
+- **Teste de três planos** (3, 8 e 26), na conta dele: 40 dos 65 créditos autorizados. Por imagem, rostos e grupos ficam firmes; multidão e câmera que viaja saem melhor por texto e referências. O vídeo-guia não foi testado, por escolha dele. Resultados na [receita](RECEITA-VIDEOCLIPE.md) §7, agora na versão 4.
+- **[Caderno do clipe](cadernos/videoclipe-esperancar.md)**: pedidos em inglês dos 31 planos (imagem e vídeo), arquivos, duração, créditos e ordem de trabalho. É gerado por `pedidos.mjs`; `recortes.py` e `pranchas.py` refazem as referências a partir do livro.
+- **Conferido**: os 31 quadros iniciais refeitos numa cópia limpa do código e comparados com os usados no teste; cor do boneco, personagem e número de pessoas lidos quadro a quadro.
+- **Não conferido**: os pedidos dos outros 28 planos nunca rodaram no Flow; o visual espera a aprovação do humano. Gasto em API: zero.
+
 ## 2026-12-30 — Receita de videoclipe, versão 3: a lista de planos corrigida pelo rascunho 3D
 - Pedido do humano (2026-12-30): "vou confiar em você. leia para mim e me diga se temos um bom plano / se afirmativo, eu quero sim o rascunho 3d".
 - **Rascunho 3D** dos 88 segundos de *Esperançar*, com a gravação original. O vídeo, os arquivos limpos por plano e o código ficam **fora do repositório**, como manda a [receita](RECEITA-VIDEOCLIPE.md) §9.

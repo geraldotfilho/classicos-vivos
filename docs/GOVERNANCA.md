@@ -48,6 +48,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/estudos/LYRIA-CANCOES.md` | canções no Lyria |
 | `docs/estudos/SONS-ROBIN-HOOD.md` | Sons das animações de *Robin Hood* Partes 2 a 5: o que o humano escolheu |
 | `docs/RECEITA-VIDEOCLIPE.md` | videoclipe ou trailer com IA a partir de uma obra (Google Flow e Three.js), com *Esperançar* como exemplo; lições no §11 |
+| `docs/cadernos/videoclipe-esperancar.md` | pedidos prontos dos 31 planos do clipe, com roteiro e custo; **gerado** por `tools/videoclipe/esperancar/pedidos.mjs` |
 | `docs/EQUIPE-SWARM.md` | equipe no Antigravity: papéis, **modelos em vigor**, fluxo e abertura |
 | `docs/EQUIPE-TRADUCAO.md` | tradução de qualquer livro para qualquer idioma: equipe, arquivos, ferramenta, papéis e lições; glossário por obra e idioma em `docs/traducao/GLOSSARIO-*.md` |
 | `docs/EQUIPE-TRADUCAO-INGLES.md` | equipe e fluxo da tradução inglesa, com `docs/traducao/GLOSSARIO-ROBIN-HOOD-EN.md` |
