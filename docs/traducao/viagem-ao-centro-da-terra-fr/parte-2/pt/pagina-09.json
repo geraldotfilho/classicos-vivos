@@ -1,0 +1,35 @@
+{
+  "indice": 9,
+  "hash": "de809036ff",
+  "capitulo": "🔬 Laboratório 6 • A voz que viaja",
+  "titulo": "Por que demora?",
+  "texto": "Bate na pedra para mim? Agora fique bem quieto e conte até a batida voltar. Ela vai até lá e vem de novo até aqui. Se o caminho for mais comprido, o que acontece com a sua conta?\n\nNum dia de chuva forte, brinque de dentro de casa, com um adulto. Quando aparecer o clarão do {{RAIO|RAI • O|⚡}}, comece a contar, até ouvir o {{TROVÃO|TRO • VÃO|⛈️}}. Os dois nasceram juntos. Quem chegou primeiro?",
+  "frases": [
+    [
+      "s1: Bate na pedra para mim?",
+      "s2: Agora fique bem quieto e conte até a batida voltar.",
+      "s3: Ela vai até lá e vem de novo até aqui.",
+      "s4: Se o caminho for mais comprido, o que acontece com a sua conta?"
+    ],
+    [
+      "s5: Num dia de chuva forte, brinque de dentro de casa, com um adulto.",
+      "s6: Quando aparecer o clarão do RAIO, comece a contar, até ouvir o TROVÃO.",
+      "s7: Os dois nasceram juntos.",
+      "s8: Quem chegou primeiro?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Uma gruta escura, de pedra azulada; círculos de luz se espalham pela parede e acendem os cristais",
+      "onde": [
+        "página 9: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A voz que viaja",
+      "onde": [
+        "página 9: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}

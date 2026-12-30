@@ -7,7 +7,7 @@
    - Páginas HTML e vozes.js: rede primeiro com limite de 2,5 s (se a rede estiver lenta, abre do cache na hora).
    - Narração gravada (*.mp3 e *.json): rede primeiro com limite de 2,5 s, cache próprio (cv-narracao).
    - Demais arquivos: cache primeiro (abre instantâneo no tablet). */
-const CACHE = 'classicos-vivos-83b1146ebefe';
+const CACHE = 'classicos-vivos-fb3ff9d91e4a';
 const CACHE_AUDIO = 'cv-narracao';
 const CACHE_META = 'cv-meta';
 const FILES = [
@@ -105,19 +105,19 @@ const FILES = [
     ],
     [
         "./assets/js/i18n-site.js",
-        "e2dedf08"
+        "619f1405"
     ],
     [
         "./assets/js/livro.js",
-        "35aa316b"
+        "37fcb459"
     ],
     [
         "./assets/js/offline-manager.js",
-        "998b0a10"
+        "ab781b4d"
     ],
     [
         "./assets/js/sobre.js",
-        "25c4d3cf"
+        "206f5230"
     ],
     [
         "./assets/js/texto.js",
@@ -2321,7 +2321,7 @@ const FILES = [
     ],
     [
         "./sobre.html",
-        "beb8066f"
+        "453e887c"
     ],
     [
         "./viagem-ao-centro-da-terra/enciclopedia.js",
@@ -3161,19 +3161,39 @@ const FILES = [
     ],
     [
         "./viagem-ao-centro-da-terra/parte-1.html",
-        "1015c8e4"
+        "af956119"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-2.html",
-        "bac67c5b"
+        "2b72fb79"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-3.html",
-        "d0f69911"
+        "66cb518c"
     ],
     [
         "./viagem-ao-centro-da-terra/parte-4.html",
-        "4bbf018a"
+        "73844c90"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/enciclopedia.fr.js",
+        "348df8c5"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-1.fr.js",
+        "e05fec4f"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-2.fr.js",
+        "28f40899"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-3.fr.js",
+        "075119e8"
+    ],
+    [
+        "./viagem-ao-centro-da-terra/traducoes/parte-4.fr.js",
+        "8883f7e4"
     ]
 ];
 

@@ -85,6 +85,19 @@ function textosDoLivro(livro, fonte) {
         for (const q of m[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) if (comEmoji(q[2])) add(q[2], 'botão da barra de ação');
     }
     for (const m of fonte.matchAll(/class="rh6-btn-acao"[^>]*>([^<]+)<\/button>/g)) if (comEmoji(m[1].trim())) add(m[1].trim(), 'botão da barra de ação');
+    // Palavras dentro da cena (`cenaTraduzivel: true`): botões, letras dos desenhos e legendas de cena.extra e cena.extraAbaixo,
+    // e o que o controlador escreve sozinho com VG.tr('...'). Letras soltas e números ficam de fora (o motor também os ignora).
+    if (livro.cenaTraduzivel) {
+        const desfazer = (x) => x.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+        livro.paginas.forEach((pagina, i) => {
+            const cena = pagina.cena || {};
+            const html = `${cena.extra || ''}${cena.extraAbaixo || ''}`;
+            const palavras = (x) => /\p{L}{2}/u.test(x);
+            for (const m of html.matchAll(/>([^<>]+)</g)) if (palavras(m[1])) add(desfazer(m[1]).trim(), `página ${i}: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)`);
+            for (const m of html.matchAll(/(?:aria-label|title|alt)="([^"]+)"/g)) if (palavras(m[1])) add(desfazer(m[1]).trim(), `página ${i}: rótulo para leitor de tela`);
+        });
+        for (const m of fonte.matchAll(/VG\.tr\('([^']+)'\)/g)) add(m[1], 'palavra que a cena escreve sozinha');
+    }
     add(livro.fim?.mensagem, 'mensagem do fim da parte');
     add(livro.fim?.proximaRotulo, 'botão para a próxima parte');
     return [...textos].map(([texto, onde]) => ({ texto, onde: [...onde] }));
@@ -222,6 +235,28 @@ function conferir() {
                     }
                 }
             });
+            // Mini Enciclopédia: cada palavra-chave que abre verbete em português precisa abrir o mesmo no idioma
+            const encId = arqTraducao.replace(/parte-\d+\./, 'enciclopedia.'), encPt = arqTraducao.replace(/traducoes\/.*$/, 'enciclopedia.js');
+            if (existsSync(encPt) && !existsSync(encId)) aviso(`falta ${encId}: as palavras-chave não abrem a enciclopédia`);
+            if (existsSync(encPt) && existsSync(encId)) {
+                const w = {};
+                for (const f of [encPt, encId]) vm.runInNewContext(readFileSync(f, 'utf8'), { window: w });
+                const mapa = w.ENCICLOPEDIA, noIdioma = (w.ENCICLOPEDIA_TRADUCOES || {})[idioma] || {};
+                const chaveDe = (palavra, palavras = {}) => {
+                    let k = Texto.slug(palavra); k = palavras[k] || k;
+                    const v = mapa[k];
+                    return !v ? null : typeof v === 'string' ? v : v.alias || k;
+                };
+                const palavras = (x) => [...String(x || '').matchAll(/\{\{([^|}]+)\|/g)].map(m => m[1]);
+                livro.paginas.forEach((orig, i) => {
+                    const la = palavras((t.paginas[i] || {}).texto);
+                    palavras(orig.texto).forEach((pt, k) => {
+                        const quer = chaveDe(pt), tem = la[k] && chaveDe(la[k], noIdioma.palavras);
+                        if (quer && quer !== tem) erro(`página ${i}: "${la[k]}" não abre o verbete "${quer}" da enciclopédia (palavras em ${encId})`);
+                        if (quer && !(noIdioma.verbetes || {})[quer]) erro(`verbete "${quer}" sem tradução em ${encId}`);
+                    });
+                });
+            }
             const dic = t.textos || {};
             const faltam = textos.filter(x => !(x in dic));
             if (faltam.length) erro(`faltam ${faltam.length} textos soltos: ${faltam.slice(0, 5).map(x => JSON.stringify(x)).join(', ')}${faltam.length > 5 ? '…' : ''}`);

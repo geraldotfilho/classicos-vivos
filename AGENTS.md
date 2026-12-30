@@ -26,7 +26,7 @@ Livros interativos infantis para tablet, publicados no GitHub Pages a partir da 
 | Videoclipe ou trailer de uma obra | `docs/RECEITA-VIDEOCLIPE.md` |
 | Narração | `docs/TODO-NARRACAO.md` e §2.6; canções: `docs/estudos/LYRIA-CANCOES.md` |
 | *Viagem ao Centro da Terra* (o clássico) | `docs/receitas/VIAGEM-CLASSICO.md` e `docs/PLANO-VIAGEM-CLASSICO.md`; uma parte inteira de uma vez, com equipe: `docs/receitas/VIAGEM-NOITE-AUTONOMA.md` |
-| Tradução | §2.8; *Robin Hood* em inglês: `docs/EQUIPE-TRADUCAO-INGLES.md` |
+| Tradução | §2.8, `docs/EQUIPE-TRADUCAO.md` e o glossário da obra; *Robin Hood* em inglês: `docs/EQUIPE-TRADUCAO-INGLES.md` |
 | Motor, layout, código, correção de bug | `docs/arquitetura/MOTOR.md` e, para animação e leitura, `docs/arquitetura/CENAS-E-NARRACAO.md` |
 | Site, estante, Google, contador, Issues | `docs/arquitetura/IDIOMAS-E-SITE.md` |
 | Coordenar uma equipe no Claude | `docs/RECEITA-COORDENADOR-CLAUDE.md` |

@@ -295,3 +295,6 @@ O humano achou a voz assustadora e pediu para regravar a página (`p10.mp3`).
 - **Conferência sem o Whisper**: cada trecho novo foi alinhado com a gravação antiga, que tem o mesmo texto. Daí saíram também os tempos das palavras.
 - **Escutar**: os gritos no escorregador ("Foi culpa minha!" até "Então me desculpe também!"), "Axel", "Um pouquinho" e "Eu não disse?".
 - **Lição**: página que assusta sem motivo pode ser só a altura da voz. Meça a altura de cada frase e compare com a das vizinhas.
+
+## 12. Francês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-3/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.

@@ -205,6 +205,8 @@
         },
         suave: (t) => t * t * (3 - 2 * t),
         q: (s) => document.querySelector(s),
+        /* O que os controladores escrevem sozinhos passa pelo dicionário do idioma (o motor chama aoTraduzir na troca) */
+        tr: (s) => (typeof window !== 'undefined' && typeof window.t === 'function' ? window.t(s) : s),
         limpar: (t) => Math.min(1, Math.max(0, t)),
 
         /* ---- Pedaços de página ---- */
@@ -245,14 +247,17 @@
                 const inteiro = Math.round(d), v = d / 16;
                 z.querySelector('.vg-fundo').style.transform = `scale(${(4.2 - 3.2 * Math.pow(v, 0.7)).toFixed(3)})`;
                 z.querySelector('.vg-escuro').style.opacity = (0.42 * v).toFixed(3);
-                z.querySelector('.vg-placa').innerHTML = `<span>${inteiro === 0 ? 'Hoje' : inteiro === 16 ? 'Chão' : `Degrau ${inteiro}`}</span><small>ano de</small><span>${VG.poco.ano(inteiro)}</span>`;
+                z.querySelector('.vg-placa').innerHTML = `<span>${inteiro === 0 ? VG.tr('Hoje') : inteiro === 16 ? VG.tr('Chão') : `${VG.tr('Degrau')} ${inteiro}`}</span><small>${VG.tr('ano de')}</small><span>${VG.poco.ano(inteiro)}</span>`;
                 z.querySelectorAll('.vg-coisa').forEach(c => c.classList.toggle('vg-sumiu', inteiro >= Number(c.dataset.some)));
+            },
+            rotular() {
+                const b = VG.q('#page-2 .vg-descer'), fim = VG.poco.degrau >= 16;
+                if (b) { b.disabled = fim; b.lastChild.textContent = fim ? VG.tr('Chegamos!') : VG.tr('Descer um degrau'); }
             },
             mostrar(alvo, instantaneo) {
                 const de = VG.poco.degrau;
                 VG.poco.degrau = alvo;
-                const b = VG.q('#page-2 .vg-descer');
-                if (b) { b.disabled = alvo >= 16; b.lastChild.textContent = alvo >= 16 ? 'Chegamos!' : 'Descer um degrau'; }
+                VG.poco.rotular();
                 VG.animar(2, Math.min(3.2, 0.5 + 0.35 * Math.abs(alvo - de)), (t) => VG.poco.pintar(de + (alvo - de) * VG.suave(t)), instantaneo);
             }
         },
@@ -266,7 +271,7 @@
         papeis(instantaneo) {
             const p = [...document.querySelectorAll('#page-4 .vg-papel')], c = VG.q('#page-4 .vg-conta-papeis');
             VG.animar(4, 9, (t) => {
-                c.textContent = (Math.round(20000 * VG.suave(t) / 10) * 10).toLocaleString('pt-BR');
+                c.textContent = (Math.round(20000 * VG.suave(t) / 10) * 10).toLocaleString(document.documentElement.lang || 'pt-BR');
                 p.forEach((x, k) => {
                     const v = VG.limpar((t * 1.35 - (k * 0.61 % 1) * 0.9) / 0.4), giro = (k * 47) % 60 - 30, chao = 78 + (k * 29) % 15;
                     x.style.top = `${(-9 + (chao + 9) * v).toFixed(2)}%`;
@@ -361,6 +366,7 @@
         parte: 4,
         posfacio: true,   // o topo do livro diz "Posfácio", e não "Parte 4 de 3"
         totalPartes: 3,
+        cenaTraduzivel: true,   // botões e letras das gravuras passam pelo dicionário do idioma (AGENTS.md §2.8)
         imagens: './imagens/parte-4/',
         fim: {
             mensagem: '🌙 Fim do posfácio, e desta vez é fim mesmo. Obrigado por segurar a lanterna. Se alguém perguntar quem inventou a gente, você já sabe responder: um pedacinho foi você.'
@@ -463,6 +469,7 @@
                         { em: { paragrafo: 5, palavra: 'esticar um fio' }, acao: 'momento', momento: 2, tocavel: true },
                         { em: { paragrafo: 7, palavra: 'havia uma ilha' }, acao: 'momento', momento: 3, tocavel: true }
                     ],
+                    aoTraduzir: () => { VG.poco.rotular(); VG.poco.pintar(VG.poco.degrau); },
                     aoReiniciar: (api) => VG.reiniciar(api)
                 }
             },

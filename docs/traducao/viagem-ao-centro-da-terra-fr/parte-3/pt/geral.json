@@ -1,0 +1,17 @@
+{
+  "obra": "Viagem ao Centro da Terra",
+  "textos": [
+    {
+      "texto": "🍇 Fim da viagem! Entramos pela neve, saímos pelas uvas, e você segurou a lanterna. A página continua dobrada, e Grauben continua esperando. Quando der saudade, é só voltar para a primeira página. Meu tio já está na porta. E desta vez, você já sabe: vá de calça!",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "✒️ Ler o posfácio",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}

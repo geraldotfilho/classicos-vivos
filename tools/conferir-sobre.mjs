@@ -26,7 +26,7 @@ function tituloTraduzido(arquivo, idioma) {
     return c.window.TRADUCOES[idioma].paginas[0].titulo;
 }
 const semNumero = (t) => String(t).replace(/^(?:(?:Parte|Part|Partie)\s+\d+|Posfácio|Afterword|Postface|Epílogo)\s*:\s*/, '').trim();
-const limpo = (t) => String(t).replace(/&amp;/g, '&').replace(/[’']/g, "'").trim();
+const limpo = (t) => String(t).replace(/&amp;/g, '&').replace(/\u00a0/g, ' ').replace(/[’']/g, "'").trim();
 
 /* 1. Toda chave do HTML existe nos três idiomas, e nenhuma sobra */
 const chaves = new Set([...html.matchAll(/data-t(?:-aria)?="([^"]+)"/g)].map(m => m[1]));

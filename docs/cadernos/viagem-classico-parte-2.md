@@ -205,3 +205,6 @@ O humano achou que a parte "ficou muito boa" (2026-12-27). O método virou [rece
 - **O crítico de imagem precisa do texto na mão**: foi ele quem viu que o bolo do laboratório 5 ensinava a ordem das camadas ao contrário.
 - **"Meu tio" sai triste** quando a ficha vai sozinha: mande também `tio-feliz.webp`.
 - **Mais de duas pessoas por imagem, bocas e anéis**: editar a imagem pronta muda pouco a composição. Para mudar a forma (os túneis em árvore), peça de novo, sem a imagem antiga.
+
+## 10. Francês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-2/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.

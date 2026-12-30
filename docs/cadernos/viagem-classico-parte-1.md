@@ -640,3 +640,24 @@ O humano viu que o abrigo da gravura não era "pedras empilhadas com um pano por
 - **O que o texto diz agora**: um abrigo que parece uma casinha, três paredes de pedra, telhado de paus e pano grosso, e outro pano, de retalhos, no fundo. É nele que sobe a sombra do nariz. As gravuras das páginas 14, 15 e 16 combinam com isso.
 - **A noite**: o texto dizia que lá fora continuava claro, e a gravura mostra o céu escuro. Agora são as nuvens que deixam a noite menos clara.
 - **Voz**: só esse parágrafo foi regravado, num pedido só, e emendado (de 162 a 198 s de `p13.mp3`). **Escutar**: a passagem da voz antiga para a nova, em "De noite, Hans fez um abrigo", e de volta, em "Grande como uma montanha!".
+
+## 12. Francês (2026-12-30) e o que ele achou no português
+Traduzida pela equipe de [`EQUIPE-TRADUCAO.md`](../EQUIPE-TRADUCAO.md), com o [glossário](../traducao/GLOSSARIO-VIAGEM-FR.md). Páginas, notas e decisões em `docs/traducao/viagem-ao-centro-da-terra-fr/parte-N/`. O bilhete diz, em francês, SUIS L'OMBRE. DERNIÈRE ÉTAPE : CENTRE DE LA TERRE. J'Y SUIS ALLÉ. ARRETADO virou ÉPATÉ, e o que Axel lê contra a luz é OMBRE.
+
+**Para o humano decidir no português** (nada foi mudado; a página é o número do endereço, `?page=N`; no livro ela aparece com um a mais):
+
+| Parte | Pág. | O que é | Proposta |
+| :--- | :--- | :--- | :--- |
+| 1 | 5 | não diz que o bilhete, pelo avesso, se lê a partir da linha de baixo | uma frase curta dizendo isso |
+| 1 | 8 | a criança sacode a caixa e nada avisa para não pôr coisa que quebra | "uma coisa que não quebra" |
+| 1 | 14 | lanterna "bem baixo" pode não fazer sombra na mesa; o lápis não fica em pé sozinho | lápis pequeno em massinha; começar um pouco acima da ponta |
+| 2 | 2, 4 e 9 | experiências: falta contar devagar e pôr as duas mãos juntas (2), despejar devagar (4), dizer que se contam segundos (9) | acrescentar |
+| 2 | 10 | a descrição da ilustração diz "corte na montanha", mas eles já estão debaixo do oceano | "corte na pedra, debaixo do oceano" |
+| 3 | 5 | "A BALEIA, que é a baleia, sopra um pouco mais alto que uma casa" | "Uma BALEIA de verdade sopra..." |
+| 3 | 16 | falta um ponto nas sílabas de INGE LEHMANN (também no posfácio) | IN • GE • LEH • MANN |
+| 4 | 1 | "Repolho não tem": no capítulo IX de Verne há *choux* | outra palavra (em francês, "Cornichon") |
+| 4 | 2 | a televisão já existia em 1946; faltava em quase todas as casas | "quase ninguém tinha televisão" |
+| 4 | 3 e 6 | a fuga do menino é contada por outras fontes; Júlio viajou, sim (Escócia, Noruega, América); a frase da carta do amigo de Santos-Dumont não está na carta | ver as notas em `parte-4/mural/` |
+| 4 | 8 | diz que foi o tio quem perguntou a Hans quando se veriam; na Parte 3 é Axel. O romance tem duas bússolas | "eu perguntei"; ajustar |
+| 4 | 9 | "Eu saí correndo" do vulto; na Parte 3 eles saem devagar, de mãos dadas | "Eu fui embora sem ver direito" |
+| Enciclopédia | | baleia (a maior é a azul), islândia (céu claro a noite toda), Inge Lehmann (sólido, confirmado depois), gravura (cava-se o que fica branco), cogumelo (Prototaxites é discutido) | ver o cabeçalho de `traducoes/enciclopedia.fr.js` |

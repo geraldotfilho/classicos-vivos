@@ -2,9 +2,18 @@
 
 O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma entrada no topo, no mesmo envio da mudança (modelo em [`GOVERNANCA.md`](GOVERNANCA.md) §4). O que falta está em [`BACKLOG.md`](BACKLOG.md); o estado atual, em [`RETOMADA.md`](RETOMADA.md).
 
-**Mais antigo**: outubro e novembro de 2026 em [`arquivo/HISTORICO-2026-10-a-11.md`](arquivo/HISTORICO-2026-10-a-11.md); 1 a 6 de dezembro em [`arquivo/HISTORICO-2026-12-01-a-06.md`](arquivo/HISTORICO-2026-12-01-a-06.md); 7 a 15 de dezembro em [`arquivo/HISTORICO-2026-12-07-a-15.md`](arquivo/HISTORICO-2026-12-07-a-15.md); 16 a 23 de dezembro em [`arquivo/HISTORICO-2026-12-16-a-23.md`](arquivo/HISTORICO-2026-12-16-a-23.md).
+**Mais antigo**: outubro e novembro de 2026 em [`arquivo/HISTORICO-2026-10-a-11.md`](arquivo/HISTORICO-2026-10-a-11.md); 1 a 6 de dezembro em [`arquivo/HISTORICO-2026-12-01-a-06.md`](arquivo/HISTORICO-2026-12-01-a-06.md); 7 a 15 de dezembro em [`arquivo/HISTORICO-2026-12-07-a-15.md`](arquivo/HISTORICO-2026-12-07-a-15.md); 16 a 23 de dezembro em [`arquivo/HISTORICO-2026-12-16-a-23.md`](arquivo/HISTORICO-2026-12-16-a-23.md); 24 e 25 de dezembro em [`arquivo/HISTORICO-2026-12-24-a-25.md`](arquivo/HISTORICO-2026-12-24-a-25.md).
 
 ---
+
+## 2026-12-30 — Viagem ao Centro da Terra em francês: 3 partes, posfácio e Mini Enciclopédia
+- Pedido do humano: "Quero que você trabalhe na tradução apenas dos textos. (...) viagem ao centro da terra em francês, robin hood em espanhol, viagem ao centro da terra em inglês. Trabalhe de forma autônoma ao longo da noite, se esforce para que as traduções fiquem bem feitas."
+- **Textos**: 56 páginas, atividades, legendas, palavras dos desenhos e os 41 verbetes da enciclopédia, por equipe com tradutor, professor e conferidor de ciência, leitor nativo, revisor literário, revisor final e um último leitor que só leu o francês. Nomes e frases de Verne conferidos na edição de 1867 ([pesquisa](pesquisa/VIAGEM-CLASSICO-FRANCES.md)). O bilhete em código foi refeito em francês, inclusive o desenho.
+- **Motor**: a cena, a enciclopédia e o desenho do bilhete passam a ter tradução (`arquitetura/IDIOMAS-E-SITE.md` §2.8). O português do livro não mudou.
+- **Método para qualquer idioma**: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md), com [glossário](traducao/GLOSSARIO-VIAGEM-FR.md). A ferramenta do inglês continua funcionando igual.
+- Site: aba Acervo e títulos da estante em francês. O histórico de 24 e 25 de dezembro foi para o arquivo.
+- **Em português**: os 9 laboratórios (jogo e voz); o botão avisa. **Voz**: a do aparelho, em francês.
+- O que a leitura achou no original está no `BACKLOG.md` M-23. **Não conferido**: leitura por um francês de verdade, tablet de verdade, voz do aparelho. Gasto: zero.
 
 ## 2026-12-29 — Receita de videoclipe, versão 2: a música original, sem emenda
 - O humano ouviu o áudio emendado da versão 1 e reprovou: "Ficou horrível. Tem que usar a música original. A primeira parte dela inteira. Aumente a duração do vídeo clipe." Virou regra da receita: trecho contínuo da gravação, nunca emenda (§4, passo 1).
@@ -176,179 +185,3 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ## 2026-12-26 — Teto da API de dezembro aumentado
 - Decisão do humano: R$ 50 livres a contar de hoje, além do já gasto no mês. Registrado em `RETOMADA.md` §5. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: gravura do abrigo no capítulo 11
-- Autorizada pelo humano. Terceiro momento da página 13 ("O abrigo"), que a leitura também aciona. O modelo pintou a cena sem a sombra do nariz; ela foi posta depois, de graça, com a mesma silhueta do laboratório 3 (`tools/arte/montar-gravura-abrigo.py`).
-- Conferido no navegador, em pé e deitado: botão, palavra tocável e recomeçar. Não conferido: tablet. Gasto na API: US$ 0,02.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3 com arte e vozes
-- O humano testou no tablet e autorizou a arte e as vozes. O teatro de sombras ficou: o pano e o chão são pintados em massinha, as sombras saem do perfil dos bonecos, a do tio fala, e a mão de Hans pousa as pedrinhas. A página 14 ganhou gravura nova, dentro do abrigo.
-- As 46 falas gravadas, com voz nova para Hans. Conferidas com o Whisper local: todas dizem o texto; duas foram regravadas.
-- Conferido no navegador: a história em pé e deitado, a ajuda e os três jogos extras. **Não conferido**: as vozes por ouvido humano e a versão com arte no tablet. Os sons ainda são emprestados do laboratório 2.
-- Gasto na API: US$ 0,20 (arte US$ 0,18; vozes US$ 0,02), do teto de US$ 1.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 3, o relógio de sombra, no rascunho
-- O humano aprovou a ficha inteira, com até US$ 1 de API. Quatro agentes a revisaram (ciências, ensino, jogo e um crítico sem contexto); o que mudou está no [caderno](cadernos/viagem-classico-parte-1.md) §7.
-- **O jogo** abre em `?page=14`: a criança leva a lanterna pelo cordão, marca as sombras da manhã, dá o palpite da tarde, aperta a roda até dois cruzamentos virarem um e muda o mês. Para jogar de novo: o par da tarde, as pedrinhas misturadas e o recado para outra pessoa. Código em `tools/laboratorios/sombra/`; a sombra sai da conta do sol no Sneffels (`sol.js`), testada no Node.
-- **O livro**: frases novas no fim do 6, no 7, no fim do 11 e no começo do 12, e na página do laboratório. O abrigo de Hans passou do 12 para o 11.
-- Conferido no navegador, em pé e deitado, só com toques: a história inteira com um palpite errado, os três jogos extras e tudo pela ajuda; e o jogo dentro do livro. **Não conferido**: tablet de verdade, e nenhuma criança jogou. Arte e sons são provisórios, e a voz é a do aparelho, até ele testar. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: ficha do laboratório 3, para o humano aprovar
-- Ele achou o laboratório 1 bem encaixado na história e o 2 posto à força, e pediu o 3 "ainda melhor que o primeiro". A ficha de "O relógio de sombra" está no [caderno](cadernos/viagem-classico-parte-1.md) §7 e numa página de anotações privada: a cratera em miniatura, e o cordão que mostra que só a sombra mais curta aparece uma vez no dia.
-- Propõe frases novas para os capítulos 11 e 12 e, para o laboratório 2 nascer da conversa, para o 6 e o 7. **Nenhuma entrou no livro**, e nada foi programado.
-- Conferido: as medidas de sombra, por conta nossa; a página, em três tamanhos de tela. **Não conferido**: as páginas citadas na ficha foram vistas só no resumo da busca, e a equipe ainda não revisou. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: as 11 falas novas do laboratório 2 gravadas
-- Autorizado pelo humano. As falas dos degraus, de girar uma caixa de cada vez e de inclinar o aparelho, com as mesmas vozes de Axel e do tio, num lote só. O laboratório 2 está todo gravado (59 falas).
-- Conferidas com o Whisper local, sem rajadas de ruído. Em `separa`, `convite` e `qualCaixa`, a voz parece dizer "Começa", "Toca" e "inclina" em vez de "Comece", "Toque" e "incline"; em `semSensor`, "Não deu" soa como pergunta. O sentido não muda; não foram regravadas.
-- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,0071.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2 sem colisão, com degraus e inclinando o tablet
-- Pedido do humano. **Corrigido**: ao girar, o canto da caixa entrava no prato e no papel; agora ela sobe o que o canto desce, e um teste mede isso em todos os ângulos.
-- **Mais desafiador** (ideia dele: uma caixa de cada vez): a terceira caixa da história já é assim, e "Uma caixa mais difícil" abre quatro degraus, até "uma coisa ou duas?". Regras no [caderno](cadernos/viagem-classico-parte-1.md) §7.
-- **Inclinar o aparelho** move a caixa (botão 📱), em `tools/laboratorios/nucleo/inclinar.js`, comum aos laboratórios.
-- No primeiro engano, a mãozinha não entrega mais a resposta.
-- Conferido no navegador, em pé e deitado: a partida inteira e os quatro degraus, com sensor simulado. **Não conferido**: tablet e giroscópio de verdade, a licença do iPad, e nenhuma criança jogou. As 11 falas novas saem na voz do aparelho até ele autorizar a gravação (~US$ 0,01). Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 2 com voz gravada
-- Pedido do humano. As 48 falas de "A caixa que não abre" gravadas com as mesmas vozes de Axel e do tio, e ligadas ao jogo. O 🔁 agora espera a gravação acabar.
-- `gravar-falas.mjs` ganhou `--lote`: um pedido só, pelo mesmo preço, fora dos limites de 10 por minuto e 100 por dia.
-- Conferidas com o Whisper local. A partida inteira passou, em pé e deitado.
-- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,03 (narração de *Viagem*: US$ 0,09 do teto de US$ 0,50).
-
-## 2026-12-25 — Viagem ao Centro da Terra: o laboratório 1 com voz gravada
-- Vozes escolhidas pelo humano, de ouvido: **Axel** `pt-br-training-6` (que também vai narrar o livro) e o **tio** `pt-br-concierge-3`, "mais velha e mais grave", com humor (a mesma voz de Dom Quixote, com outro jeito). A primeira voz do tio, `pt-br-podcaster-1`, foi trocada a pedido dele.
-- As 45 falas do laboratório 1 gravadas, por `tools/laboratorios/gravar-falas.mjs`. O jogo procura a gravação pelo texto: fala mudada volta à voz do aparelho até ser regravada, e o mesmo vale se o arquivo não tocar.
-- Conferidas com o Whisper local: todas dizem o texto; a transcrição só tropeçou em interjeições e numa fala ("um monte pula no ímã"). A partida inteira passou, em pé e deitado.
-- Não conferido: de ouvido, pelo humano; o tablet. Gasto na API: US$ 0,07 com as amostras (teto de US$ 0,50).
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, pausa no fim de cada viagem
-- Pedido do humano: ao terminar, a viagem não volta sozinha para a mesa; espera a criança repetir o experimento ou olhar o resultado. Agora ela mexe nos grãos, usa a lanterna e o ímã, e escolhe "De novo" ou "Guardar".
-- Corrigido: desligar a voz durante a fala final podia travar a viagem. As falas não mudaram.
-- Conferido no navegador, em pé e deitado, com uma viagem repetida; falta o tablet. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 2, a caixa que não abre, no rascunho
-- O humano disse sim às quatro decisões da ficha e pediu a equipe na revisão, uma experiência distinta do laboratório 1, educativa e divertida. Designer, ensino, ciências e um crítico de contexto limpo lapidaram a ficha; os três primeiros propuseram, separados, a **caixa gêmea**. O que mudou: [caderno](cadernos/viagem-classico-parte-1.md) §7.
-- O jogo está em `?page=8` do rascunho: balançar duas caixas ligadas, comparar o papel que anota as batidas, puxar o cordão; a de Grauben não abre. Código em `tools/laboratorios/caixa/`; a física própria (`fisica.js`) dispensa o Rapier, e o jogo baixa bem menos que o primeiro.
-- Conferido no navegador, em pé e deitado: a partida inteira com toques (`partida.cjs`), com um erro de propósito, e a física no Node. **Não conferido**: tablet de verdade, os sons por ouvido humano e nenhuma criança jogou.
-- Gasto na API: US$ 0,46 (5 pinturas US$ 0,11; clipe de Axel US$ 0,35), do teto de US$ 0,70.
-
-## 2026-12-25 — Viagem ao Centro da Terra: amostras de voz de Axel e do tio
-- Pedido do humano: narrar pela API, começando pelos laboratórios, e ouvir amostras antes. Cinco vozes para Axel, que também narra o livro, e cinco para o tio, com falas do jogo e do livro, no artefato privado "Vozes de Axel e do tio". A escolha é dele.
-- Issues #129 a #136 fechadas, com o sim dele.
-- Não conferido: a naturalidade, que só o ouvido dele julga. Nada mudou no site. Gasto na API: US$ 0,02.
-
-## 2026-12-25 — Viagem ao Centro da Terra: barra de carregamento e a ficha do laboratório 2
-- O humano confirmou que a viagem do rio funciona. A pedido dele, a tela "Arrumando a mesa" ganhou uma barra de progresso: um tubo que se enche de areia conforme os bytes chegam, com aviso e "Tentar de novo" se faltar internet. O que se baixa na abertura está em `tools/laboratorios/areias/abertura.json`.
-- Ficha do laboratório 2, "A caixa que não abre", no [caderno](cadernos/viagem-classico-parte-1.md) §7, à espera do sim dele numa página de anotações com uma amostra que já se inclina. Nada foi programado. `tools/anotacoes/gerar-ficha.mjs` monta a página a partir do caderno e serve aos próximos laboratórios.
-- As narrações ficam com outra sessão. Onde estão as falas do laboratório 1: caderno §10.
-- Não conferido: a barra no tablet. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a viagem do rio corrigida
-- O humano jogou no tablet: "ficou ótimo", mas no rio o fundo sumia e a lupa parava de reagir. O primeiro arrasto gerava um número inválido na correnteza; no computador de teste a tela saía normal, e na placa de vídeo do tablet, preta.
-- Corrigido. `partida.cjs` agora procura números inválidos no desenho depois de cada gesto, nas cinco viagens; reprovou a versão com defeito e aprovou a corrigida, em pé e deitado.
-- Não conferido: o tablet dele. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1 pronto para o teste com a criança
-- Decisões do humano: **combinar as técnicas** (cenário em tempo real, atuação do tio pelo Gemini Omni) e gastar **até US$ 1 por laboratório**. Pedido: o jogo pronto no rascunho, para jogar com o filho.
-- As cinco viagens são pinturas vivas: a areia sobe a duna e pula da crista, anda aos pulos no deserto, o rio escorre e desvia das pedras, o vulcão fuma e solta lava. O tio explica e cava com movimento contínuo: um clipe de 5 s virou 48 quadros recortados, que o jogo comanda. As maquetes em 3D saíram.
-- Som de ondas (CC0, [freesound 376796](https://freesound.org/s/376796/), amholma), provisório até ele ouvir. A partida inteira passou no navegador, em pé e deitado.
-- Não conferido: tablet de verdade; nenhuma criança jogou. Faltam som de vento, voz gravada e a primeira abertura sem internet. Gasto na API: US$ 0,45 (pinturas US$ 0,10, vídeo US$ 0,35); **o laboratório 1 soma US$ 0,91**. Dezembro soma ~US$ 16,31.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a pintura que se mexe
-- Pedido do humano: gráficos melhores com o Nano Banana 3, mas **animados**. Ele autorizou as 7 imagens (até US$ 0,30) e um teste do Gemini Omni comparado com a alternativa sem ele.
-- A praia agora é pintada e tem profundidade: a câmera anda dentro da ilustração, o mar responde ao dedo, coqueiros e nuvens são camadas soltas. O tio pintado virou **boneco de stop-motion** (cinco poses, quatro caras) e aparece em todas as cenas; o tio em 3D saiu. Como se faz: [receita da obra](receitas/VIAGEM-CLASSICO.md) §5.
-- Omni (`tools/gerar-video.mjs`): um clipe de 4 s em 720p a partir da mesma cena. Fica fora do jogo; a comparação está no artefato privado "Praia viva: duas técnicas". A escolha é dele.
-- Os outros quatro lugares seguem em maquete 3D, à espera do sim dele. Uma entrega de hoje foi para a `main` sem `RETOMADA.md` (a checagem do GitHub acusou por e-mail); corrigida em seguida.
-- Não conferido: tablet de verdade (fluidez da pintura, inclinar para espiar). Gasto na API: US$ 0,46 (imagens US$ 0,18, vídeo US$ 0,28). Dezembro soma ~US$ 15,86.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, a assinatura de cada areia
-- Pedido do humano: manter os grãos redondos, mas chamar um especialista em geologia para destacar outras características. O parecer, com fontes, está na [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11 e na ficha do [caderno](cadernos/viagem-classico-parte-1.md) §7.
-- Na lupa: concha e espinho de ouriço na praia, grãos miúdos e iguais na duna, marcas de batida com ferrugem no deserto, mica e várias pedras no rio, furos de verdade no vulcão. No pote, de longe, as cores ficaram ainda mais próximas.
-- Ferramenta nova: a **lanterna**, que faz a mica piscar e mostra quem tem brilho. Falas corrigidas (não eram "riscos", são batidas; quem gruda no ímã é a magnetita).
-- Não conferido: tablet de verdade. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: laboratório 1, os potes que não abriam
-- O humano jogou no Redmi Pad 2: 57 quadros por segundo, e gostou das viagens. Depois delas, tocar nos potes não fazia nada: a última viagem deixava o jogo marcado como resolvido. Corrigido.
-- O defeito passou porque cada fase tinha sido testada em separado. Agora `tools/laboratorios/areias/partida.cjs` joga a partida inteira, em sequência, só com toques; passou em pé e deitado.
-- Com os botões do livro escondidos, o jogo se afasta das alças e das setas. A nitidez volta a subir quando o tablet tem folga (antes, o engasgo da abertura a rebaixava para sempre).
-- Não conferido: a nitidez nova no tablet dele. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: o primeiro laboratório, em teste
-- Pedido do humano: laboratórios como jogos de verdade, com física e gráficos bonitos, em vez de páginas do livro. Ele aprovou testar **Three.js com Rapier** e pediu três coisas: abrir dentro da moldura do livro, areias que não se distingam pela cor e, antes, o tio colhendo e explicando cada amostra.
-- "A mesa das areias" está no rascunho da Parte 1 (`?page=3`, botão "Entrar no laboratório"): cinco viagens, as etiquetas que voaram e a areia do livro. Ficha e o que observar no teste: [caderno](cadernos/viagem-classico-parte-1.md) §7.
-- Código em `tools/laboratorios/`, montado por `npm run build:laboratorios`; `npm run testar:laboratorios` confere no Node se a física conta a ciência certa. Nada mudou em `assets/js/livro.js` nem no texto dos capítulos.
-- A ilustração da página 🔬 agora é uma imagem do próprio jogo; a antiga foi para `viagem-ao-centro-da-terra/imagens/acervo/`.
-- Conferido no navegador, em retrato e paisagem, com toques do começo ao fim. **Não conferido**: tablet de verdade (fluidez, voz, som) e nenhuma criança jogou. Faltam sons de onda e de vento, voz gravada e abrir sem internet antes da primeira visita. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: divisão do trabalho entre duas sessões
-- Pedido do humano: os laboratórios serão planejados em outra sessão, em paralelo com o texto. Quem cuida de quê, o que o texto não pode perder e como entregar: [caderno](cadernos/viagem-classico-parte-1.md) §10.
-- Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: o texto da Parte 1 reescrito a partir da leitura do autor
-- O humano leu a capa e o capítulo 1, deixou oito Issues (#129 a #136) e pediu a revisão do livro todo com base nelas. A maior: "parece um resumo para quem já leu o texto completo"; qualidade literária vale mais que concisão.
-- Os treze capítulos foram reescritos, com o motivo de cada gesto e a preparação de cada piada, e dobraram de tamanho (~450 palavras). "Meu tio" no lugar de "o tio", QUENTE e FRIO, geólogo explicado, Islândia perto do Polo Norte. Nenhum acontecimento da escaleta mudou. Quadro no [caderno](cadernos/viagem-classico-parte-1.md) §9; regras novas na [receita da obra](receitas/VIAGEM-CLASSICO.md) §6 e na [geral](RECEITA-CLASSICO-VIVO.md) §6.1.
-- Gravura do capítulo 1 refeita: Axel de pijama no domingo. Um leitor sem contexto leu a versão nova e apontou furos de lógica, já corrigidos.
-- Não conferido: tablet de verdade; nenhuma criança leu. As Issues seguem abertas até o sim do humano. Gasto na API: US$ 0,02 (Parte 1: US$ 1,51 do teto de US$ 2).
-
-## 2026-12-25 — Viagem ao Centro da Terra: a noite autônoma da Parte 1 
-- Pedido do humano: uma sessão trabalha sozinha durante a noite e entrega o rascunho completo da Parte 1, com texto e ilustração em massinha.
-- O rascunho está completo em `viagem-ao-centro-da-terra/parte-1.html`: capa, 13 capítulos e três páginas de laboratório, com texto, ilustração, letras em HTML e três animações. Diário e decisões no [caderno](cadernos/viagem-classico-parte-1.md) §6.
-- Equipe: escritora e poeta em conversas únicas, críticos de Verne e ciência, de proteção e de arte, e um leitor sem contexto. Nenhum veto no texto nem nas imagens.
-- O gerador `tools/anotacoes/gerar-texto.mjs` monta a página em que o humano anota ao lado de cada parágrafo e gravura.
-- Uma entrega da noite foi para a `main` sem o registro (a checagem do GitHub acusou); corrigida no envio seguinte.
-- Não conferido: tablet de verdade, a voz de um aparelho de verdade (só simulada) e nenhuma criança leu. Gasto na API: US$ 1,49: 54 imagens geradas, 34 no livro (teto: US$ 2). Dezembro soma ~US$ 15,40.
-
-## 2026-12-25 — Viagem ao Centro da Terra: provas de estilo e o plano da noite autônoma
-- Nove provas no Nano Banana 3, as mesmas três cenas em xilogravura, giz e massinha, em `viagem-ao-centro-da-terra/biblioteca/referencias/provas-de-estilo/` (só referência, fora do livro). O humano autorizou na sessão, mesmo com o teto de dezembro passado, e **escolheu a massinha**.
-- Outras decisões dele: um poeta na equipe da noite, no lugar do crítico que o imitaria; teto de US$ 2; laboratórios depois; Axel e o tio são pardos na ilustração.
-- A pedido dele, os três laboratórios da Parte 1 ganharam conceito e página no livro (caderno §7); os jogos vêm depois. A caixa de Grauben, que liga o 6 ao 7, é nova.
-- [Caderno](cadernos/viagem-classico-parte-1.md) §6: o roteiro de uma sessão que trabalha sozinha à noite e entrega de manhã o rascunho ilustrado, com equipe, etapas, arte, limites e como retomar.
-- Não conferido: a noite ainda não rodou. Gasto na API: US$ 0,24 (previsto: US$ 0,17). Dezembro soma ~US$ 13,90.
-
-## 2026-12-25 — Viagem ao Centro da Terra: escaleta aprovada, pronta para o texto
-- O humano aprovou a escaleta da Parte 1 e as três decisões ("Sim para tudo. Aprovado."). O [plano](PLANO-VIAGEM-CLASSICO.md) foi atualizado: 31 capítulos (13 + 8 + 10), com as Partes 2 e 3 renumeradas.
-- O [caderno](cadernos/viagem-classico-parte-1.md) §3 diz como escrever: leituras, passos, a voz de Axel e os cuidados. Começa pelo capítulo 1, que ele lê antes dos outros.
-- Estilo de arte: três propostas numa página de anotações, com esboços em código. Espera a escolha dele.
-- Não conferido: nenhuma arte de verdade foi gerada. Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Viagem ao Centro da Terra: escaleta da Parte 1, versão 2
-- O humano deixou seis notas na página de anotações. Resposta a cada uma, e a escaleta reescrita, no [caderno](cadernos/viagem-classico-parte-1.md) §1: a fome sem contradição, a relação de Axel e do tio, a discussão do calor em três capítulos, um capítulo para o nome na pedra e outro humor na torre.
-- De 8 para **13 capítulos** (proposta; espera o sim dele). O gerador da página aceita versões: as notas de cada uma ficam guardadas em separado.
-- Não conferido: nenhuma criança leu. Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-25 — Página de anotações: o novo jeito de o humano revisar
-- Decisão do humano: em vez de um `.md`, ele recebe um artefato em que anota ao lado de cada trecho, e isso é padrão do projeto ([receita geral](RECEITA-CLASSICO-VIVO.md) §7.4; citado no `AGENTS.md` §0.4 e no `CLAUDE.md`).
-- A primeira é a da escaleta da Parte 1 de *Viagem*. O gerador e o modelo ficam em `tools/anotacoes/`.
-- Testado no Chromium com um banco de teste, em três tamanhos: salvar, recarregar no meio do salvamento e abrir em outro aparelho. Não conferido: o tablet de verdade e a gravação dentro do claude.ai. Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-24 — Viagem ao Centro da Terra: a escaleta da Parte 1
-- Os 8 capítulos da Parte 1, só com o que acontece, no [caderno](cadernos/viagem-classico-parte-1.md) §1, por uma equipe de cinco agentes: Verne, dramaturga, proteção, ciência e um leitor de fora. Espera o sim do humano; o texto do livro não foi começado.
-- O bilhete está resolvido: SIGA A SOMBRA ATÉ O CENTRO DA TERRA. EU FUI. Lê-se de trás para a frente e pelo avesso, contra a luz.
-- Fatos novos na [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md) §11 (sombra, noite clara, bússola na Islândia, fumaça de vulcão). O plano só muda depois do sim (caderno §2).
-- Não conferido: nenhuma criança leu; parte das fontes foi vista só no resultado da busca. Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-24 — Viagem ao Centro da Terra: o enredo inteiro, por uma equipe
-- Pedido do humano: o enredo completo antes de qualquer escaleta, escrito por vários especialistas de forma adversarial e colaborativa.
-- Três agentes (Verne; diversidade e proteção; beleza literária) propuseram, criticaram-se e assinaram; um quarto leu sem contexto. Resultado: 26 capítulos em três partes ([plano](PLANO-VIAGEM-CLASSICO.md) §3), que substituem o mapa anterior, e o [romance capítulo a capítulo](pesquisa/VIAGEM-CLASSICO-ORIGINAL.md).
-- Decisão do humano depois de ler: a **explosão volta** no capítulo 23, feita por Hans, com Axel longe (a equipe a tinha trocado por uma corda).
-- A escaleta da Parte 1 fica para uma sessão nova; [caderno](cadernos/viagem-classico-parte-1.md) aberto com a equipe e os pontos a resolver, e o [trabalho da equipe](arquivo/viagem-enredo-equipe-2026-12-24.md) guardado.
-- Ressalva: o agente de Verne abriu sem querer o mapa anterior. Nada mudou no site. Gasto na API: US$ 0,00.
-
-## 2026-12-24 — Viagem ao Centro da Terra: época solta e laboratórios
-- Decisões do humano: a obra não fica presa em 1863 nem em hoje, e não ensina ciência ultrapassada; **capítulos de texto separados de capítulos de atividade**, que viram minijogos imersivos. A história leva ao jogo, e o jogo devolve à história.
-- [Receita da obra](receitas/VIAGEM-CLASSICO.md) reescrita e [mapa](PLANO-VIAGEM-CLASSICO.md) refeito, com nove laboratórios propostos. As notas "Hoje a gente sabe" saíram.
-- Decisão dele, no mesmo dia: **manter o mistério da obra original** (dá para chegar ao centro? é quente ou não?), sem entregar a resposta, porque a criança ainda não a sabe.
-- Decisão dele: os laboratórios ficam como **marcadores de lugar**. Com o texto pronto, uma equipe de agentes (ciência, ensino para a idade, design de jogos e crítica) pesquisa e desenha um por vez.
-- Nada mudou no site nem no motor. Não conferido: nenhum jogo foi testado com criança. Gasto: US$ 0,00.
-
-## 2026-12-24 — Viagem ao Centro da Terra: a ciência no centro
-- Decisões do humano: três partes; Axel narra; **foco em ciências da Terra e matemática, não em alfabetização**, com a ficção científica dura de Verne trazida para hoje.
-- Nova [receita da obra](receitas/VIAGEM-CLASSICO.md) (o pacto da ciência, o caderno de Axel, o crivo das atividades, a BNCC) e mapa refeito com a ciência de cada capítulo ([plano](PLANO-VIAGEM-CLASSICO.md) §5).
-- `AGENTS.md` e a receita geral passam a prever obra com outro foco. Nada mudou no site.
-- Não conferido: o texto oficial da BNCC (usado um site de terceiros) e a direção da sombra ao meio-dia no Brasil. Gasto: US$ 0,00.
-
-## 2026-12-24 — Viagem ao Centro da Terra: primeiro o clássico
-- Decisão do humano: adaptar antes o clássico de Verne, na obra mais curta da coleção; a transposição vira *Uma Nova Viagem ao Centro da Terra* (título provisório) e fica pausada, com aviso nos três documentos dela.
-- Mapa proposto em [`PLANO-VIAGEM-CLASSICO.md`](PLANO-VIAGEM-CLASSICO.md): três partes, 27 capítulos, ~30 páginas. Fontes no §11 da [pesquisa](pesquisa/VIAGEM-AO-CENTRO-DA-TERRA.md).
-- Nada mudou no site. Não conferido: se o pico Scartaris existe e se um raio inverte uma bússola. Gasto: US$ 0,00.

@@ -371,6 +371,10 @@ function paginaNoIdioma(i) {
 /* Carrega <livro>/traducoes/parte-N.<idioma>.js (uma tag <script>: funciona até em file://) */
 const traducoesCarregando = {};
 function carregarTraducao(codigo) {
+    return Promise.all([carregarTextos(codigo), carregarEnciclopedia(codigo)]);
+}
+
+function carregarTextos(codigo) {
     if (codigo === PT || (window.TRADUCOES || {})[codigo]) return Promise.resolve();
     if (RASCUNHO) return Promise.reject(new Error('rascunho: só em português'));
     if (!traducoesCarregando[codigo]) {
@@ -383,6 +387,74 @@ function carregarTraducao(codigo) {
         }).catch((e) => { delete traducoesCarregando[codigo]; throw e; });
     }
     return traducoesCarregando[codigo];
+}
+
+/* A Mini Enciclopédia no idioma, se existir: <livro>/traducoes/enciclopedia.<idioma>.js. É um extra da tradução:
+   se faltar, o livro abre do mesmo jeito, e os verbetes ficam em português. */
+const enciclopediasCarregando = {};
+function carregarEnciclopedia(codigo) {
+    if (codigo === PT || !temEnciclopedia() || (window.ENCICLOPEDIA_TRADUCOES || {})[codigo]) return Promise.resolve();
+    if (!enciclopediasCarregando[codigo]) {
+        enciclopediasCarregando[codigo] = new Promise((resolve) => {
+            const script = document.createElement('script');
+            script.src = `${LIVRO.traducoes || './traducoes/'}enciclopedia.${codigo}.js`;
+            script.onload = resolve;
+            script.onerror = () => { script.remove(); delete enciclopediasCarregando[codigo]; resolve(); };
+            document.head.appendChild(script);
+        });
+    }
+    return enciclopediasCarregando[codigo];
+}
+
+/* =====================================================================
+   PALAVRAS DENTRO DA CENA (`cenaTraduzivel: true` no LIVRO)
+   Botões, desenhos com letras e legendas que a página põe em cena.extra e cena.extraAbaixo. O português fica
+   no HTML da parte; cada texto passa pelo dicionário da tradução (`textos`), como as legendas. Quando não basta
+   trocar a palavra (o bilhete em código tem outras letras em cada idioma), a tradução traz `trocas` na página:
+   { 'seletor CSS dentro da folha da ilustração': 'conteúdo novo' }.
+   ===================================================================== */
+const FORA_DA_CENA = '.barra-lente, .cartoes-area, .scene-placeholder, .scene-hotspot, .scene-busy-overlay';
+const originaisDaCena = new WeakMap();   // nó de texto ou elemento → { chave: { pt, posto } }
+const trocasFeitas = {};
+
+function traduzirNaCena(no, chave, atual, escrever) {
+    const guardado = originaisDaCena.get(no) || {};
+    // Se o controlador da página escreveu outra coisa ali, é essa que vale como original
+    const pt = guardado[chave] && guardado[chave].posto === atual ? guardado[chave].pt : atual;
+    const miolo = pt.trim();
+    const posto = miolo ? pt.replace(miolo, () => t(miolo)) : pt;
+    guardado[chave] = { pt, posto };
+    originaisDaCena.set(no, guardado);
+    if (posto !== atual) escrever(posto);
+}
+
+function traduzirCena(i) {
+    if (!LIVRO.cenaTraduzivel) return;
+    const arte = document.querySelector(`#page-${i} .page-art`);
+    if (!arte) return;
+    (trocasFeitas[i] || []).reverse().forEach(({ el, html }) => { el.innerHTML = html; });
+    trocasFeitas[i] = [];
+    Object.entries((traducaoDaPagina(i) || {}).trocas || {}).forEach(([seletor, html]) => arte.querySelectorAll(seletor).forEach(el => {
+        trocasFeitas[i].push({ el, html: el.innerHTML });
+        el.innerHTML = html;
+    }));
+    const andar = document.createTreeWalker(arte, NodeFilter.SHOW_TEXT);
+    for (let no = andar.nextNode(); no; no = andar.nextNode()) {
+        if (/\p{L}{2}/u.test(no.nodeValue) && !no.parentElement.closest(FORA_DA_CENA)) {
+            const este = no;
+            traduzirNaCena(este, 'texto', este.nodeValue, v => { este.nodeValue = v; });
+        }
+    }
+    arte.querySelectorAll('[aria-label], [title], img[alt]').forEach(el => {
+        if (el.closest(FORA_DA_CENA) || el.classList.contains('scene-img')) return;
+        ['aria-label', 'title', 'alt'].forEach(a => {
+            const v = el.getAttribute(a);
+            if (v) traduzirNaCena(el, a, v, novo => el.setAttribute(a, novo));
+        });
+    });
+    // O que o controlador da página escreve sozinho (contas, placas) é refeito por ele no idioma novo
+    const cena = cenaDe(i);
+    if (cena.aoTraduzir) cena.aoTraduzir();
 }
 
 /* =====================================================================
@@ -1491,11 +1563,14 @@ function temEnciclopedia() {
 function verbeteEnciclopedia(slugPalavra, wordText) {
     const mapa = mapaEnciclopedia();
     if (!mapa) return null;
+    const noIdioma = (window.ENCICLOPEDIA_TRADUCOES || {})[idioma] || null;
     let chave = slugPalavra || Texto.slug(wordText || '');
+    // A palavra do idioma ("volcan") leva à chave do verbete em português ("vulcao")
+    if (noIdioma && noIdioma.palavras && noIdioma.palavras[chave]) chave = noIdioma.palavras[chave];
     let item = mapa[chave];
     if (typeof item === 'string') { chave = item; item = mapa[chave]; }
     else if (item && item.alias) { chave = item.alias; item = mapa[chave]; }
-    return item ? { ...item, _slug: chave } : null;
+    return item ? { ...item, ...((noIdioma && noIdioma.verbetes || {})[chave]), _slug: chave } : null;
 }
 
 let encTextoAtual = '';
@@ -4799,6 +4874,7 @@ function traduzirPagina(i) {
         btnRe.setAttribute('aria-label', ui('reiniciarPagina'));
     }
     atualizarRotulosDaLente(i, sceneFor(i).badge);
+    traduzirCena(i);
 }
 
 function aplicarIdioma() {
@@ -5368,6 +5444,7 @@ function iniciarLivro() {
     aplicarIdioma();
     montarLivro();
     for (let i = 0; i < totalPages; i++) marcarPalavrasDeAcao(i);   // "ZUP!", "BUM!"... tocáveis no texto
+    if (idioma !== PT) for (let i = 0; i < totalPages; i++) traduzirCena(i);   // botões e letras dentro das gravuras
     traduzirInterface();
     aplicarMaiusculas();
     initEventos();

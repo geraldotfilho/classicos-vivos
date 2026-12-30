@@ -1,0 +1,38 @@
+{
+  "indice": 11,
+  "hash": "0efb357b28",
+  "capitulo": "🔬 Laboratório 8 • O fôlego do vulcão",
+  "titulo": "Agora! Quer dizer, ainda não",
+  "texto": "Espia comigo a pedra derretida? Ela é grossa como mingau. De verdade, ninguém chega perto. Mas aqui é faz de conta, e pode mexer. Meu tio acha que é o fogo que empurra a gente. Será? Quando você descobrir a hora do tranco, grite para a gente segurar!\n\nEm casa, com um adulto, ponha umas passas num copo transparente com água com gás. Elas descem, sobem e descem outra vez. Olhe bem de perto. O que gruda na passa logo antes de ela subir?",
+  "frases": [
+    [
+      "s1: Espia comigo a pedra derretida?",
+      "s2: Ela é grossa como mingau.",
+      "s3: De verdade, ninguém chega perto.",
+      "s4: Mas aqui é faz de conta, e pode mexer.",
+      "s5: Meu tio acha que é o fogo que empurra a gente.",
+      "s6: Será?",
+      "s7: Quando você descobrir a hora do tranco, grite para a gente segurar!"
+    ],
+    [
+      "s8: Em casa, com um adulto, ponha umas passas num copo transparente com água com gás.",
+      "s9: Elas descem, sobem e descem outra vez.",
+      "s10: Olhe bem de perto.",
+      "s11: O que gruda na passa logo antes de ela subir?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Um corte numa montanha mostra um cano comprido, cheio de pedra derretida cor de laranja, com bolhas de vários tamanhos presas dentro dela",
+      "onde": [
+        "página 11: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O fôlego do vulcão",
+      "onde": [
+        "página 11: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}
