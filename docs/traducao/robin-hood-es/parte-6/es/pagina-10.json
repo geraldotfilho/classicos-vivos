@@ -1,0 +1,77 @@
+{
+  "hash": "e900a70971",
+  "capitulo": "🌱 Capítulo 81 • Un impuesto justo y tierra para sembrar",
+  "titulo": "Buen viaje, ¡pero la tierra se queda!",
+  "texto": "Así empezó el nuevo pacto. La reina Leonor anunció la primera regla, la del {{IMPUESTO|IM • PUES • TO|🪙}} justo: —¡Quien tiene mucho aporta más; quien tiene poco aporta poquito! Y allí mismo se acabaron los cómodos plazos del barón.\n\nEntonces doña Rosa del Prado dio un paso hacia el centro y exigió {{TIERRA|TIE • RRA|🌱}} para quien no tiene dónde sembrar: —¡El exrey y el barón guardan campos enormes sin sembrar! Con buena lluvia, allí habría maíz muy alto, gallinas picoteando en el corral ¡y comida de sobra para todo el reino!\n\nLa reina Leonor dijo que sí al momento. Para reparar el daño, el exrey y el barón iban a regalar aquellas tierras a las familias, que sembrarían y cosecharían para todos. Sin corona y sin protestar, Ricardo inclinó la cabeza y aceptó el {{ACUERDO|A • CUER • DO|🤝}}: —Es justo, Majestad. ¡La tierra es del pueblo que la trabaja!\n\nEl barón resopló de rabia, agarró su maleta y repitió su vieja amenaza: —Si es así, ¡me llevo mis riquezas, mis carros y mi oro a otro reino! Esta vez, la reina respondió con calma: —Buen viaje, barón. ¡Pero la tierra se queda! El salón entero soltó una carcajada. El barón dejó caer la maleta, ¡pum!, y se quedó allí mismo, ¡con el pico cerrado!",
+  "cartoes": {
+    "tipo": "completar",
+    "ordem": [
+      "chuva",
+      "milho",
+      "galinha"
+    ],
+    "itens": [
+      {
+        "id": "chuva",
+        "palavra": "LLUVIA",
+        "silabas": "LLU • VIA",
+        "falta": "LL",
+        "posicao": 0,
+        "emoji": "🌧️",
+        "opcoes": [
+          "LL",
+          "BR",
+          "GR"
+        ],
+        "dicas": {
+          "BR": "Con BR dice bruvia. ¡Parece el nombre de una bruja muy despistada! Escucha otra vez: llu... via... ¡lluvia! Empieza como llave.",
+          "GR": "Con GR dice gruvia. ¡Suena a grúa que se ha mojado! Escucha otra vez: llu... via... ¡lluvia! Empieza como llave."
+        }
+      },
+      {
+        "id": "milho",
+        "palavra": "MAÍZ",
+        "silabas": "MA • ÍZ",
+        "falta": "MA",
+        "posicao": 0,
+        "emoji": "🌽",
+        "opcoes": [
+          "RA",
+          "MA",
+          "NA"
+        ],
+        "dicas": {
+          "RA": "Con RA dice raíz. ¡La raíz se queda escondida bajo la tierra! Escucha otra vez: ma... íz... ¡maíz! Empieza como mano.",
+          "NA": "Con NA dice naíz. ¡Parece una nariz con catarro! Escucha otra vez: ma... íz... ¡maíz! Empieza como mano."
+        }
+      },
+      {
+        "id": "galinha",
+        "palavra": "GALLINA",
+        "silabas": "GA • LLI • NA",
+        "falta": "LL",
+        "posicao": 2,
+        "emoji": "🐔",
+        "opcoes": [
+          "RR",
+          "TR",
+          "LL"
+        ],
+        "dicas": {
+          "RR": "Con RR dice garrina. ¡Esa seguro que tiene unas garras enormes! Escucha otra vez: ga... lli... na... ¡gallina! Suena como en pollito.",
+          "TR": "Con TR dice gatrina. ¡Mitad gato, mitad gallina! Escucha otra vez: ga... lli... na... ¡gallina! Suena como en pollito."
+        }
+      }
+    ]
+  },
+  "textos": {
+    "Ajude as famílias a planejar a nova plantação nas terras livres! Fale a palavra bem devagarinho e toque nas duas letrinhas que fazem o som que falta.": "¡Ayuda a las familias a preparar la nueva siembra en las tierras libres! Di la palabra muy despacito y toca las letras que faltan.",
+    "No pátio aberto do palácio com vista para terras paradas ao fundo, a Rainha Leonor sorri firme diante do Barão emburrado com a mala na mão enquanto Dona Rosa aponta os campos livres": "En el patio abierto del palacio, con tierras sin sembrar al fondo, la reina Leonor sonríe con firmeza ante el barón, enfurruñado y con la maleta en la mano, mientras doña Rosa señala los campos libres",
+    "🌱 Boa Viagem, Barão — Mas a Terra Fica!": "🌱 Buen viaje, barón. ¡Pero la tierra se queda!",
+    "🌱 Plano da nova plantação:": "🌱 Plan de la nueva siembra:",
+    "IMPOSTO": "IMPUESTO",
+    "TERRA": "TIERRA",
+    "ACORDO": "ACUERDO",
+    "pum": "pum"
+  }
+}

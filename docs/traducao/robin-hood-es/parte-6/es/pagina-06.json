@@ -1,0 +1,95 @@
+{
+  "hash": "a7d3bf235a",
+  "capitulo": "⚖️ Capítulo 77 • Las pruebas, sobre la mesa",
+  "titulo": "Cuando los papeles hablan más alto",
+  "texto": "El gran salón abrió sus puertas para que entrara el pueblo. El rey volvió a ponerse la corona, pero se dejó la tela verde en el brazo. Y le pidió a la reina Leonor que dirigiera el {{JUICIO|JUI • CIO|⚖️}}. La reina dio un golpecito con la mano en la {{MESA|ME • SA|🪵}} y avisó: —Una canción bonita no es una prueba. ¿Qué habéis traído para enseñarnos?\n\nLady Marian dio un paso al frente y abrió la bolsita de cuero. Primero sacó el borrador del cartel del torneo y la carta que mandaba levantar la barrera. Al pie de la hoja estaban el sello morado, bien cargado de tinta, y la firma del sheriff: ¡aquellos papeles eran auténticos!\n\nDespués, Marian mostró el tercer papel: ¡el recibo que había firmado maestra Helena, la orfebre! Ella misma abrió el cofre y dejó sobre la madera la Flecha de Oro, reluciente. Detrás llegaron los {{TESTIGOS|TES • TI • GOS|🗣️}}: el juez del torneo, los dos guardias de la cinta y el mayordomo del sheriff, que lo confirmaron todo.\n\nDelante del salón lleno, la mentira del sheriff se deshizo como pan mojado. La reina Leonor se volvió para llamar al acusado y escuchar lo que tenía que decir. Pero todos abrieron mucho los ojos al mismo tiempo: ¡la silla del sheriff estaba vacía!",
+  "cartoes": {
+    "itens": [
+      {
+        "id": "carimbo",
+        "emoji": "🔏",
+        "palavra": "SELLO",
+        "silabas": [
+          "SE",
+          "LLO"
+        ],
+        "opcoes": [
+          "LLO",
+          "BE",
+          "SE"
+        ],
+        "pista": "La primera prueba es la carta de la barrera, ¡con su sello morado de tinta! Forma la palabra: se… llo… ¡sello!",
+        "fala": "Se… llo… ¡sello! ¡El sello morado y la firma demuestran que la carta de la barrera es auténtica!",
+        "distratoras": [
+          {
+            "texto": "BE",
+            "dica": "Con BE sale bello. ¡Bello es muy bonito, pero no va en una carta! Escucha el principio: se… llo. ¡Empieza como semilla!"
+          }
+        ],
+        "dicaOrdem": "¡Ese trocito viene después! Escucha cómo empieza sello: ¡se!"
+      },
+      {
+        "id": "rascunho",
+        "emoji": "📜",
+        "palavra": "BORRADOR",
+        "silabas": [
+          "BO",
+          "RRA",
+          "DOR"
+        ],
+        "opcoes": [
+          "DOR",
+          "GO",
+          "RRA",
+          "BO"
+        ],
+        "pista": "Ahora, la segunda prueba de la bolsita de Marian: ¡el borrador del cartel! Forma la palabra: bo… rra… dor… ¡borrador!",
+        "fala": "Bo… rra… dor… ¡borrador! ¡El borrador del cartel del torneo, con la letra del sheriff!",
+        "distratoras": [
+          {
+            "texto": "GO",
+            "dica": "Con GO sale gorrador. ¡Parece un señor que fabrica gorros! Escucha el principio: bo… rra… dor. ¡Empieza como bota!"
+          }
+        ],
+        "dicaOrdem": "¡Ese trocito viene después! Empieza por el primer sonido de borrador: ¡bo!"
+      },
+      {
+        "id": "recibo",
+        "emoji": "🧾",
+        "palavra": "RECIBO",
+        "silabas": [
+          "RE",
+          "CI",
+          "BO"
+        ],
+        "opcoes": [
+          "CI",
+          "TO",
+          "RE",
+          "BO"
+        ],
+        "pista": "Y la última prueba, la que trajo maestra Helena con la Flecha de Oro: ¡el recibo firmado! Forma la palabra: re… ci… bo… ¡recibo!",
+        "fala": "Re… ci… bo… ¡recibo! ¡Firmado por maestra Helena, junto a la Flecha de Oro! Pero… ¿dónde está el sheriff?",
+        "distratoras": [
+          {
+            "texto": "TO",
+            "dica": "Con TO sale recito. ¡Eso digo yo cuando recito un poema! Escucha el final: re… ci… bo. ¡Termina con BO, como globo!"
+          }
+        ],
+        "dicaOrdem": "¡Ese trocito viene después! Escucha cómo empieza recibo: ¡re!"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude a Rainha a conferir as provas! Escute a palavra e toque nos pedacinhos na ordem certa.": "¡Ayuda a la reina a comprobar las pruebas! Escucha la palabra y toca los trocitos en el orden correcto.",
+    "No grande salão aberto do palácio, a Rainha Leonor preside o julgamento à mesa diante da multidão plural enquanto Lady Mariana abre a bolsinha de couro e o Xerife tenta parecer calmo em sua cadeira": "En el gran salón del palacio, abierto a todos, la reina Leonor preside el juicio desde la mesa, ante una multitud de gente muy variada, mientras lady Marian abre la bolsita de cuero y el sheriff intenta parecer tranquilo en su silla",
+    "⚖️ A Rainha Leonor Conduz o Julgamento": "⚖️ La reina Leonor dirige el juicio",
+    "📜 Provas na mesa do julgamento:": "📜 Pruebas en la mesa del juicio:",
+    "JULGAMENTO": "JUICIO",
+    "MESA": "MESA",
+    "TESTEMUNHAS": "TESTIGOS",
+    "selo roxo": "sello morado",
+    "testemunhas": "testigos",
+    "estava vazia": "estaba vacía"
+  }
+}

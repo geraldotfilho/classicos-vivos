@@ -1,0 +1,91 @@
+{
+  "hash": "66891b38ea",
+  "capitulo": "🍞 Capítulo 74 • El huésped de la celda",
+  "titulo": "Pan compartido y versos con armónica",
+  "texto": "Doña Celeste abrió la puertecita de la cocina para que el encapuchado saliera sin ser visto. Antes de subir al portón, él quiso ver de cerca a los presos. Delante de la reja, el desconocido se levantó la capucha solo un poquito, para que Bastián le viera la cara, y se llevó un dedo a los labios: ¡chis! El carcelero abrió mucho los ojos e hizo girar la llave de latón, clin, clin. A los presos solo les anunció que un {{VISITANTE|VI • SI • TAN • TE|🧥}} quería hablar con ellos.\n\nAunque estaban encerrados en una celda de piedra, ¡los siete amigos y don Juca recibieron al desconocido como a un {{HUÉSPED|HUÉS • PED|🍞}} de honor! Partieron el pan tierno y le sirvieron agua fresca en una jarra. Debajo de la capucha, el rey no salía de su asombro: ¡qué amable era aquella gente a la que el sheriff llamaba bandidos!\n\nDon Juca sacó la {{ARMÓNICA|AR • MÓ • NI • CA|🎶}} plateada, y Cauá, solo con su voz, improvisó unos versitos de bienvenida mientras la banda daba palmas al compás. Entre trago y trago, el visitante preguntó muy bajito: —¿Y cómo fue esa historia de la Flecha de Oro?\n\nRobin buscó los ojos que se escondían bajo la capucha, los miró muy hondo y se lo contó todo: el campeonato, la barrera en la plaza y la flecha en las nubes. —¿Y podéis probar todo eso? —preguntó el visitante. Robin sonrió: —Las pruebas las tiene Marian. Está ahí fuera, esperando a que el rey la escuche. Debajo de la capucha, alguien tragó saliva.",
+  "cartoes": {
+    "tipo": "escolha",
+    "itens": [
+      {
+        "id": "cantinho",
+        "emoji": "🪑",
+        "rima": "ITO",
+        "frase": "¡Quien llega a este RINCONCITO / nunca más está ___!",
+        "opcoes": [
+          {
+            "texto": "TRISTE",
+            "dica": "¿Nunca más está triste? Tiene sentido, pero triste no rima con rinconcito. Rinconcito termina con el sonido ito. ¡Busca otra palabra que termine en ito!"
+          },
+          {
+            "texto": "SOLITO",
+            "certa": true
+          },
+          {
+            "texto": "CALLADO",
+            "dica": "¿Nunca más está callado? ¡Con tantas canciones, seguro que no! Pero callado termina en ado, y rinconcito termina en ito. ¡Escucha bien el final!"
+          }
+        ],
+        "pista": "¡Cauá se ha inventado un versito para el visitante, y don Juca lo acompaña con la armónica! Quien llega a este rinconcito nunca más está… ¿Qué palabra rima con rinconcito?",
+        "fala": "¡Quien llega a este rinconcito nunca más está solito! Rinconcito, solito: ¡riman!"
+      },
+      {
+        "id": "verdade",
+        "emoji": "🎶",
+        "rima": "AD",
+        "frase": "¡Aquí se dice la VERDAD / y se gana una ___!",
+        "opcoes": [
+          {
+            "texto": "SOPA",
+            "dica": "¿Se gana una sopa? Aquí comparten el pan, sí, ¡pero sopa no rima con verdad! Verdad termina con el sonido ad. ¿Qué otra palabra termina en ad?"
+          },
+          {
+            "texto": "ALEGRÍA",
+            "dica": "¿Se gana una alegría? ¡Qué bonito! Pero alegría no suena como verdad. ¡Busca una palabra que termine en ad!"
+          },
+          {
+            "texto": "AMISTAD",
+            "certa": true
+          }
+        ],
+        "pista": "¡Ahora, el segundo versito de Cauá! Aquí se dice la verdad y se gana una… ¿Qué palabra rima con verdad?",
+        "fala": "¡Aquí se dice la verdad y se gana una amistad! Verdad, amistad: ¡riman!"
+      },
+      {
+        "id": "visitante",
+        "emoji": "🏹",
+        "rima": "ANTE",
+        "frase": "¡Escuche bien, VISITANTE: / nuestra historia es ___!",
+        "opcoes": [
+          {
+            "texto": "IMPORTANTE",
+            "certa": true
+          },
+          {
+            "texto": "BONITA",
+            "dica": "¿Nuestra historia es bonita? Sí que lo es, pero bonita no rima con visitante. ¡Busca una palabra que termine en ante!"
+          },
+          {
+            "texto": "VERDADERA",
+            "dica": "¿Nuestra historia es verdadera? ¡De principio a fin! Pero verdadera termina en era, y visitante termina en ante. ¡Escucha otra vez el final!"
+          }
+        ],
+        "pista": "¡El último versito de Cauá, justo antes de que hable Robin! Escuche bien, visitante: nuestra historia es… ¿Qué palabra rima con visitante?",
+        "fala": "¡Escuche bien, visitante: nuestra historia es importante! Visitante, importante: ¡riman!"
+      }
+    ]
+  },
+  "textos": {
+    "Ajude Cauã a completar os versinhos de boas-vindas na cela enquanto Seu Juca toca a gaita! Escute o final de cada palavra e escolha a que rima.": "¡Ayuda a Cauá a terminar los versitos de bienvenida en la celda mientras don Juca toca la armónica! Escucha cómo suena el final de cada palabra y elige la que rima.",
+    "Na cela clara da cadeia, Bastião abre a grade para o hóspede encapuzado entrar enquanto os sete amigos do Bando Verde e Seu Juca o observam curiosos e acolhedores": "En una celda luminosa de la cárcel, Bastián abre la reja para que entre el huésped encapuchado, mientras los siete amigos de la Banda Verde y don Juca lo miran, curiosos y amables",
+    "🍞 Um Visitante Misterioso Chega à Cela": "🍞 Un visitante misterioso llega a la celda",
+    "🎵 Versinhos de boas-vindas na cela:": "🎵 Versitos de bienvenida en la celda:",
+    "VISITANTE": "VISITANTE",
+    "HÓSPEDE": "HUÉSPED",
+    "GAITA": "ARMÓNICA",
+    "tlim": "clin",
+    "tlim, tlim": "clin, clin",
+    "receberam": "recibieron",
+    "gaita": "armónica",
+    "contou tudo": "contó todo"
+  }
+}

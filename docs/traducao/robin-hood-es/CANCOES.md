@@ -9,82 +9,82 @@ A música **não muda**: na página em espanhol toca a gravação em português 
 ## La canción de la Banda Verde
 P4, cap. 45 (pág. 3)
 
-> Cobraron a quien tiene poco,  
-> encerraron a Tomé:  
+> Cobran a quien tiene poco,  
+> han encerrado a Tomé:  
 > sin pruebas, todo mentira…  
 > ¡y la Banda sigue en pie!  
 > Vestida de verde en Sherwood,  
-> que a nadie le falte el pan,  
+> sin dejar que falte el pan,  
 > defiende a quien tiene menos:  
 > ¡Devolver no es robar!  
-> Marian les trajo lo verde,  
-> la corneta les llevó,  
-> y el gigante de aquel puente  
+> Marian trajo el color verde  
+> y una corneta les dio;  
+> el gigante de aquel puente  
 > ¡con su bastón se apuntó!  
 > Grillo entró por la ventana,  
-> sacó a su padre con tino,  
+> sacó a papá despacito,  
 > y la harina volvió a casa:  
 > ¡pan para cada vecino!  
 > Vestida de verde en Sherwood,  
-> que a nadie le falte el pan,  
+> sin dejar que falte el pan,  
 > defiende a quien tiene menos:  
 > ¡Devolver no es robar!  
 
 ## La Flecha de Oro
 P4, caps. 52 a 54 (págs. 10 a 12; nas págs. 11 e 12, só o refrão)
 
-> Sin permiso la tomó,  
-> con tablas tapó la diana;  
-> mas la flecha fue a las nubes  
-> ¡y acertó de buena gana!  
+> Se la llevó sin permiso,  
+> la diana quiso tapar;  
+> la flecha subió a las nubes  
+> ¡y bajó para acertar!  
 > Flecha de Oro del rey,  
 > ¡se ganó en el torneo!  
-> ¡Ay, sheriff, adiós, trofeo!  
-> Va diciendo: «¡Fue robada!»  
-> ¡Qué trampa más mal montada!  
+> ¡Ay, sheriff: adiós, trofeo!  
+> ¡Y jura que fue robada!  
+> ¡Qué trampa tan mal montada!  
 > ¡Se ganó una carcajada!  
 > Llueve harina en su sombrero,  
-> como nieve se quedó;  
-> dos guardias entre las cintas  
+> hecho de nieve quedó;  
+> dos guardias, presos en cintas,  
 > ¡y el campeón se escapó!  
 > Flecha de Oro del rey,  
 > ¡se ganó en el torneo!  
-> ¡Ay, sheriff, adiós, trofeo!  
-> Va diciendo: «¡Fue robada!»  
-> ¡Qué trampa más mal montada!  
+> ¡Ay, sheriff: adiós, trofeo!  
+> ¡Y jura que fue robada!  
+> ¡Qué trampa tan mal montada!  
 > ¡Se ganó una carcajada!  
 
 ## Esperanzar (primeira metade)
 P4, cap. 59 (pág. 17)
 
-> Cuando la noche es muy larga  
+> Cuando la noche se alarga  
 > y la aldea está callada,  
 > corre el río, muy bajito,  
-> y deja la tierra mojada.  
-> Y en la tierra, sin apuro,  
-> la semilla, allá en lo oscuro,  
+> deja la tierra mojada.  
+> En esa tierra, sin prisa,  
+> la semillita, en lo oscuro,  
 > con la fuerza que despierta  
 > ¡brota hasta en el suelo duro!  
 > Esperanzar, esperanzar  
 > no es sentarse a esperar:  
 > es levantarse y dar la mano,  
 > ¡es sembrar y caminar!  
-> A solas soy una gotita,  
+> Solo soy una gotita,  
 > ¡juntos tenemos fuerza de mar!  
 > ¡Esperanzar, esperanzar!  
 > Uno canta en el mercado,  
 > otro canta en el molino:  
 > quien canta junto a su gente  
-> ya no va solo el camino.  
+> nunca más canta solito.  
 > Que nos cierren la ventana,  
 > que echen la llave al portón:  
-> no hay ni reja ni muralla  
+> no hay reja ni hay muralla  
 > que encierre una canción.  
 > Esperanzar, esperanzar  
 > no es sentarse a esperar:  
 > es levantarse y dar la mano,  
 > ¡es sembrar y caminar!  
-> A solas soy una gotita,  
+> Solo soy una gotita,  
 > ¡juntos tenemos fuerza de mar!  
 > ¡Esperanzar, esperanzar!  
 
@@ -94,47 +94,47 @@ P5, cap. 66 (pág. 7)
 > Entró el sol por la ventana,  
 > ¡nuestra celda está más clara!  
 > Don Juca, maestro cestero,  
-> ¡toca la armónica, compañero!  
-> Suena, armónica, otra vez,  
-> ¡que el miedo no va a crecer!  
+> ¡toca, toca, compañero!  
+> Suena, armónica, con fuerza,  
+> ¡para que el miedo no crezca!  
 > Dad palmas sin descansar,  
 > ¡la justicia va a ganar!  
-> Tela verde en la fachada,  
-> ¡y en el rabo de la vaca!  
+> Tela verde en plena plaza,  
+> ¡y hasta en el rabo de la vaca!  
 > Nuestra banda sonrió:  
-> ¡Marian lo consiguió!  
-> Suena, armónica, otra vez,  
-> ¡que el miedo no va a crecer!  
+> ¡Marian ya lo consiguió!  
+> Suena, armónica, con fuerza,  
+> ¡para que el miedo no crezca!  
 > Dad palmas sin descansar,  
 > ¡la justicia va a ganar!  
 
 ## Esperanzar (segunda metade)
 P5, cap. 71 (pág. 12)
 
-> Sale el pueblo sin temor,  
-> viene gente de cada aldea,  
+> Sale el pueblo ya sin miedo,  
+> van llegando las aldeas,  
 > la verdad va por delante  
 > ¡y el camino se nos llena!  
 > En los muros del palacio  
-> el portón se tiene que abrir:  
+> el portón tiene que abrir:  
 > cuando el pueblo canta junto,  
-> ¡hasta el rey nos ha de oír!  
+> ¡hasta el rey nos va a oír!  
 > Esperanzar, esperanzar  
 > no es sentarse a esperar:  
 > es levantarse y dar la mano,  
 > ¡es sembrar y caminar!  
-> A solas soy una gotita,  
+> Solo soy una gotita,  
 > ¡juntos tenemos fuerza de mar!  
 > ¡Esperanzar, esperanzar!  
-> Quien lleva justicia en el pecho  
-> marcha junto, en alegría:  
+> Con la justicia en el pecho  
+> marchamos con alegría:  
 > el sol brilla para todos,  
 > ¡va a nacer un nuevo día!  
 > Esperanzar, esperanzar  
 > no es sentarse a esperar:  
 > es levantarse y dar la mano,  
 > ¡es sembrar y caminar!  
-> A solas soy una gotita,  
+> Solo soy una gotita,  
 > ¡juntos tenemos fuerza de mar!  
 > ¡Esperanzar, esperanzar!  
 > ¡Esperanzar, esperanzar!  
@@ -147,15 +147,15 @@ P6, cap. 86 (pág. 15; na 14, só instrumental)
 > Zapatea, que la mesa es grande  
 > ¡y nadie se queda atrás!  
 > Allá arriba, el rey comía  
-> sin pensar en los demás;  
+> sin dar nada a los demás;  
 > el sheriff salió a cobrar  
 > y a Tomé mandó encerrar.  
-> Robin corre hacia el bosque,  
-> con Grillo de la mano va.  
+> Robin corre, corre al bosque,  
+> de la mano, Grillo va.  
 > A la sombra del Gran Roble  
 > cada rama es un abrigo;  
 > quien llegaba sin riqueza  
-> gana la fuerza de un amigo.  
+> gana fuerza ¡y un amigo!  
 > Devolver no es robar,  
 > y Tomé vuelve a su trigo.  
 > ¡Quien comparte, multiplica!  
@@ -166,7 +166,7 @@ P6, cap. 86 (pág. 15; na 14, só instrumental)
 > Un cantor llegó al mercado  
 > y puso al reino a cantar;  
 > prohibieron la canción,  
-> pero ¿quién puede el aire atar?  
+> ¿y al aire quién lo va a atar?  
 > Mil faroles cuesta arriba:  
 > toda la aldea a caminar.  
 > ¡Quien comparte, multiplica!  

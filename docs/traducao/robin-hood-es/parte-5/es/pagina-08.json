@@ -1,0 +1,54 @@
+{
+  "hash": "8b7049c6d1",
+  "capitulo": "🧂 Capítulo 67 • La verdad corre por los pasillos",
+  "titulo": "Sal en el café y carteles cabeza abajo",
+  "texto": "El estribillo y la verdad sobre la flecha ya corrían de boca en boca por los pasillos del palacio, de la cocina al establo. Allí ya nadie se tomaba en serio las órdenes injustas del sheriff: estaba perdiendo el apoyo y el respeto de todos en su propia casa. Así que, uno a uno, empezaron a gastarle bromas, a la manera del pueblo.\n\nMuy temprano, su {{CAFÉ|CA • FÉ|☕}} llegó con sal en vez de azúcar. Doña Celeste, que nunca jugaba con la comida, guiñó un ojo: ¡solo un pellizquito, y solo en aquella taza! El café del rey y el de la reina llegaron como siempre, bien dulces. Después, la {{CAPA|CA • PA|🧥}} morada volvió de la lavandería con un olorcito a caballo mojado.\n\nEn la calle, cada {{CARTEL|CAR • TEL|🪧}} de «Se busca a Marian» apareció clavado cabeza abajo. ¡Y la ronda de guardias marchaba tan despacio que la adelantó un caracol!\n\nEl sheriff se puso tan morado como la capa: —¿Quién ha sido? Nadie mintió. Unos se encogieron de hombros, otros tararearon. Doña Celeste se puso en jarras, con el cucharón en la mano: —¿No dice usted siempre que no necesita ninguna prueba? El sheriff, sin saber qué responder, tomó un sorbo de café… y arrugó toda la cara: ¡salado!",
+  "cartoes": {
+    "tipo": "ordem",
+    "ordem": [
+      "cafe",
+      "capa",
+      "cartaz"
+    ],
+    "itens": [
+      {
+        "id": "capa",
+        "palavra": "CAPA",
+        "emoji": "🧥",
+        "dica": "Aquí dice ca… pa, ¡capa! Lee hasta el final. La capa viene después: lo primero que hace el sheriff es tomarse el… ca… fé."
+      },
+      {
+        "id": "coroa",
+        "palavra": "CORONA",
+        "emoji": "👑",
+        "dica": "¿Corona? La corona es del rey, ¡y al rey y a la reina nadie les gasta bromas! Las bromas son solo para el sheriff."
+      },
+      {
+        "id": "cafe",
+        "palavra": "CAFÉ",
+        "emoji": "☕"
+      },
+      {
+        "id": "cartaz",
+        "palavra": "CARTEL",
+        "emoji": "🙃",
+        "dica": "Car… tel, ¡cartel! Los carteles están fuera, en la calle. ¡El sheriff no sale hasta que se toma el café y se pone la capa!",
+        "acao": "celebrarJeitoDoPovo"
+      }
+    ]
+  },
+  "textos": {
+    "Leia os cartões e toque no que aconteceu no dia atrapalhado do Xerife, da manhã até a rua. Cuidado: uma palavra não entra!": "Lee las tarjetas y toca, en orden, lo que le pasó al sheriff en su día patas arriba, desde el desayuno hasta la calle. ¡Cuidado: una palabra sobra!",
+    "Num salão do palácio de manhã, o Xerife estranha o café enquanto quem trabalha no palácio passa com cara de inocente": "Por la mañana, en un salón del palacio, el sheriff pone cara rara al probar el café mientras los que trabajan allí pasan con cara de no haber roto un plato",
+    "😤 Uma Manhã Muito Estranha para o Xerife": "😤 Una mañana muy rara para el sheriff",
+    "A manhã do Xerife, na ordem:": "La mañana del sheriff, en orden:",
+    "CAFÉ": "CAFÉ",
+    "CAPA": "CAPA",
+    "CARTAZ": "CARTEL",
+    "sal": "sal",
+    "cavalo": "caballo",
+    "cabeça": "cabeza",
+    "cavalo molhado": "caballo mojado",
+    "cabeça para baixo": "cabeza abajo"
+  }
+}
