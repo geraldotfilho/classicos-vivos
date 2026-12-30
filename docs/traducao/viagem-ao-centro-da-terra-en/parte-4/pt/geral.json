@@ -1,0 +1,35 @@
+{
+  "obra": "Viagem ao Centro da Terra",
+  "textos": [
+    {
+      "texto": "Chão",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "Degrau",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "ano de",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "Chegamos!",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "🌙 Fim do posfácio, e desta vez é fim mesmo. Obrigado por segurar a lanterna. Se alguém perguntar quem inventou a gente, você já sabe responder: um pedacinho foi você.",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    }
+  ]
+}

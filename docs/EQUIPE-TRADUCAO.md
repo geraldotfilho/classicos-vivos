@@ -14,6 +14,7 @@ Antes da primeira página, o coordenador escreve `docs/traducao/GLOSSARIO-<OBRA>
 | *Robin Hood* | inglês | [`GLOSSARIO-ROBIN-HOOD-EN.md`](traducao/GLOSSARIO-ROBIN-HOOD-EN.md) | publicado |
 | *Robin Hood* | espanhol | [`GLOSSARIO-ROBIN-HOOD-ES.md`](traducao/GLOSSARIO-ROBIN-HOOD-ES.md) | publicado, só texto; canções em português com a letra em espanhol na tela |
 | *Viagem ao Centro da Terra* | francês | [`GLOSSARIO-VIAGEM-FR.md`](traducao/GLOSSARIO-VIAGEM-FR.md) | publicado |
+| *Viagem ao Centro da Terra* | inglês | [`GLOSSARIO-VIAGEM-EN.md`](traducao/GLOSSARIO-VIAGEM-EN.md) | publicado, só texto |
 
 ## 2. Os papéis
 Cada papel é um subagente de **contexto limpo**, que cuida de um **bloco** de 2 a 4 páginas seguidas. Ele trabalha uma página de cada vez, na ordem.
@@ -62,7 +63,7 @@ node tools/traducao-capitulos.mjs conferir <livro> N <idioma> [NN]
 node tools/traducao-capitulos.mjs montar   <livro> N <idioma>       # gera <livro>/traducoes/parte-N.<idioma>.js
 npm run conferir:traducoes
 ```
-O `montar` cuida da tipografia do francês (espaço que não quebra antes de `! ? : ; »`, apóstrofo curvo). A equipe digita com espaço comum.
+O `montar` cuida da tipografia do francês (espaço que não quebra antes de `! ? : ; »`, apóstrofo curvo) e do apóstrofo curvo do inglês. A equipe digita com espaço comum.
 
 ## 5. Regras técnicas
 1. Mesmo número de **parágrafos**. O número de **frases** só precisa bater nas páginas em que a cena anda pelo número da frase (o `conferir` acusa); nas outras, a frase é livre.
@@ -89,6 +90,8 @@ O `montar` cuida da tipografia do francês (espaço que não quebra antes de `! 
 | 2026-12-30 | Abra no site, **já no idioma novo**, todas as páginas com cena feita por código. O livro traduzido se monta depois do português: o que se liga em `DOMContentLoaded` não acha a página (as panorâmicas de *Robin Hood* 6 ficaram escuras em inglês por semanas) |
 | 2026-12-30 | Canção sem gravação no idioma: letra traduzida verso por verso na tela (`legendas`), com rima e no fôlego da gravação, fechada **antes** da prosa que a cita |
 | 2026-12-30 | O leitor que só lê o idioma acha o que os outros não acham: sujeito trocado, tempo verbal, fato que não fecha. Peça as notas dele em JSON (página, trecho, troca), que se aplicam por script |
+| 2026-12-30 | O coordenador escreve as **três primeiras páginas** como modelo de voz, junto com o glossário: assim todas as Partes podem ser traduzidas ao mesmo tempo sem emenda de voz (*Viagem* em inglês, 11 tradutores em paralelo) |
+| 2026-12-30 | Segunda tradução de uma obra: ponha no glossário a lista dos deslizes do original que a primeira já resolveu, para as duas concordarem |
 
 ## 9. Instruções de cada papel
 O coordenador chama cada agente assim: *"Você é `<papel>` da equipe de tradução dos Clássicos Vivos (repo em /home/user/classicos-vivos). Siga docs/EQUIPE-TRADUCAO.md §9 para `<livro>`, `<idioma>`, Parte N, páginas X a Y. Glossário: `<arquivo>`."*, mais qualquer observação própria do bloco.

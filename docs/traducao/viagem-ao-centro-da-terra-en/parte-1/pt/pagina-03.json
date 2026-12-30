@@ -1,0 +1,44 @@
+{
+  "indice": 3,
+  "hash": "dfa62727dc",
+  "capitulo": "🔬 Laboratório 1 • A mesa das areias",
+  "titulo": "Um grão no dedo",
+  "texto": "Você me ajuda a descobrir de onde veio este grão? Os cinco potes de areia já estão na mesa. Segure a {{LUPA|LU • PA|🔍}} e olhe bem de perto, que eu passo o {{ÍMÃ|Í • MÃ|🧲}}. Com qual areia ele se parece?\n\nE você, em quais areias já pisou? Conte para quem está lendo com você. Era clara ou escura? Fininha ou grossa? Alguma estava tão quente que você saiu pulando?",
+  "frases": [
+    [
+      "s1: Você me ajuda a descobrir de onde veio este grão?",
+      "s2: Os cinco potes de areia já estão na mesa.",
+      "s3: Segure a LUPA e olhe bem de perto, que eu passo o ÍMÃ.",
+      "s4: Com qual areia ele se parece?"
+    ],
+    [
+      "s5: E você, em quais areias já pisou?",
+      "s6: Conte para quem está lendo com você.",
+      "s7: Era clara ou escura?",
+      "s8: Fininha ou grossa?",
+      "s9: Alguma estava tão quente que você saiu pulando?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Uma mesa de madeira com cinco potes de areia quase da mesma cor, uma lupa, um ímã vermelho e um pires com um pouquinho de areia preta",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A mesa das areias",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Entrar no laboratório",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 14: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    }
+  ]
+}

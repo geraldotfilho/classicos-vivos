@@ -298,3 +298,6 @@ O humano achou a voz assustadora e pediu para regravar a página (`p10.mp3`).
 
 ## 12. Francês (2026-12-30)
 Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-3/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.
+
+## 13. Inglês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-en/parte-3/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §13.

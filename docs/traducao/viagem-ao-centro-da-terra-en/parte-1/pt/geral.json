@@ -1,0 +1,17 @@
+{
+  "obra": "Viagem ao Centro da Terra",
+  "textos": [
+    {
+      "texto": "🌋 Fim da Parte 1! Os três estão no fundo do poço, e Axel ainda não fez a primeira medida. Lá embaixo é quente ou é frio? Guarde o seu palpite para a Parte 2.",
+      "onde": [
+        "mensagem do fim da parte"
+      ]
+    },
+    {
+      "texto": "Ir para a Parte 2",
+      "onde": [
+        "botão para a próxima parte"
+      ]
+    }
+  ]
+}

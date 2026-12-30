@@ -1,0 +1,35 @@
+{
+  "indice": 4,
+  "hash": "79c2881ed4",
+  "capitulo": "🔬 Laboratório 5 • O bolo de pedra",
+  "titulo": "Por onde começa?",
+  "texto": "Segura a lanterna para mim? A água traz a lama, a lama desce e vira camada. Depois vem outra, e mais outra. Faça a sua parede, com os bichos dentro, e corte uma fatia. Qual camada chegou primeiro?\n\nEm casa, use um copo transparente. Com um adulto, ponha uma camada de arroz, uma de feijão e uma de farinha. Depois chame alguém que não viu e pergunte por onde a história do copo começa.",
+  "frases": [
+    [
+      "s1: Segura a lanterna para mim?",
+      "s2: A água traz a lama, a lama desce e vira camada.",
+      "s3: Depois vem outra, e mais outra.",
+      "s4: Faça a sua parede, com os bichos dentro, e corte uma fatia.",
+      "s5: Qual camada chegou primeiro?"
+    ],
+    [
+      "s6: Em casa, use um copo transparente.",
+      "s7: Com um adulto, ponha uma camada de arroz, uma de feijão e uma de farinha.",
+      "s8: Depois chame alguém que não viu e pergunte por onde a história do copo começa."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Um bloco de pedra em camadas coloridas, como um bolo, cortado ao meio com um fio; nas camadas aparecem conchas, um peixe e uma folha",
+      "onde": [
+        "página 4: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O bolo de pedra",
+      "onde": [
+        "página 4: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}

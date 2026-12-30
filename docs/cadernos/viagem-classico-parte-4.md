@@ -143,3 +143,6 @@ O humano leu o posfácio publicado e abriu três Issues. As duas primeiras elogi
 
 ## 11. Francês (2026-12-30)
 Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-fr/parte-4/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §12.
+
+## 12. Inglês (2026-12-30)
+Traduzida, com o texto só; voz do aparelho. Notas e decisões da equipe: `docs/traducao/viagem-ao-centro-da-terra-en/parte-4/mural/`. O que a leitura achou no português: [caderno P1](viagem-classico-parte-1.md) §13.

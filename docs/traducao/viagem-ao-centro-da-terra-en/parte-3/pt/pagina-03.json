@@ -1,0 +1,43 @@
+{
+  "indice": 3,
+  "hash": "8fd6d8a2a6",
+  "capitulo": "🔬 Laboratório 7 • A mordida",
+  "titulo": "Cada boca, um desenho",
+  "texto": "Segura o ferro para mim? Olhe bem as marcas. Todo dente deixa um desenho só dele: o de ponta faz um, o chato faz outro. Vamos experimentar uma porção de bocas, até achar a que mordeu aqui. De que tamanho será o dono?\n\nEm casa, morda uma fatia de maçã ou de queijo e peça a um adulto para morder outra. Ponha as duas lado a lado e chame alguém que não viu. Dá para descobrir quem mordeu qual?",
+  "frases": [
+    [
+      "s1: Segura o ferro para mim?",
+      "s2: Olhe bem as marcas.",
+      "s3: Todo dente deixa um desenho só dele: o de ponta faz um, o chato faz outro.",
+      "s4: Vamos experimentar uma porção de bocas, até achar a que mordeu aqui.",
+      "s5: De que tamanho será o dono?"
+    ],
+    [
+      "s6: Em casa, morda uma fatia de maçã ou de queijo e peça a um adulto para morder outra.",
+      "s7: Ponha as duas lado a lado e chame alguém que não viu.",
+      "s8: Dá para descobrir quem mordeu qual?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "No chão da jangada, uma barra de ferro com cinco furos redondos em fila e três barras de massinha coloridas, cada uma com marcas de dentes diferentes",
+      "onde": [
+        "página 3: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A mordida",
+      "onde": [
+        "página 3: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Entrar no laboratório",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 11: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 14: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    }
+  ]
+}
