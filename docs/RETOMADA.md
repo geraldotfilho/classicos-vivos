@@ -37,7 +37,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 ## 3. O que espera o humano 🛑
 
-- **Ler a [receita de videoclipe](RECEITA-VIDEOCLIPE.md)** (versão 1) e dizer as duas escolhas do §8: portão fechado no fim e Mariana de marrom. **Ouvir** o áudio emendado do trailer (comando no §9). Os testes no Flow (§7) são na conta dele; nenhum vídeo foi feito.
+- **Ler a [receita de videoclipe](RECEITA-VIDEOCLIPE.md)**, versão 2: o exemplo agora é a primeira parte inteira de *Esperançar*, 88 s da gravação original (§8). Os testes no Flow (§7) são na conta dele; nenhum vídeo foi feito.
 - **Dizer se quer uma capa ilustrada para a estante de *Uma Nova Viagem*** (uma imagem, centavos de dólar na API paga); hoje a capa é um desenho simples de gelo e aurora, feito em código.
 - **Ler e ouvir os finais novos do posfácio de *Viagem***, páginas 7, 9 e 10 (Issues #139, #140 e #141, atendidas); pontos de escuta no [caderno](cadernos/viagem-classico-parte-4.md) §10.
 - **Ouvir duas páginas de *Viagem***: a 11 da Parte 3, com a voz refeita (Issue #138, [caderno](cadernos/viagem-classico-parte-3.md) §11), e a 14 da Parte 1, com o parágrafo do abrigo novo (Issue #137, [caderno](cadernos/viagem-classico-parte-1.md) §11).

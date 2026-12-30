@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-29 — Receita de videoclipe, versão 2: a música original, sem emenda
+- O humano ouviu o áudio emendado da versão 1 e reprovou: "Ficou horrível. Tem que usar a música original. A primeira parte dela inteira. Aumente a duração do vídeo clipe." Virou regra da receita: trecho contínuo da gravação, nunca emenda (§4, passo 1).
+- O exemplo foi refeito: 88 s, 30 planos, de 0 ao silêncio da própria gravação em 85 s, contando o Cap. 59. A marcha e o amanhecer ficam para a segunda parte da canção.
+- Decisões dele: o portão termina fechado e Mariana aparece de marrom.
+- **Não conferido**: nada foi gerado no Flow. Gasto: zero.
+
 ## 2026-12-29 — Receita de videoclipe com IA a partir dos clássicos (versão 1)
 - Pedido do humano: três especialistas (a obra, a técnica com Google Flow e Three.js, o cinema) e, do aprendizado dos três, "um documento único para registrar no repositório, como uma primeira sugestão de receita".
 - Existe [`RECEITA-VIDEOCLIPE.md`](RECEITA-VIDEOCLIPE.md): passo a passo, regras de cinema, pedidos prontos, testes com custo em créditos e a decupagem de um trailer de 60 s de *Esperançar*, plano a plano. Entrou no mapa e na tabela do `AGENTS.md` §0.2.

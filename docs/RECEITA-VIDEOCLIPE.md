@@ -1,13 +1,13 @@
 # 🎬 Receita: videoclipe com IA a partir de um clássico vivo
 
-**Versão 1, de 2026-12-29: uma primeira sugestão**, pedida pelo humano. Nenhum clipe foi feito com ela ainda. Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
+**Versão 2, de 2026-12-29**: a primeira sugestão, pedida pelo humano, já com as respostas dele à versão 1 (§11). Nenhum clipe foi feito com ela ainda. Serve a qualquer obra da coleção que tenha uma canção gravada; o exemplo aplicado é *Esperançar*, de *Robin Hood* (§8). Nasceu de três estudos: a obra, a técnica (Google Flow com Three.js) e o cinema.
 
 **Como ler as etiquetas.** Cada afirmação que pode falhar diz de onde veio:
 **[oficial]** página do Google, lida em 2026-12-29 · **[testado]** feito aqui · **[relato]** terceiros, sem confirmação nossa · **[ofício]** prática de cinema · **[hipótese]** precisa de teste (§7).
 
 ## 1. A receita em um minuto
 
-1. **A canção manda.** Ela já existe; tudo se mede nela.
+1. **A canção manda, e não se corta.** O vídeo usa um trecho contínuo da gravação original, sem emenda; tudo se mede nele.
 2. **Uma ideia, um motivo, um caminho de cor.** Sem isso, sai uma fila de cenas bonitas.
 3. **O rascunho 3D decide a câmera e o ritmo**, com blocos coloridos, de graça, antes de gastar crédito.
 4. **A continuidade se acerta em imagem parada.** Imagem custa 0 crédito no Flow, vídeo não: todos os quadros iniciais ilustrados são aprovados lado a lado antes do primeiro vídeo.
@@ -85,7 +85,8 @@ Um caderno do clipe, em `docs/cadernos/`, com estes itens. Sem eles, a IA invent
 
 **No primeiro clipe, os testes do §7 vêm antes do passo 5.** Eles dizem qual caminho usar e se 360p basta.
 
-### Passo 1. Mapa de tempos (agente; o humano ouve)
+### Passo 1. O trecho e o mapa de tempos (agente; o humano ouve)
+- **Escolha um trecho contínuo da gravação original.** Nunca emende pedaços, nem mude volume, tom ou andamento (decisão do humano, 2026-12-29). Comece no começo da canção ou de uma parte dela e termine onde **ela mesma** respira: um silêncio, um acorde final. Se a história não cabe no trecho, muda a história ou se alonga o vídeo; a música fica.
 - Parta do JSON da canção, com os tempos dos versos. Marque também o **silêncio**, a entrada de instrumentos, a mudança de tom e o primeiro tempo de cada compasso.
 - **Meça o andamento na gravação**; não confie no que foi pedido ao Lyria. Canção gerada oscila: use os tempos marcados, e não um metrônomo fixo.
 - Corte se conta em quadros, sempre desde o zero: `quadro = arredondar(segundos × 24)`. Somar durações arredondadas acumula erro.
@@ -93,15 +94,15 @@ Um caderno do clipe, em `docs/cadernos/`, com estes itens. Sem eles, a IA invent
 ### Passo 2. Ideia, motivo e cor (agente propõe; humano escolhe)
 1. Complete a frase: "**esta canção é como ___, que ___**".
 2. Tire dela **um motivo** que se desenhe em três tamanhos: detalhe, pessoa, multidão.
-3. Escreva **a pergunta** que prende quem assiste. No trailer ela fica no ar, e o livro responde.
+3. Escreva **a pergunta** que prende quem assiste. No fim do vídeo ela pode ficar no ar, e o livro responde.
 4. Dê a cada parte da canção **um verbo, uma cor, um tamanho de plano e uma energia de 0 a 5**. Partes vizinhas não podem ser iguais.
 
-**Trailer ou clipe?** O trailer (45 a 60 s) tem um fio só e termina aberto. O clipe conta o arco inteiro, com respiros. **Comece pelo trailer**: custa menos da metade e ensina o mesmo.
+**Que tamanho?** O de uma parte inteira da canção, com começo, crescimento e fim. Em *Esperançar*, a primeira parte dá 88 segundos. A canção toda fica para depois: custa quase o dobro e ensina o mesmo.
 
 ### Passo 3. Lista de planos (agente)
 Uma linha por plano, com: tempo na canção, verso, tamanho e lente, **uma** ação, câmera, luz, como corta para o próximo e se há criança. As regras de cinema estão no §5.
 - Um verso, no máximo uma ideia visual.
-- Desenhe o mapa do lugar e fixe os lados. Em *Esperançar*: palácio e cadeia à direita, aldeias à esquerda.
+- Desenhe o mapa do lugar e fixe os lados. Em *Esperançar*: cadeia, muro e portão à direita, vila à esquerda; a canção viaja da direita para a esquerda.
 - Marque três **planos-âncora** (abertura, virada, final) e capriche neles primeiro.
 
 ### Passo 4. Rascunho 3D em Three.js (agente) 🛑
@@ -236,10 +237,10 @@ Estimativa nossa: soma da duração de cada plano + 1 s, arredondada, com 2 ou 3
 
 | | Planos | Omni 360p e ampliar | Omni 720p | Veo Lite (clipes de 4 s) |
 | :--- | :--- | :--- | :--- | :--- |
-| Trailer de 60 s (§8) | 24 | **190 a 285** | 570 a 855 | 480 a 720 |
-| Clipe de 164 s | cerca de 53 | **490 a 730** | 1.460 a 2.190 | 1.060 a 1.590 |
+| Primeira parte de *Esperançar*, 88 s (§8) | 30 | **265 a 395** | 790 a 1.190 | 600 a 900 |
+| Canção inteira, 164 s | cerca de 54 | **475 a 715** | 1.430 a 2.140 | 1.080 a 1.620 |
 
-Em 360p, o trailer ou o clipe cabe num mês do plano Pro. Em 720p, o clipe inteiro não cabe nos 1.000 mensais.
+Em 360p, as duas opções cabem num mês do plano Pro. Em 720p, a canção inteira não cabe nos 1.000 mensais.
 
 ## 8. Exemplo aplicado: *Esperançar*
 
@@ -247,10 +248,11 @@ Fontes: letra no [caderno da Parte 4](cadernos/robin-hood-parte-4.md) §1.3; tem
 
 **Ideia**: *a canção é água: entra por qualquer fresta, e gota com gota vira mar.*
 **Pergunta**: uma canção consegue atravessar um muro?
-**Motivo**: o **círculo que se abre** (gota, tambor, roda de gente, sol).
-**Cor**: azul da noite → ilhas de âmbar (janelas, lanternas) → ouro do amanhecer.
+**Motivo**: o **círculo que se abre** (gota, tambor, roda de gente).
+**Cor**: azul da noite → ilhas de âmbar (lampião, janelas, lanternas de papel) → praça toda acesa → azul com um ponto quente. Não amanhece: o sol é da segunda parte.
 
-**Medido no áudio, sem ouvir** [testado]: andamento perto de **102 BPM**, com oscilação (o caderno fala em 96, de uma versão anterior); a voz entra em ~0,9 s; **silêncio de 85 a 89,5 s**; quatro tambores entre 89,6 e 91,4 s, os dois primeiros fracos; o tom parece subir em ~127,8 s, no verso do amanhecer; o som acaba em ~161,5 s.
+**O trecho**: a **primeira parte inteira**, de 0 a **85 s**, onde a própria gravação cai em silêncio [testado], e mais 3 s desse silêncio, que também é da gravação, para o título. Total: **88 s**, sem emenda, sem corte e sem ajuste de volume. É a mesma divisão que o livro usa: a Parte 1 da letra, cantada no Cap. 59 (`robin-hood/audio/cancoes/esperancar-p4.json`).
+**Medido no áudio, sem ouvir** [testado]: andamento perto de **102 BPM**, com oscilação (o caderno fala em 96, de uma versão anterior); a voz entra em ~0,9 s.
 
 ### Elenco e referências
 Caminhos dentro de `robin-hood/imagens/`.
@@ -259,76 +261,74 @@ Caminhos dentro de `robin-hood/imagens/`.
 | :--- | :--- | :--- | :--- |
 | **Cauã** | **adulto**, pouco mais de 20 anos, indígena, cabelo liso no ombro, túnica de linho cru | `parte-4/p0-real.webp`; na cela, `parte-5/p7-real.webp` | na cela, **sem alaúde**; nunca cocar nem pintura |
 | **Seu Juca** | velhinho de bigode branco, com gaita | `parte-5/p7-real.webp` | na Parte 4 ele tem outro rosto: não usar |
-| **Mariana** | jovem negra, tranças longas, túnica marrom, pano verde no braço, bolsinha de couro | `parte-5/p11-stage-2.webp` | **não está na cela**; de verde, só na mata |
+| **Mariana** | jovem negra, tranças longas, **capa e capuz marrons**, bolsinha de couro | `parte-5/p1-real.webp` | **não está na cela**: foge pelo riacho. O pano verde no braço só vem depois |
 | **Robin** | chapéu verde com pena vermelha | `parte-5/p7-real.webp` | na cela, sem arco |
 | **João, Tomé, Clara, Marta** | os outros presos | `parte-5/p7-real.webp` | João sem bastão na cela |
+| **O rabequeiro** | senhor de cabelo branco e colete marrom, com rabeca | `parte-4/p17-stage-3.webp` | é a exceção à regra abaixo sobre as `p17-*` |
 | **Bastião** | guarda grisalho e simpático, túnica cinza, chave | `parte-6/p3-real.webp` | |
 | **Dona Rosa** | cerca de 50 anos, lenço ocre, avental remendado | `parte-6/p10-real.webp` | |
-| **Davi** | jovem guarda, elmo pontudo, rosto à vista | `parte-5/p5-real.webp` | lança sempre de pé |
+| **Davi** | jovem guarda, elmo pontudo, rosto à vista | `parte-5/p5-real.webp` | lança de pé, nunca apontada |
 | **Grilo** | menino de 11 a 12 anos, túnica **verde** | `parte-6/p9-real.webp` | criança (§2): nunca em destaque atrás da grade |
 
 **Não use como referência de gente** as imagens `parte-4/p17-*`: Grilo está pequeno e de amarelo, Robin tem arco, e na praça há sósias de quem está preso. Elas servem para a **luz**.
 **Imagem de estilo** (o papel aparece bem): `parte-1/p9-real.webp`; de noite, `parte-5/p11-stage-2.webp`.
-**Lugares**: cela, `parte-5/p7-real.webp`; praça à noite, `parte-4/p17-stage-3.webp`; estrada de lanternas, `parte-5/p11-stage-2.webp`; portão, `parte-5/p12-real.webp` e, com sol, `parte-5/p12-amanhecer.webp`.
-**Falta criar**: fichas em fundo liso, a gota, os cenários vazios e, para o clipe inteiro, o broto.
+**Lugares**: cela, `parte-5/p7-real.webp`; praça à noite, `parte-4/p17-stage-3.webp`; riacho na mata, `parte-5/p1-real.webp`; portão, `parte-5/p12-real.webp`, refeito à noite.
+**Falta criar**: fichas em fundo liso, a gota, a semente e o broto, a roda d'água à noite, o portão à noite e os cenários vazios.
 
-### Trailer de 60 segundos
-O áudio usa quatro trechos: **A** 0 a 10,1 s · **B** 48,06 a 67,42 s · silêncio de 1,3 s · **C** 89,5 a 100,4 s · **D** 146,3 a 161,5 s. A emenda técnica funciona [testado]; **se soa bem, só o ouvido humano diz**, sobretudo a passagem de C para D, que sobe de tom. Comando no §9.
-
-Câmera parada, salvo quando indicado. Os tempos são os do trailer.
+### O vídeo de 88 segundos: a primeira parte inteira
+A história do trecho é a do Cap. 59: **uma voz sozinha na cela vira a vila inteira cantando, e o portão continua fechado.** Câmera parada, salvo quando indicado. Os tempos são os da gravação.
 
 | # | Tempo | Verso | Plano e lente | O que acontece | Luz | Corte |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | 0 a 3,05 | noite fica longa | detalhe do alto, 100 mm | uma gota cai na poça da cela; círculos se abrem | azul | ondas viram ondas |
-| 2 | a 6,70 | vila calada, corre o rio | grande geral, 28 mm | o rio corre sob a lua; vila apagada; uma fresta âmbar na cadeia, à direita | azul | âmbar para âmbar |
-| 3 | a 10,30 | terra bem molhada | rosto de perfil, 50 mm, avanço lento | Cauã, de olhos fechados, ergue o rosto | lamparina e lua | na respiração |
-| 4 | a 12,75 | trancar a janela | detalhe de baixo, 35 mm | uma nuvem apaga a lua atrás da grade | azul fecha | escuro para escuro |
-| 5 | a 15,10 | fechar o portão | geral de baixo, 28 mm | as duas folhas do portão se encostam | fria | no baque |
-| 6 | a 17,10 | não há grade nem muro | rosto, 75 mm | Seu Juca levanta os olhos: ele ouviu | volta o âmbar | pelo olhar |
-| 7 | a 19,75 | que segure uma canção | 24 mm, avanço | a câmera passa entre duas barras, para a noite | azul, um ponto âmbar | na barra escura |
-| 8 | a 21,95 | (instrumentos) | geral da vila, 35 mm | três janelas se acendem, uma por vez | ilhas de âmbar | pouco antes da batida |
-| 9 | a 23,70 | Esperançar | detalhe, 85 mm | a baqueta bate; gotas saltam da pele do tambor em círculo | âmbar | rima com o 1 |
-| 10 | a 25,60 | não é sentar | médio, 40 mm | Dona Rosa, sentada na soleira, se levanta | porta às costas | no gesto |
-| 11 | a 28,10 | dar a mão | silhuetas de costas, 50 mm | duas pessoas, já de mãos dadas, dão um passo | contraluz | no passo |
-| 12 | a 29,66 | caminhar | rente ao chão, 35 mm, lateral para a direita | botas cruzam poças | reflexos | **seco, no silêncio** |
-| 13 | a 32,27 | silêncio e tambor | rosto, 85 mm | Cauã abre os olhos: ouve algo longe | uma chama | no 3º tambor |
-| 14 | a 34,89 | sem ter medo | grande geral, 28 mm, **mesma câmera do 2** | no lugar do rio de água, um rio de lanternas | azul e âmbar | na frase |
-| 15 | a 37,23 | gente de cada aldeia | médio, 50 mm, lateral para a direita | três caminhantes, lanternas fechadas, pano verde no braço | âmbar | no passo |
-| 16 | a 39,47 | a verdade na frente | americano, 40 mm, câmera recua | Mariana vem com a bolsinha das provas | recorte frio | olhar, e o que ela vê |
-| 17 | a 41,89 | estrada cheia | por cima dos ombros, 28 mm | ao fundo, o portão **fechado** | âmbar e pedra | cheio para vazio |
-| 18 | a 45,19 | uma gotinha | detalhe, 100 mm | uma gota incha na barra da janela e cai | nasce o ouro | na queda |
-| 19 | a 47,33 | força de mar | grande geral do alto, 24 mm, sobe | a luz do sol avança sobre a colina cheia de gente | ouro | no impacto |
-| 20 | a 49,10 | Esperançar | detalhe, 60 mm | a bota de Bastião marca o ritmo (humor) | ouro de lado | fora da batida |
-| 21 | a 50,79 | Esperançar | rosto de baixo, 75 mm | Davi, de elmo, reconhece alguém e sorri | sol atrás | na frase |
-| 22 | a 53,73 | Esperançar | costas, 40 mm, avanço lento | Cauã à janela; os amigos se juntam | silhueta | luz para luz |
-| 23 | a 56,10 | acorde final | geral de frente, 35 mm | portão fechado; a linha de luz entre as folhas fica mais forte | ouro | segura |
-| 24 | a 60,00 | (água) | a mesma poça do 1, agora dourada | a última gota; do círculo surge o título | ouro calmo | fim |
+| 2 | a 6,74 | vila calada, corre o rio | grande geral, 28 mm | o rio corre sob a lua, ao lado da vila apagada; na cadeia, à direita, uma fresta de luz | azul | da fresta para o lampião |
+| 3 | a 10,40 | terra bem molhada | rosto de perfil, 50 mm, avanço lento | Cauã, de olhos fechados, canta baixinho | lampião e lua | na respiração |
+| 4 | a 12,88 | nessa terra, sem ter pressa | médio, 75 mm | Seu Juca, com a gaita na mão, sorri e a leva à boca | lampião | no gesto |
+| 5 | a 17,14 | sementinha lá no escuro | detalhe, 100 mm | uma gota molha a semente na fresta da pedra | azul, brilho âmbar | a mesma pedra |
+| 6 | a 21,62 | brota no chão mais duro | detalhe, 100 mm, avanço lento | o broto se abre, devagar | âmbar encosta no verde | depois da nota |
+| 7 | a 23,50 | Esperançar | geral da cela, 35 mm | os amigos, de cabeça baixa, erguem o rosto juntos | lampião mais quente | na batida |
+| 8 | a 25,36 | não é sentar pra esperar | médio, 40 mm | Mestre Tomé se levanta | âmbar | no gesto |
+| 9 | a 29,54 | levantar, dar a mão, caminhar | costas, 50 mm | Clara e Mestra Marta, já de mãos dadas, se põem de pé | contraluz da janela | na frase |
+| 10 | a 32,16 | uma gotinha | **a mesma poça do 1** | uma gota só, um círculo só | azul e âmbar | círculo vira roda |
+| 11 | a 34,66 | força de mar | do alto, 24 mm | os presos formam uma roda na cela | âmbar | na frase |
+| 12 | a 38,76 | Esperançar | 24 mm, avanço | a câmera passa entre duas barras da janela, para a noite | âmbar fica para trás | na barra escura |
+| 13 | a 41,44 | lá na feira | geral da praça vazia, 35 mm | uma janela se acende | azul, um ponto âmbar | luz para luz |
+| 14 | a 43,20 | canta no moinho | geral, 35 mm | a roda d'água gira; a porta do moinho se ilumina | luar e uma porta âmbar | giro para giro |
+| 15 | a 45,94 | quem canta junto do povo | silhueta de costas, 50 mm | o rabequeiro sai pela porta acesa, tocando | contraluz | no passo |
+| 16 | a 48,16 | nunca mais canta sozinho | americano, 40 mm, lateral para a esquerda | três vizinhos caminham lado a lado para a praça | ilhas de âmbar | cheio para vazio |
+| 17 | a 50,56 | trancar a janela | detalhe, 60 mm | as folhas de madeira de uma janela se fecham; a luz escapa pela fresta | azul fecha | no baque |
+| 18 | a 52,90 | fechar o portão | geral de baixo, 28 mm | as duas folhas do portão se encostam | fria | no baque |
+| 19 | a 54,90 | não há grade nem muro | rosto, 75 mm | Bastião, sentado com a chave no cinto, vira os olhos: ele ouviu | lampião de lado | pelo olhar |
+| 20 | a 59,74 | que segure uma canção | grande geral, 28 mm, sobe | a câmera sobe pelo muro e revela a vila que se acende | azul vira âmbar | no tambor |
+| 21 | a 61,48 | Esperançar | detalhe, 85 mm | a baqueta bate; gotas saltam da pele do tambor em círculo | âmbar | rima com o 1 |
+| 22 | a 63,36 | não é sentar pra esperar | médio, 40 mm | Dona Rosa, sentada na soleira, se levanta | porta acesa às costas | no gesto |
+| 23 | a 67,42 | levantar, dar a mão, caminhar | silhuetas de costas, 50 mm | uma fila de mãos dadas entra na praça | contraluz das lanternas | na frase |
+| 24 | a 70,94 | uma gotinha | do alto, 24 mm | na praça escura, uma lanterna de papel acesa, sozinha | um ponto âmbar | mesma câmera |
+| 25 | a 75,76 | força de mar | **a mesma câmera do 24** | todas as lanternas acesas; a roda de gente gira e se abre | âmbar em tudo | quando a voz acaba |
+| 26 | a 78,10 | (instrumentos) | médio, 50 mm | longe, no riacho, Mariana de capuz marrom para, escuta e sorri | azul, luar na água | pelo som |
+| 27 | a 80,50 | (instrumentos) | médio, 40 mm | na cela, os amigos sorriem, de olhos brilhando | lampião | no ritmo |
+| 28 | a 82,60 | (instrumentos) | detalhe, 60 mm | a bota de Bastião bate no chão, sem ele notar | lampião | fora da batida |
+| 29 | a 85,00 | (último acorde) | geral de frente, 35 mm | Davi, de guarda, olha para o portão **fechado**; o brilho da vila passa por baixo | azul, uma linha âmbar | no silêncio |
+| 30 | a 88,00 | (silêncio da gravação) | **a mesma poça do 1** | a última gota cai, agora com reflexo âmbar; do círculo surge o título | âmbar calmo | fim |
 
-- **Nenhum plano depende de criança.** Se o teste 5 passar, bons lugares são o 10 (uma menina se levanta), o 11 (avó e neto) e o 21 (menino nos ombros do pai).
-- **Faltou plano?** Saem primeiro o 15, o 21 e o 10, e o vizinho se alonga.
-- Os planos 2 e 14, 1 e 24, 9 e 1 são **rimas**: renderize os pares com a mesma câmera.
-- Média de 2,5 s por plano: é rápido. Se uma criança se perder no rascunho, tire planos.
+- **Está no livro**: quase tudo vem do Cap. 59, na ordem dele. O plano 26 é o Cap. 60 (o vento traz as vozes, e Mariana sorri no escuro), e o 29 é o Cap. 65 (Davi, no portão fechado, ouve o canto que sobe da vila).
+- **Mariana aparece uma vez só**, e **a marcha não aparece**: o povo só sobe a colina na segunda parte da canção.
+- **Nenhum plano depende de criança.** No 7, no 11 e no 27, Grilo fica ao lado do pai, entre os adultos. Se o teste 5 passar, bons lugares são o 22 (uma menina se levanta) e o 23.
+- **Faltou plano?** Saem primeiro o 16, o 14 e o 28, e o vizinho se alonga.
+- **Rimas**: 1, 10 e 30 usam a mesma câmera; 24 e 25 também. Renderize juntos.
+- Média de 2,9 s por plano. Os mais longos (6, 9, 12, 20 e 25) são os respiros.
 
-🛑 **Duas escolhas do humano**, já preenchidas com a sugestão:
-1. **O portão termina fechado**, como na Parte 5. Quem quiser vê-lo abrir vai ao livro. Alternativa: abri-lo, revelando a Parte 6.
-2. **Mariana de marrom**, com o pano verde no braço, como na estrada da Parte 5. Alternativa: de verde.
+**Escolhas do humano** (2026-12-29): o portão termina **fechado**; Mariana de **marrom**; música original, sem emenda, com a primeira parte inteira.
 
-### Esboço do clipe inteiro (164 s, cerca de 53 planos)
+### A segunda parte, se um dia houver outro vídeo
+De 89,5 s ao fim, também num trecho só (cerca de 24 planos). É a história da Parte 5 do livro.
 
 | Canção | Parte | O que se vê | Energia |
 | :--- | :--- | :--- | :--- |
-| 0 a 10,4 | estrofe 1 | gota, rio, Cauã | 1 |
-| 10,4 a 21,6 | estrofe 2 | Seu Juca e a gaita; o broto na fresta da pedra; sair pela janela | 2 |
-| 21,6 a 38,2 | refrão 1 | os presos se levantam um a um; a primeira janela acende | 3 |
-| 38,8 a 48,2 | estrofe 3 | feira e moinho: a mesma canção passa de gesto em gesto | 3 |
-| 48,2 a 59,7 | estrofe 4 | tudo se tranca; a luz escapa pelas frestas | 2 |
-| 59,7 a 75,8 | refrão 2 | a roda na praça, vista do alto: o círculo | 4 |
-| 75,8 a 85 | ponte | as luzes se apagam; volta à cela; o pé de Bastião | 1 |
-| 85 a 89,5 | **silêncio** | uma lanterna se ergue no escuro | 0 |
-| 89,5 a 109,3 | estrofes 5 e 6 | rio de lanternas; os muros; mães e guardas se reconhecem | 4 |
+| 89,5 a 109,3 | estrofes 5 e 6 | rio de lanternas na colina; Mariana de marrom, com o pano verde no braço; os muros; mães e guardas se reconhecem | 4 |
 | 109,3 a 126,5 | refrão 3 | panos verdes; as lanças ficam de pé; a Rainha à janela | 4 |
-| 127,8 a 137,5 | estrofe 7 | o sol nasce junto com a subida do tom, em planos longos | 5 |
-| 137,5 a 164,3 | refrão 4 | mar de gente; os rostos de volta; portão, luz, gota | 5 |
+| 127,8 a 137,5 | estrofe 7 | o sol nasce, em planos longos; o tom da música parece subir | 5 |
+| 137,5 a 164,3 | refrão 4 | mar de gente; os rostos de volta; o sol no portão | 5 |
 
 ### O que mudar no primeiro rascunho 3D
 O rascunho de 2026-12-29 (21,75 s, 4 planos, de 10,4 a 32,15 s da canção) mostrou que o método funciona. O humano achou "interessante".
@@ -352,21 +352,16 @@ A cena é função **só do número do quadro** (nada de relógio nem sorteio): 
 ffmpeg -i limpo.mp4 -vf "trim=start_frame=100:end_frame=281,setpts=PTS-STARTPTS" -an -r 24 -c:v libx264 -crf 14 -pix_fmt yuv420p p02_guia.mp4
 ```
 
-**Áudio do trailer de *Esperançar*** (60 s, 1 dB mais baixo para não estourar):
+**Áudio do vídeo de *Esperançar***: os primeiros 88 s da gravação, copiados sem recodificar:
 ```bash
-ffmpeg -i robin-hood/audio/cancoes/esperancar-master.mp3 -filter_complex "[0]asplit=4[a][b][c][d];
-[a]atrim=0:10.1,asetpts=PTS-STARTPTS,afade=t=out:st=9.8:d=0.3[A];
-[b]atrim=48.06:67.42,asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st=19.18:d=0.18,adelay=10300:all=1[B];
-[c]atrim=89.5:100.4,asetpts=PTS-STARTPTS,adelay=30990:all=1[C];
-[d]atrim=146.3:161.5,asetpts=PTS-STARTPTS,adelay=41890:all=1[D];
-[A][B][C][D]amix=inputs=4:normalize=0,volume=-1dB,apad=whole_dur=60,atrim=0:60[o]" -map "[o]" -b:a 256k trailer.mp3
+ffmpeg -i robin-hood/audio/cancoes/esperancar-master.mp3 -t 88 -c copy primeira-parte.mp3
 ```
 
 **Montar dois planos**, tirando a sobra de 12 quadros, com o áudio original. Para mais planos, repita o padrão:
 ```bash
-ffmpeg -i p01.mp4 -i p02.mp4 -i trailer.mp3 -filter_complex "
+ffmpeg -i p01.mp4 -i p02.mp4 -i primeira-parte.mp3 -filter_complex "
 [0:v]scale=1920:1080,fps=24,trim=start_frame=12:end_frame=85,setpts=PTS-STARTPTS[a];
-[1:v]scale=1920:1080,fps=24,trim=start_frame=12:end_frame=100,setpts=PTS-STARTPTS[b];
+[1:v]scale=1920:1080,fps=24,trim=start_frame=12:end_frame=101,setpts=PTS-STARTPTS[b];
 [a][b]concat=n=2:v=1:a=0,format=yuv420p[v]" -map "[v]" -map 2:a -shortest -c:v libx264 -crf 16 -c:a aac -b:a 256k corte.mp4
 ```
 
@@ -390,20 +385,20 @@ ffmpeg -i p01.mp4 -i p02.mp4 -i trailer.mp3 -filter_complex "
 - [ ] O motivo volta pelo menos três vezes, mudado?
 - [ ] Há um respiro de verdade? Nem todo corte cai na batida?
 - [ ] As miniaturas em fila mostram o caminho de cor?
-- [ ] As emendas do áudio foram ouvidas, no fone e no celular?
+- [ ] A música é a gravação original, num trecho só, do começo ao fim?
 - [ ] Menos de 3 clarões por segundo?
 - [ ] O título se lê no celular por 3 s?
 - [ ] Antes de publicar: termos do Flow e do Lyria e regras do YouTube para conteúdo infantil e de IA, **na data**. A política de uso de IA do Google muda em 2027-01-05 ([página](https://policies.google.com/terms/generative-ai/use-policy)).
 
 ## 11. O que ainda não sabemos
 - Se o Omni segue um guia de blocos, se 360p ampliado basta e se há recusa de criança desenhada: testes 2, 4 e 5.
-- Se a emenda do áudio soa bem.
 - Os limites que só vimos em sites de terceiros, como o número de referências no vídeo.
 - Os direitos de uso da canção gerada no Lyria e dos clipes do Flow, antes de qualquer uso comercial.
 
 **Depois de cada teste ou clipe, corrija esta receita**: troque a [hipótese] pelo resultado, com a data, e anote a lição na lista abaixo.
 
 ### Lições
+- **2026-12-29**: a versão 1 emendava quatro trechos da canção para caber em 60 s, e o humano reprovou: "Ficou horrível. Tem que usar a música original." O tempo do vídeo nasce da música, e não o contrário.
 - **2026-12-29**: um rascunho só com planos abertos mostra um lugar, mas não faz sentir ninguém. Todo rascunho precisa de rosto e de detalhe desde a primeira versão.
 - **2026-12-29**: recorte 2D das ilustrações em camadas foi recusado pelo humano ("animação de colagem, completamente estática").
 - **2026-12-25**: nos três clipes feitos pela API para *Viagem*, funcionou bem um personagem só, em fundo liso, com a mesma imagem no começo e no fim.
