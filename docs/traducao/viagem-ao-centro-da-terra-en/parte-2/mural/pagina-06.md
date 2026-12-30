@@ -11,3 +11,9 @@
 - ouvido 6: ajustada. *He gave it a great deal of thought.*
 - ouvido 7: aceita. *I could hear the water running past*.
 - Lapidação: saiu *All of a sudden*; *In the end* no lugar do segundo *At last*; na descrição, *his uncle flaps his hand in the air* (*shakes his hand* parecia cumprimento).
+
+## @revisor-final
+
+Comparada frase a frase; sem mudança. Placar quatro a quatro, luz de Hans para baixo, três canecas; Hans com uma palavra por vez.
+
+FECHADA

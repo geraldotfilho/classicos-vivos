@@ -10,3 +10,10 @@
 - Ouvido 4 (*told people himself*): ajustada, para acabar no nome: “And his favourite writer, he said so himself, was Jules Verne.”
 - Ouvido 5 (a bolha de Alberto): aceita.
 - Lapidação: a pilha em duas frases iguais; o menino da fazenda sem *who* pendurado; “Don't worry”.
+
+## @revisor-final
+
+- “One of the books on the floor” tinha perdido a queda da pilha (“num dos que caíram”), e com ela a piada de *wider than he was*. Agora “One of the fallen books”.
+- O resto confere: rebanho no lugar da horta, carta citada exata, 1901, cinco anos depois.
+
+FECHADA

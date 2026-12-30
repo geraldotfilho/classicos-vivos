@@ -78,7 +78,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             titulo: 'North Pole',
             alt: 'An icebreaker leading another ship through the frozen sea, in the far north',
             credito: 'Photo: US Coast Guard / Wikimedia Commons (public domain)',
-            texto: 'It’s the most northerly point on planet Earth, in the middle of the Arctic Ocean. It’s so cold there that most of the sea is covered in a thick layer of ice.',
+            texto: 'It’s the most northerly point on planet Earth, in the middle of the Arctic Ocean. It’s so cold there that much of the sea is covered in thick layers of ice.',
             exemplo: 'At the bottom of the world, in Antarctica, there’s solid land under the ice. At the North Pole there isn’t. Under the ice, there’s only deep, deep ocean!'
         },
         'lupa': {
@@ -247,7 +247,7 @@ window.ENCICLOPEDIA_TRADUCOES.en = {
             alt: 'The geyser Strokkur, in Iceland, shooting a tall jet of hot water into the sky',
             credito: 'Photo: Wikimedia Commons (CC BY-SA 2.0)',
             texto: 'It’s a natural spring, with water that’s heated underground by very hot rocks. Down there, it gets so hot that the pressure builds and builds. Then a great tall jet of water and steam bursts out of the ground!',
-            exemplo: 'In Iceland there’s a geyser called Strokkur. Its jet can shoot up twenty metres or more. A few minutes later, it does it all over again!'
+            exemplo: 'In Iceland there’s a geyser called Strokkur. Its jet can shoot up twenty metres. A few minutes later, it does it all over again!'
         },
         'raio': {
             titulo: 'Lightning',

@@ -7,3 +7,9 @@
 - ouvido 2: ajustada. *coming on as we got near and going out again once we'd passed*.
 - ouvido 3: aceita. Três batidas curtas no fim.
 - Lapidação: *landed on the end of my nose* (havia *right* demais no começo); *who'd just been waiting*.
+
+## @revisor-final
+
+Comparada frase a frase; sem mudança. Âncoras, legendas e descrição conferidas com as quatro imagens.
+
+FECHADA

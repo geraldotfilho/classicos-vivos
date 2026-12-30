@@ -10,3 +10,10 @@
 - Eco com a página 5: *Where it touches, that's the way in* (glossário §13).
 - Ciência: sem notas; a frase do eco segue o glossário, não a nota 2 da página 5.
 - Lapidação: *the day I hid the sheet* (a folha é sempre *the sheet*).
+
+## @revisor-final
+
+- Comparada frase a frase com o português: nada falta, nada sobra. Palavras-chave, sílabas, aspas e `textos` conferidos.
+- Sem mudança. Eco com a página 5 (*that's the way in*) e o par das sombras conferidos.
+
+FECHADA

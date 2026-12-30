@@ -12,3 +12,9 @@
 - Ouvido 6 (*another one in the family*): aceita.
 - Ouvido 7 (*stayed on*): ajustada, sem *Only,* (muleta): “Then he stayed on, and wrote plays instead.”
 - Glossário §5: “The boy's a wonder!” no lugar de *Wonder of wonders*.
+
+## @revisor-final
+
+- Comparada frase a frase; a troca rápida da lenda tem dono claro em cada fala. Promessa em discurso indireto e “the boy's a wonder!” conforme o glossário. Sem trocas.
+
+FECHADA

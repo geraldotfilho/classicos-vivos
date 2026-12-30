@@ -7,3 +7,10 @@
 - Ouvido 1: aceita.
 - Ouvido 2: aceita; sai o *I insisted*.
 - Lapidação: um *right* a menos no fundo do mar.
+
+## @revisor-final
+
+- Comparada frase a frase com o português: nada falta, nada sobra. Palavras-chave, sílabas, aspas e `textos` conferidos.
+- Sem mudança. Três pistas de cada lado, *a draw*, *Three all!*; âncoras no lugar.
+
+FECHADA

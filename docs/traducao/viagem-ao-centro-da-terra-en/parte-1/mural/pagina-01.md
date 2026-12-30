@@ -12,3 +12,10 @@
 - Ouvido 6: aceita.
 - Ouvido 7: ajustada, *somewhere very far away*.
 - Lapidação: *nothing happened either*; *Bliss!* (havia *how lovely* antes); *I did the whole journey in my pyjamas*.
+
+## @revisor-final
+
+- Comparada frase a frase com o português: nada falta, nada sobra. Palavras-chave, sílabas, aspas e `textos` conferidos.
+- Sem mudança. Ecos do §6 conferidos (luz do corredor, pão, pedras em fila, semana sem surpresa).
+
+FECHADA

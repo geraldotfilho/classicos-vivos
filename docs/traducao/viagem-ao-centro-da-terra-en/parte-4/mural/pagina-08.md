@@ -13,3 +13,10 @@
 - Ouvido 7 (*The end.*): aceita.
 - Ouvido 8 (*The rest, you made up*): ajustada, com *each*: foram três cachorros.
 - Lapidação: “Our Hans read all that”, para não confundir com o Hans do livro.
+
+## @revisor-final
+
+- A pergunta a Hans volta como na Parte 3 (pág. 12, “when will we see you again?”): “I'd asked him when we'd see him again”.
+- O resto confere: quem pergunta é Axel, três pedaços de bolo, três cachorros, a conta e o nome a mais.
+
+FECHADA

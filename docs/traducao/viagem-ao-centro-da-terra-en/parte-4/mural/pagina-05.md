@@ -11,3 +11,9 @@
 - Ouvido 6 (legenda): aceita.
 - Ouvido 7 (*Who is it?*): ajustada, “Who said that?” … “You did, Uncle.”; é a pergunta natural, e o tio cai do mesmo jeito.
 - Lapidação: “they forgot to write down who had found them”.
+
+## @revisor-final
+
+- Comparada frase a frase; setenta e dois anos, uns doze anos, dois polegares. Citação de Verne como no §6 (“my boy” é do original). Descrição conferida com as imagens. Sem trocas.
+
+FECHADA
