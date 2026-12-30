@@ -1,4 +1,4 @@
-// Tradução capítulo a capítulo, por uma equipe de especialistas (docs/EQUIPE-TRADUCAO-INGLES.md).
+// Tradução capítulo a capítulo, por uma equipe de especialistas (docs/EQUIPE-TRADUCAO.md).
 //
 //   node tools/traducao-capitulos.mjs preparar <livro> <parte> <idioma>
 //       Cria docs/traducao/<livro>-<idioma>/parte-N/pt/pagina-NN.json: tudo o que a equipe traduz numa página
@@ -35,6 +35,20 @@ function carregarLivro() {
     const contexto = { window: {} };
     vm.runInNewContext(bloco, contexto);
     return { livro: contexto.window.LIVRO, fonte: bloco };
+}
+
+/* Tipografia do idioma, aplicada ao montar e ao conferir: a equipe escreve com espaços e apóstrofos comuns.
+   Francês: espaço que não quebra antes de ! ? : ; » e depois de «, e apóstrofo curvo. */
+function tipografia(texto) {
+    if (typeof texto !== 'string') return texto;
+    if (idioma === 'fr') return texto.replace(/(\p{L})'(?=\p{L}|«)/gu, '$1’').replace(/«[ \u202F]?/g, '«\u00A0').replace(/[ \u202F](?=[!?:;»])/g, '\u00A0');
+    return texto;
+}
+
+/* Páginas em que a cena anda pelo número da frase (e não só pelo parágrafo e pela palavra): exigem o mesmo número de frases */
+function andaPelaFrase(cena) {
+    const ancoras = [...(Array.isArray(cena.narracaoEtapas) ? cena.narracaoEtapas : []), ...((cena.narracaoAcoes || []).map(a => a.em))];
+    return cena.narracaoEtapas !== undefined || ancoras.some(a => typeof a === 'string' || (a && a.frase));
 }
 
 /* Frases numeradas como o motor numera (ids p<i>-s<k>), parágrafo a parágrafo */
@@ -118,7 +132,7 @@ function conferirPagina(i, livro, tr, avisar, errar) {
     if (sincronizada) {
         ptPar.forEach((par, k) => {
             const t = trPar[k] || [];
-            if (t.length !== par.length) errar(`página ${i}, parágrafo ${k + 1}: ${t.length} frases, o original tem ${par.length} (a narração desta página usa os números das frases)`);
+            if (t.length !== par.length && andaPelaFrase(cena)) errar(`página ${i}, parágrafo ${k + 1}: ${t.length} frases, o original tem ${par.length} (a narração desta página usa os números das frases)`);
         });
         const dic = tr._textos || {};
         const ancoras = [...(Array.isArray(cena.narracaoEtapas) ? cena.narracaoEtapas : []), ...((cena.narracaoAcoes || []).map(a => a.em))];
@@ -130,6 +144,10 @@ function conferirPagina(i, livro, tr, avisar, errar) {
             if (a.frase) { const id = `p${i}-${String(a.frase).replace(/^p\d+-/, '')}`; onde = todas.filter(f => f.id === id); }
             else if (a.paragrafo) onde = trPar[a.paragrafo - 1] || [];
             const achou = onde.some(f => Texto.textoDaFrase(f.frase).toLocaleUpperCase(idioma).includes(palavra.toLocaleUpperCase(idioma)));
+            // Trecho que a criança toca: o motor o procura inteiro, dentro de uma frase só e fora das palavras-chave
+            const inteiro = (x) => new RegExp(`(?<![\\p{L}\\d])${palavra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\d])`, 'iu').test(x);
+            const tocavel = (cena.narracaoAcoes || []).some(x => x.em === a && x.tocavel);
+            if (achou && tocavel && !onde.some(f => f.frase.partes.some(x => x.tipo !== 'palavra' && inteiro(x.texto)))) errar(`página ${i}: o trecho tocável "${palavra}" precisa estar inteiro numa frase só, sem palavra-chave no meio`);
             if (!achou) errar(`página ${i}: a âncora "${a.palavra}" vira "${palavra}" no dicionário, mas não aparece ${a.frase ? 'na frase ' + a.frase : a.paragrafo ? 'no parágrafo ' + a.paragrafo : 'no texto'} traduzido`);
         }
     }
@@ -139,7 +157,12 @@ function lerTraducoes() {
     const dir = `${base}/${idioma}`;
     if (!existsSync(dir)) return [];
     return readdirSync(dir).filter(f => /^pagina-\d+\.json$/.test(f)).sort()
-        .map(f => ({ i: Number(f.match(/\d+/)[0]), p: JSON.parse(readFileSync(`${dir}/${f}`, 'utf8')) }));
+        .map(f => {
+            const p = JSON.parse(readFileSync(`${dir}/${f}`, 'utf8'));
+            for (const c of ['capitulo', 'titulo', 'texto']) if (p[c]) p[c] = tipografia(p[c]);
+            for (const k of Object.keys(p.textos || {})) p.textos[k] = tipografia(p.textos[k]);
+            return { i: Number(f.match(/\d+/)[0]), p };
+        });
 }
 
 function conferir(apenas) {
@@ -154,6 +177,15 @@ function conferir(apenas) {
         if (p.hash !== original.hash) avisar(`página ${i}: hash ${p.hash} ≠ ${original.hash} (o português mudou?)`);
         const faltam = original.textos.map(t => t.texto).filter(t => !(t in (p.textos || {})));
         if (faltam.length) errar(`página ${i}: faltam ${faltam.length} textos soltos: ${faltam.slice(0, 3).map(x => JSON.stringify(x)).join(', ')}`);
+        // A barra da cena corta a legenda no dois-pontos (legendaCurta, no motor): em legenda de uma parte sem lente, evite-os
+        if (livro.cenaTraduzivel) original.textos.filter(t => t.onde.some(o => /selo d[ae]/.test(o)) && !t.texto.includes(':')).forEach(t => {
+            if (/:./.test((p.textos || {})[t.texto] || '')) errar(`página ${i}: a legenda "${p.textos[t.texto]}" tem dois-pontos, e a barra da cena só mostraria o que vem depois`);
+        });
+        // Botões e letras dentro do desenho têm lugar contado
+        if (livro.cenaTraduzivel) original.textos.filter(t => t.onde.some(o => /palavra dentro da cena/.test(o))).forEach(t => {
+            const novo = (p.textos || {})[t.texto] || '';
+            if (novo.length > Math.max(t.texto.length * 1.35, t.texto.length + 5)) avisar(`página ${i}: "${novo}" é bem mais comprido que "${t.texto}" (${novo.length} letras contra ${t.texto.length}); veja se cabe`);
+        });
         conferirPagina(i, livro, { texto: p.texto, cartoes: p.cartoes, _textos: p.textos }, avisar, errar);
     }
     console.log(`${erros} erro(s), ${avisos} aviso(s)`);
@@ -166,21 +198,27 @@ function montar() {
     const { livro } = carregarLivro();
     const trs = lerTraducoes();
     if (trs.length !== livro.paginas.length) { console.log(`❌ ${trs.length} páginas traduzidas, o original tem ${livro.paginas.length}`); process.exit(1); }
-    const textos = { ...(geral.textos || {}) };
+    if (geral.fim) for (const k of Object.keys(geral.fim)) geral.fim[k] = tipografia(geral.fim[k]);
+    const textos = Object.fromEntries(Object.entries(geral.textos || {}).map(([k, v]) => [k, tipografia(v)]));
     const paginas = trs.map(({ i, p }) => {
-        Object.assign(textos, p.textos || {});
+        for (const [k, v] of Object.entries(p.textos || {})) {
+            // Um dicionário só por Parte: a mesma chave não pode ter duas traduções
+            if (k in textos && textos[k] !== v) { console.log(`  ❌ página ${i}: "${k}" já é "${textos[k]}" nesta Parte, e aqui virou "${v}"`); process.exitCode = 1; }
+            textos[k] = v;
+        }
         const o = { hash: p.hash };
         if (p.capitulo) o.capitulo = p.capitulo;
         o.titulo = p.titulo;
         o.texto = p.texto;
         if (p.cartoes) o.cartoes = p.cartoes;
+        if (p.trocas) o.trocas = p.trocas;
         return { i, o };
     });
     for (const t of geralPt.textos) if (!(t.texto in textos)) console.log(`  ⚠️  geral: falta "${t.texto.slice(0, 60)}"`);
     const linhas = [];
     linhas.push(`/* ${geral.obra || livro.obra} — Parte ${parte} — ${geral.rotuloIdioma || idioma}`);
     linhas.push(`   Gerado por tools/traducao-capitulos.mjs a partir de ${base}/${idioma}/ (não edite aqui: edite as páginas e monte de novo).`);
-    linhas.push(`   Equipe e fluxo: docs/EQUIPE-TRADUCAO-INGLES.md. Confira com: npm run conferir:traducoes */`);
+    linhas.push(`   Equipe e fluxo: docs/EQUIPE-TRADUCAO.md. Confira com: npm run conferir:traducoes */`);
     linhas.push(`(window.TRADUCOES = window.TRADUCOES || {})[${JSON.stringify(idioma)}] = {`);
     linhas.push(`    obra: ${JSON.stringify(geral.obra)},`);
     if (geral.fim) linhas.push(`    fim: ${JSON.stringify(geral.fim, null, 4).replace(/\n/g, '\n    ')},`);

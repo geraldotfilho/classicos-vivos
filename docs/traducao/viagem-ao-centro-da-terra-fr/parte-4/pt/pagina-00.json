@@ -1,0 +1,50 @@
+{
+  "indice": 0,
+  "hash": "af1d520dfa",
+  "capa": true,
+  "titulo": "Posfácio: Quem inventou a gente?",
+  "texto": "Você voltou! Que bom. Pode entrar, a porta está só encostada.\n\nIsto aqui é um posfácio. A palavra é feia, mas a coisa é boa. Sabe quando a visita já se despediu, já pôs o chapéu, e todo mundo continua conversando na porta? É isso, só que num livro. Se você ainda não leu a história toda, volte para a Parte 1. Eu espero. Aprendi a esperar no escuro.\n\nDa última vez, contei que meu tio, Hans, Grauben e eu somos inventados. Contei depressa, para não doer, e fui dormir. Foi quando a pulga voltou para trás da minha orelha. Se uma coisa é inventada, alguém inventou. Então quem foi que inventou a gente?\n\nPegue a lanterna. Desta vez não vai ter abismo, nem tempestade, nem {{VULCÃO|VUL • CÃO|🌋}}. Quer dizer, vulcão vai ter um pouquinho.",
+  "frases": [
+    [
+      "s1: Você voltou!",
+      "s2: Que bom.",
+      "s3: Pode entrar, a porta está só encostada."
+    ],
+    [
+      "s4: Isto aqui é um posfácio.",
+      "s5: A palavra é feia, mas a coisa é boa.",
+      "s6: Sabe quando a visita já se despediu, já pôs o chapéu, e todo mundo continua conversando na porta?",
+      "s7: É isso, só que num livro.",
+      "s8: Se você ainda não leu a história toda, volte para a Parte 1.",
+      "s9: Eu espero.",
+      "s10: Aprendi a esperar no escuro."
+    ],
+    [
+      "s11: Da última vez, contei que meu tio, Hans, Grauben e eu somos inventados.",
+      "s12: Contei depressa, para não doer, e fui dormir.",
+      "s13: Foi quando a pulga voltou para trás da minha orelha.",
+      "s14: Se uma coisa é inventada, alguém inventou.",
+      "s15: Então quem foi que inventou a gente?"
+    ],
+    [
+      "s16: Pegue a lanterna.",
+      "s17: Desta vez não vai ter abismo, nem tempestade, nem VULCÃO.",
+      "s18: Quer dizer, vulcão vai ter um pouquinho."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "A mesma floresta de cogumelos gigantes, metade desenhada a tinta num livro de 1867, metade de massinha colorida, com Axel, o tio dele e Hans pequenininhos lá embaixo",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Quem inventou a gente?",
+      "onde": [
+        "página 0: selo da Lente da Realidade",
+        "selo da cena (calculado pelo estado)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "indice": 7,
+  "hash": "b8ff4c07dc",
+  "capitulo": "🎞️ A cortina do tempo",
+  "titulo": "Duas mãos, a mesma história",
+  "texto": "De um lado, o desenho de 1867. Do outro, a nossa viagem. Puxe a cortina devagar, para lá e para cá. O que ficou igual? O que mudou de lugar? Procure os cogumelos primeiro, que eles são meus amigos.\n\nEm casa, escolha com um adulto um pedaço da história. Pode ser a jangada, o gêiser, a cara do meu tio. Cada um desenha o seu, sem espiar o do outro. Depois ponham os dois lado a lado. Qual está certo?",
+  "frases": [
+    [
+      "s1: De um lado, o desenho de 1867.",
+      "s2: Do outro, a nossa viagem.",
+      "s3: Puxe a cortina devagar, para lá e para cá.",
+      "s4: O que ficou igual?",
+      "s5: O que mudou de lugar?",
+      "s6: Procure os cogumelos primeiro, que eles são meus amigos."
+    ],
+    [
+      "s7: Em casa, escolha com um adulto um pedaço da história.",
+      "s8: Pode ser a jangada, o gêiser, a cara do meu tio.",
+      "s9: Cada um desenha o seu, sem espiar o do outro.",
+      "s10: Depois ponham os dois lado a lado.",
+      "s11: Qual está certo?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "A mesma cena da viagem, desenhada a tinta em 1867 e feita de massinha hoje; uma cortina, que se puxa com o dedo, mostra mais de uma ou mais da outra",
+      "onde": [
+        "página 7: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Os cogumelos",
+      "onde": [
+        "página 7: selo da Lente da Realidade",
+        "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "A ilha que soprava",
+      "onde": [
+        "página 7 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "A tempestade",
+      "onde": [
+        "página 7 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "A pedra na cratera",
+      "onde": [
+        "página 7 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "hoje",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Cogumelos",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Brigões",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Gêiser",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Tempestade",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Pedra",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Puxar a cortina: de um lado, 1867; do outro, hoje",
+      "onde": [
+        "página 7: rótulo para leitor de tela"
+      ]
+    }
+  ]
+}

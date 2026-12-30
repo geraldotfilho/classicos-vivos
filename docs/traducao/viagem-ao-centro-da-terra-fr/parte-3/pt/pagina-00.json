@@ -1,0 +1,44 @@
+{
+  "indice": 0,
+  "hash": "f966bae15e",
+  "capa": true,
+  "titulo": "Parte 3: O que havia lá embaixo",
+  "texto": "Eu me chamo Axel, e você me pegou parado numa praia. Só que esta praia fica debaixo da terra, mais fundo do que qualquer poço, e eu ainda estou esfregando os olhos.\n\nSe você esqueceu o começo, ou está chegando agora, eu conto depressa. Meu tio é {{GEÓLOGO|GE • Ó • LO • GO|🪨}}, que é quem estuda as pedras e a Terra. Num bilhete velho, em {{CÓDIGO|CÓ • DI • GO|🔐}}, um viajante chamado Saknussemm dizia que tinha ido até o centro da Terra. Meu tio não sabe esperar e quis ir também. Descemos por dentro de um {{VULCÃO|VUL • CÃO|🌋}} adormecido: ele, eu e Hans, o nosso guia, que só fala uma palavra por vez. No caminho, a gente discute. Eu digo que o meio da Terra é quente. Meu tio diz que é frio. E ele está ganhando, cinco a quatro.\n\nNo bolso, trago três presentes de Grauben, a minha melhor amiga: um {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}}, uma {{BÚSSOLA|BÚS • SO • LA|🧭}} igualzinha à dela e um caderno com uma página dobrada, que só posso abrir quando chegar ao centro. Agora tire os sapatos, que a areia é fininha. E segure firme no que estiver mais perto. Esta parte balança.",
+  "frases": [
+    [
+      "s1: Eu me chamo Axel, e você me pegou parado numa praia.",
+      "s2: Só que esta praia fica debaixo da terra, mais fundo do que qualquer poço, e eu ainda estou esfregando os olhos."
+    ],
+    [
+      "s3: Se você esqueceu o começo, ou está chegando agora, eu conto depressa.",
+      "s4: Meu tio é GEÓLOGO, que é quem estuda as pedras e a Terra.",
+      "s5: Num bilhete velho, em CÓDIGO, um viajante chamado Saknussemm dizia que tinha ido até o centro da Terra.",
+      "s6: Meu tio não sabe esperar e quis ir também.",
+      "s7: Descemos por dentro de um VULCÃO adormecido: ele, eu e Hans, o nosso guia, que só fala uma palavra por vez.",
+      "s8: No caminho, a gente discute.",
+      "s9: Eu digo que o meio da Terra é quente.",
+      "s10: Meu tio diz que é frio.",
+      "s11: E ele está ganhando, cinco a quatro."
+    ],
+    [
+      "s12: No bolso, trago três presentes de Grauben, a minha melhor amiga: um TERMÔMETRO, uma BÚSSOLA igualzinha à dela e um caderno com uma página dobrada, que só posso abrir quando chegar ao centro.",
+      "s13: Agora tire os sapatos, que a areia é fininha.",
+      "s14: E segure firme no que estiver mais perto.",
+      "s15: Esta parte balança."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Num mar imenso debaixo da terra, Axel, o tio dele e Hans navegam numa jangada com vela de cobertor; atrás, uma floresta de cogumelos gigantes; em cima, nuvens brancas sob um teto de pedra",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Esta parte balança",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}

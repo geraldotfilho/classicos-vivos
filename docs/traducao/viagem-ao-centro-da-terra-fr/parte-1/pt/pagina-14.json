@@ -1,0 +1,37 @@
+{
+  "indice": 14,
+  "hash": "b1bf322fa5",
+  "capitulo": "🔬 Laboratório 3 • O relógio de sombra",
+  "titulo": "Uma pedrinha e uma lanterna",
+  "texto": "Faz de conta que esta pedrinha é a montanha e que a lanterna é o sol. A {{SOMBRA|SOM • BRA|⛰️}} dela não para quieta. Saknussemm deixou um recado e não disse a hora. Qual sombra ele escolheu? Leve o sol para mim, que Hans marca o chão.\n\nDá para brincar em casa também. Num quarto escurinho, ponha um lápis em pé na mesa e faça de conta que ele é a montanha. Peça a um adulto para acender a lanterna bem baixo, a um passo da mesa, e depois subir com ela devagar, sem chegar mais perto. Fique de olho na sombra do lápis: ela cresce ou encolhe? Onde estava o seu sol quando a sombra ficou mais curta?",
+  "frases": [
+    [
+      "s1: Faz de conta que esta pedrinha é a montanha e que a lanterna é o sol.",
+      "s2: A SOMBRA dela não para quieta.",
+      "s3: Saknussemm deixou um recado e não disse a hora.",
+      "s4: Qual sombra ele escolheu?",
+      "s5: Leve o sol para mim, que Hans marca o chão."
+    ],
+    [
+      "s6: Dá para brincar em casa também.",
+      "s7: Num quarto escurinho, ponha um lápis em pé na mesa e faça de conta que ele é a montanha.",
+      "s8: Peça a um adulto para acender a lanterna bem baixo, a um passo da mesa, e depois subir com ela devagar, sem chegar mais perto.",
+      "s9: Fique de olho na sombra do lápis: ela cresce ou encolhe?",
+      "s10: Onde estava o seu sol quando a sombra ficou mais curta?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "De noite, dentro do abrigo de pedras, uma lanterna acesa ao lado de uma pedra fina e pontuda; atrás dela, a sombra da pedra aparece no pano de remendos, como uma montanha",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "O relógio de sombra",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}

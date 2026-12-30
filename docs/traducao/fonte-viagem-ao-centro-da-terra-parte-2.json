@@ -515,13 +515,224 @@
     {
       "texto": "O outro olho",
       "onde": [
-        "selo da cena (calculado pelo estado)"
+        "selo da cena (calculado pelo estado)",
+        "página 11: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
       ]
     },
     {
       "texto": "✨ Capítulo 14 • O túnel que brilha",
       "onde": [
         "selo da cena"
+      ]
+    },
+    {
+      "texto": "O sol",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O túnel",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A pasta",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A caneca",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os momentos desta página",
+      "onde": [
+        "página 1: rótulo para leitor de tela",
+        "página 3: rótulo para leitor de tela",
+        "página 5: rótulo para leitor de tela",
+        "página 6: rótulo para leitor de tela",
+        "página 7: rótulo para leitor de tela",
+        "página 8: rótulo para leitor de tela",
+        "página 10: rótulo para leitor de tela",
+        "página 11: rótulo para leitor de tela"
+      ]
+    },
+    {
+      "texto": "Entrar no laboratório",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os dois túneis",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A concha",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A mão preta",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os achados",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A parede",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O cantil",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O gole",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "As mãos",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A luz",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 10: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O ouvido",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A água",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A espera",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O sábado",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O teto",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Na frente",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O chão",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Abrir",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "quando",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "chegar",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "ao centro.",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A dobra",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Parar",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A voz",
+      "onde": [
+        "página 10: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os braços",
+      "onde": [
+        "página 10: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O pão",
+      "onde": [
+        "página 11: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O beliscão",
+      "onde": [
+        "página 11: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A saída",
+      "onde": [
+        "página 11: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
       ]
     },
     {

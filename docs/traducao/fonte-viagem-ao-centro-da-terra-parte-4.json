@@ -317,7 +317,8 @@
     {
       "texto": "E você?",
       "onde": [
-        "selo da cena (calculado pelo estado)"
+        "selo da cena (calculado pelo estado)",
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
       ]
     },
     {
@@ -384,6 +385,678 @@
       "texto": "Você sabe nadar?",
       "onde": [
         "selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "Professor Lidenbrock",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Hans",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Na cama",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O riso",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "As figuras",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Folhear",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A primeira folha",
+      "onde": [
+        "página 1: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os momentos desta página",
+      "onde": [
+        "página 1: rótulo para leitor de tela",
+        "página 2: rótulo para leitor de tela",
+        "página 3: rótulo para leitor de tela",
+        "página 4: rótulo para leitor de tela",
+        "página 5: rótulo para leitor de tela",
+        "página 6: rótulo para leitor de tela",
+        "página 7: rótulo para leitor de tela",
+        "página 8: rótulo para leitor de tela",
+        "página 9: rótulo para leitor de tela"
+      ]
+    },
+    {
+      "texto": "Hoje",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "celular",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "internet",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "gente na Lua",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "televisão",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "avião",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "luz elétrica",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "trem",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "vela",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O navio que levou o fio",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O fio, em 1865",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Ele nasceu aqui!",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "NANTES",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "rio Loire",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "para o mar",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Descer um degrau",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "A escada",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Lá de baixo",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O telégrafo",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A ilha",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "VERDADE",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "LENDA",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Nasceu numa ilha",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Estudou em Paris",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Acordava às cinco",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A fuga no navio",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Júlio, aos 25 anos",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "MÁGICA",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "CIÊNCIA",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "com as contas feitas!",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O cais",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A fuga",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "As colunas",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A ideia",
+      "onde": [
+        "página 3: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Júlio Verne",
+      "onde": [
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "papeizinhos",
+      "onde": [
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O retrato",
+      "onde": [
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os papeizinhos",
+      "onde": [
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os riscos",
+      "onde": [
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "QUENTE",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "FRIO",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Inge Lehmann",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "72 anos depois do livro",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O mar de antigamente, pintado com os achados dela",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Mary Anning",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "chifre?",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "polegar!",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O placar",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O polegar",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "No nariz",
+      "onde": [
+        "página 5: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A coleção, em 1867",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Santos-Dumont, 1901",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Homem voa?",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "e se...?",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Lua",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "fundo do mar",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "balão",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "homem voa!",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "PUF!",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Pombo voa?",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Criança inventa?",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Grauben",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "eu",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "meu tio",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "você",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A coleção",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O jogo",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Homem voa!",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "As bolhas",
+      "onde": [
+        "página 6: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "hoje",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Cogumelos",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Brigões",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Gêiser",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Tempestade",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Pedra",
+      "onde": [
+        "página 7: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Puxar a cortina: de um lado, 1867; do outro, hoje",
+      "onde": [
+        "página 7: rótulo para leitor de tela"
+      ]
+    },
+    {
+      "texto": "Mais bonito!",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Quem inventou",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "a gente?",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "+ Riou",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "+ quem contou de novo",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "o meu",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "o do meu tio",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "o de Hans",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "e o seu?",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "+ você",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A mancha",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os dois livros",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A conta",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Os cachorros",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O segredo",
+      "onde": [
+        "página 8: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Abrir",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "quando eu ler",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "o livro grande",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O livro grande",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "O vulto",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "A sua dobra",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Boa noite",
+      "onde": [
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    },
+    {
+      "texto": "Chão",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "Degrau",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "ano de",
+      "onde": [
+        "palavra que a cena escreve sozinha"
+      ]
+    },
+    {
+      "texto": "Chegamos!",
+      "onde": [
+        "palavra que a cena escreve sozinha"
       ]
     },
     {

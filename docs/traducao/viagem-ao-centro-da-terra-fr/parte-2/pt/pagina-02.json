@@ -1,0 +1,50 @@
+{
+  "indice": 2,
+  "hash": "a198df7632",
+  "capitulo": "🔬 Laboratório 4 • Está quente, está frio",
+  "titulo": "Será que quebrou?",
+  "texto": "Segura o {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}} para mim? Com cuidado, que ele é de vidro. Se estiver quebrado, vai dizer sempre a mesma coisa. Encoste em tudo o que você achar neste túnel e espere o risquinho parar. Qual é a coisa mais quente daqui?\n\nEm casa, peça a um adulto três vasilhas com água: uma fria, uma morninha e uma misturada. Ponha uma mão na fria e a outra na morna, e conte até vinte. Depois, as duas na do meio. As suas mãos estão dizendo a mesma coisa?",
+  "frases": [
+    [
+      "s1: Segura o TERMÔMETRO para mim?",
+      "s2: Com cuidado, que ele é de vidro.",
+      "s3: Se estiver quebrado, vai dizer sempre a mesma coisa.",
+      "s4: Encoste em tudo o que você achar neste túnel e espere o risquinho parar.",
+      "s5: Qual é a coisa mais quente daqui?"
+    ],
+    [
+      "s6: Em casa, peça a um adulto três vasilhas com água: uma fria, uma morninha e uma misturada.",
+      "s7: Ponha uma mão na fria e a outra na morna, e conte até vinte.",
+      "s8: Depois, as duas na do meio.",
+      "s9: As suas mãos estão dizendo a mesma coisa?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Numa pedra lisa, dentro do túnel, uma caneca de chá que solta fumaça, um cantil, uma pedra e um termômetro antigo",
+      "onde": [
+        "página 2: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Está quente, está frio",
+      "onde": [
+        "página 2: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Será que quebrou?",
+      "onde": [
+        "página 2 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "Entrar no laboratório",
+      "onde": [
+        "página 2: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 4: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)",
+        "página 9: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)"
+      ]
+    }
+  ]
+}

@@ -85,6 +85,19 @@ function textosDoLivro(livro, fonte) {
         for (const q of m[1].matchAll(/(['"])((?:(?!\1).)+)\1/g)) if (comEmoji(q[2])) add(q[2], 'botão da barra de ação');
     }
     for (const m of fonte.matchAll(/class="rh6-btn-acao"[^>]*>([^<]+)<\/button>/g)) if (comEmoji(m[1].trim())) add(m[1].trim(), 'botão da barra de ação');
+    // Palavras dentro da cena (`cenaTraduzivel: true`): botões, letras dos desenhos e legendas de cena.extra e cena.extraAbaixo,
+    // e o que o controlador escreve sozinho com VG.tr('...'). Letras soltas e números ficam de fora (o motor também os ignora).
+    if (livro.cenaTraduzivel) {
+        const desfazer = (x) => x.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+        livro.paginas.forEach((pagina, i) => {
+            const cena = pagina.cena || {};
+            const html = `${cena.extra || ''}${cena.extraAbaixo || ''}`;
+            const palavras = (x) => /\p{L}{2}/u.test(x);
+            for (const m of html.matchAll(/>([^<>]+)</g)) if (palavras(m[1])) add(desfazer(m[1]).trim(), `página ${i}: palavra dentro da cena (botão, desenho ou legenda: curta, cabe no mesmo lugar)`);
+            for (const m of html.matchAll(/(?:aria-label|title|alt)="([^"]+)"/g)) if (palavras(m[1])) add(desfazer(m[1]).trim(), `página ${i}: rótulo para leitor de tela`);
+        });
+        for (const m of fonte.matchAll(/VG\.tr\('([^']+)'\)/g)) add(m[1], 'palavra que a cena escreve sozinha');
+    }
     add(livro.fim?.mensagem, 'mensagem do fim da parte');
     add(livro.fim?.proximaRotulo, 'botão para a próxima parte');
     return [...textos].map(([texto, onde]) => ({ texto, onde: [...onde] }));

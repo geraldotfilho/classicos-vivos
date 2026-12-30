@@ -1,0 +1,56 @@
+{
+  "indice": 0,
+  "hash": "751c5eb5e0",
+  "capa": true,
+  "titulo": "Parte 2: Por dentro da pedra",
+  "texto": "Se você está chegando agora, eu conto depressa. Eu me chamo Axel. De dentro de um livro velho caiu um bilhete em {{CÓDIGO|CÓ • DI • GO|🔐}}, e nele um viajante de muito tempo atrás dizia que tinha ido até o centro da Terra. Meu tio, que é {{GEÓLOGO|GE • Ó • LO • GO|🪨}} e não sabe esperar, quis ir também. Eu fui junto, para medir. Grauben, a minha melhor amiga, me deu um caderno com uma página dobrada, que só posso abrir quando chegar lá. Entramos num {{VULCÃO|VUL • CÃO|🌋}} adormecido e descemos, amarrados numa corda, até o fundo de um poço.\n\nÉ lá que a gente está agora: meu tio, eu e Hans, o nosso guia, que só fala uma palavra por vez. Falta descobrir uma coisa. No meio da Terra é quente ou é frio? Eu digo que é quente. Meu tio diz que é frio. Está empatado, três a três, e o {{TERMÔMETRO|TER • MÔ • ME • TRO|🌡️}} passou a noite em cima da pedra, para começar a resolver a briga.\n\nTraga um cachecol e deixe um copo de água por perto. Esta parte dá sede.",
+  "frases": [
+    [
+      "s1: Se você está chegando agora, eu conto depressa.",
+      "s2: Eu me chamo Axel.",
+      "s3: De dentro de um livro velho caiu um bilhete em CÓDIGO, e nele um viajante de muito tempo atrás dizia que tinha ido até o centro da Terra.",
+      "s4: Meu tio, que é GEÓLOGO e não sabe esperar, quis ir também.",
+      "s5: Eu fui junto, para medir.",
+      "s6: Grauben, a minha melhor amiga, me deu um caderno com uma página dobrada, que só posso abrir quando chegar lá.",
+      "s7: Entramos num VULCÃO adormecido e descemos, amarrados numa corda, até o fundo de um poço."
+    ],
+    [
+      "s8: É lá que a gente está agora: meu tio, eu e Hans, o nosso guia, que só fala uma palavra por vez.",
+      "s9: Falta descobrir uma coisa.",
+      "s10: No meio da Terra é quente ou é frio?",
+      "s11: Eu digo que é quente.",
+      "s12: Meu tio diz que é frio.",
+      "s13: Está empatado, três a três, e o TERMÔMETRO passou a noite em cima da pedra, para começar a resolver a briga."
+    ],
+    [
+      "s14: Traga um cachecol e deixe um copo de água por perto.",
+      "s15: Esta parte dá sede."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Um corte na terra, com camadas de pedra de várias cores, conchas e cristais; no meio, dentro de um túnel, Hans levanta a lanterna, Axel segura o termômetro e o tio de Axel ri e aponta para a frente",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Lá embaixo é quente ou frio?",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "TERMÔMETRO",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena"
+      ]
+    },
+    {
+      "texto": "✨ Capítulo 14 • O túnel que brilha",
+      "onde": [
+        "página 0 (achada no código): selo da cena"
+      ]
+    }
+  ]
+}
