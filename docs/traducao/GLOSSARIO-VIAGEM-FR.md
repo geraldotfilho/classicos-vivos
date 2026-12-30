@@ -49,8 +49,8 @@ REDERBMO
 LSIUS
 ```
 - O papel velho é **le parchemin** (Verne). A folha fina em que Axel copia é **la feuille**. O recado escrito é **le message**.
-- **O engano do tio**: ele junta o fim de uma linha (…**EP**) com o começo da outra (**ATE**…) e acha **ÉPATÉ !** No papel não há acentos. É o que se diz quando uma coisa é tão bonita que a gente fica de boca aberta: « Épaté, Axel ! Je suis épaté ! ». Título do cap. 3: **Épaté !**
-- **O que não se pronuncia**: em português são as letras seguintes; em francês, são as que vêm **logo antes, na mesma linha: RTNEC**. « Seulement, juste avant, sur la même ligne, il y avait RTNEC. » Convide a criança a tentar dizer.
+- **O engano do tio**: ele junta o fim de uma linha (…**EP**) com o começo da outra (**ATE**…) e acha **ÉPATÉ !** No papel não há acentos. Épaté é a **pessoa**, nunca a coisa: « On est épaté quand on voit une chose si belle qu'on en reste la bouche grande ouverte. » « Épaté, Axel ! Je suis épaté ! » Título do cap. 3: **Épaté !**
+- **O que não se pronuncia**: em português são as letras seguintes; em francês, são as que vêm **logo antes, na mesma linha: RTNEC**. « Seulement, juste avant ÉPATÉ, il y avait encore cinq lettres : RTNEC. » Convide a criança a tentar dizer.
 - **O que Axel lê contra a luz**: **OMBRE**, e do lado certo, **ERBMO**.
 - Exclamação de família do tio (« Arretado! » no resto da obra, ex. P4 pág. 3): **« Épatant ! »**
 - JUNHO = **JUIN**. A chave: « Mon oncle, la clé ! » « La clé de la porte ? » « Non, la clé du message. » (grafia **clé**.) O duplo sentido funciona em francês.
@@ -76,7 +76,7 @@ LSIUS
 | dor de barriga | mal au ventre |
 | Abri um olho, só um | J'ai ouvert un œil, un seul. |
 | Estiquei o braço, fechei um olho, e o meu polegar… | J'ai tendu le bras, j'ai fermé un œil, et mon pouce… |
-| uma lagoa, um prato, uma moeda | un étang, une assiette, une pièce de monnaie (depois « la pièce ») |
+| uma lagoa, um prato, uma moeda | un étang, une assiette, une pièce de monnaie (depois « la petite pièce de monnaie »; nunca « la pièce » nem « la pièce de ciel » para o céu do poço) |
 | Já chegamos? — Não. | « On est bientôt arrivés ? » « Non. » |
 | Depois, Axel, depois! / Depois, tio, depois! | « Plus tard, Axel, plus tard ! » / « Plus tard, mon oncle, plus tard ! » |
 | A ponta vermelha mostra o que ficou para trás | La pointe rouge montre ce qu'on laisse derrière nous. |
@@ -86,7 +86,7 @@ LSIUS
 | Axel tinha razão. | « Axel avait raison. » |
 | Foi culpa minha! | « C'est ma faute ! » |
 | Não sei até hoje | Je ne le sais toujours pas. |
-| pôr as pedras em fila | ranger les pierres en file |
+| pôr as pedras em fila | aligner les pierres (une par une) |
 | semana sem nenhuma surpresa | une semaine entière sans aucune surprise |
 | Homem voa? | **« Pigeon vole ! »** é o jogo francês de verdade, com o dedo levantado. Perguntas: « Pigeon vole ? » « Poule vole ? » « Pierre vole ? » « **Homme vole ?** » « **Homme vole !** » « Enfant invente ? ». Não pôr frase entre aspas como sendo de Santos-Dumont |
 | Eca | « Beurk. » |
@@ -160,3 +160,12 @@ a moça do sino = « la dame de la cloche » • corrimão da torre = « la ramp
 
 ### Termos firmados durante a Parte 2
 lado do túnel = « la paroi »; fim do túnel, e a parede por onde passa a voz = « le mur » (« La voix dans le mur », « Très bien, mon garçon ! » a dit le mur) • pasta do tio = « la sacoche » • caneca = « la tasse » • achados = « les trouvailles » • « Comment vous le savez ? » • « la dernière gorgée » / « Je l'ai gardée pour toi » • « Plus tard, Hans, plus tard ! » • « ma voix à l'aller, la sienne au retour » • « Pas mon oncle. » • coisas que não podem = « Trois choses impossibles » / « impossible » • « C'était une mer. »
+
+### Decisões do coordenador depois da leitura da Parte 2
+- Última linha da Parte 2: « C'était la mer. » (« une mer » soa como « une mère »). Na Parte 3 o eco segue: a mar debaixo da terra é « la mer », ou « une mer » só quando a frase não deixa dúvida ao ser lida em voz alta.
+- Hans-bach: « le Hans-bach : le ruisseau de Hans ! ».
+- Ondas na gruta: « Vlouf… chhh… » (« chhh » sozinho parece « chut »).
+- « enfileirei os achados » = « j'ai aligné mes trois trouvailles ».
+
+### Termos firmados na primeira versão da Parte 3
+« Là, les vagues » • « La pointe rouge montre ce qu'on laisse derrière nous » • « le pouce par-dessus l'épaule » • « Je réfléchis » • « la barre de fer » • jangada na onda = « grimper / dégringoler » • dono dos ossos e dos dentes = « le propriétaire » • laguinho = « la mare » • milho = « des beignets » • o ralo = « le trou » • filhote = « le bébé » • « le coffre à outils » • torre do sino = « la tour de la cloche » • « On est où, ici ? » • « Qui est-ce qui ment ? » • mapa/bússola com defeito = « en panne » • Eu espero = « J'attendrai. »
