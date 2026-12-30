@@ -1,0 +1,48 @@
+{
+  "indice": 14,
+  "hash": "a6b5a848fe",
+  "capitulo": "🔬 Laboratório 9 • Qual delas mente?",
+  "titulo": "E desde quando?",
+  "texto": "Me ajuda aqui? São duas {{BÚSSOLAS|BÚS • SO • LAS|🧭}} iguais, e cada uma diz uma coisa. Tenho muito medo de que a mentirosa seja a minha. Se for, preciso saber em que dia ela começou. Está tudo no caderno: é só olhar as flechinhas, página por página.\n\nEm casa, descubra com um adulto de que lado o sol nasce, sem olhar direto para ele. Desenhe a sua sala vista do teto e faça uma flecha para esse lado. Agora gire o papel. A flecha continua dizendo a verdade?",
+  "frases": [
+    [
+      "s1: Me ajuda aqui?",
+      "s2: São duas BÚSSOLAS iguais, e cada uma diz uma coisa.",
+      "s3: Tenho muito medo de que a mentirosa seja a minha.",
+      "s4: Se for, preciso saber em que dia ela começou.",
+      "s5: Está tudo no caderno: é só olhar as flechinhas, página por página."
+    ],
+    [
+      "s6: Em casa, descubra com um adulto de que lado o sol nasce, sem olhar direto para ele.",
+      "s7: Desenhe a sua sala vista do teto e faça uma flecha para esse lado.",
+      "s8: Agora gire o papel.",
+      "s9: A flecha continua dizendo a verdade?"
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Em cima da mesa, duas bússolas iguais, um caderno aberto e uma porção de agulhinhas vermelhas e brancas em volta de uma luz azulada",
+      "onde": [
+        "página 14: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Qual delas mente?",
+      "onde": [
+        "página 14: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "Cadê as pegadas?",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    },
+    {
+      "texto": "Uma para cá, outra para lá",
+      "onde": [
+        "página 14 (achada no código): selo da cena (calculado pelo estado)"
+      ]
+    }
+  ]
+}

@@ -38,10 +38,12 @@ function carregarLivro() {
 }
 
 /* Tipografia do idioma, aplicada ao montar e ao conferir: a equipe escreve com espaços e apóstrofos comuns.
-   Francês: espaço que não quebra antes de ! ? : ; » e depois de «, e apóstrofo curvo. */
+   Francês: espaço que não quebra antes de ! ? : ; » e depois de «, e apóstrofo curvo.
+   Inglês: apóstrofo curvo (it's, Hans's, the boys' boots); as aspas a equipe já digita curvas. */
 function tipografia(texto) {
     if (typeof texto !== 'string') return texto;
     if (idioma === 'fr') return texto.replace(/(\p{L})'(?=\p{L}|«|\{\{)/gu, '$1’').replace(/«[ \u202F]?/g, '«\u00A0').replace(/[ \u202F](?=[!?:;»])/g, '\u00A0');
+    if (idioma === 'en') return texto.replace(/(?<=[\p{L}\d…}])'/gu, '’').replace(/'(?=(?:em|til|twas|tis)\b)/g, '’');
     return texto;
 }
 

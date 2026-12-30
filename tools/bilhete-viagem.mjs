@@ -6,9 +6,13 @@
 //   node tools/bilhete-viagem.mjs fr ELLASIU SYJERR ETALEDE RTNECEP ATEEREIN REDERBMO LSIUS
 //
 // Uma palavra por linha do papel. A palavra que Axel lê contra a luz (OMBRE, em francês) precisa caber inteira numa linha.
+//   node tools/bilhete-viagem.mjs en UOYWON DERADI HTRAEEHT FOERTNEC EHTOT WODAHS EHTWOLLOF
+//   node tools/bilhete-viagem.mjs --conferir en   (o que está desenhado dá mesmo a mensagem que os dois leem no cap. 4?)
+//
 // Rode de novo se a página 2 ou a 4 do idioma for refeita do zero, e depois `montar`.
 import { readFileSync, writeFileSync } from 'node:fs';
 
+if (process.argv[2] === '--conferir') conferir(process.argv[3]);
 const [idioma, ...linhas] = process.argv.slice(2);
 if (!idioma || linhas.length < 3) { console.log('uso: node tools/bilhete-viagem.mjs <idioma> LINHA1 LINHA2 ...'); process.exit(2); }
 const html = readFileSync('viagem-ao-centro-da-terra/parte-1.html', 'utf8');
@@ -79,3 +83,24 @@ const gravar = (pagina, trocas) => {
 gravar('02', { '.vg-letras[data-q="1"] .vg-lado': desenhar('vg-lado" fill') });
 gravar('04', { '.vg-certo': desenhar('vg-lado vg-certo'), '.vg-avesso': desenhar('vg-lado vg-avesso', true) });
 console.log(`bilhete em ${idioma}: ${linhas.join(' / ')}\nlido de trás para a frente: ${[...linhas.join('')].reverse().join('')}`);
+
+/* As letras gravadas nas páginas 2 e 4, lidas da última para a primeira, têm de dar a frase em maiúsculas da página 5;
+   pelo avesso (da direita para a esquerda, a partir da linha de baixo), também. Letra acentuada vale como a simples. */
+function conferir(lingua) {
+    const pasta = `docs/traducao/viagem-ao-centro-da-terra-${lingua}/parte-1/${lingua}`;
+    const ler = (n) => JSON.parse(readFileSync(`${pasta}/pagina-${n}.json`, 'utf8'));
+    const so = (t) => t.normalize('NFD').replace(/[^A-Z]/g, '');
+    const letras = (svg) => [...svg.matchAll(/matrix\(([^)]+)\)" y="35">([^<]+)</g)].map(m => ({ x: Number(m[1].split(',')[4]), letra: m[2] }));
+    const aoContrario = (l) => l.map(k => k.letra).reverse().join('');
+    const p4 = ler('04').trocas, frase = ler('05').texto.split(/\n\n/)[3].match(/[“«][^”»]*[”»][^“«]*$|[A-ZÀ-Ý][A-ZÀ-Ý’' .:,!]{20,}/g) || [];
+    const mensagem = frase.map(so).sort((a, b) => b.length - a.length)[0] || '';
+    const desenhos = { 'pág. 2': ler('02').trocas['.vg-letras[data-q="1"] .vg-lado'], 'pág. 4, lado certo': p4['.vg-certo'], 'pág. 4, avesso': p4['.vg-avesso'] };
+    let erros = 0;
+    for (const [onde, svg] of Object.entries(desenhos)) {
+        const lido = aoContrario(letras(svg)), certo = lido === mensagem;
+        if (!certo) erros++;
+        console.log(`${certo ? '✅' : '❌'} ${onde}: ${lido}`);
+    }
+    console.log(`mensagem no texto da pág. 5: ${mensagem}`);
+    process.exit(erros ? 1 : 0);
+}

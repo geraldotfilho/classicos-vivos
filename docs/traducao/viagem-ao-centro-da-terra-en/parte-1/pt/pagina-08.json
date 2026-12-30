@@ -1,0 +1,37 @@
+{
+  "indice": 8,
+  "hash": "9a3910de2e",
+  "capitulo": "🔬 Laboratório 2 • A caixa que não abre",
+  "titulo": "Toc, toc, toc",
+  "texto": "Encoste o ouvido aqui comigo. Como é que a gente descobre o que tem dentro de uma caixa sem abrir?\n\nExperimente em casa. Peça a um adulto para esconder uma coisa numa caixa e fechar bem. Primeiro, sinta o peso com as mãos. Depois, sacuda devagarinho e escute. A coisa rola ou escorrega? Faz tlim ou faz toc? Diga o seu palpite e conte por que você pensou nisso. Só então abra a caixa.",
+  "frases": [
+    [
+      "s1: Encoste o ouvido aqui comigo.",
+      "s2: Como é que a gente descobre o que tem dentro de uma caixa sem abrir?"
+    ],
+    [
+      "s3: Experimente em casa.",
+      "s4: Peça a um adulto para esconder uma coisa numa caixa e fechar bem.",
+      "s5: Primeiro, sinta o peso com as mãos.",
+      "s6: Depois, sacuda devagarinho e escute.",
+      "s7: A coisa rola ou escorrega?",
+      "s8: Faz tlim ou faz toc?",
+      "s9: Diga o seu palpite e conte por que você pensou nisso.",
+      "s10: Só então abra a caixa."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Uma caixa fechada com fita verde em cima da mesa, ao lado de uma balança de dois pratos, um copo e uma almofada",
+      "onde": [
+        "página 8: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "A caixa que não abre",
+      "onde": [
+        "página 8: selo da Lente da Realidade"
+      ]
+    }
+  ]
+}

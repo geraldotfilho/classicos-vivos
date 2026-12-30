@@ -1,0 +1,48 @@
+{
+  "indice": 0,
+  "hash": "ec36b19c2b",
+  "capa": true,
+  "titulo": "Parte 1: O papel que caiu do livro",
+  "texto": "Eu me chamo Axel e moro com meu tio, que é {{GEÓLOGO|GE • Ó • LO • GO|🪨}}: um cientista que estuda as pedras e a Terra. Um dia, de dentro de um livro muito velho, caiu um papel cheio de letras embaralhadas. Junto com ele, caiu uma pitada de areia preta. Se eu tivesse varrido a areia e jogado o papel fora, esta história acabava aqui.\n\nMas eu não joguei. E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da terra, é quente ou é frio? Meu tio achava uma coisa. Eu achava outra. Só havia um jeito de descobrir quem tinha razão, e era justamente o jeito que eu não queria.\n\nQuer vir com a gente? Pode vir de pijama. Eu já viajei assim.",
+  "frases": [
+    [
+      "s1: Eu me chamo Axel e moro com meu tio, que é GEÓLOGO: um cientista que estuda as pedras e a Terra.",
+      "s2: Um dia, de dentro de um livro muito velho, caiu um papel cheio de letras embaralhadas.",
+      "s3: Junto com ele, caiu uma pitada de areia preta.",
+      "s4: Se eu tivesse varrido a areia e jogado o papel fora, esta história acabava aqui."
+    ],
+    [
+      "s5: Mas eu não joguei.",
+      "s6: E, por causa daquele papel, apareceu uma pergunta que não me deixava mais dormir: lá embaixo, bem no meio da terra, é quente ou é frio?",
+      "s7: Meu tio achava uma coisa.",
+      "s8: Eu achava outra.",
+      "s9: Só havia um jeito de descobrir quem tinha razão, e era justamente o jeito que eu não queria."
+    ],
+    [
+      "s10: Quer vir com a gente?",
+      "s11: Pode vir de pijama.",
+      "s12: Eu já viajei assim."
+    ]
+  ],
+  "textos": [
+    {
+      "texto": "Vistos de dentro de um buraco na rocha, o tio de Axel, de cabelo branco em pé, ri e aponta para baixo, e Axel, de cachecol amarelo, espia preocupado com um papel velho na mão",
+      "onde": [
+        "página 0: descrição da ilustração (leitor de tela)"
+      ]
+    },
+    {
+      "texto": "Lá embaixo é quente ou frio?",
+      "onde": [
+        "página 0: selo da Lente da Realidade"
+      ]
+    },
+    {
+      "texto": "PAPEL",
+      "onde": [
+        "página 0: dica ao passar o dedo na cena",
+        "página 2: dica ao passar o dedo na cena"
+      ]
+    }
+  ]
+}
