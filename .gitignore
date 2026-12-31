@@ -14,3 +14,6 @@ __pycache__/
 
 # Worktrees temporários dos subagentes (Claude Code)
 .claude/worktrees/
+# Clipes baixados do Flow e saídas do videoclipe (docs/cadernos/videoclipe-esperancar-estado.md)
+tools/videoclipe/**/clipes/
+tools/videoclipe/**/saida/

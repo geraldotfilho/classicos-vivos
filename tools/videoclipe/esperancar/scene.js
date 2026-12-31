@@ -6,24 +6,26 @@ const CEIL=box(0x5b667c,0,5.25,0,10.6,.2,7.6,K.CELL);
 const flame=glow(0xffc45e);
 // ===== elenco (uma cor forte por personagem)
 const cel=K.CELL,ext=K.EXT;
+// window.ROUPA (go.mjs --roupa): as cores da ilustração no lugar das cores fortes que separam os bonecos
+const TOM={grilo:0x5f9c3a,tome:0x8fa88a,clara:0x4f8a3f,marta:0x4f8a3f,caua:0xcdb48c,juca:0x7a5230,bast:0x7f868e,rosa:0xa8502f,rab:0x6b5138,davi:0x8a8f96,v1:0xb8808a,v2:0x6d8296,v3:0xc9a63a,lenco:0xc0392b},cor=(n,c)=>window.ROUPA?TOM[n]??c:c;
 const N={
  robin:person({set:cel,c:0x1f9d3a,s:0xe9b994,hat:0x1a8a32,hair:0x8a4a22,pants:0x1b6e2c}),
  joao:person({set:cel,h:1.95,w:1.28,c:0x7c7a22,s:0xdba884,hair:0x7a3f1c,beard:1,pants:0x4a4a1c}),
- grilo:person({set:cel,h:1.36,c:0x9fdc3a,s:0x8a5733,hair:0x1d1613,curls:1,pants:0x4c4438}),
- tome:person({set:cel,h:1.8,w:1.12,c:0xf2efe6,s:0x5a3520,hair:0x17110e,beard:1,apron:1,bare:1,pants:0x6a6458}),
- clara:person({set:cel,h:1.64,c:0xd8343a,s:0xf0c3a0,hair:0x7a3d22,scarf:0xffffff,skirt:1,braidb:1,bun:0}),
- marta:person({set:cel,h:1.52,c:0x9a6fd0,s:0xe8bd90,hair:0xb9c0cb,brow:0x8d939e,bun:1,skirt:1,apron:1}),
- caua:person({set:cel,h:1.74,c:0xf0a72c,s:0x9c6238,hair:0x120d0b,longhair:1,pants:0x5e4326,bag:0}),
- juca:person({set:cel,h:1.6,w:1.1,c:0xe0682a,s:0xe6b48f,hair:0xf2f0ea,brow:0xf2f0ea,must:1,prop:'gaita',pants:0x6a5238}),
- bast:person({set:cel,h:1.78,w:1.1,c:0x8f9cb0,s:0xe0b08c,hair:0x9aa0aa,beard:1,pants:0x4d5561}),
- rosa:person({set:ext,h:1.66,c:0xc9502b,s:0x7d4d2e,hair:0x1d1613,kerch:0xf0b429,skirt:1,apron:1,prop:'lanterna'}),
- rab:person({set:ext,h:1.7,c:0x1f9c9c,s:0xe8bb96,hair:0xf0f0ee,brow:0xe6e6e2,bald:1,prop:'rabeca',pants:0x5a4a34}),
+ grilo:person({set:cel,h:1.36,c:cor('grilo',0x9fdc3a),s:0x8a5733,hair:0x1d1613,curls:1,pants:0x4c4438}),
+ tome:person({set:cel,h:1.8,w:1.12,c:cor('tome',0xf2efe6),s:0x5a3520,hair:0x17110e,beard:1,apron:1,bare:1,pants:0x6a6458}),
+ clara:person({set:cel,h:1.64,c:cor('clara',0xd8343a),s:0xf0c3a0,hair:0x7a3d22,scarf:cor('lenco',0xffffff),skirt:1,braidb:1,bun:0}),
+ marta:person({set:cel,h:1.52,c:cor('marta',0x9a6fd0),s:0xe8bd90,hair:0xb9c0cb,brow:0x8d939e,bun:1,skirt:1,apron:1}),
+ caua:person({set:cel,h:1.74,c:cor('caua',0xf0a72c),s:0x9c6238,hair:0x120d0b,longhair:1,pants:0x5e4326,bag:0}),
+ juca:person({set:cel,h:1.6,w:1.1,c:cor('juca',0xe0682a),s:0xe6b48f,hair:0xf2f0ea,brow:0xf2f0ea,must:1,prop:'gaita',pants:0x6a5238}),
+ bast:person({set:cel,h:1.78,w:1.1,c:cor('bast',0x8f9cb0),s:0xe0b08c,hair:0x9aa0aa,beard:1,pants:0x4d5561}),
+ rosa:person({set:ext,h:1.66,c:cor('rosa',0xc9502b),s:0x7d4d2e,hair:0x1d1613,kerch:0xf0b429,skirt:1,apron:1,prop:'lanterna'}),
+ rab:person({set:ext,h:1.7,c:cor('rab',0x1f9c9c),s:0xe8bb96,hair:0xf0f0ee,brow:0xe6e6e2,bald:1,prop:'rabeca',pants:0x5a4a34}),
  tam:person({set:ext,h:1.82,w:1.15,c:0x2f62b8,s:0x5a3520,beard:1,hair:0x1d1613,prop:'tambor',bare:1}),
- davi:person({set:ext,h:1.78,c:0x7d93b0,s:0xe3b08a,hair:0x6b3d1e,helm:0xa9b6c6,prop:'lanca',pants:0x5a6880}),
+ davi:person({set:ext,h:1.78,c:cor('davi',0x7d93b0),s:0xe3b08a,hair:0x6b3d1e,helm:0xa9b6c6,prop:'lanca',pants:0x5a6880}),
  mari:person({set:K.WOOD,h:1.7,c:0xe8dcc0,s:0x6b4026,hair:0x17110e,braids:1,hood:0x8a5528,cape:0x8a5528,bag:1,pants:0x5a4228}),
- v1:person({set:ext,h:1.72,c:0xe07aa0,s:0xa66d45,skirt:1,hair:0x1d1613,bun:1,prop:'lanterna'}),
- v2:person({set:ext,h:1.84,w:1.1,c:0x5aa7d8,s:0xe6b693,beard:1,hair:0xb0622c}),
- v3:person({set:ext,h:1.62,c:0xd8d23a,s:0x5a3520,hair:0xc9ccd2,brow:0xc9ccd2,curls:1}),
+ v1:person({set:ext,h:1.72,c:cor('v1',0xe07aa0),s:0xa66d45,skirt:1,hair:0x1d1613,bun:1,prop:'lanterna'}),
+ v2:person({set:ext,h:1.84,w:1.1,c:cor('v2',0x5aa7d8),s:0xe6b693,beard:1,hair:0xb0622c}),
+ v3:person({set:ext,h:1.62,c:cor('v3',0xd8d23a),s:0x5a3520,hair:0xc9ccd2,brow:0xc9ccd2,curls:1}),
 };
 // trancas da Clara
 for(const e of[-1,1])cyl(0x7a3d22,e*.17,-.06,.08,.07,.42,.07,N.clara.hd);
@@ -86,7 +88,7 @@ export const SH=[
 {a:61.48,d:'Dona Rosa se levanta e vai',v:'vila',f(t,u){vila(t,{all:1,amb:.95,A:[30,8.6,2.3,-9.2,0xffb055,12],B:[14,4.5,2.6,-5.2,0xffb868,10]});const k=ez(clamp((u-.1)/.45,0,1)),dir=[Math.sin(-.35),Math.cos(-.35)],bx=6.5+dir[0]*3.6,bz=-15.4+dir[1]*3.6;pose(N.rosa,{p:[bx+dir[0]*k*.7,lerp(-.12,0,k),bz+dir[1]*k*.7],r:-.35+.0,sit:1-k,sh:.5,lean:.3*Math.sin(k*3.14)+.05,f:1,bo:.4*k,nod:-.05,al:[lerp(-.75,-.25,k),-.15,-.6],ar:[lerp(-.5,-.75,k),.22,-.5]});cama([3.6,1.15,-5.9],[bx-.05,1.08,bz],50)}},
 {a:63.36,d:'De mãos dadas, a vila inteira',v:'vila',f(t,u){vila(t,{all:1,amb:.62,mi:.9,A:[80,0,5.4,-7,0xffa845,34],B:[30,-6,4,-6,0xffa845,20]});const w=beat(t)*Math.PI;const z0=lerp(12.2,8.0,u);['v2','v1','rab','v3','tam'].forEach((n,i)=>{const p=N[n];pose(p,{p:[-2.15+i*1.06,0,z0+Math.abs(i-2)*.12],r:Math.PI,...walk(w+i%2*Math.PI,.7),al:[-.05,-.72,0],ar:[-.05,.72,0],nod:-.08,sway:Math.sin(w)*.04});if(p.drum)p.drum.visible=false;if(p.bow)p.bow.parent.visible=false;if(p.lan)p.lan.visible=false});roda(t,1,p=>p.q<2&&p.g.position.z<4);cama([.2,1.3,z0+5.4],[0,1.75,z0-6],36)}},
 {a:67.42,d:'Uma luz sozinha...',v:'vila',f(t,u){vila(t,{all:1,amb:.72,mi:.7,A:[16,.35,1.7,.35,0xffb055,7]});const s=sm(0,.9,u);pose(N.rosa,{p:[lerp(.35,0,s),0,lerp(.7,0,s)],r:lerp(2.9,3.6,s)+.12*Math.sin(beat(t)*Math.PI/2),...walk(beat(t)*Math.PI,.35*(1-s)),nod:-.75,f:1,bo:.5,al:[-.5,-.7,-.3],ar:[-.9,.55,-.25]});roda(t,1);cama([0,5.0,.62],[0,.5,0],34,[0,0,-1])}},
-{a:70.94,d:'...e juntos, força de mar',v:'vila',f(t,u){const k=ez(clamp((t-70.94)/3.6,0,1));vila(t,{all:1,amb:lerp(.78,1.0,k),mi:.8,A:[lerp(20,120,k),0,lerp(2.5,8,k),0,0xffa845,40]});pose(N.rosa,{p:[0,0,0],r:3.6+beat(t)*.1,nod:-.75,f:1,bo:.6,al:[-.5,-1.5,-.3],ar:[-1.1,.7,-.2]});roda(t,1);cama([0,lerp(5.0,27.5,k),lerp(.62,2.2,k)],[0,.5,0],34,[0,0,-1])}},
+{a:70.94,d:'...e juntos, força de mar',v:'vila',f(t,u){const k=ez(clamp((t-70.94)/3.6,0,1));vila(t,{all:1,amb:lerp(.78,1.0,k),mi:.8,A:[lerp(20,120,k),0,lerp(2.5,8,k),0,0xffa845,40]});pose(N.rosa,{p:[0,0,0],r:3.6+(window.ROUPA?(70.94-t)*2.09:beat(t)*.1),nod:-.75,f:1,bo:.6,al:[-.5,-1.5,-.3],ar:[-1.1,.7,-.2]});roda(t,1);cama([0,lerp(5.0,27.5,k),lerp(.62,2.2,k)],[0,.5,0],34,[0,0,-1])}},
 {a:75.76,d:'Longe dali, Mariana escuta',v:'riacho',f(t,u){only(K.WOOD,K.SKY);K.wflow(t);K.flies(t);light({h:[0x8fb0ee,0x33485a,1.25],m:{c:0xc6d8ff,i:2.0,p:[-6,14,312],t:[0,0,300],s:10,f:50},A:[5,1.9,1.9,303.4,0xffc98a,6],bg:0x142a4c,fog:[0x17304f,10,42]});K.moonAt(-40,60,140);const k=sm(.0,.28,u),h=sm(.3,.62,u);pose(N.mari,{p:[lerp(-.75,0,k),.16,1.5],r:lerp(1.3,.55,h),...walk(6+k*3,1-k),turn:lerp(0,.38,h)-.1,nod:-.08*h,ol:1,br:h*.8,f:lerp(-.05,1,sm(.5,.8,u)),ox:h,al:[-.35,-.15,-.8],ar:[-.6,-.05,-1.35]});cama([1.0,1.9,305.5],[.02,1.42,301.4],46)}},
 {a:78.10,d:'E a esperança volta aos olhos de Cauã',v:'cela',f(t,u){cell(40,{amb:1.05,B:[8,1.2,2.0,1.3,0xffb868,8]});const k=sm(.12,.42,u),f=sm(.4,.75,u);put('caua',{p:[.35,0,-.6],r:.05,ol:lerp(.0,1,k),nod:lerp(.18,-.06,k),f:lerp(.15,1,f),br:k*.5,al:[-.1,-.15,-.3],ar:[-.1,.15,-.3]});put('robin',{sit:0,p:[-.75,0,-1.75],r:.2,f:1,turn:.2,ox:1});put('joao',{sit:0,p:[1.55,0,-1.8],r:-.25,f:1,turn:-.15,ox:-1});put('clara',{sit:0,p:[-1.65,0,-1.9],r:.3,f:1});cama([.24,1.76,1.75],[.36,1.73,-.6],78)}},
 {a:80.50,d:'O pé de Bastião marca o ritmo',v:'cela',f(t,u){cell(40,{amb:1.0,bars:true,stool:true,B:[14,4.2,1.5,6.6,0xffb868,8]});const h=1-Math.min(1,Math.abs(((beat(t)+.5)%1)-.5)*3.2);const lift=(1-h)*.42;pose(N.bast,{p:[2.6,0,4.95],r:.5,sit:1,sh:.56,turn:0,f:.5,lr:[-1.5,1.35],ll:[-1.42,1.3]});const ft=N.bast.ll.e.children.at(-1);ft.rotation.x=-lift;ft.position.y=-.42+lift*.12;cama([4.5,.62,6.9],[2.95,.42,5.25],42)}},
@@ -100,7 +102,7 @@ const reset=()=>{hideAll();dd.forEach(q=>q.visible=false);K.sprout(0,99,0);K.pud
 // ===== letreiros
 const VE=window.VERSOS;const C=document.createElement('canvas');const Q=window.RES||1;C.width=W*Q;C.height=H*Q;const x=C.getContext("2d");x.scale(Q,Q);
 const tx=(s,X,Y,f,al='left',c='#fff')=>{x.font=f;x.textAlign=al;x.lineJoin='round';x.lineWidth=9;x.strokeStyle='rgba(6,12,24,.85)';x.strokeText(s,X,Y);x.fillStyle=c;x.fillText(s,X,Y)};
-function draw(k,t){const s=SH[k-1];reset();const u=clamp((t-s.a)/(s.b-s.a),0,1);s.f(t,u);if(window.FLOW){for(const n of SEM[k]??[])N[n].g.visible=false;if(window.FLOW=='sem-crianca')N.grilo.g.visible=false;if(window.SEMRODA)RING.forEach(p=>p.g.visible=false);if(k==24)N.tam.g.traverse(o=>{if(o.isMesh&&[0xd9b27a,0xe8cfa0].includes(o.material.color?.getHex()))o.visible=false})}R.render(S,cam)}
+function draw(k,t){const s=SH[k-1];reset();const u=clamp((t-s.a)/(s.b-s.a),0,1);s.f(t,u);if(window.FLOW){for(const n of SEM[k]??[])N[n].g.visible=false;if(window.FLOW=='sem-crianca')N.grilo.g.visible=false;if(k==24)N.tam.g.traverse(o=>{if(o.isMesh&&[0xd9b27a,0xe8cfa0].includes(o.material.color?.getHex()))o.visible=false})}R.render(S,cam)}
 // versao para o Flow (window.FLOW): sem as pessoas que apareciam so pela metade na borda do quadro
 const SEM={3:['marta'],4:['caua'],6:['grilo','clara'],8:['juca'],9:['robin'],28:['robin','joao','clara']};
 window.CL=(k,fr)=>{draw(k,fr/FPS);return R.domElement.toDataURL('image/jpeg',.95)};

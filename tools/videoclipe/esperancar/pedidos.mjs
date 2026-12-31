@@ -39,25 +39,25 @@ const Q = {
 };
 const lista = (l) => l.map((x, i) => `${i + 1}. ${x};`).join('\n').replace(/;$/, '.');
 
-const R = (...n) => n.map((x) => `referencias/${x}.png`);
-const r = (n, q = 'ini') => `quadros-rascunho/esp_p${String(n).padStart(2, '0')}_${q}.png`;
+const R = (...n) => n.map((x) => `kit/referencias/${x}.jpg`);
+const r = (n, q = 'ini') => `kit/quadros/esp_p${String(n).padStart(2, '0')}_${q}.jpg`;
 
 // ---------- os 31 planos ----------
 // B: quadro ilustrado (I) e, se houver, quadro final (F), depois vídeo. C: só texto e referências.
 const P = {
-    1: { cena: 'Poça', I: { a: [r(1), ...R('papel')], t: [
+    1: { A: 'The drops fall and the ripples open at exactly the same moments and places as in the video. The flat white rings are soft round water ripples that bend the reflection; the flat disc is a real reflection of the full moon on dark water. Nothing else moves.', cena: 'Poça', I: { a: [r(1), ...R('papel')], t: [
         estrutura('a dark blue puddle seen from above', 'the shape of the puddle and the place of the round moon reflected in it'),
         'A small, still puddle on the stone floor of a room at night, seen from above. Large worn paving stones around it. The water is layered translucent blue paper, smooth as a mirror, with the reflection of ONE full round moon in the upper right. Cool blue moonlight, the faintest amber glint on the wet stones. No people, no drops yet, no ripples. ' + PAPEL] },
         V: 'Static camera looking down at the puddle. Everything is still. At about one second a single clear drop falls and touches the water just below the reflected moon; one round ripple opens slowly to the edges, and the reflection trembles and settles. At about three seconds a second drop falls near the centre, with a second ripple. Only the drops and the water move.' },
-    2: { cena: 'Vila e castelo', I: { a: [r(2), ...R('castelo', 'praca', 'papel')], t: [
+    2: { A: 'A quiet living night: the river flows with soft moon glints, thin mist drifts over the water, the lantern strings sway a little and the one lit castle window flickers. The houses stay dark. Nobody appears.', cena: 'Vila e castelo', I: { a: [r(2), ...R('castelo', 'praca', 'papel')], t: [
         estrutura('a village and a castle by a river at night', 'the village on the left, the castle wall and tower on the right, the river across the foreground and the small moon'),
         'Wide view of a sleeping village at night. ' + VILA + ' But here ALL the houses are dark and ALL the lanterns are off, blue in the moonlight. On the right, the stone castle of the castle reference; high on its tower ONE single barred window glows warm amber: the only warm light in the picture. In the foreground a calm river with moon glints. Dark hills, a few stars, a full round moon. No people. ' + PAPEL] },
         V: 'Static wide camera. The river flows slowly from left to right with soft moon glints. The single window on the castle tower on the right flickers gently, like a lantern. All the houses stay dark. Nobody appears.' },
-    3: { cena: 'Cela', feito: true, I: { a: [r(3), ...R('caua-rosto', 'caua', 'cela', 'papel')], t: [
+    3: { A: 'The mannequin is the young man of the image: adult in his early twenties, same face, straight black hair, linen tunic and woven strap. Follow the head, the mouth and the push-in of the camera exactly: he sings softly with closed eyes. Real eyelids, lips and breathing chest; no block parts, no floating eyebrows. One person only.', cena: 'Cela', feito: true, I: { a: [r(3), ...R('caua-rosto', 'caua', 'cela', 'papel')], t: [
         'Repaint the rough 3D block render as a finished storybook scene. The block render (smooth mannequin with a plain orange shirt) is the STRUCTURE: keep exactly its camera, framing, head angle, pose and the empty wall on the left. The orange mannequin is Cauã, the young man in the two portrait references: adult man in his early twenties, warm bronze-brown skin, straight black shoulder-length hair, plain beige linen tunic with a small neck cord and a woven shoulder strap. Same face as the references. His eyes are gently closed, his face is turned to the left in near profile, his lips are slightly parted, singing very softly.',
         'Exactly ONE person. Behind him only a plain stone wall, built like the stone wall reference with the lantern, at night: warm amber lantern light on his face from the left, cool blue moonlight on the back of his hair. No musical instrument. ' + PAPEL] },
         V: "Starting from the first frame, the camera very slowly pushes in towards the man's face at constant speed. He keeps his eyes closed and sings softly: small, slow mouth movements in long vowels, a calm breath in the chest, his chin lifting slightly. Lantern light flickers gently. Face, hair, clothes, light and wall stay unchanged. One person only." },
-    4: { cena: 'Cela', I: { a: [r(4), ...R('juca', 'cela', 'papel')], t: [
+    4: { A: 'The mannequin is the old man of the image: same face, fluffy white moustache, brown vest and beige shirt. Follow the timing exactly: he looks to the left, smiles, lifts the small silver harmonica to his mouth and plays, swaying. Real hands with five fingers and bent elbows; no block parts. One person only.', cena: 'Cela', I: { a: [r(4), ...R('juca', 'cela', 'papel')], t: [
         estrutura('a mannequin with white hair sitting on a wooden box', 'the empty wall on the left, the head angle and the pose'),
         `Exactly ONE person, the ${Q.juca}. He sits on a wooden box and holds a small silver harmonica in his lap with one hand, looking to the left at someone outside the picture, with a tender smile. `
         + CELA + ' The window is not visible. ' + PAPEL] },
@@ -165,18 +165,19 @@ const P = {
             'dark blue mannequin: a tall man of about thirty with dark brown skin, short black hair and a deep-blue shirt'])
         + '\nThe five are dark silhouettes edged with golden light, no faces visible, empty hands joined. Beyond them, small, other adult villagers already dance in the square. ' + VILA + ' Every window and lantern glows. ' + PAPEL] },
         V: 'The camera follows slowly behind the five people at walking speed. They walk away from us into the glowing square, hand in hand, in a gentle common rhythm; their hands never let go. Far ahead, a ring of villagers turns slowly. The lanterns sway. We never see the faces of the five.' },
-    25: { cena: 'Roda', C: { a: ['referencias/rosa.png', 'imagem da praça vista de cima, do teste (plano 26, por imagem)'], t: `SHOT SPEC, 5 seconds, one continuous shot, no cuts. The two images are references: the woman (face, ochre headscarf, terracotta dress, cream patched apron) and the village square seen from directly above (paving, houses, lanterns; ignore the people in it).
-CAMERA: strict top-down view, looking straight down, 34 mm lens, fixed at 5 m height. No tilt, no pan, no rotation, no zoom.
+    25: { A: 'The mannequin is the woman of the reference image: a grown woman of about fifty, tall adult proportions, mature face, not a child. Follow exactly her walk to the centre, the stop and the lifted lantern. Strict top-down view: only paving fills the frame, no sky, no horizon, no house fronts. One person only.', cena: 'Roda', C: { a: ['kit/referencias/rosa.jpg', 'kit/resultados/praca-vista-de-cima.jpg'], t: `SHOT SPEC, 5 seconds, one continuous shot, no cuts. The two images are references: the woman (face, ochre headscarf, terracotta dress, cream patched apron) and the village square seen from directly above (paving, houses, lanterns; ignore the people in it).
+CAMERA: strict top-down view, looking straight down, 34 mm lens, fixed at 5 m height. No tilt, no pan, no rotation, no zoom. The ground fills the whole frame: no sky, no horizon, no house fronts.
 FRAMING: only round cobblestone paving with pale stone circles. The woman is alone. She enters the centre from the bottom edge of the frame.
-PEOPLE: exactly 1 woman, natural adult proportions, holding a small glowing lantern in one hand. Nobody else.
+PEOPLE: exactly 1 grown woman of about fifty, mature face with laugh lines, tall adult proportions with a small head and long legs, not a child, standing on her feet, holding a small glowing lantern in one hand. Nobody else.
 ACTION: 0.0 to 3.5 s she walks slowly to the exact centre of the circles; 3.5 to 5.0 s she stops there, turns her face up towards the camera and opens her free arm.
 LIGHT: night, one small pool of amber light around her lantern, blue everywhere else.
 LOOK: handcrafted 3D paper-craft, stop-motion paper puppets with natural bodies, matte paper with visible fibers, warm storybook mood. No dialogue, no music, no text.` } },
-    26: { cena: 'Roda', feito: true, C: { a: ['referencias/rosa.png', 'imagem da praça vista de cima, do teste (plano 26, por imagem)'], t: `SHOT SPEC, 6 seconds, one continuous shot, no cuts. The two images are references: the woman (face, ochre headscarf, terracotta dress, cream patched apron) and the village square seen from directly above (paving, houses, lanterns, rings of people).
-CAMERA: strict top-down view, looking straight down, 39 mm lens. Height 5 m at 0.0 s, rising vertically with a smooth ease to 27 m at 4.5 s, then holding still until 6.0 s. No tilt, no pan, no rotation, no lateral drift.
+    26: { A: 'The mannequin in the centre is the woman of the reference: a grown woman of about fifty, tall adult proportions, mature face, not a child. She keeps turning on the spot during the whole shot, exactly as in the video: we see her front, side, back and front again, skirt and lantern swinging outwards. The three rings of adult villagers hold hands and walk around her in the directions of the video, with natural bodies. Strict top-down view: the ground and the roofs seen from above, no sky, no horizon, no house fronts lying on the ground.', cena: 'Roda', feito: true, C: { a: ['kit/referencias/rosa.jpg', 'kit/resultados/praca-vista-de-cima.jpg'], t: `SHOT SPEC, 6 seconds, one continuous shot, no cuts. The two images are references: the woman (face, ochre headscarf, terracotta dress, cream patched apron) and the village square seen from directly above (paving, houses, lanterns, rings of people).
+CAMERA: strict top-down view, looking straight down, 39 mm lens. Height 5 m at 0.0 s, rising vertically with a smooth ease to 27 m at 4.5 s, then holding still until 6.0 s. No tilt, no pan, no rotation, no lateral drift. The ground fills the whole frame from the first to the last frame: we see roofs from above, no sky, no horizon, no house fronts lying on the ground.
 FRAMING: at 0.0 s only the woman, alone, fills the centre of the frame on round cobblestone paving. At 2.0 s the first ring of people is fully visible. At 4.5 s three complete rings and the roofs and lit windows of four houses in the corners.
-PEOPLE: 1 woman in the centre holding a small glowing lantern, face turned up, turning slowly in place. Around her, adult villagers holding hands in 3 concentric rings with empty paving between them: 11 people at 3.4 m, 18 at 5.9 m, 25 at 8.4 m.
-ACTION: the inner and outer rings walk sideways clockwise, the middle ring counter-clockwise, slow festive steps. Hands never let go.
+PEOPLE: in the centre, 1 grown woman of about fifty, mature face with laugh lines, tall adult proportions with a small head and long legs, not a child, standing on her feet, one arm holding out a small glowing lantern, the other arm open. Around her, adult villagers holding hands in 3 concentric rings with empty paving between them: 11 people at 3.4 m, 18 at 5.9 m, 25 at 8.4 m.
+ACTION, the woman: she dances, turning on the spot like a slow spinning top, one full clockwise turn every 3 seconds, two full turns in the shot. We clearly see her front, her side, her back and her front again; skirt, apron and lantern swing outwards with the turn, and her lantern light sweeps the paving.
+ACTION, the rings: the inner and outer rings walk sideways clockwise, the middle ring counter-clockwise, slow festive steps. Hands never let go.
 LIGHT: night, amber lantern light spreading from the centre until the whole square glows, soft blue at the edges.
 LOOK: handcrafted 3D paper-craft, stop-motion paper puppets with natural bodies, matte paper with visible fibers, warm storybook mood. No dialogue, no music, no text.` } },
     27: { cena: 'Mata', I: { a: [r(27), ...R('mariana', 'mariana-capuz', 'riacho', 'papel')], t: [
@@ -203,6 +204,8 @@ LOOK: handcrafted 3D paper-craft, stop-motion paper puppets with natural bodies,
 // ---------- montagem ----------
 const imagem = (x) => x.t.join('\n') + '\n' + ESTILO;
 const video = (n) => P[n].C ? P[n].C.t : `One continuous shot, no cuts. ${P[n].V} ${FIM_VIDEO}`;
+const videoGuia = (n) => `Restyle this block animation as a finished film scene that looks exactly like the reference image: same place, same materials, same light, same point of view. Use the video only as a guide for camera, framing, movement and timing, and keep these exactly. Replace every block and flat colour with real paper, cloth, wood, stone and water. ${(P[n].A ?? P[n].V).replace(/^(From the first frame to the last frame\. |Starting from the first frame, )/, '').replace(/^./, (c) => c.toUpperCase())} One continuous shot, no cuts. ${FIM_VIDEO}`;
+const trecho = (n) => Math.max(4, Math.ceil(planos[n - 1].fim - planos[n - 1].inicio + .25)); // o mesmo de guia.mjs
 const nome = (n) => String(n).padStart(2, '0');
 const cr = (n) => segundos(n) * TENTATIVAS;
 const todos = Object.keys(P).map(Number);
@@ -217,12 +220,12 @@ const RODADAS = [
     ['4. A vila e o castelo', [13, 14, 15, 18, 21, 30]],
     ['5. A gente da vila e a mata', [16, 22, 23, 24, 27]],
 ];
-const VIDEOS = [
-    ['1. Os planos que carregam o filme', [1, 13, 28, 25]],
-    ['2. A cela', [4, 6, 9, 10, 12, 20, 29]],
-    ['3. A semente e a poça', [5, 7, 11, 31]],
-    ['4. A vila e o castelo', [2, 14, 15, 18, 19, 21, 30]],
-    ['5. A gente da vila e a mata', [16, 17, 22, 23, 24, 27]],
+const VIDEOS = [ // na ordem do filme, como o humano pediu (2026-12-30)
+    ['1. O começo', [1, 2, 4]],
+    ['2. A semente e os amigos', [5, 6, 7, 9, 10]],
+    ['3. Da roda à janela', [11, 12, 13, 14, 15, 16]],
+    ['4. O muro e o tambor', [17, 18, 19, 20, 21, 22]],
+    ['5. A roda e o fim', [23, 24, 25, 27, 28, 29, 30, 31]],
 ];
 { // conferência: cada plano que falta aparece uma vez em cada lista
     const a = (L) => L.flatMap((x) => x[1]).sort((x, y) => x - y).join();
@@ -233,23 +236,22 @@ const VIDEOS = [
 }
 
 const bloco = (t) => '```text\n' + t + '\n```\n';
-const arq = (a) => a.map((f) => (/\.png$/.test(f) ? `\`${f}\`` : f)).join(' · ');
+const arq = (a) => a.map((f) => (/\.jpg$/.test(f) ? `\`${f}\`` : f)).join(' · ');
 let m = `# 🎬 Caderno do videoclipe *Esperançar*: pedidos prontos para o Flow
 
 > **Arquivo gerado** por \`tools/videoclipe/esperancar/pedidos.mjs\`. Mude lá e gere de novo; não edite aqui.
+> **Vai continuar o trabalho? Comece pelo [estado do clipe](videoclipe-esperancar-estado.md)**: onde parou, o que o humano decidiu e o próximo passo.
 
-Os pedidos dos 31 planos da primeira parte da canção (88 s), na ordem de uso. Servem a uma pessoa ou a um agente. O método, as regras e os resultados do teste estão na [receita](../RECEITA-VIDEOCLIPE.md); a lista de planos com tempos e versos, no §8 dela.
+Os pedidos dos 31 planos da primeira parte da canção (88 s). Servem a uma pessoa ou a um agente. O método e as regras estão na [receita](../RECEITA-VIDEOCLIPE.md); a lista de planos com tempos e versos, no §8 dela.
 
-**Situação (2026-12-30)**: planos 3, 8 e 26 gerados no teste. **Os outros ${faltam.length} só depois do sim do humano**: ${soma(faltam)} créditos com ${TENTATIVAS} tentativas cada um (${soma(faltam) / 2} com uma só).
+**O visual ainda não está aprovado** (2026-12-30). O próximo passo é só a etapa 0, abaixo: os planos 1 a 4. O resto espera o humano ver esses quatro.
 
 ## 1. Antes de abrir o Flow
 
-1. **As imagens não estão no repositório.** Para refazê-las:
-   - referências do livro (23): \`python3 tools/videoclipe/esperancar/recortes.py <pasta>\`;
-   - quadros do rascunho: veja "Rascunho 3D" no §6.
-2. Ajustes do vídeo: **Omni 1.2 Flash · 16:9 · 360p · x${TENTATIVAS}**. Confira **360p e a duração antes de cada geração**: 1 crédito por segundo e por tentativa. Imagem no Nano Banana 3 custou 0.
-3. **Cada arquivo enviado pode pedir uma permissão.** Quem opera por um navegador de agente envia pranchas com várias imagens e recorta dentro do Flow (§5).
-4. **Texto nunca vai para a IA**: título e letra entram na montagem.
+1. As imagens e o guia estão em \`tools/videoclipe/esperancar/kit/\`. Os caminhos dos pedidos partem de \`tools/videoclipe/esperancar/\`.
+2. Ajustes do vídeo: **Omni 1.2 Flash · 16:9 · 360p**. Confira **360p, a duração e o número de tentativas antes de cada geração**: 1 crédito por segundo e por tentativa. Imagem no Nano Banana 3 custou 0.
+3. **Texto nunca vai para a IA**: título e letra entram na montagem.
+4. **Referência de lugar, só vista do mesmo ângulo do plano.** Uma vila de frente num plano do alto fez a cidade tombar.
 
 ### Regras para quem opera
 - Recusou uma imagem ou um vídeo? Tente **uma** vez mais, igual. Depois pule, anote e proponha outro plano. **Nunca disfarce o pedido.**
@@ -258,6 +260,12 @@ Os pedidos dos 31 planos da primeira parte da canção (88 s), na ordem de uso. 
 - Termos, caixas "Concordo", compra de créditos e troca de plano são sempre do humano.
 
 ## 2. Roteiro
+
+### Etapa 0. Os planos 1 a 4, com o rascunho 3D como guia (até 40 créditos) 👈 parou aqui
+Passo a passo em [estado do clipe](videoclipe-esperancar-estado.md) §4. O humano quer ver o começo do clipe, na ordem e com a canção, ao lado do 3D.
+
+### Depois que ele aprovar o começo
+As etapas A a C foram escritas para o caminho por imagem (quadro inicial). Se o vídeo-guia vencer na etapa 0, a etapa A continua igual, porque a imagem de cada plano é a referência do guia, e a etapa B usa os pedidos "com o rascunho 3D como guia". O guia de outros planos sai de \`guia.mjs\` (§6).
 
 ### Etapa A. Imagens (0 crédito)
 Peça x2 e escolha uma. A ordem importa: algumas imagens aprovadas viram referência de outras.
@@ -270,41 +278,41 @@ O 25 e o 26 não têm imagem de partida: vão por texto e referências.
 
 🛑 **Ponha todas em fila, na ordem do filme, e mostre ao humano antes de gastar crédito.** Mesmo rosto e roupa? A luz vai do azul ao âmbar? Quem anda para a esquerda continua para a esquerda?
 
-### Etapa B. Vídeos (${soma(faltam)} créditos com ${TENTATIVAS} tentativas)
+### Etapa B. Vídeos por imagem (estimativa: ${soma(faltam)} créditos com ${TENTATIVAS} tentativas, ou ${soma(todos)} se os três do teste forem refeitos)
 
 | Rodada | Planos (segundos pedidos) | Créditos |
 | :--- | :--- | ---: |
 ${VIDEOS.map(([t, l]) => `| ${t} | ${l.map((n) => `${n} (${segundos(n)} s)`).join(', ')} | ${soma(l)} |`).join('\n')}
 
-🛑 **Pare depois da rodada 1** e mostre. Se um plano falhar nas duas tentativas, não insista: anote e proponha outro desenho.
+🛑 **Monte e mostre cada rodada na ordem do filme**, com a canção, antes de gastar na seguinte. Se um plano falhar nas duas tentativas, não insista: anote e proponha outro desenho.
 
 ### Etapa C. Guardar e montar
-Baixe a tentativa escolhida de cada plano com o nome \`esp_pNN_ok.mp4\`. Os segundos a mais são sobra para ajustar o corte. Montagem no §4 (passo 8) e no §9 da receita, sempre com a gravação original.
+Baixe a tentativa escolhida de cada plano com o nome \`esp_pNN_ok.mp4\`. Os segundos a mais são sobra para ajustar o corte. Montagem com \`montar.mjs\` (§6), sempre com a gravação original.
 
 ## 3. Quem é quem
 As cores são as dos bonecos do rascunho. No pedido, descreva **o que se vê na referência**; nome próprio não ajuda a IA.
 
 | Personagem | Boneco | Referência |
 | :--- | :--- | :--- |
-| Robin | verde-vivo, chapéu pontudo | \`robin.png\` |
-| João | verde-oliva, grande | \`joao.png\` |
-| Grilo (criança) | verde-limão, pequeno | \`grilo.png\` |
-| Mestre Tomé | branco, barba escura | \`tome.png\` |
-| Clara | vermelho | \`clara.png\` |
-| Mestra Marta | roxo, coque cinza | \`marta.png\` |
-| Cauã | laranja-amarelado, cabelo preto longo | \`caua.png\`, \`caua-rosto.png\` |
-| Seu Juca | laranja-escuro, bigode branco | \`juca.png\` |
-| Bastião | cinza | \`bastiao.png\` |
-| Dona Rosa | laranja, cabeça amarela | \`rosa.png\` |
-| Rabequeiro | verde-azulado, calvo | \`rabequeiro.png\` |
-| Mariana | capuz marrom | \`mariana.png\`, \`mariana-capuz.png\` |
-| Davi | azul-claro, elmo | \`guarda.png\` |
+| Robin | verde-vivo, chapéu pontudo | \`robin.jpg\` |
+| João | verde-oliva, grande | \`joao.jpg\` |
+| Grilo (criança) | verde-limão, pequeno | \`grilo.jpg\` |
+| Mestre Tomé | branco, barba escura | \`tome.jpg\` |
+| Clara | vermelho | \`clara.jpg\` |
+| Mestra Marta | roxo, coque cinza | \`marta.jpg\` |
+| Cauã | laranja-amarelado, cabelo preto longo | \`caua.jpg\`, \`caua-rosto.jpg\` |
+| Seu Juca | laranja-escuro, bigode branco | \`juca.jpg\` |
+| Bastião | cinza | \`bastiao.jpg\` |
+| Dona Rosa | laranja, cabeça amarela | \`rosa.jpg\` |
+| Rabequeiro | verde-azulado, calvo | \`rabequeiro.jpg\` |
+| Mariana | capuz marrom | \`mariana.jpg\`, \`mariana-capuz.jpg\` |
+| Davi | azul-claro, elmo | \`guarda.jpg\` |
 | Três vizinhos | rosa com coque; azul-claro de barba ruiva; amarelo de cachos brancos | nascem no plano 17 |
 
-**Fichas**: no teste, os recortes do livro bastaram, sem ficha nova. Se um rosto mudar entre planos, faça a ficha com este pedido, trocando o que está entre colchetes, e use-a no lugar do recorte. O elenco inteiro numa imagem só (\`elenco-cela.png\`) serviu para sete pessoas.
+**Fichas**: no teste, os recortes do livro bastaram, sem ficha nova. Se um rosto mudar entre planos, faça a ficha com este pedido, trocando o que está entre colchetes, e use-a no lugar do recorte. O elenco inteiro numa imagem só (\`elenco-cela.jpg\`) serviu para sete pessoas.
 
 ${bloco('Using image 1 as the exact character design, create a character sheet of the same adult [man/woman]: full body front view, three-quarter view and side view, plus one neutral head close-up. Same face, hair, skin tone, clothes and proportions in every view. Plain light grey background, even light, no props, no text.\n' + ESTILO)}
-**Cenários**: também saem dos recortes. \`cela.png\` (parede com lampião e janela), \`praca.png\`, \`castelo.png\`, \`portao.png\` (de dia: o pedido manda refazer à noite), \`moinho.png\` (idem), \`riacho.png\` e \`papel.png\`, que é a amostra do material e vai em quase todos. A lua da cela no livro é minguante; no clipe, é sempre cheia.
+**Cenários**: também saem dos recortes. \`cela.jpg\` (parede com lampião e janela), \`praca.jpg\`, \`castelo.jpg\`, \`portao.jpg\` (de dia: o pedido manda refazer à noite), \`moinho.jpg\` (idem), \`riacho.jpg\` e \`papel.jpg\`, que é a amostra do material e vai em quase todos. A lua da cela no livro é minguante; no clipe, é sempre cheia.
 Se precisar de um cenário vazio:
 
 ${bloco('Using image 1 as the exact place, paint the same place EMPTY: same architecture, colours, materials and light, [at night, blue moonlight, one warm lamp on the left]. Remove every person and every animal and rebuild what was behind them. Eye-level wide view, nobody in the picture, no text.\n' + ESTILO)}
@@ -313,38 +321,44 @@ ${bloco('Using image 1 as the exact place, paint the same place EMPTY: same arch
 `;
 for (const n of todos) {
     const p = P[n], d = planos[n - 1];
-    m += `### Plano ${n}. ${d.frase || 'A última gota, e o título'}\n${d.inicio.toFixed(2).replace('.', ',')} a ${d.fim.toFixed(2).replace('.', ',')} s · ${p.cena} · pedir **${segundos(n)} s** · ${cr(n)} créditos (x${TENTATIVAS}) · ${p.C ? 'texto e referências' : p.F ? 'quadro inicial e final' : 'quadro inicial'}${p.feito ? ' · **feito no teste**' : ''}${p.crianca ? ' · criança em cena' : ''}\n\n`;
+    m += `### Plano ${n}. ${d.frase || 'A última gota, e o título'}\n${d.inicio.toFixed(2).replace('.', ',')} a ${d.fim.toFixed(2).replace('.', ',')} s · ${p.cena} · pedir **${segundos(n)} s** · ${cr(n)} créditos (x${TENTATIVAS}) · ${p.C ? 'texto e referências' : p.F ? 'quadro inicial e final' : 'quadro inicial'}${p.feito ? ' · **gerado no teste, sem aprovação do humano**' : ''}${p.crianca ? ' · criança em cena' : ''}\n\n`;
     for (const [k, t] of [['I', p.F ? 'Imagem inicial' : 'Imagem'], ['F', 'Imagem final']]) if (p[k]) m += `**${t}.** Arquivos: ${arq(p[k].a)}${p[k].sem ? ` (sem a criança: \`${p[k].sem}\`)` : ''}\n\n${bloco(imagem(p[k]))}\n`;
+    m += `**Vídeo com o rascunho 3D como guia** (caminho A, não testado) · ${trecho(n)} s. Arquivos: o trecho do plano ${n} no guia · ${p.C ? arq(p.C.a) : 'a imagem aprovada deste plano'}. Nenhuma referência de cenário vista de outro ângulo.\n\n${bloco(videoGuia(n))}\n`;
     m += p.C ? `**Vídeo, modo Elementos.** Arquivos: ${arq(p.C.a)}\n\n${bloco(video(n))}\n` : `**Vídeo, modo Frames.** ${p.F ? 'Início: imagem inicial · Fim: imagem final' : 'Início: a imagem aprovada'}\n\n${bloco(video(n))}\n`;
 }
 m += `## 5. Operar o Flow: o que o teste ensinou (2026-12-30)
 - **Modo Frames** exige o quadro inicial; o final é opcional, mas **só o final é recusado**. **Modo Elementos** aceita as referências sem quadro.
-- **Prancha**: \`python3 tools/videoclipe/esperancar/pranchas.py <kit> <saída>\` junta os quadros e as referências em poucas imagens de 3840 x 2160. No Flow: abra a prancha, Editar, Cortar, 16:9 ou formato livre, arraste os cantos, Cortar imagem, Concluir. Depois, botão direito, "Incluir no comando", que leva a versão atual.
+- **Prancha**, para quem opera por um navegador de agente e precisa de autorização a cada envio: \`pranchas.py\` junta os quadros e as referências em poucas imagens de 3840 x 2160. No Flow: abra a prancha, Editar, Cortar, 16:9 ou formato livre, arraste os cantos, Cortar imagem, Concluir. Depois, botão direito, "Incluir no comando", que leva a versão atual.
 - **Uma geração leva cerca de um minuto.** Recusa não gasta crédito.
 - **O arquivo baixado fica no computador de quem está com o navegador.** Num navegador de agente na nuvem, ele não chega ao projeto: o humano baixa pela conta dele.
 - **Sair da conta** do humano no fim da sessão e conferir na página.
 
-## 6. Arquivos
+## 6. Programas
 
-| O quê | Onde |
-| :--- | :--- |
-| Rascunho 3D (código) | \`tools/videoclipe/esperancar/\`: \`base.js\`, \`sets.js\`, \`scene.js\`, \`go.mjs\`, \`beats.json\`, \`versos.json\` |
-| Lista de planos com os tempos | \`tools/videoclipe/esperancar/planos.json\` |
-| Estes pedidos | \`tools/videoclipe/esperancar/pedidos.mjs\` |
-| Referências e pranchas | \`tools/videoclipe/esperancar/recortes.py\`, \`pranchas.py\` |
-| Vídeos e imagens de trabalho | fora do repositório |
+Ficam em \`tools/videoclipe/esperancar/\`. Precisam de Node 20.11 ou mais novo; \`guia.mjs\`, \`render.mjs\` e \`montar.mjs\` pedem também o ffmpeg no PATH. No Windows, o rascunho usa o Chrome (ou o Edge) já instalado. **Testados só no Linux.**
 
-**Rascunho 3D.** Copie a pasta para fora do repositório e instale os pacotes lá:
 \`\`\`bash
-cp -r tools/videoclipe/esperancar ../rascunho && cd ../rascunho && npm install
-FLOW=1 node go.mjs 8110 quadros-rascunho p              # quadros limpos (início, meio e fim), sem gente cortada na borda
-FLOW=sem-crianca SO=7,8,9,12 node go.mjs 8110 quadros-rascunho p   # sem a criança: nomes com _sem-grilo
-node go.mjs 8110 amostras q 13:0.5                     # um quadro com letreiro: plano 13, no meio
-bash render.sh ../saida                                # o filme inteiro, com a canção, e um guia limpo por plano
+cd tools/videoclipe/esperancar
+npm install                                      # uma vez; node_modules fica fora do Git
+node go.mjs 8110 saida/amostras q 13:0.5         # um quadro com letreiro: plano 13, no meio
+node go.mjs 8110 saida/quadros p --so=5,6 --limpo   # quadros limpos (começo, meio e fim) dos planos 5 e 6
+node guia.mjs saida/guia-planos-5-a-8.mp4 5 8    # guia para o Flow; imprime que trecho recortar
+node montar.mjs clipes saida 1 4 1=12 2=4 3=4 4=19  # os clipes com a canção, e lado a lado com o 3D
+node render.mjs saida                            # o rascunho inteiro de novo (uns 20 minutos)
+node pedidos.mjs [pasta]                         # refaz este caderno; com pasta, um .txt por pedido
 \`\`\`
+
+| Arquivo | O que é |
+| :--- | :--- |
+| \`base.js\`, \`sets.js\`, \`scene.js\` | bonecos, lugares e os 31 planos (câmera, lente, ação) |
+| \`planos.json\`, \`versos.json\`, \`beats.json\` | tempos na gravação, letra e batidas (\`beat.py\` mediu as batidas) |
+| \`kit/rascunho-3d.mp4\` | o rascunho aprovado, com a canção |
+| \`kit/enviar/\` | o guia e a prancha dos planos 1 a 4, prontos para o Flow |
+| \`kit/quadros/\`, \`kit/referencias/\` | quadros do rascunho e 23 recortes do livro (\`recortes.py\`) |
+| \`kit/resultados/\` | cenas do primeiro teste e a praça vista de cima |
 `;
 if (/undefined|NaN/.test(m)) throw new Error('texto incompleto');
 writeFileSync(join(RAIZ, 'docs/cadernos/videoclipe-esperancar.md'), m);
 const saida = process.argv[2];
-if (saida) { mkdirSync(saida, { recursive: true }); for (const n of todos) { const p = P[n]; if (p.I) writeFileSync(join(saida, `p${nome(n)}-1-imagem${p.F ? '-inicial' : ''}.txt`), imagem(p.I)); if (p.F) writeFileSync(join(saida, `p${nome(n)}-2-imagem-final.txt`), imagem(p.F)); writeFileSync(join(saida, `p${nome(n)}-3-video-${segundos(n)}s.txt`), video(n)); } }
+if (saida) { mkdirSync(saida, { recursive: true }); for (const n of todos) { const p = P[n]; if (p.I) writeFileSync(join(saida, `p${nome(n)}-1-imagem${p.F ? '-inicial' : ''}.txt`), imagem(p.I)); if (p.F) writeFileSync(join(saida, `p${nome(n)}-2-imagem-final.txt`), imagem(p.F)); writeFileSync(join(saida, `p${nome(n)}-3-video-${segundos(n)}s.txt`), video(n)); writeFileSync(join(saida, `p${nome(n)}-4-video-com-guia-${trecho(n)}s.txt`), videoGuia(n)); } }
 console.log(`${todos.length} planos; faltam ${faltam.length}: ${soma(faltam)} créditos com ${TENTATIVAS} tentativas; total dos 31: ${soma(todos)}. Maior pedido: ${Math.max(...todos.map((n) => Math.max(video(n).length, P[n].I ? imagem(P[n].I).length : 0, P[n].F ? imagem(P[n].F).length : 0)))} letras`);

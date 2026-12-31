@@ -6,6 +6,15 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2026-12-30 — Videoclipe de Esperançar: tudo no repositório, para continuar em qualquer ferramenta
+- Pedido do humano (2026-12-30): "quero que você deixe tudo no repositório bem documentado de forma que eu possa continuar de onde você parou pelo google antigravity ou pelo claude code".
+- **Ponto de partida**: [estado do clipe](cadernos/videoclipe-esperancar-estado.md), com as decisões dele, o próximo passo, os defeitos do primeiro teste e as lições do Flow. Os três estudos de origem entraram em `docs/estudos/`.
+- **Kit de trabalho** em `tools/videoclipe/esperancar/kit/` (cerca de 17 MB): rascunho 3D aprovado, guia e prancha dos planos 1 a 4, quadros e referências.
+- **Programas** refeitos para Linux e Windows: `guia.mjs` (vídeo-guia para o Flow), `montar.mjs` (clipes com a canção, e lado a lado com o 3D), `render.mjs`; `go.mjs` usa o Chrome instalado no Windows.
+- **Pedidos**: todos os planos ganharam a versão "com o rascunho 3D como guia"; 25 e 26 corrigidos (giro explícito, praça vista de cima, idade adulta).
+- **O visual do primeiro teste não foi aprovado.** Os planos 1 a 4 não foram gerados: ele mandou parar.
+- **Conferido** num clone novo, no Linux, seguindo só os documentos. **Não conferido**: nada rodou no Windows; o vídeo-guia nunca foi enviado ao Flow. Gasto em API: zero.
+
 ## 2026-12-30 — Videoclipe de Esperançar: teste no Flow, pedidos dos 31 planos e código do rascunho
 - Pedidos do humano (2026-12-30): "o que mais há a fazer para termos o material completo para enviar os prompts no flow?"; e "Pode fazer as duas", sobre guardar aqui o código e os pedidos e sobre o agente operar o Flow no navegador.
 - **Rascunho 3D aprovado** por ele: "sim, ficou muito bom". O código entrou em `tools/videoclipe/esperancar/`, sem vídeo nem imagem.

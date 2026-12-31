@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Junta quadros do rascunho e referências em pranchas de 3840 x 2160, para enviar menos arquivos ao Flow e recortar lá dentro.
-uso: python3 tools/videoclipe/esperancar/pranchas.py <kit> <saida>
-<kit> tem as pastas referencias/ e quadros-rascunho/. Precisa de Pillow. Cada quadro fica em 1280 x 720, com o nome no indice.txt."""
+uso: python tools/videoclipe/esperancar/pranchas.py tools/videoclipe/esperancar/kit <saida>
+Serve a um agente que opera o navegador; uma pessoa arrasta os arquivos soltos. Precisa de Pillow. Cada quadro fica em 1280 x 720, com o nome no indice.txt."""
 import sys
 from pathlib import Path
 from PIL import Image
@@ -26,7 +26,7 @@ def serve(q):
     return p not in FEITOS and (ponta == 'ini' or ponta == 'fim' and p in COM_FIM) and q.stem != 'esp_p07_ini_sem-grilo'
 
 
-qs = [q for q in sorted((kit / 'quadros-rascunho').glob('esp_p*.png')) if serve(q)]
+qs = [q for q in sorted((kit / 'quadros').glob('esp_p*.jpg')) if serve(q)]
 for i in range(0, len(qs), 9):
     b = Image.new('RGB', (W, H), (128, 128, 128))
     for j, q in enumerate(qs[i:i + 9]):
@@ -42,7 +42,7 @@ for n, linhas in LINHAS.items():
     b, y, alturas = Image.new('RGB', (W, H), (128, 128, 128)), 0, []
     prontas = []
     for l in linhas:
-        ims = [Image.open(kit / 'referencias' / f'{x}.png').convert('RGB') for x in l]
+        ims = [Image.open(kit / 'referencias' / f'{x}.jpg').convert('RGB') for x in l]
         larg = W - 20 * (len(l) - 1)
         h = min(int(larg / sum(i.width / i.height for i in ims)), H)
         prontas.append((l, ims, h))

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Recorta do livro as 23 imagens de referência do videoclipe (elenco, lugares e material).
-uso: python3 tools/videoclipe/esperancar/recortes.py <pasta>     cria <pasta>/referencias/*.png  (precisa de opencv-python e numpy)
+uso: python tools/videoclipe/esperancar/recortes.py <pasta>     cria <pasta>/referencias/*.jpg  (precisa de opencv-python e numpy)
+O resultado já está em kit/referencias/; só rode se quiser mudar um recorte.
 Os polígonos cinza tapam pedaços de outras pessoas. Na praça, os balões sobre o palácio são apagados."""
 import sys
 from pathlib import Path
@@ -8,6 +9,7 @@ import cv2
 import numpy as np
 
 IMG = Path(__file__).resolve().parents[3] / 'robin-hood/imagens'
+Q = [cv2.IMWRITE_JPEG_QUALITY, 90]
 OUT = Path(sys.argv[1]) / 'referencias'
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -52,7 +54,7 @@ for nome, (img, (x0, y0, x1, y1), tapar) in ELENCO.items():
     o = ampliar(ler(img)[y0:y1, x0:x1], 3)
     for pol in tapar:
         cv2.fillPoly(o, [np.array([[(x - x0) * 3, (y - y0) * 3] for x, y in pol], np.int32)], (200, 200, 200))
-    cv2.imwrite(str(OUT / f'{nome}.png'), o)
+    cv2.imwrite(str(OUT / f'{nome}.jpg'), o, Q)
 
 LUGARES = [  # imagem, retângulo, nome, ampliação
     ('parte-6/p3-real', (34, 235, 950, 735), 'elenco-cela', 1.6),
@@ -69,5 +71,5 @@ for img, (x0, y0, x1, y1), nome, s in LUGARES:
     im = ler(img)
     if nome == 'praca':
         im = sem_baloes(im)
-    cv2.imwrite(str(OUT / f'{nome}.png'), ampliar(im[y0:y1, x0:x1], s))
+    cv2.imwrite(str(OUT / f'{nome}.jpg'), ampliar(im[y0:y1, x0:x1], s), Q)
 print(len(ELENCO) + len(LUGARES), 'referências em', OUT)
