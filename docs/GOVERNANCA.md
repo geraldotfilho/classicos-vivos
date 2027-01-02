@@ -38,6 +38,7 @@ Onde cada informação mora, quem atualiza e quando. Vale para qualquer agente e
 | `docs/arquitetura/IDIOMAS-E-SITE.md` | §2.8, §2.10 a §2.12 e §3.4: idiomas, Issues, Google, contador, estante |
 | `docs/arquitetura/PEDAGOGIA-E-ARTE.md` | §3 e §4: linguagem, proteção, sílabas, ilustração |
 | `docs/arquitetura/TESTES-E-ENTREGA.md` | §5 e §6: teste no tablet, Git e publicação |
+| `docs/DOMINIO-PROPRIO.md` | domínio `classicosvivos.com`: decisões, estado, e-mail, publicação na Cloudflare e migração do endereço antigo |
 | `docs/RECEITA-CLASSICO-VIVO.md` | receita geral: fases, paradas e crivos de qualquer obra; página de anotações do humano no §7.4; diário de lições no §8 |
 | `docs/receitas/` | uma receita por obra: `DOM-QUIXOTE.md`, `ROBIN-HOOD.md`, `VIAGEM-CLASSICO.md` e, para a transposição (a próxima adaptação), `VIAGEM-AO-CENTRO-DA-TERRA.md` |
 | `docs/receitas/VIAGEM-NOITE-AUTONOMA.md` | como fazer uma parte inteira de *Viagem* numa noite, com equipe no Claude: a encomenda, os briefings, as ferramentas (`tools/noite/`) e os tropeços |

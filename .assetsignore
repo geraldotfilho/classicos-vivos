@@ -1,0 +1,11 @@
+# O que a Cloudflare NÃO publica (wrangler.jsonc). O GitHub Pages ignora este arquivo.
+.*
+node_modules
+/docs
+/tools
+/backend
+*.md
+/package.json
+/package-lock.json
+/tailwind.config.js
+/wrangler.jsonc

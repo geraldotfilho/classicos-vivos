@@ -29,6 +29,7 @@ Livros interativos infantis para tablet, publicados no GitHub Pages a partir da 
 | Tradução | §2.8, `docs/EQUIPE-TRADUCAO.md` e o glossário da obra; *Robin Hood* em inglês: `docs/EQUIPE-TRADUCAO-INGLES.md` |
 | Motor, layout, código, correção de bug | `docs/arquitetura/MOTOR.md` e, para animação e leitura, `docs/arquitetura/CENAS-E-NARRACAO.md` |
 | Site, estante, Google, contador, Issues | `docs/arquitetura/IDIOMAS-E-SITE.md` |
+| Domínio `classicosvivos.com`, e-mail e Cloudflare | `docs/DOMINIO-PROPRIO.md` |
 | Coordenar uma equipe no Claude | `docs/RECEITA-COORDENADOR-CLAUDE.md` |
 | Mexer em documentação | `docs/GOVERNANCA.md` |
 

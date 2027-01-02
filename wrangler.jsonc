@@ -1,0 +1,17 @@
+// Publicação do site na Cloudflare (Workers com arquivos estáticos, plano grátis).
+// Plano e estado: docs/DOMINIO-PROPRIO.md. O GitHub Pages não usa este arquivo.
+{
+  "name": "classicos-vivos",
+  "main": "tools/cloudflare/pastas.mjs",
+  "compatibility_date": "2026-12-01",
+  // Endereço provisório (*.workers.dev) para os testes. O domínio só entra aqui com o sim do humano.
+  "workers_dev": true,
+  "assets": {
+    // A raiz do repositório; o que não deve ir ao ar está em .assetsignore
+    "directory": "./",
+    "binding": "ASSETS",
+    // "none": não tira o .html dos endereços. O redirecionamento padrão quebraria o modo offline (sw.js).
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

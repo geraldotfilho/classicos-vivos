@@ -1,6 +1,6 @@
 # 🔁 Retomada: onde o trabalho está
 
-Atualizado em **2026-12-30**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
+Atualizado em **2027-01-02**. Só o que vale hoje: o passado está em [`HISTORICO.md`](HISTORICO.md), as pendências em [`BACKLOG.md`](BACKLOG.md), as regras em [`AGENTS.md`](../AGENTS.md). **Substitua o que venceu; não empilhe** ([`GOVERNANCA.md`](GOVERNANCA.md)).
 
 ## 1. O que está pronto
 
@@ -31,6 +31,7 @@ Fora da tabela: ***Viagem ao Centro da Terra***, o clássico, está **completo n
 
 ## 2. Próximo passo
 
+0. **Domínio `classicosvivos.com`**: configurar o e-mail e o endereço provisório na Cloudflare, pelo navegador, numa sessão no computador do humano ([`DOMINIO-PROPRIO.md`](DOMINIO-PROPRIO.md), passos A e B).
 1. **Traduções pedidas em 2026-12-29**, só texto: *Viagem* em francês, *Robin Hood* em espanhol e *Viagem* em inglês, as três **no ar**. Tradução nova só quando ele pedir. Método: [`EQUIPE-TRADUCAO.md`](EQUIPE-TRADUCAO.md).
 2. ***Viagem ao Centro da Terra***, o clássico (A-20): **adaptação fechada**, com as 3 partes e o posfácio na estante principal (2026-12-28). Pendências de acabamento em `BACKLOG.md` (`M-20` e `B-8`).
 3. **Escolher o acorde** de *Robin Hood*, Parte 4, pág. 17 (`BACKLOG.md` M-17).

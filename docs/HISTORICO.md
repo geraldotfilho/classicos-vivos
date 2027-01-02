@@ -6,6 +6,12 @@ O que foi entregue, **do mais novo para o mais antigo**. Toda entrega ganha uma 
 
 ---
 
+## 2027-01-02 — Domínio classicosvivos.com: plano e configuração para a Cloudflare
+- O humano comprou o domínio. Decisões dele, estado e passo a passo em [`DOMINIO-PROPRIO.md`](DOMINIO-PROPRIO.md): e-mail grátis, site novo em paralelo e migração do progresso, com o endereço antigo mantido por um período longo.
+- **Configuração** para publicar na Cloudflare sem mudar os endereços: `wrangler.jsonc`, `.assetsignore` e `tools/cloudflare/pastas.mjs`. O GitHub Pages não usa nenhum deles, e nenhum livro mudou.
+- **Conferido** num servidor local: endereços, arquivos que não vão ao ar e seis páginas sem internet. Achado: `/` não abre offline, e já era assim (`BACKLOG.md` B-10).
+- **Não conferido**: nada foi publicado na Cloudflare; o áudio em pedaços, que o iPad pede, só dá para conferir lá. Gasto em API: zero.
+
 ## 2026-12-30 — Videoclipe de Esperançar: tudo no repositório, para continuar em qualquer ferramenta
 - Pedido do humano (2026-12-30): "quero que você deixe tudo no repositório bem documentado de forma que eu possa continuar de onde você parou pelo google antigravity ou pelo claude code".
 - **Ponto de partida**: [estado do clipe](cadernos/videoclipe-esperancar-estado.md), com as decisões dele, o próximo passo, os defeitos do primeiro teste e as lições do Flow. Os três estudos de origem entraram em `docs/estudos/`.
